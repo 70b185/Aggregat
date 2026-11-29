@@ -215,7 +215,11 @@ def test_mcp_ram_users(repo, monkeypatch):
     import aggregat_mcp
     importlib.reload(aggregat_mcp)
     res = aggregat_mcp.ram_users("DN2", "1.12")
-    assert res["ranges"] and not res["overlaps"]          # dn2-cfw and elekloader are disjoint on 1.12
+    assert res["ranges"]
+    # dn2-cfw and elekloader are disjoint on 1.12; the only overlaps are with Modwerk's proposed DN2 development
+    # stack (2026-11-29), which shares dn2-cfw's range
+    assert all("Modwerk" in o["a"] + o["b"] for o in res["overlaps"])
+    assert not any("elekloader" in o["a"] + o["b"] for o in res["overlaps"])
     assert aggregat_mcp.ram_users("DN2", "1.11")["overlaps"]
     hit = aggregat_mcp.check_address("0x47f00010", device="DN2")
     assert any(t["user"] == "elekloader" for t in hit["ram_tenancy"])

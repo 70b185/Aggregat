@@ -2,14 +2,14 @@
 
 # Index by device
 
-Data last verified: 2026-11-28. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-11-29. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
 | [Digitakt (MKI)](digitakt.md) | 77 | 0 | 3 |
 | [Digitakt II](digitakt-2.md) | 43 | 1 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 64 | 2 | 2 |
-| [Digitone II](digitone-2.md) | 37 | 4 | 2 |
+| [Digitone II](digitone-2.md) | 37 | 5 | 2 |
 | [Syntakt](syntakt.md) | 21 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 34 | 3 | 0 |

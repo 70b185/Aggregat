@@ -34,6 +34,19 @@ projects:
       needs 2x oversampling above about 200 Hz; CHEB is limited by table precision, not by oversampling). No firmware
       code yet; nothing runs on a unit.
     sources: [GitHub search 2026-11-14, "README, model-v0 README and docs/BEFUNDE.md (2026-11-20)"]
+  - id: fracture-os
+    name: FRACTURE-OS
+    author: Humgic
+    kind: mod
+    devices: [digitone-2]
+    repo: https://github.com/Humgic/FRACTURE-OS
+    status: unverified
+    notes: >
+      Repo created 2026-11-28 with no commits yet (checked 2026-11-29). Repo description only: an unofficial custom
+      firmware for the Digitone II with a larger sampling engine and more DSP. No README, so OS, method, licence and tests
+      are unknown. Found by GitHub search 2026-11-29.
+    sources: [state/NEW.md 2026-11-29]
+
   - id: digitone-ii-haddersbadders
     name: Digitone-II (haddersbadders)
     author: haddersbadders

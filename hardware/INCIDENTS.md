@@ -2319,8 +2319,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with SPALL the CPU marker stayed on most of the time; with ORGAN it stayed on and nothing was heard; only one CONTOUR voice with FDBK up played at a time.
 - **Cause:** the guard expected every slot of the voice walk to cost at least 60,000 cycles on every block, and every CONTOUR voice with FDBK up its worst case (110,000). Measured costs are far lower (an empty slot 900-2,600 instructions, an ORGAN or SPALL voice under 30,000), so the guard left out the walk's last slots and flagged them while time was still free. Measured with the emulator's profiler and the project's cost model.
 - **Fix:** v0.27 prices each voice at its last block x 1.25 (at least 12,000) and charges the higher floor only on the block that triggers it; in the test runner 93 voices were left out where 244 had been.
-- **Status:** fixed in v0.27 (emulator and cost model); not yet confirmed on a unit.
-- **Evidence:** `[hw]` (symptom) / `[emu]` (costs, fix) {dn2-rift-1127}
+- **Status:** open again. The v0.30 release notes (2026-11-28) say the SAFE guard has left out far too many notes since about v0.27, even on light patterns; v0.30 adds a GUARD setting (SAFE, LOOSE at 3/4 of each voice's expected cost, OFF) and recommends LOOSE, and v0.31 is to make LOOSE the default.
+- **Evidence:** `[hw]` (symptom) / `[emu]` (costs, fix) {dn2-rift-1127} {dn2-rift-1129}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
@@ -2594,4 +2594,85 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** open
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A96
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I255. The freed Syntakt stack gap was overwritten while the unit ran (Modwerk pull request #1411)
+- **Unit:** Syntakt, OS 1.42, Modwerk's boot-probe build that lowers the stack by 128 KB (pull request #1411, reported 2026-11-27)
+- **Seen:** a retention test filled the freed gap `0x47fe0000-0x48000000`. After boot no word had changed; while the unit ran, every one of the 32,768 tested words had changed, and the cached and uncached DDR views agreed.
+- **Cause:** not named. digikit reads `0x47c00000-0x48000000` as a 4 MiB ring that stock clears at boot and writes every frame (O35, H47), which fits.
+- **Fix:** none; Modwerk does not treat the gap as usable memory for a resident sequencer or any other module.
+- **Status:** open (writer unknown)
+- **Evidence:** `[hw]` {modwerk-1129}
+- **Rule:** A43
+- **Fact:** [devices/syntakt.md](devices/syntakt.md)
+
+### I256. Millions of renders were dropped with no sign to the player (Modwerk, Octatrack)
+- **Unit:** Octatrack MKI and MKII, OS 1.40C, Modwerk bases 0.8-0.8.2 (shared diagnostics of 59 units, pulled 2026-11-27)
+- **Seen:** the frame guard dropped 7.2 million renders in 52 of 172 playing sessions on 21 units, 18 sessions with 1,000 or more. One Amiga session lost about half of its track's sound for twenty minutes. Neither the unit nor the site told the player that sound was dropped, or on which track.
+- **Cause:** by machine on the skipped track: Amiga 3.17 million, VECTOR tracks 1.73 million, Analog BD 0.85 million, stock tracks 0.61 million, WV 0.59 million, Grain 0.22 million. A machine can also reach a track past the frame-line check (a paste, a project load, LFO or scene edits after the pick).
+- **Fix:** planned: a DETAIL record of which check refused, and a warning on the site above a sustained drop rate; measure the shedding machines' cost.
+- **Status:** open
+- **Evidence:** `[hw]` (field diagnostics) {modwerk-1129}
+- **Rule:** A113
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I257. The first USB target test on a Digitone II met a save-before-loading dialog the emulator never showed (digikit)
+- **Unit:** Digitone II, OS 1.12, digikit development image with the debug, remote and project-manager modules (the project's owner, 2026-11-28/29)
+- **Seen:** the first hardware run of the Workbench target test could not restore the owner's project by itself and waited for a manual load. Loading over a project with unsaved changes opens a stock "Save '<name>' before loading? Y/N" dialog. YES saves, then loads; NO discards the changes, then loads; there is no cancel. The earlier flow answered any unexpected dialog NO, which on this dialog throws away the user's work.
+- **Cause:** the emulator rehearsal never made the project dirty, so the dialog never appeared there. The dialog's text is not sent over USB; only its view class is visible.
+- **Fix:** the flow now reads the dialog's two text lines by PEEK and answers only a text that matches the step; any other dialog stops the flow with no key pressed. It saves the current project to its own slot before CREATE NEW and re-saves the test project before the original is loaded again. On 2026-11-29 the full test (Ascend, 10 checks) ran on the unit and restored the owner's project automatically.
+- **Status:** fixed
+- **Evidence:** `[hw]` {digikit-1129}
+- **Rule:** A114
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I258. A 303 voice lost the outgoing last step on Part round trips (KYOTI BLACKPYRAMIDS_303, octabam test image)
+- **Unit:** Octatrack MKI, OS 1.40C, octabam test image OCTABAM44 (BLACKPYRAMIDS_303 with VARISPEED), the author, 2026-11-27
+- **Seen:** with BLKPYRAMD on T3 in pattern 1 / Part 1 and on T2 in pattern 2 / Part 2 (16-step patterns, one DSP core), the change from pattern 1 to 2 lost pattern 1's step 16. Not with the two voices on different cores, not with the same track in both Parts. Every other checklist item passed.
+- **Cause (found in ot_emu by cueing round trips; single switches did not show it):** the incoming track's per-track Part pair still named the Part of its previous stint, because it had no trig in the other pattern and stock rewrites a pair only when it changes. The engine Part moves about 7 ticks early, so the voice ranked the stale pair as current a step before the boundary and the outgoing track yielded. After PLAY the pair is `0xff`, so only the second and later switches failed.
+- **Fix:** on an engine Part change, a 303 track whose pair already names the new Part and that shares its core with another 303 track forgets the pair (`0xff`), as PLAY and a load do; a new gate cues four switches both ways. OCTABAM45 passed every test on the MKI (2026-11-28), and BLACKPYRAMIDS_303 was re-promoted FINAL with that runtime.
+- **Status:** fixed; confirmed on the unit in the octabam form (KYOTI V1.8BC with the fix not flashed)
+- **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {kyoti-1129}
+- **Rule:** A82
+- **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-part-round-trips-reload-and-blackpyramids_303-finals-os-140c-mki-2026-11-2728-kyoti-1129)
+
+### I259. A stereo test build sent a gain value instead of sound to the mains and FX sends (dn2mk2 v0.54-t1, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 test build v0.54-t1 STEREO (testers, 2026-11-15/16)
+- **Seen:** a stereo track stayed silent, every retrigger clicked, other tracks dropped out, and the unit was silent after a power cycle.
+- **Cause:** the project names it on 2026-11-28: a stereo track passed a gain level, not its audio, to the main outputs and the FX sends. The project says this most likely also explains the drop-outs and the silence after a power cycle.
+- **How found:** testers' reports; the build was taken off the patcher. A new gate step compares each side of a stereo note with the same note from a mono file of that channel, at the track outputs and at the buffer the main bus and sends read; v0.54-t1 fails it.
+- **Fix:** test build v0.76-t1 (2026-11-28) routes each side to the mains and sends as to the track outputs. Not checked on a unit yet; the emulator hears only the first voice after power-on, so several stereo voices, retriggers and voice stealing are untested.
+- **Status:** fixed in the emulator; unit result open.
+- **Evidence:** `[hw]` (symptoms) / `[emu]` (fix) {dn2mk2-1129}
+- **Rule:** A8
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I260. DIGIDRUM lost its first notes after a heavy machine on the same track (DN2-Rift, Digitone II)
+- **Unit:** Digitone II, OS 1.11, DN2-Rift up to v0.29 (a tester, 2026-11)
+- **Seen:** right after DIGIDRUM was loaded on a track, its first notes were left out.
+- **Cause:** the seven machines of the voice walk share each slot's cost word, so a slot that had played a heavy FASCIA patch was expected to cost FASCIA's last cost when DIGIDRUM took it over.
+- **Fix:** v0.30 stamps each cost word with its machine above bit 24; another machine's stamp, or garbage, reads as no cost.
+- **Status:** fixed in v0.30 (emulator gate step); not yet confirmed on a unit.
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2-rift-1129}
+- **Rule:** A44
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I261. SLICE sounded a step behind and played wrong slices (DN2-Rift, Digitone II)
+- **Unit:** Digitone II, OS 1.11, DN2-Rift up to v0.29 (the owner, 2026-11)
+- **Seen:** sequenced SLICE tracks seemed to lag a step, and a slice did not make its own sound (a kick slice heard as a rimshot).
+- **Cause:** measured in the coupled emulator: every slice-locked trig reached the DSP on its own block, but started a fresh voice while the previous slice rang on under it.
+- **Fix:** v0.30 plays SLICE and GRID with one voice per track, as the Digitakt II does: a new slice note fades the older voices of its track out over one block; notes on the same block (a chord) all sound.
+- **Status:** fixed in v0.30 (emulator); not yet confirmed on a unit.
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cause, fix) {dn2-rift-1129}
+- **Rule:** A116
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I262. A fast external arpeggio froze an Octatrack running MULTI (MULTI-SAMPLER)
+- **Unit:** Octatrack (the author's unit; README known issues, 2026-11-29), OS 1.40C, MULTI-SAMPLER main
+- **Seen:** eight voices with a long AMP release, played by an arpeggio from an external keyboard at about 170 BPM, froze the unit. Separately, the sound stopped once while playing until a power cycle.
+- **Cause:** the project says each note's start costs most of an audio block, so a dense run of note starts outruns the load guard. The cause of the lost sound is not known.
+- **Fix:** none yet ("being worked on"); a shorter release or fewer voices avoids the freeze.
+- **Status:** open
+- **Evidence:** `[hw]` {multi-sampler-1129}
+- **Rule:** A44
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)

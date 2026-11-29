@@ -67,6 +67,8 @@ static map; it is where every platform below lives. Stock's DMA buffers sit just
 | `0x46a00000` | ? | cfmod / cfkit | stacks, rings and scratch | 1.11 | `[doc]` {dn2-skill-scripts} |
 | `0x46800000` | `0x47ad0000` | armio T1E2 / R012 / R022 | the transplanted Digitakt II runtime, envelope: graft base `0x46800000`, private state `0x46816f8c-0x47a19ca0` (BSS flag at `0x46b9608c`), extension `0x47a36000`, scratch `0x47a58000`, startup status `0x47a9cd7c`, R022's autosave helper at `0x47acee98`; the end moves with each build | 1.11 | `[doc]` {armio-ram} {armio-r012} |
 | `0x46800000` | `0x47e00000` | dn2-cfw (Digiwerk) | mod area | 1.12 | `[doc]` {dn2-cfw-t13} {dn2-cfw-t19} |
+| `0x46800000` | `0x46a00000` | Modwerk (DN2 development stack) | module runtime pool (2 MiB), proposed in the shared DT2/DN2 link design; not qualified; lies inside dn2-cfw's range, so the two cannot run together | 1.12 | `[doc]` {modwerk-1129} |
+| `0x46a00000` | `0x46a40000` | Modwerk (DN2 development stack) | staging (256 KiB) beside the pool | 1.12 | `[doc]` {modwerk-1129} |
 | `0x47d00000` | `0x47d05a00` | dn2-cfw (Digiwerk) | grown parameter table, 384 rows of 60 B (inside the mod area) | 1.12 | `[hw]` {dn2-cfw-param-table} |
 | `0x47e00000` | `0x47f00000` | dn2-cfw (Digiwerk) | core run image (the core's boot copies it here and zeroes `.bss`) | 1.12 | `[doc]` {dn2-cfw-t13} |
 | `0x47f00000` | `0x47f40000` | elekloader | core-dn2 and every elekloader mod (256 KB, the same area as on the Digitakt II) | 1.12 | `[doc]` {elekloader-dn2-device} {elekloader-dn2-profile} |
@@ -171,8 +173,11 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
 | `0x40312000` | `0x47e28470` | stock | cleared at reset | 1.17 | `[doc]` {elekloader-dt2-profile} |
+| `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit plans to take its arena and system package (about 832 KiB) from here at boot | 1.17 | `[emu]` {digikit-1129} |
+| `0x46f39c40` | `0x47e28470` | stock | sample-loader state after the heap (15.7 MB, a 14,745,600 B block at `0x46f63ed0`); mostly untouched at idle but used by the loader, not free | 1.17 | `[doc]` {digikit-1129} |
+| `0x43f54ca4` | `0x44d2e2ac` | stock | ProjectCache slot B (14,521,864 B, end is our sum); 0.1 % touched at idle, but a stock double buffer, not free | 1.17 | `[emu]` {digikit-1129} |
 | `0x47e30000` | `0x47e7ae80` | stock | DSP buffers (reached through the uncached alias) | 1.17 | `[doc]` {elekloader-dt2-profile} |
-| `0x47e8b000` | `0x47fe0000` | digikit | `cf.expansion`: modules (1.33 MiB of unreferenced RAM above the DSP buffers) | both | `[doc]` {digikit-patching} |
+| `0x47e8b000` | `0x47fe0000` | digikit | `cf.expansion`: modules (1.33 MiB of unreferenced RAM above the DSP buffers); the `device` patch set uses 1,345,464 B of it, 51,272 B left (2026-11-29) | both | `[doc]` {digikit-patching} {digikit-1129} |
 | `0x47e8b000` | ? | All-in-One (digitakt-ii-research) | zoom and Musical WAVE code | 1.17 | `[doc]` {dt2-aio-src} |
 | `0x47e91000` | ? | All-in-One (digitakt-ii-research) | One-Shot Zoom V11 code | 1.17 | `[doc]` {dt2-aio-src} |
 | `0x47e8b000` | `0x47e9b000` | dt2-machine-lab | opt-in 64 KiB | 1.16 | `[doc]` {dt2-lab-cpu} |
@@ -359,7 +364,7 @@ OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a00
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
 | `0x4404ff70` | ? | Synfact core 2.2+ | AUDIO cursor record `{0x454c4301, fn}` in the pool service, found through the ABI directory (samplers-st used the old `0x42100770` by mistake up to core 2.6, I212) | 1.42 | `[doc]` {synfact-1125} |
-| `0x444e48c0` | `0x454e48c0` | stock | OS heap (buddy allocator, 16 MiB) | 1.42 | `[doc]` {digikit-st-1118} |
+| `0x444e48c0` | `0x454e48c0` | stock | OS heap (buddy allocator, 16 MiB, descriptor `0x402d5324`); 15.6 MiB free at the main-OS hook and about 2.8 MiB used at rest in the emulator | 1.42 | `[doc]` {digikit-st-1118} {digikit-1129} |
 | `0x4584f2c0` | `0x4784f2c0` | stock | sample stage buffer before the upload to the voice CPU (extent inferred) | 1.42 | `[?]` {digikit-st-1118} |
 | `0x4784f2c1` | `0x478af2cb` | stock | section-7 transmit buffer (the voice CPU's program) | 1.42 | `[doc]` {digikit-st-1118} |
 | `0x4584f2c5` | `0x4759b3c5` | stock | sample blob of the 64 stock slots, built at boot (64 frame counts + PCM16; 29.30 MiB when every slot holds 5 s; uncached alias `0x4d84f2c5`); not built by Synfact core 2.0.1 | 1.42 | `[emu]` {synfact-1118} |
@@ -370,7 +375,7 @@ OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a00
 | `0x47a00000` | `0x47b00000` | trig-seedr | Syntakt build's mods' area (`ST_AREA` default): hook-bus core and seedr code and data; buffers (~163 KB) from the OS heap; inside digikit's `cf.expansion`; trig-seedr 0.7.1/0.8.0 ran on one unit (2026-11-19) | 1.42 | `[hw]` (one unit) {trig-seedr-1120} {trig-seedr-1121} |
 | `0x478b0000` | `0x47c00000` | trig-seedr | `canary-st` test build: pattern over `0x478b0000-0x47bf0000`, its own code at `0x47bf0000-0x47c00000` (overlaps digikit's keep area); ran on one unit 2026-11-19: OK (I184) | 1.42 | `[hw]` (one unit) {trig-seedr-1121} |
 | `0x47c00000` | `0x48000000` | stock | 4 MiB ring (through `0x4fc00000`), cleared at boot, written every frame | 1.42 | `[doc]` {digikit-st-1118} |
-| `0x47fe0000` | `0x48000000` | Modwerk | freed by lowering the stack 128 KB; overlaps the ring (O35) | 1.42 | `[hw]` {modwerk-st-goal} |
+| `0x47fe0000` | `0x48000000` | Modwerk | freed by lowering the stack 128 KB; overlaps the ring (O35); **retention failed 2026-11-27:** intact after boot, all 32,768 words changed while running (I255); not usable | 1.42 | `[hw]` {modwerk-st-goal} {modwerk-1129} |
 | `0x40339730` | `0x4033a000` | digikit | loader in the flash cave after the init table (56 of 2,256 B) | 1.42 | `[emu]` {digikit-st-1118} |
 
 ## Syntakt voice CPU DDR (`syntakt`)
@@ -389,6 +394,8 @@ internal SRAM. Section 7 is the same in 1.41 and 1.42. Synfact's full AUDIO map 
 | `0x4404ff50` | `0x44050f50` | Synfact core-st | sample-pool service, channel table (+`0xb80`) and 128 PCM descriptors, core 2.2+ | 1.42 | `[doc]` {synfact-1120} |
 | `0x44050f50` | `0x47feff50` | Synfact core-st | HZFS long-sample PCM, 63.62 MiB, core 2.2+; nothing in the stock image names this zone (probe on a unit pending) | 1.42 | `[doc]` {synfact-1120} |
 | `0x47feff50` | `0x48000000` | stock | left to the AUDIO stack (SP `0x48000000`; at most 3,140 bytes by static count) | 1.42 | `[doc]` {synfact-1120} |
+| `0x40042000` | `0x4004f5c0` | Syntakt MAX (Synthack-OS) | borrowed at startup only: packed module input (54,720 B, zero in stock, also the FPGA bitstream's unpack target); must be all zero again before native init at `0x400004bc` | 1.42 | `[emu]` {modwerk-1129} |
+| `0x47000000` | `0x47020000` | Syntakt MAX (Synthack-OS) | runtime code and BSS of its voice-CPU modules (128 KiB; the mixed probe used 110,340 B); stack depth and aliasing unverified | 1.42 | `[emu]` {modwerk-1129} |
 | `0x8000e8a0` | `0x8000f398` | Synfact FM TONE | scratch in AUDIO's SRAM | 1.42 | `[doc]` {synfact-1120} |
 | `0x8000f398` | `0x80010000` | Synfact stereo engine (core-st, samplers-st) | stereo tracks in AUDIO's SRAM (tail checked free on a unit with a probe, 2026-11-10); samplers-st 1.6 layout: R buffers `0x8000f400` (8 x 128 B), R's chain memory `0x8000f800` (40 words), drive state from before L `0x8000f8a0` (40 words), window block staging `0x8000fb50` (560 B, read by eDMA channel 46), R's render filter memory `0x8000fe00`, scratch and fused-multimode buffers `0x8000fe80..0x8000ffff` | 1.42 | `[hw]` {synfact-memprobe} {synfact-1120} {synfact-1123} |
 

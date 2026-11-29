@@ -356,3 +356,11 @@ Sidecar 0.4.3: every remote redraw the Sidecar's patched Rytm firmware receives 
 - **Sidechain DUCK** on a Rytm track or AUDIO IN needs Overbridge mode (the stems); PUMP keys off a track's MIDI trigs. `[doc]` {sidecar-1128}
 - **A modifier gesture on the Sidecar machine's SRC view** ran into the list code first ([I251](../INCIDENTS.md#i251-a-scene-edit-gesture-on-a-sidecar-machines-src-view-opened-the-pool-list-instead-of-locking-rytm-firmware-052-rc3-analog-rytm-mkii)). `[hw]` {sidecar-mods-1128}
 - **Large Modwerk sets** with unmeasured module costs froze a unit on a livestream ([I248](../INCIDENTS.md#i248-large-rytm-module-sets-froze-a-unit-on-a-livestream-modwerk-analog-rytm-mkii)). `[hw]` {modwerk-1128}
+
+## Rave Stab: a chord voice on the digital voices base (MKII OS 1.74, 2026-11-27/28) {modwerk-1129}
+- **SY RAVE takes machine slot 39** on Modwerk's digital voices base and nothing else (no stock site, no key gesture); its stream goes through the track's own analog filter, AMP and overdrive, as Analog BD's does. `[hw]` (author's MKII, RAM-booted)
+- **Cost:** one six-oscillator voice took 6.76 % of an audio block on average over 20 s (7.95 % at most) by the base's voice meter; three ringing together would be about a fifth. `[hw]`
+- **Knob names for one slot:** a `core_params` entry at order 9, before the base's own at 10, shows chord and voicing names for slot 39's sound indices 12 and 13 only, while the knob turns. A knob that steps one name per click needs a stepped dial the base does not have. `[hw]`
+- **Reusing a stock sound index changes old sounds:** STR sits on sound index 11, stock's DEC, and answers its CC, so a sound saved before 0.1.0 strums by its old DEC value. `[doc]`
+- **Two oscillators on one note can cancel:** a square and its half-period shift sum to zero; the oscillators now start at uneven phases. `[doc]` (host test)
+- **Test rig:** Modwerk's Rytm rig now names each audio window that read silence (under -70 dBFS) and says whether to check the capture (USB CONFIG, another app holding the audio) or the sound. `[doc]`

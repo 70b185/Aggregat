@@ -12,7 +12,7 @@ Data checked 2026-11-29, research snapshot `0819d5167102`.
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~7,778 | [digitone.md](digitone.md) | ~22,925 | 100 | 9 | 1 |
 | Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~19,784 | [digitone-2.md](digitone-2.md) | ~116,706 | 575 | 49 | 9 |
 | Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~10,354 | [syntakt.md](syntakt.md) | ~48,670 | 237 | 25 | 1 |
-| Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,180 | [analog-heat.md](analog-heat.md) | ~16,752 | 88 | 0 | 0 |
+| Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,180 | [analog-heat.md](analog-heat.md) | ~16,906 | 89 | 0 | 0 |
 | Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~23,194 | [octatrack.md](octatrack.md) | ~91,982 | 442 | 109 | 23 |
 | Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~9,310 | [analog-rytm.md](analog-rytm.md) | ~49,668 | 257 | 25 | 8 |
 | Analog Four / Analog Keys | [analog-four-keys-brief.md](analog-four-keys-brief.md) | ~4,742 | [analog-four-keys.md](analog-four-keys.md) | ~16,133 | 79 | 3 | 1 |

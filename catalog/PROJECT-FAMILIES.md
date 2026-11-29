@@ -260,8 +260,8 @@ flowchart LR
     n_digimod["digimod<br/>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later"]:::copyleft
     n_digiseq_digitakt["DIGISEQ (Digitakt)<br/>GPL-3.0-or-later from 0.11 (its own code GPL-2.0-or-later; the bundled Grids map is GPL-3.0-or-later); GPL-2.0-or-later before"]:::copyleft
     n_digisnake_digitakt["DIGISNAKE (Digitakt)<br/>GPL"]:::copyleft
-    n_digisophie["Digisophie / Sophie for Digitakt<br/>not recorded"]:::none
-    n_digistring["digistring<br/>not recorded"]:::none
+    n_digisophie["Digisophie / Sophie for Digitakt<br/>MIT"]:::permissive
+    n_digistring["digistring<br/>MIT"]:::permissive
     n_digitakt_sidecar_pi["Digitakt integrated sidecar<br/>not stated"]:::none
     n_digitakt_pattern_editor_juce["Digitakt Pattern Editor (JUCE)<br/>BSD-2-Clause"]:::permissive
     n_digitakt_ii_research["digitakt-ii-research<br/>MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit)"]:::copyleft
@@ -271,7 +271,7 @@ flowchart LR
     n_dt_fm["DT-FM<br/>MIT"]:::permissive
     n_dt2_capicola["dt2-capicola<br/>not recorded"]:::none
     n_dt2_machine_lab["dt2-machine-lab<br/>not stated"]:::none
-    n_dtdump["dtdump<br/>not recorded"]:::none
+    n_dtdump["dtdump<br/>MIT"]:::permissive
     n_elk_herd["elk-herd<br/>BSD-2-Clause (per other projects)"]:::permissive
     n_keyframer_lab["Frame Lab (keyframer-lab)<br/>AGPL"]:::copyleft
     n_gestalt_digitakt["GESTALT (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
@@ -299,7 +299,7 @@ flowchart LR
     n_overtone["Overtone<br/>AGPL-3.0-or-later"]:::copyleft
     n_pump_digitone["PUMP (Digitone)<br/>GPL"]:::copyleft
     n_dn2_rift["RIFT<br/>AGPL-3.0"]:::copyleft
-    n_ringtone["RingTone<br/>not recorded"]:::none
+    n_ringtone["RingTone<br/>GPL-2.0"]:::copyleft
     n_syxgrid["SYXGRID v2<br/>AGPL-3.0"]:::copyleft
     n_terrain_dn2["TERRAIN for Digitone II<br/>AGPL-3.0 with additional terms (NOTICE)"]:::copyleft
   end
@@ -307,32 +307,32 @@ flowchart LR
     n_synfact["Synfact<br/>GPL-2.0-or-later (old release repo MIT)"]:::copyleft
     n_syntakt_project_bengleg["Syntakt custom firmware<br/>MIT"]:::permissive
     n_syntakt_performance_mods["Syntakt Performance Mods<br/>MIT"]:::permissive
-    n_syntakt_firmware_workbench["syntakt-firmware-workbench<br/>not recorded"]:::none
+    n_syntakt_firmware_workbench["syntakt-firmware-workbench<br/>MIT"]:::permissive
     n_synthack_os_upstream["SyntHack OS (upstream)<br/>MIT"]:::permissive
-    n_synthack_os["Synthack-OS<br/>not recorded"]:::none
+    n_synthack_os["Synthack-OS<br/>MIT"]:::permissive
   end
   subgraph n_group_Octatrack["Octatrack"]
     n_acidtrack_modules["aCiDtRacK modules<br/>MIT"]:::permissive
     n_ems_octakit["ems-octakit<br/>not recorded"]:::none
     n_midisc["midisc<br/>MIT"]:::permissive
     n_midisc_patcher["midisc-patcher<br/>not stated"]:::none
-    n_octa_bt_pt["octa-bt-pt<br/>not recorded"]:::none
+    n_octa_bt_pt["octa-bt-pt<br/>MIT"]:::permissive
     n_octa_panel["octa-panel<br/>MIT"]:::permissive
     n_octabam["octabam<br/>MIT"]:::permissive
     n_octabam2elemod["octabam2elemod<br/>not recorded"]:::none
     n_octalab["octalab<br/>CC BY-NC-SA 4.0 (text, docs, images; versions before 2026-09-27 MIT)"]:::permissive
     n_octamax["OCTAMAX<br/>not recorded"]:::none
-    n_octatrack_manager["Octatrack Manager<br/>not recorded"]:::none
+    n_octatrack_manager["Octatrack Manager<br/>GPL-3.0"]:::copyleft
     n_octatrack_modules_radiohagen["Octatrack modules<br/>not recorded"]:::none
-    n_octatrick["Octatrick<br/>not recorded"]:::none
+    n_octatrick["Octatrick<br/>MIT"]:::permissive
     n_octemu["octemu<br/>not recorded"]:::none
     n_ot_tools_io["ot-tools-io<br/>not recorded"]:::none
     n_passos["PassOS<br/>MIT"]:::permissive
-    n_rebirth2octatrack["ReBirth to Octatrack<br/>not recorded"]:::none
+    n_rebirth2octatrack["ReBirth to Octatrack<br/>MIT"]:::permissive
     n_trackpatterns["TrackPatterns<br/>MIT"]:::permissive
   end
   subgraph n_group_Analog_Rytm["Analog Rytm"]
-    n_rytm_mk1_mods_hugz202["Analog Rytm MK1 OS 1.74 mods<br/>not recorded"]:::none
+    n_rytm_mk1_mods_hugz202["Analog Rytm MK1 OS 1.74 mods<br/>MIT"]:::permissive
     n_libanalogrytm["libanalogrytm<br/>MIT"]:::permissive
     n_rytm_mods_src["rytm-mods-src<br/>GPL-2.0-only"]:::copyleft
     n_rytm_rs["rytm-rs / rytm-sys<br/>MIT"]:::permissive
@@ -353,12 +353,12 @@ flowchart LR
     n_model_tg["Model-TG<br/>not recorded"]:::none
     n_model27["model27<br/>MIT"]:::permissive
     n_model909["model909<br/>MIT"]:::permissive
-    n_motorcycles["Motor:Cycles<br/>not recorded"]:::none
-    n_ms_multi_output["ms-multi-output<br/>not recorded"]:::none
+    n_motorcycles["Motor:Cycles<br/>MIT"]:::permissive
+    n_ms_multi_output["ms-multi-output<br/>MIT"]:::permissive
     n_plaits_on_models["plaits-on-models<br/>not recorded"]:::none
     n_spokes["SPOKES<br/>MIT"]:::permissive
     n_supermodel_edition["Supermodel Edition<br/>not stated"]:::none
-    n_vladiktron_spoke["Vladiktron Spoke<br/>not recorded"]:::none
+    n_vladiktron_spoke["Vladiktron Spoke<br/>GPL-2.0"]:::copyleft
   end
   subgraph n_group_Machinedrum["Machinedrum"]
     n_md_webloader["Machinedrum WebLoader<br/>not recorded"]:::none
@@ -371,7 +371,7 @@ flowchart LR
     n_mds_tools["mds-tools<br/>GPL"]:::copyleft
     n_mmodule["MoDule (MD Drums)<br/>GPL"]:::copyleft
     n_moduledrum["ModuleDrum<br/>AGPL-3.0"]:::copyleft
-    n_murdenihcam_usr_machines["murdenihcam USR machines<br/>not recorded"]:::none
+    n_murdenihcam_usr_machines["murdenihcam USR machines<br/>GPL-3.0"]:::copyleft
   end
   subgraph n_group_Monomachine["Monomachine"]
     n_monomodule["Monomodule<br/>AGPL-3.0-only"]:::copyleft
@@ -379,11 +379,11 @@ flowchart LR
     n_schwung_monomodule["Monomodule for Schwung<br/>GPL-3.0 per README (repo metadata: AGPL-3.0)"]:::copyleft
   end
   subgraph n_group_Several_device_families["Several device families"]
-    n_analoghealth["analoghealth<br/>not recorded"]:::none
-    n_chopshop["Chopshop<br/>not recorded"]:::none
+    n_analoghealth["analoghealth<br/>GPL-2.0"]:::copyleft
+    n_chopshop["Chopshop<br/>GPL-3.0"]:::copyleft
     n_digi_roll_studio["digi-roll-studio<br/>GPL-3.0-or-later"]:::copyleft
-    n_digiemu["digiemu<br/>not recorded"]:::none
-    n_digihealth["digihealth<br/>not recorded"]:::none
+    n_digiemu["digiemu<br/>GPL-2.0"]:::copyleft
+    n_digihealth["digihealth<br/>GPL-2.0"]:::copyleft
     n_digikit["digikit<br/>AGPL-3.0-or-later with extra terms"]:::copyleft
     n_digitakt_digitone_mcp["digitakt-digitone-mcp<br/>MIT"]:::permissive
     n_elek_view["Elek View<br/>GPL-3.0"]:::copyleft

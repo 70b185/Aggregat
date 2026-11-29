@@ -4,9 +4,30 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>Update 2026-11-29: 13 change reports folded, 1 repo revived and moved, 1 ignored, 1 candidate, I255-I262, H71, A113-A116</title>
+    <link href="https://github.com/70b185/Aggregat/commit/f761dcd86f6ea0ad85d79c631255b029853f79a5"/>
+    <id>https://70b185.github.io/Aggregat/#commit-f761dcd86f6e</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Forum watch: it starts with the merge on 2026-11-29</title>
+    <link href="https://github.com/70b185/Aggregat/commit/534d41fa384fbe904687b64a1f9a977ea177cc7d"/>
+    <id>https://70b185.github.io/Aggregat/#commit-534d41fa384f</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Incidents: move I185-I262 stock, mod and emulator failures out of the recovery group</title>
+    <link href="https://github.com/70b185/Aggregat/commit/0bb1c77ebaff0d0d468837ee20d1b78017ddb886"/>
+    <id>https://70b185.github.io/Aggregat/#commit-0bb1c77ebaff</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>Update 2026-11-28: 14 change reports folded, 1 repo ignored, 2 set unreachable, I241-I254, SB45-SB46, O51-O53, H68-H70, A105-A112</title>
     <link href="https://github.com/70b185/Aggregat/commit/f2bfd78d71616ed76355f73ec3c60b41522487dd"/>
@@ -15,9 +36,30 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Catalog: fill 70 empty licence fields from each repo's licence file (2026-11-27)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/7e9d88851f9b544e6ee4a91d5c06576304b9b954"/>
+    <id>https://70b185.github.io/Aggregat/#commit-7e9d88851f9b</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Update 2026-11-27: 14 change reports folded, no new repos, I227-I240, SB43-SB44, A100-A104</title>
     <link href="https://github.com/70b185/Aggregat/commit/7dac9c20bd089ef434acf3a03669391efc6d23e3"/>
     <id>https://70b185.github.io/Aggregat/#commit-7dac9c20bd08</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>MCP: check_ram for whole RAM plans, rules_for query, fix ram_users for rows with several OS versions</title>
+    <link href="https://github.com/70b185/Aggregat/commit/590d908dcba607023cb087839a2a28c9b4a709bb"/>
+    <id>https://70b185.github.io/Aggregat/#commit-590d908dcba6</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Developer docs: checks from newer incidents, OS port checklist, drop stale hand-written counts</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1343aaf45460a3acc56580c090e86436f78721f3"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1343aaf45460</id>
     <updated>2026-11-27T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -222,6 +264,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Watch forum-only projects; find Analog Heat repos by their real names</title>
+    <link href="https://github.com/70b185/Aggregat/commit/02dba9061fb220f2f0737c9a91233f591d6ab4bd"/>
+    <id>https://70b185.github.io/Aggregat/#commit-02dba9061fb2</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Supermodel REDUX (Mod, Model:Cycles)</title>
     <link href="https://70b185.github.io/Aggregat/?p=supermodel-redux"/>
     <id>https://70b185.github.io/Aggregat/#project-supermodel-redux</id>
@@ -414,59 +463,5 @@
     <updated>2026-11-16T00:00:00Z</updated>
     <category term="project"/>
     <summary>A mod (id 0015-arp-locks) for hugz202's A4 MK1 build framework: the user builds a patched OS from their own stock 1.56 file; no Elektron files are shipped. ARP values go into the free lock slots 101-108 of each step, which the pattern already saves; the arpeggiator reads a …</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-16: 19 change reports folded, 6 repos added, 9 ignored, I110-I113, A67-A68, F8, SB25, O28-O30, H26</title>
-    <link href="https://github.com/70b185/Aggregat/commit/6c9b24a7a824d4a52efd7f26535937b7917f1d35"/>
-    <id>https://70b185.github.io/Aggregat/#commit-6c9b24a7a824</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: trig-seedr (Mod, Analog Rytm, Syntakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=trig-seedr"/>
-    <id>https://70b185.github.io/Aggregat/#project-trig-seedr</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Offline pattern algorithms as an elekloader mod, opened as a third TRIG page after EUCLIDEAN: generate rhythms, notes, accents, trig conditions, retrigs and sample locks for a track, audition takes with undo, apply groove timing and velocity, and rotate a track or the whole …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: telos (elekloader OS) (Loader, Digitone, Octatrack, Analog Rytm, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=telos"/>
-    <id>https://70b185.github.io/Aggregat/#project-telos</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An elekloader build that is flashed once and then links more mods at every boot from a store on the unit, so new mods need no new firmware: .elemod files go over USB (SysEx with the non-commercial id 0x7D, each file read back and checked by CRC-32), and a MODS (TELOS) page at …</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-15: 14 change reports folded, telos and trig-seedr added, I108-I109, A66, O27</title>
-    <link href="https://github.com/70b185/Aggregat/commit/b7eac8a58ee6c99212166a5a4c0e507d2d212cbb"/>
-    <id>https://70b185.github.io/Aggregat/#commit-b7eac8a58ee6</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: TERRAIN for Digitone II (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=terrain-dn2"/>
-    <id>https://70b185.github.io/Aggregat/#project-terrain-dn2</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Unofficial custom OS for the Digitone II that adds TERRAIN, a wave-terrain synth machine (module "terreno"), plus quality-of-life mods. Built in the browser from the user's own OS 1.12 file: a patch list copies bytes from the user's sections 3 and 7 and inserts the project's …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: OT MODS (Hteah) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ot-mods-hteah"/>
-    <id>https://70b185.github.io/Aggregat/#project-ot-mods-hteah</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Firmware mods for the Octatrack MKI built on octabam, installed by building the OS from Elektron's 1.40C file on your own computer. Two builds: full (with REC THRESHOLD, MUTE MODES, TAPE ECHO, MINI VERB and ATA WRITE GUARD by other octabam authors) and samplers only. …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: mds-harness (Machinedrum user machine harness) (Tool, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=mds-harness"/>
-    <id>https://70b185.github.io/Aggregat/#project-mds-harness</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Development harness for MDS 1.1 Machinedrum user machines: loads a .mds package into the dsp56300 emulator core and renders or plays it from a browser page (knobs, a 16-step sequencer, p-locks, a simulated neighbour track, saved renders), and exports an installable .syx through …</summary>
   </entry>
 </feed>

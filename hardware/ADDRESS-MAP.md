@@ -1963,25 +1963,25 @@ Data checked 2026-11-29, research snapshot `0819d5167102`.
 
 | Address | Facts |
 |---|---|
-| `0x40000000` | [doc] [hw] [analog-heat.md:53](../hardware/devices/analog-heat.md#L53) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:60](../hardware/devices/analog-heat.md#L60) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x40000400` | [doc] [hw] [analog-heat.md:43](../hardware/devices/analog-heat.md#L43) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x40001384` | [doc] [hw] [analog-heat.md:43](../hardware/devices/analog-heat.md#L43) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x400a3e84` | [doc] [hw] [analog-heat.md:61](../hardware/devices/analog-heat.md#L61) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x400a3ee6` | [doc] [hw] [analog-heat.md:61](../hardware/devices/analog-heat.md#L61) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x4019efbc` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x4019f7cf` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x40200000` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x402057c4` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:71](../hardware/devices/analog-heat.md#L71) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x40206000` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x4020b4fc` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x402133f4` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x426383d0` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x44000000` | [doc] [hw] [analog-heat.md:53](../hardware/devices/analog-heat.md#L53) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x80000000` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x80000400` | [doc] [hw] [analog-heat.md:43](../hardware/devices/analog-heat.md#L43) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x80000ddc` | [doc] [hw] [analog-heat.md:43](../hardware/devices/analog-heat.md#L43) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x80008000` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x80010000` | [doc] [hw] [analog-heat.md:43](../hardware/devices/analog-heat.md#L43) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40000000` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:61](../hardware/devices/analog-heat.md#L61) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40000400` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40001384` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x400a3e84` | [doc] [hw] [analog-heat.md:62](../hardware/devices/analog-heat.md#L62) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x400a3ee6` | [doc] [hw] [analog-heat.md:62](../hardware/devices/analog-heat.md#L62) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x4019efbc` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x4019f7cf` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40200000` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x402057c4` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:72](../hardware/devices/analog-heat.md#L72) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40206000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x4020b4fc` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x402133f4` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x426383d0` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x44000000` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x80000000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x80000400` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x80000ddc` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x80008000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
 ## Octatrack (MKI, MKII) (645 addresses)

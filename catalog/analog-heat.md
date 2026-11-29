@@ -57,6 +57,6 @@ _Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
 
 ### Analog Heat FX+ MultiMode (beta 0.1)
 
-The first public custom firmware announcement for the Heat +FX (2026-11-02): screenshots only; features, OS version, licence and a unit test are not stated, a GitHub link is promised. Origin: elektronmods.com, read 2026-11-03. Re-read 2026-11-05: still no GitHub link, no description and no replies.
+The first public custom firmware announcement for the Heat +FX (2026-11-02): screenshots only; features, OS version, licence and a unit test are not stated, a GitHub link is promised. Origin: elektronmods.com, read 2026-11-03. Re-read 2026-11-05: still no GitHub link, no description and no replies. Re-read 2026-11-19: one reply (2026-11-14, a user looking forward to it); still no GitHub link, no feature list and no OS version. The thread is watched by scripts/check_updates.py since 2026-11-29, so a reply or a GitHub link shows in state/CHANGES.md.
 
 _Sources: _

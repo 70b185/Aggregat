@@ -1689,6 +1689,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** USB MIDI pauses while the host holds the medium (medium word `0x460bb422`).
 - **Status:** fixed in source; not flashed.
 - **Evidence:** `[doc]` {octabam-1125}
+- **Update 2026-11-30:** Modwerk's base 0.8.4 holds USB MIDI while DISK MODE is open; on an MKII twin a 20 s card mount on a Mac kept the link up and stock left DISK MODE by itself after the eject. {modwerk-1130}
 - **Rule:** A92
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 - **Update 2026-11-28:** measured on an MKII: a pre-fix image corrupted 79 of 3,306 blocks (65 of them with `0f f8 00 00`), the fixed image and the flashed release candidate R1 none. It needs 1 MB host reads with the cache bypassed; 64 KB reads do not trigger it. Status: fixed, `[hw]` {octabam-1128}
@@ -1834,6 +1835,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** the USB decoder runs the framer dry, saves its state with interrupts masked, frames the USB message and puts DIN's state back; USB SysEx and realtime bytes unchanged. Gate `verify_usb_midi_din_mix`.
 - **Status:** fixed in the source (unreleased); not flashed.
 - **Evidence:** `[hw]` (the report), fix `[emu]` {octabam-1126}
+- **Update 2026-11-30:** Modwerk's base 0.8.4 applies the same fix to its own copy of the receiver (host tests; the running-status case has not run on a unit). {modwerk-1130}
 - **Rule:** A50 (state that two inputs share in stock must be saved and restored around anything you inject)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -1975,6 +1977,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** both repriced on a medium pattern.
 - **Status:** fixed.
 - **Evidence:** `[hw]` {modwerk-1127}
+- **Update 2026-11-30:** read a price against the same trigs on STATIC: trigs against no trigs read FM Synth at 3.2 % instead of 16.5 %, since the engine runs without trigs; 0.8.4 uses the measured prices. {modwerk-1130}
 - **Rule:** A65
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -2115,6 +2118,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** planned: a DETAIL record of which check refused, and a warning on the site above a sustained drop rate; measure the shedding machines' cost.
 - **Status:** open
 - **Evidence:** `[hw]` (field diagnostics) {modwerk-1129}
+- **Update 2026-11-30:** base 0.8.4 judges a pasted or reloaded module machine as a pick (on an MKII a paste gave CPU FULL with the missing share, no stall) and no longer sheds tracks VECTOR writes, which play stock sample playback (0 renders skipped at a 10 % share). The site warning is not built yet. {modwerk-1130}
 - **Rule:** A113
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -2136,6 +2140,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** test build v0.76-t1 (2026-11-28) routes each side to the mains and sends as to the track outputs. Not checked on a unit yet; the emulator hears only the first voice after power-on, so several stereo voices, retriggers and voice stealing are untested.
 - **Status:** fixed in the emulator; unit result open.
 - **Evidence:** `[hw]` (symptoms) / `[emu]` (fix) {dn2mk2-1129}
+- **Update 2026-11-30:** on a unit t1 also lost stereo after four notes, and t2 lost voices 9-16 ([I263](INCIDENTS.md#i263-a-stereo-test-build-overwrote-another-voices-sound-on-voices-9-16-dn2mk2-v076-t2-digitone-ii)). {dn2mk2-1130}
 - **Rule:** A8
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
@@ -2167,6 +2172,77 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** open
 - **Evidence:** `[hw]` {multi-sampler-1129}
 - **Rule:** A44
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I263. A stereo test build overwrote another voice's sound on voices 9-16 (dn2mk2 v0.76-t2, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 test builds v0.76-t1 and v0.76-t2 STEREO (a tester, 2026-11-28/29)
+- **Seen:** on t1, stereo samples played in stereo at first and in mono after a while. On t2, a stereo sample went mono (left side only) once the sampler used voices 9-16, and with an FM chord on the low voices the sampler could fall silent until a power cycle.
+- **Cause:** t1: each stereo note took one of four stereo slots and never gave it back, so after four notes every note played the mono mix. t2: the stereo code found a voice's audio through a table that is per voice only for the first two voices; on voice 9 it wrote the stereo voice's left side into voice 5's sound and left its own voice holding a level instead of sound.
+- **How found:** the tester's reports; the emulator sounds only one voice, so neither showed there.
+- **Fix:** t2 (2026-11-29) frees a slot when its note's sample ends; t3 (2026-11-30) uses the table the DSP's own pan stage reads. The SHARC runner's stereo step now plays stereo notes on voices 9 and 15 and checks every voice after the pan stage against a mono run; t2 fails it, t3 passes.
+- **Status:** fixed in the emulator gate (t3); unit result open. Several stereo voices at once and voice stealing are not verified on hardware.
+- **Evidence:** `[hw]` (symptoms) / `[emu]` (cause, fix) {dn2mk2-1130}
+- **Rule:** A8
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I264. MORPH's timer emptied the stock soft-timer list, and AED stopped following track changes (octabam v0.6, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, octabam v0.6 (the author's unit; MORPH is in all three remixes), 2026-11-28/30
+- **Seen:** in the audio editor (AED) a track key moved the track marker but left the title and sample on the previous track, and the panel stopped redrawing while the encoders still changed parameters; leaving AED and opening it again cleared it. About half of the track changes did this. Under the port: 10 to 12 stale titles in 20 track changes with MORPH, none on stock 1.40C or with MORPH removed.
+- **Cause:** MORPH's long-press timer cancelled itself with stock `UNTIMER` (`0x40031abc`) from inside its own callback when a track key was released early. The tick dispatcher (`0x4003197a`) reads the node's next pointer after the callback returns; `UNTIMER` had cleared it, so the list head (`0x460d1e08`) became 0 and every other pending soft timer was lost.
+- **Fix:** v0.6.1 (2026-11-30): inside the callback MORPH clears only the slot's callback field (`0x460d5a28 + 16*slot + 8`). A gate check fails the v0.6 code. Port: no stale titles in 20 changes; unit: about 50 track changes in AED with no freeze.
+- **Status:** fixed in v0.6.1; MORPH's long press itself and the octabam-verbs and octabam-bus images with the fix not yet run on a unit.
+- **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {octabam-1130}
+- **Rule:** A117
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I265. A host-driven menu flow opened digikit's menu instead of PROJECT on a Digitakt II (digikit)
+- **Unit:** Digitakt II, OS 1.17, digikit image with the DIGIKIT menu (2026-11-29)
+- **Seen:** the host's project flow opened SETTINGS and pressed YES to reach the PROJECT submenu. SETTINGS opened on the row it remembered, so YES opened digikit's own menu view (`0x4021dd98`) instead.
+- **Cause:** the flow assumed the cursor starts on a fixed row; stock menus remember their row. An earlier dump had said the cursor cannot be read, because it started at the View sub-object, `0x38` bytes after the Menu base.
+- **Fix:** the flow reads the row labels and the selected row (Menu + `0x10`) by PEEK, finds SETTINGS > PROJECT by its label and checks after every UP or DOWN that the row moved; if not, it stops and names the menu. The layout is from a static reading of DT2 1.17 and DN2 1.12.
+- **Status:** fixed in the flow; the fix has not run on a unit yet.
+- **Evidence:** `[hw]` (the wrong menu) / `[doc]` (the fix) {digikit-1130}
+- **Rule:** A114
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I266. RIFT's guard cut notes for good after two left-out blocks (DN2-Rift, Digitone II)
+- **Unit:** Digitone II, OS 1.11, DN2-Rift v0.27-v0.31 (the owner's reports, before 2026-11-29)
+- **Seen:** one FASCIA hit cut a playing SILT line out for the rest of its note; CONTOUR with FDBK above 2 cut out every RIFT voice.
+- **Cause:** the guard stole a voice (silent until its next note) after it was left out for two blocks (about 1.3 ms). With FDBK on, CONTOUR's expected cost left the other voices out for two blocks, which was enough. The project says it was not a DSP crash; a new runner step reproduces it.
+- **Fix:** v0.32 (2026-11-29) steals only after 64 blocks left out in a row (about 43 ms), bounds the cost easing for left-out voices and lights the CPU mark only for voices with sound to make; v0.33 keeps a note left out on its first block for one block.
+- **Status:** fixed in the emulator gate; not yet confirmed on a unit. Under an overload far past capacity the last voice in the order still waits and is stolen after 43 ms (the owner's choice over fair turns).
+- **Evidence:** `[?]` (the owner's reports; a unit is implied, not stated) / `[emu]` (cause reproduced, fix) {dn2-rift-1130}
+- **Rule:** A44
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I267. Test boots erased which base owned the saved set, so the flashed release restored nothing (Modwerk, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk base 0.8.4 candidates and development twins (the owner, 2026-11-28/29)
+- **Seen:** after twins were RAM-booted over the release, the card's set read FOREIGN and a candidate restored no modules. The flashed release then also started with no modules, until a new sync and a power cycle.
+- **Cause:** every start wrote the base before it into the boot guard's `from` field, also a twin that owned no set, so the name of the base that wrote the set was lost.
+- **Fix:** `from` now names the base whose set the start picked; the pick tries the base before, then `from`. On this unit one sync was needed.
+- **Status:** fixed in 0.8.4.
+- **Evidence:** `[hw]` {modwerk-1130}
+- **Rule:** A120
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I268. A MIDI pause blocked module changes and a start's restore without saying why (Modwerk, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, Modwerk bases up to 0.8.3 (field reports); the fix checked on the owner's MKII twin (2026-11-29)
+- **Seen:** after the transport was paused or stopped by MIDI, PROJ > MODWERK > MODULES answered BUSY: TRY AGAIN to every switch until STOP was pressed on the unit; a start whose restore waited for that state loaded no modules and showed nothing.
+- **Cause:** the base allows module changes only with the transport stopped and rewound, and a MIDI stop leaves it paused. The same message also covered a closed card gate.
+- **Fix:** 0.8.4 says STOP PLAYBACK FIRST, CARD BUSY: TRY AGAIN or PRESS STOP TO LOAD MODULES, and logs a start that loaded none; a failed card read at start is retried up to three times. STOP PLAYBACK FIRST passed on the unit; the held start was not run.
+- **Status:** fixed in 0.8.4 (partly checked on a unit).
+- **Evidence:** `[hw]` {modwerk-1130}
+- **Rule:** A121
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I269. The start's own late frames used up the late-frame log for ten minutes (Modwerk, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, Modwerk bases 0.8-0.8.3; the fix checked on the owner's MKII (eight boots, 2026-11-29)
+- **Seen:** every start logged a LATE record at second 0, before anything played. The log takes at most one LATE record in ten minutes, so real late frames after the start went unrecorded.
+- **Cause:** late frame entries during the start itself were counted as an incident.
+- **Fix:** 0.8.4 still counts them but makes no record, and a DETAIL record now follows each CPU or LATE record (which check refused, which kind of late entry). On the unit no boot logged a LATE at start; the first real one came after about 17 minutes.
+- **Status:** fixed in 0.8.4.
+- **Evidence:** `[hw]` {modwerk-1130}
+- **Rule:** A122
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
 ## E. Emulator or toolchain disagreed with the unit
@@ -2452,6 +2528,26 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A114
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
+### I270. Unrolled audio code ran fewer instructions and more ticks (rytm-mods-src, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.73, rytm-mods-src 0013 bus shaper, timing build (2026-11-28)
+- **Seen:** a version of the shaper unrolled to about 980 fewer instructions a block took 6,117 ticks on the unit against 5,778 for the compact one.
+- **Cause:** the code is bound by instruction fetch: stock's audio work leaves little of a mod's code in the cache, so more code bytes cost more than the instructions saved. An instruction count, as an emulator gives it, points the wrong way.
+- **Fix:** keep the code compact; test a feature flag before calling its code, so the code is not fetched while the feature is off.
+- **Status:** known limit.
+- **Evidence:** `[hw]` {rytm-mods-src-1130}
+- **Rule:** A119
+- **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
+
+### I271. rytm-emu's MAIN output changed with the interrupt's run time (rytm-mods-src, Analog Rytm MKII)
+- **Unit:** none; rytm-emu with Analog Rytm MKII OS 1.73 (2026-11-28/29)
+- **Seen:** with no arithmetic changed, a delay loop alone moved MAIN's samples, and code of a different length moved them by up to 2,000 16-bit steps in places.
+- **Cause:** not found. Ruled out by the project: the output index does not change during the interrupt, stock's writer runs before the mod's in the same interrupt, the accumulators are saved losslessly, and nothing preempts the mod's pass.
+- **Fix:** none; a speed-only change is checked against the old code padded with nops to the same length, and two code paths are not compared sample for sample.
+- **Status:** open.
+- **Evidence:** `[emu]` {rytm-mods-src-1130}
+- **Rule:** A119
+- **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
+
 ## R. Recovery and transfer links
 
 ### I43. Recovery stalled at ~80 %: the MIDI link, not the image
@@ -2674,5 +2770,6 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** power-cycle after a recovery before the next RAM boot.
 - **Status:** open
 - **Evidence:** `[hw]` {modwerk-1128}
+- **Update 2026-11-30:** with RS cleared alone about 5 of 16 RAM boots came back with no USB (2026-11-22); with a controller reset added, 2 of 2 twin boots came back; one release-to-twin boot did not and needed a power cycle. {modwerk-1130}
 - **Rule:** A96
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)

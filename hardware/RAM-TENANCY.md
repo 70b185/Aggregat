@@ -177,7 +177,8 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
 | `0x40312000` | `0x47e28470` | stock | cleared at reset | 1.17 | `[doc]` {elekloader-dt2-profile} |
-| `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit plans to take its arena and system package (about 832 KiB) from here at boot | 1.17 | `[emu]` {digikit-1129} |
+| `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit takes its arena and system package (about 832 KiB) from here at boot (`runtime_buffers = heap` since 2026-11-30) | 1.17 | `[emu]` {digikit-1129} {digikit-1130} |
+| `0x44f39c40` | `0x46f39c40` | digikit | inside the stock heap: the 512 KiB module arena and the system-package block, each claimed once at boot from the firmware's allocator with 16-byte guard lines and never freed; the addresses are what the allocator gives (read `DKRT_MEM`); a NULL claim boots core-only | 1.17 | `[doc]` {digikit-1130} |
 | `0x46f39c40` | `0x47e28470` | stock | sample-loader state after the heap (15.7 MB, a 14,745,600 B block at `0x46f63ed0`); mostly untouched at idle but used by the loader, not free | 1.17 | `[doc]` {digikit-1129} |
 | `0x43f54ca4` | `0x44d2e2ac` | stock | ProjectCache slot B (14,521,864 B, end is our sum); 0.1 % touched at idle, but a stock double buffer, not free | 1.17 | `[emu]` {digikit-1129} |
 | `0x47e30000` | `0x47e7ae80` | stock | DSP buffers (reached through the uncached alias) | 1.17 | `[doc]` {elekloader-dt2-profile} |
@@ -273,6 +274,8 @@ DSP56300 X-memory words, written `$xxxx` in the projects' notes.
 | `0x7b04` | `0x7bfc` | KYOTI BLACKPYRAMIDS_303 (V1.8BC) | the 303 voice's X run 1, inside SPRING REV's five X records (both payloads); voice Y `$7a5..$feb`, SIDE-CHAIN Y `$7df0..$7fff` | 1.40C | `[doc]` {kyoti-1120} |
 | `0x7c00` | `0x7d00` | octabam (OCTA303 SEAM, test remix only) | per-voice state and control blocks, four blocks of 64 words; wider than aCiDtRacK's own SEAM row above, same basis (O50) | 1.40C | `[doc]` {octabam-1128} |
 | `0x4840` | ? | octabam (OCTA303 SEAM and other modules' tables) | the stock DJ EQ curve bank, reused for 2,755 words of SEAM tables in remixes that leave DJ EQ out | 1.40C | `[doc]` {octabam-1128} |
+| `0x0207` | `0x0208` | stock | the frame's host bank base (`$2000` or `$4000`) on each core; Modwerk's stream blocks are offsets from it | 1.40C | `[doc]` {modwerk-1130} |
+| `0x7fb0` | `0x7ff0` | Modwerk base 0.8.4 | a record per FX slot for program areas and stream blocks, 4 words a slot (16 slots); inside the range aCiDtRacK calls stock-unreferenced (O50) | 1.40C | `[doc]` {modwerk-1130} |
 
 ## Octatrack ColdFire DDR (`octatrack`)
 
@@ -360,6 +363,18 @@ MEMORY page does not show the loss.
 | `0x80005b30` | `0x80005e10` | stock / Sidecar 0.5.1.1 | sample voice records, 92 B per voice; Sidecar clears +40 (playing) and +44..+91 (filter state) of skipped voices | 1.73/1.74 | `[emu]` {sidecar-mods-1123} |
 | `0x47c00000` | `0x47f00000` | Sidecar 0.5.2 (Rytm firmware, pool `sidecar_buffers`) | 3 MB declared as the bundle's buffer region; UI and MIDI task buffers only, never read by the audio interrupt, each zeroed on first use (DDR holds noise at power-on); claims so far: remote UI shadow, staging, text and UX buffers `0x47c00000-0x47c04080`, send-FX UI `0x47c04080-0x47c07210`; the same range as Modwerk's own-linker area above (O51); inside elekloader core-ar2 0.11-0.21's mods' area, but Sidecar refuses every core newer than 0.1 | 1.74 | `[emu]` (Sidecar's canary) {sidecar-mods-1128} |
 | `0x8000ed74` | `0x8000ed78` | stock (read by Sidecar 0.5.2) | QUICK PERF mute gate, copied each audio block from kit+2495 | 1.74 | `[emu]` {sidecar-mods-1128} |
+| `0x401ba980` | `0x401bac70` | rytm-mods-src (0000 shared runtime, 0013) | cave24 in the OS image: the shared runtime, moved here from cave1 on 2026-11-29, then 0013's run-time words | 1.73 | `[doc]` {rytm-mods-src-1130} |
+| `0x4000f9ee` | `0x4000fb14` | rytm-mods-src (0013) | cave25 in the OS image (an unreachable stock helper): bus shaper idle refresh and texts | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x4002583e` | `0x400258e6` | rytm-mods-src (0013) | cave26 (unreachable stock code): MIX blend | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401b8ed2` | `0x401b8fc0` | rytm-mods-src (0013) | cave27 (unreachable library code): the voice sum trimmed by OUT | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401b983a` | `0x401b9956` | rytm-mods-src (0013) | cave28 (an unreachable C++ string helper): shaper popup text | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401ba59a` | `0x401ba700` | rytm-mods-src (0013) | cave29 (unreachable string helpers): detector filter coefficients | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401bb7b0` | `0x401bb900` | rytm-mods-src (0013) | cave30 (unreachable string helpers): follower times and their text | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401bc530` | `0x401bc6be` | rytm-mods-src (0013) | cave31 (an unreachable string helper): soft clip and tanh table | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x401bcbec` | `0x401bcd4c` | rytm-mods-src (0013) | cave32 (an unreachable string helper): bus follower coefficients | 1.73 | `[emu]` {rytm-mods-src-1130} |
+| `0x400a7580` | `0x400a8000` | rytm-mods-src (0013) | caves 14 and 15 in the OS image (claims `0x400a7580-0x400a7738`, `0x400a7e58-0x400a8000`): bus detector, followers and gain | 1.73 | `[doc]` {rytm-mods-src-1130} |
+| `0x40136520` | `0x40137a48` | rytm-mods-src (0013) | caves 20 and 21 in the OS image (claims `0x40136520-0x401366d6`, `0x40137890-0x40137a48`): SHAPER page knobs, the bus pass | 1.73 | `[doc]` {rytm-mods-src-1130} |
+| `0x401b70d8` | `0x401b726c` | rytm-mods-src (0013) | cave22: the bus buffer and detector samples, written each block the shaper runs | 1.73 | `[doc]` {rytm-mods-src-1130} |
 
 ## Syntakt MAIN DDR (`syntakt`)
 
@@ -369,6 +384,7 @@ OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a00
 |---|---|---|---|---|---|
 | `0x4404ff70` | ? | Synfact core 2.2+ | AUDIO cursor record `{0x454c4301, fn}` in the pool service, found through the ABI directory (samplers-st used the old `0x42100770` by mistake up to core 2.6, I212) | 1.42 | `[doc]` {synfact-1125} |
 | `0x444e48c0` | `0x454e48c0` | stock | OS heap (buddy allocator, 16 MiB, descriptor `0x402d5324`); 15.6 MiB free at the main-OS hook and about 2.8 MiB used at rest in the emulator | 1.42 | `[doc]` {digikit-st-1118} {digikit-1129} |
+| `0x444e48c0` | `0x454e48c0` | digikit | inside the stock 16 MiB heap: the module arena and the system-package block, claimed once at boot, guarded, never freed (`runtime_buffers = heap` since 2026-11-30); addresses from the allocator, read `DKRT_MEM` | 1.42 | `[doc]` {digikit-1130} |
 | `0x4584f2c0` | `0x4784f2c0` | stock | sample stage buffer before the upload to the voice CPU (extent inferred) | 1.42 | `[?]` {digikit-st-1118} |
 | `0x4784f2c1` | `0x478af2cb` | stock | section-7 transmit buffer (the voice CPU's program) | 1.42 | `[doc]` {digikit-st-1118} |
 | `0x4584f2c5` | `0x4759b3c5` | stock | sample blob of the 64 stock slots, built at boot (64 frame counts + PCM16; 29.30 MiB when every slot holds 5 s; uncached alias `0x4d84f2c5`); not built by Synfact core 2.0.1 | 1.42 | `[emu]` {synfact-1118} |

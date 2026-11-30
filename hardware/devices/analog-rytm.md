@@ -18,6 +18,7 @@ Rytm MKII (`core-ar2`).
 ## Flash and recovery
 - SPI NOR on DSPI `0xfc05c000`; layout: `0x00000-0x7FFFF` bootstrap + FPGA (**never write**), `0x80000+` the MAIN OS image. Images are staged in DDR at `0x3FF80008` with the same `size / checksum (i ^ word[i])` header as the small boxes. `[doc]`
 - **The bootstrap supports several flash vendors and picks the geometry from the RDID:**
+- **An OS `.syx` can be sent from a host script over USB, as Elektron Transfer sends it:** rytm-mods-src's `tools/flash.py` needs Transfer and Overbridge closed, and the unit asks for YES before it takes the file. `[doc]` {rytm-mods-src-1130}
 
   | Vendor | Page | Erase block |
   |---|---|---|
@@ -364,3 +365,17 @@ Sidecar 0.4.3: every remote redraw the Sidecar's patched Rytm firmware receives 
 - **Reusing a stock sound index changes old sounds:** STR sits on sound index 11, stock's DEC, and answers its CC, so a sound saved before 0.1.0 strums by its old DEC value. `[doc]`
 - **Two oscillators on one note can cancel:** a square and its half-period shift sum to zero; the oscillators now start at uneven phases. `[doc]` (host test)
 - **Test rig:** Modwerk's Rytm rig now names each audio window that read silence (under -70 dBFS) and says whether to check the capture (USB CONFIG, another app holding the audio) or the sound. `[doc]`
+
+## rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) {rytm-mods-src-1130}
+- **What a mix-bus transient shaper costs in the audio interrupt:** of an 87,990-tick block (timing build, DAC SUM on), 4,510 ticks with the detector filters off (5.1 %), 5,094 with LPF on, 5,606 with HPF and LPF; a first version with a quadrature detector and a stereo crossover took 5,757 and 7,591. `[hw]` {rytm-mods-src-1130}
+- **ColdFire audio code here is bound by fetching it, not by its instruction count:** a version unrolled to about 980 fewer instructions a block was slower on the unit (6,117 against 5,778 ticks); keep the code compact and test a feature flag before calling its code ([I270](../INCIDENTS.md#i270-unrolled-audio-code-ran-fewer-instructions-and-more-ticks-rytm-mods-src-analog-rytm-mkii)). `[hw]` {rytm-mods-src-1130}
+- **Hidden TEST-machine parameter records can carry a mod's knobs:** 0013 renames and reuses ids 455 (CY TEST's CY_8ENV3), 456 (CY_VCA), 458 (CB TEST's CB_5ENV), 459 (CB_8ENV), 460 (CB_VCA), which stock never shows, and the "Error" record id 8, patching their name pointers and ranges in place (for example id 8's maximum at `0x401bfac4`). `[doc]` (OS 1.73) {rytm-mods-src-1130}
+- **The FX track's DISTORTION view has a one-entry page list:** its constructor at `0x400cb12a` loads the page count 1 and at `0x400cb130` a pointer to `0x401e1b08`, which holds page 10 followed by the next view's page 9. A second page needs an array of your own, not a longer count. `[doc]` (OS 1.73) {rytm-mods-src-1130}
+- **Stored kit spare bytes now in use:** of `+0x902..+0x916`, 0018 uses `+0x902..+0x90c` and 0013 `+0x90e..+0x915`; `+0x832..+0x841` is still unused. 0013 writes them in the current kit's record in the stored project image, so they survive a power cycle without a kit save; a save under stock firmware drops them. `[doc]` {rytm-mods-src-1130}
+- **Unreachable stock routines as code caves, emulator-checked only:** a scan found 48 unreachable whole routines of 160 B or more; the 8 kept each start at a routine entry straight after an `rts` or `jmp`. Every even address was counted in rytm-emu over a cold boot, a scripted session, the power-fail save and a restore boot: no entry. Not covered: Overbridge, +Drive and sound-pool loading, sampling, the OS upgrade, factory and test modes; not probed on a unit (rule A43). `[emu]` {rytm-mods-src-1130}
+- **rytm-emu limits:** kit A16's delay and reverb returns are near silent in the emulator (about -45 dBFS), and MAIN's output changes with how long the interrupt runs ([I271](../INCIDENTS.md#i271-rytm-emus-main-output-changed-with-the-interrupts-run-time-rytm-mods-src-analog-rytm-mkii)). `[emu]` {rytm-mods-src-1130}
+
+## Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) {modwerk-1130}
+- **Modwerk's own Rytm core** (GPL-2.0-or-later) keeps core-ar2 0.7's id, sites, exports, imports, tables and saved-data format, so modules and saved projects move between the two. Built for all 38 catalogue modules; not yet run on a unit. Its hook bus does not save the EMAC around `ev_render_in` and `ev_render_out` handlers; a handler that uses the EMAC saves it itself. `[doc]` {modwerk-1130}
+- **Store routine return points (MKII 1.74):** sound save/load `0x40008442`/`0x400081fe`, pattern `0x40009384`/`0x4000914e`, kit `0x400088de`/`0x40008646`, global `0x40007a64`/`0x40007644`, project load `0x4000cd36`; init returns: pattern `0x40011ac0`, track `0x400118ee`, sound `0x400122be`, project `0x40011d40`. The page-info bound is 11 on the MKII and 10 on the MKI. `[doc]` {modwerk-1130}
+- **MKI stored project:** the MKI core reads the stored project at `0x20000110` in persistent memory, outside DDR. `[doc]` {modwerk-1130}

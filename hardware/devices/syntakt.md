@@ -375,6 +375,13 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Random stream:** skipping unused slave oscillators changes the sequence drawn from stock's shared random generator, so RANDOM LFOs can differ from older banks. `[doc]`
 - **Pattern records:** POLY 1.9 stores analog P.MOD as tag PT (`50h 54h`, same payload and CRC as PS); 1.10 encodes UNISON groups in the same seven bytes (high nibble `Ah`, 35-bit digital and nine-bit analog rank, CRC-8 polynomial `07h`). Older banks treat both as unknown and disable POLY for that pattern. `[doc]`
 
+
+## Modwerk: project file and LOAD boundaries; digikit heap claim (OS 1.42, emulator and host, 2026-11-28/30) {modwerk-1130} {digikit-1130}
+- **Project file sizes:** a native project transfer is `0x3E6604` bytes (4,089,348): a `0x3A5604`-byte codec part (footer at `+0x3A5600`) plus a `0x41000`-byte trailing extent whose meaning is not known (not free space). Slots 0-127 and the active slot 128; slot 129 or -1 is refused. A footer naming project version 14 is rejected. `[emu]` {modwerk-1130}
+- **File routines (MAIN 1.42):** writer `0x40112124`, reader `0x401107B0`, slot locator `0x40110746` (its result is an opaque argument to the media layer, not a byte offset), final media write `0x40111628`, final media read `0x401100D4`, catalogue refresh `0x40110952`, write protection `0x40110584`, default project init `0x40018AB0`. `[emu]` {modwerk-1130}
+- **LOAD chain:** UI worker `0x4005BAFA` -> existence check `0x401104FE` -> wrapper `0x4001D6FE` -> activation `0x4001D430` (slot decode `0x400C1D88`, import `0x400AE070` in place into the live project) -> save of active slot 128 `0x4001A6E6`. Selected slot byte `0x40653441`. The slot save returns the full D0 `0xFFFFFF01`, read as a low-byte boolean; the UI worker returns 0 for success. Check each return's width. A failed slot-128 save is no rollback ([SB47](../STOCK-BUGS.md#sb47-a-project-load-can-report-failure-while-the-new-project-is-already-live-syntakt)). `[emu]` {modwerk-1130}
+- **digikit's heap claim is switched on for the Syntakt:** `[memory] runtime_buffers = "heap"`, with the same rules as on the DT2 (claimed once at boot, never freed, guarded, NULL gives a core-only boot). Host tests only. `[doc]` {digikit-1130}
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

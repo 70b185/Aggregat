@@ -20,7 +20,7 @@ Elektron released Digitakt II 1.17, Digitone II 1.12 and Syntakt 1.42 on the sam
 | 1.17 | [digikit](../p/digikit/) | analysis | 1.16, 1.15C | 2026-10-13 (12 days after the release) | emulator and toolkit |
 | 1.17 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) | patch | 1.16 | 2026-10-17 (16 days after the release) | started on 1.16 on 2026-10-14 |
 | 1.17 | [macro-mode (digi_macro)](../p/digi-macro/) | patch | - | started on it (2026-10-28) |  |
-| 1.17 | [Digi2Core (core-dt2 2.6.1)](../p/digi2core/) | patch | - | started on it (2026-11-08) |  |
+| 1.17 | [Digi2Core (machines-dt2 and sdk-dt2)](../p/digi2core/) | patch | - | started on it (2026-11-08) |  |
 | 1.17 | [Digi2Digiseq (DIGISEQ)](../p/digi2digiseq/) | patch | - | started on it (2026-11-01) |  |
 | 1.17 | [Digi2ElixirPotionsDRUM (ELIXIR)](../p/digi2elixir/) | patch | - | started on it (2026-10-27) |  |
 | 1.17 | [Digi2MacroOSC (MACRO)](../p/digi2macroosc/) | patch | - | started on it (2026-11-01) |  |

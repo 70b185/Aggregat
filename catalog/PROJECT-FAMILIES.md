@@ -2,7 +2,7 @@
 
 # Project families
 
-Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-11-29. Edit the `relations:` field in `data/projects.yml`.
+Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-11-30. Edit the `relations:` field in `data/projects.yml`.
 
 | Relation | Meaning |
 |---|---|
@@ -25,12 +25,12 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **Cycles One-Shot** (durchgemacht) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/durchgemacht/cycles-one-shot)
 - **Digi CMI** (neutronrabbit) - builds on **digi1_mods** (README: forked from Digi Poly 2.1 by gdeo607 and the digi1_mods authors). [repo](https://github.com/neutronrabbit/digicmi)
 - **digi1_mods** (gdeo607) - bundles **Tone+FX** (README: Tone+FX, Digital Alchemy DSP's master effects suite, ported). [repo](https://github.com/gdeo607/digi1_mods)
-- **Digi2Core (core-dt2 2.6.1)** (gdeo607) - builds on **elekloader** (README: starts from core 1.0 (irpina's boot copier and hook bus, unchanged)). [repo](https://github.com/gdeo607/Digi2Core)
-- **Digi2Digiseq (DIGISEQ)** (gdeo607 (port); Robbie / ClaidArremer (DIGISEQ)) - port of **DIGISEQ (Digitakt)** (README: DIGISEQ for Digitakt by Robbie (ClaidArremer), adapted); builds on **Digi2Core (core-dt2 2.6.1)** (README: core-dt2 2.6.1 or later, its pattern service). [repo](https://github.com/gdeo607/Digi2Digiseq)
-- **Digi2ElixirPotionsDRUM (ELIXIR)** (gdeo607) - builds on **Digi2Core (core-dt2 2.6.1)** (README: core-dt2 2.4 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2ElixirPotionsDRUM)
-- **Digi2MacroOSC (MACRO)** (gdeo607) - builds on **Digi2Core (core-dt2 2.6.1)** (README: on core-dt2 2.4). [repo](https://github.com/gdeo607/Digi2MacroOSC)
-- **Digi2Sophie (SOPHIE)** (gdeo607 (port); Matt Estela, soejrd (SOPHIE)) - port of **Digisophie / Sophie for Digitakt** (README: PIPE and BOOM from Sophie for Digitakt by soejrd); builds on **Digi2Core (core-dt2 2.6.1)** (README: core-dt2 2.6.1 or later). [repo](https://github.com/gdeo607/Digi2Sophie)
-- **Digi2String (STRING)** (gdeo607 (port); Alez22 (STRING)) - port of **digistring** (README: a floating-point port of Alez22's karplus.c); builds on **Digi2Core (core-dt2 2.6.1)** (README: core-dt2 2.6.1 or later). [repo](https://github.com/gdeo607/Digi2String)
+- **Digi2Core (machines-dt2 and sdk-dt2)** (gdeo607) - builds on **elekloader** (README: starts from core 1.0 (irpina's boot copier and hook bus, unchanged)). [repo](https://github.com/gdeo607/Digi2Core)
+- **Digi2Digiseq (DIGISEQ)** (gdeo607 (port); Robbie / ClaidArremer (DIGISEQ)) - port of **DIGISEQ (Digitakt)** (README: DIGISEQ for Digitakt by Robbie (ClaidArremer), adapted); builds on **elekloader** (README: core-dt2 1.3 (elekloader), its pattern service; Digi2Core no longer needed). [repo](https://github.com/gdeo607/Digi2Digiseq)
+- **Digi2ElixirPotionsDRUM (ELIXIR)** (gdeo607) - builds on **Digi2Core (machines-dt2 and sdk-dt2)** (README: machines-dt2 0.2 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2ElixirPotionsDRUM)
+- **Digi2MacroOSC (MACRO)** (gdeo607) - builds on **Digi2Core (machines-dt2 and sdk-dt2)** (README: core-dt2 1.3 with machines-dt2 0.2 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2MacroOSC)
+- **Digi2Sophie (SOPHIE)** (gdeo607 (port); Matt Estela, soejrd (SOPHIE)) - port of **Digisophie / Sophie for Digitakt** (README: PIPE and BOOM from Sophie for Digitakt by soejrd); builds on **Digi2Core (machines-dt2 and sdk-dt2)** (README: machines-dt2 0.2 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2Sophie)
+- **Digi2String (STRING)** (gdeo607 (port); Alez22 (STRING)) - port of **digistring** (README: a floating-point port of Alez22's karplus.c); builds on **Digi2Core (machines-dt2 and sdk-dt2)** (README: machines-dt2 0.2 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2String)
 - **digiemu** (pina (irpina)) - builds on **digikit** (README: digiemu is derived from m-dwyer/digikit at an upstream commit). [repo](https://github.com/elekloader/digiemu)
 - **digikit** (Em D (GitHub m-dwyer); develops in the ElekLabs organisation repo) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/ElekLabs/digikit)
 - **DIGISEQ (Digitakt)** (ClaidArremer) - bundles **DIGISNAKE (Digitakt)** (README: DIGISNAKE for Digitakt, unchanged, as its SNAKE type). [repo](https://github.com/ClaidArremer/digitakt-digiseq)
@@ -250,7 +250,7 @@ flowchart LR
   subgraph n_group_Digitakt["Digitakt"]
     n_digicmi["Digi CMI<br/>MIT"]:::permissive
     n_digi1_mods["digi1_mods<br/>not recorded"]:::none
-    n_digi2core["Digi2Core (core-dt2 2.6.1)<br/>AGPL-3.0-or-later"]:::copyleft
+    n_digi2core["Digi2Core<br/>AGPL-3.0-or-later (some files GPL-2.0-or-later)"]:::copyleft
     n_digi2digiseq["Digi2Digiseq (DIGISEQ)<br/>GPL-2.0-or-later"]:::copyleft
     n_digi2elixir["Digi2ElixirPotionsDRUM (ELIXIR)<br/>GPL-3.0-only (entry shim AGPL-3.0-or-later)"]:::copyleft
     n_digi2macroosc["Digi2MacroOSC (MACRO)<br/>AGPL-3.0-or-later"]:::copyleft
@@ -454,29 +454,29 @@ flowchart LR
   n_digi2core -- "vendors code from" --> n_digikit
   %% evidence: README: adds the frameworks DigiKit's All-in-One builds its machines on
   n_digi2macroosc -- "builds on" --> n_digi2core
-  %% evidence: README: on core-dt2 2.4
+  %% evidence: README: core-dt2 1.3 with machines-dt2 0.2 (Digi2Core)
   n_digi2macroosc -- "vendors code from" --> n_digikit
   %% evidence: README: DSP object built from DigiKit's machines/plaits module
   n_digi2elixir -- "builds on" --> n_digi2core
-  %% evidence: README: core-dt2 2.4 (Digi2Core)
+  %% evidence: README: machines-dt2 0.2 (Digi2Core)
   n_digi2elixir -- "vendors code from" --> n_digikit
   %% evidence: README: lxm_entry.s derived from digikit's Plaits entry shim
   n_digi2string -- "port of" --> n_digistring
   %% evidence: README: a floating-point port of Alez22's karplus.c
   n_digi2string -- "builds on" --> n_digi2core
-  %% evidence: README: core-dt2 2.6.1 or later
+  %% evidence: README: machines-dt2 0.2 (Digi2Core)
   n_digi2string -- "vendors code from" --> n_digikit
   %% evidence: README: strg_entry.s derived from digikit's Plaits entry shim
   n_digi2sophie -- "port of" --> n_digisophie
   %% evidence: README: PIPE and BOOM from Sophie for Digitakt by soejrd
   n_digi2sophie -- "builds on" --> n_digi2core
-  %% evidence: README: core-dt2 2.6.1 or later
+  %% evidence: README: machines-dt2 0.2 (Digi2Core)
   n_digi2sophie -- "vendors code from" --> n_digikit
   %% evidence: README: sphe_entry.s derived from digikit's Plaits entry shim
   n_digi2digiseq -- "port of" --> n_digiseq_digitakt
   %% evidence: README: DIGISEQ for Digitakt by Robbie (ClaidArremer), adapted
-  n_digi2digiseq -- "builds on" --> n_digi2core
-  %% evidence: README: core-dt2 2.6.1 or later, its pattern service
+  n_digi2digiseq -- "builds on" --> n_elekloader
+  %% evidence: README: core-dt2 1.3 (elekloader), its pattern service; Digi2Core no longer needed
   n_overwitch -- "builds on" --> n_dtdump
   %% evidence: README: based on the Overbridge USB reverse engineering in dtdump
   n_dn2mk2 -- "builds on" --> n_dn2_firmware_explore

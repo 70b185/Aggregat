@@ -596,6 +596,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock
 - **Evidence:** `[doc]` {digikit-1121}
 
+### SB47. A project LOAD can report failure while the new project is already live (Syntakt)
+- **Device and OS:** Syntakt, OS 1.42
+- **Area:** project load and save
+- **Symptom:** LOAD of an existing slot returns failure, but the requested project plays; the active slot 128 on the card still holds the old project, and the selected-slot index can still name the old slot.
+- **Trigger:** the media write of active slot 128 fails after activation (injected in an emulator fixture: activation returned success, then the write was rejected).
+- **Cause:** the wrapper `0x4001D6FE` activates the project (`0x4001D430`, an import in place into the live project) before it saves slot 128 (`0x4001A6E6`); a failed save takes the false-return branch with no rollback.
+- **Workaround:** a mod or tool must not read a LOAD failure as "nothing changed": read the live project's identity separately from the slot index and the stored file.
+- **Found by:** Modwerk (Syntakt native project lifecycle record, 2026-11-28)
+- **Status:** emulator only, with an injected all-or-nothing media failure; not hardware-tested; torn writes and power loss not covered
+- **Evidence:** `[emu]` {modwerk-1130}
+
 ## Looks like a bug, is not
 
 These trip tests but are hardware or design, not defects:

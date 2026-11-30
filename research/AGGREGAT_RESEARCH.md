@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `0819d5167102` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `cbd06788cd04` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `0819d5167102` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `cbd06788cd04` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -132,6 +132,7 @@ emulator, `doc` = read in code or documents.
 | H69 | G7 | On stock Octatrack OS 1.40C, USB DISK MODE is refused after the unit sits idle for a few minutes, and only a panel key event clears it (not the screen saver). | Octatrack | Leave a stock unit idle 5 minutes, then enter USB DISK MODE from the panel; also try it after 30 s idle; see whether the card mounts each time. |
 | H70 | G7 | On stock Digitakt OS 1.54, a step whose word has bit 0x0004 set never fires; what sets the bit is not known. | Digitakt | Copy, paste, mute and slide steps on a stock unit, dump the pattern over SysEx and look for the bit on steps that stopped playing. |
 | H71 | G7 | On stock Analog Rytm, a pattern written by SysEx into the slot the unit is playing does not show until the pattern is changed or reloaded. | Analog Rytm | Send a stored-pattern dump to the slot that is playing (stock, no mod) and listen whether the change plays at once or only after switching away and back. |
+| H73 | G4 | The stall that digikit's emulator shows when a project is saved right after a large sample upload is an emulator effect and does not happen on a stock unit. | Digitakt II, Digitone II | Upload a large sample set (for example 64 MiB) with Transfer, then CREATE NEW and SAVE PROJECT AS; note whether the save finishes within 90 s. |
 | H6 | G8 | The DT2's SHARC DDR above the sample pool window (`0x9d22b9c8` up to `0xa0000000`, about 46 MB) is never written by stock, as the DN2's tail `0x80531000-0xa0000000` is not. | DT2 | dnfw's method: fill the range with a pattern at boot, then scan it during heavy playback, pattern and kit changes, FX extremes, sample loads and a save. Expect a reserved top part for Capicola builds only. |
 | H7 | G3 | The DT2's ColdFire runs the same FreeRTOS layout as the DN2: higher priority numbers run first, prio 0 never runs, prio 1 is the idle loop; the main task's stack is barely used. | DT2 | With the USB probe: find the ready table and the running-task pointer, sample them 60 times. |
 | H8 | G8 | The DN2's digikit flash cave `0x402fb7a8` (2,136 B on 1.11) keeps its bytes through a cold boot, as the DT2's `0x403117c4` does. | DN2 | A canary in the cave, read back after a cold boot and after playback. Combine with H9. |
@@ -158,6 +159,7 @@ emulator, `doc` = read in code or documents.
 | H39 | G7 | On a Digitone mk1 (OS 1.44), a mod page inserted right after MIDI page 20 (MIDI Source) breaks FUNC + push A (CHAN enable) on a unit too, as measured in digiemu. | Digitone mk1 | Build with the extra page after 20, try FUNC + push A on a MIDI track's SRC page. |
 | H67 | G7 | On stock Octatrack OS 1.40C, erasing a MIDI trigless lock's trigs in LIVE REC ([NO] + [TRACK] while the playhead passes) leaves the step's trigless-lock flag (`+0x10`) set over an empty lock row, and the trig row keeps showing a trigless lock there, while the same gesture on an audio track clears it. | Octatrack | On a stock unit, place a MIDI trigless lock with a locked CC, erase it with [NO] + [TRACK] in LIVE REC and look at the step in GRID REC; repeat on an audio track. |
 | H65 | G8 | Binding a DSP module at about 95 % CPU stalls the Octatrack's DSP frame exchange: four field stalls on Modwerk bases before 0.7.9 had the manager binding, core 0's last packet a BIND, every earlier frame on time. | Octatrack | On base 0.7.9 or later, bind a module at about 95 % CPU and read the stall record; the emulator cannot show it (it never places DSP code). |
+| H72 | G8 | Other Octatrack mods that cancel a stock soft timer with `UNTIMER` from inside that timer's callback carry the same latent fault as octabam's MORPH (I264): every other pending timer stops. | Octatrack | Search the published Octatrack mods for calls to `0x40031abc` reached from a timer callback; on a unit, arm two timers and cancel one from its callback, then see whether the other still fires. |
 
 ## Open conflicts between projects
 

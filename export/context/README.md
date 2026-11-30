@@ -3,18 +3,18 @@
 
 For agents: load the **brief** pack before you touch a unit (safety rules, recovery, stock bugs, incidents, open questions, catalogued projects), and the **full** pack when you need the hardware facts too. Token counts are estimates (characters / 4). Each fact carries a stable id (`file-stem#hash`) that survives moved lines; cite it.
 
-Data checked 2026-11-29, research snapshot `0819d5167102`.
+Data checked 2026-11-30, research snapshot `cbd06788cd04`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~7,465 | [digitakt.md](digitakt.md) | ~21,894 | 104 | 3 | 0 |
-| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~12,282 | [digitakt-2.md](digitakt-2.md) | ~84,874 | 465 | 23 | 2 |
+| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~12,805 | [digitakt-2.md](digitakt-2.md) | ~86,564 | 472 | 24 | 2 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~7,778 | [digitone.md](digitone.md) | ~22,925 | 100 | 9 | 1 |
-| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~19,784 | [digitone-2.md](digitone-2.md) | ~116,706 | 575 | 49 | 9 |
-| Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~10,354 | [syntakt.md](syntakt.md) | ~48,670 | 237 | 25 | 1 |
+| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~20,320 | [digitone-2.md](digitone-2.md) | ~119,172 | 586 | 51 | 9 |
+| Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~10,453 | [syntakt.md](syntakt.md) | ~49,426 | 241 | 25 | 2 |
 | Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,180 | [analog-heat.md](analog-heat.md) | ~16,906 | 89 | 0 | 0 |
-| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~23,194 | [octatrack.md](octatrack.md) | ~91,982 | 442 | 109 | 23 |
-| Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~9,310 | [analog-rytm.md](analog-rytm.md) | ~49,668 | 257 | 25 | 8 |
+| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~24,036 | [octatrack.md](octatrack.md) | ~95,049 | 456 | 113 | 23 |
+| Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~9,767 | [analog-rytm.md](analog-rytm.md) | ~51,928 | 268 | 27 | 8 |
 | Analog Four / Analog Keys | [analog-four-keys-brief.md](analog-four-keys-brief.md) | ~4,742 | [analog-four-keys.md](analog-four-keys.md) | ~16,133 | 79 | 3 | 1 |
 | Model:Cycles | [model-cycles-brief.md](model-cycles-brief.md) | ~5,880 | [model-cycles.md](model-cycles.md) | ~25,344 | 121 | 8 | 1 |
 | Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~3,738 | [model-samples.md](model-samples.md) | ~22,456 | 117 | 1 | 1 |

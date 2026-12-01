@@ -16,6 +16,13 @@
     <summary>A small utility mod written once against elekloader's standard events (std1) that builds unchanged for every device whose core maps them: SETTINGS &gt; MIDI MON opens a page listing the last MIDI messages received and the unit's own pattern, mode and mute changes. About 4 KB of …</summary>
   </entry>
   <entry>
+    <title>Update 2026-12-01: 11 change reports folded, 1 repo added, 1 ignored, I272, SB48, O54, A123</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2754bc72c4c1c41e3a412f47cec60e91c400df35"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2754bc72c4c1</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Update 2026-11-30: 16 change reports folded, 1 repo ignored, I263-I271, SB47, H72-H73, A117-A122</title>
     <link href="https://github.com/70b185/Aggregat/commit/45107e29b04f343f0f1a7857169a1bc1ba33d967"/>
     <id>https://70b185.github.io/Aggregat/#commit-45107e29b04f</id>
@@ -454,13 +461,5 @@
     <updated>2026-11-16T00:00:00Z</updated>
     <category term="project"/>
     <summary>Mods for the Digitone mk1 on elekloader. Drum Mode turns a MIDI track into an 8-lane drum sequencer on the track's own MIDI channel. Found by GitHub search 2026-11-16. 2026-11-17: Drum Mode 0.8 (build shows OS version DRM8) adds grid editing per lane in GRID RECORDING, per-lane …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DigiArp (Digitakt arpeggiator and melody engine) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digiarp-dt1"/>
-    <id>https://70b185.github.io/Aggregat/#project-digiarp-dt1</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An elekloader module that turns a source trig into an arpeggio or an evolving phrase, for audio tracks (ONESHOT only) and MIDI tracks; opened with FUNC + TRIG. The repo holds a README, the module and a source archive with licences and test reports. Declared conflicts: DigiPoly, …</summary>
   </entry>
 </feed>

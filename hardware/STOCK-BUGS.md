@@ -420,6 +420,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock
 - **Evidence:** `[doc]` {modwerk-1128}
 
+### SB48. After a Part change while playing, a trigless track plays the old effect with the new Part's settings (Octatrack)
+- **Device and OS:** Octatrack MKII, OS 1.40C
+- **Area:** Parts, effects
+- **Symptom:** after a Part or bank change while playing, a track with no trig in the new pattern keeps its old FX1/FX2 effect, but the new Part's knobs, scenes and crossfader drive it at once: a user heard DARK REV settings come out as bitcrush or pitch-shifted noise until the effect was set to NONE and back. After a stopped bank change, trigless tracks keep the old bank's effects.
+- **Trigger:** a Part or bank change with different effects, on a track without a trig in the new pattern.
+- **Cause:** stock writes a track's live effect ids (`0x80000ec4`) only at its next trig; the Part's parameter values are applied at once.
+- **Workaround:** Modwerk base 0.8.5 writes the new Part's effect ids the tick a playing change is seen, and at PLAY after a stopped one; machines keep stock's rule. On stock, give every track a trig (or a trigless trig) at the start of the new pattern.
+- **Found by:** Modwerk (a user report, 2026-11-29; live ids read on the owner's MKII)
+- **Status:** open in stock; worked around in Modwerk base 0.8.5
+- **Evidence:** `[hw]` (ids never followed on a base without the fix) / `[?]` (the sound as reported) {modwerk-1201}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)

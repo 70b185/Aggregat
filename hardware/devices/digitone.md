@@ -171,6 +171,11 @@ removed on 2026-11-16).
 - **core-dn1 5.4 hooks:** `ev_midi_cc` (3.2+, a nonzero return takes the CC), `ev_key_leds` (3.3+, the first setter wins), `ev_note_queue` (4.1+, one step ahead, with p-locks and play time) and the `core_audio` table (3.2+). Core 5.4 patches the project serialize and new-project routines (`0x4000eb10`, `0x4001570e` on 1.44), the same sites as KitBank 0.2.0, so the two cannot share a build. `[doc]`
 - **Effect-pedal bulk RAM** as the imported modules declare it: see [RAM-TENANCY.md](../RAM-TENANCY.md#digitone-mk1-ddr-digitone) and O53. `[doc]`
 
+## Drum Mode on Modwerk's draft Digitone base (OS 1.44, emulator, 2026-11-30) {drum-mode-1201}
+- **Modwerk's own Digitone mk1 base** (draft, base 3.0 = interface 2.2, OS 1.43/1.44): 90 sites, 7,772 bytes of RAM alone; 12 events, 5 tables, 4 exports, no sequencer events. Booted in digiemu with and without KitBank. `[emu]` {drum-mode-1201}
+- **Project-data size flag:** the base read elekloader's `CORE_PROJDATA_VARIABLE` (top bit of a `core_projdata` size) as a length, cleared about 2 GB at boot and hung after the intro in the emulator; Drum Mode's patch 05 masks it. A module moved between the two loaders must check this. `[emu]` {drum-mode-1201}
+- **Drum Mode 0.11.0 on the patched base:** base about 46 KB plus Drum Mode about 20 KB of 128 KB; 238 of 238 emulator checks pass; not on a unit. `[emu]` {drum-mode-1201}
+
 ## Notes
 - digihealth 1.1 brings SYSTEM INFO only; FAST AUDIO is not ported to Digitone. {digihealth}
 - DigiSplash and DigiCandy support Digitone mk1 + Keys at OS 1.43. {digisplash} {digicandy}

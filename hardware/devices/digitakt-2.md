@@ -400,5 +400,9 @@ Read once, not checked by a second reader.
 - **SETTINGS and PROJECT views:** SETTINGS is `DigisharcSettingsMenu` `0x40203c74`; its rebuild `0x400a5b04` adds nine rows (PROJECT, SONG, PATTERN, MIDI CONFIG, SYSEX DUMP, AUDIO ROUTING, OUTBOX 8, PERSONALIZE, SYSTEM) through the item builder `0x40115b90`. The MenuItem constructor `0x40115a44` keeps the label at item + `0xc`. The PROJECT submenu `ProjectMenuView` `0x40203b28` builds its labels when it draws them, so only its row count (3) and selected row can be read. `[doc]` {digikit-1130}
 - **SETTINGS remembers its row:** on a DT2 with the DIGIKIT menu, SETTINGS opened on its last row, and YES opened digikit's menu instead of PROJECT ([I265](../INCIDENTS.md#i265-a-host-driven-menu-flow-opened-digikits-menu-instead-of-project-on-a-digitakt-ii-digikit)). `[hw]` (one unit, 2026-11-29) {digikit-1130}
 
+## Modwerk: release tests by hand and the DSP budget's assumption (DT2 1.17, 2026-11-30) {modwerk-1201}
+- **Module DSP budget rests on an unmeasured ratio:** Modwerk's `DT2_SHARC_BUDGET` (60,000 instructions a block) assumes one real cycle costs 1.13-1.41 emulator instructions, so stock at its busiest uses 58-72 % of a block. Its release tests measure the headroom on a unit with a ladder of fixed-cost load routines (120,000-320,000 cycles a block) and reset the budget from it. Not yet run. `[doc]` {modwerk-1201}
+- **Euclidean Scale 0.2.1:** a pasted pattern keeps its rerolled melody (the origin pattern is stored in bits 13-20 of each track state); a tester's Digitakt II passed copy, paste, save and power cycle (2026-11-30). `[hw]` {modwerk-1201}
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

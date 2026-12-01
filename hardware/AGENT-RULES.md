@@ -325,6 +325,8 @@ and disclose AI help where the project expects it. `[doc]` {elk-herd}
 
 **A122. Keep start-up noise out of a rate-limited log.** A record that fires on every start used up a one-in-ten-minutes limit and hid the real late frames ([I269](INCIDENTS.md#i269-the-starts-own-late-frames-used-up-the-late-frame-log-for-ten-minutes-modwerk-octatrack)). `[hw]` {modwerk-1130}
 
+**A123. Never assume a mod's `.bss` starts at zero on the unit unless the loader you use zeroes it; put every value read before its first write in `.data`.** Emulators and ports usually boot zeroed RAM and hide this. octabam's BRAIN kept its first-snapshot flag in `.bss` and halted an Octatrack at every power-on while every port gate passed ([I272](INCIDENTS.md#i272-a-flag-in-bss-was-zero-in-the-port-and-not-on-the-unit-brain-halted-at-every-power-on-octabam-octatrack)); see also I67. `[hw]` {octabam-1201}
+
 ## C. Process
 
 

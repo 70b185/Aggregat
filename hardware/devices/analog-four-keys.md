@@ -134,6 +134,9 @@ trace and an emulator watch of every SD command.
 ## Pattern dump: the kit reference byte (MKI OS 1.55D/1.56, 2026-09-22 and 2026-11-23) {digi-roll-1124}
 - Byte 12,962 of the 12,974-byte pattern payload is the zero-based kit reference (not a slot marker): loading Kit 2, Kit 5, Kit 2 on A05 changed only that byte (1, 4, 1) in the stored (0x64) and working (0x6a) dumps. A blank pattern holds 0xFF there; after a note write the unit stored 0, so a write-and-compare fails on that byte (I201). `[hw]` {digi-roll-1124}
 
+## Modwerk's source-built base on the MKII (OS 1.56, 2026-11-28) {modwerk-1201}
+- **A4B1 on a unit:** Modwerk's base built from elekloader core-a4 0.5 source (103 patch sites, each guarded by length and SHA-256; 43,472 of 131,072 shared bytes) booted on a user's Analog Four MKII: panel keys and encoders, play and stop with normal audio, save and reload, power cycle; then stock OS 1.56 went back on with Transfer. Downloads stay disabled pending review. `[hw]` {modwerk-1201}
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

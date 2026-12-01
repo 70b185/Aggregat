@@ -2548,6 +2548,16 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A119
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
 
+### I272. A flag in .bss was zero in the port and not on the unit: BRAIN halted at every power-on (octabam, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, an octabam image with BRAIN (date not given; documented 2026-11-30)
+- **Seen:** `EXCEPTION VEC:04 ADDR:400D7790` at every power-on with nothing pressed, over one project; no log line, no project file changed. An image from the same tree without BRAIN booted and loaded on the same unit and card.
+- **Cause:** BRAIN's first-snapshot flag was in `.bss`. The platform leaves a loaded unit's `.bss` as the boot left it, so on the unit the flag started nonzero, the snapshot was skipped and the restore wrote through uninitialised pointers and an uninitialised length, past MODE DEFAULTS' table (`0x400d765e`) into other caves. The port and the DSP host boot zeroed RAM, so neither showed it.
+- **Fix:** the flag, the length and the counters moved to `.data`; image B0 boots and loads that project on the same unit and card. octabam's C-unit builder now refuses `.bss` and common symbols, and BRAIN's check verifies the sections.
+- **Status:** fixed (B0 on the unit).
+- **Evidence:** `[hw]` {octabam-1201}
+- **Rule:** A123
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
 ## R. Recovery and transfer links
 
 ### I43. Recovery stalled at ~80 %: the MIDI link, not the image

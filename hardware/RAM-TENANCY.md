@@ -350,6 +350,7 @@ MEMORY page does not show the loss.
 | `0x47be0000` | `0x47c00000` | elekloader (core-ar2) / Modwerk / Sidecar | the shared 128 KiB mod area (Sidecar's rui_key at `0x47bedd14` lies inside) | 1.74 | `[hw]` {modwerk-rytm-link} {sidecar-mods-1116} |
 | `0x47bfffbc` | `0x47c00000` | Modwerk development link | RAM-boot diagnostics in the top 68 B of the mod area (the top 8 B are reset marks); development bases built before 2026-11-17 only (later bases use `0x47feffbc`, {modwerk-rytm-1118}); nothing checks that a set leaves these bytes free | 1.74 | `[hw]` {modwerk-rytm-link} |
 | `0x403c8b00` | `0x403c8b20` | Modwerk development link | RAM-boot mailbox written over the header of stock's upload buffer just before the software reset (transient) | 1.74 | `[hw]` {modwerk-rytm-link} |
+| `0x405c8e84` | ? | rytm2_mods ctrl-in-perf 1.0 | PERF DEST setting (tag `CIPF`) in the power-fail image's 140-byte gap | 1.73, 1.74 | `[hw]` {rytm2-mods-1201} |
 | `0x8000f774` | ? | Sidecar 0.5.0 | adds offsets to the effective sound words (index 26 + 42 x track + word) every audio block; another mod that writes these words after stage A collides | 1.73/1.74 | `[emu]` {sidecar-mods-1116} |
 | `0x479372e0` | `0x47b47480` | stock | end of heap allocations, 352 B bookkeeping, fixed buffers (mostly a factory test console) to `0x47b47440`, a 16-word DMA list | 1.74 | `[doc]` {modwerk-rytm-1118} |
 | `0x47b47440` | `0x47b47480` | stock | USB audio feedback ring, rewritten while a host has the audio alternate setting selected (the end of the block above) | 1.74 | `[doc]` {elekloader-1125} |
@@ -386,6 +387,7 @@ OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a00
 | `0x444e48c0` | `0x454e48c0` | stock | OS heap (buddy allocator, 16 MiB, descriptor `0x402d5324`); 15.6 MiB free at the main-OS hook and about 2.8 MiB used at rest in the emulator | 1.42 | `[doc]` {digikit-st-1118} {digikit-1129} |
 | `0x444e48c0` | `0x454e48c0` | digikit | inside the stock 16 MiB heap: the module arena and the system-package block, claimed once at boot, guarded, never freed (`runtime_buffers = heap` since 2026-11-30); addresses from the allocator, read `DKRT_MEM` | 1.42 | `[doc]` {digikit-1130} |
 | `0x4584f2c0` | `0x4784f2c0` | stock | sample stage buffer before the upload to the voice CPU (extent inferred) | 1.42 | `[?]` {digikit-st-1118} |
+| `0x4584f2c0` | `0x4784f2c0` | Synfact core-st 2.0.1+ | the retired sample blob, handed out in fixed windows by `<syntakt/high-ram.h>`, one owner each (Recorder 1.4.3's 5.76 MB take first); excludes the resident core at `0x46000000`; static evidence only | 1.42 | `[doc]` {synfact-1201} |
 | `0x4784f2c1` | `0x478af2cb` | stock | section-7 transmit buffer (the voice CPU's program) | 1.42 | `[doc]` {digikit-st-1118} |
 | `0x4584f2c5` | `0x4759b3c5` | stock | sample blob of the 64 stock slots, built at boot (64 frame counts + PCM16; 29.30 MiB when every slot holds 5 s; uncached alias `0x4d84f2c5`); not built by Synfact core 2.0.1 | 1.42 | `[emu]` {synfact-1118} |
 | `0x46000000` | `0x46010000` | Synfact core-st | 64 KiB resident core; safe only with core 2.0.1, which stops stock building the blob above | 1.42 | `[hw]` {synfact-1118} |
@@ -414,6 +416,7 @@ internal SRAM. Section 7 is the same in 1.41 and 1.42. Synfact's full AUDIO map 
 | `0x4404ff50` | `0x44050f50` | Synfact core-st | sample-pool service, channel table (+`0xb80`) and 128 PCM descriptors, core 2.2+ | 1.42 | `[doc]` {synfact-1120} |
 | `0x44050f50` | `0x47feff50` | Synfact core-st | HZFS long-sample PCM, 63.62 MiB, core 2.2+; nothing in the stock image names this zone (probe on a unit pending) | 1.42 | `[doc]` {synfact-1120} |
 | `0x47feff50` | `0x48000000` | stock | left to the AUDIO stack (SP `0x48000000`; at most 3,140 bytes by static count) | 1.42 | `[doc]` {synfact-1120} |
+| `0x47d10800` | `0x48000000` | digikit (peer audio) | voice-CPU renderer `0x47d10800`, receiver `0x47d11000` (6 KB), state `0x47d12800`, voice arena `0x47d13800` (4 x `0x4000`), PCM heap `0x47d23800` + 3,000,000 B; overlaps Synfact's HZFS zone and the AUDIO stack row above; emulator only | 1.42 | `[doc]` {digikit-1201} |
 | `0x40042000` | `0x4004f5c0` | Syntakt MAX (Synthack-OS) | borrowed at startup only: packed module input (54,720 B, zero in stock, also the FPGA bitstream's unpack target); must be all zero again before native init at `0x400004bc` | 1.42 | `[emu]` {modwerk-1129} |
 | `0x47000000` | `0x47020000` | Syntakt MAX (Synthack-OS) | runtime code and BSS of its voice-CPU modules (128 KiB; the mixed probe used 110,340 B); stack depth and aliasing unverified | 1.42 | `[emu]` {modwerk-1129} |
 | `0x8000e8a0` | `0x8000f398` | Synfact FM TONE | scratch in AUDIO's SRAM | 1.42 | `[doc]` {synfact-1120} |

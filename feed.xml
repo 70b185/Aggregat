@@ -4,9 +4,17 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: MIDI MONITOR (elekloader std-showcase) (Mod, Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=std-showcase"/>
+    <id>https://70b185.github.io/Aggregat/#project-std-showcase</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A small utility mod written once against elekloader's standard events (std1) that builds unchanged for every device whose core maps them: SETTINGS &gt; MIDI MON opens a page listing the last MIDI messages received and the unit's own pattern, mode and mute changes. About 4 KB of …</summary>
+  </entry>
   <entry>
     <title>Update 2026-11-30: 16 change reports folded, 1 repo ignored, I263-I271, SB47, H72-H73, A117-A122</title>
     <link href="https://github.com/70b185/Aggregat/commit/45107e29b04f343f0f1a7857169a1bc1ba33d967"/>
@@ -454,13 +462,5 @@
     <updated>2026-11-16T00:00:00Z</updated>
     <category term="project"/>
     <summary>An elekloader module that turns a source trig into an arpeggio or an evolving phrase, for audio tracks (ONESHOT only) and MIDI tracks; opened with FUNC + TRIG. The repo holds a README, the module and a source archive with licences and test reports. Declared conflicts: DigiPoly, …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: a4mk1-mpe (MPE for the Analog Four MK1) (Mod, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=a4mk1-mpe"/>
-    <id>https://70b185.github.io/Aggregat/#project-a4mk1-mpe</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A mod (id 0013-mpe) for hugz202's A4 MK1 build framework that adds MPE to poly mode: Lower Zone with channel 1 as manager and channels 2-5 as the four voices, member bend range 48 semitones. Live only while poly mode is on and the active track is a poly voice; otherwise …</summary>
   </entry>
 </feed>

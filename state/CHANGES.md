@@ -1,14 +1,22 @@
-# Change report 2026-12-02 06:31 UTC
+# Change report 2026-12-02 14:27 UTC
 
-changed 0 | code-only 0 | new 0 | errors 10 | unchanged 297 | back online 0
+changed 8 | code-only 2 | new 5 | errors 7 | unchanged 285 | back online 0
 
-- ERROR digitone-degrader https://github.com/morriess/Digitone-Degrader: fatal: could not read Username for 'https://github.com': terminal prompts disabled
+- **digikit** (project) https://github.com/ElekLabs/digikit: ~docs/DEVELOPMENT.md ~docs/PATCHING.md ~docs/TESTING.md ~docs/findings/78-reply-inflight.md ~docs/plans/ledgers/device-test-audit.md ~packages/test-support/README.md ~tests/regression/README.md
+- **dn2-firmware-explore** (project) https://github.com/angellinares/dn2_firmware_explore: +docs/design/glyph-layers.md +docs/design/glyph-script.md ~README.md
+- **dn2mk2** (project) https://github.com/De-Pattern/dn2mk2-firmware: tags +v0.80 +docs/v080-plan.md +releases/v0.80.md ~FIRMWARE.md ~docs/ROADMAP.md
+- **dnx** (project) https://github.com/NoiseAndMatter/DNX: +docs/review-map.md ~docs/PRINCIPLES.md ~docs/README.md ~docs/dnx-backup-format.md ~docs/layout-test.md
+- **modwerk** (project) https://github.com/repeat98/modwerk: +changelog/2026-12-01-elemod-handler-names.md +changelog/2026-12-02-bot-merge-guard.md +changelog/2026-12-02-trusted-authors.md +sdk/octatrack/modules/void/README.md +sdk/octatrack/modules/void/TESTING.md +sdk/octatrack/modules/void/evidence/hardware.md +sdk/octatrack/modules/void/evidence/qualification-fillin.md +sdk/octatrack/modules/void/evidence/unit-results.md +sdk/octatrack/modules/void/evidence/unit-runbook.md +sdk/octatrack/modules/void/upstream/modules/void/README.md ~docs/AGENT_EVALS.md ~docs/MAINTENANCE_BOT.md ~docs/MODULE_AUTHOR_UPDATES.md ~scripts/maintenance-bot/prompt.md ~sdk/digitakt-ii/modules/chord-arp/TESTING.md ~sdk/octatrack/modules/grain/README.md ~sdk/octatrack/modules/grain/TESTING.md ~sdk/octatrack/modules/seq/README.md ~sdk/octatrack/modules/seq/TESTING.md ~sdk/octatrack/modules/seq/evidence/memory.md
+- **octabam** (project) https://github.com/sambanks/octabam: tags +v0.6.3 +.github/releases/v0.6.3.md ~CHANGELOG.md ~THIRD_PARTY.md ~docs/contributing/SCREENSHOTS.md ~docs/site/about.md ~docs/site/index.md ~docs/site/own-remix.md ~docs/site/remix-octabam-bus.md ~docs/site/remix-octabam-verbs.md ~docs/site/remix-octabam.md ~docs/site/usage/void.md ~docs/site/usage/wavecf.md ~docs/site/web-builder.md ~docs/specs/HOOKS.md ~docs/specs/MACHINES.md ~modules/README.md ~modules/varispeed/README.md ~modules/void/README.md ~modules/wavecf/README.md ~remixes/test/README.md ~remixes/test/void-reson/README.md ~remixes/test/void/README.md ~tools/site/README.md
+- **octatrack-kyoti-fw** (project) https://github.com/Zac-Kyoti/octatrack-kyoti-fw: ~FLASHING.md ~NOTES.md ~START_HERE.md ~octabam-modules/varispeed/README.md
+- **synfact** (project) https://github.com/GSM1980/synfact-dev: +mods/digimono-st/WORK-0.9.md +tools/mnm-profile/README.md ~docs/SYNTAKT-BUILD.md ~docs/TESTS.md ~mods/arp-st/CHANGELOG.md ~mods/chorus-st/CHANGELOG.md ~mods/comp-st/CHANGELOG.md ~mods/core-st/CHANGELOG.md ~mods/digimono-st/CHANGELOG.md ~mods/digimono-st/README.md ~mods/digimono-st/dpro/README.md ~mods/digimono-st/fmplus/README.md ~mods/digimono-st/mod.json ~mods/fm-tone-st/CHANGELOG.md ~mods/icache-lock-st/CHANGELOG.md ~mods/kitload-st/CHANGELOG.md ~mods/lfo3-st/CHANGELOG.md ~mods/machines-st/CHANGELOG.md ~mods/md-st/CHANGELOG.md ~mods/mix-fast-st/CHANGELOG.md ~mods/modulation-skip-st/CHANGELOG.md ~mods/playhead-st/CHANGELOG.md ~mods/poly-st/CHANGELOG.md ~mods/recorder-st/CHANGELOG.md ~mods/sample-manager-st/CHANGELOG.md ~mods/samplers-st/CHANGELOG.md ~mods/state-st/CHANGELOG.md ~mods/system-info-smz-st/CHANGELOG.md ~mods/system-info-st/CHANGELOG.md ~mods/wavetable-st/CHANGELOG.md
+- code-only (HEAD moved, no watched file or tag changed): dn2-tools-depattern, spokes
+- new baseline: elektron-firmware-download-list, heatfx-multimode, req-d50-pcm-machine, req-midi-retrigger, req-sequencer-pages
+- ERROR digiarcade https://github.com/ceredmeat/DigiArcade: Command '['git', 'ls-remote', '--tags', 'https://github.com/ceredmeat/DigiArcade']' timed out after 60 seconds
+- ERROR digitone-degrader https://github.com/morriess/Digitone-Degrader: remote: Repository not found.
+fatal: repository 'https://github.com/morriess/Digitone-Degrader/' not found
 - ERROR digitone-ii-haddersbadders https://github.com/haddersbadders/Digitone-II: repo is empty (no commits yet)
-- ERROR elektron-firmware-download-list https://elektronmods.com/thread-27-elektron-firmware-download-list: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
 - ERROR fracture-os https://github.com/Humgic/FRACTURE-OS: repo is empty (no commits yet)
-- ERROR heatfx-multimode https://elektronmods.com/thread-92-analog-heat-fx-multimode-beta-0-1: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
 - ERROR model-cycles-dev-janneruohomaki https://github.com/janneruohomaki/elektron-model-cycles-dev: repo is empty (no commits yet)
 - ERROR octacloudz https://github.com/davidecaldarola1-ship-it/Octacloudz: repo is empty (no commits yet)
-- ERROR req-d50-pcm-machine https://elektronmods.com/thread-84-d50-type-pcm-sample-based-machine: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
-- ERROR req-midi-retrigger https://elektronmods.com/thread-82-dt-midi-retrigger: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
-- ERROR req-sequencer-pages https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+- ERROR vilnis https://github.com/ceredmeat/VILNIS: Command '['git', 'ls-remote', '--tags', 'https://github.com/ceredmeat/VILNIS']' timed out after 60 seconds

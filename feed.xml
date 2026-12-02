@@ -16,6 +16,13 @@
     <summary>A sibling of Drum Mode by the same author, found by GitHub search 2026-12-02 (repo created 2026-12-01). It turns a MIDI track into 8 lanes in the spirit of the OXI One's Multitrack mode; each lane stores its pitch in one of the 8 note slots the stock uses for a chord, so the …</summary>
   </entry>
   <entry>
+    <title>Update 2026-12-02: 15 change reports folded, 1 repo added, 2 ignored, I273-I279, SB49, O55, A124-A125</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2748b3ce6fdbc3f43792e408c6ab1ce83933423b"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2748b3ce6fdb</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: MIDI MONITOR (elekloader std-showcase) (Mod, Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys)</title>
     <link href="https://70b185.github.io/Aggregat/?p=std-showcase"/>
     <id>https://70b185.github.io/Aggregat/#project-std-showcase</id>
@@ -453,13 +460,5 @@
     <updated>2026-11-16T00:00:00Z</updated>
     <category term="project"/>
     <summary>A detuned-saw track machine for one Octatrack audio track, for the Modwerk runtime, with six controls (tune, detune, mix, one to seven oscillators, width, level). A public source snapshot and test evidence only: no module or firmware, not ready to install. Before a first unit …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: ms-vis (Model:Samples visualizer) (Tool, Model:Samples)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ms-vis"/>
-    <id>https://70b185.github.io/Aggregat/#project-ms-vis</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An audio-reactive visualizer in one HTML page (Three.js and Web MIDI) that follows the Model:Samples' notes, CCs, clock and program changes; presets, projector mode and video recording. Nothing is sent to the device. Found by GitHub search 2026-11-16. 2026-11-18 (README): out …</summary>
   </entry>
 </feed>

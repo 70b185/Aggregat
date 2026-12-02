@@ -236,7 +236,7 @@
  "angellinares/dn2_firmware_explore": {
   "full_name": "angellinares/dn2_firmware_explore",
   "created": "2026-09-07",
-  "pushed": "2026-11-22",
+  "pushed": "2026-12-02",
   "stars": 28,
   "forks": 7,
   "language": "Python",
@@ -275,7 +275,7 @@
  "aveycole/spokes": {
   "full_name": "AveyCole/SPOKES",
   "created": "2026-10-29",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "stars": 2,
   "forks": 0,
   "language": "JavaScript",
@@ -837,7 +837,7 @@
  "dagargo/overwitch": {
   "full_name": "dagargo/overwitch",
   "created": "2021-04-11",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-02",
   "stars": 246,
   "forks": 24,
   "language": "C",
@@ -876,7 +876,7 @@
  "de-pattern/dn2-rift": {
   "full_name": "De-Pattern/DN2-Rift",
   "created": "2026-11-12",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "stars": 5,
   "forks": 0,
   "language": "Python",
@@ -889,7 +889,7 @@
  "de-pattern/dn2mk2": {
   "full_name": "De-Pattern/dn2mk2",
   "created": "2026-10-27",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "stars": 16,
   "forks": 2,
   "language": "HTML",
@@ -1646,7 +1646,7 @@
  "gsm1980/synfact-dev": {
   "full_name": "GSM1980/synfact-dev",
   "created": "2026-10-29",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "stars": 18,
   "forks": 2,
   "language": "C",
@@ -2790,7 +2790,7 @@
  "noiseandmatter/dnx": {
   "full_name": "NoiseAndMatter/DNX",
   "created": "2026-09-07",
-  "pushed": "2026-11-25",
+  "pushed": "2026-12-02",
   "stars": 16,
   "forks": 3,
   "language": "TypeScript",
@@ -3155,7 +3155,7 @@
   "full_name": "shnolk/monomodule",
   "created": "2026-09-24",
   "pushed": "2026-10-10",
-  "stars": 181,
+  "stars": 182,
   "forks": 14,
   "language": "C++",
   "fork": false,

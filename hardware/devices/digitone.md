@@ -176,6 +176,12 @@ removed on 2026-11-16).
 - **Project-data size flag:** the base read elekloader's `CORE_PROJDATA_VARIABLE` (top bit of a `core_projdata` size) as a length, cleared about 2 GB at boot and hung after the intro in the emulator; Drum Mode's patch 05 masks it. A module moved between the two loaders must check this. `[emu]` {drum-mode-1201}
 - **Drum Mode 0.11.0 on the patched base:** base about 46 KB plus Drum Mode about 20 KB of 128 KB; 238 of 238 emulator checks pass; not on a unit. `[emu]` {drum-mode-1201}
 
+## core-dn1 5.5 and TELOS (OS 1.44, 2026-12-01) {elekloader-1202} {telos-1202}
+
+- **core-dn1 5.5** takes project save and new project at each call of these routines, not at their entries, so KitBank links beside it. `[doc]`
+- **Project data list:** the header's fields end at +0x1c; core-dn1 5.5's ELKP list starts at +0x1c and keeps other tags. Older cores put it at +0x20; a load still finds it there, and the next save moves it down. `[doc]`
+- **TELOS on core-dn1 5.0-5.3** refuses every mod (E26): those cores have no `core_tasks`, so there is no safe moment to write sites. `[doc]` {telos-1202}
+
 ## Notes
 - digihealth 1.1 brings SYSTEM INFO only; FAST AUDIO is not ported to Digitone. {digihealth}
 - DigiSplash and DigiCandy support Digitone mk1 + Keys at OS 1.43. {digisplash} {digicandy}

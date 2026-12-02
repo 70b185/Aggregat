@@ -2,20 +2,20 @@
 
 # Index by device
 
-Data last verified: 2026-12-01. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-02. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 78 | 0 | 3 |
-| [Digitakt II](digitakt-2.md) | 44 | 1 | 1 |
-| [Digitone (MKI) / Digitone Keys](digitone.md) | 65 | 2 | 2 |
-| [Digitone II](digitone-2.md) | 38 | 5 | 2 |
+| [Digitakt (MKI)](digitakt.md) | 79 | 0 | 3 |
+| [Digitakt II](digitakt-2.md) | 45 | 1 | 1 |
+| [Digitone (MKI) / Digitone Keys](digitone.md) | 66 | 2 | 2 |
+| [Digitone II](digitone-2.md) | 39 | 5 | 2 |
 | [Syntakt](syntakt.md) | 21 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 34 | 3 | 0 |
 | [Analog Rytm (MKI, MKII)](analog-rytm.md) | 33 | 1 | 0 |
 | [Analog Four / Analog Keys](analog-four-keys.md) | 20 | 0 | 0 |
-| [Model:Cycles](model-cycles.md) | 32 | 2 | 0 |
-| [Model:Samples](model-samples.md) | 14 | 0 | 0 |
+| [Model:Cycles](model-cycles.md) | 33 | 2 | 0 |
+| [Model:Samples](model-samples.md) | 15 | 0 | 0 |
 | [Machinedrum (incl. UW)](machinedrum.md) | 31 | 0 | 0 |
 | [Monomachine](monomachine.md) | 14 | 0 | 0 |

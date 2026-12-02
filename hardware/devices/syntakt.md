@@ -397,6 +397,17 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Project flow:** slot records start at MmcFs + `0xc` (`0x10` on DT2/DN2), stride `0x1c`, 129 entries; MmcFs pointer `0x444e239c`; SETTINGS has an extra GLOBAL FX MIX row. `[doc]` {digikit-1201}
 - **Panel key codes 17 and 18:** digikit now reads wire 17 as TRK and 18 as FUNC, the other way round from the list above (O54). `[?]` {digikit-1201}
 
+## Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) {synfact-1202}
+
+- **AUDIO caches:** section 7 writes CACR `0xa50ce100` at `0x400010d0` and ACR0 `0x4007e020` at `0x400010da`; AUDIO's caches and SRAM are separate from MAIN's. `[doc]`
+- **AUDIO SRAM is set up for data only:** the AUDIO bootstrap builds `0x80000235` and writes it to RAMBAR; the low byte `0x35` blocks code fetch from the SRAM. Running code there would need the setting changed later in AUDIO's own start-up (never in the bootstrap, A1); nobody has tried it on a unit. `[doc]`
+- **The code is bigger than the I-cache:** in captured AUDIO interrupts the active code covered 716-883 lines of 16 bytes; the I-cache holds 512, so a new link layout alone cannot fit a block. `[emu]`
+- **Locking the I-cache (model):** a lock table trained on PI-RC, FM+PAR and FM DTONE cut misses from 1,638 to 1,383 per block on average but raised an idle project's from 204 to 296; a table trained on MD/MnM raised eight-FM-DTONE replays from 734 to 2,611. An A/B core switches AUDIO's I-cache lock from SYSTEM INFO (emulator: OFF, ON, OFF confirmed); no cycles measured on a unit. `[emu]`
+- **AUDIO services reserve is full:** the base build with System Info uses 1,440 of 1,440 bytes of the main reserve and 236 of 240 of the upper one. `[doc]`
+- **PAN on MAIN:** each block the routine at `0x400979ca` rebuilds the working block at `0x80006348` (13 rows of 142 bytes from +0x1c) from the smoothed parameters at `0x800021b0`; PAN is row word 0x2f, signed 16-bit (`0x100` left, `0x4000` centre, `0x7f00` right), and the pan law (`0x400a1792`) clamps it after subtracting `0x100`. A value written after modulation lasts one block. `[doc]`
+- **POLY 1.11 pattern record Bh:** written instead of Ah when a group has UNISON on; one code per group (0 = off, else `1 + (step-1)×7 + spread`) and the same CRC-8; POLY 1.10 and older reject it. `[doc]`
+- **md-st 0.4 on the unit:** see I200 for the CPU readings of PI, TRX and EFM kits. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

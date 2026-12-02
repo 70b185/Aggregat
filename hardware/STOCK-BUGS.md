@@ -527,6 +527,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock; trig-seedr saw a lock past 71 rows survive SAVE PATTERN and RELOAD (O52)
 - **Evidence:** `[emu]` {sidecar-mods-1128}
 
+### SB49. In performance and scene edit, LEFT and RIGHT move the cursor without a redraw (Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.74
+- **Area:** UI, performance and scene edit
+- **Symptom:** LEFT and RIGHT move the cursor in performance edit and scene edit, but the new position shows only at the next redraw, up to about 1 s later.
+- **Trigger:** open performance or scene edit and press LEFT or RIGHT.
+- **Cause:** the two key handlers (`0x400cf676`, `0x400d1378`) return without asking for a redraw; the GLOBAL menu's handler asks for one (`0x40077b9c`).
+- **Workaround:** every Modwerk Rytm base requests the redraw after these handlers (sites `0x400cf78e`, `0x400d1484`). On stock, turn a knob or wait.
+- **Found by:** Modwerk (2026-11-28; the stock lag seen on the author's unit)
+- **Status:** open in stock; worked around in Modwerk's Rytm bases
+- **Evidence:** `[hw]` {modwerk-1202}
+
 ## Model:Cycles
 
 ### SB15. A random exception while browsing (filesystem block cache)

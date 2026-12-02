@@ -622,5 +622,16 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **What a silenced machine still costs** (MKII, track silenced by the Part budget, % of a frame): FM Synth 20.0, POLY8 10.2, Amiga 5.4, Grain 4.7, UNGEMACH 4.6, SYNTIZ 2.2; its hooks and note work keep running. `[hw]` {modwerk-1201}
 - **USB sync chunks:** some hosts stall even on 4 KiB frames; Modwerk's site then resends in 1,024- and 256-byte pieces. `[doc]` {modwerk-1201}
 
+## octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) {octabam-1202} {kyoti-1202}
+
+- **PURGE SAMPLES walk:** it walks the 16 sample banks from `0x400e21e0` in steps of 635,712 (`0x400253d4`) and stops only when a2 equals the literal in `cmpa.l #0x40a955e0` at `0x400254f8`. The literal looks like the arena base but is not one; a DRAM loader that moves every copy of the base literal must skip it, or PURGE SAMPLES freezes the unit (I279). `[hw]` {kyoti-1202}
+- **MKI and MKII run one image:** the flag `0x46c8d18c` picks the base keymap (`0x400bfc10` MKI / `0x400c01f4` MKII) and the FUNC sub-map (`0x400bfa1e` / `0x400bfa32`); FUNC+PTN and FUNC+BANK go to `0x40061010` / `0x40058a64` on the MKI and `0x40083450` / `0x4007c0d0` on the MKII; the MKII's [ARR] key is `0x1f`. `[doc]` {kyoti-1202}
+- **Part re-read:** stock's playing path sets bit t of `0x80001902`; a full re-resolve with scenes (`0x4000c0b4`) runs only when the voice's stored bank/Part (`0x8000182a`/`32`/`3a`/`42` + t) differs, so clearing that pair makes stock re-read the Part at the next trig (A82). The first trig after a Part change restarts the voice without the short fade an ordinary retrigger gets. `[hw]`/`[emu]` {kyoti-1202}
+- **octabam sites:** a stop kill detour at `0x40004d04` (the kill-mask test in the frame pass `0x40004bd4`), the 8 bytes just before BBD's and VERBERATION's site `0x40004d0c`; the FX1 id is at record +54 and FX2 at +56, the knob fields at +36 and +48. The sample-slot list turns 7 rows a detent with the encoder pushed (`0x4003ab1c`). `[doc]` {octabam-1202}
+- **ColdFire V4 cycle prices** (from the MCF54455 manual, as octabam's CF_SCAN uses them): `nop` 6, `tpf` 1, an absolute call 1, a call through a register 5, a move to MACSR 8; a mispredicted branch 8 more; the uncached alias from `0x48000000` at least 6 per access. The frame interrupt `0x4000aad0..0x4000d9b0` runs at mask 5; a frame is 362.8 µs. `mvz.b` always clears N, unlike `moveq #0` with `move.b`. `[doc]` {octabam-1202}
+- **CHORDS flag in battery RAM** at `0x100f859c` survives a power cycle (RAM-TENANCY). `[hw]` {octabam-1202}
+- **A mute marker is not a mute:** a flag published in ColdFire RAM did not prove the DSP muted VOID; the post-FX mixer cut did (I278). `[hw]` {octabam-1202}
+- **Project files:** stock 1.40C refuses a project file with a key it does not know (error -51) and skips lines that start with `#`, so mod settings go in `#` lines. `[doc]` {modwerk-1202}
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

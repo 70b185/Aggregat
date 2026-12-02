@@ -205,3 +205,12 @@ Supermodel's Syntakt-engine bridge measures the audio function every block and f
 
 ## Modwerk's Model:Cycles base on its own source (OS 1.13, 2026-11-28) {modwerk-1201}
 - **Own core replaces core-mc 0.3:** the same 25 `fw_*` symbols, values, five stock sites and tables (each site named by its stock bytes' length and SHA-256), so modules built for core-mc 0.3 link unchanged; package 94 B `.boot`, 38,250 B `.run`, 115,796 B `.bss`, 8 sites. Not yet run on a unit. `[doc]` {modwerk-1201}
+
+## Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) {mcte-1202} {elekloader-1202} {telos-1202}
+
+- **Default machine of a new kit:** Modded Cycles Techno Edition writes a `jmp` at `0x4005a79c` so new projects get EMPTY on all six tracks; its machine-click tool finds its table through that jump. `[doc]` {mcte-1202}
+- **PTN to TRK crash:** switching Mod from PTN to TRK in the PAGE menu stopped the unit on v1.16-v1.18 (I277). `[hw]`
+- **core-mc/ms 0.4** export file writes, SysEx, crash, restart, project events and `core_tasks`; core-ms has the screen calls too. Set-dirty routine MC `0x40076bee` / MS `0x40075c4e` `[emu]`; image end MC `0x401aa140` / MS `0x401a7640` `[doc]`.
+- **+Drive writes:** a DATA write rewrites a 16 KB block, so hosts wait up to 30 s for a reply. The project at boot comes from battery-backed memory with no event. On a LOAD of a changed project, the Model:Samples asks to save first and then warns that changes will be lost. `[doc]`/`[emu]` {telos-1202}
+- **Model:Samples boot:** no OS write touched `0x46800000-0x47e00000` during a boot (checked during a boot only, not while samples load or play). `[emu]` {telos-1202}
+- **Recovery:** the Models' MIDI IN is a TRS jack, used with the TRS-to-DIN cable they ship with. `[doc]` {elekloader-1202}

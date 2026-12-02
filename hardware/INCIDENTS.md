@@ -1656,9 +1656,9 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Syntakt (the owner's unit), OS 1.42, Synfact banks 0.37-0.42 and SY MnM 0.6.1, 2026-11-21/23
 - **Seen:** SY MnM's FM+ STAT, PAR and DYN on three tracks plus five ONE SHOT read 99 % AUDIO; DENS's in-machine stereo chorus beside seven stock tracks read 99 %; MD's PI-RC or PI-RS voices with two or three SWARM, CY ALLOY, ONE SHOT, SY TOY, SY CHORD and SY TONE tracks read 99 % and the audio broke up.
 - **Cause:** the machines' per-sample cost, measured against the unit's own readings (see the cost model on the device page).
-- **Fix:** SY MnM 0.7.0's lighter FM+ backend (-25 % instructions, emulator), DENS's chorus removed (the stock Chorus FX instead), PI voices at 22.05 kHz from bank 0.40 (the same projects then read 95 % with no break-up). md-st also strikes through voices that do not fit its CPU budget.
-- **Status:** fixed on the unit for MD; FM+ re-check on a unit not stated.
-- **Evidence:** `[hw]` {synfact-1124}
+- **Fix:** SY MnM 0.7.0's lighter FM+ backend (-25 % instructions, emulator), DENS's chorus removed (the stock Chorus FX instead), PI voices at 22.05 kHz from bank 0.40 (the same projects then read 95 % with no break-up). md-st 0.3 also struck through voices that did not fit its CPU budget; md-st 0.4 (2026-12-01) removed that budget, so an overload can be heard again. 2026-11-24..12-01 (OS 1.42, the owner's unit): one PI voice beside seven stock tracks read 91-97 %; the mixed PI kit read 99 % with break-up before eight PI tracks fit; eight TRX-CY read 89 %, and the mixed TRX kit fit after several banks; eight EFM types read 99 % with underruns until EFM-BD/XT/CP/RS moved to 22.05 kHz, then all eight fit.
+- **Status:** fixed on the unit for MD (PI, TRX and EFM); no CPU reading for the final banks; FM+ re-check on a unit not stated.
+- **Evidence:** `[hw]` {synfact-1124} {synfact-1202}
 - **Rule:** A65
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
 
@@ -2180,8 +2180,9 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** t1: each stereo note took one of four stereo slots and never gave it back, so after four notes every note played the mono mix. t2: the stereo code found a voice's audio through a table that is per voice only for the first two voices; on voice 9 it wrote the stereo voice's left side into voice 5's sound and left its own voice holding a level instead of sound.
 - **How found:** the tester's reports; the emulator sounds only one voice, so neither showed there.
 - **Fix:** t2 (2026-11-29) frees a slot when its note's sample ends; t3 (2026-11-30) uses the table the DSP's own pan stage reads. The SHARC runner's stereo step now plays stereo notes on voices 9 and 15 and checks every voice after the pan stage against a mono run; t2 fails it, t3 passes.
-- **Status:** fixed in the emulator gate (t3); unit result open. Several stereo voices at once and voice stealing are not verified on hardware.
-- **Evidence:** `[hw]` (symptoms) / `[emu]` (cause, fix) {dn2mk2-1130}
+- **Update 2026-12-01:** t4 fixed a packed-table read (the DSP packs two voices per word in the track table and four in the fade table; t3 stepped one word per voice), but on a tester's unit stereo samples on voices 9-16 still play the left channel only, on the main and the track outputs. The emulator cannot show it: there a voice above 8 never reaches the track mix. No new stereo build until the cause is measured on a unit.
+- **Status:** open on the unit (t4). Several stereo voices at once and voice stealing are not verified on hardware.
+- **Evidence:** `[hw]` (symptoms, t4) / `[emu]` (cause, fix) {dn2mk2-1130} {dn2mk2-1202}
 - **Rule:** A8
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
@@ -2243,6 +2244,80 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** fixed in 0.8.4.
 - **Evidence:** `[hw]` {modwerk-1130}
 - **Rule:** A122
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I273. A gliding performance amount and a snapping lock gave a faint overdrive hit at the hand-over (Modwerk Improved Modulation, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, Improved Modulation 0.6/0.7 on the author's unit, 2026-11-26/27
+- **Seen:** when a performance move recorded live was written into a lock, a faint hit about 20 dB down came on the trig where the written lock took over.
+- **Cause:** a step's locks are set at once when the trig fires (`0x401209cc`), while a performance amount glides for about 22 ms; at the hand-over both acted for a moment.
+- **How found:** by ear on the unit, then read from the stock code.
+- **Fix:** 0.8.0 hands over from amount to lock in the audio block of the trig itself; a later check by ear showed no hit.
+- **Status:** fixed (by ear on the unit).
+- **Evidence:** `[hw]` {modwerk-1202}
+- **Rule:** A80
+- **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
+
+### I274. An inline-assembly operand loaded a word instead of an address and hung the unit at the first note (Modwerk, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, a Modwerk digital voice (hi-hat) on the author's unit, 2026-11-28
+- **Seen:** the unit hung at the first note of the new voice; the host tests had passed.
+- **Cause:** the voice took a struct's address through a `"+m"` operand of GNU inline assembly, which loads the struct's first word, not its address. rytm-emu then showed a fault (vector 4).
+- **How found:** run in rytm-emu after the hang.
+- **Fix:** pass the address in a register operand (`"r"(&s)`), and run new assembly in rytm-emu before a unit.
+- **Status:** fixed.
+- **Evidence:** `[hw]` (hang) / `[emu]` (fault) {modwerk-1202}
+- **Rule:** A41
+- **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
+
+### I275. A project naming a library sample that was gone failed every runtime load with AUDIO ERROR (Synfact core-st, Syntakt)
+- **Unit:** Syntakt, OS 1.42, Synfact core-st 2.10.0 (unit not stated; fixed 2026-12-01)
+- **Seen:** after a factory erase of the sample library and new uploads, every Sample Manager load of a project failed with AUDIO ERROR.
+- **Cause:** a project slot still named a library sample the library no longer held; the runtime load treated that as fatal, while the boot load left such a slot empty.
+- **Fix:** core-st 2.10.1 leaves the slot empty at a runtime load too.
+- **Status:** fixed in 2.10.1 (emulator and host tests).
+- **Evidence:** `[doc]` {synfact-1202}
+- **Rule:** A95
+- **Fact:** [devices/syntakt.md](devices/syntakt.md)
+
+### I276. Stock grew a vector that lived on the mod's stack and freed it to the heap (dn2mk2 v0.26-v0.37, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.26-v0.37 (a user report, 2026-11-02; analysed later)
+- **Seen:** crashes "with arpeggiator, note edit and sampler".
+- **Cause:** on a SLICE/GRID track with SLCE at NOTE, the mod handed stock `0x40034460` a std::vector on its own stack with room for 8 notes. CHORD MEMORY keys can hold up to 16 (`0x4003c17c`), so stock grew the vector and freed the stack buffer through the heap free (`0x40120270`), which corrupted the heap.
+- **How found:** the emulator reproduced it on v0.37's code; it ended in an exception (vector 4 at `0x40120206`).
+- **Fix:** v0.38 passes an empty vector that stock grows on the heap.
+- **Status:** fixed; that this was the crash the user hit is not proven.
+- **Evidence:** `[hw]` (report) / `[emu]` (mechanism) {dn2-rift-1202}
+- **Rule:** A124
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I277. Switching Mod from PTN to TRK in the PAGE menu stopped the unit with an exception (Modded Cycles Techno Edition v1.16-v1.18, Model:Cycles)
+- **Unit:** Model:Cycles, OS 1.13, Techno Edition v1.16-v1.18 (a user report with a photo)
+- **Seen:** an EXCEPTION screen; the unit needed a power cycle. Nothing was saved or changed.
+- **Cause:** not stated.
+- **Fix:** v1.19.
+- **Status:** fixed in emulation only.
+- **Evidence:** `[hw]` (crash) / `[emu]` (fix) {mcte-1202}
+- **Rule:** A8
+- **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
+
+### I278. A published mute marker in ColdFire RAM did not prove the DSP muted (octabam VOID, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, an octabam test unit and a contributor's MKII (2026-11-30)
+- **Seen:** a mute marker published for VOID's track stayed steady while VOID kept emitting noise bursts under OTFX; single snapshots missed the bursts. Later publisher variants stalled or still leaked; one faulted (`VEC:0E`, cause unconfirmed).
+- **Cause:** the marker in ColdFire RAM showed only that the ColdFire wrote it, not that the DSP read it.
+- **How found:** repeated USB captures of the output.
+- **Fix:** VOID uses stock's post-FX mixer cut; the gates check the main output through open, muted and reopened phases. The VOID test remix's OTFX mute ran as intended on an MKII (2026-11-30).
+- **Status:** fixed; octabam's TRAPS still asks for more hardware confirmation.
+- **Evidence:** `[hw]` {octabam-1202}
+- **Rule:** A58
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I279. PURGE SAMPLES froze DRAM builds: a copied loader moved a literal its upstream had stopped moving (OT Kyoti FW, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, seven KYOTI final images (fixed 2026-12-01; one confirmed on the author's MKI)
+- **Seen:** PURGE SAMPLES froze the unit on DRAM builds; the emulator faulted reading `0x44000000` after 104 banks.
+- **Cause:** PURGE SAMPLES walks the sample banks and stops only when a register equals the literal in `cmpa.l #0x40a955e0` at `0x400254f8`. That literal looks like the arena base but is not. KYOTI's DRAM loader, copied from octabam on 2026-10-06, moved every copy of the base literal, this one too, so the walk ran off the end of RAM. octabam had fixed the same bug on 2026-10-15 after a tester's MKII froze, and Modwerk on 2026-10-22; the copy was never re-checked.
+- **Fix:** the literal is no longer moved; the seal refuses any image that changes `0x400254f8..fe`; a new tool records each copied file's upstream commit.
+- **Status:** fixed; V1.8BC with the fix ran PURGE SAMPLES on an MKI without a crash.
+- **Evidence:** `[hw]` (octabam and Modwerk freezes, the KYOTI fix on the unit) / `[emu]` (KYOTI's own fault) {kyoti-1202}
+- **Rule:** A125
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
 ## E. Emulator or toolchain disagreed with the unit

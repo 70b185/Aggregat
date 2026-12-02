@@ -147,3 +147,9 @@ Distribution is uniform: every mod is an elekloader mod patching the user's own 
 - **DT-FM machine id:** DT-FM 1.2.1 moved to custom SRC machine id 9 (it was 7, SOPHIE's); its hidden operators use sound parameter slots 0x2e-0x34, which no stock parameter uses. `[doc]` {modwerk-1128}
 - **Compiler hazard on the ColdFire:** GCC 16.2's late-combine pass compiled Kit A/B's byte copies to `move.b (a0)+,(0,a0,d0.l)`, which stores one byte late; `-fno-late-combine-instructions` avoids it (the Octatrack case is I117). `[doc]` {modwerk-1128}
 - **Stock compressor words:** its eight parameters (THR, ATK, REL, MUP, RAT, SCS, SCF, MIX) are 8.8 fixed-point words that the firmware stores as they are and only clamps when edited, so the fraction bits can carry mod data (GESTALT keeps its own settings there). The render gives the page a smoothed copy that glides to each new value; a page that reads during the glide sees in-between values. GESTALT 1.0 takes about 5,100 instructions per 32-frame block with both halves on (stock compressor 3,860-4,015). `[doc]` {gestalt-dt-1128}
+
+## DT1 core 4.5 and TELOS 0.4 (OS 1.53/1.54, emulator, 2026-12-01) {elekloader-1202} {telos-1202}
+
+- **Core 4.5** adds `ev_card_ready`, `ev_fs_ready`, `ev_sysex`, `ev_crash`, `core_restart`, card and filesystem calls, project slot-write/saved/loaded events, `fw_sysex_send`, `core_tasks` and `core_stock_info`. `[doc]`
+- **Set-dirty routine:** `0x400ca356` (1.53) / `0x400ca57e` (1.54); a TELOS site check ran there in digiemu. Image end `0x4025ca40` / `0x4025da40`. `[emu]`
+- **TELOS store:** a +Drive file `/telos/store`, project lists in `/telos/projects`; a +Drive format erases both. `[doc]`

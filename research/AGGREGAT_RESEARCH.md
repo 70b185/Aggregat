@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `5a48fa3ef52e` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `614775676a8e` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `5a48fa3ef52e` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `614775676a8e` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -215,3 +215,4 @@ emulator, `doc` = read in code or documents.
 | O52 | Does a Rytm MKII p-lock past 71 lock rows survive a save? |
 | O53 | Is Digitone mk1 DDR from `0x44000000` free for an effect's bulk buffer under core-dn1 5.4? |
 | O54 | Syntakt panel wire codes 17 and 18 |
+| O55 | Where TELOS keeps its Digitone II store on the card |

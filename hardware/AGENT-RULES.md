@@ -327,6 +327,10 @@ and disclose AI help where the project expects it. `[doc]` {elk-herd}
 
 **A123. Never assume a mod's `.bss` starts at zero on the unit unless the loader you use zeroes it; put every value read before its first write in `.data`.** Emulators and ports usually boot zeroed RAM and hide this. octabam's BRAIN kept its first-snapshot flag in `.bss` and halted an Octatrack at every power-on while every port gate passed ([I272](INCIDENTS.md#i272-a-flag-in-bss-was-zero-in-the-port-and-not-on-the-unit-brain-halted-at-every-power-on-octabam-octatrack)); see also I67. `[hw]` {octabam-1201}
 
+**A124. Never hand a stock routine a container whose storage lives on your stack if stock may grow it.** A growing stock container frees its old buffer to the heap, and a stack buffer freed there corrupts the heap. dn2mk2 passed an 8-note vector on its stack to a stock routine that fills up to 16 chord notes, and the heap broke later, far from the cause ([I276](INCIDENTS.md#i276-stock-grew-a-vector-that-lived-on-the-mods-stack-and-freed-it-to-the-heap-dn2mk2-v026-v037-digitone-ii)). Pass an empty container and let stock allocate. `[emu]` {dn2-rift-1202}
+
+**A125. When you copy loader or patch code from another project, record the upstream commit and re-check it against upstream before each release.** A fix upstream does not reach a copy by itself. KYOTI's DRAM loader, copied from octabam, kept moving a literal that octabam and Modwerk had stopped moving after PURGE SAMPLES froze units, and seven KYOTI finals froze the same way ([I279](INCIDENTS.md#i279-purge-samples-froze-dram-builds-a-copied-loader-moved-a-literal-its-upstream-had-stopped-moving-ot-kyoti-fw-octatrack)). `[hw]` {kyoti-1202}
+
 ## C. Process
 
 

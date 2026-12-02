@@ -75,3 +75,7 @@ Code addresses marked "sw" are short-word SHARC addresses. DM data addresses are
 - **Telemetry as audio:** a DSP track outputs one constant level per block (frame of 47 blocks with sync levels), recorded via an Overbridge track output. Overbridge applies a DC-blocking highpass (one pole, a = 0.9981 at 48 kHz) that the decoder must undo. About 50 % of frames decode. `[hw]`
 - Load display build: show peak cycles per call on the playhead. This is the only figure that includes real DDR stalls without a probe.
 - Recovery used throughout: FUNC at power-on, TRIG 4, stock `.syx` over DIN. Bootstrap 0x0201 is the same on 1.16 and 1.17, so the 1.16 <-> 1.17 update is reversible. `[hw]`
+
+## 9. digikit's module DSP contract (DT2 and DN2, rig, 2026-12-02) {digikit-1202}
+
+digikit's SHARC-only rig checks every block: a machine call returns within 400,000 instructions, preserves M5-M7, M13-M15, L0-L5 and MODE1, writes 32 finite output samples no larger than 8.0, and stays within the DSP headroom / 16 per block (the full headroom on a note-on block); an effect hook returns within 200,000 instructions, stays within min(headroom) / 4 plus 900, and stores only to its output block, data, bss and stack. These are digikit's rules, not limits of the stock OS. `[emu]`

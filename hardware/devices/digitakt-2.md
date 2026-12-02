@@ -404,5 +404,10 @@ Read once, not checked by a second reader.
 - **Module DSP budget rests on an unmeasured ratio:** Modwerk's `DT2_SHARC_BUDGET` (60,000 instructions a block) assumes one real cycle costs 1.13-1.41 emulator instructions, so stock at its busiest uses 58-72 % of a block. Its release tests measure the headroom on a unit with a ladder of fixed-cost load routines (120,000-320,000 cycles a block) and reset the budget from it. Not yet run. `[doc]` {modwerk-1201}
 - **Euclidean Scale 0.2.1:** a pasted pattern keeps its rerolled melody (the origin pattern is stored in bits 13-20 of each track state); a tester's Digitakt II passed copy, paste, save and power cycle (2026-11-30). `[hw]` {modwerk-1201}
 
+## digikit's boot check detail, TELOS 0.4 (DT2 1.17, emulator, 2026-12-01/02) {digikit-1202} {telos-1202}
+
+- **Boot check:** the main screen view starts the filesystem check when it opens, only if the filesystem is mounted and the superblock has state 3 or checked word 0. A successful check writes state 4 and checked 1, so a card built with those values boots without "VERIFYING FILE SYSTEM..." and without the FILE SYSTEM OK window. While no modal view is open, a help-bubble overlay sits above the main screen, so the main screen is the bottom of the view list, not always the top. A host that presses NO blindly at "ready" can hit the progress view; the window opens later and takes every panel key until answered (A114). `[emu]` {digikit-1202}
+- **TELOS 0.4:** the view controller's set-dirty routine is `0x4011bc6a`; a TELOS site check ran there. TELOS's link scratch is 512 KB staging at `0x47e80000` and a 640 KB heap at `0x47f40000` (RAM-TENANCY). `[emu]` {telos-1202}
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

@@ -326,3 +326,5 @@ ignore:
   - Jick238/plant-digital-twin   # a Home Assistant soil-moisture and watering tool by a catalogued author; no Elektron device, firmware or mod (2026-11-29)
   - njsbailey/synthplate   # interactive SVG reference manuals for several brands' hardware (Digitakt II and Syntakt among them: stock controls, shortcuts, MIDI CCs); no firmware, mod or tool for a device (2026-11-30)
   - 2benten3/Elektron-Controll   # a browser XY MIDI pad for the Syntakt FX track plus a sample and backup manager (Elektroid's protocol ported to JavaScript); a controller and transfer app, no firmware or mod (2026-12-01)
+  - tatobox/A4Studio   # a browser tool that copies and reorders Analog Four songs, patterns, kits and sounds between projects over SysEx; a librarian, no firmware or mod (2026-12-02)
+  - xdma/DigitaktBridge   # DT Track, an Akai MPC Live III plug-in that plays Digitakt tracks over Overbridge USB; host-side, no firmware or mod for the device (2026-12-02)

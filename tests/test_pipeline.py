@@ -217,8 +217,9 @@ def test_mcp_ram_users(repo, monkeypatch):
     res = aggregat_mcp.ram_users("DN2", "1.12")
     assert res["ranges"]
     # dn2-cfw and elekloader are disjoint on 1.12; the only overlaps are with Modwerk's proposed DN2 development
-    # stack (2026-11-29), which shares dn2-cfw's range
-    assert all("Modwerk" in o["a"] + o["b"] for o in res["overlaps"])
+    # stack (2026-11-29), which shares dn2-cfw's range, and TELOS 0.4's link staging and heap (2026-12-02), which lie
+    # inside dn2-cfw's mod area (separate firmwares)
+    assert all("Modwerk" in o["a"] + o["b"] or "TELOS" in o["a"] + o["b"] for o in res["overlaps"])
     assert not any("elekloader" in o["a"] + o["b"] for o in res["overlaps"])
     assert aggregat_mcp.ram_users("DN2", "1.11")["overlaps"]
     hit = aggregat_mcp.check_address("0x47f00010", device="DN2")

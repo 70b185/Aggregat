@@ -81,6 +81,8 @@ static map; it is where every platform below lives. Stock's DMA buffers sit just
 | `0x467a8000` | `0x467a8688` | DN2-Rift (v0.27) | arpscale code chunk, dnfw's 1.11 layout taken over through dn2mk2 | 1.11 | `[doc]` {dn2-rift-1127} |
 | `0x467b8000` | `0x467b8684` | DN2-Rift (v0.27) | degreetranspose code chunk, same origin | 1.11 | `[doc]` {dn2-rift-1127} |
 | `0x405cd8af` | `0x405cd8b0` | DN2-Rift (v0.27) | ARP OFS IN SCALE switch byte in the stock settings block (dnfw's arpscale byte) | 1.11 | `[doc]` {dn2-rift-1127} |
+| `0x47000000` | `0x47080000` | TELOS 0.4 | link staging during the boot link (inside dn2-cfw's mod area; separate firmware) | 1.12 | `[doc]` {telos-1202} |
+| `0x47080000` | `0x47180000` | TELOS 0.4 | link heap | 1.12 | `[doc]` {telos-1202} |
 
 What this shows (2026-11-11)
 - **On 1.11, `0x46800000` has four claimants**: dnfw (and its fork dn2mk2), cfmod, and armio's transplanted runtime,
@@ -149,6 +151,8 @@ extension and called them free until v0.65.
 | `0x6ff000` | `0x6ff001` | dn2mk2 / RIFT | the mod's settings sector (`DN2S`; bit 0 DIRECT JUMP) | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x6ff800` | `0x6ff805` | dn2mk2 (v0.43) | +Drive library folders 64..127 | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x700000` | ? | dn2mk2 / RIFT | +Drive library to the device's end: superblock `DN2L`, index, folders, sample frames | 1.11 | `[doc]` {dn2mk2-1121} |
+| `0x7fe000` | `0x7ff000` | TELOS 0.4 | the mod store (2 MB), below `0x800000` against rule A24 (O55) | 1.12 | `[doc]` {telos-1202} |
+| `0x7ff000` | ? | TELOS 0.4 | one project-list sector each | 1.12 | `[doc]` {telos-1202} |
 
 Free in dn2mk2 v0.65's map: `0x6C8001-0x6CFFFF`, `0x6D0002-0x6D00FF`, `0x6E0300-0x6E03FF`, `0x6E0500-0x6E05FF` (taken by PERFORM in v0.69),
 `0x6EE600-0x6EFFFF`, `0x6F0701-0x6F07FF`; the gap `0x5D8000-0x5FFFFF` is left alone by both mods.
@@ -195,6 +199,8 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | `0x80000200` | `0x80000a00` | stock | USB transfer descriptor pool, 32 descriptors of 64 B (free head at `0x40965b1c`); not for mods | 1.17 | `[doc]` {modwerk-1128} |
 | `0x4fe3c000` | ? | stock | USB ring (uncached view) | 1.17 | `[doc]` {modwerk-1128} |
 | `0x47db406c` | ? | stock | USB MIDI mutex | 1.17 | `[doc]` {modwerk-1128} |
+| `0x47e80000` | `0x47f00000` | TELOS 0.4 | link staging (512 KB) during the boot link; overlaps digikit's `cf.expansion` (separate firmware) | 1.17 | `[doc]` {telos-1202} |
+| `0x47f40000` | `0x47fe0000` | TELOS 0.4 | link heap (640 KB); overlaps digikit's `cf.expansion` (separate firmware) | 1.17 | `[doc]` {telos-1202} |
 
 ## Digitakt II SHARC L2 (`digitakt-2`)
 
@@ -234,6 +240,9 @@ The area where Model:Cycles mods place added machines; the Syntakt engine ports 
 | `0x43000000` | `0x43178a84` | model27 | the whole payload with every offered card and VOSIM (release 0.75; replaces the 0.72 end `0x43176c58`) | 1.13 | `[doc]` {model27-1119} |
 | `0x46000000` | ? | Modwerk (Model:Cycles development bases) | RAM-boot mailbox at `0x46000000`, the uploaded container from `0x46000040`; written only at a RAM boot, read once at the next soft reset | 1.13 | `[hw]` {modwerk-1126} |
 | `0x47E00000` | `0x47E40000` | Modwerk (Model:Cycles base on core-mc 0.3) | the 256 KiB core and mod area: release base 646706ff takes 38,214 B `.run` and 115,796 B `.bss`, 96 KB of it the 64 KiB module pool and the upload staging (a development base 42,258 / 116,596 B) | 1.13 | `[hw]` {modwerk-1126} |
+| `0x42800000` | ? | Modded Cycles Techno Edition | SMP's inode buffer | 1.13 | `[doc]` {mcte-1202} |
+| `0x42900000` | `0x42960000` | Modded Cycles Techno Edition | ATMOS plate lines, 64 KiB per track (`+ track×0x10000`), cleared over 8 blocks when picked (end is our sum) | 1.13 | `[doc]` {mcte-1202} |
+| `0x44080000` | `0x440b0000` | Modded Cycles Techno Edition | RUMBL delay lines, 32 KiB per track (`+ track×0x8000`), in the Model:Samples sample zone the Cycles OS does not use (end is our sum) | 1.13 | `[doc]` {mcte-1202} |
 
 ## Digitone mk1 DDR (`digitone`)
 
@@ -294,6 +303,8 @@ MEMORY page does not show the loss.
 | `0x40a955e0` | `0x414adde0` | KYOTI | KYOTI V1.8BC final promoted 2026-11-25 (= the flashed test image, all unit tests passed): DIRECT JUMP, the BLACKPYRAMIDS_303 runtime and Clyps, 1,723 arena pages (end is our sum) | 1.40C | `[doc]` {kyoti-1126} |
 | `0x40a955e0` | `0x40a96de0` | KYOTI | VARISPEED_EMUS VEM11 feature image: the guard's UI-task code and the bug fixes' DRAM pieces, one arena page (end is our sum) | 1.40C | `[doc]` {kyoti-1120} |
 | `0x40a955e0` | `0x40a985e0` | KYOTI | VARISPEED_EMUS final promoted 2026-11-20 (`140C_VEM11`, mainos `f3b08c79…`): its UI-task code, PART_CHANGE_CARRYOVER_FIX and the 318 B EMPTY_PATTERN_LED_FIX predicate (at `0x40a963b0` in RC1), two arena pages (end is our sum) | 1.40C | `[doc]` {octatrack-kyoti-fw-1121} |
+| `0x40a955e0` | `0x414c15e0` | KYOTI | KYOTI V1.8C and CLYPS finals 2026-12-01 (Clyps 2): 1,736 arena pages (end from the image's literal) | 1.40C | `[doc]` {kyoti-1202} |
+| `0x40a955e0` | `0x414d4de0` | KYOTI | KYOTI V1.8BC final 2026-12-01 (Clyps 2): 1,749 arena pages; flashed on an MKI | 1.40C | `[hw]` {kyoti-1202} |
 | `0x46c938c4` | ? | stock | track recorder records, 44 B per recorder id | 1.40C | `[emu]` {modwerk-1127} |
 | `0x40a9d850` | ? | Modwerk base 0.8.2 | controller write lease (was `0x40a9d794`/`0x40a9d7b0` in 0.8.1) | 1.40C | `[doc]` {modwerk-1127} |
 | `0x40a955e0` | `0x40a9e8b0` | octabam SCOPE (as Modwerk's Scope draft reads it) | SCOPE's unit, 37,584 B (end is our sum) | 1.40C | `[emu]` {modwerk-1127} |
@@ -307,6 +318,7 @@ MEMORY page does not show the loss.
 | `0x100ff900` | `0x100ffb30` | Modwerk | DSP stall record | 1.40C | `[doc]` {modwerk-ot-driving} |
 | `0x100ffb30` | ? | Modwerk | timings of the 128 frames before a stall | 1.40C | `[doc]` {modwerk-ot-driving} |
 | `0x100f85a0` | ? | Modwerk Kits / octabam KITS | Kits' battery record (`KCS1`, RESID); same address in octabam | 1.40C | `[hw]` {modwerk-ot-kits} |
+| `0x100f859c` | `0x100f85a0` | octabam CHORDS | the flag 'MIDI trig mode is CHORDS', restored at the first display tick; stock writes `0x100f8598` next to it (width unknown) | 1.40C | `[hw]` {octabam-1202} |
 | `0x100f9710` | ? | Modwerk base 0.8 | `MWLR` stall-lateness record (late frame entries before a stall) | 1.40C | `[doc]` {modwerk-1124} |
 | `0x100f9800` | `0x100fbf00` | Modwerk MIDI Scenes | current bank's packed MIDI scene locks (`SCS2`, 9,984 B) | 1.40C | `[hw]` {modwerk-ot-midiscenes} |
 | `0x100f8600` | `0x100fbdc0` | octabam PLOCKS P2 | current bank's page-2 locks (`P2NV`, 4,752 locks, 14,272 B; was to `0x100fbdf0` before 2026-11-17) | 1.40C | `[doc]` {octabam-1118} |
@@ -359,6 +371,7 @@ MEMORY page does not show the loss.
 | `0x47b48000` | `0x47fff000` | elekloader (core-ar2 0.21) | mods' area, 4.7 MB, starting above stock's USB feedback ring | 1.74 | `[doc]` {elekloader-1125} |
 | `0x47b50000` | `0x47c00000` | Modwerk (own linker) | 704 KiB module area for sets over 128 KiB (includes the shared 128 KiB area) | 1.74 | `[hw]` {modwerk-rytm-1118} |
 | `0x47c00000` | `0x47f00000` | Modwerk (own linker, no send-bus base) | extends the 3.7 MiB area; the send bus's work area otherwise ends at `0x47c00000` | 1.74 | `[hw]` {modwerk-rytm-1118} |
+| `0x47b50000` | `0x47f00000` | Modwerk (Rytm base 0.7.1 and later) | module area of every set, site-built or own linker (3.7 MiB); the send bus's work area ends at `0x47f00000`; a full 15-module set past the old 128 KiB end was flashed and ran (O51) | 1.74 | `[hw]` {modwerk-1202} |
 | `0x47feffbc` | `0x47ff0000` | Modwerk development link | RAM-boot diagnostics (68 B) moved here from the top of the mod area; `ident` names the place | 1.74 | `[doc]` {modwerk-rytm-1118} |
 | `0x800067f8` | `0x80006bf8` | stock / Sidecar 0.5.1.1 | sample layer output S, 128 B per voice; stock's sample_render writes every voice every block, Sidecar's mixer detour zeroes S of voices under a Sidecar machine | 1.73/1.74 | `[emu]` {sidecar-mods-1123} |
 | `0x80005b30` | `0x80005e10` | stock / Sidecar 0.5.1.1 | sample voice records, 92 B per voice; Sidecar clears +40 (playing) and +44..+91 (filter state) of skipped voices | 1.73/1.74 | `[emu]` {sidecar-mods-1123} |
@@ -420,6 +433,7 @@ internal SRAM. Section 7 is the same in 1.41 and 1.42. Synfact's full AUDIO map 
 | `0x40042000` | `0x4004f5c0` | Syntakt MAX (Synthack-OS) | borrowed at startup only: packed module input (54,720 B, zero in stock, also the FPGA bitstream's unpack target); must be all zero again before native init at `0x400004bc` | 1.42 | `[emu]` {modwerk-1129} |
 | `0x47000000` | `0x47020000` | Syntakt MAX (Synthack-OS) | runtime code and BSS of its voice-CPU modules (128 KiB; the mixed probe used 110,340 B); stack depth and aliasing unverified | 1.42 | `[emu]` {modwerk-1129} |
 | `0x8000e8a0` | `0x8000f398` | Synfact FM TONE | scratch in AUDIO's SRAM | 1.42 | `[doc]` {synfact-1120} |
+| `0x8000e8a0` | `0x8000f398` | Synfact FM TONE (study, 2026-12-01) | the 2,808-byte scratch: a 756 B prefix `0x8000e8a0-0x8000eb94` and a 1,028 B high half `0x8000ef94-0x8000f398`; each of the eight FM DTONE voices keeps a context at `0x80000570` (stride `0x708`); moving the prefix or the whole scratch to DDR kept the PCM identical in a benchmark | 1.42 | `[emu]` {synfact-1202} |
 | `0x8000f398` | `0x80010000` | Synfact stereo engine (core-st, samplers-st) | stereo tracks in AUDIO's SRAM (tail checked free on a unit with a probe, 2026-11-10); samplers-st 1.6 layout: R buffers `0x8000f400` (8 x 128 B), R's chain memory `0x8000f800` (40 words), drive state from before L `0x8000f8a0` (40 words), window block staging `0x8000fb50` (560 B, read by eDMA channel 46), R's render filter memory `0x8000fe00`, scratch and fused-multimode buffers `0x8000fe80..0x8000ffff` | 1.42 | `[hw]` {synfact-memprobe} {synfact-1120} {synfact-1123} |
 
 ## Syntakt MAIN SRAM (`syntakt`)

@@ -16,6 +16,13 @@
     <summary>USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular …</summary>
   </entry>
   <entry>
+    <title>Update 2026-12-03: 16 change reports folded, 1 repo added, 2 ignored, I280-I284, SB50-SB51, A126-A128</title>
+    <link href="https://github.com/70b185/Aggregat/commit/5e5fd4d5dc9bee8e8372fa0b11dccb1fa2ba87a8"/>
+    <id>https://70b185.github.io/Aggregat/#commit-5e5fd4d5dc9b</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Digitone Multitrack Sequencer (Mod, Digitone)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitone-multitrack-sequencer"/>
     <id>https://70b185.github.io/Aggregat/#project-digitone-multitrack-sequencer</id>
@@ -408,6 +415,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Update 2026-11-18: 27 change reports folded, 3 repos added, 2 candidates, 5 ignored, I137-I152, SB28-SB30, O33-O36, H41-H52, A72-A78</title>
+    <link href="https://github.com/70b185/Aggregat/commit/03660e90eec56024521bdc1b71df602f6f95ff3c"/>
+    <id>https://70b185.github.io/Aggregat/#commit-03660e90eec5</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: ZIBENS (drum-synth machine) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=zibens"/>
     <id>https://70b185.github.io/Aggregat/#project-zibens</id>
@@ -446,21 +460,5 @@
     <updated>2026-11-17T00:00:00Z</updated>
     <category term="project"/>
     <summary>Elekloader mod that stores delay and reverb locks in sound slots 48-51 of each step (unused by audio machines, but used by machine-pages machines with extra values) and applies the active lock about 1,500 times a second; the higher track wins when two lock the same knob. 0.1 …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: SuperSAW-OT (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=supersaw-ot"/>
-    <id>https://70b185.github.io/Aggregat/#project-supersaw-ot</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A detuned-saw track machine for one Octatrack audio track, for the Modwerk runtime, with six controls (tune, detune, mix, one to seven oscillators, width, level). A public source snapshot and test evidence only: no module or firmware, not ready to install. Before a first unit …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: ms-vis (Model:Samples visualizer) (Tool, Model:Samples)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ms-vis"/>
-    <id>https://70b185.github.io/Aggregat/#project-ms-vis</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An audio-reactive visualizer in one HTML page (Three.js and Web MIDI) that follows the Model:Samples' notes, CCs, clock and program changes; presets, projector mode and video recording. Nothing is sent to the device. Found by GitHub search 2026-11-16. 2026-11-18 (README): out …</summary>
   </entry>
 </feed>

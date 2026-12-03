@@ -408,6 +408,14 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **POLY 1.11 pattern record Bh:** written instead of Ah when a group has UNISON on; one code per group (0 = off, else `1 + (step-1)×7 + spread`) and the same CRC-8; POLY 1.10 and older reject it. `[doc]`
 - **md-st 0.4 on the unit:** see I200 for the CPU readings of PI, TRX and EFM kits. `[hw]`
 
+## SY MnM 0.9 cost model; digikit task facts (OS 1.42, 2026-12-02/03) {synfact-1203} {digikit-f184} {digikit-1203}
+
+- **Big tables miss the AUDIO data cache:** FM+'s 32 KB sine missed on nearly every read; keeping every 16th word (2 KB, interpolated) cut data misses for eight FM+ tracks from about 2,300 to about 200 a block. DENS's 8 KB phase table had the same problem. `[emu]` {synfact-1203}
+- **I-cache:** Machinedrum and SY MnM voices together overflow the 8 KB AUDIO instruction cache (about 1,700 instruction misses a block); modelled peaks for such mixes are 182-198 k against 179 k for the kit validated on the unit. `[emu]` {synfact-1203}
+- **Cost model calibrated on a unit:** instruction words + 30 × (I + D misses) + 15 × writebacks, calibrated on the eight-EFM kit that fits on the unit (mean about 168 k, peak about 179 k); a kit that read 99 % with underruns on the unit scored about 10 % higher. A TYPE change costs one heavy block while its code and tables load (about 205 k for one track, 263 k for a kit change). `[hw]` (calibration) / `[emu]` (model) {synfact-1203}
+- **Tasks:** the MIDI input task (entry `0x40103e0a`) runs at priority 7, above the UI task `0x4000abd6` (p6); its CC handler reaches 8 parameter-row readers. The console task is created only when bit `0x20` of `0x4029a778` is set; the Syntakt has no SampleLoader worker. `[doc]` {digikit-f184}
+- **Hook contexts:** `track_type_store` runs in BgWorker at task level (during project load); the gain-index hook in `0x40097b08` runs only at IPL 5. `[emu]` {digikit-1203}
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

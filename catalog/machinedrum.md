@@ -2,12 +2,13 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-02
+Data last verified: 2026-12-03
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-02), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-02 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.5.0 (tag, 2026-11-27) | v1.5.0 | 2026-11-27 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.10 | 2026-11-27 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
 | **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 (2026-11-25) | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
@@ -109,6 +110,14 @@ _Sources: altstrument (2026-11-01)_
 Four user-machine families for MDX X.20 B: slicer, time stretcher, granulator, modulation effect. Licence: unspecified; distribution: download. Listed by altstrument. 2026-11-16 (RAM MACHINES README): seven machines now, three of them RAM machines that work on live recorded audio; RAM-GR 0.5 freezes the whole slot (about 1.4 s) in HOLD and costs 5,258 cycles on an MKII, 5,918 on an MKI (9 and 8 tracks); only 4 RAM machines can play per pattern on an MKII, 2 on an MKI. The author says the machines were tested a lot; no unit log is published.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), RAM MACHINES README (2026-11-16)_
+
+### Machinedrum USR machines by Drelva
+
+USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular machine from murdenihcam-usr-machines (credited, original kept). Value texts with spaces make the Machinedrum reject a machine at the end of the transfer. One commit, first seen 2026-12-03.
+
+_Related: builds on `mds` (README: packages are MDS 1.1, certified with mds-tools); builds on `murdenihcam-usr-machines` (README: usr/third_party/SMP-G2_mod is a modified SMP-G2 0.6 by murdenihcam) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: README, usr/README.md (2026-12-03)_
 
 ### MoDule (MD Drums)
 

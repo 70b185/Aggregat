@@ -409,5 +409,12 @@ Read once, not checked by a second reader.
 - **Boot check:** the main screen view starts the filesystem check when it opens, only if the filesystem is mounted and the superblock has state 3 or checked word 0. A successful check writes state 4 and checked 1, so a card built with those values boots without "VERIFYING FILE SYSTEM..." and without the FILE SYSTEM OK window. While no modal view is open, a help-bubble overlay sits above the main screen, so the main screen is the bottom of the view list, not always the top. A host that presses NO blindly at "ready" can hit the progress view; the window opens later and takes every panel key until answered (A114). `[emu]` {digikit-1202}
 - **TELOS 0.4:** the view controller's set-dirty routine is `0x4011bc6a`; a TELOS site check ran there. TELOS's link scratch is 512 KB staging at `0x47e80000` and a 640 KB heap at `0x47f40000` (RAM-TENANCY). `[emu]` {telos-1202}
 
+## digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) {digikit-f184} {digikit-f185}
+
+- **Task priorities:** a higher number is more urgent. The MIDI input task (entry `0x4011f08e`) runs at priority 7, above the UI task (p6); its control-change handler `0x4011f5c4` reaches the parameter-row copy and the machine permit readers (gated at run time by `0x429368f2` and a loaded project). BgWorker p2 (TCB `0x43172de4`), the console task p2 (entry `0x400caff0`: it handles `#PLAY_PATTERN` and loads the project, the "task that loads a project" above; queue `0x403a0eac`), Overbridge Automation p5, Request and Rpc p4, MidiAsync and SampleLoaderBgWorker p3. A mod that extends a table these tasks read must write each row under the interrupt mask and make it visible only when complete. `[doc]` {digikit-f184}
+- **Permit table neighbour:** a second interrupt-level reader (`0x400da5ba`) reads a 16-long table at `0x4020f0e8`, which begins 2 bytes before the end of the 28-byte permit table (`0x4020f0ce-0x4020f0ea`); a permit write can change it. `[doc]` {digikit-f184}
+- **Machine list getter** `0x40052a08` (3 callers) builds a private vector at `0x4099ccd4` once from a stock table of 7 longs, sorts it and returns a copy the caller frees. `[doc]` {digikit-f184}
+- **FX page bound:** the FX page descriptor bound is `page > 0x20` (`0x400c898a`). `[doc]` {digikit-f185}
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

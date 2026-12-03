@@ -633,5 +633,18 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **A mute marker is not a mute:** a flag published in ColdFire RAM did not prove the DSP muted VOID; the post-FX mixer cut did (I278). `[hw]` {octabam-1202}
 - **Project files:** stock 1.40C refuses a project file with a key it does not know (error -51) and skips lines that start with `#`, so mod settings go in `#` lines. `[doc]` {modwerk-1202}
 
+## octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) {octabam-1203} {modwerk-1203} {kyoti-1203}
+
+- **Machine signatures:** machine mods mark a track with three bytes at Part + `0x3c` + 30 × track (the NEIGHBOR page-1 bytes 0-2): two capital letters, the first not `P`, then 1. Known: TB (OCTA-303), CX (CX OSC), WV (WAVE), DR (DRUMMER), AB (ANALOG BD), OT (BLKPYRAMD); BLKPYRAMD's park mark is `P` (`0x50`). octabam's HOOKS spec exports the list as `mc_all_sigs`. A mod that rewrites these bytes must recognise every signature (I280, A126). `[doc]` {octabam-1203}
+- **Locks at the trig:** the step handler `0x4009d1e8`, called at `0x400a2d7c` from the sequencer tick (IPL 0/2) for every step of every track, runs a whole step before the trig (345 frames at 120 BPM) and fills one of three pending slots per track (in-use mask `0x46c7fe44[t]`). At the trig the frame interrupt (IPL 5) copies the slot to the trig record `0x80001558 + 32t` (`0x4000bafe`), restores the previous trig's locks (`0x4000c536`, skipped if flags bit 6 is set) and applies the record to `0x80000810 + 72t` and `0x80000a50 + 64t` (`0x4000c5a4`, skipped if bit 3 is set). ORing `0x80000048` into the flags at `0x4000c42c` blocks both and still releases the slot (I281). `[emu]` (timing) / `[hw]` (fix) {kyoti-1203}
+- **Mute and NEIGHBOR chains:** muting a track that feeds a NEIGHBOR does nothing audible; stock cuts at the chain's end (I282). The machine-type byte of track t is at `[0x46c82456] + [0x80000003] × 0x18b2 + 0x8eda2 + t`. `[hw]` {kyoti-1203}
+- **MUTE MODE word:** KYOTI keeps it in a free PERSONALIZE word at `0x800000dc` and widens the boot battery restore from `0x64` to `0x70` bytes (`0x4001f322`), so it survives a power cycle. `[hw]` {kyoti-1203}
+- **FLEX PCM copy:** the stock FLEX reader copies PCM with `jsr 0x40007960` at `0x400041c4`; Modwerk Grain 0.2.0 skips it while Grain renders, and POLY8 detours the same site, so the two cannot be loaded together (I283). `[hw]` {modwerk-1203}
+- **FX id tables in the editor:** the stock FX editor takes its id tables from the lea operands at `0x4003ac28` and `0x4003aa20`; the Modwerk base re-points them to its own tables, and SEQ 0.1.1 reads them there instead of the stock FX2 table `0x400d5fdc`. `[hw]` {modwerk-1203}
+- **Inputs in an FX2 effect:** octabam's VOID reads the physical inputs AB/CD directly for gating and dry blend, without a THRU track (contributor's MKII test images). `[hw]` {octabam-1203}
+- **VOID cost:** Modwerk's VOID 0.1.0 adds about 7.6 DSP points; a fourth instance on one DSP core asked for about 18 % more and was refused (at most 3 per core). `[hw]` {modwerk-1203}
+- **STOP STOP** is `0x400a10fc` (octabam's COMB and WAVE cut their tails there). `[doc]` {octabam-1203}
+- **ColdFire cost of a machine on the Modwerk base:** BLKPYRAMD took 35-42 % of a frame on an MKI, of which the base's write lease was 19-27 points; about 31 % after a multiply rewrite. `[hw]` {kyoti-1203}
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

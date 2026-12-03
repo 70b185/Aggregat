@@ -328,3 +328,5 @@ ignore:
   - 2benten3/Elektron-Controll   # a browser XY MIDI pad for the Syntakt FX track plus a sample and backup manager (Elektroid's protocol ported to JavaScript); a controller and transfer app, no firmware or mod (2026-12-01)
   - tatobox/A4Studio   # a browser tool that copies and reorders Analog Four songs, patterns, kits and sounds between projects over SysEx; a librarian, no firmware or mod (2026-12-02)
   - xdma/DigitaktBridge   # DT Track, an Akai MPC Live III plug-in that plays Digitakt tracks over Overbridge USB; host-side, no firmware or mod for the device (2026-12-02)
+  - fitriacahayakurnia/PPL-D_Kel4_ElektronikModern   # a university software-engineering project (a shop app for small businesses); "Elektronik" in the name only, no Elektron device (2026-12-03)
+  - JayroFadil/PPL-E-Kelompok-1-Elektronik-Modern   # a university group project of the same course; no Elektron device, firmware or mod (2026-12-03)

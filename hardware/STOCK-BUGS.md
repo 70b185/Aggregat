@@ -129,6 +129,18 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open; emulator observation and static reading, not yet checked by hand on a unit
 - **Evidence:** `[emu]` {digikit-1127}
 
+### SB51. A power cut during the working-state dump can bring back new patterns with old kits (Digitone II)
+- **Device and OS:** Digitone II, OS 1.11
+- **Area:** power-fail save, power-on restore
+- **Symptom:** after power-on the working project can mix new patterns with older kits or sounds; a machine change made just before power-off can be missing.
+- **Trigger:** power lost while the power-fail routine is still writing; or power-off right after a machine change.
+- **Cause:** the power-fail dump writes the RAM mirror of the working project in ascending 32 KiB chunks, header first, and the kits sit at 88-99 % of the image. A dump cut short is not detected, because the header's sum covers only the header and the trailer left by an earlier full write still passes. A machine change reaches the mirror only through a queued save job, which may not have run.
+- **Workaround:** SAVE PROJECT before switching off; the +Drive copy is never touched by this path.
+- **Test tip:** when a mod is suspected of losing machine types across power cycles (I284), rule this out first.
+- **Found by:** dn2mk2 (static reading, `docs/poweron-restore.md`, 2026-12-03)
+- **Status:** not shown on a unit
+- **Evidence:** `[doc]` {dn2mk2-1203}
+
 ## Digitone mk1
 
 ### SB6. The stock restart does not wait for the +Drive or drain the panel link
@@ -444,6 +456,7 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Found by:** Modwerk (rytm-emu, from the code)
 - **Status:** stock behaviour
 - **Evidence:** `[emu]` {modwerk-rytm-machines}
+- **Second path (2026-12-01):** scene and performance locks on words 38-41 are stored the same wrong way. The kit lock lists name a word by a stored slot through a map that knows only words 0-37 and gives 0 for 38-41, in both directions (edit and save `0x4000801a`, `0x400080dc`; load and SysEx kit `0x40007fb4`, `0x4000807a`), so such a lock comes back as a lock on the delay's TIME. Modwerk's Rytm bases now supply a map that covers 38-41 in every variant. The power-cycle path has not been run. `[doc]` {modwerk-1203}
 
 ### SB19. A non-sample file on the +Drive hangs LOAD TO PROJECT and later stalls the OS upgrade
 - **Device and OS:** Analog Rytm MKII, OS 1.74
@@ -537,6 +550,18 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Found by:** Modwerk (2026-11-28; the stock lag seen on the author's unit)
 - **Status:** open in stock; worked around in Modwerk's Rytm bases
 - **Evidence:** `[hw]` {modwerk-1202}
+
+### SB50. A USB request appended after a port reset writes through a null tail (Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.73 addresses (the source maps them to 1.74)
+- **Area:** USB device stack
+- **Symptom:** none visible on stock in the source; the emulator's strict mode faults (`pc 0x40005ab6`), and on hardware the write lands in low memory.
+- **Trigger:** a host brown-out or re-plug while a transfer loop is walking the request list; whether it hits depends on timing and code layout.
+- **Cause:** the port reset (`0x40005c3c`) zeroes the list's head (`0x402d7394`) and tail (`0x402d7390`); a loop that was already walking then appends through the zero tail and writes to `52(0)`.
+- **Workaround:** Sidecar 0.5.3 detours the append at `0x40005aaa` and starts a new list when the tail is 0.
+- **Test tip:** a crash after unplugging and replugging USB under load may be this, not your mod.
+- **Found by:** sidecar-mods (emulator strict mode, then the code; 2026-12-02)
+- **Status:** open in stock; worked around in Sidecar 0.5.3
+- **Evidence:** `[emu]` {sidecar-mods-1203}
 
 ## Model:Cycles
 

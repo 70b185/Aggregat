@@ -83,6 +83,11 @@ static map; it is where every platform below lives. Stock's DMA buffers sit just
 | `0x405cd8af` | `0x405cd8b0` | DN2-Rift (v0.27) | ARP OFS IN SCALE switch byte in the stock settings block (dnfw's arpscale byte) | 1.11 | `[doc]` {dn2-rift-1127} |
 | `0x47000000` | `0x47080000` | TELOS 0.4 | link staging during the boot link (inside dn2-cfw's mod area; separate firmware) | 1.12 | `[doc]` {telos-1202} |
 | `0x47080000` | `0x47180000` | TELOS 0.4 | link heap | 1.12 | `[doc]` {telos-1202} |
+| `0x405cd96c` | `0x41218a80` | stock | RAM mirror of the working project (`0x110`-byte header; dumped to eMMC banks at power fail, restored at boot) | 1.11 | `[doc]` {dn2mk2-1203} |
+| `0x405cd858` | `0x405cd85c` | stock | power-on image refused flag | 1.11 | `[doc]` {dn2mk2-1203} |
+| `0x40295b0c` | `0x40295b10` | stock | bank read at boot (0 A, 1 B, -1 none) | 1.11 | `[doc]` {dn2mk2-1203} |
+| `0x42431d44` | `0x42431d48` | stock | power-on header rejected flag | 1.11 | `[doc]` {dn2mk2-1203} |
+| `0x466b8420` | ? | stock | LED shadow bytes (pulse values at `0x466b8456`, flags at `0x466b848c`); stock sends an LED only when its value differs from these | 1.12 | `[doc]` {digikit-f186} |
 
 What this shows (2026-11-11)
 - **On 1.11, `0x46800000` has four claimants**: dnfw (and its fork dn2mk2), cfmod, and armio's transplanted runtime,
@@ -148,11 +153,12 @@ extension and called them free until v0.65.
 | `0x6e0600` | `0x6ee600` | dn2mk2 (v0.65) | PROJECT RAM banks B..D, lists of projects 0..63, 2 copies x 464 sectors (`DN2B`, header last) | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x6f0000` | `0x6f0701` | dn2mk2 (v0.45) | +Drive library extension, entries 2,048..16,383 (`DN2X`); RIFT's map does not list it | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x6f0800` | `0x6ff000` | dn2mk2 (v0.65) | PROJECT RAM banks B..D, lists of projects 64..127 | 1.11 | `[doc]` {dn2mk2-1121} |
-| `0x6ff000` | `0x6ff001` | dn2mk2 / RIFT | the mod's settings sector (`DN2S`; bit 0 DIRECT JUMP) | 1.11 | `[doc]` {dn2mk2-1121} |
+| `0x6ff000` | `0x6ff001` | dn2mk2 / RIFT | the mod's settings sector (`DN2S`; bit 0 DIRECT JUMP, bit 1 AUTO-PREVIEW since v0.80) | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x6ff800` | `0x6ff805` | dn2mk2 (v0.43) | +Drive library folders 64..127 | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x700000` | ? | dn2mk2 / RIFT | +Drive library to the device's end: superblock `DN2L`, index, folders, sample frames | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x7fe000` | `0x7ff000` | TELOS 0.4 | the mod store (2 MB), below `0x800000` against rule A24 (O55) | 1.12 | `[doc]` {telos-1202} |
 | `0x7ff000` | ? | TELOS 0.4 | one project-list sector each | 1.12 | `[doc]` {telos-1202} |
+| `0x40000` | `0x50000` | stock | the two power-fail banks of the working-project image (A at `0x40000`, B at `0x48000`; `COKi` header), inside the stock area above | 1.11 | `[doc]` {dn2mk2-1203} |
 
 Free in dn2mk2 v0.65's map: `0x6C8001-0x6CFFFF`, `0x6D0002-0x6D00FF`, `0x6E0300-0x6E03FF`, `0x6E0500-0x6E05FF` (taken by PERFORM in v0.69),
 `0x6EE600-0x6EFFFF`, `0x6F0701-0x6F07FF`; the gap `0x5D8000-0x5FFFFF` is left alone by both mods.
@@ -277,7 +283,7 @@ DSP56300 X-memory words, written `$xxxx` in the projects' notes.
 | `0x2900` | `0x2db2` | elekloader (dspload-ot 0.2) | core 1's staging for run-time DSP code; doorbell `0xa55a` at `0x2900` (the same layout as octabam's DLCOPY, so the two cannot share a build) | 1.40C | `[emu]` {elekloader-1117} |
 | `0x33da3` | `0x34000` | elekloader (dspload-ot 0.2; TELOS card mods) | shared window (P/X/Y aliased): four slot pairs at `0x33da3`, code gap `P:0x33dab..0x33fff` (597 words); a reverb past its default knobs can reach it | 1.40C | `[emu]` {elekloader-1117} |
 | `0x33f36` | `0x34000` | octabam | reverb guard body and SIDECHAIN_COMPRESSOR hook stubs (end at `0x33ffe` since 2026-11-23, {octabam-1123}), inside the same gap; the next words belong to the FX2 slot at `0x34000` that DARK REV fills; the other free gap is `0x37da3..0x37eff` (I188) | 1.40C | `[hw]` {octabam-1122} |
-| `0x37f60` | `0x37f6f` | octabam (KEYBUS) | per-track key words, rewritten every block: peak at `+0..7`, mean square at `+8..15` (CHARACTER KEY, VOID, VCA160 read them); no stock writer per octabam's ledger | 1.40C | `[doc]` {octabam-1123} |
+| `0x37f60` | `0x37f6f` | octabam (KEYBUS) | per-track key words, rewritten every block: peak at `+0..7`, mean square at `+8..15` (CHARACTER KEY and VCA160 read them; VOID no longer does since 2026-12-02, {octabam-1203}); no stock writer per octabam's ledger | 1.40C | `[doc]` {octabam-1123} |
 | `0x33dcb` | `0x33e55` | octabam (DLCOPY) | the demand-loader copier in the shared window (138 words; `0x33dc3..0x33e4d` in `test/dlspike`) | 1.40C | `[doc]` {octabam-1123} |
 | `0x33e55` | `0x33e70` | octabam (KEYBUS) | KEYBUS's tap code, 27 words, one copy for both payloads (`octabam`, `octabam-verbs`); the loader stub `window_loader` follows at `0x33e70` | 1.40C | `[doc]` {octabam-1123} |
 | `0x7b04` | `0x7bfc` | KYOTI BLACKPYRAMIDS_303 (V1.8BC) | the 303 voice's X run 1, inside SPRING REV's five X records (both payloads); voice Y `$7a5..$feb`, SIDE-CHAIN Y `$7df0..$7fff` | 1.40C | `[doc]` {kyoti-1120} |
@@ -285,6 +291,8 @@ DSP56300 X-memory words, written `$xxxx` in the projects' notes.
 | `0x4840` | ? | octabam (OCTA303 SEAM and other modules' tables) | the stock DJ EQ curve bank, reused for 2,755 words of SEAM tables in remixes that leave DJ EQ out | 1.40C | `[doc]` {octabam-1128} |
 | `0x0207` | `0x0208` | stock | the frame's host bank base (`$2000` or `$4000`) on each core; Modwerk's stream blocks are offsets from it | 1.40C | `[doc]` {modwerk-1130} |
 | `0x7fb0` | `0x7ff0` | Modwerk base 0.8.4 | a record per FX slot for program areas and stream blocks, 4 words a slot (16 slots); inside the range aCiDtRacK calls stock-unreferenced (O50) | 1.40C | `[doc]` {modwerk-1130} |
+| `0x7a92` | `0x7b92` | Modwerk base | FX dispatch tables (128 ids) | 1.40C | `[doc]` {modwerk-1203} |
+| `0x7c04` | `0x7cfc` | BLACKPYRAMIDS_303 (Modwerk-base form, WIP) | X block; overlaps octabam's OCTA303 SEAM row (O50) | 1.40C | `[doc]` {modwerk-1203} |
 
 ## Octatrack ColdFire DDR (`octatrack`)
 
@@ -339,6 +347,7 @@ MEMORY page does not show the loss.
 | `0x100f8f10` | `0x100f8f20` | Modwerk Songbook (draft) | book state (README: 16 B; TESTING mentions a 20-byte record); Modwerk calls `0x100f8f06-0x100f8ffc` free, but it lies inside octabam PLOCKS P2 (O49) | 1.40C | `[doc]` {modwerk-1125} |
 | `0x100fc000` | ? | Modwerk base | diagnostic incident log (`diaglog`: start, base, set, `shed` and other incidents); size not published | 1.40C | `[emu]` {modwerk-1120} |
 | `0x100d38f0` | ? | stock | track recorder control records, 1,096 B per recorder id; stock rewrites six fields about 1.5 times a frame while a track records | 1.40C | `[emu]` {modwerk-1127} |
+| `0x800000dc` | `0x800000e0` | KYOTI MUTE_MODES 0.2.5 | MUTE MODE word (0 = OT) in a free PERSONALIZE word; the boot battery restore is widened from `0x64` to `0x70` bytes at `0x4001f322` | 1.40C | `[hw]` {kyoti-1203} |
 
 ## Analog Four MKII DDR (`analog-four-keys`)
 
@@ -389,6 +398,12 @@ MEMORY page does not show the loss.
 | `0x400a7580` | `0x400a8000` | rytm-mods-src (0013) | caves 14 and 15 in the OS image (claims `0x400a7580-0x400a7738`, `0x400a7e58-0x400a8000`): bus detector, followers and gain | 1.73 | `[doc]` {rytm-mods-src-1130} |
 | `0x40136520` | `0x40137a48` | rytm-mods-src (0013) | caves 20 and 21 in the OS image (claims `0x40136520-0x401366d6`, `0x40137890-0x40137a48`): SHAPER page knobs, the bus pass | 1.73 | `[doc]` {rytm-mods-src-1130} |
 | `0x401b70d8` | `0x401b726c` | rytm-mods-src (0013) | cave22: the bus buffer and detector samples, written each block the shaper runs | 1.73 | `[doc]` {rytm-mods-src-1130} |
+| `0x402d7390` | `0x402d7398` | stock / Sidecar 0.5.3 | USB request list tail and head; Sidecar's `usbq_link` writes them when the tail is 0 (SB50) | 1.73 | `[doc]` {sidecar-mods-1203} |
+| `0x419ca2ac` | `0x419ca2b0` | stock (read by Sidecar 0026) | audio block counter | 1.73 | `[doc]` {sidecar-mods-1203} |
+| `0x8000586c` | `0x80005870` | stock (read by Sidecar 0021) | next block's sample start mask | 1.74 | `[doc]` {sidecar-mods-1203} |
+| `0x80007b44` | ? | stock | reverb return, written each block, read by the return mixer in the next block | 1.74 | `[emu]` {modwerk-1203} |
+| `0x80007c44` | ? | stock | delay return, written each block, read by the return mixer in the next block | 1.74 | `[emu]` {modwerk-1203} |
+| `0x8000fb98` | ? | stock | live FX words (2 B per word, locks applied) | 1.74 | `[hw]` {modwerk-1203} |
 
 ## Syntakt MAIN DDR (`syntakt`)
 

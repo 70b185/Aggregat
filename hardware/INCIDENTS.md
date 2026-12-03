@@ -2320,6 +2320,56 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A125
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
+### I280. VARISPEED wrote 0x50 over other machines' signatures, and WAVE tracks became FLEX (octabam v0.6.2, Octatrack)
+- **Unit:** Octatrack MKII, OS 1.40C, octabam v0.6.2 (VARISPEED from KYOTI)
+- **Seen:** A WAVE track became FLEX after the first 16 steps of a pattern; OCTA-303 and other machine tracks the same.
+- **Cause:** VARISPEED's migration step, run the first time it sees a track, knew only BLKPYRAMD's signature. It took any other machine signature for an old park mark and wrote `0x50` into its first byte (`WV` became `PV`); the Part validator then showed FLEX. The emulator showed two more faults on signing: a PTCH value written into WAVE's first knob, and a signature on a non-FLEX track overwritten.
+- **Fix:** Octabam v0.6.3 (2026-12-02) reverts VARISPEED to v0.6.1. KYOTI's fix recognises signatures by shape (two capital letters and 1) on any machine type and keeps off every machine listed in octabam's `mc_all_sigs`; octabam main pins it but has not released it.
+- **Status:** fixed by revert; the shape fix is emulator only (not flashed); BLACKPYRAMIDS_303's own setup still writes `0x50` on a signed non-BP track
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cause and fix) {octabam-1203} {kyoti-1203}
+- **Rule:** A126 (also A77)
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I281. A muted DT-T tail followed later trigs' locks, and the first fix acted a step early (Mute Modes, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C, KYOTI V1.8BC test images; Modwerk Mute Modes 0.2.4 (a user report)
+- **Seen:** In DT-T mode a muted, still ringing note changed pitch with each later step's PTCH lock (in the emulator 953, 474, 668, 581 Hz).
+- **Cause:** Stock applies each step's locks for every step, not only for trig steps. The first fix (0.2.5b) gated this at the step handler call, which runs one step ahead of the trig (345 frames at 120 BPM), so a track unmuted in the sixteenth before a trig played that trig with the old locks.
+- **Fix:** 0.2.5c gates at the trig's restore and apply flags (detour at `0x4000c42c`) instead.
+- **Status:** fixed; MM025 BC3 passed on the MKI on 2026-12-02; the Modwerk form of the fix has not run on a unit
+- **Evidence:** `[emu]` (cause) / `[hw]` (fix) {kyoti-1203}
+- **Rule:** A91
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I282. Muting a NEIGHBOR chain keyed by a side-chain KEY cut nothing (Mute Modes 0.2.5 work in progress, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C, KYOTI V1.8BC test image MM025 BC1
+- **Seen:** Muting a NEIGHBOR track whose source was a SIDE-CHAIN KEY dropped only its trigs; the audio played on.
+- **Cause:** Two rules combined badly: the chain rule moved the silencing to the chain's source, and the KEY rule handed that source back to stock; stock's cut on a chain source is heard nowhere, because stock cuts at the chain's end.
+- **Fix:** 0.2.5b: a KEY anywhere in a chain keys the whole chain, which then mutes the stock way.
+- **Status:** fixed; MM025 BC2 passed on the unit
+- **Evidence:** `[hw]` {kyoti-1203}
+- **Rule:** A127
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I283. Recording a Grain track into a Flex recorder gave gaps and a click (Modwerk Grain, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C, Modwerk Grain 0.2.0 builds
+- **Seen:** A Grain track recorded into a Flex recorder had gaps and a click.
+- **Cause:** Grain plus stock's FLEX PCM copy ran over the frame budget, so the frame guard skipped about 600 Grain renders a second.
+- **Fix:** Grain skips the stock FLEX reader's PCM copy (the call at `0x400041c4`) while it renders; afterwards 161 skips in about 7 minutes. Grain can no longer sit beside POLY8, which detours the same site.
+- **Status:** fixed in 0.2.0; the final package has not run on a unit
+- **Evidence:** `[hw]` {modwerk-1203}
+- **Rule:** A65
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I284. The working project's machines came back as FM TONE at every power-on (dn2mk2, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 (a tester, 2026-12-01)
+- **Seen:** After every power cycle the active project's machines were FM TONE while its patterns survived; saved projects opened fine.
+- **Cause:** Open. dn2mk2's static read found no mod code on the restore path (the mod's sectors start at `0x600000` and it writes no type). Candidates: a refused image, a power-fail dump cut short (SB51), or a machine change whose queued save job had not run before power-off. A type outside stock's LOAD bound is also reset at restore; dn2mk2 raises that bound.
+- **Fix:** None yet; v0.81 adds a read-only BOOT record so the next occurrence can be told apart, and the gate now checks every machine type through stock's save and restore of the working project.
+- **Status:** open
+- **Evidence:** `[hw]` (report) / `[doc]` (mechanism) {dn2mk2-1203}
+- **Rule:** A128 (also E5)
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

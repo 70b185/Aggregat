@@ -12,7 +12,7 @@ Checks
   - mods and loaders in projects.yml say what was tested (`tested`)
   - every {source-key} cited in hardware/ resolves in hardware/SOURCES.md
   - data/stock-os.yml: devices, project ids and source keys exist; SHA-256 values are well formed and unique
-  - every rule an incident names exists in hardware/AGENT-RULES.md; incident and stock-bug ids are unique
+  - every rule an incident names exists in hardware/AGENT-RULES.md; incident and stock-bug ids are unique; every incident says where its fix was checked
   - no firmware-like binaries are tracked (the repository holds metadata only)
 Exit code 1 on any error; warnings do not fail.
 """
@@ -27,6 +27,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 errors, warnings = [], []
+
+
+FIX_CHECKED = ("unit", "emulator", "source", "not-stated", "open", "none")
 
 
 def err(msg):
@@ -229,6 +232,12 @@ def main(sync=False):
     for block in re.split(r"^(?=### )", inc, flags=re.M):
         h = re.match(r"^### (I\d+)\.", block)
         m = re.search(r"^- \*\*Rule[^:]*:\*\* (.+)$", block, re.M)
+        fc = re.search(r"^- \*\*Fix checked:\*\* (\S+)\s*$", block, re.M)
+        if h and not fc:
+            err(f"hardware/INCIDENTS.md {h.group(1)}: no '- **Fix checked:** ...' line (unit, emulator, source, "
+                "not-stated, open or none; see the file's intro)")
+        elif h and fc.group(1) not in FIX_CHECKED:
+            err(f"hardware/INCIDENTS.md {h.group(1)}: Fix checked '{fc.group(1)}' is not one of {', '.join(FIX_CHECKED)}")
         if h and m:
             for r in re.findall(r"\b([A-G]\d+)\b", m.group(1)):
                 if r not in rules:

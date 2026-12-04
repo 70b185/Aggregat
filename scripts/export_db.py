@@ -321,11 +321,11 @@ for block in re.split(r"^(?=## |### )", itext, flags=re.M):
     h = re.match(r"^### (I\d+)\. (.+)", block)
     if not h:
         continue
-    f = {k.lower(): v.strip() for k, v in re.findall(r"^- \*\*([A-Za-z]+)(?: \([^)]*\))?:\*\* (.+)$", block, re.M)}
+    f = {k.lower(): v.strip() for k, v in re.findall(r"^- \*\*([A-Za-z]+(?: checked)?)(?: \([^)]*\))?:\*\* (.+)$", block, re.M)}
     how = re.search(r"^- \*\*Cause \(([^)]*)\):", block, re.M)
     row = {"id": h.group(1), "group": igroup, "title": clean(h.group(2)), "unit": clean(f.get("unit", "")),
            "seen": clean(f.get("seen", "")), "cause": clean(f.get("cause", "")), "cause_found_by": how.group(1) if how else "",
-           "fix": clean(f.get("fix", "")), "status": clean(f.get("status", "")),
+           "fix": clean(f.get("fix", "")), "status": clean(f.get("status", "")), "fix_checked": f.get("fix checked", ""),
            "evidence": ",".join(sorted(set(EVID.findall(block)))), "sources": ",".join(sorted(set(KEYS.findall(block)))),
            "rules": ",".join(re.findall(r"[A-G]\d+", f.get("rule", ""))), "fact_file": (re.search(r"\]\(([^)]+)\)", f.get("fact", "")) or [None, ""])[1],
            "devices": ",".join(devices_in(f.get("unit", "")))}
@@ -418,7 +418,7 @@ SCHEMA = {
     "research_links": "item TEXT, goal TEXT, via TEXT",
     "participants": "project TEXT, repo TEXT",
     "incidents": "id TEXT PRIMARY KEY, \"group\" TEXT, title TEXT, unit TEXT, seen TEXT, cause TEXT, cause_found_by TEXT, "
-                 "fix TEXT, status TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT",
+                 "fix TEXT, status TEXT, fix_checked TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT",
     "incident_rules": "incident TEXT, rule TEXT",
     "own_mods": "platform TEXT, name TEXT, author TEXT, devices TEXT, version TEXT, path TEXT, tested TEXT, note TEXT, origin TEXT, what TEXT",
     "stock_os": "device TEXT, model TEXT, os TEXT, file TEXT, sha256 TEXT, released TEXT, sources TEXT, pinned_by TEXT, "
@@ -457,8 +457,8 @@ ins("tasks", tasks)
 ins("hypotheses", hyps)
 ins("research_links", links)
 ins("participants", participants)
-con.executemany('INSERT INTO incidents VALUES (' + ','.join('?' * 14) + ')',
-                [[i[k] for k in ("id", "group", "title", "unit", "seen", "cause", "cause_found_by", "fix", "status", "evidence",
+con.executemany('INSERT INTO incidents VALUES (' + ','.join('?' * 15) + ')',
+                [[i[k] for k in ("id", "group", "title", "unit", "seen", "cause", "cause_found_by", "fix", "status", "fix_checked", "evidence",
                                  "sources", "rules", "fact_file", "devices")] for i in incidents])
 ins("incident_rules", incident_rules)
 SB_COLS = ("id", "title", "device_os", "area", "symptom", "trigger", "cause", "workaround", "test_tip", "found_by", "status",

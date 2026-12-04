@@ -34,6 +34,11 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
    - new tag -> update `version` / `last_activity` in `data/projects.yml`
    - changed README/docs -> fold only the changed facts into `data/` and `hardware/` (with source key and date)
    - changed README of a mod -> also check its `features` list (the main things it does, a few short points in our own words) and update it, with `README (YYYY-MM-DD)` in `sources`
+   - a changed entry with a line "fixes waiting for a unit" -> standing task: look in the diff for a unit result for
+     those incidents (release notes, test logs, TESTING.md). If one shows the fix ran on a unit, set its
+     `Fix checked:` in `hardware/INCIDENTS.md` to `unit` and add the date and source key to its Status; a fix that
+     moved from the source to an emulator gate becomes `emulator`; a new fix for an `open` incident gets the value
+     for where it ran. The whole list is in `research/ECOSYSTEM-STATS.md` ("Fixes waiting for a unit").
    - `code-only` entries -> usually nothing to do; look only if the project is one you depend on
    - `ERROR` -> repo deleted, renamed or private: set `status: unreachable` or fix the URL
    - `BACK ONLINE` -> a repo catalogued as `unreachable` answers again (the script checks every such repo once per run with one `git ls-remote`): reread its README, set `status` and the other fields from it (version, last_activity, tested, features), note in `notes` that it was offline and is public again, then store its baseline with `--only <id> --update`. The entry is listed normally again.
@@ -83,7 +88,7 @@ For now a maintainer merges them by hand during manual updates; nothing is taken
    status mark in research/RESEARCH-MAP.md, remove or close the hypothesis or task. Contradicted: add a conflict.
    A failure or a test on a unit (a hang, crash, silence, stall, wrong behaviour, a recovery) also becomes an incident
    in `hardware/INCIDENTS.md` (rule C11), at the end of its group's section (S stock, M mod, E emulator or tool,
-   R recovery and transfer links), not at the end of the file: next free I-number, cause and how it was found, fix, status, evidence. Then
+   R recovery and transfer links), not at the end of the file: next free I-number, cause and how it was found, fix, status, `Fix checked`, evidence. Then
    add a rule to AGENT-RULES.md or add the incident to the rule it confirms, and tag the device-page fact `(I<n>)`.
    A bug in Elektron's own OS (a project writes "stock bug", or it reproduces on the unmodified OS) also goes into
    `hardware/STOCK-BUGS.md` with the next free SB-number (rule C12); stock-bug issues come in with the label

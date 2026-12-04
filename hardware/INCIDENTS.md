@@ -13,6 +13,13 @@ How this file relates to the others:
 - Numbers are permanent. A new incident takes the next free number and goes into its group, so numbers within a
   group are not consecutive.
 
+**Fix checked** says where the fix was last shown to work, so a reader can tell a fix on paper from one on a unit:
+`unit` (the fix ran on a real unit, also as a test build or a RAM boot), `emulator` (emulator, host or simulated
+tests only), `source` (in code, a build gate, a tool or a procedure, not run), `not-stated` (the source says fixed
+but not where it was checked), `open` (no fix yet, or only partly), `none` (nothing to fix: a test, a limit, stock
+behaviour, or the lesson became a rule). When a project later confirms a fix on a unit, raise the value (docs/UPDATING.md).
+The list of fixes that still wait for a unit is in [ECOSYSTEM-STATS.md](../research/ECOSYSTEM-STATS.md#fixes-waiting-for-a-unit).
+
 Evidence levels as everywhere: `[hw]` seen on a unit, `[emu]` emulator, `[doc]` a project's own statement. "Cause
 found by" says whether the cause was measured on the unit, read statically from the code, shown in an emulator, or is
 unknown. Source keys `{â€¦}` resolve in [SOURCES.md](SOURCES.md). The website and `export/aggregat.sqlite` (table
@@ -31,6 +38,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read statically from stock code, not seen on the bus):** after CMD38 the stock busy wait arms the DAT0 edge interrupt before it tests DAT0; a short TRIM that finishes in between leaves a stale semaphore post, so the next TRIM on a really busy card returns at once and the call after it gets no answer. The driver has no timeout.
 - **Fix:** read `PRSSTAT` `0xfc0cc024` before every TRIM and verify read, call only when idle; retry five times; ERASE PAUSED and resume on request (v0.40).
 - **Status:** fixed in the mod; the stock race remains.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dn2mk2-v040}
 - **Rule:** A47
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -41,6 +49,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read statically and confirmed on the project file):** song LOAD `0x400dea6a` copies `count` stored rows without checking it; the project held 21,503 rows instead of at most 99.
 - **Fix:** repair the project (row count at record `+0x147`, storage version 4); mods must keep every count in range.
 - **Status:** stock bug, open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2-oldproject}
 - **Rule:** E3
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -51,6 +60,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (seen on the unit):** the receive buffer is 2 MiB and the receiver does not check the size.
 - **Fix:** keep the container under `0x200000` bytes.
 - **Status:** stock limit.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2mk2-firmware-md}
 - **Rule:** A30, A9
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -61,6 +71,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from stock code, seen on the unit):** with auto-commit the OS posts "upload complete" while the upgrade view is not open yet; the event is lost.
 - **Fix:** upload without auto-commit, then send End(1), which checks the bytes and posts the event itself.
 - **Status:** stock bug, worked around.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dn2-skill-scripts}
 - **Rule:** A21
 - **Fact:** [devices/digitone-2-os111-firmware-map.md](devices/digitone-2-os111-firmware-map.md)
@@ -71,6 +82,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** stock leaves zero-length termination on in the EP0 OUT queue head.
 - **Fix:** size replies a byte short, or clear ZLT when priming.
 - **Status:** stock behaviour, worked around.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A39
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -81,6 +93,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** the stage completes inside the ISR after stock's poll, or stops part-way.
 - **Fix:** a 60 Hz tick finishes a completed stage, or stalls EP0 after 0.5 s so the host resubmits.
 - **Status:** worked around.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A39
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -91,6 +104,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** the controller and PHY keep their state over a soft reset.
 - **Fix:** stop the controller (USBCMD.RS = 0), wait ~50 ms, then reset; 20 of 20 good boots.
 - **Status:** worked around.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A40
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -101,6 +115,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (seen on the unit):** DSP DDR is not cleared at power-on; the emulator zero-fills it and hides this.
 - **Fix:** never read memory you did not write; fill new DDR with `0xFFFFFFFF` in tests.
 - **Status:** hardware behaviour.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-skill-firmware}
 - **Rule:** G8, G9
 - **Fact:** [devices/digitone-2-os111-reference.md](devices/digitone-2-os111-reference.md)
@@ -111,6 +126,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (seen on the unit):** two clients share the USB MIDI port.
 - **Fix:** close Transfer, Overbridge and DNX before a client run; check reply lengths.
 - **Status:** behaviour of the host side.
+- **Fix checked:** none
 - **Evidence:** `[hw]`
 - **Rule:** F7
 - **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)
@@ -121,6 +137,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (bisected on the unit, then read in the controller's reference manual):** the controller has a 64-byte transmit buffer per endpoint. Two back-to-back 512-byte IN packets wedged it the moment the host read them; OUT with two 512-byte packets was fine. Stock does the same thing on purpose: it declares its MIDI IN endpoint as bulk 512 but programs the queue head for 64-byte packets (caps `0x20400000`), as in its audio and Overbridge modes. A first guess (dTD page pointers) was not the cause.
 - **Fix:** the bulk IN queue head is programmed for 64-byte packets while the descriptor keeps 512; the host reads short packets until a frame is complete. Echo then matched from 1 byte to 1 MiB at about 2.3 MB/s each way (DN2) and 2.9 MB/s (DT2), and the emulator now faults an IN transfer whose packets after the first exceed 64 bytes.
 - **Status:** fixed.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {digikit-usbfast}
 - **Rule:** A39
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#usb-transfer-speed-on-the-units-digikit-2026-11-11-digikit-usbfast)
@@ -131,6 +148,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the stock code by elkflash's author):** the restart masks every interrupt and then waits for a serial queue that only those interrupts drain.
 - **Fix:** power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power cycle.
 - **Status:** stock bug, open (SB23).
+- **Fix checked:** open
 - **Evidence:** `[hw]` {elkflash-stall}
 - **Rule:** A23
 - **Fact:** [devices/analog-four-keys.md](devices/analog-four-keys.md)
@@ -141,6 +159,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** digikit's runtime answered at once after the restart, but the firmware was still on its boot intro, which drops stock MidiRpc requests. A boot race, not storage code.
 - **Fix:** after `restart()` the host's first stock RPC waits for the stock service with a read-only probe (up to about 30 s); a write is never resent. digikit's debug log now has event 47 FW_READY, written with the block counter on the first UI-loop pass after boot; hosts wait on it before they send stock MidiRpc requests (2026-11-18, {digikit-1118}).
 - **Status:** fixed in digikit's host (branch `fix/rpc-after-install`); not checked on a unit (stock test H27).
+- **Fix checked:** source
 - **Evidence:** `[emu]` {digikit-1117}
 - **Rule:** C12
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#card-concurrency-upload-phases-and-hot-reload-facts-digikit-findings-133-135-dt2-117-and-dn2-112-2026-11-1617-digikit-f133-digikit-f134-digikit-f135-digikit-1117)
@@ -151,6 +170,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read in the OS 1.74 disassembly):** stock's UI queue send has no full check, so past 1024 waiting messages it overwrites unread ones (pad pressure, keys, a mod's events). The load (BD ANALOG voices, stock pad pressure at 200-290 messages a second) was past what the UI task can serve.
 - **Fix:** none in stock. Live Rec Retrig Fix 0.2.2 frees its slots only after the UI task has taken its message, and drops only its own events past 126 waiting; with lighter load (LQ04, BD ANALOG alone) 145 hits, 0 dropped.
 - **Status:** stock behaviour, open (SB27).
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-rytm-1116}
 - **Rule:** A50
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#modwerk-findings-mkii-and-mki-os-174-2026-11-1617-modwerk-rytm-1116-modwerk-1117)
@@ -161,6 +181,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** leaving DISK MODE reloads every bank except the current one, which keeps its old RAM copy. Seen on the unit; stock behaviour.
 - **Fix:** the loader sends a program change to bank H before it leaves DISK MODE.
 - **Status:** worked around
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octabam-1128}
 - **Rule:** A112
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -173,6 +194,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the start-up code, confirmed by the fixed build on the unit):** the main OS sets CACR `0xa50ce100` / ACR0 `0x4007e020` (`0x40000000-0x47ffffff` cached); the SSI DMA buffers at `0x4e6e7100` are uncached, and UM01 packed their slots with byte-wise reads. A first look at the bootstrap's CACR (cache off) gave a wrong conclusion.
 - **Fix:** read each of the 14 SSI slots once as a 32-bit word (UM02): no lag with busy sequences.
 - **Status:** fixed (Digiwerk 0.3.0).
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dn2-cfw-handoff} {dn2-cfw-usb}
 - **Count scope:** HANDOFF reports 84 reads per frame; the corrected USB technical note specifies 42 uncached SSI reads (14 slots times three bytes), with the table reads cached. The summaries above retain the byte-wise-to-word-wise change without treating those counts as equivalent.
 - **Rule:** A48
@@ -184,6 +206,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from ACR0, measured by the fix):** only `0x40000000-0x43ffffff` is cached; mod state beside the effect delay lines (`0x468xxxxx`) was uncached; ~1,000 accesses per block per voice.
 - **Fix:** copy state to the stack once per block, work there, write it back.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {a4mods}
 - **Rule:** A48
 - **Fact:** [devices/analog-four-keys.md](devices/analog-four-keys.md)
@@ -194,6 +217,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found by new users; the author's unit had storage prepared during development):** R012 mounts an existing sample filesystem but does not create one; stock FORMAT +DRIVE and the resets do not create it.
 - **Fix:** R013 adds SYSTEM > FORMAT SAMPLES; formatting, Transfer capacity (~20 GB) and uploads passed on the unit.
 - **Status:** fixed in R013 (R014 candidate).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {armio-samples}
 - **Rule:** A49
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -204,6 +228,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured with the build's counters):** the TX selector follows RX completion and is no ownership grant; the build bound its queue head to a destination from an older phase.
 - **Fix:** R011 picks the candidate from the current DMA START.
 - **Status:** fixed; endurance unmeasured.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {armio-usb} {armio-r011}
 - **Rule:** C9
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -214,6 +239,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (one-variable probe image on the unit):** `DM(I7, M7) = M4` and similar; the PRM forbids it and stock never does it.
 - **Fix:** move DAG registers through an R register.
 - **Status:** fixed; the encoding gate now refuses same-DAG stores.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dt2-plaits}
 - **Rule:** A33
 - **Fact:** [devices/digitakt-2-dsp-optimizing.md](devices/digitakt-2-dsp-optimizing.md)
@@ -224,6 +250,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (two causes, isolated on the unit):** a selas defect left a nested hardware-loop end compressed; code copied into L2 at run time was not written back from the data cache.
 - **Fix:** `.NOCOMPRESS` around nested loops; cache write-back before running copied code. Ran on send and master 2026-10-30.
 - **Status:** fixed.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {digikit-f91}
 - **Rule:** A45, A28, A41
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#sound-parameters-overdrive-and-run-time-machines-digikit-dt2-117--dn2-112-2026-11-10-digikit-f119)
@@ -234,6 +261,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the loader):** the ColdFire depacks section 7 into a 1 MiB buffer and checks the size only afterwards.
 - **Fix:** keep the decoded section 7 under `0xfffff` bytes.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dt2-lab-capicola}
 - **Rule:** A46
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#sound-parameters-overdrive-and-run-time-machines-digikit-dt2-117--dn2-112-2026-11-10-digikit-f119)
@@ -244,6 +272,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** per-sample accesses to stock buffers in external DDR (`0x8045b3c0`).
 - **Fix:** render into L2 and copy once per block.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {own-dt2-notes}
 - **Rule:** A52
 - **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
@@ -254,6 +283,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not settled ([CONFLICTS O18](CONFLICTS.md)).
 - **Fix:** check the bytes the other cave users leave; prove the cave on a hard run.
 - **Status:** open conflict.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (report)
 - **Rule:** A43
 - **Fact:** [common/memory-maps.md](common/memory-maps.md)
@@ -264,6 +294,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found by a run-time watch and static analysis):** the run was an array that the code fills at run time.
 - **Fix:** two static checks (equal-stride gaps, referenced operands); only 13 runs (4,207 B) pass both.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-caves}
 - **Rule:** D11, A43
 - **Fact:** [common/memory-maps.md](common/memory-maps.md)
@@ -274,6 +305,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** mod code at `0x46000000`, memory stock uses for those samples.
 - **Fix:** v0.8.1 unpacks the mod code into a 64 KB block that a hook at the end of heap init (`0x4010358E`) reserves first.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {synthack-docs}
 - **Rule:** D11
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -284,6 +316,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown (suspected stale voice-slot state or state from an older version's project).
 - **Fix:** none yet; test an old project after every install.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2mk2-reports}
 - **Rule:** C9
 - **Fact:** [devices/digitone-2-machines-sampler-sharc.md](devices/digitone-2-machines-sampler-sharc.md)
@@ -294,6 +327,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the mod's build; fixed in 1.0.1.
 - **Fix:** the STARTUP menu over DIN (~15 min); a release test that installs the next build over USB.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {overtone}
 - **Rule:** A36, C9
 - **Fact:** [common/recovery.md](common/recovery.md)
@@ -304,6 +338,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not stated; the author says not to assume the route is reliable everywhere.
 - **Fix:** power cycle and the startup menu.
 - **Status:** later builds changed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dt2-install}
 - **Rule:** A20, A36
 - **Fact:** [common/recovery.md](common/recovery.md)
@@ -314,6 +349,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** fixed-length source grains became long, the pool filled and every voice ran its worst case.
 - **Fix:** grain length independent of pitch; overlap capped.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {digigrain-skills}
 - **Rule:** A34, D12
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -324,6 +360,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the mixer takes R4 and R8 as arguments; the hook changed R8.
 - **Fix:** preserve every register and flag that code after a hook reads; compare callee registers between stock and the build.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-skill-sharc}
 - **Rule:** G9
 - **Fact:** [devices/digitone-2-os111-reference.md](devices/digitone-2-os111-reference.md)
@@ -334,6 +371,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the L2 instruction-cache line fill over the block's end faults on ECC.
 - **Fix:** whole 32-byte boot blocks (`dspblocks.pad_lines`, `bootblocks.py`).
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-skill-sharc}
 - **Rule:** G9
 - **Fact:** [devices/digitone-2-os111-reference.md](devices/digitone-2-os111-reference.md)
@@ -344,6 +382,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (decoded against stock):** negative shift immediates with zero sign bits in the middle parcel (stock: `023e 7800`); selas's 48-bit `Rn = <sysreg>` put the wrong register (EMUCLK read as LCNTR).
 - **Fix:** stock encodings only; compressed forms for system registers; check the disassembly.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-stall} {dn2-skill-sharc}
 - **Rule:** A41, G9
 - **Fact:** [devices/digitone-2-machines-sampler-sharc.md](devices/digitone-2-machines-sampler-sharc.md)
@@ -354,6 +393,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stored values no longer fit the new layout.
 - **Fix:** stamp old projects' stored values after a layout change.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]`
 - **Rule:** E3, C9
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -364,6 +404,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** r7 scratch `$00-$83` is the per-instance block; above it belongs to others.
 - **Fix:** stay inside the per-instance block.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]`
 - **Rule:** D11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -374,6 +415,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** events posted straight into stock's internal queues.
 - **Fix:** feed the panel parser its own bytes instead.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -384,6 +426,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a mod overwrote data the DSP reads each frame; doing so is safe only for CPU-side bookkeeping.
 - **Fix:** restore only CPU-side state.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {octamax}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -394,6 +437,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a counter past `$7fffff` saturates in `move a,nN`.
 - **Fix:** mask counters to 23 bits.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octabam-traps}
 - **Rule:** A51
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -404,6 +448,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** module state at `X:$2840`, core 1's load-meter counter.
 - **Fix:** move the state.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octabam-traps}
 - **Rule:** D11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -414,6 +459,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown; keeping the activation helper resident fixed it.
 - **Fix:** qualify startup changes after a long power-off.
 - **Status:** fixed; mechanism unknown.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A40
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -424,6 +470,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured):** DMA reads RAM, not the copyback cache.
 - **Fix:** copy a reply through the uncached alias and send it from there.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-ot-traps}
 - **Rule:** A48, A28
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -434,6 +481,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the 15 KB zero run at `0x401087e4` lies in the PROJECT subsystem's RAM (the zero region above `0x400d8000`).
 - **Fix:** larger code goes to a loader-copied area (octabam's loader stub at `0x4010fdf0`).
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]`
 - **Rule:** D11, A43
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -444,6 +492,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit, block timed on DTIM0 over USB MIDI):** three modules did work every block with nothing to do: Ping Pong Loop's four voice gates called the mirror routine for every voice in stock's sample prefetch, Sample Playback Rate walked all eight voices, QPERF ran its handler in full.
 - **Fix:** early returns when idle (a byte of armed voices, "no track has RATE on"): 70.6-71.1 %.
 - **Status:** fixed in the pinned packages; not run alone on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-rytm-idle}
 - **Rule:** A34
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -454,6 +503,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator on the user's export):** the ARP mod sealed a 320-byte carrier for every kit even with default settings, so load checked all 1,664 bindings; the project itself was valid.
 - **Fix:** leave the carrier absent while all thirteen rows are defaults: 81 % fewer emulated instructions for a full serialization.
 - **Status:** fixed offline; wall-clock times on the unit not measured yet.
+- **Fix checked:** emulator
 - **Evidence:** `[doc]` {synfact-lifecycle}
 - **Rule:** E4
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -464,6 +514,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (native replay):** the separate sampler SYN view was not selected when the Machine changed within the audio-track class. Generic notifications redrew the old stock view. Earlier tests manually reselected SYN and hid the missing lifecycle transition. No live capture established that every intermittent popup report shares this cause.
 - **Fix:** R021 defers reconciliation to the existing UI poll, uses native selection and ownership, and avoids modal/selected-trig transitions; included in R022.
 - **Status:** ten native transitions and nine guard cases passed; hardware confirmation pending.
+- **Fix checked:** source
 - **Evidence:** `[hw]` owner symptom; `[emu]` matching defect and fix {armio-r022}
 - **Rule:** C8
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md#sampler-port-lifecycle-findings-dn2-os-111-2026-11-06)
@@ -474,6 +525,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (native replay):** load notification ran the native incremental settings serializer, but the port updated its sample companion only during whole-project serialization. Both prepared working backup and fresh emulated boot retained an empty identity for the loaded slot. The frozen device's actual backup state was not captured.
 - **Fix:** R022 refreshes the working sample companion in that settings worker under the existing project lock, validates owner/UID, and preserves explicit saved checkpoints.
 - **Status:** load, unload, fresh-emulator restore, saved-cache isolation and invalid-state guards passed. Physical reboot confirmation is pending; a frozen worker or interrupted write can still lose pending work. The USB freeze is unresolved.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` owner symptom; `[emu]` reproduced stale snapshot and fix {armio-r022}
 - **Rule:** E5
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md#sampler-port-lifecycle-findings-dn2-os-111-2026-11-06)
@@ -484,6 +536,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found from the tester's unit report, then the code):** the module took byte +20 of the encoder event as FUNC; that byte is set while the knob's own push-button is held.
 - **Fix:** build MBC3 reads FUNC from the stock key table.
 - **Status:** fixed; MBC3 passed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-rytm-modtests}
 - **Rule:** C10
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#modwerk-rytm-modules-and-stock-behaviour-os-174-2026-11-10-modwerk-rytm-modtests)
@@ -494,6 +547,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (open; found by a scripted program-change soak with the load meter and loader diagnostics polled over USB):** the demand loader's BASE/MODULATION transition is the larger factor (only the loader changed between the two images, and the rate fell from about 1 in 6 to 1 in 118); STEM REC and its 18 MiB reserve are not cleared. Candidate for the total freeze: two waits in the frame interrupt with no time limit (the loader's wait before each host word, and stock's spin until the DSP takes the frame's host command).
 - **Fix:** partial (one copy per load). Time limits on the waits and copying a slice per frame are proposed, not made.
 - **Status:** open (HYPOTHESES H22).
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-failures} {octabam-dl}
 - **Rule:** A51, A29 (the soak script appends each reading as it reads it, so a freeze still leaves the record)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-and-octamax-findings-2026-11-10)
@@ -504,6 +558,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (heard on the unit, then traced under the port):** the DSP's AMP envelope restarts from zero at every trig START; with any ATK above 0 a sound that keeps playing across trigs drops to silence and fades back in.
 - **Fix:** hold the DSP at ATK 0 / HOLD INF / REL INF and shape AMP in the machine, as SYNTH MACHINE does (W5).
 - **Status:** fixed from W5. The module README still says "not flashed" (CONFLICTS O22).
+- **Fix checked:** source
 - **Evidence:** `[hw]` {octabam-wavecf}
 - **Rule:** C4
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-and-octamax-findings-2026-11-10)
@@ -514,6 +569,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the code):** patch state at `0x80006a00-0x80007000` lay inside the work buffer of the stock audio-analysis task (`0x80006964-0x80007574`). The crash is not proven to come from this.
 - **Fix:** OCTAMAX_2h keeps all patch state in DDR; the build refuses any operand that points into the buffer.
 - **Status:** fixed, confirmed on the unit 2026-11-09; the crash cause stays open.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {octamax-notes}
 - **Rule:** A43 (data scratch as well as code), A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-and-octamax-findings-2026-11-10)
@@ -524,6 +580,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found from the user's report):** a 43 KB pattern copy ran with interrupts masked and held off the audio frame.
 - **Fix:** copy with interrupts on and publish only the slices that changed. Also fixed in the same round: reloading the current pattern while another was cued let the cued one land anyway.
 - **Status:** fixed, confirmed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-reload}
 - **Rule:** A34
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-and-octamax-findings-2026-11-10)
@@ -534,6 +591,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the exception screen's words, then the code):** the boot's eMMC accessor table had no write function, so marking the bank TRYING called address 0; the record never changed, so every boot retried the same bank. The unit tests had replaced exactly this piece with doubles.
 - **Fix:** core 1.7.1 adds the write function, storage fails closed on a table without one, and an end-to-end test through the production loader reproduces the crash.
 - **Status:** fixed in code; the physical rollback test is pending, and the recovery steps used are not stated.
+- **Fix checked:** source
 - **Evidence:** `[hw]` {synfact-safeboot}
 - **Rule:** C8
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-core-and-smz4-banks-os-141-2026-11-10-synfact-core-synfact-safeboot)
@@ -544,6 +602,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** the stock base-width filter reads Q31 poles from a 508-entry table with a zero tail and indexes up to 1023; Synfact's companion window sat in that tail, so BASE+WDTH of 128 or more read code as poles.
 - **Fix:** core 1.7.2 bounds the index to 508.
 - **Status:** fixed, confirmed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {synfact-core}
 - **Rule:** A43 (zero bytes in an image can be data stock reads)
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-core-and-smz4-banks-os-141-2026-11-10-synfact-core-synfact-safeboot)
@@ -554,6 +613,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** all chorus code ran from DDR; about 5.4 KB of code was fetched per block.
 - **Fix:** 0.2 moved the hot code and kernels into MAIN SRAM (0.2 KB fetched per block).
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {synfact-chorus}
 - **Rule:** A34
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-core-and-smz4-banks-os-141-2026-11-10-synfact-core-synfact-safeboot)
@@ -564,6 +624,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from a user's freeze report, then traced):** the label lookup picked the Monomachine label table by range; BOUNCE (kind 13) read past its end and walked address `0xEE` as a list. The emulator reads low memory as zeros, which hid it (I66 has the gate side).
 - **Fix:** one explicit test per machine kind, a `machines` gate step, and a trap on any non-stock read below `0x40000000` in every emulator step (v0.45). Recovery used: FUNC at power-on, TRIG 2 (EMPTY RESET; the +Drive is kept), then flash v0.45.
 - **Status:** fixed; v0.44 withdrawn.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {dn2mk2-v045}
 - **Rule:** A53
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#dn2mk2-findings-v045-v048-os-111-2026-11-11)
@@ -574,6 +635,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stock pauses the DSP while USB DISK MODE is open. The base's stall watch read that pause as a stalled DSP, and its recovery held the audio stopped. It was never reproduced on a stock unit.
 - **Fix:** the base tells that pause from a stall (2026-11-10); on the owner's MKII the walk, about 10 s in the mode, NO and PLAY now plays.
 - **Status:** fixed on the live base; a flashed base, file copies in the mode and an OS upgrade from the card not yet tested.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-ot-unit-1110}
 - **Rule:** C12
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -584,6 +646,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not found. An offline search ruled out illegal instructions and accesses, parity, FP exceptions, the stack, Elektron's code, timing in digikit's coupled emulator, and digikit's SHARC+ silicon rules (checked on every build, no hit). The one lead: the spring's output is exactly 0 from 1.4 s into FX kill and 78 s after a stop, as at both unit stops [inferred].
 - **Fix:** the spring is shelved; its six builds stay withdrawn. The author stopped blind device tests. The next test build (EEEM, a light morphing reverb in the reverb slot) sends the stock DSP's idle parks to a fault tone whose pitch names the fault (1500 Hz illegal instruction, 3000 Hz parity, 6000 Hz emulation or default handler, 1500 + 6000 Hz abort or stack check; a ~750 Hz buzz or silence is a hang).
 - **Status:** open; the spring stays shelved. The EEEM test build (with the MRB morphing reverb in its place) ran 15 minutes on the unit without a fault (2026-11-17) {dn2-cfw-1122}.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2-cfw-sp02} {dn2-cfw-mr03}
 - **Rule:** A16
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -594,6 +657,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the report and the guard's code):** the frame-time guard left the sample voice out when a block ran short of time, and because a sample voice is retried in every block it came and went block by block instead of stopping.
 - **Fix:** planned for v0.49: render the sample voices first, so time runs out on the heavy synth voices, and keep a dropped sample voice stopped until its next note, as PERC voices already are.
 - **Status:** fix built in v0.49 (2026-11-11): the guard gives the sample voices their time first and keeps a dropped one stopped until its next note; not verified at the unit's real load.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (user report) {dn2mk2-v048} {dn2mk2-v049}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#dn2mk2-findings-v045-v048-os-111-2026-11-11)
@@ -604,6 +668,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found under octabam's emulator after the unit test):** the hit level was scaled from a base read only when a restore bit at `0x80001538` was clear, and on the unit that bit can be set at power-up, so the base stayed 0. Separately, the mod's wrapper of the FLEX voice start passed two arguments where stock's routine `0x4000f450(track, slot, flags)` takes three, so stock read a word of the wrapper's stack.
 - **Fix:** the base is now the lane's VOL; the wrapper forwards all three arguments, and stock's retrigs run.
 - **Status:** fixed; later images (to 78, 2026-11-09) ran on the author's MKII.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {octabam-drummer}
 - **Rule:** G8, C10
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-findings-2026-11-11)
@@ -614,6 +679,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. The author's sampler model plays STRETCH, REPITCH and ONESHOT cleanly with odd stored STRT/LEN words (old 127, 120.00, out of range), so the stored data of the old project is the main suspect; not reproduced.
 - **Fix:** none yet. The author plans two gate steps: projects saved on earlier builds played in the coupled emulator, and every stored control word driven through the DSP code.
 - **Status:** open (2026-11-12).
+- **Fix checked:** open
 - **Evidence:** `[hw]` (user report, not reproduced) {dn2mk2-v049}
 - **Rule:** C9
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#dn2mk2-v049-flex-os-111-2026-11-11-dn2mk2-v049)
@@ -624,6 +690,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (the project's own model, not measured):** the right-hand effects chain was duplicated and ran for every voice. With it gated to sampler voices (R025), the model predicts about 81.7 % of the audio block with 16 voices; it leaves out interrupts, cache, DMA and USB.
 - **Fix:** R025 runs the right effects chain only for sampler voices; R027 keeps that.
 - **Status:** the owner reports R025's audio working, but USB audio has not been checked since R024; the project tells USB-audio users to stay on R012.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (owner report, no timing capture) {armio-r027}
 - **Rule:** A16, A37
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -634,6 +701,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not traced in the source; the module's README now says to remove it only while no track in the Part uses it.
 - **Fix:** a power cycle brought the unit back.
 - **Status:** open; documented as a usage rule. A similar case on 2026-11-14: after FLEX tracks played through FM Synth 0.1.2's wrapper in a 16-module set, a rollback was refused as needs-recovery although no track named a module machine; a power cycle was needed again {modwerk-1114}.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-syntiz}
 - **Rule:** A54
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-and-octabam-findings-2026-11-12)
@@ -644,6 +712,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** after SAVE PROJECT, a cold boot came back with the sound records' spare bytes cleared, and a stock parameter written straight into the kit was lost too; LOAD PROJECT kept both. So the cold-boot path restores from another copy than the saved project file.
 - **Fix:** 0.1.4 (2026-11-13) also writes the data into the working image (`0x406490e8` on 1.54, `0x406480e8` on 1.53), which the unit saves at power-off; the author confirmed on a unit (OS 1.53) that assignments survive a power cycle.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-digiperform}
 - **Rule:** E5, C9
 - **Fact:** [devices/digitakt.md](devices/digitakt.md#modwerk-digi-perform-os-153154-2026-11-11-modwerk-digiperform)
@@ -654,6 +723,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (inferred, not traced):** a quantized REC start left staged at `0x800018be`/`0x800018de` (the QREC branch of REC_POST `0x40005178`). Whether stock alone does this is unclear.
 - **Fix:** FREE LOOP's `stray_guard` stops such a recording; not seen on images 42-43.
 - **Status:** guarded, cause open at the source.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (cause `[?]`) {octabam-freeloop}
 - **Rule:** A40, G8
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-and-octabam-findings-2026-11-12)
@@ -664,6 +734,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the CPU-rendered machines were not counted against any budget, so nothing stopped the load from passing the frame (measured by the fix, not traced further).
 - **Fix:** the base prices each CPU machine, refuses a pick over the limit (CPU FULL) and drops voices at the frame guard; the same set then played on a development build. A busy project may now drop FM Synth notes.
 - **Status:** fixed on a development build; the release base was not run on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1112}
 - **Rule:** A25, A34
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-and-octabam-findings-2026-11-12)
@@ -675,6 +746,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** digikit holds the restart for 2 s, parks the PHY's line (function control through ULPI_VIEWPORT) while the controller is stopped and spaces switches at least 3.5 s apart. That made the failure rarer, not absent, so the take-over is off by default since 2026-11-13; with USB CONFIG set to USB MIDI (no switch) the fast transfer was fully reliable.
 - **Later (2026-11-14):** over longer runs failures also came on release; the line stayed at SE0 and after a controller reset VBUS-valid read 0. The USB clock comes from the ULPI PHY, so a PHY link that dies at the stop freezes the controller's USB side; why the stop kills it is open. Parking the PHY made failures about ten times more frequent (1 in 15 against 1 in 76 to 1 in 200), and neither the stock controller reset nor a stop/hold/restart revives it. digikit deleted the take-over and now adds a bulk OUT endpoint to USB AUDIO/MIDI at boot, with no mode switch (ran on a DT2 and a DN2, 2026-11-13).
 - **Status:** avoided (take-over deleted); cause open.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (cause `[?]`) {digikit-f123-hw} {digikit-f123-bulk}
 - **Rule:** A55
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#usb-take-over-failures-and-card-speed-digikit-2026-11-13-digikit-f123-hw-digikit-f126)
@@ -685,6 +757,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in digiemu):** 0.25 gave each new MIDI note a free voice, so released notes piled up on all eight voices, and each kept looping silently for good: the envelope value it read (`fw_amp_env`, in fact the filter envelope, S20) settles near -135 dB, so the voice was never switched off. digiemu counted only about 1 % more render instructions for the pile-up; the extra 8 % on the unit is likely memory and cache traffic of six streaming samples, which the emulator does not model.
 - **Fix:** 0.26 ended a released voice below -72 dB of that value, which cut sounding notes and was withdrawn (I89); 0.30 switches a voice off by the real amp envelope (below -90 dB for 64 blocks). Not yet re-checked on the unit.
 - **Status:** fixed in the emulator; unit re-test open.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (load and lag) / `[emu]` (cause) {digicmi-026} {digicmi-037}
 - **Rule:** A34, A59
 - **Fact:** [devices/digitakt.md](devices/digitakt.md#digi-cmi-on-the-unit-os-154-2026-11-12-digicmi-026)
@@ -695,6 +768,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured timing, DSP side inferred):** at START and at a program change one frame interrupt runs 475-585 Âµs (a frame is 362.8 Âµs), so the next one enters late. A log of entry times showed: 128-149 Âµs late, the unit catches up; 155-223 Âµs late, it skips one frame and runs on; both stalls entered 149 and 155 Âµs late. A USB capture adds 25-30 Âµs to the START frame and moved it onto that boundary; adding 60 Âµs to every frame interrupt without a capture moved it past and caused no stall. Inferred: the ColdFire's transfer chain is still sending when the DSP starts its next frame.
 - **Fix:** octabam's FRAME GUARD holds an entry 110-190 Âµs late until it is 190 Âµs late, so the DSP skips one frame cleanly; with it 32 first STARTs and 192 program changes ran without a stall at 20 channels. A first version mis-reduced the lateness after a skip and still stalled in a long program-change soak; corrected 2026-11-13. Not measured: what the skipped frame does to sounding audio; an MKI.
 - **Status:** guarded; on a test image with extra load, 7 of 16 STARTs froze the whole unit 8.2 s later (not seen on shipping images, open).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (timing) / `[?]` (DSP-side mechanism) {octabam-frameguard}
 - **Rule:** A56
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#frame-interrupt-timing-and-midi-scenes-octabam-2026-11-13-octabam-frameguard)
@@ -705,6 +779,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the log, the author's own diagnosis):** the player read the card from AERIA's UI tick; stock does its card work in its own card task.
 - **Fix:** v32 switched the player off (plan: read in the card task, or preload the file into RAM); starting the screensaver no longer stalls.
 - **Status:** worked around.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (freeze) / `[?]` (mechanism) {aeria-log}
 - **Rule:** A57
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -715,6 +790,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (not found):** moving PT2399 to another block of core 1's X memory (`X:$2000`) stopped it.
 - **Fix:** a build that survived 12 rounds of the trigger and 30 random swaps; PT2399 shares memory with BBD, HAIL and AURORA, so those pairs are refused; BBD removed in v0.9.3.
 - **Status:** worked around; cause `[?]`.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {aeria-log} {aeria-changelog}
 - **Rule:** A58
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -725,6 +801,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found on the unit):** the engine wrote into the half of its output DMA buffer that was about to play.
 - **Fix:** the engine fills the other half; noise through the loop then arrived with one delay at all 16 positions.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {aeria-log}
 - **Rule:** A58
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -735,6 +812,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the reports, then reproduced in the gate):** the BUF lock never reached the voice; the page LEDs were never claimed because FLEX REC turns its own page without passing PAGE to stock.
 - **Fix:** v0.53: a locked step's voice gets the locked buffer, and FLEX REC lights page LEDs 42-49 in stock's scheme; new gate steps fail on the build before.
 - **Status:** fixed in v0.53, gated in the emulator; unit confirmation asked of testers.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (user report) / `[emu]` (gate) {dn2mk2-v053}
 - **Rule:** A19
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -745,6 +823,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read in OS 1.13):** the OS copies the browser's sound into its own preview buffer (two take turns), and preview notes read that copy, not the sound the mod handed out.
 - **Fix:** One-Shot 0.17 writes the track's knobs (not the key) into the buffer that holds the copy on each tick.
 - **Status:** fixed; flashed on the unit 2026-11-13.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {model27-sample017}
 - **Rule:** A64
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -755,6 +834,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured in digiemu, then found by disassembly):** 0.26 ended a released voice when the core export `fw_amp_env` fell below -72 dB, but that value is the filter envelope; it fell to -135 dB while the output stayed constant (S20).
 - **Fix:** 0.28 removed the switch-off; 0.30 switches a voice off only after the real amp envelope (`0x4199ed64 + 8v`) stays below -90 dB for 64 blocks.
 - **Status:** fixed in the emulator; unit re-test open.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (dead stops) / `[emu]` (cause and fix) {digicmi-037}
 - **Rule:** A59
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -765,6 +845,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (not confirmed; not reproduced in digiemu, which does not run in real time):** likely audio overload; the meter already reads 85-94 % and the time synth cost about 1,160 instructions per voice per block.
 - **Fix:** 0.31 cut the time synth's cost by about a third.
 - **Status:** open; not re-tested on the unit.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (freeze) / `[?]` (cause) {digicmi-037}
 - **Rule:** A34, A44
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -775,6 +856,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the code):** a remainder (`rems.l`, about 20-35 cycles) on every output sample of every voice; digiemu's instruction profile counted each as one instruction.
 - **Fix:** 0.32 truncates once per held value and skips voices that are off (divisions from about 48 to 16 per voice per block).
 - **Status:** fixed in the emulator; unit re-test open.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (lag) / `[emu]` (fix) {digicmi-037}
 - **Rule:** A34
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -785,6 +867,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (reproduced in digiemu once tested in ping-pong):** the voice's end flag (voice + `0x29`) stays set in ping-pong, so on release the gain stage ramped to 0 while the playhead ran on; earlier tests used FWD.L and checked only the playhead.
 - **Fix:** 0.36 clears the flag when the voice leaves the loop.
 - **Status:** fixed in the emulator; unit re-test open.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (seen) / `[emu]` (cause) {digicmi-037}
 - **Rule:** A59, A31
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -795,6 +878,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (reproduced on the guard instructions in the emulator):** the buffer setup at startup set the reservation ownership flag even with no audio, and both project entry guards refuse while it is set.
 - **Fix:** a candidate that leaves the buffer keys out of the pool during save, rebuilds empty reservations after load, and lets stock's recovery save to slot 128 through.
 - **Status:** fixed in a coupled emulator run; not on a unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (user report) / `[emu]` (cause and fix) {dt2-lab-sketch}
 - **Rule:** C9
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -805,6 +889,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the source; the project file was not inspected):** the 1.16 version can leave identity markers in sample rows H124-H127; R1 needs them empty and hides the buffers when the reservation fails.
 - **Fix:** none yet; use a new project.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (user report) / `[?]` (cause) {dt2-lab-sketch}
 - **Rule:** C9, E3
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -815,6 +900,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (reproduced in ot_emu with stock's check, then on the unit):** VECTOR packed SPAN into a byte's top bits, so SPAN 8-12 stored 0x80 or more; stock's Part check counts that as bad, and at boot the battery restore runs before the base has its modules back, so VECTOR's wrapper around the check did not apply (SB22).
 - **Fix:** 0.3.2 moves SPAN's top bit to a free bit of the next byte and rewrites old bytes; the bank stayed intact on restart.
 - **Status:** fixed; a power cycle on the flashed base not tested.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-vector}
 - **Rule:** A60, E3
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -825,6 +911,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the code, not read on the unit):** a restore makes all modules live in one pass and the board binds Sidechain's key-bus slot on a later tick, so Air Chorus's buffer took the block before the key bus was counted and every later pick failed.
 - **Fix:** the base counts live controllers that no slot holds yet; host-tested only.
 - **Status:** fixed in source; not run on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (seen) / `[doc]` (cause) {modwerk-ot-noroom}
 - **Rule:** G8
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -835,6 +922,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** the stock block already takes about two thirds of its time, and the unit costs about three times the emulator's instruction count (EMAC latency, cache refills).
 - **Fix:** voices hand-scheduled in assembly; BD ANALOG offered on three tracks only.
 - **Status:** limited by design.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {modwerk-rytm-analogbd}
 - **Rule:** A34
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -845,6 +933,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (unknown):** a boot from flash was not tried.
 - **Fix:** waiting 3 s before the first note (0 of 7).
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-rytm-amp}
 - **Rule:** A40
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -855,6 +944,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the code):** CC Names' hook at `0x40030daa` reads d2; Digi Perform called that site as plain C with d2 unset.
 - **Fix:** 0.1.4 sets d2 and a4 as stock's caller does; checked in the emulator.
 - **Status:** fixed.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` {modwerk-digiperform}
 - **Rule:** A62
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -865,6 +955,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the code, then reproduced in the emulator):** to free room in the resident reserve, the module binder had been moved into the storage appended after the MAIN image. Startup clears and reuses that storage once the resident copy is done, so the call from the machine loader jumped into wiped memory. The opcode audit and host tests passed because neither modelled the clearing, and the test fixtures filled the event lists directly instead of calling the binder.
 - **Fix:** core 1.8.1.1 puts the binder and dispatcher back in resident memory; the builder now refuses startup entries that are not resident, and a new emulator test clears the appended storage and reproduces the exception at the same address as a negative control. 1.8.1.1 boots and plays on the unit. A failed bank may stay marked TRYING, so send it again and check the versions in System Info.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {synfact-main-opt}
 - **Rule:** A42, C8
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -875,6 +966,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** the busy-unit guard judged the stopped load, which is 15-25 points below the playing load, and did not count the picked machine's own cost.
 - **Fix:** the guard now adds the machine's price and judges a stopped unit by its last playing load ("WAS BUSY PLAYING").
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1114}
 - **Rule:** A65
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -885,6 +977,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown (the module, the recording or the development base); six recordings on 2026-11-14 ended normally.
 - **Fix:** none yet.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1114}
 - **Rule:** C11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -895,6 +988,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (partly found on the unit):** DSP core B reached P:`$268` in its first track and stopped, and core A waited at P:`$a3` for good. Frame overrun, the copy alone, its destination, the stack and a stale X word were ruled out; the mechanism is unknown (the emulator port runs one core and cannot show it).
 - **Fix:** the loader's copy (DLCOPY) moved from the frame head (P:`0x76`) to the frame end (P:`0x342`); 12 of 12 runs with 251 loads were clean on 2026-11-15.
 - **Status:** fixed for this case; one stall without loader activity (a 564 Âµs program-change frame, the next entry 205 Âµs late) and one whole-unit freeze stay open. May explain part of I57.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octabam-1115}
 - **Rule:** A66, A56
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#findings-2026-11-1415-kyoti-reload-octabam-dlcopy-modwerk-kyoti-reload-clyps-octabam-1115-modwerk-1115)
@@ -905,6 +999,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (open):** the code was present in the cache but read as zeros through the uncached alias. The same package on a twin without the base change ran clean, so the base change is suspected.
 - **Fix:** none yet; Amiga 0.3.0's later RAM trial rolled back clean.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1115}
 - **Rule:** C11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#findings-2026-11-1415-kyoti-reload-octabam-dlcopy-modwerk-kyoti-reload-clyps-octabam-1115-modwerk-1115)
@@ -919,6 +1014,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Later (2026-11-22):** commanded boots sent while the DSP was stalled mostly froze or fell back to the flashed image, which neither the boot screen nor the ring fingerprint shows (only the running image's name does); 39 commanded boots from units whose DSP was counting all came back. `[hw]` {octabam-1122}
 - **Later (2026-11-27):** the boot-screen stop came again once in 170 REMIX SWITCH self-boots on an idle unit, after the switch had begun resetting the USB controller; see [I231](#i231-remix-switch-self-boots-came-back-without-usb-or-stopped-on-syncing-project-or-the-boot-screen-octabam-octatrack-mkii). `[hw]` {octabam-1127}
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1116}
 - **Rule:** A2, A40
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-remote-and-more-stock-sites-os-140c-2026-11-1416-octabam-1116)
@@ -929,6 +1025,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** a stock multi-part dump releases the MIDI lock between its parts while its SysEx state at `0x413db244` stays set; the mod's try-send took the lock in such a gap and put its own message inside the dump.
 - **Fix:** 0.5.0 sends only while `0x413db244` is zero, checked before the try-lock and again while holding the lock, with the wait bounded at 2 s.
 - **Status:** fixed in 0.5.0 (emulator).
+- **Fix checked:** emulator
 - **Evidence:** `[emu]` (cut and fix) / `[doc]` (symptom) {sidecar-mods-1116}
 - **Rule:** F8
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#sidecar-050-and-rytm-firmware-050-mkii-os-174-2026-11-16-sidecar-0516-sidecar-mods-1116)
@@ -939,6 +1036,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator, envelope run block by block):** the mod sent the note-off at once; the OS chained it with the note into one batch, and the amp envelope ignores an end that comes in the trig's own block, so with GATE on the note stayed in hold. The project's notes had claimed the preview no longer held, without a check.
 - **Fix:** One-Shot 0.18 / model27 0.66 records the note and raises the voice's end flag (+0x3c) in the first block without a trig, and hooks both releases (pad `0x4001d0fc`, TRIG keys `0x40019c84`); flashed from the live page 2026-11-15: taps stay short, held keys sound until let go.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {model27-chips}
 - **Rule:** A67, A31
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md#pads-preview-notes-and-the-shared-sine-model27-notes-60-and-66-main-os-113-2026-11-12-model27-preview)
@@ -949,6 +1047,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (reproduced in Unicorn with the native routines):** several, each hidden by a test double: the opening guard did not know MainScreen's six normal child views; a view pushed by the mod is composed and ticked synchronously before the push returns, so the mod's tick closed its own new view; and stock's deferred view cleanup (`0x40100ea4`) clears its pending flag after the visibility call, losing a close raised by a tick during that call, so a closed view stayed in the list and blocked ARP.
 - **Fix:** ARP 1.10.4 selects its page before the push; core 1.8.2 clears the flag before the visibility call (same 18-byte window). Tests now run the native push, compose, tick and cleanup instead of stubs.
 - **Status:** fixed in the emulator; the owner's panel confirmation is outstanding.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptoms) / `[emu]` (causes) {synfact-1117}
 - **Rule:** C8
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-findings-sequencer-kit-slots-views-mixer-os-141-2026-11-1416-synfact-1117)
@@ -959,6 +1058,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found on the unit, then in the code):** the trig LEDs read the step through their own accessor `0x4008b734`, not the patched sequencer sites; and a power cycle without a save restores kits from their mirror slots, which are only re-encoded when `KitActive::kitChanged` (`0x40172250`) runs after a native kit edit.
 - **Fix:** build 3 patches the accessor as a fifth site; build 10 calls `kitChanged` for the playing kit after each mode change (checked in Unicorn, not yet on the unit).
 - **Status:** LEDs fixed on the unit; mirrors fixed in the emulator only. 2026-11-25: Synfact core 2.9 found that the KitActive object the fix reached (`0x40a38b18 + 0x378d8`) is in pattern memory, not KitActive; the real one hangs off the application object (pointer `0x444e23f4`, KitActive at `+0x130`), so the vtable check kept the build-10 path from running. Playhead 1.3.1 on core 2.9 (host API 20) uses the real object; host and emulator only {synfact-1126}.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {synfact-1117}
 - **Rule:** E5, A31
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-findings-sequencer-kit-slots-views-mixer-os-141-2026-11-1416-synfact-1117)
@@ -969,6 +1069,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the emulators):** a loader that fills a mod's replayed stock instructions from the running OS reads the flashed core's or companions' patches instead; the OS also changes some image data before the load point (1,238 bytes on the Digitone from `0x4018fefc`; Octatrack data in `0x400b9000..0x400e2324`).
 - **Fix:** the build descriptor carries a stock shadow of every range the flashed build writes (ABI 1.2), and the core keeps a copy of the OS image made before the OS runs.
 - **Status:** fixed in the emulators; the Digitone poc loaded each mod kind on a unit on 2026-11-15 (OS 1.44).
+- **Fix checked:** unit
 - **Evidence:** `[emu]` (crash) / `[hw]` (later loads) {telos-ot-1117}
 - **Rule:** A69
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#telos-and-dspload-ot-boot-order-card-mount-run-time-dsp-code-os-140c-2026-11-1416-telos-ot-1117-elekloader-1117)
@@ -979,6 +1080,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (render with real audio in octabam's ot_emu):** at a switch the engine hard-kills each silenced voice (`0x40006820`), with no declicked release. Stock's change lands on step 0, where most tracks trigger and restart in the same frame; the jump lands mid-pattern, so a ringing track with no trig there is simply cut.
 - **Fix:** V7.2.2 calls stock's note-off `0x40008f84(t)` for every track the switch will silence, about a tick before it (the DSP's own fade). The author: "the pattern change pop seems to be fixed" (2026-11-15).
 - **Status:** fixed; stock probably pops the same way in the rarer case (H32).
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (pop, fix) / `[emu]` (mechanism) {kyoti-1117}
 - **Rule:** C4, A58
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -989,6 +1091,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the code):** Clyps hid its window by unlinking it; the window manager `0x4005829c` finds a free slot by the linked bit (`+32` bit 5), so a SETUP window opened during the peek was built into Clyps' own slot. A plain press of the current page also reached stock, which toggles SETUP. The UI gate missed it: its screen shots were stock's page layer only, never the composed screen.
 - **Fix:** CL36 hides the window by its visible bit (`+32` bit 0) and brings it to the front (`0x400117b4`) on return; CL37/CL38 also hide the SETUP window's edges and re-push Clyps' key layers after a peek. The gate now compares the screen as composed (`0x40013abc` into `[0x400b9710]`). Passed on the unit in KYOTI V1.8C (2026-11-15).
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {kyoti-1117}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -999,6 +1102,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (write watch in the emulator):** three routines paint each tab, each with its own active-track test (`0x4004bd48` lower half, `0x4003fed8` upper half, `0x40044804` status mark); the first probe had listed the other writers too, but only one was redirected. Renders that called a painter alone did not show the mark.
 - **Fix:** all three tests redirected (CLYPX, all good on the unit the same day); renders now call the whole per-pass routine `0x40052200`.
 - **Status:** fixed.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-clyps-scope}
 - **Rule:** A31
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -1009,6 +1113,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the code):** the "MIDI tracks shown" flag `0x80000012` is a long; a byte read returns its high byte, always 0. The emulator gate passed because its fixture project loaded with the audio tracks shown. RELOAD_FROM_PROJECT's `rl3_arm_n` has the same byte read (reported, status not stated).
 - **Fix:** read as a long (CLYP7); a gate scenario on a project that loads with the MIDI tracks shown.
 - **Status:** fixed in Clyps; open in RELOAD_FROM_PROJECT as far as the source says.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {kyoti-clyps-scope}
 - **Rule:** D13
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -1019,6 +1124,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the build scripts):** a later composite build re-ran the base builder without a name and rewrote the same output file; the code (mainos) was the intended one, the name and the reported syx hashes were not. The card `.bin` is ELUP-obfuscated, so the name cannot be read there.
 - **Fix:** build the composite without rebuilding the base, and check the "OS VERSION will read" line and the syx hash against a fresh named build before reporting.
 - **Status:** fixed in the procedure; three earlier reported hashes were relabelled.
+- **Fix checked:** source
 - **Evidence:** `[hw]` {kyoti-1117}
 - **Rule:** A6
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -1029,6 +1135,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit, recordings against the host core):** the device did what the design said: Sub shifted the centre's naive sawtooth two octaves down, which brings as many overtones as fundamental (its reset every 15 ms a buzz), and the pitch-tracked high-pass moved down with it and let 4-8 dB more aliasing through. Recordings matched the host core within 0.6 dB in third-octave bands, so every proof (interpreter, Unicorn bit-exact) had passed.
 - **Fix:** a listening page of seven sub variants; the maintainer chose an extra naive sawtooth two octaves down through a 2-pole low-pass at the note, added after the high-pass (MAXSAW 0.2); on the unit "sub klingt jetzt gut" (the sub sounds good now). Released in 0.69, flashed from the page with every card.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {model27-maxsaw}
 - **Rule:** A58
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md#maxsaw-punch-and-the-output-stage-model27-notes84-modelcycles-os-113-2026-11-16-model27-maxsaw)
@@ -1039,6 +1146,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (by design):** the mod must write stored trigs to be heard (stock's Euclidean mode plays a separate pattern and never touches stored trigs), and 0.5.0 treated leaving as keeping.
 - **Fix:** 0.5.1 "generate and apply": YES writes only with grid recording on (flag byte `0x417e320c`), FUNC + YES is the only way a take stays, and changing track or pattern, closing or turning RECORD off restores the original (NOT APPLIED). 0.6.0 played on the unit: works. 0.7.0 adds a pending-take dot and makes YES after a revert bring the same take back.
 - **Status:** fixed; 0.7.1 passed on a unit 2026-11-17 {trig-seedr-1118}.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {trig-seedr-1117}
 - **Rule:** C11 (a usability fault, no safety rule)
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#trig-seedr-05-07-grid-recording-lock-lanes-redraw-cost-and-first-unit-passes-mkii-os-174-2026-11-16-trig-seedr-1117)
@@ -1051,6 +1159,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Later (2026-11-20):** Modwerk found the same shape on another unit on base 0.7.8 (11 modules; SC Ringmod restored at two starts, refused for "module memory" at the next two, and a one-package sync refused the same way). There the cause was a DSP claim meeting a delay buffer: SC Ringmod 0.2.1 claims the key bus, and the base counts a module effect's whole FX2 block as a delay buffer; the refusals began when Air Chorus sat on T5 FX2. The module pool was far from full (161,344 of 786,432 bytes), so the refusal was right but its name was wrong. This unit's records do not line up with that, so I129 stays unconfirmed; the other candidate is the dropped effect line of I154. Base 0.7.10 is to give the case its own refusal code. `[hw]` (field log) / `[emu]` {modwerk-1120}
 - **Later (2026-11-21):** base 0.7.10 refuses that case as `RUNTIME_BUFFER` (12), its message names the FX2 slot to move (T1, T5 or T7), it counts reviewed buffer extents so E-Verb, Mini Verb, BBD Delay and Vibrato there no longer cause it (Air Chorus still does), and a refused restore logs which check refused and how much module memory was in use, so the next such field record can tell the causes apart. `[doc]` {modwerk-1121}
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (field records) {modwerk-ot-beta-1116}
 - **Rule:** C11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-2026-11-1617-modwerk-1117-modwerk-ot-kits-modwerk-ot-midiscenes-modwerk-ot-beta-1116)
@@ -1063,6 +1172,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Later (2026-11-20):** a Micro Timing 0.1.1-experimental trial on a RAM-booted development twin (OS 1.40C, 2026-11-19, about 180 s, no crash, stall or skipped track) ended with its automatic rollback refused (`needs-recovery`); the cause is not stated. The unit came back on the flashed base `c889442d` with the same 24 kept modules and no trace of the trial. On 2026-11-18 (flashed base `931a91bd`) removing the module was refused (loader refusal 11, `RUNTIME_UI_OPEN`) while TRACK TRIG EDIT's key layer was up, even after leaving the list for the grid; after a power cycle with the menus closed it went. `[hw]` {modwerk-1120}
 - **Later (2026-11-21):** the Micro Timing case had a second cause: with a module's page open when the trial ended, the base counted the module's own change to the stock page as a use, so Undo stayed refused even after the page was closed and only a power cycle helped (USB unplug did not). Base 0.7.10 judges the page as it will read once the module is out; with the page still open Undo waits, and after closing it `device -- recover` finishes without a restart (MKII, MICRO T highlighted in TRACK TRIG EDIT, 2026-11-19). `[hw]` {modwerk-1121}
 - **Status:** worked around; open for the site's sync dialog.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1117}
 - **Rule:** A54, A2
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-2026-11-1617-modwerk-1117-modwerk-ot-kits-modwerk-ot-midiscenes-modwerk-ot-beta-1116)
@@ -1073,6 +1183,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in rytm-emu):** stock's preview routine `0x400a0dac` puts the sample in slot 129 with TUN and FIN at rest (`0x4000`); the mod read FIN at rest as RATE 0 and scaled the step to 0.
 - **Fix:** 0.5.1 plays any voice whose sample slot is 128 or above at 1x, forward. The author's unit (SU02, from RAM): previews at RATE 0, +63, -64 and with an LFO on RATE all at normal speed.
 - **Status:** fixed in 0.5.1.
+- **Fix checked:** unit
 - **Evidence:** `[emu]` (cause) / `[hw]` (fix) {modwerk-rytm-1116}
 - **Rule:** C11
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#modwerk-findings-mkii-and-mki-os-174-2026-11-1617-modwerk-rytm-1116-modwerk-1117)
@@ -1083,6 +1194,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the coupled emulator):** the mute followed the existence of a take, not whether the FLEX track was playing. DSP play positions could not tell when a FLEX note ends, because a FLEX voice's take keeps looping silently after its release.
 - **Fix:** v0.57 mutes the SRC only while a FLEX voice has its note on (frame trigger words 34/36, bit per voice) and its LEVEL is above 0, with a 300-frame (about 0.2 s) hold; stopping or muting the FLEX track or MUTE OFF gives the SRC back. Gated in the coupled emulator (`mute`, `flexplay`).
 - **Status:** fixed in v0.57 (emulator); no unit result yet. Remaining: a long gap between FLEX notes un-mutes the source.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom, tester) / `[emu]` (fix) {dn2mk2-v057}
 - **Rule:** A8
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#rift-v04-organ-and-dn2mk2-v057-flexmute-os-111-2026-11-16-dn2-rift-v04-dn2mk2-v057)
@@ -1093,6 +1205,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (the author's statement):** the mod missed TRK's release (it did not read the release the way the firmware does).
 - **Fix:** 0.5 reads TRK's release as the firmware does, and as a safety net ends the view 2 s after the last TRK key, colour change or track change. 0.5 tested on a unit by the author.
 - **Status:** fixed in 0.5.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (fix tested; where the fault was seen is not stated) {ledcolors-1117}
 - **Rule:** C11
 - **Fact:** [devices/digitakt.md](devices/digitakt.md#led-colours-mod-on-the-unit-os-154-2026-11-16-ledcolors-1117)
@@ -1103,6 +1216,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (suspected by the project):** BEND's glide can feed a long-ringing body.
 - **Fix:** none yet; workaround BEND 10 or less, or raise DAMP. A fix is planned.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[?]` (owner's report; the notes do not say unit or emulator, likely a unit) {dn2-rift-v04}
 - **Rule:** C11
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#rift-v04-organ-and-dn2mk2-v057-flexmute-os-111-2026-11-16-dn2-rift-v04-dn2mk2-v057)
@@ -1113,6 +1227,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (unknown):** ruled out: hook arguments, interleaved DIN bytes (the send routine masks interrupts), release with a different note, ARP page vs engine bytes, the engine maths. Suspects: sequencer notes left after STOP; a release path (release-all `0x4003bc0e`) that bypasses the note-off hook; the worker sharing RTOS priority 1 with a stock task, making timing cases likelier on a unit than in the emulator.
 - **Fix:** none known; a proposed guard clears the track's engine notes while stopped with no keys held.
 - **Status:** open (morriess removed its notes from the repo on 2026-11-16; DigiArp now lives in the elekloader Mod Shop).
+- **Fix checked:** open
 - **Evidence:** `[hw]` (author's known issue) / `[doc]` (analysis) {drummode-1117}
 - **Rule:** C11
 - **Fact:** [devices/digitone.md](devices/digitone.md#drum-mode-and-digiarp-notes-leds-record-modes-pages-os-144-2026-11-1416-drummode-1117)
@@ -1123,6 +1238,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the mod's track colour replaces the theme's red everywhere, including the quick-mute view.
 - **Fix:** 0.7 shows the stock mute colours while TRK + FUNC is held; track colours return when FUNC is released.
 - **Status:** fixed in 0.7 (0.9 tested on a unit by the author).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {led-colors-1118}
 - **Rule:** C11
 - **Fact:** [devices/digitakt.md](devices/digitakt.md)
@@ -1133,6 +1249,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (the project's analysis):** a division by an empty chord list; the chord MODEs use a sixth per-scale table, built in RAM at run time, which v0.58 did not extend when it added two scales to the five stock tables.
 - **Fix:** v0.58 pulled from the patcher the same day; v0.57 is the latest again and the code is reverted on main. A fix (chord lists extended, plus a chord-MODE gate test still to write) is on a branch.
 - **Status:** open (withdrawn)
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2mk2-v058}
 - **Rule:** A8, A16, A72
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -1143,6 +1260,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** THRU left the whole mix routed through the analog FX block.
 - **Fix:** TEST37c makes THRU a full bypass (filter off, stock routing kept, no CPU at THRU).
 - **Status:** fixed in TEST37c (tried on the author's unit; "much better"); heavy sets not proven.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {stpm-1118}
 - **Rule:** A73
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1153,6 +1271,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the project keeps the six stock machines, which with the rest of the OS already count about 74 % against the CPU Lim default of 70 %.
 - **Fix:** v1.4.1 sets the default to 80 % (a user who had chosen 80 % now reads 70 % and must step it on). New projects start with EMPTY on all six tracks.
 - **Status:** fixed in v1.4.1.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (user report) {mcte-1118}
 - **Rule:** A65 (judge a load budget by the playing load, and know the baseline before setting a limit)
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -1165,6 +1284,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Later (2026-11-20):** probable cause found on the unit on pattern H02: after a pattern pick with BANK or PTN one of the firmware's permanent views stays on top of the main view stack. It draws nothing, but the mod asked for the top view and drew only while the parameter page was on top, so the DRUM pages were empty and the strip was gone. Drum Mode 0.8.3 walks the view stack past that view; the page-switch case is still to be checked on a unit. The lesson is then not "redraw on a page change" but "find your page in the view stack; do not assume it is the top view" (A79 again: H02, not A01). `[hw]` (symptom on H02) / `[emu]` (cause) {drum-mode-1120}
 - **Later (2026-11-22):** in the unit test of 0.10 the lane strip no longer disappeared while switching pages. `[hw]` {drum-mode-1123}
 - **Status:** fixed (0.8.3; the page-switch case passed on the unit with 0.10)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {drum-mode-1118}
 - **Rule:** C11 (a candidate general rule, if a second case appears: "a mod that draws over a stock page must redraw when the page changes, not only when its own content changes")
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -1175,6 +1295,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the stock VCA (`0x400a9430`) cuts the level in a trig's block and jumps at the attack. TONE's chain does that to TERRA's output, which runs on through the trig without a reset.
 - **Fix:** TERRA 0.2 clears voice `+0x34` and `+0x38` only for the VCA call and restores them before PUNCH; the VCA ramps from its last level each block. Unicorn retrig check at DECAY 127/60/30: gain never dips toward zero, largest step a frame 0.0014/0.0064/0.0190.
 - **Status:** fixed in TERRA 0.2 (release 0.72); heard on the unit: "no more clicks". SWARM's version of the fix is on a branch, not tried on a unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {model27-1118}
 - **Rule:** A75
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -1185,6 +1306,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** at boot stock concatenates all 64 stock samples into one blob in MAIN DDR from `0x4584f2c5`; past 84 s of audio in all it runs over the 64 KiB resident core at `0x46000000`. The core's guards checked each slot on disk and parsed the blob only after stock had built it. Reproduced in Unicorn for both OS versions (first overlapping write in stock's memcpy while copying slot 17).
 - **Fix:** core 2.0.1 no longer calls the stock builder; it streams each sender page from eMMC with 5 KiB of scratch, and draws waveforms on demand.
 - **Status:** fixed in 2.0.1 (prototype booted with the same 64 samples on the owner's unit; the final 2.0.1 not stated on hardware)
+- **Fix checked:** source
 - **Evidence:** `[hw]` (crash and prototype boot, owner's report) / `[emu]` (cause) {synfact-1118}
 - **Rule:** A34, D11 (a repeat of I20 at the same address)
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1195,6 +1317,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the module used bits 0-1 of byte 40 of each audio track record, which is the low byte of the one-shot trig mask (steps 1-8). The check that called the byte unused ran on a project with no one-shots on steps 1-2. The switch counted any two FUNC presses, chords included.
 - **Fix:** PATTERN-layer mutes moved to a side file `pmute.work` (STORE client 11, 512 B, CRC-32) plus a 48-byte battery copy at `0x100fbdc0`; projects saved under 0.4 load no PATTERN mutes and keep their one-shots; a pattern copy no longer carries PATTERN mutes. The switch now drops a pending FUNC press once the panel row states show another key. The gate now seeds one-shots on steps 1-2.
 - **Status:** fixed on main 2026-11-17 (emulator gate, 16 checks); the fix not yet flashed
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (MKI over REMOTE) / `[emu]` {octabam-pmute-1118}
 - **Rule:** A43, A77
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1205,6 +1328,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** core 1.1's kit data (191 B) ran into the last 48 B of the kit record that the base's project archive uses; saving a kit-data module zeroed the archive.
 - **Fix:** base `8650bb8a` ends core's kit data before the archive (`KIT_ROOM` 146, one byte of the package); a check refuses an overlap.
 - **Status:** fixed in 8650bb8a (KR17 passed on the same unit)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1118}
 - **Rule:** A78
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -1215,6 +1339,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** at startup the stock Euclidean view's track-editor cache is unset; the module read the track from that cache.
 - **Fix:** read the track through the stock Euclidean view's own accessor (S117); confirmed on the unit.
 - **Status:** fixed in S117
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1118}
 - **Rule:** A40
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -1225,6 +1350,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the current kit's index is a 32-bit word; the build read its top half, which is 0, so it always used kit 1.
 - **Fix:** read the whole word (ME09); reproduced and cleared in rytm-emu with kit 2 current.
 - **Status:** fixed in ME09
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` {modwerk-rytm-1118}
 - **Rule:** A51
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -1235,6 +1361,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a project load replaced the base's effect map; a module that stayed on its handle was left unnamed, so the save dropped its line. Found from the diagnostics and reproduced in a host test.
 - **Fix:** base 0.7.9 names every module that stays on its handle and gives legacy projects the catalogue's handle.
 - **Status:** fixed in 0.7.9, not yet tried on a unit; may explain I129
+- **Fix checked:** source
 - **Evidence:** `[hw]` (diagnostics) / `[doc]` {modwerk-ot-1119}
 - **Rule:** C9
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1245,6 +1372,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the module read `0x460d16e8` as the first row shown (stock's is `0x460d1c64`), and judged CUE from its own key count, which a missed release left stuck. Found on the unit, diagnosed in the emulator. The MIDI stop is unexplained. An earlier build had marked the bank bit `0x100b14ce` instead of the arrangement bit `0x100b14d1`; the emulator caught that, the host test could not.
 - **Fix:** the stock row variable, and CUE state read from stock.
 - **Status:** two fixed; the MIDI stop open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-ot-1119}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1255,6 +1383,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the page lookup skipped over BOUNCE's machine number, so STAT got PAR's page, PAR got DYN's and DYN read past the table. Found from the testers' reports; the 57-step gate had no check for which knob reaches which parameter.
 - **Fix:** v0.60 finds each Monomachine machine's page by an explicit test; a new gate step `mnmpages` checks that each type's page record is its own.
 - **Status:** fixed in v0.60 (gated; unit report pending)
+- **Fix checked:** source
 - **Evidence:** `[hw]` {dn2mk2-v061}
 - **Rule:** A8
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -1265,6 +1394,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found by the author, read from the listing):** a multiply in the DSP engine had its operands in an order the assembler silently encodes as the signed-by-unsigned `mpysu`, so the sample was read as unsigned.
 - **Fix:** operands reordered (builds of 2026-11-15, tested and flashed on the unit); the build script now refuses a DSP listing with an `mpysu`-encoded multiply or with unassembled lines.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {aeria-1120}
 - **Rule:** A41
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1275,6 +1405,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (likely, read from code; not confirmed on the unit):** at a cold start core 0 started the ESAI and lined its output rings up with the converter before core 1 set the shared PLL; the PLL lock then stalled it, and the eight output words could sit shifted in the converter's slots (a shift of two puts main on the main jacks and unused words on the headphones). A RAM boot runs with the PLL already locked, so no bench test could see it. Also found: AERIA's MKII headphone left and right were swapped against stock.
 - **Fix:** v0.9.5-beta (2026-11-19): the engine waits for a host flag raised 20 ms after core 1 and the PLL are set; the MKII phones order follows stock (right in word 4). Simulator-tested only; the simulator does not model the cold-start clock. The owner's check: cold power-on, sound on main and headphones; if still silent, listen on CUE (main there means the slots are still shifted).
 - **Status:** open (fix not yet run on the unit)
+- **Fix checked:** open
 - **Evidence:** `[hw]` (silence) / `[?]` (cause) {aeria-1120}
 - **Rule:** A40
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#aeria-os-repair-facts-mkii-v095-beta-2026-11-19-aeria-1120)
@@ -1285,6 +1416,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read in OS 1.13):** the set reaches the voice target at once, but the audio side smooths every target per block, and CHORD reads the smoothed word. The OS snaps the smoothing state only when a note brings another sound, not for a live note on the track's own sound. A second bug found while reading: a degree pressed while another was held released the wrong root.
 - **Fix:** after each SHAPE set, Chord Joy also writes the smoothing state of that parameter before the note's event; the sounding root is tracked. The fixed build passed on the unit the same day.
 - **Status:** fixed (confirmed on the unit 2026-11-19)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {model27-1120}
 - **Rule:** A80
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md#chord-joy-the-keyboard-slot-parameter-writes-and-smoothing-model27-notes87-modelcycles-os-113-2026-11-19-model27-1120)
@@ -1295,6 +1427,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from code, shown in the emulator):** the frame guard renders voices in ORDER and leaves out, then steals, those that no longer fit. ORDER was newest first (inherited from dn2mk2 v0.29), so new and re-struck notes took the DSP time ahead of held ones.
 - **Fix:** v0.11 marks a voice released at its note-off until its next note and orders all released voices after all held ones; an emulator test holds two notes under a melody with the clock squeezed to about three voices.
 - **Status:** fix gated in the emulators 2026-11-19, no unit result yet; the REUSE case did not reproduce at the emulator's CPU level. More held notes than the DSP can run still lose the oldest.
+- **Fix checked:** emulator
 - **Evidence:** `[?]` (user report; a unit is implied but not stated) / `[emu]` (fix) {dn2-rift-1120}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -1305,6 +1438,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the project's notes):** the Cycles' mute only holds back the sequencer's trigs; the GATE drone plays without a trig.
 - **Fix:** v1.9 ends the drone on mute (FUNC + track or latched mute) and fades its reverb tail in about a second; unmute starts it again.
 - **Status:** fixed in v1.9 (emulation only, not yet played on a unit)
+- **Fix checked:** emulator
 - **Evidence:** `[?]` (user report; unit not stated) {mcte-1120}
 - **Rule:** A81
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -1315,6 +1449,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. Freezes while stopped after this walk were read earlier as OS upgrades or USB DISK MODE seen by the freeze watch, but this one was playing and kept its base.
 - **Fix:** none yet. Modwerk's test: on 0.7.9 with that set, play, repeat the walk and read the log.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` (field record) {modwerk-1120}
 - **Rule:** A29
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1325,6 +1460,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in ot_emu after each report):** the voice asked the UI Part, which stock moves about 7 ticks before the switch, so the outgoing track changed a step early; a note's gate was worked out a step ahead from its own pattern only; and GATE was read from the live SETUP byte, which stock re-stages only at the track's trig (0 after a load).
 - **Fix:** read stock's per-track Part pair, re-time a tied note from the next pattern's first steps, and read GATE from the scheduled pattern's Part. OCTABAM43 passed all checks; the same code is in KYOTI V1.8BC FINAL (2026-11-19). All three bugs were in the earlier FINAL too.
 - **Status:** fixed (confirmed on the unit in the octabam form, not in V1.8BC itself)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-1120}
 - **Rule:** A82, A79
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18bc-a-dsp-voice-per-core-part-changes-paste-paths-os-140c-2026-111719-kyoti-1120)
@@ -1335,6 +1471,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from code):** the 303 machine is stored as FLEX in the machine bytes plus a signature in NEIGHBOR's bytes; a page paste writes one machine's twelve bytes and the machine byte, never the signature.
 - **Fix:** hooks at the page copy core, the page paste and the page UNDO set the machine before stock writes. The rebuilt image behaved as intended on the unit, 2026-11-19.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-1120}
 - **Rule:** A77
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18bc-a-dsp-voice-per-core-part-changes-paste-paths-os-140c-2026-111719-kyoti-1120)
@@ -1345,6 +1482,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown; the author could not repeat it, and an ot_emu replay of the steps ran normally in every variant.
 - **Fix:** none; if it comes back, record the steps and build a diagnostic image.
 - **Status:** open (seen once)
+- **Fix checked:** open
 - **Evidence:** `[hw]` {kyoti-1120}
 - **Rule:** A29
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1355,6 +1493,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the port's probe):** LOCK EDIT's hold hook kept the lock popup closed but returned before stock's hold handler cleared the key's hold bit; the release toggles the trig while that bit is set.
 - **Fix:** the hook clears the bit itself and still keeps the popup closed; a gate holds again for 400 ms and checks that the step survives.
 - **Status:** fixed (port gate; a unit re-run is not stated)
+- **Fix checked:** source
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause) {octabam-1120}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-sequencer-and-editor-modules-mkii-tooling-os-140c-2026-111720-octabam-1120)
@@ -1365,6 +1504,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from code, shown in the emulator):** a power-up restores the project from battery RAM and never parses `project.work`, and the mode table was in DRAM. The QUICK MUTE exit treated the passing mode as a pick.
 - **Fix:** the table moved to 8 bytes of battery RAM; a step out of TRACKS, QUICK MUTE or DELAY CONTROL never overwrites a track's mode. ACCLOOP15 passed switching, save, reload and a power cycle on the MKI.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octabam-1120}
 - **Rule:** A40
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#octabam-sequencer-and-editor-modules-mkii-tooling-os-140c-2026-111720-octabam-1120)
@@ -1375,6 +1515,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown.
 - **Fix:** none; workaround: boot the image again (REMOTE command 3) after each loader phase, which restarted the count without a power cycle.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1120}
 - **Rule:** A51 (related: I57, H22)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1387,6 +1528,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Later (2026-11-22):** narrowed on an MKII: with MODULATION loaded, 5 of 7 runs stalled with DARK REV on 8 tracks, 1 of 6 on 4 tracks, 0 of 2 on 1 track; with SPECTRUM loaded instead, 0 in 25 cycles; a stock-effects image without the demand loader, 0 in 60 STARTs. Two of the diagnostic builds were invalid because their window stubs sat inside DARK REV's buffer ([I188](#i188-window-stubs-placed-inside-dark-revs-buffer-stopped-the-dsp-octabam-test-images)). The ColdFire frame interrupt stops with the DSP (it does not go on, as written above). `[hw]` {octabam-1122}
 - **Later (2026-11-23):** MODULATION counts as loaded while a track uses it and for 10 s after the last one stops. Suspected, not confirmed: DARK REV's inits (about 800 instructions each, four on core B) fall in the START frames beside the loaded block; the guard's cells and resume path are ruled out. v0.5 ships with the stall as a known fault. octabam-verbs (no stock DARK REV) and octabam-bus (no demand loader) cannot meet it this way, but neither was run against it. Open: whether CHARACTER, SHATTER or SIDECHAIN_COMPRESSOR do the same. `[hw]` / `[?]` {octabam-1123}
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1120}
 - **Rule:** A56, A51 (related: I57, I110)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1397,6 +1539,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from code, reproduced in a host test):** the machine binder returned early for a bank with no machines and never set the registry active. The LFO3 page hooks still ran, but every provider lookup was skipped while the registry was inactive, so LFO3's ids fell through to stock's fallbacks. Every earlier test had at least one machine in the bank.
 - **Fix:** core 2.1.2 drops the early return; an empty registry gets valid storage before it becomes active. A host regression and a Unicorn test with two module-only banks cover it, with the old core as a negative control.
 - **Status:** fixed in 2.1.2 (the owner ran the old and the new core with the LFO3-only bank and confirmed the fix on the unit, 2026-11-19)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {synfact-1120}
 - **Rule:** A83
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1407,6 +1550,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** the 303 is stored as FLEX, so FLEX to BLKPYRAMD is FLEX to FLEX for stock, and stock's machine commit re-stages a track's live machine bytes only for PICKUP; otherwise they follow at the track's next trig after a real machine change, or at a Part apply. The voice played FLEX's live values (VOL = FLEX's TSTR byte: OFF gives silence). The project's checks seeded the bytes before PLAY, so none caught it. The same was in V1.8BC FINAL.
 - **Fix:** after a machine commit on the current Part, call stock's seed when the stored machine is FLEX and set the track's Part pair to `0xff`, but not while the track still carries the old Part's note. `KY18BC RC2` passed every item on the unit, 2026-11-20.
 - **Status:** fixed in RC2 (not yet promoted; waits for RC3)
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octatrack-kyoti-fw-1121}
 - **Rule:** A85
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
@@ -1417,6 +1561,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from code):** the LIVE erase calls a separate MIDI twin of the audio worker; the fix had only hooked the audio one. The emulator showed the bug on the FINAL and RC1 images once a MIDI case was added.
 - **Fix:** one shared rule behind two hooks, one per worker (240 B). `KY18BC RC2` passed every MIDI and audio item on the unit, 2026-11-20; promoted the same day.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {octatrack-kyoti-fw-1121}
 - **Rule:** A84
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
@@ -1427,6 +1572,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** the 303 rides on a hidden stock FLEX voice. After the switch the frame's renderer for the track stays the 303's until the track's next trig, and it handed the hidden voice to stock's sample renderer, which played it for about 300 ms. Present since V1.8BC FINAL.
 - **Fix:** while a track that was a 303 waits for its trig (also when it yields at a cued Part switch), render stock's idle record instead. RC3 carries it.
 - **Status:** fixed in the emulator; RC3 not yet flashed
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` symptom, `[emu]` fix {octatrack-kyoti-fw-1121}
 - **Rule:** A85
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
@@ -1437,6 +1583,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (emulator):** which meaning a parked byte had (PTCH or QUAN) lived only in RAM and was forgotten at every Part apply, so the next poll read the PTCH park as QUAN (PTCH +12 = `5/4`), and that value was then saved with the Part. Present in every FINAL VARISPEED, VARISPEED_EMUS and KYOTI. A follow-up probe found that VARISPEED parked PTCH in NEIGHBOR's spare bytes, which BLACKPYRAMIDS_303 also used: PTCH was lost or changed, a track that had been a 303 entered VARI at `5/4`, and a real 303's signature could break. A flag in bit 7 was also zeroed by stock's Part validator on every load.
 - **Fix:** VRG3 keeps VARISPEED's state in four Part bytes nobody else uses, each below 128, with the meaning in the bytes; older projects are migrated at first sight, and VARISPEED never touches a 303 track. Confirmed on the unit in RC1 (VARI entry, QUAN across a save, a project from the old build, a 303 beside VARI), 2026-11-20; promoted.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {octatrack-kyoti-fw-1121}
 - **Rule:** A77, A60
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
@@ -1447,6 +1594,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** (1) after a descriptor change only the UI tick could switch the USB controller back on (host test); (2) not proven: the base started its host deadline when it set the controller's run bit and never checked that the controller attached.
 - **Fix:** a one-second fallback in the frame interrupt re-enables the controller; later the base checks attach, suspend and reset after three seconds and offers the descriptors once more if VBUS is valid and the port stayed disconnected. Release base 0.7.12 then passed eight trials (2 to 20 channels, Track 8/Master twice), Keep, a power cycle and a restore from the card.
 - **Status:** fixed in 0.7.12 (the retry itself did not fire on the unit; it runs in a controller model only)
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` {modwerk-1121}
 - **Rule:** A88, A55
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-bases-0710-0712-unused-module-cost-usb-audio-as-a-module-os-140c-2026-111921-modwerk-1121)
@@ -1457,6 +1605,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (by elimination):** the macOS USB log showed the browser opening the vendor interface about 200 ms before the test tool; the site's link undoes an unfinished trial when a paired page reconnects. The log does not show an Undo command from the browser.
 - **Fix:** with the browser closed, Main + Cue passed three times in a row and all six layouts recorded; Modwerk's guide says to close paired tabs before a native USB Audio trial, and the site now leaves another session's USB Audio trial running when the unit reconnects.
 - **Status:** worked around
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1121}
 - **Rule:** A88
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-bases-0710-0712-unused-module-cost-usb-audio-as-a-module-os-140c-2026-111921-modwerk-1121)
@@ -1467,6 +1616,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the base released the module's DSP engine for good while the trial was still open.
 - **Fix:** base 0.7.10 keeps the module ready to come back until the trial is kept or rolled back, while still giving its DSP room to the trial. Release candidate on an MKII: the kick measured -19.3 dBFS on T4 before and after a 60 s trial that removed Analog BD and added Vibrato.
 - **Status:** fixed in 0.7.10
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1121}
 - **Rule:** A54
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-bases-0710-0712-unused-module-cost-usb-audio-as-a-module-os-140c-2026-111921-modwerk-1121)
@@ -1477,6 +1627,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (partly found):** before removing a departing track machine the loader checked its stock menu definitions as they read with the machine still patched in, so it saw the machine as still in use. The log did not name the reference that blocked.
 - **Fix:** the loader now judges a departing machine's menu entries as they will read after its stock handlers return, and still checks cached callbacks and every Part live. Five later VECTOR trials (stopped and after playback, three builds, the release candidate included) rolled back normally.
 - **Status:** fixed in the 0.7.11 release
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1121}
 - **Rule:** A54
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-bases-0710-0712-unused-module-cost-usb-audio-as-a-module-os-140c-2026-111921-modwerk-1121)
@@ -1487,6 +1638,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (narrowed):** the base's DSP manager began changing which effects the DSP held while the bank and Parts were still loading: at the stall core 0 had bound SPATIALIZER and the manager waited for core 1's SPRING REV bind, with the incoming effect map not yet published. Why the frame edge went missing is open.
 - **Fix:** a gate that continues open requests but starts no new plan until the whole effect map is loaded (base 0.7.11). On 0.7.11 two restoring boots loaded with no extra DSP packet or commit; shipped 0.7.10 did not stall in two tries either but made the same residency changes the stall trace had shown.
 - **Status:** fixed in 0.7.11; the stall itself did not reproduce on 0.7.10
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1121}
 - **Rule:** A89, A56
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-findings-bases-0710-0712-unused-module-cost-usb-audio-as-a-module-os-140c-2026-111921-modwerk-1121)
@@ -1497,6 +1649,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (reproduced in the emulator, also on a blank card):** the list page replaces the stock key handler and compared key ids with the Digitakt II values (YES 10, NO 12, RIGHT 15). An empty list passes only NO to the stock handler. On the Syntakt the firmware key index 12 is YES and NO is 13 (decoder table `0x401d7a48`), so NO was swallowed with every other key.
 - **Fix:** key ids and flag bits per device in the device file (Syntakt YES 12, NO 13, RIGHT 17, LEVEL push 48); an empty list now swallows only YES and RIGHT and passes every other key to the stock handler; the build refuses a device file without the key table. A test compares the ids with the stock decoder table.
 - **Status:** fixed; the fix ran in the emulator, a flash of the fixed build is not reported as the cause check
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause) {digikit-1121}
 - **Rule:** A86
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#digikit-on-a-syntakt-unit-section-7-packed-bootstrap-stage-key-ids-card-capacity-write-guard-os-142-2026-111921-digikit-1121)
@@ -1507,6 +1660,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the store reused the Digitone II range (sectors `0x800000-0x2e1a000`, made for the 32 GB part the emulators model), but the unit's eMMC is the 1.82 GiB part (`0x3a4000` sectors, the smallest the firmware's part table lists; the table is not enforced at boot).
 - **Fix:** a fixed 512 MiB store at `0x200000-0x300000`, above every stock sector (below `0x180000`) and below the smallest listed capacity, checked at boot against the driver's capacity getter; INFO and HEALTH show the capacity. On the unit the new store took uploads, listing and removal, and a content module ran from it.
 - **Status:** fixed (confirmed on the unit)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {digikit-1121}
 - **Rule:** A87
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#digikit-on-a-syntakt-unit-section-7-packed-bootstrap-stage-key-ids-card-capacity-write-guard-os-142-2026-111921-digikit-1121)
@@ -1517,6 +1671,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the project's notes):** v0.63 built +24 dB into such takes because GAIN +24 had matched a take to its source by ear on the owner's unit; that number had been judged on another firmware, not on the mod build that shipped it.
 - **Fix:** v0.65 builds in +12 dB (`TRK_HW_DB` 12); users who set FLEX tracks to GAIN -12 are told to set them back to 0. RIFT v0.13-v0.14 ported the +24 and still ship it.
 - **Status:** fixed in dn2mk2 v0.65 (gated in the emulator; the tester's measurement is the hardware evidence). Open in RIFT. MAIN and IN takes got their own +12 dB in v0.66, which the owner thinks may still be short; not yet measured.
+- **Fix checked:** unit
 - **Later (2026-11-22):** disputed. dn2mk2 v0.68 goes back to +24 dB for track takes and also builds +24 dB into MAIN and IN takes, after the owner measured on v0.67 (pattern volume 100, compressor off) that +12 needed 12 dB more. That contradicts the tester's measurement (all levels 127, recorded through a DAW over USB); RIFT v0.13-v0.17 ship +24 dB for track takes, the same as dn2mk2 again, and +12 dB for MAIN and IN. See [O48](CONFLICTS.md). `[hw]` (both measurements) {dn2mk2-1122} {dn2-rift-1122}
 - **Evidence:** `[hw]` (tester's measurement) {dn2mk2-1121}
 - **Rule:** G8
@@ -1528,6 +1683,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the package's README):** in 1.0.0 every knob change asked the Sidecar for the selected sample, so a modulated knob made it load several samples a second from the SD card; long, heavy card reads are the common factor. The Sidecar side of the reset is not explained.
 - **Fix:** WAVESURFER 1.0.1 asks for a sample only when a trig comes in (or for the one playing); the README asks for samples under 12 MB and 60 s.
 - **Status:** fixed in the package (1.0.1); the Sidecar's own behaviour under heavy card reads is open.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (user report in the package README) {sidecar-machines-1122}
 - **Rule:** A90
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -1538,6 +1694,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** open. The trace shows no faulting UI address; a redundant per-track source rewrite on the next UI tick was removed as a suspect, but the emulator did not reproduce the freeze. A stock-Flex control run did not freeze.
 - **Fix:** none yet.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1122}
 - **Rule:** A29
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1548,6 +1705,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found from the build map):** SIDECHAIN_COMPRESSOR's hook stubs had grown past `0x33fff` into the FX2 slot at `0x34000`, which DARK REV fills up to slot + `0x3da2`. The window believed free, `0x33da3..0x37eff`, is really two gaps: `0x33da3..0x33fff` and `0x37da3..0x37eff`. The results of those diagnostic builds for I170 were discarded.
 - **Fix:** octabam's build refuses a window record inside the extent of a guarded reverb's slot.
 - **Status:** fixed (build gate)
+- **Fix checked:** source
 - **Evidence:** `[hw]` {octabam-1122}
 - **Rule:** D11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1558,6 +1716,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not given. v0.4 had applied 32 of 32 in the same soak (2026-11-08).
 - **Fix:** none. v0.5 was tagged with this result, with the DARK REV stall (I170) as a known fault, and with module changes made after the tested commit that never ran on a unit.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1123}
 - **Rule:** A51 (related: A18, I170)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1568,6 +1727,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (author's analysis):** SMEAR's vocoder (VOC) jobs cost 200,000-260,000 cycles a block on a cost model of the unit (instructions plus memory waits, fitted to the idle frame's measured 416k of 667k cycles), which runs the DSP past its frame. The frame guard expected each voice to cost what its last block cost, and VOC's light blocks kept that figure low, so a heavy block was let through. PLATEAU was dropped for the rest of a note whenever the guard was short of time.
 - **Fix:** v0.18 (2026-11-22) turns VOC off, makes the guard expect a voice's peak cost, adds an output guard that replaces any block that is not finite or runs away with silence and restarts that voice, and skips PLATEAU only for a block with no room. The release gate now prices every machine's worst block on the unit's cost model (`rcost`) and checks non-finite blocks (`sanitize`). The fix itself is gated in the emulators only.
 - **Status:** fixed in v0.18 (not yet confirmed on a unit)
+- **Fix checked:** source
 - **Evidence:** `[hw]` (owner and tester) {dn2-rift-1123}
 - **Rule:** A35
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1578,6 +1738,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. The record gives the set and the transport state but not the last action or where the UI stopped making progress; the overlap in installed modules does not show that either effect is responsible.
 - **Fix:** none yet; Modwerk needs the action and the point where the UI stopped in the next record.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` (field record) {modwerk-1123}
 - **Rule:** A29 (a field record with the set and transport state alone did not find the cause; compare I163, I187)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1588,6 +1749,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the project's notes):** Drum Mode handed the trig keys back to the stock only while PTN or BANK was held, the pattern/bank select was open or a chain's key was held; the SCALE menu was not on that list, and its LED painting ignored all of these states. The emulator tests did not cover either case.
 - **Fix:** 0.10.1 leaves the trig key LEDs to the stock in those states; 0.10.2 leaves the trig keys and their LEDs to the stock while the SCALE menu is open. `test_stock_keys.py` grew from 25 to 33 checks.
 - **Status:** fixed; confirmed on the unit with 0.10.6 (2026-11-24) {drum-mode-1125}
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {drum-mode-1123}
 - **Rule:** A59 (test in the mode the user plays: a mod that takes stock keys must list every stock mode and menu that uses them and test each)
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -1598,6 +1760,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (2026-11-24):** not a bug. The stock keeps the last page open across a track change, so the DRUM page of a Drum Mode track stayed on screen on a MIDI track without Drum Mode, which ignored its knobs and gave no hint how to leave it. {drum-mode-1125}
 - **Fix:** the DRUM page now reads DRUM MODE IS OFF on such tracks, and the MANUAL's troubleshooting explains it.
 - **Status:** closed (not a bug)
+- **Fix checked:** none
 - **Evidence:** `[hw]` (author's report) {drum-mode-1123}
 - **Rule:** C11 (record the steps on the unit; nothing more is known yet)
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -1608,6 +1771,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the code and shown in the emulator):** page 2 of every Sidecar machine is the sound's sample words 17-24, and the stock sample player renders them for every voice. The mod zeroed the voice's sample gain (`0x80007000 + 8 x voice`), which scales buffer B only. The layer's output S (`0x800067f8 + 128 x voice`) is written by `sample_render` after the machine renders, so the machine cannot clear it.
 - **Fix:** Rytm firmware 0.5.1.1: a detour at the mixer call zeroes S of voices under a Sidecar machine, and the stock sample player skips its resampler and filter for those voices (also some Rytm CPU back). A stock track's sample-only trig on a shared voice still plays. The mirror case (a stock-latched engine and a sample-only trig from the Sidecar track) still plays the Rytm sample.
 - **Status:** fixed in 0.5.1.1 (emulator; no unit run stated).
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (user report) / `[emu]` (cause and fix) {sidecar-mods-1123}
 - **Rule:** A85 (a mod machine that stock sees as another machine must handle stock's layer for it); also A59 (check against the audio output, not a gain word)
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#sidecar-0511-and-rytm-firmware-0511-mkii-os-174-2026-11-22-sidecar-1123-sidecar-mods-1123)
@@ -1618,6 +1782,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (counted in the emulator):** not the DSP. Every meter change asked for a repaint, and each repaint recomposes every visible view of the double-buffered screen (about 30,000 instructions for the COMP page). With drums the meter asked on 24-26 of the 30 UI ticks a second.
 - **Fix:** comp-st 0.3: the meter repaints at most every third tick (10 Hz) and ignores 1-pixel moves except to zero; 8-10 repaints a second with drums, none with a steady signal.
 - **Status:** fixed in 0.3 / 1.0.0 (emulator count); the CPU drop is not measured on the unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause and fix) {synfact-1123}
 - **Rule:** A65 (judge the budget by the playing load, the module\'s own UI cost included; rate-limit redraw requests)
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-screen-redraw-cost-stereo-inside-the-audio-chain-edma-self-link-os-142-core-250-2026-11-2122-synfact-1123)
@@ -1628,6 +1793,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (as the docs state it; how it was found is not said, the fix copies stock's channel 47 TCD):** the TCD set CITER 35 without the channel link; a software start runs one minor loop of 16 bytes. Stock's channel 47 links the channel to itself.
 - **Fix:** samplers-st 1.6 sets CITER/BITER `0xdc23` (ELINK to channel 46, 35 loops of 16 bytes).
 - **Status:** fixed in 1.6 (emulated TCD check); not stated on a unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (16-byte failure) / `[emu]` (fix) {synfact-1123}
 - **Rule:** D13 (trap register: a software-started ColdFire eDMA channel runs one minor loop unless it is linked to itself)
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#synfact-screen-redraw-cost-stereo-inside-the-audio-chain-edma-self-link-os-142-core-250-2026-11-2122-synfact-1123)
@@ -1638,6 +1804,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Tape Echo's work runs at interrupt level 5 and cannot be shed; the admission check looked at the mean load, while dropped renders depend on the longest frame.
 - **Fix:** base 0.8 admits modules by frame time (renders capped at 122 %) and adds a frame-deadline event; Tape Echo 0.1.9 took an overload scene from 139 % to 130 %.
 - **Status:** mitigated in base 0.8 (unit runs on development twins).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1124}
 - **Rule:** A65 (budget by the playing load; on the Octatrack judge the longest frame, not the mean)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1648,6 +1815,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (measured on the unit):** an entry that comes too late breaks the DSP frame exchange for good.
 - **Fix:** base 0.8 holds an entry 80-190 Âµs late until it is 190 Âµs late, so the DSP skips one frame (a click) instead of stopping; with the 122 % render ceiling 20 switches ran on. Entries later than 190 Âµs cannot be held. A tester's MKI on 0.7.12 froze its UI after a 513 Âµs frame and an entry 172 Âµs late; not reproduced on an MKII, open.
 - **Status:** fixed in base 0.8 (unit runs); the MKI case is open.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1124}
 - **Rule:** A65
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1658,6 +1826,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the machines' per-sample cost, measured against the unit's own readings (see the cost model on the device page).
 - **Fix:** SY MnM 0.7.0's lighter FM+ backend (-25 % instructions, emulator), DENS's chorus removed (the stock Chorus FX instead), PI voices at 22.05 kHz from bank 0.40 (the same projects then read 95 % with no break-up). md-st 0.3 also struck through voices that did not fit its CPU budget; md-st 0.4 (2026-12-01) removed that budget, so an overload can be heard again. 2026-11-24..12-01 (OS 1.42, the owner's unit): one PI voice beside seven stock tracks read 91-97 %; the mixed PI kit read 99 % with break-up before eight PI tracks fit; eight TRX-CY read 89 %, and the mixed TRX kit fit after several banks; eight EFM types read 99 % with underruns until EFM-BD/XT/CP/RS moved to 22.05 kHz, then all eight fit.
 - **Status:** fixed on the unit for MD (PI, TRX and EFM); no CPU reading for the final banks; FM+ re-check on a unit not stated.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {synfact-1124} {synfact-1202}
 - **Rule:** A65
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1668,6 +1837,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a blank pattern holds 0xFF as its kit reference; after a note write the unit stored 0 there.
 - **Fix:** track writes now refuse a pattern with an unset kit reference before anything is sent (v0.6.0/v0.6.1).
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {digi-roll-1124}
 - **Rule:** F3 (read back and byte-compare; it caught this)
 - **Fact:** [devices/analog-four-keys.md](devices/analog-four-keys.md)
@@ -1678,6 +1848,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the module copied every sidecar file, `.strd` included, after stock had written only `.work` files.
 - **Fix:** `.strd` files are no longer copied; SAVE PROJECT writes the new project's own.
 - **Status:** fixed in source; the fix has not run on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (symptom) {octabam-1124}
 - **Rule:** C11 (recorded); see SB37 for stock's own message on the same path
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1688,6 +1859,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stock's unused USB-MIDI buffers (packets at `0x4ecc8000`, receive at `0x4ecc9000`) lie inside the mass-storage read buffer that starts at `0x4ecb8000`; the module had brought those dormant buffers into use, so clock packets landed in data being sent to the host.
 - **Fix:** USB MIDI pauses while the host holds the medium (medium word `0x460bb422`).
 - **Status:** fixed in source; not flashed.
+- **Fix checked:** source
 - **Evidence:** `[doc]` {octabam-1125}
 - **Update 2026-11-30:** Modwerk's base 0.8.4 holds USB MIDI while DISK MODE is open; on an MKII twin a 20 s card mount on a Mac kept the link up and stock left DISK MODE by itself after the eject. {modwerk-1130}
 - **Rule:** A92
@@ -1701,6 +1873,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** the lower edge moved to 140 Âµs.
 - **Later (2026-11-27):** the 140 Âµs edge let an MKII stall at 135.6 Âµs, so the edge went back to 110 Âµs and this click returns on the MKI ([I232](#i232-frame-guards-raised-edge-let-an-octatrack-mkii-stall-octabam)). {octabam-1127}
 - **Status:** superseded: reverted to 110 Âµs on 2026-11-27 (I232).
+- **Fix checked:** none
 - **Evidence:** `[hw]` (measurements) {octabam-1125}
 - **Rule:** A56 (measure a timing window on each model)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1712,6 +1885,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** none yet; the docs say keep INPUTS OFF on Windows.
 - **Later (2026-11-27):** USB Audio 0.4.1 uses an adaptive EP3 OUT endpoint; Windows 11 showed the same Code 10 with 0.4.0 and accepts 0.4.1. Windows 10 is not retested. `[hw]` {modwerk-1127}
 - **Status:** fixed on Windows 11; Windows 10 not retested.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (user report) {modwerk-1125}
 - **Rule:** A93
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1722,6 +1896,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a project LOAD or RELOAD is two card jobs (`0x40085276`, then job 27 `0x40085342`), and the module acted between them.
 - **Fix:** act only after `ev_project_new`; tested on the MKI on 2026-11-22.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1125}
 - **Rule:** A57 (treat a stock load as several card jobs and act after the last)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1732,6 +1907,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** writing the scene bytes only changes what is shown (stock's `0x40002df4` makes it heard); the editor cursor was set directly instead of through stock's `0x400336bc`.
 - **Fix:** both modules now call the stock routines.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1125}
 - **Rule:** A50
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1742,6 +1918,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** v8.6 no longer called the stock renderer for the track.
 - **Fix:** v8.7 runs the stock renderer on the last call of a START frame.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {acidtrack-1125}
 - **Rule:** A85
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1752,6 +1929,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the modded Rytm sends its hello only when its USB port comes up; a Pi that starts or updates later never hears it.
 - **Fix:** 0.5.1.2 claims FILL on the first Rytm message and again about every 2 s; a hello, if one comes, still decides.
 - **Status:** fixed in 0.5.1.2; no unit test stated.
+- **Fix checked:** source
 - **Evidence:** `[doc]` {sidecar-1125}
 - **Rule:** A94
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -1762,6 +1940,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the stock counts a mod page in the LFO group when it numbers pages; the half-step blink, which the emulator could not judge.
 - **Fix:** 0.10.5 writes the whole title bar and its own counter; 0.10.6 lights the step red for the whole step, as the stock playhead does.
 - **Status:** fixed, confirmed on the unit (0.10.6)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {drum-mode-1125}
 - **Rule:** A59
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -1772,6 +1951,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** samplers-st looked for the AUDIO cursor record at its old fixed address `0x42100770`; core 2.2 had moved it (to `0x4404ff70`).
 - **Fix:** samplers-st 1.6.2 finds the record through the core's ABI directory; the bank must be rebuilt.
 - **Status:** fixed; host-tested only.
+- **Fix checked:** emulator
 - **Evidence:** `[doc]` {synfact-1125}
 - **Rule:** D5 (find shared records through the platform's directory, never by a fixed address)
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1782,6 +1962,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the lists read the AUDIO-side copies of track state, which are written only when a track plays; COMP never wrote its record into the mirror container that only LFO3's notification names.
 - **Fix:** SY MnM 0.8.2 and MD KIT 0.3 read the playing Kit; COMP 1.1.0 listens to LFO3's notification (needs LFO3 in the bank).
 - **Status:** fixed; host-tested only.
+- **Fix checked:** emulator
 - **Evidence:** `[doc]` {synfact-1125}
 - **Rule:** A82 (the same lesson on the Syntakt: read track state from the playing Kit, not from copies), E5
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1792,6 +1973,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** RUBBER's filter state lives in DDR and was never cleared at power-on; leftover memory (NaN) stayed in its stages, and the DSP safety check zeroed the slot's output every block.
 - **Fix:** v0.26 keeps a magic word with the state and starts clean when it is missing; a slot the safety check zeroes loses its magic too. A unit test fills the state with garbage first.
 - **Status:** fixed in v0.26 (gated in the emulators); the fix is not yet confirmed on a unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` {dn2-rift-1126}
 - **Rule:** G9 (never read unwritten DDR), G8
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1802,6 +1984,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the project's notes):** a pattern keeps only its kit's number in the mod's project block, and kits were edited in place, shared and freed, so the kit a saved pattern pointed to could change or be reused after the save. Core also reported the reload before the stock's own checks, and 0.10 let go of the kits at once, so even a reload the stock refused ("Prj must be re-saved!") lost the pattern's kit.
 - **Fix:** 0.11.0 pins the kits of the last 8 saved pattern tracks (never edited in place: an edit makes a copy; the oldest pin goes with `PINS FULL`), cuts the kit limit from 10 to 8 to make room, and swaps the kits only once the pattern has been read back. A 0.10 project's ninth and tenth kit are dropped.
 - **Status:** fixed in 0.11.0, emulator only (test_reload, 7 checks); to be checked on the unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {drum-mode-1126}
 - **Rule:** A95
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -1813,6 +1996,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** the crash record on the unit.
 - **Fix:** PROG stays a plain dial; Modwerk's effects guide now says never to force the switch past five positions (wider selects use the wide stepped formatter).
 - **Status:** fixed (the released 0.1.0-experimental does not use the widget).
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1126}
 - **Rule:** A97
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1824,6 +2008,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** the owner's reports, reproduced by driving the unit over USB and reading the frame record.
 - **Fix:** (1) base 0.8.2 draft: NO on that box goes on to stock, and the base stages the input layer too; on twin `6ff8e526` slow detents moved PROG right after a pick. (2) none in the base yet; Midiverb checks a state signature on every call as a guard.
 - **Status:** (1) fixed in the 0.8.2 draft (base 0.8.1 still needs an FX2 re-entry); (2) open in the base (a known beta finding).
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1126}
 - **Rule:** A54 (unload or replace a module only while nothing uses it)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1834,6 +2019,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** USB MIDI and DIN MIDI share one stock FIFO and framer with one running status; a USB message (always with its status byte) arriving between a DIN sender's running-status bytes replaced DIN's status, so every later DIN data byte parsed as a program change. Reproduced under the emulator port (DIN `90 3c 64 3d 64`, USB `C0 05`, DIN `3e 64` came out as a string of program changes).
 - **Fix:** the USB decoder runs the framer dry, saves its state with interrupts masked, frames the USB message and puts DIN's state back; USB SysEx and realtime bytes unchanged. Gate `verify_usb_midi_din_mix`.
 - **Status:** fixed in the source (unreleased); not flashed.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (the report), fix `[emu]` {octabam-1126}
 - **Update 2026-11-30:** Modwerk's base 0.8.4 applies the same fix to its own copy of the receiver (host tests; the running-status case has not run on a unit). {modwerk-1130}
 - **Rule:** A50 (state that two inputs share in stock must be saved and restored around anything you inject)
@@ -1845,6 +2031,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a new cue blink called the Clyps draw routine from the UI tick, which runs in a higher-priority task (priority 3) than the sys task (priority 1) that does all other draws; a tick draw could preempt a sys-task draw half way, sharing its text buffer and surface. The same race had been latent since earlier Clyps versions (one blank summary seen once and not reproduced). The emulator gates could not show it because they call the tick from the main task.
 - **Fix:** the tick only posts a request (one message outstanding) to the sys task's queue and the UI tail draws (CL39b/CL39c); later test images flashed on the same unit showed no drawing faults, and the final V1.8BC (promoted 2026-11-25) passed every test.
 - **Status:** fixed; confirmed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-1126}
 - **Rule:** A98
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1855,6 +2042,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the job's done hook sat on the success path only, so the busy flag was never cleared after a failure; a reload of a never-saved bank from a paged view made the path reachable.
 - **Fix:** the job's exit clears the busy flag on failure (CL42a) and keeps the target pending, so the next request for the same target reads it again (CL43).
 - **Status:** fixed; emulator only. A user report of "card reloads do nothing" on the unit turned out to be by design (a track that already equals the card lands nothing).
+- **Fix checked:** emulator
 - **Evidence:** `[emu]` {kyoti-1126}
 - **Rule:** A54 (give a background job a way out of its own failure state)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1865,6 +2053,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the stock Menu does not repaint after a row's action, and the OS message popup (`0x400c347c`) is drawn behind an open menu.
 - **Fix:** 0.2.2 sets the view's dirty flag (`0x400ffe22`, view +0x38) when a row is armed, answered or cancelled and asks the next tick for one redraw; 0.2.4 asks in the OS's own ConfirmWindow (as CLEAR TRACK SOUND? does) instead. 0.2.3-0.2.5 not yet on a unit.
 - **Status:** fixed in 0.2.2 on the unit; later versions host and Unicorn tests only.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {synfact-1126}
 - **Rule:** A99
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1875,6 +2064,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the machine page cleared only its own area and let the native dial draw; the dial reaches past it.
 - **Fix:** 0.1.0 paints no native dials and draws every control itself, writes pixels straight into the bitmap and redraws a moving position at most every other idle call (about 12,900 instructions a draw in the emulator).
 - **Status:** fixed in 0.1.0; 0.1.0 itself not yet on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cost) {synfact-1126}
 - **Rule:** A99
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -1885,6 +2075,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the guard expected every slot of the voice walk to cost at least 60,000 cycles on every block, and every CONTOUR voice with FDBK up its worst case (110,000). Measured costs are far lower (an empty slot 900-2,600 instructions, an ORGAN or SPALL voice under 30,000), so the guard left out the walk's last slots and flagged them while time was still free. Measured with the emulator's profiler and the project's cost model.
 - **Fix:** v0.27 prices each voice at its last block x 1.25 (at least 12,000) and charges the higher floor only on the block that triggers it; in the test runner 93 voices were left out where 244 had been.
 - **Status:** open again. The v0.30 release notes (2026-11-28) say the SAFE guard has left out far too many notes since about v0.27, even on light patterns; v0.30 adds a GUARD setting (SAFE, LOOSE at 3/4 of each voice's expected cost, OFF) and recommends LOOSE, and v0.31 is to make LOOSE the default.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (symptom) / `[emu]` (costs, fix) {dn2-rift-1127} {dn2-rift-1129}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1895,6 +2086,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the guard asked each sample voice for about twice its cost on every block; SMEAR's shared sampler code could be stopped by the guard's "left out twice" rule and was then never restarted (the project's likely explanation). The release review then found that a retriggered sample voice renders twice on its trigger block, so v0.28's first floors were too low and its gate was restarted.
 - **Fix:** v0.28 prices at last cost x 1.25 with a 64,000-cycle floor on a sample voice's trigger block and 74,000 for SMEAR; SMEAR's shared code always runs, and a skip sets the CPU marker. A new gate case retriggers 16 ONESHOT tracks every fourth block.
 - **Status:** fixed in v0.28 (emulator); the owner's test is pending.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2-rift-1127}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1905,6 +2097,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not stated. RUBBER had already left a track silent from uncleared DDR state ([I216](#i216-rifts-rubber-filter-left-a-track-silent-after-power-on-digitone-ii-v024v025)).
 - **Fix:** v0.28 switches RUBBER off at build time (no DSP chunk, no guard entry, no walk slot); a saved RUBBER sound loads as Multi-Mode. The code is kept for a slimmer return; its page code is still in the image.
 - **Status:** withdrawn.
+- **Fix checked:** none
 - **Evidence:** `[hw]` (user reports) {dn2-rift-1127}
 - **Rule:** A18, G9
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1915,6 +2108,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** while the pattern plays, a step's notes go out about one sequencer tick (1/6 of a step) after the step changes, but on PLAY's first step at once; the recorder started at the step change, so every take began a tick early. Reproduced in the coupled emulator (v0.75: 1,456 samples late at 81 BPM).
 - **Fix:** v0.76 starts the take one tick after the step change, less 2 ms (the 2 ms from the tester's numbers); a new gate step allows 80 samples.
 - **Status:** fixed in v0.76 (emulator); not yet confirmed on a unit. RIFT carries the same FLEX code and has not taken the fix yet.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (measurement) / `[emu]` (fix) {dn2mk2-1127}
 - **Rule:** A100
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -1925,6 +2119,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the entry after a 494 Âµs START frame came 135.6 Âµs late, under the 140 Âµs edge that I204 had set for the MKI, so the guard let it through and the DSP's frame exchange stopped.
 - **Fix:** the edge is back at 110 Âµs (still a build option), which brings back the MKI's bar-start click (I204). The 110 Âµs edge has not yet run long on the image that stalled.
 - **Status:** reverted in source; open (no single edge fits both models on the data so far).
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1127}
 - **Rule:** A56
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1936,6 +2131,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a recording retriggered while it records moves to the other recorder bank, and STOP clears only that bank, so the old bank keeps state 2 (SB44). The base read any nonzero state row as recording.
 - **Fix:** 0.8.2 reads only the bank the track records into, and the refusal names the busy track.
 - **Status:** fixed on a twin on a unit; not run on the release base.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1127}
 - **Rule:** A102
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1946,6 +2142,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** SB22: one saved value that stock's power-up check had to fix made stock drop the whole bank; the saved project still held the value, so a RELOAD brought it back each time.
 - **Fix:** 0.8.2 runs stock's checks first, keeps their fixes and logs them.
 - **Status:** fixed; the tester's case checked in the emulator only (the value is not known), a clean boot passed on a unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (report) / `[emu]` {modwerk-1127}
 - **Rule:** A60
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1956,6 +2153,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** big effect blocks had been placed in the words Sidechain's engine claims later; no free run could take the code that had to move, so the claim was refused silently.
 - **Fix:** big blocks go under a soft ceiling, and a refused claim shows SIDECHAIN PAUSED / DSP MEMORY.
 - **Status:** fixed on twins.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1127}
 - **Rule:** A103
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1966,6 +2164,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. It happened with a kept module set loaded, after 240 s of input; three Undos the next day with an empty set did not repeat it.
 - **Fix:** none.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1127}
 - **Rule:** A88, A93
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -1976,6 +2175,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** their prices had been read on light patterns (20.4 and 14.6 points); on a medium pattern they cost 32.8 and 27.1.
 - **Fix:** both repriced on a medium pattern.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1127}
 - **Update 2026-11-30:** read a price against the same trigs on STATIC: trigs against no trigs read FM Synth at 3.2 % instead of 16.5 %, since the engine runs without trigs; 0.8.4 uses the measured prices. {modwerk-1130}
 - **Rule:** A65
@@ -1987,6 +2187,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the panel driver posts a pad release only after a real strike, and a light tap has none, so the module's soft hit was never released.
 - **Fix:** LT06 posts the release itself when the pad is let go.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (reported) {modwerk-1127}
 - **Rule:** A104
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -1997,6 +2198,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** once a second the refill masked interrupts for about 2,300 instructions and 256 cache fills while the codec DMA kept running; in the emulator a delayed audio interrupt could then pick the receive half-buffer that was still filling (the likely cause).
 - **Fix:** 0.1.1 keeps audio interrupts on and defers the refill near either DMA half-buffer edge or while a render interrupt is pending; click-free on the unit with the same CPU saving.
 - **Status:** fixed; confirmed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {synfact-1127}
 - **Rule:** A34
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -2007,6 +2209,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stock's mass-storage reply sender (`0x4001cc2c`) takes transfer descriptors 4-15 of the pool at `0x46c95000` in turn and spins until the next one is inactive. A bus reset during a primed reply left a descriptor active, and stock's ring reset clears slots 4-14 but never 15; with macOS polling, the ring reached the stale slot within about 8 s. Found from the freeze record and stock's code.
 - **Fix:** base 0.8.3's bus-reset hook flushes the mass-storage endpoint and clears every send slot; 30 layout reconnects ran with no freeze (before: 1 in about 25).
 - **Status:** fixed in base 0.8.3 (development twins)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A105
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2017,6 +2220,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** with an adaptive OUT and an asynchronous IN, macOS runs both in one I/O cycle; the output slid about 2.6 frames a second until stale buffers were played. The unit's clock measured about 54 ppm slow against the Mac.
 - **Fix:** 0.4.2 sends at the host's nominal rate and trims in the ring; procedure steps 6-10 passed on the MKII with macOS.
 - **Status:** fixed in 0.4.2
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A107
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2027,6 +2231,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** two faults: a key handler clobbered `%d2`, in which stock's key dispatcher `0x40031734` keeps the key number, so a held flag stayed routed to the module; and a stock layer pushed above the module's layer kept a link to it after stock popped it, so the loader's UI walk saw the module as still open. Found in the emulator, the fix confirmed on the unit.
 - **Fix:** fix36 saves the registers and unlinks the layer; procedure steps 6-10 passed on the unit on 2026-11-27.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A108
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2037,6 +2242,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** an FX2 instance on core 0 gets its buffer in the shared window, where coefficient reads cost about twice as much; core 1 did not show it.
 - **Fix:** the coefficients moved into core-private X state: 740-768 per mille; seven instances admitted, the eighth refused for CPU.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A109
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2047,6 +2253,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a free-running oscillator never falls below the base's -102 dB silence check, and stock's amp record stays in state 3 (decay) at rest, never -1, so neither shows that the amp has closed.
 - **Fix:** SM04 estimates the amp's decay from its rate word and ends the hit itself: 0 blocks a second at rest, while a voice at DEC INF still renders.
 - **Status:** fixed (RAM boot only; no flash, save or power cycle)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A110
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2057,6 +2264,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not given; the modules' CPU costs had not been measured on a unit.
 - **Fix:** set pages now warn when modules have no CPU cost measured on a unit.
 - **Status:** cause open; warning shipped
+- **Fix checked:** open
 - **Evidence:** `[hw]` (reported) {modwerk-1128}
 - **Rule:** A8
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2067,6 +2275,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. Ruled out: the screen saver (its counter at `0x460d1a50` read awake, and zeroing it did not help), the watchdog, the sequencer and the audio capture. Whether the panel's own DISK MODE is affected is not known (H69).
 - **Fix:** the host waits 15 s after a switch and retries for up to 8 minutes; a panel key press is the way out.
 - **Status:** open; worked around
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1128}
 - **Rule:** A111
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2077,6 +2286,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the list code ran before the scene-edit path, and the readout was drawn only when no host frame was up. Found by reading the code after the unit report.
 - **Fix:** rc4 makes the source word not lockable while a side is held and draws the readout over the view.
 - **Status:** fixed in 0.5.2
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {sidecar-mods-1128}
 - **Rule:** A104
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2087,6 +2297,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** SIZE kept WaveTone's coarse 0-127 range, so 121-127 scaled to 128-134 and read past SMEAR's 128-entry table. Found from the tester's report and the code.
 - **Fix:** v0.29 uses a fine 0.00-120.00 range and the DSP caps the value at 127; a project saved above 120 plays the whole loop.
 - **Status:** fixed in v0.29 (emulator only)
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (tester's symptom), cause `[doc]` {dn2-rift-1128}
 - **Rule:** A72
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2097,6 +2308,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the time guard reserved 60,000 cycles for every drum hit, though a kick costs about 28,000; the heaviest types (SD VINTAGE, CP, CY) cost 40,000-49,000.
 - **Fix:** v0.29 prices each drum type: a 36,000-cycle floor, and 62,000 on the trigger block of SD VINTAGE, CP or CY.
 - **Status:** fixed in v0.29 (emulator only)
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (tester's symptom) {dn2-rift-1128}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2107,6 +2319,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not named. digikit reads `0x47c00000-0x48000000` as a 4 MiB ring that stock clears at boot and writes every frame (O35, H47), which fits.
 - **Fix:** none; Modwerk does not treat the gap as usable memory for a resident sequencer or any other module.
 - **Status:** open (writer unknown)
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1129}
 - **Rule:** A43
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -2117,6 +2330,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** by machine on the skipped track: Amiga 3.17 million, VECTOR tracks 1.73 million, Analog BD 0.85 million, stock tracks 0.61 million, WV 0.59 million, Grain 0.22 million. A machine can also reach a track past the frame-line check (a paste, a project load, LFO or scene edits after the pick).
 - **Fix:** planned: a DETAIL record of which check refused, and a warning on the site above a sustained drop rate; measure the shedding machines' cost.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` (field diagnostics) {modwerk-1129}
 - **Update 2026-11-30:** base 0.8.4 judges a pasted or reloaded module machine as a pick (on an MKII a paste gave CPU FULL with the missing share, no stall) and no longer sheds tracks VECTOR writes, which play stock sample playback (0 renders skipped at a 10 % share). The site warning is not built yet. {modwerk-1130}
 - **Rule:** A113
@@ -2128,6 +2342,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in ot_emu by cueing round trips; single switches did not show it):** the incoming track's per-track Part pair still named the Part of its previous stint, because it had no trig in the other pattern and stock rewrites a pair only when it changes. The engine Part moves about 7 ticks early, so the voice ranked the stale pair as current a step before the boundary and the outgoing track yielded. After PLAY the pair is `0xff`, so only the second and later switches failed.
 - **Fix:** on an engine Part change, a 303 track whose pair already names the new Part and that shares its core with another 303 track forgets the pair (`0xff`), as PLAY and a load do; a new gate cues four switches both ways. OCTABAM45 passed every test on the MKI (2026-11-28), and BLACKPYRAMIDS_303 was re-promoted FINAL with that runtime.
 - **Status:** fixed; confirmed on the unit in the octabam form (KYOTI V1.8BC with the fix not flashed)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {kyoti-1129}
 - **Rule:** A82
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-part-round-trips-reload-and-blackpyramids_303-finals-os-140c-mki-2026-11-2728-kyoti-1129)
@@ -2139,6 +2354,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** testers' reports; the build was taken off the patcher. A new gate step compares each side of a stereo note with the same note from a mono file of that channel, at the track outputs and at the buffer the main bus and sends read; v0.54-t1 fails it.
 - **Fix:** test build v0.76-t1 (2026-11-28) routes each side to the mains and sends as to the track outputs. Not checked on a unit yet; the emulator hears only the first voice after power-on, so several stereo voices, retriggers and voice stealing are untested.
 - **Status:** fixed in the emulator; unit result open.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptoms) / `[emu]` (fix) {dn2mk2-1129}
 - **Update 2026-11-30:** on a unit t1 also lost stereo after four notes, and t2 lost voices 9-16 ([I263](INCIDENTS.md#i263-a-stereo-test-build-overwrote-another-voices-sound-on-voices-9-16-dn2mk2-v076-t2-digitone-ii)). {dn2mk2-1130}
 - **Rule:** A8
@@ -2150,6 +2366,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the seven machines of the voice walk share each slot's cost word, so a slot that had played a heavy FASCIA patch was expected to cost FASCIA's last cost when DIGIDRUM took it over.
 - **Fix:** v0.30 stamps each cost word with its machine above bit 24; another machine's stamp, or garbage, reads as no cost.
 - **Status:** fixed in v0.30 (emulator gate step); not yet confirmed on a unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2-rift-1129}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2160,6 +2377,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** measured in the coupled emulator: every slice-locked trig reached the DSP on its own block, but started a fresh voice while the previous slice rang on under it.
 - **Fix:** v0.30 plays SLICE and GRID with one voice per track, as the Digitakt II does: a new slice note fades the older voices of its track out over one block; notes on the same block (a chord) all sound.
 - **Status:** fixed in v0.30 (emulator); not yet confirmed on a unit.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause, fix) {dn2-rift-1129}
 - **Rule:** A116
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2170,6 +2388,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the project says each note's start costs most of an audio block, so a dense run of note starts outruns the load guard. The cause of the lost sound is not known.
 - **Fix:** none yet ("being worked on"); a shorter release or fewer voices avoids the freeze.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {multi-sampler-1129}
 - **Rule:** A44
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2182,6 +2401,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** t2 (2026-11-29) frees a slot when its note's sample ends; t3 (2026-11-30) uses the table the DSP's own pan stage reads. The SHARC runner's stereo step now plays stereo notes on voices 9 and 15 and checks every voice after the pan stage against a mono run; t2 fails it, t3 passes.
 - **Update 2026-12-01:** t4 fixed a packed-table read (the DSP packs two voices per word in the track table and four in the fade table; t3 stepped one word per voice), but on a tester's unit stereo samples on voices 9-16 still play the left channel only, on the main and the track outputs. The emulator cannot show it: there a voice above 8 never reaches the track mix. No new stereo build until the cause is measured on a unit.
 - **Status:** open on the unit (t4). Several stereo voices at once and voice stealing are not verified on hardware.
+- **Fix checked:** open
 - **Evidence:** `[hw]` (symptoms, t4) / `[emu]` (cause, fix) {dn2mk2-1130} {dn2mk2-1202}
 - **Rule:** A8
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2192,6 +2412,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** MORPH's long-press timer cancelled itself with stock `UNTIMER` (`0x40031abc`) from inside its own callback when a track key was released early. The tick dispatcher (`0x4003197a`) reads the node's next pointer after the callback returns; `UNTIMER` had cleared it, so the list head (`0x460d1e08`) became 0 and every other pending soft timer was lost.
 - **Fix:** v0.6.1 (2026-11-30): inside the callback MORPH clears only the slot's callback field (`0x460d5a28 + 16*slot + 8`). A gate check fails the v0.6 code. Port: no stale titles in 20 changes; unit: about 50 track changes in AED with no freeze.
 - **Status:** fixed in v0.6.1; MORPH's long press itself and the octabam-verbs and octabam-bus images with the fix not yet run on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {octabam-1130}
 - **Rule:** A117
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2202,6 +2423,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the flow assumed the cursor starts on a fixed row; stock menus remember their row. An earlier dump had said the cursor cannot be read, because it started at the View sub-object, `0x38` bytes after the Menu base.
 - **Fix:** the flow reads the row labels and the selected row (Menu + `0x10`) by PEEK, finds SETTINGS > PROJECT by its label and checks after every UP or DOWN that the row moved; if not, it stops and names the menu. The layout is from a static reading of DT2 1.17 and DN2 1.12.
 - **Status:** fixed in the flow; the fix has not run on a unit yet.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (the wrong menu) / `[doc]` (the fix) {digikit-1130}
 - **Rule:** A114
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -2212,6 +2434,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the guard stole a voice (silent until its next note) after it was left out for two blocks (about 1.3 ms). With FDBK on, CONTOUR's expected cost left the other voices out for two blocks, which was enough. The project says it was not a DSP crash; a new runner step reproduces it.
 - **Fix:** v0.32 (2026-11-29) steals only after 64 blocks left out in a row (about 43 ms), bounds the cost easing for left-out voices and lights the CPU mark only for voices with sound to make; v0.33 keeps a note left out on its first block for one block.
 - **Status:** fixed in the emulator gate; not yet confirmed on a unit. Under an overload far past capacity the last voice in the order still waits and is stolen after 43 ms (the owner's choice over fair turns).
+- **Fix checked:** emulator
 - **Evidence:** `[?]` (the owner's reports; a unit is implied, not stated) / `[emu]` (cause reproduced, fix) {dn2-rift-1130}
 - **Rule:** A44
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2222,6 +2445,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** every start wrote the base before it into the boot guard's `from` field, also a twin that owned no set, so the name of the base that wrote the set was lost.
 - **Fix:** `from` now names the base whose set the start picked; the pick tries the base before, then `from`. On this unit one sync was needed.
 - **Status:** fixed in 0.8.4.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1130}
 - **Rule:** A120
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2232,6 +2456,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the base allows module changes only with the transport stopped and rewound, and a MIDI stop leaves it paused. The same message also covered a closed card gate.
 - **Fix:** 0.8.4 says STOP PLAYBACK FIRST, CARD BUSY: TRY AGAIN or PRESS STOP TO LOAD MODULES, and logs a start that loaded none; a failed card read at start is retried up to three times. STOP PLAYBACK FIRST passed on the unit; the held start was not run.
 - **Status:** fixed in 0.8.4 (partly checked on a unit).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1130}
 - **Rule:** A121
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2242,6 +2467,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** late frame entries during the start itself were counted as an incident.
 - **Fix:** 0.8.4 still counts them but makes no record, and a DETAIL record now follows each CPU or LATE record (which check refused, which kind of late entry). On the unit no boot logged a LATE at start; the first real one came after about 17 minutes.
 - **Status:** fixed in 0.8.4.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1130}
 - **Rule:** A122
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2253,6 +2479,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** by ear on the unit, then read from the stock code.
 - **Fix:** 0.8.0 hands over from amount to lock in the audio block of the trig itself; a later check by ear showed no hit.
 - **Status:** fixed (by ear on the unit).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1202}
 - **Rule:** A80
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2264,6 +2491,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** run in rytm-emu after the hang.
 - **Fix:** pass the address in a register operand (`"r"(&s)`), and run new assembly in rytm-emu before a unit.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (hang) / `[emu]` (fault) {modwerk-1202}
 - **Rule:** A41
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2274,6 +2502,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a project slot still named a library sample the library no longer held; the runtime load treated that as fatal, while the boot load left such a slot empty.
 - **Fix:** core-st 2.10.1 leaves the slot empty at a runtime load too.
 - **Status:** fixed in 2.10.1 (emulator and host tests).
+- **Fix checked:** emulator
 - **Evidence:** `[doc]` {synfact-1202}
 - **Rule:** A95
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -2285,6 +2514,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** the emulator reproduced it on v0.37's code; it ended in an exception (vector 4 at `0x40120206`).
 - **Fix:** v0.38 passes an empty vector that stock grows on the heap.
 - **Status:** fixed; that this was the crash the user hit is not proven.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` (report) / `[emu]` (mechanism) {dn2-rift-1202}
 - **Rule:** A124
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2295,6 +2525,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not stated.
 - **Fix:** v1.19.
 - **Status:** fixed in emulation only.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (crash) / `[emu]` (fix) {mcte-1202}
 - **Rule:** A8
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -2306,6 +2537,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** repeated USB captures of the output.
 - **Fix:** VOID uses stock's post-FX mixer cut; the gates check the main output through open, muted and reopened phases. The VOID test remix's OTFX mute ran as intended on an MKII (2026-11-30).
 - **Status:** fixed; octabam's TRAPS still asks for more hardware confirmation.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {octabam-1202}
 - **Rule:** A58
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2316,6 +2548,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** PURGE SAMPLES walks the sample banks and stops only when a register equals the literal in `cmpa.l #0x40a955e0` at `0x400254f8`. That literal looks like the arena base but is not. KYOTI's DRAM loader, copied from octabam on 2026-10-06, moved every copy of the base literal, this one too, so the walk ran off the end of RAM. octabam had fixed the same bug on 2026-10-15 after a tester's MKII froze, and Modwerk on 2026-10-22; the copy was never re-checked.
 - **Fix:** the literal is no longer moved; the seal refuses any image that changes `0x400254f8..fe`; a new tool records each copied file's upstream commit.
 - **Status:** fixed; V1.8BC with the fix ran PURGE SAMPLES on an MKI without a crash.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (octabam and Modwerk freezes, the KYOTI fix on the unit) / `[emu]` (KYOTI's own fault) {kyoti-1202}
 - **Rule:** A125
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2326,6 +2559,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** VARISPEED's migration step, run the first time it sees a track, knew only BLKPYRAMD's signature. It took any other machine signature for an old park mark and wrote `0x50` into its first byte (`WV` became `PV`); the Part validator then showed FLEX. The emulator showed two more faults on signing: a PTCH value written into WAVE's first knob, and a signature on a non-FLEX track overwritten.
 - **Fix:** Octabam v0.6.3 (2026-12-02) reverts VARISPEED to v0.6.1. KYOTI's fix recognises signatures by shape (two capital letters and 1) on any machine type and keeps off every machine listed in octabam's `mc_all_sigs`; octabam main pins it but has not released it.
 - **Status:** fixed by revert; the shape fix is emulator only (not flashed); BLACKPYRAMIDS_303's own setup still writes `0x50` on a signed non-BP track
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause and fix) {octabam-1203} {kyoti-1203}
 - **Rule:** A126 (also A77)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2336,6 +2570,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Stock applies each step's locks for every step, not only for trig steps. The first fix (0.2.5b) gated this at the step handler call, which runs one step ahead of the trig (345 frames at 120 BPM), so a track unmuted in the sixteenth before a trig played that trig with the old locks.
 - **Fix:** 0.2.5c gates at the trig's restore and apply flags (detour at `0x4000c42c`) instead.
 - **Status:** fixed; MM025 BC3 passed on the MKI on 2026-12-02; the Modwerk form of the fix has not run on a unit
+- **Fix checked:** unit
 - **Evidence:** `[emu]` (cause) / `[hw]` (fix) {kyoti-1203}
 - **Rule:** A91
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2346,6 +2581,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Two rules combined badly: the chain rule moved the silencing to the chain's source, and the KEY rule handed that source back to stock; stock's cut on a chain source is heard nowhere, because stock cuts at the chain's end.
 - **Fix:** 0.2.5b: a KEY anywhere in a chain keys the whole chain, which then mutes the stock way.
 - **Status:** fixed; MM025 BC2 passed on the unit
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {kyoti-1203}
 - **Rule:** A127
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2356,6 +2592,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Grain plus stock's FLEX PCM copy ran over the frame budget, so the frame guard skipped about 600 Grain renders a second.
 - **Fix:** Grain skips the stock FLEX reader's PCM copy (the call at `0x400041c4`) while it renders; afterwards 161 skips in about 7 minutes. Grain can no longer sit beside POLY8, which detours the same site.
 - **Status:** fixed in 0.2.0; the final package has not run on a unit
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1203}
 - **Rule:** A65
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2366,6 +2603,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Open. dn2mk2's static read found no mod code on the restore path (the mod's sectors start at `0x600000` and it writes no type). Candidates: a refused image, a power-fail dump cut short (SB51), or a machine change whose queued save job had not run before power-off. A type outside stock's LOAD bound is also reset at restore; dn2mk2 raises that bound.
 - **Fix:** None yet; v0.81 adds a read-only BOOT record so the next occurrence can be told apart, and the gate now checks every machine type through stock's save and restore of the working project.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` (report) / `[doc]` (mechanism) {dn2mk2-1203}
 - **Rule:** A128 (also E5)
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2376,6 +2614,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Found by reading stock 1.12 after the event and reproducing the no-reset route on the unit. Stage 1 jumped into the guest without the soft reset, after stock had already started the +Drive, so the eSDHC and its pins were left in the host's state and the guest's +Drive start-up failed. Stock 1.12's boot task formats the +Drive when sector 0 does not start with `0xBEEFBACE` (or a boot flag asks for it). Why sector 0 lost its magic is not proven.
 - **Fix:** The no-reset route was withdrawn (every chain goes through the reset; receivers refuse the route); on 2026-11-29 it came back only for a stage 1 that decides before stock starts the +Drive. A format guard now asks before stock formats (NO or 60 s keeps the +Drive). After the fix 50 of 50 overnight restarts were healthy with presets identical.
 - **Status:** fixed (route withdrawn, format guard)
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {multitone-1204} {dn2-wishes-1204}
 - **Rule:** A129 (also A1, A2)
 
@@ -2385,6 +2624,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Open. Suspects (inferred): old sounds with a nonzero value in the hidden per-voice row that the SPRD knob reuses, or a load-time transient. To be narrowed by loading the project on a build without the stereo filter.
 - **Fix:** None yet.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2-cfw-1203}
 - **Rule:** A130 (also C9)
 
@@ -2394,6 +2634,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Open. Suspect (inferred): the mod's USB attach code runs in upgrade mode while the audio side is stopped. The upgrade receive buffer `0x4038bec0-0x4058bec0` is far from the mod's RAM.
 - **Fix:** Workaround: plug the cable in before entering OS UPGRADE.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2-cfw-1203}
 - **Rule:** A61
 
@@ -2403,6 +2644,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Found on the unit, then read in stock's audio interrupt: stock copies a machine's control 6 into the drive's dry/wet row word, so SPRD on control 6 sent the track through the drive's clipper, and on a stereo track the R pass ran the native drive on all eight R buffers.
 - **Fix:** grain-st 0.1.0 hides control 6 at 0 and writes it to 0 every block.
 - **Status:** fixed (not stated as re-measured)
+- **Fix checked:** source
 - **Evidence:** `[hw]` {synfact-1204}
 - **Rule:** A131
 
@@ -2412,6 +2654,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** 0.1.0 had no envelope of its own, so every track that had once played it kept rendering for good (about 6.8 % of a block each).
 - **Fix:** 0.2.0 gates on the track's AMP and goes quiet once it has closed (about 5 % a ringing voice, 14.5 % with six). One further hang right after a project load (RV16) was not reproduced; its cause is unknown.
 - **Status:** fixed; one hang open
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1204}
 - **Rule:** A65
 
@@ -2421,6 +2664,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Stock read the machine's record from before the start of its table (the added number is out of stock's range).
 - **Fix:** From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that stock 1.13 opens an unknown machine as CHORD (O58).
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1204}
 - **Rule:** A130 (also A128)
 
@@ -2430,6 +2674,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** From code reading and the emulator: the mod's soft resets cut the panel link in the middle of a command, without stock's wait for the UART transmitter to drain (stock's reset routine waits for it; the panel controller is not reset by the soft reset). Separately, SAFE MODE inside the guest counted failed boots beside stage 1's own counter.
 - **Fix:** A panel-quiet step before every reset; SAFE MODE stands down inside a guest; after a reset the panel's full state is polled. 13 plus 50 restarts were clean on the unit.
 - **Status:** fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (seen) / `[doc]` (cause) {dn2-wishes-1204}
 - **Rule:** A129
 
@@ -2439,6 +2684,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** The build redirected stock's three per-voice stage calls (delayed-branch calls at SHARC `0x1c9459`, `0x1c95c9`, `0x1c95b4`) to its own code. The SHARC runner passed it; the exact fault on the chip is not stated.
 - **Fix:** The swap is off.
 - **Status:** open (feature withdrawn)
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2-wishes-1204}
 - **Rule:** C4, G9
 
@@ -2448,6 +2694,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Stock's DSP link push waits for an end-of-queue flag with no timeout; one transfer that never ended stopped every later push, and the SHARC replayed the same frame every block (SB52). Mechanism from the emulator and code reading.
 - **Fix:** Wishes added a guard against replayed frames (a frame counter), a link watchdog that re-arms after 16 skipped pushes, and a 32 ms fade. The watchdog is not yet confirmed on the unit.
 - **Status:** mitigated
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (mechanism) {dn2-wishes-1204}
 - **Rule:** A132
 
@@ -2459,6 +2706,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the emulators model no memory stalls.
 - **Fix:** budget with silicon costs; leave a margin; measure once per project on the unit.
 - **Status:** known limit.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {own-dt2-notes} {digimod}
 - **Rule:** A35, C4, C10
 - **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
@@ -2469,6 +2717,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the emulator shifted every fractional multiply left; the PRM shifts only signed x signed.
 - **Fix:** fixed in the emulator; `sharc_checks.py` calls stock routines and compares.
 - **Status:** fixed.
+- **Fix checked:** emulator
 - **Evidence:** `[emu]` {dn2-skill-md}
 - **Rule:** C10
 - **Fact:** [devices/digitone-2-os111-reference.md](devices/digitone-2-os111-reference.md)
@@ -2479,6 +2728,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** after the OS remaps CS0, nothing decodes the low window on hardware; the emulator maps flash at `0x0` and `0x10000000`.
 - **Fix:** link and point through `0x10000000`; scan images for low pointers.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {mdkit-docs}
 - **Rule:** A53
 - **Fact:** [devices/machinedrum-monomachine.md](devices/machinedrum-monomachine.md)
@@ -2489,6 +2739,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** section 4's in-place loader has a stock margin of +31,182 bytes; elektron-firmware-tool's `-l 3` gives -39,318. Stock DT2 1.17 also fails the in-place path (margin -31,912).
 - **Fix:** check the margin at every loader stage; a dense packer.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-cfw-handoff}
 - **Rule:** A14
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
@@ -2499,6 +2750,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** elektron-firmware-tool padded ELE2 containers to 2 bytes; stock pads to 4.
 - **Fix:** pad to 4; always null-repack the stock file first.
 - **Status:** fixed in hugz202's patch.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {rytm-mk1-mods}
 - **Rule:** A6, A32
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2509,6 +2761,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** a label defined in two sources resolves to one of them in the merged object.
 - **Fix:** unique label prefixes per file.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[emu]` {dt2-plaits}
 - **Rule:** D4
 - **Fact:** [devices/digitakt-2-dsp-optimizing.md](devices/digitakt-2-dsp-optimizing.md)
@@ -2519,6 +2772,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** snapshot harnesses cleared code no real boot ran; a boot gate printed "Safe to flash" after its coverage section was deleted; an emulator call returned 0 for a present value.
 - **Fix:** every check gets a control that must fail.
 - **Status:** rule.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-lfo4}
 - **Rule:** C8
 - **Fact:** [AGENT-RULES.md](AGENT-RULES.md)
@@ -2529,6 +2783,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown on the unit, plus a comparison of the stock logo with the bootloader picture: 0 mismatching pixels after a vertical flip):** the emulator decodes the intro bitmap as if the intro flush flipped like the main-UI blit. On the panel, intro rows are stored top-down mirrored. Why the intro path differs (flush routine or panel scan direction) is not established.
 - **Fix:** digikit's `.dkbs` frames, safe screen and pixel helper use the panel's layout. The emulator decoder is not fixed yet.
 - **Status:** worked around; emulator still wrong for intro frames.
+- **Fix checked:** emulator
 - **Evidence:** `[hw]` {digikit-f117}
 - **Rule:** C10, D13
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#the-stock-intro-and-boot-screens-digikit-finding-117-dt2-117-and-dn2-111112-digikit-f117)
@@ -2539,6 +2794,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (caught in review):** rytm2_mods' documentation gives the reload key as NO + PLAY, so the remote-key plan pressed transport PLAY; the OS 1.74 manual says NO + PLAY MODE.
 - **Fix:** rerun with NO + PLAY MODE and narrow the screen check to the cursor row.
 - **Status:** passed in KBH8 (CONFLICTS S18).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-rytm-modtests}
 - **Rule:** C8, C10
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#modwerk-rytm-modules-and-stock-behaviour-os-174-2026-11-10-modwerk-rytm-modtests)
@@ -2549,6 +2805,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (per the fix's commit message):** byte-aligned code sections put routines at odd addresses; a jsr/jmp to an odd address stops the ColdFire with an address error (vector 3), while the emulator keeps running.
 - **Fix:** the linker refuses an odd-target absolute jsr/jmp into mod RAM; each code section starts with a 2-byte alignment.
 - **Status:** guarded in the builder.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (commit message only) {elekloader-oddjump}
 - **Rule:** A42
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#sound-parameters-overdrive-and-run-time-machines-digikit-dt2-117--dn2-112-2026-11-10-digikit-f119)
@@ -2559,6 +2816,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (per the 2.6.1 note):** two new routines were placed in `.bss` instead of the code section, so the unit jumped into zero-filled memory. The emulator executed the zeros as no-ops and booted.
 - **Fix:** the routines are code again in 2.6.1. The README says not to flash a 2.4, 2.5 or 2.6 build; Digi2MacroOSC and Digi2ElixirPotionsDRUM still name core 2.4.
 - **Status:** fixed in 2.6.1.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {digi2core}
 - **Rule:** A42, C10
 - **Fact:** [AGENT-RULES.md](AGENT-RULES.md)
@@ -2569,6 +2827,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown. The gate never ran the ColdFire and the DSP together. Per the v0.48 notes the recorder trigs fired and takes were made, but the track never played its buffer.
 - **Fix:** BOUNCE removed from the menu in v0.47 and its code removed in v0.48 (old projects load, the track silent). v0.48 adds a coupled emulator that runs both processors one audio block at a time (faithful in order and content, not in timing margins) and the first gate step on it; FLEX, the replacement, is to be tested from recording to playback on it.
 - **Status:** open (FLEX not built yet, 2026-11-11).
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2mk2-v046} {dn2mk2-v047} {dn2mk2-v048}
 - **Rule:** C4, C2
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#dn2mk2-findings-v045-v048-os-111-2026-11-11)
@@ -2579,6 +2838,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found on the unit):** core 1's slot table in the shared window held random values at power-on; the emulator zeroes that memory.
 - **Fix:** core 1 clears its table before it starts.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {aeria-log}
 - **Rule:** C10
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2589,6 +2849,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found on the unit, then from stock's code):** a MIDI trig sets the voice timer to a start tick of 0-15 or later, but the base took a hit only when it read 0; rytm-emu does not trigger track 1 from pads or MIDI, so only sequencer trigs had been tested.
 - **Fix:** the voice waits for the scheduled tick, as stock BD CLASSIC does (`0x40110a06`).
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` / `[emu]` {modwerk-rytm-analogbd}
 - **Rule:** C10
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2599,6 +2860,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown on the unit):** the module found the mixer through the view controller's page-set pointer at `+0x9c`, which was non-zero in the emulator and 0 on the unit.
 - **Fix:** 0.1.3 recognises the mixer from the frame the OS has just drawn; about 2 h on the unit with core 1.0.
 - **Status:** fixed.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-dt2-tracknames}
 - **Rule:** C10
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -2609,6 +2871,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the emulator and the compiler output):** Homebrew m68k-elf-gcc 16.2 at -O2 miscompiled a struct copy followed by stores to its fields; with store merging one 4-byte store landed 6 bytes early.
 - **Fix:** from 0.4.1 every ColdFire build (the mod, core-ar2, the device checks) uses `-fno-store-merging`. 0.4.0 had passed every emulator check, so the same fault may sit in code the checks do not reach.
 - **Status:** fixed in 0.4.1; not run on a unit.
+- **Fix checked:** source
 - **Evidence:** `[emu]` {trig-seedr-1116}
 - **Rule:** A41
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#step-records-locks-and-the-stock-write-routines-trig-seedr-mkii-os-174-analog-emu-only-2026-11-14-trig-seedr-notes)
@@ -2619,6 +2882,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the emulator and the compiler output):** for `move.b (a0)+,(0,a0,a1)` GCC assumes the destination uses the old a0 and ot_emu the new one; for a byte push to `-(sp)` GCC assumes SP moves by 1 and ot_emu by 2.
 - **Fix:** `dl_memcpy` kept out of line and `-fno-ipa-sra`, so neither form is in the build.
 - **Status:** avoided; which reading the ColdFire takes is not checked on a unit (H29).
+- **Fix checked:** source
 - **Evidence:** `[emu]` {telos-ot-1117}
 - **Rule:** A42
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#telos-and-dspload-ot-boot-order-card-mount-run-time-dsp-code-os-140c-2026-11-1416-telos-ot-1117-elekloader-1117)
@@ -2629,6 +2893,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (from the report and the code; the emulator's exact clock never shows it):** CL25 landed on the boundary tick and purged the old boundary event only if its fire time was at or after the sample clock; on the unit that clock runs in audio frames, so the comparison flipped by a frame and the old step stayed. Tick-level oracles in the emulator had passed.
 - **Fix:** CL26 lands a tick before the boundary (ahead 2) and purges a full tick ahead (measured margin: one tick in every purge); RELOAD_FROM_PROJECT and DIRECT JUMP V7.1 took the same rule. CL29 "timing correct" on the unit.
 - **Status:** fixed.
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {kyoti-1117}
 - **Rule:** A70
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
@@ -2639,6 +2904,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown in the emulator):** the Rytm keeps one lock per parameter and step; the second write replaced the first.
 - **Fix:** 0.6.0 refuses such a recipe (SETTING OUT OF RANGE, nothing written) and LOCK's PARM skips the other lane's parameter; host test `test_found_lanes`.
 - **Status:** fixed before any unit ran it.
+- **Fix checked:** source
 - **Evidence:** `[emu]` {trig-seedr-1117}
 - **Rule:** A71
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#trig-seedr-05-07-grid-recording-lock-lanes-redraw-cost-and-first-unit-passes-mkii-os-174-2026-11-16-trig-seedr-1117)
@@ -2649,6 +2915,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found in the emulator's options):** `dtboot --instr 1000M` at the default `--ips 200M` runs 5 emulated seconds; the count was divided by one second.
 - **Fix:** measured again per emulated second: 1.9 %, then 0.25 % after redrawing only on change; F10's status file carries a correction.
 - **Status:** corrected.
+- **Fix checked:** none
 - **Evidence:** `[emu]` {trig-seedr-1117}
 - **Rule:** C10
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md#trig-seedr-05-07-grid-recording-lock-lanes-redraw-cost-and-first-unit-passes-mkii-os-174-2026-11-16-trig-seedr-1117)
@@ -2659,6 +2926,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** undefined return value in C (m68k-elf-gcc gives no error by default); the register happened to hold a non-zero value in the emulator runs.
 - **Fix:** `return 1;` added; the mod builds with `-Werror=return-type`.
 - **Status:** fixed in 0.7.1 (0.7.1 passed on a unit, 2026-11-17).
+- **Fix checked:** unit
 - **Evidence:** `[emu]` {trig-seedr-1118}
 - **Rule:** A74
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2669,6 +2937,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** JIT code generation bugs (the interpreter was right; the `cmpm` fix came from upstream dsp56300).
 - **Fix:** dsp56300 submodule moved to the fixed release branch; an interpreter-versus-JIT test for X/Y half writes was added.
 - **Status:** fixed in mdmm-v0.1.0-alpha.15.
+- **Fix checked:** emulator
 - **Evidence:** `[emu]` {gearmulator-1118}
 - **Rule:** C4 (re-run emulator checks made on an older pin, e.g. machinedrum-kit pins a gearmulator-md-mm commit, and test DSP code under the interpreter too)
 - **Fact:** [devices/machinedrum-monomachine.md](devices/machinedrum-monomachine.md)
@@ -2679,6 +2948,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the project holds one set of track edit objects per pattern (128 sets `0x38c` apart); 0.8 always wrote through A01's set, 0.8.1 through A01's or A02's, so on H02 the beats went into A01. Found with three debug builds that printed the playback path's view on the unit's screen, then by hooking the stock trig setter in digiemu on the same pattern.
 - **Fix:** 0.8.2 uses the active pattern's own set (checked by its data pointer, all 128 searched otherwise); a test now records on H02.
 - **Status:** fixed in 0.8.2 (confirmed on the unit 2026-11-18)
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {drum-mode-1119}
 - **Rule:** A79
 - **Fact:** [devices/digitone.md](devices/digitone.md)
@@ -2689,6 +2959,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (read from the bootstrap, reproduced by running its own depacker on the emulator core):** the Syntakt bootstrap stages packed MAIN at `0x40200000`, not at the `0x40400000` of the Digitakt II and Digitone II, and unpacks it in place with no bound. The full image's stream had an in-place margin of -42,486 bytes at that stage (stock +96,356), so the output overwrote unread stream bytes and the decoder ran away before MAIN started. The emulator installs MAIN directly and never runs that unpack; the device file had copied the Digitakt II stage value; the margin was checked only for the repacked section 7.
 - **Fix:** the stage is per-device data read from section 2; patchkit writes the stream's last tokens as literals until the margin is at least 8 KiB and refuses an image below that in `verify`, `preflight` and `flash`, printing the margin. The repaired full image boots on the unit. Finding 159 (2026-11-23, static) adds that the 8 KiB floor is a safety default, not measured, and that the stored MAIN cannot go below unpacked MAIN - 2,096,128 B + floor whatever the packer does {digikit-1123}.
 - **Status:** fixed (confirmed on the unit). How the hung unit was brought back is not stated; digikit's documented path is the startup menu (FUNC at power-on, TRIG 4, stock file over DIN).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {digikit-1121} {digikit-1123}
 - **Rule:** A14
 - **Fact:** [devices/syntakt.md](devices/syntakt.md#digikit-on-a-syntakt-unit-section-7-packed-bootstrap-stage-key-ids-card-capacity-write-guard-os-142-2026-111921-digikit-1121)
@@ -2699,6 +2970,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (inferred by the author):** CPU overload. v8.x costs about 50 % more instructions, and its tables need up to 17 KB of data per voice against the 16 KB data cache, which an instruction-counting emulator does not show.
 - **Fix:** v8.2 goes back to v7.9's engine with skips that leave every output word the same.
 - **Status:** fixed in source; v8.2 not yet on a unit.
+- **Fix checked:** source
 - **Evidence:** `[hw]` (symptom) {acidtrack-1125}
 - **Rule:** A65 (and check a voice's data working set against the cache)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2710,6 +2982,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** a tester flashed the build; the full gate on 1.12 (emulator boot from reset included) had passed. The emulator has no DMA traffic into that range.
 - **Fix:** build pulled the same day; releases stay on 1.11 until the start-up crash is found. Recovery: FUNC held at power-on, OS UPGRADE, stock 1.12.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {dn2mk2-1126}
 - **Rule:** C7 (re-locate RAM chunks against the new OS's stock users), D11
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md), [RAM-TENANCY.md](RAM-TENANCY.md)
@@ -2720,6 +2993,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Modwerk's own SHARC assembler encoded `IF cond RTS` in a form the chip handled correctly only when the return was taken.
 - **Fix:** the plain form, checked in the emulator; FOLD then passed on the unit with base 948be0c4.
 - **Status:** fixed; confirmed on the unit.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1127}
 - **Rule:** A41
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
@@ -2730,6 +3004,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the emulator rehearsal never made the project dirty, so the dialog never appeared there. The dialog's text is not sent over USB; only its view class is visible.
 - **Fix:** the flow now reads the dialog's two text lines by PEEK and answers only a text that matches the step; any other dialog stops the flow with no key pressed. It saves the current project to its own slot before CREATE NEW and re-saves the test project before the original is loaded again. On 2026-11-29 the full test (Ascend, 10 checks) ran on the unit and restored the owner's project automatically.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[hw]` {digikit-1129}
 - **Rule:** A114
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2740,6 +3015,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the code is bound by instruction fetch: stock's audio work leaves little of a mod's code in the cache, so more code bytes cost more than the instructions saved. An instruction count, as an emulator gives it, points the wrong way.
 - **Fix:** keep the code compact; test a feature flag before calling its code, so the code is not fetched while the feature is off.
 - **Status:** known limit.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {rytm-mods-src-1130}
 - **Rule:** A119
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2750,6 +3026,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not found. Ruled out by the project: the output index does not change during the interrupt, stock's writer runs before the mod's in the same interrupt, the accumulators are saved losslessly, and nothing preempts the mod's pass.
 - **Fix:** none; a speed-only change is checked against the old code padded with nops to the same length, and two code paths are not compared sample for sample.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[emu]` {rytm-mods-src-1130}
 - **Rule:** A119
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2760,6 +3037,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** BRAIN's first-snapshot flag was in `.bss`. The platform leaves a loaded unit's `.bss` as the boot left it, so on the unit the flag started nonzero, the snapshot was skipped and the restore wrote through uninitialised pointers and an uninitialised length, past MODE DEFAULTS' table (`0x400d765e`) into other caves. The port and the DSP host boot zeroed RAM, so neither showed it.
 - **Fix:** the flag, the length and the counters moved to `.data`; image B0 boots and loads that project on the same unit and card. octabam's C-unit builder now refuses `.bss` and common symbols, and BRAIN's check verifies the sections.
 - **Status:** fixed (B0 on the unit).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {octabam-1201}
 - **Rule:** A123
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2770,6 +3048,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** Read in the compiler output: the late-combine pass folded an address computed from a register into a move that also post-increments that register (`move.b (%fp)+,(0,%fp,%d0.l)`, GCC PR 123853). The CPU takes the destination after the increment, so every route entry was copied one byte past its slot. This also answers H29's question about this exact form.
 - **Fix:** elekloader v0.12.1 rebuilds every released core with `-fno-late-combine-instructions` (the SDK probes the flag); release notes must now name the gcc and binutils used.
 - **Status:** fixed
+- **Fix checked:** not-stated
 - **Evidence:** `[?]` {elekloader-1204}
 - **Rule:** A42
 
@@ -2781,6 +3060,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (shown by sending stock 1.10E over the same route):** a USB MIDI interface went idle mid-transfer and dropped packets.
 - **Fix:** a MIDI interface that stays awake for the ~12-15 min transfer.
 - **Status:** settled.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn2-firmware-explore} {dn2-flashing}
 - **Rule:** A11, A20
 - **Fact:** [common/recovery.md](common/recovery.md)
@@ -2791,6 +3071,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the cable.
 - **Fix:** rehearse recovery with your exact cable and the stock file.
 - **Status:** recovered.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dt2-lab-coldfire-fix}
 - **Rule:** A11, A36
 - **Fact:** [common/recovery.md](common/recovery.md)
@@ -2801,6 +3082,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the build.
 - **Fix:** startup menu; not EMPTY RESET or FACTORY RESET.
 - **Status:** recovered.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {dn1-arpmod-e04}
 - **Rule:** A2, A36
 - **Fact:** [common/recovery.md](common/recovery.md)
@@ -2811,6 +3093,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** test.
 - **Fix:** â€”
 - **Status:** tested.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {modwerk-st-probe}
 - **Rule:** A11, A36
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -2821,6 +3104,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stock has no such filesystem on the DN2.
 - **Fix:** the mod's own FORMAT SAMPLES (R013).
 - **Status:** see I12.
+- **Fix checked:** none
 - **Evidence:** `[doc]` {armio-samples}
 - **Rule:** A3, A49
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
@@ -2831,6 +3115,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** test. In the emulator, digikit's earlier queue scan missed the key (`safe:0`); reading the stock key state fixed it. On the unit, a key held at power-on does produce a report.
 - **Fix:** â€”
 - **Status:** tested on one DT2. Other panel firmware versions and the Digitone II are not measured. A fault during the intro still reaches stock's halting handler; the 30 s boot counter, not REC, catches that (emulator only).
+- **Fix checked:** none
 - **Evidence:** `[hw]` {digikit-f117}
 - **Rule:** A29
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#the-stock-intro-and-boot-screens-digikit-finding-117-dt2-117-and-dn2-111112-digikit-f117)
@@ -2841,6 +3126,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown.
 - **Fix:** update again and check the base version after the reboot.
 - **Status:** open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-syntiz}
 - **Rule:** A23
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#modwerk-and-octabam-findings-2026-11-12)
@@ -2851,6 +3137,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (found on the PC):** Windows writes that value only at an interface's first setup; why it was missing on members' PCs is unknown.
 - **Fix:** the base reports `bcdDevice` 0x0101, which made Windows write the value again.
 - **Status:** fixed by hand on one PC; not confirmed on an affected member's PC.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-win-usb}
 - **Rule:** A63
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2861,6 +3148,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (planned test):** a null repack before any mod, the first check of a new file writer.
 - **Fix:** none needed.
 - **Status:** passed.
+- **Fix checked:** none
 - **Evidence:** `[hw]` {elekloader-ar1}
 - **Rule:** A2, A6
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2871,6 +3159,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** stock's choice between several `.bin` files at the card's top level; the rule is unknown.
 - **Fix:** the guide says to remove every other `.bin` and to rerun if the old base comes back.
 - **Status:** workaround documented; stock behaviour open
+- **Fix checked:** open
 - **Evidence:** `[hw]` (user reports) {modwerk-1118}
 - **Rule:** A6
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2881,6 +3170,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the base undoes a set one module at a time; 24 modules need more than 3 s.
 - **Fix:** the tool waits up to 20 s.
 - **Status:** fixed (tooling)
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1118}
 - **Rule:** A54
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2891,6 +3181,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown.
 - **Fix:** power cycle and send again.
 - **Status:** open (once)
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-rytm-1118}
 - **Rule:** A23
 - **Fact:** [devices/analog-rytm.md](devices/analog-rytm.md)
@@ -2901,6 +3192,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** unknown; the guess is that the first reply after the MIDI ports are reopened is lost (macOS/Chrome), or that the unit answers slowly on its first start.
 - **Fix:** model27 0.73 waits 2 s, reopens the ports, identifies the unit again and resends the whole file once (nothing is written before the user confirms on the unit).
 - **Status:** open; the retry passed a simulated-machine test only
+- **Fix checked:** open
 - **Evidence:** `[hw]` symptom, `[doc]` fix {model27-1119}
 - **Rule:** A11
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -2911,6 +3203,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (planned test):** the project's staged first-flash plan: way back first, a null repack, a memory canary, then the mod.
 - **Fix:** none needed.
 - **Status:** passed on one unit; other units not yet.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {trig-seedr-1121}
 - **Rule:** A11, A43
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
@@ -2921,6 +3214,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** (1) open; the released diagnostics do not say which command failed. (2) not proven on the unit: in Modwerk's host link test the first claim of the returning interface fails, and the installer then entered its ordinary busy state, ended the page's wait and released its lock on the open trial.
 - **Fix:** (2) the installer retries the claim under the trial's existing lock and deadline (host tests cover Keep once the interface is free and expiry while it stays busy); diagnostic summaries now name USB Audio, and an opted-in report shows a failed claim during the trial. (1) none yet; the next record needs the upload command and the remaining receive length.
 - **Status:** open (1); fix not yet tried on a physical Windows reconnect (2)
+- **Fix checked:** open
 - **Evidence:** `[hw]` (tester's records) / `[emu]` (host link test) {modwerk-1123}
 - **Rule:** A88
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2931,6 +3225,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not established.
 - **Fix:** none yet.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1125}
 - **Rule:** A9 (transfer limits), A54 (give the loader a way out of its own recovery state)
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2942,6 +3237,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** the unit came back on the old base; read from the boot stub's design.
 - **Fix:** `npm run device -- boot` now refuses while the newest slot is unconfirmed (waits when that update is the base running; `--spend-tries` overrides).
 - **Status:** fixed in the tooling (2026-11-25).
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1126}
 - **Rule:** A96
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2953,6 +3249,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **How found:** on the unit.
 - **Fix:** `mc_link.py ramboot` reads the arm first and uploads nothing while the link is disarmed; if the unit asks anyway, answer NO (the running OS stays, no restart).
 - **Status:** fixed in the tool (2026-11-24); checked on the unit (no question left).
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1126}
 - **Rule:** A96
 - **Fact:** [devices/model-cycles-samples.md](devices/model-cycles-samples.md)
@@ -2963,6 +3260,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** for kind 1, inferred: the soft reset leaves the USB controller configured, and USBCMD.RS, which only stock's session-valid handler sets, stays 0 in the new image; good boots read BSVIS at the first frame and RS 1 right after. Kinds 2 and 3 unknown; in kind 2 the loader waits without a limit on a stock task's event word.
 - **Fix:** before the soft reset REMIX SWITCH clears RS and sets RST (bounded wait): 3 stops in 170 afterwards (2 without USB, 1 boot screen). A longer delay after the panel command, clearing RS alone, or a 2 s bound on the event wait did not change the rate.
 - **Status:** improved; open.
+- **Fix checked:** open
 - **Evidence:** `[hw]` {octabam-1127}
 - **Rule:** A40, A101
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2974,6 +3272,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** when the hub resets the port about 0.3 s after the unit leaves the bus, the controller stays in port reset or attached with its old address. Measured from the log records.
 - **Fix:** base 0.8.3 stays off the bus for 10 s before a forced reconnect: 69 reconnects with no drop. A second way in is still open and shipped as a known issue.
 - **Status:** partly fixed
+- **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A106
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2984,6 +3283,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** the watchdog took an assigned USB address as proof of enumeration; a host can address a device and then give up on it.
 - **Fix:** base 0.8.3 keys the watchdog on SET_CONFIGURATION. That it heals on a unit is not shown yet.
 - **Status:** fixed in source; healing not yet seen on a unit
+- **Fix checked:** source
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Rule:** A106
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2994,6 +3294,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** not known.
 - **Fix:** power-cycle after a recovery before the next RAM boot.
 - **Status:** open
+- **Fix checked:** open
 - **Evidence:** `[hw]` {modwerk-1128}
 - **Update 2026-11-30:** with RS cleared alone about 5 of 16 RAM boots came back with no USB (2026-11-22); with a controller reset added, 2 of 2 twin boots came back; one release-to-twin boot did not and needed a power cycle. {modwerk-1130}
 - **Rule:** A96

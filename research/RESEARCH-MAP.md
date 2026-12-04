@@ -32,6 +32,7 @@ This page is the one place where the research of all projects comes together.
 | **Results** | Facts with evidence tags and sources; rules distilled from them | [hardware/devices/](../hardware/README.md), [AGENT-RULES.md](../hardware/AGENT-RULES.md) |
 | **Incidents** (I...) | What went wrong or was tested on real units, the cause and how it was found, and the rule it taught (rule C11: every failure becomes an incident, every general lesson a rule) | [INCIDENTS.md](../hardware/INCIDENTS.md) |
 | **Stock bugs** (SB...) | Bugs in Elektron's own OS that projects found while testing, with trigger, workaround and a test tip (rule C12: reproduce on stock before you blame your mod) | [STOCK-BUGS.md](../hardware/STOCK-BUGS.md), [report form](https://github.com/70b185/Aggregat/issues/new?template=stock-bug.yml) |
+| **Numbers** | Counts across the whole collection: new repos per week, last pushes, tests and incidents per device, where the knowledge comes from, open questions, licences (generated daily) | [ECOSYSTEM-STATS.md](ECOSYSTEM-STATS.md) |
 
 Each goal below lists the questions, tasks and tests that move it. A result goes into the device file, changes the status mark here, and closes the conflict, task or test it answered.
 
@@ -113,7 +114,7 @@ table (unit, OS, what happened, evidence tag, link to the details).
 
 | # | Goal | Where it stands | What would move it |
 |---|---|---|---|
-| G1 | **Every device has a recovery path somebody has actually used** | ✅ DN2, DT mk1, Octatrack, A4/Rytm MK1; 🟢 DT2 (one report, OS 1.16); documented for Syntakt (SyntHack) and Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path. | T1; test H16 |
+| G1 | **Every device has a recovery path somebody has actually used** | ✅ DN2, DT mk1, Octatrack, A4/Rytm MK1, DT2 (two projects: dt2-machine-lab on OS 1.16, I16/I44; digitakt-ii-research, I23; 1.17 still wanted), Syntakt (Modwerk I46, trig-seedr I184; both on units that still booted, a report from a unit that fails to boot is still wanted); documented for Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path. | T1; test H16 |
 | G2 | **An honest load/headroom measure per device** (rules A25, A34, A37) | ✅ DT2 (idle-task measure on a unit), DN2 (elekloader busy meter, with the "busy is not headroom" caveat). 🟢 DT mk1: Digi CMI's render meter (PIT0 timer) read about 85 % right after boot on OS 1.54, nearly all stock render (2026-11-12). ❓ Syntakt (two readings conflict, O3). ⬜ Heat +FX, Digitone mk1 voice CPU. | T4, T9, T10; tests H15, H17 |
 | G3 | **Shared-silicon knowledge transfers between devices** | At least six phase-1 boxes use MCF5441x-family ColdFires (DT, DN, DT2, DN2, Syntakt, Heat +FX); DT2 and DN2 share the SHARC and 85 % of its functions. Many rules were found on one box and are only assumed for the others (e.g. A39 USB, A28 cache write-back). | T3, T12, T19; tests H7, H12-H15, H17 |
 | G4 | **Emulators you can trust for more than "it boots"** | ✅ known gaps: no memory stalls (device cycles ~2x emulator), no pipeline model, EMAC fractional-mode bugs in stock Unicorn. 🟢 CPU readings: analog-emu's unit timing comes within about 3.6 points of the Rytm MKII for 9 of 11 builds when the Overbridge stream is emulated too (elkbench, 2026-11-12). ❓ digikit: real-time DSP audio. | T14 |
@@ -231,7 +232,7 @@ Pick one, check the status above, and go. **S** = an evening, **M** = a few sess
 
 | # | Task | Device | Needs | Effort | Value |
 |---|---|---|---|---|---|
-| T1 | ~~First DT2 recovery report~~ **one exists** (OS 1.16). Still useful: a second report on **1.17**, with timings and the interface used | Digitakt II | unit + DIN | S | Confirms the path on the current OS (G1). Low risk: stock file only. |
+| T1 | ~~First DT2 recovery report~~ **two projects have used it** (OS 1.16, I16/I44; I23). Still useful: a second report on **1.17**, with timings and the interface used | Digitakt II | unit + DIN | S | Confirms the path on the current OS (G1). Low risk: stock file only. |
 | T2 | ~~Digitone mk1 recovery~~ **done** (one report, digitone-arp-mod). Still useful: the same on a **Digitone Keys** | Digitone Keys | unit + DIN | S | Keys share the OS file but are untested by most mods. |
 | T3 | Test rule A39 (no EP0 stage of a multiple of 64 bytes) on a small box with a vendor request. The DT2 has the same EHCI-style controller with EP0 max packet 64 and its own EP0 vendor requests (digikit 42), so it is the best candidate | DT2 (or DN2, DT/DN mk1) | unit + a USB mod | M | Confirms or limits a rule found on the Octatrack (G3). |
 | T4 | Measure CPU #1 load with the digihealth DMA-timer method over the whole interrupt, at rest and busy | Syntakt | unit + SyntHack | M | Settles O3; gives Syntakt modders a budget (G2). |

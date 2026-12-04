@@ -51,6 +51,22 @@ GH_LINK = re.compile(r"https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/([A-Za-z
 GH_NOT_REPO = {"orgs", "users", "settings", "login", "about", "features", "topics", "sponsors", "marketplace"}
 
 
+def fixes_waiting():
+    """{project id: [(incident, fix_checked)]} for incidents whose fix has not run on a unit yet (from the database)."""
+    db = ROOT / "export" / "aggregat.sqlite"
+    if not db.exists():
+        return {}
+    import sqlite3
+    from ecosystem_stats import WAITING, incidents_by_project
+    con = sqlite3.connect(db)
+    try:
+        return {pid: [x for x in v if x[1] in WAITING] for pid, v in incidents_by_project(con).items()}
+    except sqlite3.Error:
+        return {}
+    finally:
+        con.close()
+
+
 def git(*args, cwd=None, timeout=180):
     r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, timeout=timeout,
                        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
@@ -238,6 +254,7 @@ def main():
         back = [k for k, ok in zip(sorted(gone), ex.map(lambda k: is_back(gone[k]), sorted(gone))) if ok]
 
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    waiting = fixes_waiting()
     by = {s: [r for r in results if r["status"] == s] for s in ("changed", "code-only", "new", "error", "unchanged")}
     lines = [f"# Change report {now}", "",
              f"changed {len(by['changed'])} | code-only {len(by['code-only'])} | new {len(by['new'])} | "
@@ -248,6 +265,9 @@ def main():
             bits.append("tags +" + ",".join(r["new_tags"]))
         bits += ["+" + p for p in r["added"]] + ["~" + p for p in r["changed"]] + ["-" + p for p in r["removed"]]
         lines.append(f"- **{r['id']}** ({r['kind']}) {r['repo']}: " + " ".join(bits))
+        if waiting.get(r["id"]):
+            lines.append("  - fixes waiting for a unit (does this change confirm one?): "
+                         + ", ".join(f"{i} {c}" for i, c in waiting[r["id"]]))
     if by["code-only"]:
         lines.append("- code-only (HEAD moved, no watched file or tag changed): " + ", ".join(r["id"] for r in by["code-only"]))
     if by["new"]:

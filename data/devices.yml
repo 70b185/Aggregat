@@ -16,8 +16,8 @@ devices:
     phase: 1
   - slug: digitakt-2
     name: Digitakt II
-    recovery: reported            # proven | reported | documented | unknown
-    recovery_note: One recovery report on a unit, OS 1.16; a second on 1.17 is still wanted (G1, task T1).
+    recovery: proven            # proven | reported | documented | unknown
+    recovery_note: "Startup-menu recovery used on units by two projects: dt2-machine-lab after crashing builds (OS 1.16; I16, I44) and digitakt-ii-research after failed updates (OS not stated; I23). A report on 1.17 is still wanted (G1, task T1)."
     family: Digitakt
     phase: 1
   - slug: digitone
@@ -34,8 +34,8 @@ devices:
     phase: 1
   - slug: syntakt
     name: Syntakt
-    recovery: documented            # proven | reported | documented | unknown
-    recovery_note: Recovery documented by SyntHack; no report of it being used (G1).
+    recovery: proven            # proven | reported | documented | unknown
+    recovery_note: "Startup menu over DIN (FUNC at power-on, TRIG 4, stock file) used on units by two projects: Modwerk on OS 1.42, 2026-11-04 (I46), and trig-seedr's way-back check, 2026-11-19 (I184); both units still booted, a report from a unit that does not boot is still wanted (G1)."
     family: Syntakt
     phase: 1
   - slug: analog-heat

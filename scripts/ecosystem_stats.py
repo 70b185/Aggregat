@@ -69,7 +69,7 @@ def main():
     projects = q("SELECT id, name, kind, list, devices, repo, status, tested, license, gh_license, created, pushed, "
                  "first_seen, stars FROM projects")
     P = {p[0]: p for p in projects}
-    link = lambda pid: f"[{P[pid][1]}](../p/{pid}/)" if pid in P else pid
+    link = lambda pid: f"[{P[pid][1].replace('|', '/')}](../p/{pid}/)" if pid in P else pid
     mods = [p for p in projects if "mods" in (p[3] or "") and p[2] == "mod"]
     L = [f"{MARK}", "", "# Ecosystem numbers", "",
          f"Counted from the catalogue and the hardware registers, as of {checked}. These are numbers about the whole "

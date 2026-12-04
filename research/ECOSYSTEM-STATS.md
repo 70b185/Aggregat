@@ -78,7 +78,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [DN2 WISHES](../p/dn2-wishes/) | I294 | - | I293 |
 | [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I94 |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) | I162 I277 | - | - |
-| [Sidecar | Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 | - | - |
+| [Sidecar / Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 | - | - |
 | [trig-seedr](../p/trig-seedr/) | - | I112 I126 | - |
 | [aCiDtRacK modules](../p/acidtrack-modules/) | - | I208 | - |
 | [AERIA OS](../p/aeria-os/) | - | - | I159 |
@@ -91,7 +91,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [model27](../p/model27/) | - | - | I156 |
 | [MULTI-SAMPLER (Octatrack multisampler)](../p/multi-sampler/) | - | - | I262 |
 | [rytm-mods-src](../p/rytm-mods-src/) | - | - | I271 |
-| [Sidecar | Expander](../p/sidecar-expander/) | - | I210 | - |
+| [Sidecar / Expander](../p/sidecar-expander/) | - | I210 | - |
 | [telos (elekloader OS)](../p/telos/) | - | I117 | - |
 
 Waiting, but citing no catalogued repository: I18, I136.

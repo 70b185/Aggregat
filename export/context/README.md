@@ -3,7 +3,7 @@
 
 For agents: load the **brief** pack before you touch a unit (safety rules, recovery, stock bugs, incidents, open questions, catalogued projects), and the **full** pack when you need the hardware facts too. Token counts are estimates (characters / 4). Each fact carries a stable id (`file-stem#hash`) that survives moved lines; cite it.
 
-Data checked 2026-12-04, research snapshot `76c6914c135a`.
+Data checked 2026-12-04, research snapshot `083e68c0f842`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|

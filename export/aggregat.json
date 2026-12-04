@@ -22,7 +22,7 @@
    "stock_os": 41,
    "os_support": 50
   },
-  "research_snapshot": "76c6914c135a"
+  "research_snapshot": "083e68c0f842"
  },
  "devices": [
   {
@@ -36,8 +36,8 @@
   {
    "slug": "digitakt-2",
    "name": "Digitakt II",
-   "recovery": "reported",
-   "recovery_note": "One recovery report on a unit, OS 1.16; a second on 1.17 is still wanted (G1, task T1).",
+   "recovery": "proven",
+   "recovery_note": "Startup-menu recovery used on units by two projects: dt2-machine-lab after crashing builds (OS 1.16; I16, I44) and digitakt-ii-research after failed updates (OS not stated; I23). A report on 1.17 is still wanted (G1, task T1).",
    "family": "Digitakt",
    "phase": 1
   },
@@ -60,8 +60,8 @@
   {
    "slug": "syntakt",
    "name": "Syntakt",
-   "recovery": "documented",
-   "recovery_note": "Recovery documented by SyntHack; no report of it being used (G1).",
+   "recovery": "reported",
+   "recovery_note": "Startup menu over DIN (FUNC at power-on, TRIG 4, stock file) used on units that still booted: Modwerk on OS 1.42, 2026-11-04 (I46), and trig-seedr's way-back check, 2026-11-19 (I184). Not yet reported from a unit that does not boot (I183 does not say how its hung unit came back), so not counted as proven (G1).",
    "family": "Syntakt",
    "phase": 1
   },
@@ -51145,7 +51145,7 @@
   {
    "id": "G1",
    "goal": "Every device has a recovery path somebody has actually used",
-   "status": "✅ DN2, DT mk1, Octatrack, A4/Rytm MK1; 🟢 DT2 (one report, OS 1.16); documented for Syntakt (SyntHack) and Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path.",
+   "status": "✅ DN2, DT mk1, Octatrack, A4/Rytm MK1, DT2 (two projects: dt2-machine-lab on OS 1.16, I16/I44; digitakt-ii-research, I23; 1.17 still wanted); 🟢 Syntakt (used twice on units that still booted, I46, I184; not yet from a unit that fails to boot); documented for Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path.",
    "moved_by": "T1; test H16"
   },
   {
@@ -51194,7 +51194,7 @@
  "tasks": [
   {
    "id": "T1",
-   "task": "~~First DT2 recovery report~~ one exists (OS 1.16). Still useful: a second report on 1.17, with timings and the interface used",
+   "task": "~~First DT2 recovery report~~ two projects have used it (OS 1.16, I16/I44; I23). Still useful: a second report on 1.17, with timings and the interface used",
    "devices": "Digitakt II",
    "needs": "unit + DIN",
    "effort": "S",

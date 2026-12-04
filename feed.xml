@@ -16,6 +16,13 @@
     <summary>Unofficial fork of De-Pattern's DN2 mk2 mod (dn2mk2) that shares its history up to v0.63 and then adds its own work: six Monomachine effects in a track's filter slot, track routing to up to five destinations, and Digitakt sample machines with stereo pool playback. RIFT v0.33 …</summary>
   </entry>
   <entry>
+    <title>Update 2026-12-04: 18 change reports folded, 1 repo added, 1 ignored, I285-I294, SB52-SB55, O56-O59, A129-A132</title>
+    <link href="https://github.com/70b185/Aggregat/commit/b0ed1ce1ae891453849015fe5df1406419751359"/>
+    <id>https://70b185.github.io/Aggregat/#commit-b0ed1ce1ae89</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Machinedrum USR machines by Drelva (Mod, Machinedrum)</title>
     <link href="https://70b185.github.io/Aggregat/?p=machinedrum-usr-drelva"/>
     <id>https://70b185.github.io/Aggregat/#project-machinedrum-usr-drelva</id>
@@ -402,9 +409,30 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Catalog fixes from the DT2/DN2 git-history scan (2026-11-18)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/946fd05bdccaf2ae2c50cca5500d41c33374bc2f"/>
+    <id>https://70b185.github.io/Aggregat/#commit-946fd05bdcca</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Update 2026-11-18 (afternoon): 2 change reports folded, no new repos</title>
+    <link href="https://github.com/70b185/Aggregat/commit/24733f66ddc092a50c53c1d7567d52b8ff13600f"/>
+    <id>https://70b185.github.io/Aggregat/#commit-24733f66ddc0</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Catalog: add octalab, MCL, Monomodule for MPC OS; update plock2sound, ARChop, octamachine</title>
     <link href="https://github.com/70b185/Aggregat/commit/1c742e2e2828f0fbb9633f74cf3ac47c4772542a"/>
     <id>https://70b185.github.io/Aggregat/#commit-1c742e2e2828</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Update 2026-11-18: 27 change reports folded, 3 repos added, 2 candidates, 5 ignored, I137-I152, SB28-SB30, O33-O36, H41-H52, A72-A78</title>
+    <link href="https://github.com/70b185/Aggregat/commit/03660e90eec56024521bdc1b71df602f6f95ff3c"/>
+    <id>https://70b185.github.io/Aggregat/#commit-03660e90eec5</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -431,37 +459,5 @@
     <updated>2026-11-17T00:00:00Z</updated>
     <category term="project"/>
     <summary>Mobile-first web page (German UI) that loads MDS user machines onto a Machinedrum running MDX X.20 over WebMIDI: a library of 71 machines with PNG descriptions (dbx, murdenihcam, waftlord folders, unchanged originals), a slot view and a load queue, plus a dry run without a …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DIGIWAVE (PPG-style wavetable machine) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digiwave"/>
-    <id>https://70b185.github.io/Aggregat/#project-digiwave</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Elekloader machine mod (machine 33): two wavetable oscillators and a sub per track, 26 tables of 16 waves of 128 8-bit samples (22 made in the PPG manner, 4 from the Jomox Alphabase wave file, which the table generator needs and the repo does not include). The Digitakt's …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: FX Locks (delay and reverb locks, Digitakt) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitakt-fx-locks"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitakt-fx-locks</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Elekloader mod that stores delay and reverb locks in sound slots 48-51 of each step (unused by audio machines, but used by machine-pages machines with extra values) and applies the active lock about 1,500 times a second; the higher track wins when two lock the same knob. 0.1 …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: SuperSAW-OT (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=supersaw-ot"/>
-    <id>https://70b185.github.io/Aggregat/#project-supersaw-ot</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A detuned-saw track machine for one Octatrack audio track, for the Modwerk runtime, with six controls (tune, detune, mix, one to seven oscillators, width, level). A public source snapshot and test evidence only: no module or firmware, not ready to install. Before a first unit …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: ms-vis (Model:Samples visualizer) (Tool, Model:Samples)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ms-vis"/>
-    <id>https://70b185.github.io/Aggregat/#project-ms-vis</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An audio-reactive visualizer in one HTML page (Three.js and Web MIDI) that follows the Model:Samples' notes, CCs, clock and program changes; presets, projector mode and video recording. Nothing is sent to the device. Found by GitHub search 2026-11-16. 2026-11-18 (README): out …</summary>
   </entry>
 </feed>

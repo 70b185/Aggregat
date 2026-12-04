@@ -4,7 +4,7 @@
 
 Counted from the catalogue and the hardware registers, as of 2026-12-04. These are numbers about the whole collection that the device pages and lists do not show. They describe what the sources say, not our own tests. Where a number rests on a heuristic, the section says so.
 
-## 1. New repositories per week
+## New repositories per week
 
 Catalogued repositories by the week GitHub says they were created (weeks start on Monday; the last week is incomplete). Repositories we ignored are not counted.
 
@@ -23,7 +23,7 @@ Catalogued repositories by the week GitHub says they were created (weeks start o
 
 Discovery lag for repositories created since 2026-10-31 (n = 93): median 1 days, the slowest 20 days. A low count in the last full week is therefore not just a repo we have not found yet.
 
-## 2. Last push
+## Last push
 
 Time since the last push to the repository, from GitHub. The `status` in the catalogue is the authors' own word, so it can say active long after the last push.
 
@@ -37,29 +37,66 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 **Labelled active, beta or alpha, but no push for more than 45 days (49):** [rytm-rs / rytm-sys](../p/rytm-rs/) (active, 2024-12-07), [MDDT (Machinedrum Data Tool)](../p/mddt/) (active, 2026-01-04), [ot-tools-io](../p/ot-tools-io/) (active, 2026-05-01), [Say A! (MCL chromatic A tool)](../p/say-a/) (active, 2026-05-21), [sympakt](../p/sympakt/) (active, 2026-05-26), [digitakt-reorder](../p/digitakt-reorder/) (active, 2026-08-20), [Digi Battery](../p/digi-battery/) (active, 2026-08-21), [octa-bt-pt](../p/octa-bt-pt/) (active, 2026-08-23), [Model:Cycles Web Editor](../p/model-cycles-web-editor/) (active, 2026-08-25), [elk-herd](../p/elk-herd/) (active, 2026-08-26), [analog-rytm-agent-bridge](../p/analog-rytm-agent-bridge/) (active, 2026-09-04), [elektron-firmware-tool](../p/elektron-firmware-tool/) (active, 2026-09-08), [midisc-patcher](../p/midisc-patcher/) (active, 2026-09-17), [ms-multi-output](../p/ms-multi-output/) (active, 2026-09-19), [analog-rytm-mkii-research](../p/analog-rytm-mkii-research/) (active, 2026-09-25), [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (active, 2026-09-25), [OctaChainer 2](../p/octachainer2/) (active, 2026-09-25), [octemu](../p/octemu/) (active, 2026-09-26), [Maschine MD-MM](../p/maschine-md-mm/) (active, 2026-09-28), [rytm1_mods](../p/rytm1-mods/) (active, 2026-09-28), [Monomodule for Schwung](../p/schwung-monomodule/) (active, 2026-09-28), [CyclesBridge](../p/cyclesbridge/) (active, 2026-10-01), [Model-TG](../p/model-tg/) (active, 2026-10-02), [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (active, 2026-10-05), [Octaplay](../p/octaplay/) (active, 2026-10-08), [plaits-on-models](../p/plaits-on-models/) (active, 2026-10-08), [Digineighbor (NEIGHBOR machine)](../p/digineighbor/) (alpha, 2026-10-09), [PassOS](../p/passos/) (active, 2026-10-09), [Monomodule](../p/monomodule/) (active, 2026-10-10), [SYXGRID v2](../p/syxgrid/) (active, 2026-10-11), [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (active, 2026-10-12), [Chopshop](../p/chopshop/) (active, 2026-10-13), [octa-panel](../p/octa-panel/) (active, 2026-10-13), [rytm-fw-re](../p/rytm-fw-re/) (active, 2026-10-13), [rytm-mods boot report](../p/rytm-mods-boot-report/) (active, 2026-10-13), [dt_song_mgmt](../p/dt-song-mgmt/) (active, 2026-10-14), [elektron-model-tweaks](../p/elektron-model-tweaks/) (active, 2026-10-15), [midisc](../p/midisc/) (active, 2026-10-15), [Digitakt Pattern Editor (JUCE)](../p/digitakt-pattern-editor-juce/) (active, 2026-10-16), [MachineModule (desktop)](../p/machinemodule-desktop/) (active, 2026-10-16), [DigiHalo](../p/digihalo/) (beta, 2026-10-18), [DigiHoard](../p/digihoard/) (beta, 2026-10-18), [DigiReel](../p/digireel/) (beta, 2026-10-18), [DigiTide](../p/digitide/) (beta, 2026-10-18), [DigiTriad](../p/digitriad/) (beta, 2026-10-18), [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (active, 2026-10-18), [digiscreen](../p/digiscreen/) (active, 2026-10-19), [Kitbasher](../p/kitbasher/) (active, 2026-10-19), [machinedrum-kit](../p/machinedrum-kit/) (active, 2026-10-19).
 
-## 3. Tests, incidents and recovery per device
+## Tests, incidents and recovery per device
 
-Mods: entries in the mods list, by what their authors say about tests (`tested`). Incidents: all of [INCIDENTS.md](../hardware/INCIDENTS.md) for the device, then those caused by a mod and, of these, the ones whose fix the incident says has **not** run on a unit (emulator, host or source only, or a unit result pending) and the ones still open. That split reads the status text with a pattern, so treat it as a close estimate. Recovery as in [devices.yml](../data/devices.yml).
+Mods: entries in the mods list, by what their authors say about tests (`tested`). Incidents: all of [INCIDENTS.md](../hardware/INCIDENTS.md) for the device, split by `Fix checked`, where the fix was last shown to work (unit; emulator or host tests; source only; not stated; open). Recovery as in [devices.yml](../data/devices.yml).
 
-| device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | by a mod | fix not on a unit | open |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Digitakt (MKI) | proven | 56 | 25 (45 %) | 7 | 10 | 14 | 3 | 3 | 0 | 0 |
-| Digitakt II | proven | 15 | 9 (60 %) | 3 | 2 | 1 | 24 | 13 | 2 | 2 |
-| Digitone (MKI) / Digitone Keys | reported | 52 | 28 (54 %) | 7 | 10 | 5 | 9 | 7 | 2 | 1 |
-| Digitone II | proven | 16 | 1 (6 %) | 5 | 4 | 4 | 59 | 44 | 18 | 11 |
-| Syntakt | reported | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 24 | 12 | 1 |
-| Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Octatrack (MKI, MKII) | proven | 22 | 11 (50 %) | 5 | 0 | 4 | 120 | 100 | 21 | 18 |
-| Analog Rytm (MKI, MKII) | proven | 13 | 4 (31 %) | 4 | 2 | 2 | 31 | 18 | 4 | 1 |
-| Analog Four / Analog Keys | proven | 8 | 4 (50 %) | 1 | 2 | 1 | 3 | 2 | 0 | 0 |
-| Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 9 | 2 | 0 |
-| Model:Samples | documented | 8 | 5 (62 %) | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
-| Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 0 | 0 |
-| Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 0 | 0 |
+| device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Digitakt (MKI) | proven | 56 | 25 (45 %) | 7 | 10 | 14 | 3 | 1 | 0 | 0 | 2 | 0 |
+| Digitakt II | proven | 15 | 9 (60 %) | 3 | 2 | 1 | 24 | 6 | 2 | 3 | 5 | 2 |
+| Digitone (MKI) / Digitone Keys | reported | 52 | 28 (54 %) | 7 | 10 | 5 | 9 | 5 | 1 | 0 | 0 | 1 |
+| Digitone II | proven | 16 | 1 (6 %) | 5 | 4 | 4 | 59 | 5 | 15 | 4 | 9 | 14 |
+| Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 10 | 8 | 4 | 3 | 1 |
+| Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Octatrack (MKI, MKII) | proven | 22 | 11 (50 %) | 5 | 0 | 4 | 120 | 35 | 4 | 18 | 30 | 26 |
+| Analog Rytm (MKI, MKII) | proven | 13 | 4 (31 %) | 4 | 2 | 2 | 31 | 7 | 3 | 4 | 8 | 5 |
+| Analog Four / Analog Keys | proven | 8 | 4 (50 %) | 1 | 2 | 1 | 3 | 0 | 0 | 0 | 2 | 1 |
+| Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 4 | 2 | 0 | 4 | 0 |
+| Model:Samples | documented | 8 | 5 (62 %) | 1 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+| Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
+| Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-Across all devices 226 incidents were caused by a mod: the fix is stated as checked on a unit in 27, as not (yet) run on a unit in 65, 35 are open and 99 say nothing about where the fix was checked ("fixed.", a rule, a workaround). Incident counts follow how much a project writes down, not how risky a device is (section 4).
+All 294 incidents: 71 unit, 42 emulator, 33 source, 64 not-stated, 52 open, 32 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
-## 4. Who the knowledge comes from
+## Fixes waiting for a unit
+
+A standing task of the daily update (docs/UPDATING.md): incidents whose fix has only run in an emulator, exists only in the source, or is still open, by the project whose sources they cite. When that project changes, state/CHANGES.md repeats its list; if the change shows the fix on a unit, set `Fix checked: unit` with the source and date.
+
+| project | emulator | source | open |
+|---|---|---|---|
+| [Modwerk (formerly Octamod)](../p/modwerk/) | I101 I151 I176 | I49 I79 I96 I149 I154 I203 I218 I219 I222 I243 I283 | I75 I76 I99 I107 I109 I129 I131 I148 I152 I155 I163 I187 I191 I192 I214 I236 I248 I254 I255 I256 |
+| [octabam](../p/octabam/) | I146 I280 | I58 I167 I188 I202 I203 I222 I264 | I57 I110 I169 I170 I189 I231 I232 I249 |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | I87 I133 I230 I259 | I71 I157 | I21 I66 I73 I138 I215 I263 I284 |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 | I190 | I135 I227 |
+| [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
+| [Digi CMI](../p/digicmi/) | I81 I89 I91 I92 | - | I90 |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I174 I224 I280 | I124 | I166 |
+| [digikit](../p/digikit/) | I53 I181 | I114 I265 | - |
+| [dn2-cfw](../p/dn2-cfw/) | - | - | I68 I286 I287 |
+| [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) | I52 | I51 | - |
+| [DN2 WISHES](../p/dn2-wishes/) | I294 | - | I293 |
+| [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I94 |
+| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) | I162 I277 | - | - |
+| [Sidecar | Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 | - | - |
+| [trig-seedr](../p/trig-seedr/) | - | I112 I126 | - |
+| [aCiDtRacK modules](../p/acidtrack-modules/) | - | I208 | - |
+| [AERIA OS](../p/aeria-os/) | - | - | I159 |
+| [digitone-2-modding-skill](../p/digitone-2-modding-skill/) | I37 | - | - |
+| [Digitone Drum Mode](../p/digitone-drum-mode/) | I217 | - | - |
+| [dn2_firmware_explore](../p/dn2-firmware-explore/) | - | - | I2 |
+| [elekloader](../p/elekloader/) | - | I61 | - |
+| [elkflash](../p/elkflash/) | - | - | I103 |
+| [Gearmulator MD/MM](../p/gearmulator-md-mm/) | I143 | - | - |
+| [model27](../p/model27/) | - | - | I156 |
+| [MULTI-SAMPLER (Octatrack multisampler)](../p/multi-sampler/) | - | - | I262 |
+| [rytm-mods-src](../p/rytm-mods-src/) | - | - | I271 |
+| [Sidecar | Expander](../p/sidecar-expander/) | - | I210 | - |
+| [telos (elekloader OS)](../p/telos/) | - | I117 | - |
+
+Waiting, but citing no catalogued repository: I18, I136.
+
+## Who the knowledge comes from
 
 Projects whose sources are cited by the most of the 294 incidents (one incident can cite several):
 
@@ -72,7 +109,7 @@ Projects whose sources are cited by the most of the 294 incidents (one incident 
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 17 | 6 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 14 | 5 % |
 | [digikit](../p/digikit/) | 11 | 4 % |
-| [digitone-2-modding-skill](../p/digitone-2-modding-skill/) | 6 | 2 % |
+| [AERIA OS](../p/aeria-os/) | 6 | 2 % |
 
 Platforms that mods are built for (`mod_for` relations), with the incidents that cite the platform itself. A platform with many mods and few incidents is a gap in what we have read, not proof that its mods are safe:
 
@@ -85,7 +122,7 @@ Platforms that mods are built for (`mod_for` relations), with the incidents that
 | [MDX](../p/mdx/) | 3 | 0 |
 | [Modded Cycles](../p/modded-cycles/) | 2 | 0 |
 
-## 5. Open questions
+## Open questions
 
 Confirmed hypotheses leave [HYPOTHESES.md](../hardware/HYPOTHESES.md) for a device page, so the highest number against the number still listed shows how many were ever answered.
 
@@ -98,7 +135,7 @@ Confirmed hypotheses leave [HYPOTHESES.md](../hardware/HYPOTHESES.md) for a devi
 | conflicts open / settled | 55 / 24 |
 | shared tasks open / done | 15 / 9 |
 
-## 6. Safety rules and the incidents behind them
+## Safety rules and the incidents behind them
 
 Rules confirmed by the most incidents:
 
@@ -112,7 +149,7 @@ Rules confirmed by the most incidents:
 
 17 of 132 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A7, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A118.
 
-## 7. Licences
+## Licences
 
 70 of 317 entries with a repository (22 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (12); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
@@ -131,6 +168,6 @@ Rules confirmed by the most incidents:
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) | builds_on | [rytm1_mods](../p/rytm1-mods/) |
 | [Synfact](../p/synfact/) | port_of | [digi1_mods](../p/digi1-mods/) |
 
-## 8. Attention and authorship
+## Attention and authorship
 
 GitHub stars over all entries: 4898; the ten most starred hold 49 %, 107 entries have none. 187 GitHub owners; the five with the most entries: irpina (20), claidarremer (14), digialchemydsp (13), gdeo607 (8), ceredmeat (8).

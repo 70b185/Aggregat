@@ -313,14 +313,32 @@ def test_ecosystem_stats_page(repo):
     assert f"of the {n} incidents" in text
 
 
-def test_fix_class():
-    sys.path.insert(0, str(ROOT / "scripts"))
-    from ecosystem_stats import fix_class
-    assert fix_class("open.") == "open"
-    assert fix_class("fixed, confirmed on the unit.") == "unit"
-    assert fix_class("fixed in v0.30 (emulator); not yet confirmed on a unit.") == "not-on-unit"
-    assert fix_class("fixed in source; not flashed.") == "not-on-unit"
-    assert fix_class("fixed.") == "other"
+def test_every_incident_says_where_its_fix_was_checked(repo):
+    con = sqlite3.connect(repo / "export" / "aggregat.sqlite")
+    vals = {c for (c,) in con.execute("SELECT fix_checked FROM incidents")}
+    con.close()
+    assert vals <= {"unit", "emulator", "source", "not-stated", "open", "none"}
+
+
+def test_validate_catches_missing_fix_checked(tmp_path):
+    dst = tmp_path / "Aggregat"
+    shutil.copytree(ROOT, dst, ignore=shutil.ignore_patterns(".git", "__pycache__", "export"))
+    inc = dst / "hardware" / "INCIDENTS.md"
+    text = inc.read_text(encoding="utf-8")
+    inc.write_text(text.replace("- **Fix checked:** ", "- **Fix checked:** maybe-", 1), encoding="utf-8")
+    r = subprocess.run([PY, str(dst / "scripts" / "validate.py")], cwd=dst, capture_output=True, text=True)
+    assert r.returncode != 0 and "Fix checked 'maybe-" in r.stdout + r.stderr
+
+
+def test_fixes_waiting_reach_the_change_report(repo):
+    sys.path.insert(0, str(repo / "scripts"))
+    from ecosystem_stats import WAITING, incidents_by_project
+    con = sqlite3.connect(repo / "export" / "aggregat.sqlite")
+    by = incidents_by_project(con)
+    con.close()
+    assert any(c in WAITING for v in by.values() for _, c in v)
+    text = (repo / "research" / "ECOSYSTEM-STATS.md").read_text(encoding="utf-8")
+    assert "## Fixes waiting for a unit" in text
 
 
 def test_validate_catches_bad_stock_os(tmp_path):

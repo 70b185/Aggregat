@@ -131,6 +131,7 @@ def main():
                   or ["- None recorded."]) + [""]
         brief += ["## 5. What went wrong on real units", ""]
         brief += ([f"- **{i['id']}** {i['title']}. Cause: {abs_links(i['cause'], 'hardware/INCIDENTS.md')} Fix: {abs_links(i['fix'], 'hardware/INCIDENTS.md')}"
+                   + (f" Fix checked: {i['fix_checked']}." if i.get("fix_checked") else "")
                    + (f" Rules: {i['rules']}." if i["rules"] else "") for i in d_inc] or ["- None recorded."]) + [""]
         brief += ["## 6. Open conflicts (sources disagree)", ""]
         brief += ([abs_links(f"- **{c['id']}** {c['topic']}: A) {c['a']} B) {c['b']}", "hardware/CONFLICTS.md") for c in d_conf] or ["- None open."]) + [""]

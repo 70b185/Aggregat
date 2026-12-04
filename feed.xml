@@ -16,6 +16,13 @@
     <summary>Unofficial fork of De-Pattern's DN2 mk2 mod (dn2mk2) that shares its history up to v0.63 and then adds its own work: six Monomachine effects in a track's filter slot, track routing to up to five destinations, and Digitakt sample machines with stereo pool playback. RIFT v0.33 …</summary>
   </entry>
   <entry>
+    <title>Ecosystem numbers page; recovery status for Digitakt II and Syntakt</title>
+    <link href="https://github.com/70b185/Aggregat/commit/f01b3fc4b5ac59609404700b3250b4f84e522ffa"/>
+    <id>https://70b185.github.io/Aggregat/#commit-f01b3fc4b5ac</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Update 2026-12-04: 18 change reports folded, 1 repo added, 1 ignored, I285-I294, SB52-SB55, O56-O59, A129-A132</title>
     <link href="https://github.com/70b185/Aggregat/commit/b0ed1ce1ae891453849015fe5df1406419751359"/>
     <id>https://70b185.github.io/Aggregat/#commit-b0ed1ce1ae89</id>
@@ -451,13 +458,5 @@
     <updated>2026-11-17T00:00:00Z</updated>
     <category term="project"/>
     <summary>Performance mods built from the user's own official Syntakt OS file: a desktop builder (Python/Tk, Windows launchers), a browser builder (the same builder ported to JavaScript, the firmware tool compiled to WebAssembly, byte-identical output in the tests) and an add-on that …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Machinedrum WebLoader (MDX user machines) (Tool, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=md-webloader"/>
-    <id>https://70b185.github.io/Aggregat/#project-md-webloader</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Mobile-first web page (German UI) that loads MDS user machines onto a Machinedrum running MDX X.20 over WebMIDI: a library of 71 machines with PNG descriptions (dbx, murdenihcam, waftlord folders, unchanged originals), a slot view and a load queue, plus a dry run without a …</summary>
   </entry>
 </feed>

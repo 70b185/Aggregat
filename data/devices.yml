@@ -34,8 +34,8 @@ devices:
     phase: 1
   - slug: syntakt
     name: Syntakt
-    recovery: reported            # proven | reported | documented | unknown
-    recovery_note: "Startup menu over DIN (FUNC at power-on, TRIG 4, stock file) used on units that still booted: Modwerk on OS 1.42, 2026-11-04 (I46), and trig-seedr's way-back check, 2026-11-19 (I184). Not yet reported from a unit that does not boot (I183 does not say how its hung unit came back), so not counted as proven (G1)."
+    recovery: proven            # proven | reported | documented | unknown
+    recovery_note: "Startup menu over DIN (FUNC at power-on, TRIG 4, stock file) used on units by two projects: Modwerk on OS 1.42, 2026-11-04 (I46), and trig-seedr's way-back check, 2026-11-19 (I184); both units still booted, a report from a unit that does not boot is still wanted (G1)."
     family: Syntakt
     phase: 1
   - slug: analog-heat

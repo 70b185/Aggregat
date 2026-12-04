@@ -88,6 +88,9 @@ static map; it is where every platform below lives. Stock's DMA buffers sit just
 | `0x40295b0c` | `0x40295b10` | stock | bank read at boot (0 A, 1 B, -1 none) | 1.11 | `[doc]` {dn2mk2-1203} |
 | `0x42431d44` | `0x42431d48` | stock | power-on header rejected flag | 1.11 | `[doc]` {dn2mk2-1203} |
 | `0x466b8420` | ? | stock | LED shadow bytes (pulse values at `0x466b8456`, flags at `0x466b848c`); stock sends an LED only when its value differs from these | 1.12 | `[doc]` {digikit-f186} |
+| `0x80001000` | `0x80001a20` | Wishes | on-chip SRAM: LFO/envelope outputs and route tables in stock's link overflow source (used only for frames over 2,800 B) | 1.12 | `[hw]` {dn2-wishes-1204} |
+| `0x80005f50` | `0x800068e0` | Wishes | on-chip SRAM: per-frame scratch inside stock's DSP frame, written and used before stock rebuilds it | 1.12 | `[hw]` {dn2-wishes-1204} |
+| `0x8000f980` | `0x80010000` | Wishes | on-chip SRAM free tail: route tables (stock's smoother state ends at `0x8000f978`) | 1.12 | `[hw]` {dn2-wishes-1204} |
 
 What this shows (2026-11-11)
 - **On 1.11, `0x46800000` has four claimants**: dnfw (and its fork dn2mk2), cfmod, and armio's transplanted runtime,
@@ -102,6 +105,17 @@ What this shows (2026-11-11)
 - Free on both OS versions, as far as these tables go: `0x47e00000-0x47f00000` on 1.11 (above armio's envelope; check
   stock's use first, rule A43), and nothing large on 1.12 outside the two platforms' own areas.
 
+Kept as text, not as table rows, because these are separate firmwares that clash with the platforms above only when
+combined in one build (OS 1.12): Wishes, which runs only as a Multitone guest, uses `0x4670c000-0x47800000` (code and
+data to `0x476e5000`, record `0x47280000-0x476e4200`, frame ring `0x476e5000-0x476f0000`, matrix
+`0x476f0000-0x476f8000`, SAFE MODE `0x476f8000-0x47700000`, profiler `0x47700000-0x47800000`) {dn2-wishes-1204}; the
+Multitone kernel uses `0x47800000-0x47f10000` (head `0x47f00000`, progress record `0x47f0ffc0`; it replaces the earlier
+`0x476f8000-0x47700000`) and so overlaps dn2-cfw's core and elekloader's area {multitone-1204}; digikit's DN2
+`cf.expansion` is `0x4671a000-0x47fe0000` (keep page `0x47fe0000`) and its DSP area `dsp.l2` `0x2008823c-0x20100000`,
+as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Digiwerk keeps its own bytes ('D','W',1,flags) at
+`0x405ce940`, in the unnamed tail `0x405ce8ae-0x405ce95b` of stock's settings record 'COKi'; dnfw uses `0x405ce8ae`,
+`0x405ce8af` and `0x405ce8c1` in the same tail {dn2-cfw-1203}. `[doc]`
+
 ## Digitone II SHARC L2 (`digitone-2`)
 
 | start | end | user | use | OS | evidence |
@@ -112,6 +126,8 @@ What this shows (2026-11-11)
 | `0x200a0000` | ? | RIFT (v0.16) | SMEAR's voice scratch, stage words, mailboxes and guard cost words (the Machinedrum voices' former room) | 1.11 | `[doc]` {dn2-rift-1122} |
 | `0x200b7800` | `0x200bb800` | RIFT (v0.16) | SMEAR vocoder lane 0 working frames (16 KB) | 1.11 | `[doc]` {dn2-rift-1122} |
 | `0x200bc000` | ? | RIFT (v0.15) | perc.asm, moved 16 KB lower | 1.11 | `[doc]` {dn2-rift-1122} |
+| `0x20088400` | `0x20089e00` | Wishes | FILTER 2 code, moved out of L1 block 2 | 1.12 | `[doc]` {dn2-wishes-1204} |
+| `0x200b4000` | ? | RIFT (v0.44) | `wr_rz` routing code (data words at `0x200b4700`) | 1.11 | `[doc]` {dn2-rift-1204} |
 
 ## Digitone II SHARC L1 (`digitone-2`)
 
@@ -121,6 +137,8 @@ pitch table, synth and filter stacks, DSP peek, busy record at `0x2e0630`); Digi
 stubs, flanger, MRB code, ran on the unit), `0x2e2900-0x2e4f46` (compressor glue, MRB part 2), `0x2e6000-0x2e7000`
 (data and register save area), `0x308400-0x30ff76` (compressor) and `0x310000-0x315f8c` (tape delay). Both start at
 `0x2dd600`, so a build with both needs one of them moved. `[doc]` {dn2-cfw-1122}
+
+Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build at `0x308400`; RIFT v0.44 keeps JUNCTION's HAT words at `0x2e5000`, between Digiwerk's `0x2e2900-0x2e4f46` and `0x2e6000` (separate firmwares). Code in L1 block 2 (from `0x31c000`, the PM cache) stopped the DSP in a Wishes build. `[doc]` {dn2-cfw-1203} {dn2-rift-1204} {dn2-wishes-1204}
 
 ## Digitone II SHARC DDR (`digitone-2`)
 
@@ -159,9 +177,12 @@ extension and called them free until v0.65.
 | `0x7fe000` | `0x7ff000` | TELOS 0.4 | the mod store (2 MB), below `0x800000` against rule A24 (O55) | 1.12 | `[doc]` {telos-1202} |
 | `0x7ff000` | ? | TELOS 0.4 | one project-list sector each | 1.12 | `[doc]` {telos-1202} |
 | `0x40000` | `0x50000` | stock | the two power-fail banks of the working-project image (A at `0x40000`, B at `0x48000`; `COKi` header), inside the stock area above | 1.11 | `[doc]` {dn2mk2-1203} |
+| `0x4d8000` | `0x5d8000` | Multitone | root `MTRO`, 64 parts of `0x4000` sectors (slot headers, kernel records, header log `MTHL` at `0x4d80e0`), inside what the 1.11 notes call the factory buffer (O56) | 1.12 | `[doc]` {multitone-1204} |
+| `0x5d8000` | `0x5ee800` | Multitone shared cells (`DN2W`) | shared data records of guests | 1.12 | `[doc]` {multitone-1204} |
+| `0x5ee800` | `0x600000` | Wishes | stock 1.12 DSP program copy at `0x5ee800-0x5ef000`, settings `WSET` at `0x5ffd00` | 1.12 | `[doc]` {dn2-wishes-1204} {multitone-1204} |
 
 Free in dn2mk2 v0.65's map: `0x6C8001-0x6CFFFF`, `0x6D0002-0x6D00FF`, `0x6E0300-0x6E03FF`, `0x6E0500-0x6E05FF` (taken by PERFORM in v0.69),
-`0x6EE600-0x6EFFFF`, `0x6F0701-0x6F07FF`; the gap `0x5D8000-0x5FFFFF` is left alone by both mods.
+`0x6EE600-0x6EFFFF`, `0x6F0701-0x6F07FF`; the gap `0x5D8000-0x5FFFFF` is left alone by both mods. Multitone and Wishes (OS 1.12, separate firmwares) now use `0x5D8000-0x5FFFFF`.
 
 ## Digitakt II flash cave (`digitakt-2`)
 
@@ -207,6 +228,8 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | `0x47db406c` | ? | stock | USB MIDI mutex | 1.17 | `[doc]` {modwerk-1128} |
 | `0x47e80000` | `0x47f00000` | TELOS 0.4 | link staging (512 KB) during the boot link; overlaps digikit's `cf.expansion` (separate firmware) | 1.17 | `[doc]` {telos-1202} |
 | `0x47f40000` | `0x47fe0000` | TELOS 0.4 | link heap (640 KB); overlaps digikit's `cf.expansion` (separate firmware) | 1.17 | `[doc]` {telos-1202} |
+| `0x47fd8000` | `0x47fddeb0` | Digitakt II QoL (digitakt-ii-research) | QoL runtime (24,240 B), top of digikit's `cf.expansion` | 1.17 | `[doc]` {dt2-qol-1204} |
+| `0x47fdf400` | `0x47fe0000` | Digitakt II QoL (digitakt-ii-research) | grid block | 1.17 | `[doc]` {dt2-qol-1204} |
 
 ## Digitakt II SHARC L2 (`digitakt-2`)
 
@@ -317,6 +340,7 @@ MEMORY page does not show the loss.
 | `0x40a9d850` | ? | Modwerk base 0.8.2 | controller write lease (was `0x40a9d794`/`0x40a9d7b0` in 0.8.1) | 1.40C | `[doc]` {modwerk-1127} |
 | `0x40a955e0` | `0x40a9e8b0` | octabam SCOPE (as Modwerk's Scope draft reads it) | SCOPE's unit, 37,584 B (end is our sum) | 1.40C | `[emu]` {modwerk-1127} |
 | `0x46c95000` | ? | stock | USB transfer descriptor pool; slots 4-15 carry the mass-storage replies, and stock's ring reset never clears slot 15 (I241); not for mods | 1.40C | `[hw]` {modwerk-1128} |
+| `0x80006924` | `0x80007874` | stock | SRAM: the timestretch task's work area (priority 1, entry `0x40098a5c`); its splice search refills it with audio while tracks play, so no mod state there (MUTE_MODES moved a byte out of `0x80006c66`) | 1.40C | `[doc]` {octabam-1204} |
 
 ## Octatrack battery RAM (`octatrack`)
 

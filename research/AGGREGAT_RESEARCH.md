@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `614775676a8e` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `76c6914c135a` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `614775676a8e` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `76c6914c135a` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -151,7 +151,7 @@ emulator, `doc` = read in code or documents.
 | H17 | G2, G3 | Code costs on the Heat +FX follow the DT1's ColdFire lessons (EMAC mode switches, D16 hot-path hooks), since both run audio on an MCF5441x ColdFire. | Heat +FX | Measure an audio-ISR hook with and without a MACSR switch per block. |
 | H21 | G8 | The Octatrack stall after a PROJECT > SYSTEM walk on Modwerk builds is Modwerk's DSP stall watchdog firing while stock itself holds the frames (USB DISK MODE), not a stock fault. | Octatrack | Make the same walk on a unit with nothing installed, then with the watchdog off. |
 | H22 | G1, G8 | The total freeze in octabam's demand-loader soak (I57) is the ColdFire spinning in one of the frame interrupt's waits that have no time limit, after the DSP stopped taking host words. | Octatrack | Add time limits (with a counter) to both waits and repeat the 118-switch soak. |
-| H29 | G1 | On the Octatrack's ColdFire (MCF5445x), a byte push to `-(sp)` moves SP by 2 and `move.b (a0)+,(0,a0,a1)` uses the incremented a0, as ot_emu models it (GCC assumes otherwise; I117). | Octatrack (any ColdFire device) | Run a tiny probe that executes both forms and logs SP and the written address to the card or a battery-RAM word. |
+| H29 | G1 | On the Octatrack's ColdFire (MCF5445x), a byte push to `-(sp)` moves SP by 2 and `move.b (a0)+,(0,a0,a1)` uses the incremented a0, as ot_emu models it (GCC assumes otherwise; I117). | Octatrack (any ColdFire device) | Run a tiny probe that executes both forms and logs SP and the written address to the card or a battery-RAM word. 2026-12-04: elekloader states that the Rytm MKII ColdFire takes the destination after the increment for `move.b (%fp)+,(0,%fp,%d0.l)`, which GCC 15 emitted (I289); supports the ot_emu reading, not yet a stated unit test {elekloader-1204}. |
 | H30 | G1 | The Octatrack comes back up normally from a ColdFire soft reset (RCR `0xFC0A0000` = `0x80`) started on the engine task; stock never restarts itself. | Octatrack | Trigger the reset from a minimal mod on a unit with a known recovery path; check boot, card mount and project load. |
 | H35 | G8 | Clocking an Octatrack on a USB-MIDI mod base (Modwerk, octabam) from USB and DIN at once doubles the tempo and saves it into the project, because the base passes every USB clock tick to stock's clock handler without checking for DIN clock. | Octatrack | Send 120 BPM clock on DIN and USB together for 30 s; read the tempo, then reload the project. |
 | H38 | G7 | The Digitone mk1 trig-key LED palette indices 2 dark, 3 red, 5 dim red, 20 white, 21 dim white (from digiemu's copy of the panel's colour table) give those colours on a unit. | Digitone mk1 | Set each index with the setter `0x40016e62` on a unit and compare with the stock trig and dim-white LEDs. |
@@ -216,3 +216,7 @@ emulator, `doc` = read in code or documents.
 | O53 | Is Digitone mk1 DDR from `0x44000000` free for an effect's bulk buffer under core-dn1 5.4? |
 | O54 | Syntakt panel wire codes 17 and 18 |
 | O55 | Where TELOS keeps its Digitone II store on the card |
+| O56 | Is Digitone II +Drive `0x4D8000-0x5D7FFF` free for a mod? |
+| O57 | Does the Model:Cycles 1.13 act on incoming NRPNs? |
+| O58 | What does stock Model:Cycles 1.13 do with a machine number it does not know? |
+| O59 | What the Digitone II SHARC routines `0x1c1f1e` and `0x1c244d` are (OS 1.11) |

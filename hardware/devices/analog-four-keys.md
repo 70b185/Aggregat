@@ -137,6 +137,13 @@ trace and an emulator watch of every SD command.
 ## Modwerk's source-built base on the MKII (OS 1.56, 2026-11-28) {modwerk-1201}
 - **A4B1 on a unit:** Modwerk's base built from elekloader core-a4 0.5 source (103 patch sites, each guarded by length and SHA-256; 43,472 of 131,072 shared bytes) booted on a user's Analog Four MKII: panel keys and encoders, play and stop with normal audio, save and reload, power cycle; then stock OS 1.56 went back on with Transfer. Downloads stay disabled pending review. `[hw]` {modwerk-1201}
 
+## core-a4mk2 0.12, Drive Loader 0.3 and Modwerk's Scale Loom (MKII OS 1.56, 2026-12-03) {elekloader-1204} {modwerk-1204}
+
+- **Project slots:** slot load `0x400aa196` (LOAD PROJECT; at boot the active-slot byte `0x4045c8c1`), slot clear `0x400205c0` (multi CLEAR and Transfer's clear); core-a4mk2 0.12 holds 30 storage sites. Not yet proven on a unit. `[doc]` {elekloader-1204}
+- **Mod bytes in stored items:** a sound's 4 bytes at +0xdc, +0xdd, +0xe8, +0xe9 (generation at +0xf3); a kit's 16 bytes at +0x5b0-+0x5bf (generation at +0x5c4). The Drive Loader links in `ev_boot_drive`, before stock loads the working project at boot. A stock +Drive route entry of kind 2 points at a byte offset on the card, and a Clear erases or zeroes the first sector it points at. `[doc]` {elekloader-1204}
+- **Track data:** app pointer `0x418717c8`; the Track object sits at pattern `+0x70 + track x 0x68` and its `+0x10` points to the raw track, where note, velocity and length code are step arrays at `+0x80`, `+0xc0`, `+0x100` (setters `0x400b540e`, `0x400b549e`, `0x400b552e`, UI task only). Trig setter `0x400b71aa`: creating a trig resets its note fields, so set them afterwards. Length codes run 0-62. Stock Clear Track leaves accent flags set. `[emu]` {modwerk-1204}
+
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

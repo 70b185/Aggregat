@@ -2370,6 +2370,87 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A128 (also E5)
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
+### I285. A guest chained in without a reset lost the +Drive, and stock reformatted it (Multitone stage 1, Digitone II)
+- **Unit:** Digitone II, stock OS 1.12 with Multitone stage 1 and a Wishes guest in a +Drive slot, owner's unit, 2026-11-26/27
+- **Seen:** Guest boots came up without the +Drive (stock's not-ready flags set). After two failed tries the fallback stock boot formatted the whole +Drive and wrote factory content: every project, preset, kit and sample was lost.
+- **Cause:** Found by reading stock 1.12 after the event and reproducing the no-reset route on the unit. Stage 1 jumped into the guest without the soft reset, after stock had already started the +Drive, so the eSDHC and its pins were left in the host's state and the guest's +Drive start-up failed. Stock 1.12's boot task formats the +Drive when sector 0 does not start with `0xBEEFBACE` (or a boot flag asks for it). Why sector 0 lost its magic is not proven.
+- **Fix:** The no-reset route was withdrawn (every chain goes through the reset; receivers refuse the route); on 2026-11-29 it came back only for a stage 1 that decides before stock starts the +Drive. A format guard now asks before stock formats (NO or 60 s keeps the +Drive). After the fix 50 of 50 overnight restarts were healthy with presets identical.
+- **Status:** fixed (route withdrawn, format guard)
+- **Evidence:** `[hw]` {multitone-1204} {dn2-wishes-1204}
+- **Rule:** A129 (also A1, A2)
+
+### I286. Loading one old stock-made project stopped the DSP with a fault tone (Digiwerk SF1M, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Digiwerk test build SF1M (EEEM plus stereo filter), author's unit, 2026-12-03
+- **Seen:** While one old, very busy project made on stock loaded, the DSP stopped with a very high fault tone; a restart recovered the unit. Projects made on Digiwerk loaded fine; SF1E passed all tests.
+- **Cause:** Open. Suspects (inferred): old sounds with a nonzero value in the hidden per-voice row that the SPRD knob reuses, or a load-time transient. To be narrowed by loading the project on a build without the stereo filter.
+- **Fix:** None yet.
+- **Status:** open
+- **Evidence:** `[hw]` {dn2-cfw-1203}
+- **Rule:** A130 (also C9)
+
+### I287. The unit froze on the OS UPGRADE screen when the cable was plugged in afterwards (Digiwerk VTEM, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Digiwerk build VTEM, author's unit, 2026-12-03
+- **Seen:** OS UPGRADE was entered from SETTINGS with the USB cable unplugged and the cable plugged in afterwards: Transfer never listed the unit, nothing was received, the keys were dead. A restart fixed it and the next flash through the same menu worked.
+- **Cause:** Open. Suspect (inferred): the mod's USB attach code runs in upgrade mode while the audio side is stopped. The upgrade receive buffer `0x4038bec0-0x4058bec0` is far from the mod's RAM.
+- **Fix:** Workaround: plug the cable in before entering OS UPGRADE.
+- **Status:** open
+- **Evidence:** `[hw]` {dn2-cfw-1203}
+- **Rule:** A61
+
+### I288. A sound control stored in stock's drive word clipped the grains and raised CPU (SP GRAIN, Syntakt)
+- **Unit:** Syntakt, OS 1.42, synfact grain-st (SP GRAIN) first test banks, owner's unit, 2026-12
+- **Seen:** SPRD above 0 clipped the grains; with PAN on, CPU A rose from 71 to 87 %.
+- **Cause:** Found on the unit, then read in stock's audio interrupt: stock copies a machine's control 6 into the drive's dry/wet row word, so SPRD on control 6 sent the track through the drive's clipper, and on a stereo track the R pass ran the native drive on all eight R buffers.
+- **Fix:** grain-st 0.1.0 hides control 6 at 0 and writes it to 0 every block.
+- **Status:** fixed (not stated as re-measured)
+- **Evidence:** `[hw]` {synfact-1204}
+- **Rule:** A131
+
+### I290. An effect machine with no envelope of its own kept rendering and the unit hung (SY RAVE 0.1.0, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, Modwerk Rave Stab (SY RAVE) 0.1.0, author's unit, 2026-11/12
+- **Seen:** With other modules loaded the unit hung.
+- **Cause:** 0.1.0 had no envelope of its own, so every track that had once played it kept rendering for good (about 6.8 % of a block each).
+- **Fix:** 0.2.0 gates on the track's AMP and goes quiet once it has closed (about 5 % a ringing voice, 14.5 % with six). One further hang right after a project load (RV16) was not reproduced; its cause is unknown.
+- **Status:** fixed; one hang open
+- **Evidence:** `[hw]` {modwerk-1204}
+- **Rule:** A65
+
+### I291. Stock froze opening a project that held a mod's added machine (Modwerk base, Model:Cycles)
+- **Unit:** Model:Cycles, OS 1.13, Modwerk base PP02, 2026-12-01
+- **Seen:** A project saved on the base with an added machine (SINE) on a track was loaded on stock; opening MACHINES froze the unit until power-off.
+- **Cause:** Stock read the machine's record from before the start of its table (the added number is out of stock's range).
+- **Fix:** From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that stock 1.13 opens an unknown machine as CHORD (O58).
+- **Status:** fixed
+- **Evidence:** `[hw]` {modwerk-1204}
+- **Rule:** A130 (also A128)
+
+### I292. Guests froze after a reset cut the panel link mid-command (Multitone and Wishes, Digitone II)
+- **Unit:** Digitone II, OS 1.12 with Multitone stage 1 and Wishes guests, owner's unit, 2026-11-27
+- **Seen:** Mixed pages, dead keys until a power cycle, then FAILED TWICE.
+- **Cause:** From code reading and the emulator: the mod's soft resets cut the panel link in the middle of a command, without stock's wait for the UART transmitter to drain (stock's reset routine waits for it; the panel controller is not reset by the soft reset). Separately, SAFE MODE inside the guest counted failed boots beside stage 1's own counter.
+- **Fix:** A panel-quiet step before every reset; SAFE MODE stands down inside a guest; after a reset the panel's full state is polled. 13 plus 50 restarts were clean on the unit.
+- **Status:** fixed
+- **Evidence:** `[hw]` (seen) / `[doc]` (cause) {dn2-wishes-1204}
+- **Rule:** A129
+
+### I293. Retargeting stock's per-voice stage calls hung the DSP; the runner passed it (Wishes FX 1/3 swap, Digitone II)
+- **Unit:** Digitone II, OS 1.12, a Wishes test build, owner's unit, 2026-11-29
+- **Seen:** No sound, and the ColdFire took no frame after block 0.
+- **Cause:** The build redirected stock's three per-voice stage calls (delayed-branch calls at SHARC `0x1c9459`, `0x1c95c9`, `0x1c95b4`) to its own code. The SHARC runner passed it; the exact fault on the chip is not stated.
+- **Fix:** The swap is off.
+- **Status:** open (feature withdrawn)
+- **Evidence:** `[hw]` {dn2-wishes-1204}
+- **Rule:** C4, G9
+
+### I294. A note buzzed on until power-off because stock's DSP link push stalled (Wishes DRUM test build, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Wishes test build (DRUM KICK on track 9), owner's unit, 2026-11-25
+- **Seen:** A continuous buzz; MUTE and a double STOP did nothing; the CPU meter read 100 %; only a power cycle cleared it.
+- **Cause:** Stock's DSP link push waits for an end-of-queue flag with no timeout; one transfer that never ended stopped every later push, and the SHARC replayed the same frame every block (SB52). Mechanism from the emulator and code reading.
+- **Fix:** Wishes added a guard against replayed frames (a frame counter), a link watchdog that re-arms after 16 skipped pushes, and a 32 ms fade. The watchdog is not yet confirmed on the unit.
+- **Status:** mitigated
+- **Evidence:** `[hw]` (symptom) / `[emu]` (mechanism) {dn2-wishes-1204}
+- **Rule:** A132
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x
@@ -2682,6 +2763,15 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {octabam-1201}
 - **Rule:** A123
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I289. GCC 15's late-combine pass built an off-by-one copy, and stock's Data router spun after boot (elekloader drive-loader-ar2 0.15, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, elekloader drive-loader-ar2 0.15 built with GCC 15.2 (the source does not say whether a unit or the emulator showed it)
+- **Seen:** Stock's Data router spun on the next +Drive listing after boot.
+- **Cause:** Read in the compiler output: the late-combine pass folded an address computed from a register into a move that also post-increments that register (`move.b (%fp)+,(0,%fp,%d0.l)`, GCC PR 123853). The CPU takes the destination after the increment, so every route entry was copied one byte past its slot. This also answers H29's question about this exact form.
+- **Fix:** elekloader v0.12.1 rebuilds every released core with `-fno-late-combine-instructions` (the SDK probes the flag); release notes must now name the gcc and binutils used.
+- **Status:** fixed
+- **Evidence:** `[?]` {elekloader-1204}
+- **Rule:** A42
 
 ## R. Recovery and transfer links
 

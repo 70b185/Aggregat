@@ -330,3 +330,4 @@ ignore:
   - xdma/DigitaktBridge   # DT Track, an Akai MPC Live III plug-in that plays Digitakt tracks over Overbridge USB; host-side, no firmware or mod for the device (2026-12-02)
   - fitriacahayakurnia/PPL-D_Kel4_ElektronikModern   # a university software-engineering project (a shop app for small businesses); "Elektronik" in the name only, no Elektron device (2026-12-03)
   - JayroFadil/PPL-E-Kelompok-1-Elektronik-Modern   # a university group project of the same course; no Elektron device, firmware or mod (2026-12-03)
+  - minimal3734/WebLoader   # a copy of gerdtanck/WebLoader (md-webloader) with the same single commit and no changes of its own (2026-12-04)

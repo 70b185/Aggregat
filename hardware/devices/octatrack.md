@@ -646,5 +646,13 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **STOP STOP** is `0x400a10fc` (octabam's COMB and WAVE cut their tails there). `[doc]` {octabam-1203}
 - **ColdFire cost of a machine on the Modwerk base:** BLKPYRAMD took 35-42 % of a frame on an MKI, of which the base's write lease was 19-27 points; about 31 % after a multiply rewrite. `[hw]` {kyoti-1203}
 
+## DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) {octabam-1204} {modwerk-1204}
+
+- **Stock DELAY:** its ping-pong test is at `0x4000365c`; DELAY PINGPONG also detours `0x40003704` and `0x4000372e`. The X page byte holds 0/1 in stock; the Part validator clamps a loaded page byte to its descriptor's count (128). Stock's DELAY TIME formatter `0x4003c718` draws value + 1. Measured on an MKII with 8 tracks on DELAY: the signed X modes cost up to 2 frame-interrupt points over X = 0. `[hw]`/`[doc]` {octabam-1204}
+- **The timestretch task's work area:** SRAM `0x80006924-0x80007873` belongs to stock's timestretch task (priority 1, entry `0x40098a5c`); its splice search refills it with audio while tracks play, so a mod must keep no state there (MUTE_MODES moved a byte out of `0x80006c66`). `[doc]` {octabam-1204}
+- **FX2 DELAY in the frame record:** FB, VOL, BASE and WDTH at +26/+28/+30/+32 and LOCK at +52; stock rebuilds the record every frame, so a mod must also write the live lane and the scene output. A DELAY frozen by LOCK or FB 127 keeps looping after STOP until the track's next trig; a Part change ends it after about two repeats. `[hw]` {modwerk-1204}
+- **PAGE:** handler `0x4004ffc4`, grid page change `0x40048890`; stock changes the pattern page on PAGE's release. Trig condition 1 is FILL, 2 NOT FILL. `[emu]`/`[hw]` {modwerk-1204}
+
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

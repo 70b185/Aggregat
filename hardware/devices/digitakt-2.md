@@ -416,5 +416,12 @@ Read once, not checked by a second reader.
 - **Machine list getter** `0x40052a08` (3 callers) builds a private vector at `0x4099ccd4` once from a stock table of 7 longs, sorts it and returns a copy the caller frees. `[doc]` {digikit-f184}
 - **FX page bound:** the FX page descriptor bound is `page > 0x20` (`0x400c898a`). `[doc]` {digikit-f185}
 
+## Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) {dt2-qol-1204}
+
+- **RAM:** the QoL runtime links at `0x47fd8000` (24,240 B, to `0x47fddeb0`) and a grid block runs `0x47fdf400-0x47fe0000`, at the top of digikit's expansion area; the builder refuses a runtime outside `0x47e8b000-0x47fe0000`. See [RAM-TENANCY.md](../RAM-TENANCY.md). `[doc]`
+- **Sites:** Personalize menu build exit `0x4009e2a2`, header title call `0x400637a0`, pattern-select draw slot `0x40217310`, encoder-delta call `0x4006cc62`, value formatter `0x400c8952`; MIDI activity at `0x4011df50`, `0x4012c5ba`, `0x4012c3ae`, `0x4012d382`. Stock routines it calls include allocate `0x4011ebd0`, draw_text `0x40113dc8`, midi_send `0x4012bc74`, pattern paste/clear `0x4004a572`/`0x4004a324` and undo `0x400442f0`. The builder byte-compares each path with stock and refuses when another mod changed it. `[doc]`
+- **Microtiming colour:** stock draws early and late microtimed trigs in one colour. `[doc]`
+
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

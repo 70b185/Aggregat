@@ -141,6 +141,29 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** not shown on a unit
 - **Evidence:** `[doc]` {dn2mk2-1203}
 
+### SB52. The ColdFire's DSP link push waits with no timeout, and one stuck transfer freezes the DSP's input until power-off (Digitone II)
+- **Device and OS:** Digitone II, OS 1.12
+- **Area:** ColdFire-to-SHARC frame link
+- **Symptom:** the SHARC replays the same frame every block: a note-on repeats, and MUTE, STOP and knob changes never arrive; only a power cycle clears it.
+- **Trigger:** one DSPI transfer on the link that never ends (seen under a mod test build with a heavy DRUM voice).
+- **Cause:** the push routine `0x400cf922` skips while the DSPI end-of-queue flag (SR bit 28) is clear and has no timeout, so it skips for good; stock also holds pushes off for 1,500 frames after power-on (`0x40287c38`).
+- **Workaround:** a mod that adds DSP work should count frames on the SHARC side and drop a replayed frame, and re-arm the link after a run of skipped pushes (Wishes: after 16).
+- **Test tip:** a sound that will not stop with MUTE or STOP and a CPU meter at 100 % point here before the mod's own DSP code (I294).
+- **Found by:** dn2-wishes (`docs/design/machines/drum.md`, 2026-11/12)
+- **Status:** symptom seen on a unit under a mod; mechanism in the emulator and code reading; not reproduced on the unmodified OS
+- **Evidence:** `[hw]` (symptom) / `[emu]` (mechanism) {dn2-wishes-1204}
+
+### SB54. USB MIDI input leaks SysEx blocks and can wait forever inside the interrupt (Digitone II)
+- **Device and OS:** Digitone II, OS 1.12
+- **Area:** USB MIDI receive
+- **Symptom:** the port stays listed but stops answering; sometimes only a power cycle helps.
+- **Trigger:** a SysEx cut short, a lone F7, or two senders interleaving SysEx; after enough leaks all 1,024 blocks (160 bytes each) are used, or 128 messages are waiting.
+- **Cause:** the USB MIDI parser `0x4011f3c0` runs in the interrupt bottom half. A cut SysEx never frees its blocks, a lone F7 re-posts the previous message, and when blocks or message slots run out the parser waits inside the interrupt, where nothing can end the wait. The MIDI task also waits on RPC jobs with no timeout `[doc]`.
+- **Workaround:** never cut a SysEx short and never let two host applications send to the port at once (rule F7); Wishes patches the parser.
+- **Found by:** dn2-wishes (`docs/research/coldfire/usb-stall.md`, after unit stalls on 2026-11-25)
+- **Status:** stalls seen on a unit; the mechanism shown in the emulator on stock's own code
+- **Evidence:** `[hw]` (stalls) / `[emu]` (mechanism) {dn2-wishes-1204}
+
 ## Digitone mk1
 
 ### SB6. The stock restart does not wait for the +Drive or drain the panel link
@@ -653,6 +676,28 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Found by:** Modwerk (Syntakt native project lifecycle record, 2026-11-28)
 - **Status:** emulator only, with an injected all-or-nothing media failure; not hardware-tested; torn writes and power loss not covered
 - **Evidence:** `[emu]` {modwerk-1130}
+
+### SB53. MUTE stops sequencer trigs but not live notes (Syntakt)
+- **Device and OS:** Syntakt, OS 1.42
+- **Area:** mutes, live play
+- **Symptom:** a muted track still sounds when notes arrive from MIDI in or the keys in KEYBOARD mode.
+- **Trigger:** mute a track and play it live.
+- **Cause:** stock's live-note filter (around `0x400a421a`) reads the track mute, solo and pattern mute words but lets live notes through; it may be by design.
+- **Workaround:** synfact's livemute-st (SETTINGS > LIVE MUTE) drops live note-ons on muted tracks and lets note-offs pass.
+- **Found by:** synfact (livemute-st README, 2026-12)
+- **Status:** seen on a unit; behaviour, not stated as a bug by Elektron
+- **Evidence:** `[hw]` {synfact-1204}
+
+### SB55. With AENR on, a smooth steady sound clicks on every trig (Syntakt)
+- **Device and OS:** Syntakt, OS 1.42
+- **Area:** AMP envelope
+- **Symptom:** a click on every trig of a steady sound (heard with SY BITS, SP WAVETBL, SP ONE SHOT, FM DTONE and SP GRAIN alike).
+- **Trigger:** AMP envelope reset (AENR) on, the default.
+- **Cause:** read in stock: the AMP's release loop (`0x400015c2..0x400015e0`) reads the buffer once, so over the trig block it holds the block's first sample and ramps it to 0 before the attack.
+- **Workaround:** turn AENR off for steady sounds; a machine must not write the AENR row word to 0 to hide it.
+- **Found by:** synfact (grain-st work, docs/MACHINE-REFERENCE.md, 2026-12)
+- **Status:** recorded on the owner's unit with stock and mod machines
+- **Evidence:** `[hw]` {synfact-1204}
 
 ## Looks like a bug, is not
 

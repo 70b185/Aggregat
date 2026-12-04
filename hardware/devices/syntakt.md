@@ -416,6 +416,16 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Tasks:** the MIDI input task (entry `0x40103e0a`) runs at priority 7, above the UI task `0x4000abd6` (p6); its CC handler reaches 8 parameter-row readers. The console task is created only when bit `0x20` of `0x4029a778` is set; the Syntakt has no SampleLoader worker. `[doc]` {digikit-f184}
 - **Hook contexts:** `track_type_store` runs in BgWorker at task level (during project load); the gain-index hook in `0x40097b08` runs only at IPL 5. `[emu]` {digikit-1203}
 
+## SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) {synfact-1204} {digikit-1204}
+
+- **Where a machine's parameter rows come from:** at the start of the AUDIO interrupt (`0x40000978-0x400009e8`) stock copies, per track, 20 bytes of MAIN's frame (`0x80008000 + 20t`) into row bytes `0x3e-0x51`; a machine gets `params = row + 0x1c`, so sound words `0x11-0x1a` arrive as `params[3..12]`. Word `0x28` (sound word `0x1a`, a machine's control 6) is the drive's dry/wet: above 0 it sends the track through the drive's clipper, and on a stereo track the R pass runs the native drive on all eight R buffers (about 8,000 instructions a block; CPU A 71 to 87 % on a unit, [I288](../INCIDENTS.md#i288-a-sound-control-stored-in-stocks-drive-word-clipped-the-grains-and-raised-cpu-sp-grain-syntakt)). `[hw]`/`[doc]` {synfact-1204}
+- **AENR:** row word `0x41` (`params[0x33]`) is AMP's envelope reset, refreshed every block; when set, a trig clears the filter memories, makes the multimode take its coefficients without a ramp and restarts the AMP envelope (`0x40001476`). With it on, a steady sound clicks on every trig (SB55). A machine must not write it to 0. `[hw]`/`[doc]` {synfact-1204}
+- **Mute words:** track mute `0x80003048`, solo mask `0x8000304c`, pattern/song mute `0x43bdd828` (set by pattern change `0x40019bfa` and song rows `0x4002332c`). Stock's live-note filter (`0x400a421a`) lets live notes through on muted tracks (SB53). `[emu]` {synfact-1204}
+- **SP GRAIN on a unit:** 8 tracks, 8 grains mono 66-81 % CPU A; with PAN, 8 grains reached 99/110 % and the audio broke up; about 2 cycles per instruction in the grain loop. Sixteen grain slots on eight tracks (8.7 KiB) overflowed the 8 KiB data cache; a 40-byte state cut the block work by about a quarter. Machine type 73 is SP GRAIN; 74-79 are free. `[hw]` {synfact-1204}
+- **Encoder pushes A-H are key ids 40-47** on the Syntakt (decoder table `0x401d7a48`; LEVEL push 48); the Digitakt II and Digitone II use 41-48. The page key handler is `0x400311d4` (shared base class), the turn handler `0x40030070`; SourcePageView's constructor writes `0x401ca37c` into a view's first word, so a class test must compare with that, not with the symbol `0x401ca374`. `set_value` `0x40012b6e` clamps and takes the same seven arguments as on the DT2. Screen anchors (fill_rect `0x400f7fb6`, text.draw `0x400f8b68`, invalidate `0x400ffe22` and others) now resolve on the Syntakt. `[doc]` {digikit-1204}
+- **A stock setter on a run-time machine row** set SHOT's SMP in the stored block in one emulator run. `[emu]` {digikit-1204}
+
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

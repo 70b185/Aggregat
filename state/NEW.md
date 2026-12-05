@@ -12,7 +12,8 @@ Found by `scripts/find_new.py --since 2026-11-05 --code --authors`. Only repos t
 
 ## Problems
 
-- code search failed: `Syntakt_OS1`: HTTP 429: try again in 308.409560379s (https://api.github.com/search/code?page=1&per_page=60&q=Syntakt_OS1)
-- code search failed: `Digitakt_OS1`: HTTP 429: try again in 90.808231291s (https://api.github.com/search/code?page=1&per_page=60&q=Digitakt_OS1)
-- code search failed: `Analog-Heat_OS`: HTTP 429: try again in 95.361485147s (https://api.github.com/search/code?page=1&per_page=60&q=Analog-Heat_OS)
-- code search failed: `Analog-HeatFX_OS`: HTTP 429: try again in 2.654811335s (https://api.github.com/search/code?page=1&per_page=60&q=Analog-HeatFX_OS)
+- code search failed: `Digitone_II_OS1`: HTTP 429: try again in 344.770027ms (https://api.github.com/search/code?page=1&per_page=60&q=Digitone_II_OS1)
+- code search failed: `Digitakt_OS1`: HTTP 429: try again in 862.791212ms (https://api.github.com/search/code?page=1&per_page=60&q=Digitakt_OS1)
+- code search failed: `Digitone_OS1`: HTTP 429: try again in 2.75285908s (https://api.github.com/search/code?page=1&per_page=60&q=Digitone_OS1)
+- code search failed: `Model_Samples_OS`: HTTP 429: try again in 441.568287ms (https://api.github.com/search/code?page=1&per_page=60&q=Model_Samples_OS)
+- code search failed: `Analog-Heat_OS`: HTTP 429: try again in 82.382009441s (https://api.github.com/search/code?page=1&per_page=60&q=Analog-Heat_OS)

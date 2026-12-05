@@ -124,3 +124,8 @@ Instruction counts come from the listings, with no stalls modelled. Use them as 
 - The DSP sections are byte-identical between DT2 1.16 and 1.17 and between DN2 1.11 and 1.12 (digikit finding 53), so SHARC code and addresses carried over between those OS versions. `[doc]` {digikit-f53}
 - **digikit's recommendation:** write your own kernels for the hot path; they can be faster (its estimate: interpolated delay 41 -> 15 instructions per sample, half-band 25 -> 10). Call stock only for the divide.
 
+## SHARC float underflow and emulator cost (digikit finding 187, DT2 OS 1.17, 2026-12-02..05) {digikit-1205}
+- **Flush decaying values to zero once they are inaudible** (below about 1e-6): a product below the smallest normal float underflows to zero and sets MU and the sticky MUS. The device flushes products just below 2^-126 to zero where a host rounds them up to the smallest normal; with PEYEN set a SIMD multiply has a second MU and sticky flag for the Y element. Stock's hot code runs with RND32=1, TRUNCATE=0, PEYEN=0 and never tests the sticky or MV/MN/MU/MI bits. `[doc]`
+- **digikit's SHARC emulator** spent most of a TB-303 module's time in its interpreter because the fast tier's guard did not model underflow (74.6 G host instructions per audio second for four voices, 2.6x stock machines; 0.477 of that after the fix), and it re-checked decoded code on every store to a 64 KiB page that held code (fixed with an exact per-page bitmap). Keep writable DSP data off code pages. Emulator cost is not device cost; the DSP still does not run in real time there (C4). `[emu]`
+- **Speed rules from digikit's SDK:** render the 32-sample block in one `DO` loop and keep state in registers; keep writable data off code pages; flush denormals. `[doc]`
+

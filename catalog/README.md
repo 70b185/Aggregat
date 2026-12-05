@@ -2,7 +2,7 @@
 
 # Index by device
 
-Data last verified: 2026-12-04. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-05. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
@@ -17,5 +17,5 @@ Data last verified: 2026-12-04. Repo fingerprints: see state/CHANGES.md
 | [Analog Four / Analog Keys](analog-four-keys.md) | 21 | 0 | 0 |
 | [Model:Cycles](model-cycles.md) | 34 | 2 | 0 |
 | [Model:Samples](model-samples.md) | 15 | 0 | 0 |
-| [Machinedrum (incl. UW)](machinedrum.md) | 32 | 0 | 0 |
+| [Machinedrum (incl. UW)](machinedrum.md) | 33 | 0 | 0 |
 | [Monomachine](monomachine.md) | 14 | 0 | 0 |

@@ -144,6 +144,11 @@ trace and an emulator watch of every SD command.
 - **Track data:** app pointer `0x418717c8`; the Track object sits at pattern `+0x70 + track x 0x68` and its `+0x10` points to the raw track, where note, velocity and length code are step arrays at `+0x80`, `+0xc0`, `+0x100` (setters `0x400b540e`, `0x400b549e`, `0x400b552e`, UI task only). Trig setter `0x400b71aa`: creating a trig resets its note fields, so set them afterwards. Length codes run 0-62. Stock Clear Track leaves accent flags set. `[emu]` {modwerk-1204}
 
 
+## TELOS 0.4 on the Drive Loader 0.3 (MKII OS 1.56, 2026-12-04) {telos-1205} {elekloader-1205}
+- **TELOS 0.4 (drive-loader-a4mk2 0.3 on core-a4mk2 0.12) runs on a unit,** after elkbench's emulator gate; the README does not say whether per-project mods and the store were exercised. `[hw]` (README statement only)
+- **The A4 Drive Loader answers TELOS's SysEx over USB only** (the Rytm's over USB or DIN). A file that is off lists no CRC, because the CRC comes from its `/mods/active` line. `[doc]`
+- **A same-name upload needs a free run of its own size,** because the old file is freed only once the new one is in; when there is none the send stops and nothing is removed. Removing a file that is on, or formatting while +Drive mods run, is refused. `[doc]`
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

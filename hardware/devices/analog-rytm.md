@@ -424,3 +424,10 @@ Sidecar 0.4.3: every remote redraw the Sidecar's patched Rytm firmware receives 
 - **A voice played from a short table cost about a quarter of a synthesised one** (HH ALLOY 2.3 % of a block against 8.8-10.6 %). Sample Layer patches stock's call of the voice mixer at `0x4012129a`. `[hw]` {modwerk-1204}
 - **USB inputs 2/3:** the Rytm mixes its USB input pair 2/3 into the main outs with a negative coefficient, so audio a host sends there arrives polarity-inverted; Sidecar 0.5.3 inverts it once on the Pi. `[doc]` {sidecar-1204}
 - **GCC 15:** drive-loader-ar2 0.15 built with GCC 15.2 copied every route entry one byte off and stock's Data router spun after boot ([I289](../INCIDENTS.md#i289-gcc-15s-late-combine-pass-built-an-off-by-one-copy-and-stocks-data-router-spun-after-boot-elekloader-drive-loader-ar2-015-analog-rytm-mkii), A42). `[?]` {elekloader-1204}
+
+## Modwerk Improved AMP 0.1.3 and BD ANALOG 0.2.3, PAD SCALE, the lock matrix (MKII OS 1.74, 2026-12-03/04) {modwerk-1205}
+- **PAD SCALE is stored per track in the pattern:** pattern + 917 x track + 849 is the scale (0xff CHROMATIC, 0 IONIAN .. 34 in menu order), + 850 the key (0 C .. 11 B); found by diffing a pattern on a unit. `[hw]`
+- **Live lock matrix:** right after the 13 track records, at pattern + 13 x 917; 5674 B a track, 88 a step, 2 a word, fine flags at +5632; the 71-row save cap is at `0x400094de`. `[doc]`
+- **Stock asks other pages' info functions too** (the LFO page's while SRC shows), and draws a new page before its page key reaches the mod's key handler; trust a page's info only near a page key. `[hw]`
+- **ENV RESET AMP's pre-fade window is 10 blocks (6.7 ms);** Improved AMP 0.1.2's fade took about 7.5 ms from the top of a hold (I299). `[hw]`
+- **drive-loader-ar2 0.15, vendored unchanged in TELOS 0.4 on core-ar2 0.24, runs on a unit** (README statement; compiler and flags not stated, so it does not settle I289). `[hw]` {telos-1205}

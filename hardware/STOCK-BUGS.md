@@ -465,6 +465,19 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Found by:** Modwerk (a user report, 2026-11-29; live ids read on the owner's MKII)
 - **Status:** open in stock; worked around in Modwerk base 0.8.5
 - **Evidence:** `[hw]` (ids never followed on a base without the fix) / `[?]` (the sound as reported) {modwerk-1201}
+- **Related:** a similar wrong first hit after a Part switch (same effect types, different values) was heard on factory 1.40C by the KYOTI author, 2026-12-02; cause not established ([I296](INCIDENTS.md#i296-the-first-hit-after-a-part-switch-sounded-like-the-old-part-on-stock-too-a-timing-fix-from-theory-changed-nothing-kyoti-clyps-octatrack-mki)) `[hw]` {kyoti-1205}
+
+### SB56. A USB bus reset leaves mass-storage transfer slot 15 active, and the unit hangs eleven sends later (Octatrack)
+- **Device and OS:** Octatrack MKI and MKII, OS 1.40C
+- **Area:** USB DISK MODE
+- **Symptom:** UI, keys and DIN clock freeze while FLEX tracks keep playing; a replug does not help, a power cycle does.
+- **Trigger:** a host bus reset or SET_CONFIGURATION while a mass-storage reply is primed, typically a Mac waking from sleep or a reconnect.
+- **Cause:** read in stock code: the reset (`0x4001d6b8`) and SET_CONFIGURATION (`0x4001d936`) clear the 12 send slots (4-15, descriptors at `0x4ec95000 + 32*i`, the uncached alias of `0x46c95000`) in a loop bounded at 15 (`0x4001d70a`, `0x4001d960`), so slot 15 stays active; the senders wait on it with no bound inside the level-4 interrupt.
+- **Workaround:** octabam's USB RESET FIX raises both loop bounds; Modwerk base 0.8.3 clears every send slot in its bus-reset hook. On stock, eject the disk before the host sleeps.
+- **Found by:** Modwerk (freeze record, 2026-11-26) and octabam (a Mac wake report, emulator gate and unit test, 2026-12)
+- **Status:** open in stock; fixed in octabam main and Modwerk base 0.8.3. Formerly H68. The two projects name different reply senders and reset sites (Modwerk: `0x4001cc2c` and a hook at `0x4001e91c`; octabam: `0x4001cea4`, `0x4001cf4c`, `0x4001d030` and the routine at `0x4001d6b8`); both fixes cover the same slot.
+- **Evidence:** `[hw]` {octabam-1205} {modwerk-1128}
+- **Incidents:** [I241](INCIDENTS.md#i241-a-stale-usb-disk-reply-froze-the-ui-and-usb-until-a-power-cycle-modwerk-octatrack-mkii), [I295](INCIDENTS.md#i295-a-mac-waking-from-sleep-hung-the-octatrack-stocks-usb-bus-reset-leaves-mass-storage-slot-15-active-octabam-usb-reset-fix)
 
 ## Analog Rytm
 

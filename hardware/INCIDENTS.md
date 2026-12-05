@@ -186,6 +186,27 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A112
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
+### I295. A Mac waking from sleep hung the Octatrack: stock's USB bus reset leaves mass-storage slot 15 active (octabam USB RESET FIX)
+- **Unit:** Octatrack MKI, OS 1.40C, an octabam image without the fix, macOS 11 host (reported in octabam#1307; fix merged by 2026-12-05)
+- **Seen:** the UI, the keys, the DIN clock and STATIC playback stopped; FLEX tracks kept playing. A replug did not help, a power cycle did. It hung on 3 of 6 wakes.
+- **Cause:** read in stock code and gated in octabam's emulator: each mass-storage Bulk-IN send takes the next of 12 transfer descriptors (slots 4-15 at `0x4ec95000 + 32*i`, ring index at `0x400b986e`), and the senders (`0x4001cea4`, `0x4001cf4c`, `0x4001d030`) wait on the slot's ACTIVE bit with no bound, in the level-4 USB interrupt. The bus reset (`0x4001d6b8`) and SET_CONFIGURATION (`0x4001d936`) clear the slots in a loop bounded by `moveq #15` (`0x4001d70a`, `0x4001d960`), so slot 15 is never cleared, and the twelfth send after a reset spins for good. macOS polls an absent medium in groups of three sends, so it reaches the slot quickly. The same stock bug as [I241](#i241-a-stale-usb-disk-reply-froze-the-ui-and-usb-until-a-power-cycle-modwerk-octatrack-mkii) (SB56).
+- **Fix:** USB RESET FIX raises both loop bounds so they clear slot 15 too (two words changed). The emulator gate hangs stock 1.40C on the first round and passes the fix. On the fix author's MKI in his own remix: 4 forced slot-15 resets and 6 sleeps, no hang. Now in all three octabam remixes; the Mac sleep check on the shipped images is still on HARDWARE_V07's list.
+- **Status:** fixed in octabam main
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom and fix) / `[emu]` (stock gate) {octabam-1205}
+- **Rule:** A105
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I296. The first hit after a Part switch sounded like the old Part, on stock too; a timing fix from theory changed nothing (KYOTI CLYPS, Octatrack MKI)
+- **Unit:** Octatrack MKI, OS 1.40C: the CLYPS octabam test image, the V1.8BC final, a test image with a wider audio publish window, and factory 1.40C (author's unit, 2026-12-02)
+- **Seen:** with two Parts loaded alternately on one track (same effect types, different values), the first hit after each switch sounded like the Part just left; the second hit was right. Factory 1.40C does the same. Pops at some switches, louder with DIRECT JUMP, also occur on stock with that material.
+- **Cause:** not established; the author suspects effect state or values carried across the Part change. In the emulator, 30 alternating loads read the right Part and slice every time.
+- **Fix:** none. A build that widened the audio publish window from half a tick to two ticks was flashed, made no audible difference and was reverted. Accepted as stock behaviour.
+- **Status:** stock behaviour
+- **Fix checked:** none
+- **Evidence:** `[hw]` {kyoti-1205}
+- **Rule:** C12
+
 ## M. Mods that failed on a unit
 
 ### I10. Byte-wise reads of uncached DMA buffers stalled the sequencer
@@ -2211,6 +2232,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** fixed in base 0.8.3 (development twins)
 - **Fix checked:** unit
 - **Evidence:** `[hw]` {modwerk-1128}
+- **See also:** 2026-12-05: octabam found the same stock bug with a Mac's wake as the trigger and fixed it at the loop bound ([I295](#i295-a-mac-waking-from-sleep-hung-the-octatrack-stocks-usb-bus-reset-leaves-mass-storage-slot-15-active-octabam-usb-reset-fix), SB56) {octabam-1205}
 - **Rule:** A105
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -2411,8 +2433,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** in the audio editor (AED) a track key moved the track marker but left the title and sample on the previous track, and the panel stopped redrawing while the encoders still changed parameters; leaving AED and opening it again cleared it. About half of the track changes did this. Under the port: 10 to 12 stale titles in 20 track changes with MORPH, none on stock 1.40C or with MORPH removed.
 - **Cause:** MORPH's long-press timer cancelled itself with stock `UNTIMER` (`0x40031abc`) from inside its own callback when a track key was released early. The tick dispatcher (`0x4003197a`) reads the node's next pointer after the callback returns; `UNTIMER` had cleared it, so the list head (`0x460d1e08`) became 0 and every other pending soft timer was lost.
 - **Fix:** v0.6.1 (2026-11-30): inside the callback MORPH clears only the slot's callback field (`0x460d5a28 + 16*slot + 8`). A gate check fails the v0.6 code. Port: no stale titles in 20 changes; unit: about 50 track changes in AED with no freeze.
-- **Status:** fixed in v0.6.1; MORPH's long press itself and the octabam-verbs and octabam-bus images with the fix not yet run on a unit.
-- **Fix checked:** source
+- **Status:** fixed in v0.6.1; MORPH's long press itself and the octabam-verbs and octabam-bus images with the fix not yet run on a unit. 2026-12-05: octabam's HARDWARE_V07 confirms the fix ran on a unit (about 50 AED track changes, no freeze) {octabam-1205}.
+- **Fix checked:** unit
 - **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {octabam-1130}
 - **Rule:** A117
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2558,7 +2580,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** A WAVE track became FLEX after the first 16 steps of a pattern; OCTA-303 and other machine tracks the same.
 - **Cause:** VARISPEED's migration step, run the first time it sees a track, knew only BLKPYRAMD's signature. It took any other machine signature for an old park mark and wrote `0x50` into its first byte (`WV` became `PV`); the Part validator then showed FLEX. The emulator showed two more faults on signing: a PTCH value written into WAVE's first knob, and a signature on a non-FLEX track overwritten.
 - **Fix:** Octabam v0.6.3 (2026-12-02) reverts VARISPEED to v0.6.1. KYOTI's fix recognises signatures by shape (two capital letters and 1) on any machine type and keeps off every machine listed in octabam's `mc_all_sigs`; octabam main pins it but has not released it.
-- **Status:** fixed by revert; the shape fix is emulator only (not flashed); BLACKPYRAMIDS_303's own setup still writes `0x50` on a signed non-BP track
+- **Status:** fixed by revert; the shape fix is emulator only (not flashed); BLACKPYRAMIDS_303's own setup still writes `0x50` on a signed non-BP track. 2026-12-05: octabam main pins KYOTI's VARISPEED `3cec1cf`, which reads the remix's own signature list, so it keeps off only the machines that remix carries; not flashed. Side effect: on an image without WAVE or OCTA-303, a track of that machine with COMP or DRIV at 4 opens on VARI and its TUNE is set to 64 {octabam-1205} {kyoti-1205}.
 - **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (cause and fix) {octabam-1203} {kyoti-1203}
 - **Rule:** A126 (also A77)
@@ -2697,6 +2719,88 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (mechanism) {dn2-wishes-1204}
 - **Rule:** A132
+
+### I297. A first bounce build called a stock routine that did nothing, and the unit restarted after UNDO (Modwerk Bounce In Place 0.1.0, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk release base with 11 kept modules, Bounce prototype 0.1.0 in a RAM trial, 2026-12-02
+- **Seen:** the bounce cleared FX1/FX2 and pointed the Flex slot at the recorder buffer, but the track stayed Grain (which then played the take) and kept its old trigs. YES while stopped started the recorder at once and then cancelled. UNDO gave a harsh sound, then no playback; about 60 s later the unit restarted with no crash record.
+- **Cause:** stock `0x40029754`, called as `(src, pattern, track)` after second-hand notes that call it a track write, left the track record unchanged (our page reads it as TRACK COPY). Bounce also left Modwerk's machine signature in the Part. The cause of the restart is open. Found from the trial readout and the developer's report.
+- **Fix:** 0.1.1 writes the pattern record itself, to the working and the battery-backed copy, runs the machine change only when the machine byte changes, and waits for PLAY. In 0.4.0, 6 UNDOs over about 9 minutes gave no restart on the unit (2026-12-03).
+- **Status:** fixed; cause of the restart open
+- **Fix checked:** unit
+- **Evidence:** `[hw]` {modwerk-1205}
+- **Rule:** A134 (also A126)
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I298. RESET TRACK's table of fresh values was one byte off, and reset tracks went silent (Modwerk Bounce In Place 0.2.0, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Bounce 0.2.0 RAM trials, 2026-12-02
+- **Seen:** after a merge, unmute and RESET TRACK, two tracks made no sound with a new sample, nor in sample preview; trigs, levels, mute and cue looked normal. Still silent after a save and a power cycle; a project reload brought the sound back.
+- **Cause:** the table had seven zeros where a fresh project has six, so from byte 14 of the page-2 group (Part `+0x2f2 + 30*track`) every byte landed one field late. Which field silences the voice was not isolated. Found in the emulator by comparing the reset track's Part bytes with untouched tracks.
+- **Fix:** 0.2.1 corrects the table, and the build check now compares it range by range with all eight tracks of a fresh 1.40C project's Part 1. RESET TRACK worked on 0.3.0, and RESET then UNDO restored the Part byte for byte on 0.4.0 (unit, 2026-12-03).
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {modwerk-1205}
+- **Rule:** A135
+
+### I299. ENV RESET AMP's fade did not reach silence before the next hit (Modwerk Improved AMP 0.1.2, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, author's unit, test rig from RAM in a 25-module private set, 2026-12-04
+- **Seen:** with nine BD trigs 250 ms apart on a voice at the top of its hold (ATK 0, HLD 4 steps), the voice was still 6 to 17 dB above silence when the next hit sounded, on BD HARD (stock), BD ANALOG and a third BD machine.
+- **Cause:** from the top of the hold the pre-fade took about 7.5 ms instead of the planned 4 ms, longer than its 10-block window (6.7 ms). Measured from the rig's recording.
+- **Fix:** 0.1.3 doubles the fade rate (rate words `0xb006a7ec`/`0x3006a7ec` to `0xb005a7ec`/`0x3005a7ec`); silent 4-5 ms before every later hit, also at 120 and 200 BPM retrigs. The package has not run alone on a unit.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` {modwerk-1205}
+- **Rule:** A80
+
+### I300. SEQ wrote pitch locks in Flex units on every machine, so UNGEMACH and Analog BD played off-key (Modwerk SEQ 0.1.1, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, SEQ 0.1.1; found by source reading (a Modwerk issue), fix checked on MKII twins, 2026-12-04
+- **Seen:** UNGEMACH and Analog BD tracks came out off-key; in the host test of 0.1.1 an UNGEMACH 34 became 39 (want 36).
+- **Cause:** every track except FM/SY/CX got Flex units (5 raw steps a semitone, C at 64), but UNGEMACH uses 2 steps a semitone with C2 at 34.
+- **Fix:** 0.1.2 picks the scale from the Part's machine signature (FM/SY/CX 1 step, C 64; UNGEMACH 2 steps, C 34; unsigned tracks Flex); Analog BD and THRU get no Harmony page. The author checked it by ear on UNGEMACH, Flex, Static, FM and Analog BD.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[doc]` (cause) / `[hw]` (fix) {modwerk-1205}
+- **Rule:** A126
+
+### I301. A new empty project kept Clyps' names, and its temp saves were filled for the user (KYOTI CLYPS, octabam form, Octatrack MKI)
+- **Unit:** Octatrack MKI, OS 1.40C, CLYPS octabam test image 2, author's unit, 2026-12-02/03
+- **Seen:** PROJECT > CHANGE > CREATE EMPTY PROJECT still showed the previous project's sequence names, and in a new project TRACK + [NO] said TEMP RELOADED instead of SAVE FIRST!.
+- **Cause:** found by a static audit of stock's storage task (handler `0x4008445c`, jump table `0x40084870`): stock's empty-project routine `0x400909d8` runs on CREATE NEW, UNLOAD, EXPORT TO SET, DELETE PROJECT and before every LOAD PROJECT, and Clyps had no reset there. Every retake of the originals also refilled the temp saves.
+- **Fix:** C2-AG hooks `0x400909d8` with the same clean slate as a project load; C2-AH clears the temp saves at every retake, and SAVE AS NEW retakes the originals. Test images 4 and 5 passed on the unit (2026-12-03); promoted final.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom, fix) / `[doc]` (routes) {kyoti-1205}
+- **Rule:** A133
+- **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I302. After SAVE AS NEW, Clyps' edit marks stayed on screen until a key was pressed (KYOTI CLYPS, octabam form, Octatrack MKI)
+- **Unit:** Octatrack MKI, OS 1.40C, CLYPS octabam test image 4, author's unit, 2026-12-03
+- **Seen:** the open Clyps view kept stale "x" (edited) marks after SAVE TO NEW until a key redrew it.
+- **Cause:** the retake runs on the storage task and nothing told the UI to redraw; the emulator check showed no refresh on the old build.
+- **Fix:** C2-AI: each retake posts one message on the system queue, and the UI loop's tail redraws an open view. Test image 5 passed on the unit; promoted final 2026-12-03. A post into a stock queue worked here, against the general caution of A50.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` {kyoti-1205}
+- **Rule:** A99
+
+### I303. Previews played samples that are not 48 kHz a little sharp (dn2mk2 up to v0.84, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 up to v0.84, a tester's unit, reported by 2026-12-04
+- **Seen:** in the +DRIVE browser's preview and the slice editor's, a 44.1 kHz sample played about a semitone and a half high, while on a track it played at its own pitch.
+- **Cause:** the previews read every sample at 48 kHz instead of at its own rate.
+- **Fix:** v0.85 reads the sample at its own rate, as a ONESHOT track does; the SHARC runner now plays 44.1, 96 and 22.05 kHz samples against the model with a negative control. Not yet reported from a unit.
+- **Status:** fixed in v0.85
+- **Fix checked:** emulator
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2mk2-1205}
+- **Rule:** C2
+
+### I304. LOAD TO PROJECT loaded only the first 16 ticked samples and dropped the rest without a word (dn2mk2 up to v0.83, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 up to v0.83, a tester's unit, reported by 2026-12-04
+- **Seen:** with more than 16 samples ticked in the +DRIVE browser, LOAD TO PROJECT loaded 16 and quietly dropped the others; a full pool also gave no message.
+- **Cause:** not stated beyond the limit of 16.
+- **Fix:** v0.84 loads every ticked sample one after another and shows POOL FULL: n NOT LOADED; the gate asks for 20 samples at once and checks all land, then fills the pool. Not yet reported from a unit.
+- **Status:** fixed in v0.84
+- **Fix checked:** emulator
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2mk2-1205}
+- **Rule:** C2
 
 ## E. Emulator or toolchain disagreed with the unit
 
@@ -3051,6 +3155,27 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** not-stated
 - **Evidence:** `[?]` {elekloader-1204}
 - **Rule:** A42
+
+### I305. A host tool's Part RELOAD keys landed on another module's menu (Modwerk device tool, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a twin of base 0.8.5 with Bounce installed, owner's unit, 2026-12-03
+- **Seen:** the soak's put-back (FUNC+PART, UP x3, DOWN, YES) opened Bounce's RESET TRACK question; NO cancelled it and nothing was reset.
+- **Cause:** with Bounce installed the base opens a two-column Part menu that remembers its cursor, which stood on BOUNCE > UNDO; the key sequence assumed stock's one-column menu. Found from the readout and screenshots.
+- **Fix:** the tool first presses LEFT, UP x3, RIGHT; since 2026-12-04 it reads the popup cursor (`0x460e5e40`) and presses YES only on RELOAD or SAVE, otherwise NO, and a test checks after a save that no other Part's saved copy changed.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Note:** the unit run covers the first fix; the cursor read is not stated as run.
+- **Evidence:** `[hw]` {modwerk-1205}
+- **Rule:** A114
+
+### I306. Stock's PART menu was open with SAVE ALL highlighted, and no script had opened it (Modwerk Bounce test session, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a twin of base 0.8.5 with Bounce 0.4.0, owner's unit, 2026-12-03
+- **Seen:** twice in scripted sessions the PART menu (RENAME, RELOAD, SAVE, SAVE ALL) was open with SAVE ALL highlighted, although no script had sent PART or FUNC+PART. It was closed with NO; the saved Part was unchanged.
+- **Cause:** unknown; a key pressed at the unit was not ruled out.
+- **Fix:** none
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[hw]` {modwerk-1205}
+- **Rule:** A114
 
 ## R. Recovery and transfer links
 

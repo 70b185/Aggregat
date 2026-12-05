@@ -112,7 +112,7 @@ data to `0x476e5000`, record `0x47280000-0x476e4200`, frame ring `0x476e5000-0x4
 Multitone kernel uses `0x47800000-0x47f10000` (head `0x47f00000`, progress record `0x47f0ffc0`; it replaces the earlier
 `0x476f8000-0x47700000`) and so overlaps dn2-cfw's core and elekloader's area {multitone-1204}; digikit's DN2
 `cf.expansion` is `0x4671a000-0x47fe0000` (keep page `0x47fe0000`) and its DSP area `dsp.l2` `0x2008823c-0x20100000`,
-as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Digiwerk keeps its own bytes ('D','W',1,flags) at
+as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Since 2026-12-04 digikit takes its 512 KiB module arena and the system-package block from inside the stock 32 MiB heap (`0x4464bbf0-0x4664bbf0`) on the DN2 too, claimed once at boot, guarded and never freed; the addresses come from the allocator {digikit-1205}. Digiwerk keeps its own bytes ('D','W',1,flags) at
 `0x405ce940`, in the unnamed tail `0x405ce8ae-0x405ce95b` of stock's settings record 'COKi'; dnfw uses `0x405ce8ae`,
 `0x405ce8af` and `0x405ce8c1` in the same tail {dn2-cfw-1203}. `[doc]`
 
@@ -138,7 +138,7 @@ stubs, flanger, MRB code, ran on the unit), `0x2e2900-0x2e4f46` (compressor glue
 (data and register save area), `0x308400-0x30ff76` (compressor) and `0x310000-0x315f8c` (tape delay). Both start at
 `0x2dd600`, so a build with both needs one of them moved. `[doc]` {dn2-cfw-1122}
 
-Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build at `0x308400`; RIFT v0.44 keeps JUNCTION's HAT words at `0x2e5000`, between Digiwerk's `0x2e2900-0x2e4f46` and `0x2e6000` (separate firmwares). Code in L1 block 2 (from `0x31c000`, the PM cache) stopped the DSP in a Wishes build. `[doc]` {dn2-cfw-1203} {dn2-rift-1204} {dn2-wishes-1204}
+Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build at `0x308400`; RIFT v0.45 runs its filter pass (ANALOG 2's filters from dn2-wishes) at `0x2e1000` with its state at `0x2e4000` {dn2-rift-1205}, which overlap Digiwerk's `0x2dd600-0x2e1c36` and `0x2e2900-0x2e4f46` (separate firmwares); RIFT v0.44 keeps JUNCTION's HAT words at `0x2e5000`, between Digiwerk's `0x2e2900-0x2e4f46` and `0x2e6000` (separate firmwares). Code in L1 block 2 (from `0x31c000`, the PM cache) stopped the DSP in a Wishes build. `[doc]` {dn2-cfw-1203} {dn2-rift-1204} {dn2-wishes-1204}
 
 ## Digitone II SHARC DDR (`digitone-2`)
 
@@ -208,7 +208,7 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
 | `0x40312000` | `0x47e28470` | stock | cleared at reset | 1.17 | `[doc]` {elekloader-dt2-profile} |
-| `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit takes its arena and system package (about 832 KiB) from here at boot (`runtime_buffers = heap` since 2026-11-30) | 1.17 | `[emu]` {digikit-1129} {digikit-1130} |
+| `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit takes its arena and system package (about 832 KiB) from here at boot (heap on every device since 2026-12-04; the switch is removed {digikit-1205}) | 1.17 | `[emu]` {digikit-1129} {digikit-1130} |
 | `0x44f39c40` | `0x46f39c40` | digikit | inside the stock heap: the 512 KiB module arena and the system-package block, each claimed once at boot from the firmware's allocator with 16-byte guard lines and never freed; the addresses are what the allocator gives (read `DKRT_MEM`); a NULL claim boots core-only | 1.17 | `[doc]` {digikit-1130} |
 | `0x46f39c40` | `0x47e28470` | stock | sample-loader state after the heap (15.7 MB, a 14,745,600 B block at `0x46f63ed0`); mostly untouched at idle but used by the loader, not free | 1.17 | `[doc]` {digikit-1129} |
 | `0x43f54ca4` | `0x44d2e2ac` | stock | ProjectCache slot B (14,521,864 B, end is our sum); 0.1 % touched at idle, but a stock double buffer, not free | 1.17 | `[emu]` {digikit-1129} |
@@ -339,7 +339,7 @@ MEMORY page does not show the loss.
 | `0x46c938c4` | ? | stock | track recorder records, 44 B per recorder id | 1.40C | `[emu]` {modwerk-1127} |
 | `0x40a9d850` | ? | Modwerk base 0.8.2 | controller write lease (was `0x40a9d794`/`0x40a9d7b0` in 0.8.1) | 1.40C | `[doc]` {modwerk-1127} |
 | `0x40a955e0` | `0x40a9e8b0` | octabam SCOPE (as Modwerk's Scope draft reads it) | SCOPE's unit, 37,584 B (end is our sum) | 1.40C | `[emu]` {modwerk-1127} |
-| `0x46c95000` | ? | stock | USB transfer descriptor pool; slots 4-15 carry the mass-storage replies, and stock's ring reset never clears slot 15 (I241); not for mods | 1.40C | `[hw]` {modwerk-1128} |
+| `0x46c95000` | ? | stock | USB transfer descriptor pool; slots 4-15 carry the mass-storage replies, and stock's ring reset never clears slot 15 (I241, I295, SB56); octabam addresses the same pool through its uncached alias `0x4ec95000`; not for mods | 1.40C | `[hw]` {modwerk-1128} {octabam-1205} |
 | `0x80006924` | `0x80007874` | stock | SRAM: the timestretch task's work area (priority 1, entry `0x40098a5c`); its splice search refills it with audio while tracks play, so no mod state there (MUTE_MODES moved a byte out of `0x80006c66`) | 1.40C | `[doc]` {octabam-1204} |
 
 ## Octatrack battery RAM (`octatrack`)
@@ -437,7 +437,7 @@ OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a00
 |---|---|---|---|---|---|
 | `0x4404ff70` | ? | Synfact core 2.2+ | AUDIO cursor record `{0x454c4301, fn}` in the pool service, found through the ABI directory (samplers-st used the old `0x42100770` by mistake up to core 2.6, I212) | 1.42 | `[doc]` {synfact-1125} |
 | `0x444e48c0` | `0x454e48c0` | stock | OS heap (buddy allocator, 16 MiB, descriptor `0x402d5324`); 15.6 MiB free at the main-OS hook and about 2.8 MiB used at rest in the emulator | 1.42 | `[doc]` {digikit-st-1118} {digikit-1129} |
-| `0x444e48c0` | `0x454e48c0` | digikit | inside the stock 16 MiB heap: the module arena and the system-package block, claimed once at boot, guarded, never freed (`runtime_buffers = heap` since 2026-11-30); addresses from the allocator, read `DKRT_MEM` | 1.42 | `[doc]` {digikit-1130} |
+| `0x444e48c0` | `0x454e48c0` | digikit | inside the stock 16 MiB heap: the module arena and the system-package block, claimed once at boot, guarded, never freed (heap on every device since 2026-12-04; the switch is removed {digikit-1205}); addresses from the allocator, read `DKRT_MEM` | 1.42 | `[doc]` {digikit-1130} |
 | `0x4584f2c0` | `0x4784f2c0` | stock | sample stage buffer before the upload to the voice CPU (extent inferred) | 1.42 | `[?]` {digikit-st-1118} |
 | `0x4584f2c0` | `0x4784f2c0` | Synfact core-st 2.0.1+ | the retired sample blob, handed out in fixed windows by `<syntakt/high-ram.h>`, one owner each (Recorder 1.4.3's 5.76 MB take first); excludes the resident core at `0x46000000`; static evidence only | 1.42 | `[doc]` {synfact-1201} |
 | `0x4784f2c1` | `0x478af2cb` | stock | section-7 transmit buffer (the voice CPU's program) | 1.42 | `[doc]` {digikit-st-1118} |

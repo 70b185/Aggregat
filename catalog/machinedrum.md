@@ -2,12 +2,13 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-04
+Data last verified: 2026-12-05
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **WTB-03 Packer** (minimal3734) | tool | - | untagged (3ee5849, 2026-12-04); Machinedrum running MDX X.20 with the MDS user machine WTB-03 | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
 | **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-02), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-02 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.5.0 (tag, 2026-11-27) | v1.5.0 | 2026-11-27 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.10 | 2026-11-27 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
@@ -252,6 +253,12 @@ Mobile-first web page (German UI) that loads MDS user machines onto a Machinedru
 _Related: mod for `mdx` (README: loads user machines on MDX X.20); bundles `murdenihcam-usr-machines` (CREDITS: 13 murdenihcam machines in the library) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: GitHub search 2026-11-17, README (2026-11-17), CREDITS.md, README, CREDITS.md, machines/jmamma/README.md (2026-11-20), README, CREDITS.md, machines/minimal/ (2026-11-21), README, CREDITS.md, machines/minimal/RVB-MR.md (2026-11-22)_
+
+### WTB-03 Packer
+
+Static web page (German UI, Chrome or Edge) that converts Serum wavetables into WTB-03 packages (up to eight wavetables per sample slot) for the WTB-03 user machine on a Machinedrum running MDX X.20, previews the sweep as the machine plays it, and sends a package by Sample Dump Standard with handshake into a ROM slot of the loaded sample bank. README documents the package format (a 256-sample header, then the entries); it warns above 102,912 samples, the largest slot checked on an MKI so far. Host tests cover the format and the handshake. Found by GitHub search 2026-12-05.
+
+_Sources: state/NEW.md 2026-12-05, README (2026-12-05)_
 
 ### mds-harness (Machinedrum user machine harness)
 

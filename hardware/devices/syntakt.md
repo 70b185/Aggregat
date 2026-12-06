@@ -425,6 +425,11 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Encoder pushes A-H are key ids 40-47** on the Syntakt (decoder table `0x401d7a48`; LEVEL push 48); the Digitakt II and Digitone II use 41-48. The page key handler is `0x400311d4` (shared base class), the turn handler `0x40030070`; SourcePageView's constructor writes `0x401ca37c` into a view's first word, so a class test must compare with that, not with the symbol `0x401ca374`. `set_value` `0x40012b6e` clamps and takes the same seven arguments as on the DT2. Screen anchors (fill_rect `0x400f7fb6`, text.draw `0x400f8b68`, invalidate `0x400ffe22` and others) now resolve on the Syntakt. `[doc]` {digikit-1204}
 - **A stock setter on a run-time machine row** set SHOT's SMP in the stored block in one emulator run. `[emu]` {digikit-1204}
 
+## Synfact core 2.12.1: waveforms during sample loading (OS 1.42, 2026-12-05) {synfact-1206}
+
+- **Waveform envelopes now come from the boot sender:** core 2.12.1 fills the 96-bin min/max cache from the PCM it already reads to send each referenced sample to AUDIO, so boot and the first display need no extra disk reads (2.0.1 built envelopes only by lazy reads in UI idle). The idle fallback remains for a sample with no cached envelope: Samplers and SP GRAIN ask for 16,384 frames, the core reads at most 32 KiB of PCM a call (was 4,096 bytes) and frees its sector-aligned buffer before returning; a five-second sample at 48 kHz takes 15 calls mono, 30 stereo. A failed cache or record write leaves playback alone. `[doc]` (host tests only)
+- **WAV1 peak record (Synfact's own HZFS format):** when a sample's extent has at least two unused sectors after the last SAMP sector, Synfact may write a `WAV1` record in the extent's last 1,024 bytes: the SAMP CRC, file code, frame and channel counts, 96 min/max pairs per channel and a record CRC. It writes only over blank (`00`/`FF`) sectors or an older `WAV1`; MAIN checks the whole SAMP against the catalogue CRC before it uses the peaks. File sizes, catalogue CRCs and extent allocation do not change; an export or compaction may drop the record. Stock sample slots keep peaks in RAM only. `[doc]`
+
 
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.

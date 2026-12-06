@@ -128,6 +128,9 @@ as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Since 2026-12-04 digikit 
 | `0x200bc000` | ? | RIFT (v0.15) | perc.asm, moved 16 KB lower | 1.11 | `[doc]` {dn2-rift-1122} |
 | `0x20088400` | `0x20089e00` | Wishes | FILTER 2 code, moved out of L1 block 2 | 1.12 | `[doc]` {dn2-wishes-1204} |
 | `0x200b4000` | ? | RIFT (v0.44) | `wr_rz` routing code (data words at `0x200b4700`) | 1.11 | `[doc]` {dn2-rift-1204} |
+| `0x200b4000` | `0x200b46c0` | RIFT (v0.48) | `wr_rz` routing code room (1,728 B; the build keeps the code plus 128 B under it) | 1.11 | `[doc]` {dn2-rift-1206} |
+| `0x200b46c0` | `0x200b4800` | RIFT (v0.48) | routing data words, UP and CS among them (79 of 80 words used), moved from `0x200b4700`; perc.asm's words follow at `0x200b4800` | 1.11 | `[doc]` {dn2-rift-1206} |
+| `0x200a9c90` | `0x200aa000` | Wishes | `ampsw.asm` (AMP OFF bypass for drum machines, 346 B), in L2's gap after PI-RS's table; its data in L1 `0x2e1b40-0x2e1c00` | 1.12 | `[doc]` {dn2-wishes-1206} |
 
 ## Digitone II SHARC L1 (`digitone-2`)
 
@@ -139,6 +142,8 @@ stubs, flanger, MRB code, ran on the unit), `0x2e2900-0x2e4f46` (compressor glue
 `0x2dd600`, so a build with both needs one of them moved. `[doc]` {dn2-cfw-1122}
 
 Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build at `0x308400`; RIFT v0.45 runs its filter pass (ANALOG 2's filters from dn2-wishes) at `0x2e1000` with its state at `0x2e4000` {dn2-rift-1205}, which overlap Digiwerk's `0x2dd600-0x2e1c36` and `0x2e2900-0x2e4f46` (separate firmwares); RIFT v0.44 keeps JUNCTION's HAT words at `0x2e5000`, between Digiwerk's `0x2e2900-0x2e4f46` and `0x2e6000` (separate firmwares). Code in L1 block 2 (from `0x31c000`, the PM cache) stopped the DSP in a Wishes build. `[doc]` {dn2-cfw-1203} {dn2-rift-1204} {dn2-wishes-1204}
+
+RIFT v0.48 keeps the guard's last samples (`LASTS`, 16 words) at L1 `0x2E4F00-0x2E4F40`, with `AT` and `RUN` beside them, below JUNCTION's metal words; this overlaps the end of Digiwerk's `0x2e2900-0x2e4f46` (separate firmwares). The kittito fork's test build 0.648-t3 (1.11) puts the sample decimator's four coefficients in L1 scratch `0x2e00a0-0x2e00b0`. Wishes (1.12) keeps `ampsw.asm`'s data at `0x2e1b40-0x2e1c00` and its machine lookup `LOOKUP16_DM` at `0x2dee04` (63 words, types 0..62) before the sample voices' state at `0x2def00`. `[doc]` {dn2-rift-1206} {mnm-fx-routing-1206} {dn2-wishes-1206}
 
 ## Digitone II SHARC DDR (`digitone-2`)
 

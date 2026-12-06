@@ -149,6 +149,10 @@ trace and an emulator watch of every SD command.
 - **The A4 Drive Loader answers TELOS's SysEx over USB only** (the Rytm's over USB or DIN). A file that is off lists no CRC, because the CRC comes from its `/mods/active` line. `[doc]`
 - **A same-name upload needs a free run of its own size,** because the old file is freed only once the new one is in; when there is none the send stops and nothing is removed. Removing a file that is on, or formatting while +Drive mods run, is refused. `[doc]`
 
+## core-a4mk2 0.13 and Drive Loader 0.4: USB detach, cache push by address (MKII OS 1.56, 2026-12-04/05) {elekloader-1206}
+- **Take the USB device off the bus before a software restart:** without it the controller stops with the device still attached, the host's hub sees a device that goes silent for the 3-4 s until the new boot starts USB, and behind a hub this has stalled the hub. core-a4mk2 0.13's `core_restart` clears USBINTR and USBCMD's Run/Stop bit (in device mode that drops the D+ pull-up, so the host sees a detach) and waits 100 ms on DMA timer 0 before the reset. `core_restart_now` and the OS upgrade's restart are unchanged. `[hw]` (hub stall as stated) / `[doc]` (fix) {elekloader-1206}
+- **CPUSHL by line address, not set and way:** drive-loader-a4mk2 up to 0.3 pushed the data cache with set-and-way operands, which push nothing to DDR on the MCF5441x (probed on a Rytm unit); 0.4 pushes every line of the used layout range and every site line by address. 0.4 not stated as run on an A4. `[hw]` (Rytm probe) / `[doc]` {elekloader-1206}
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

@@ -334,3 +334,4 @@ ignore:
   - Fadedlimes/Digispander   # a desktop software expander (synth modules on MIDI channels, FX on Overbridge/Overwitch audio) for the Digitakt; host-side, no firmware or mod for the device (2026-12-05)
   - soulbrix/keycap-designer   # a browser tool for printing keycap artwork for Digitakt and Digitone; no firmware, mod or developer tool (2026-12-05)
   - nerazin/mono-super-clap   # a desktop CLAP instrument for Bitwig: six Monomachine tracks ported from OS 1.32B; no device, firmware or mod (2026-12-05)
+  - nerazin/mono-extra-clap   # a desktop CLAP instrument for Bitwig: the Monomachine SFX-60 with panel and sequencer on Mono Super's engine; no device, firmware or mod (2026-12-06)

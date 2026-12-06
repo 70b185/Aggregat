@@ -2408,10 +2408,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Octatrack (the author's unit; README known issues, 2026-11-29), OS 1.40C, MULTI-SAMPLER main
 - **Seen:** eight voices with a long AMP release, played by an arpeggio from an external keyboard at about 170 BPM, froze the unit. Separately, the sound stopped once while playing until a power cycle.
 - **Cause:** the project says each note's start costs most of an audio block, so a dense run of note starts outruns the load guard. The cause of the lost sound is not known.
-- **Fix:** none yet ("being worked on"); a shorter release or fewer voices avoids the freeze.
-- **Status:** open
-- **Fix checked:** open
-- **Evidence:** `[hw]` {multi-sampler-1129}
+- **Fix:** 2026-12-05 (main, untagged): note starts are queued and paced across frames, a note's layer and pitch are worked out in the MIDI task, a waiting note fades the quietest voice first, and a late-frame guard and a soft load limit fade voices early. The README now says fast playing over eight ringing voices "can" stall the audio until a power cycle; the separate lost-sound report is gone. Before: a shorter release or fewer voices avoided the freeze.
+- **Status:** open; a fix is in the source with no unit result stated (README, 2026-12-05) {multi-sampler-1206}
+- **Fix checked:** source
+- **Evidence:** `[hw]` {multi-sampler-1129} {multi-sampler-1206}
 - **Rule:** A44
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -2801,6 +2801,76 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2mk2-1205}
 - **Rule:** C2
+
+### I307. Busy JUNCTION tracks sounded crushed when the DSP ran short, with no CPU sign (DN2-Rift up to v0.47, Digitone II)
+- **Unit:** Digitone II, OS 1.11, DN2-Rift up to v0.47, the owner's unit, reported 2026-12-04
+- **Seen:** with many JUNCTION tracks playing busy patterns, hits sounded broken up and crunchy when the DSP ran out of time; nothing on the screen showed it.
+- **Cause:** a block the voice did run cleared the hit's strike count, so the load guard let the same hit in and out block by block, and a kept strike could outrank one already sounding. The CPU sign has been compiled out since v0.41.
+- **Fix:** v0.48 (2026-12-05): JUNCTION and SILT keep their strikes and are stolen after 3 left-out blocks (forgiven after 64 clean blocks); a left-out block fades from the last sample over 32 samples; hits struck together keep their order; new runner gate steps. Still open for v0.50: under heavy load CLAP and TOM play one block and a fade.
+- **Status:** fixed in v0.48; not yet reported from a unit
+- **Fix checked:** emulator
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2-rift-1206}
+- **Rule:** A44
+
+### I308. A track switched to a drum machine with AMP OFF played a steady tone with no note (Wishes v1.0 candidate, Digitone II)
+- **Unit:** Digitone II, OS 1.12, a Wishes v1.0.0 candidate as a Multitone guest, the owner's unit, 2026-12-04
+- **Seen:** a track moved in MACHINE SEL from FM TONE (or DRONE) to DRUM or SOPHIE with AMP OFF and no note played a steady tone at -11 to -18 dB rms, whatever note was held. With AMP ON it was silent.
+- **Cause (measured in the coupled emulator and the SHARC runner):** after a machine change with no note, the voice slots that played the stock machine stay routed to the track and keep the stock type; a slot's type changes only with a note. Stock's oscillators keep running, and only stock's AMP keeps a released voice silent. The AMP OFF hook picked slots by the track alone, so the stale stock slots skipped their AMP.
+- **Fix:** the hook bypasses a slot only when that slot's own type is a drum machine; new runner cases. Measured silent on the unit on the branch build and shipped in v1.0 (2026-12-05).
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom, fix) / `[emu]` (cause) {dn2-wishes-1206}
+- **Rule:** A137
+
+### I309. An effect pick showed in the chooser but the slot ran NONE, refused without a message (Modwerk Glitchbox 0.1.0 trials, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a RAM twin of the author's flashed base, the author's unit, about 2026-12-01/02
+- **Seen:** in fresh RAM trials, picking GLITCHBOX on T1 or T2 FX2 left the chooser showing GLITCHBOX while the slot ran NONE; the tool's pick timed out after 5 s and the trial's refusal counter rose by about 260 per pick, with no message. Seen in three trials. A Part RELOAD in the same trial let both picks run. Dropouts heard earlier were most likely such refused picks being retried.
+- **Cause:** not known.
+- **Fix:** none for the cause. The development tool now repeats the pick at each trial start and fails the trial when it does not take.
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[hw]` {modwerk-1206}
+- **Rule:** A58
+
+### I310. A DSP effect returned with two modifier registers still set to its ring size, and glitches were heard at MIX 0 (Modwerk Glitchbox 0.1.0 builds, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, the author's flashed base and its RAM twin, the author's unit, 2026-12-01/02
+- **Seen:** the author heard glitches with MIX 0 and ACT 0; in the model and the DSP host those settings give the dry track within 1 LSB.
+- **Cause (found in the source, not confirmed on the unit):** the effect's routine returned with `m4` and `m5` still at its ring modulus (`$3dfd`), while every published effect sets the modifier registers it changed back to linear. Code that runs after the effect and addresses through `r4`/`r5` would wrap. Every earlier trial ran with this fault.
+- **Fix:** the routine resets `m4` and `m5` before it returns, and a new build check fails a build that does not. With the fixed build at ACT 0 and MIX 0, T1 was clean on the unit.
+- **Status:** fixed; cause not confirmed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom) / `[doc]` (cause) {modwerk-1206}
+- **Rule:** A138
+
+### I311. Glitches kept playing after STOP, one piece repeating without end (Modwerk Glitchbox 0.1.0 builds, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a RAM twin of the author's base, the author's unit, about 2026-12-01
+- **Seen:** at TAIL 127 the sound kept going after STOP, and STUT C then repeated the same piece without end at any TIME. Not reproduced in the model or the DSP host, where every setting tried fell silent within 2.7 s.
+- **Cause:** on the unit, not known. In the model, glitches keep firing on the tempo grid after STOP, because an effect gets no transport or step clock, and a long tail froze the ring and could bring back old audio.
+- **Fix:** a silence watch: no glitch starts after 1 s of input under 64 LSB, and everything stops after 4 s. The next build was silent after STOP on the unit.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` {modwerk-1206}
+- **Rule:** A139
+
+### I312. A Part held more than two OCTA-303 / WAVE machines after a cued Clyps load (KYOTI CLYPS octabam test image, Octatrack MKI)
+- **Unit:** Octatrack MKI, OS 1.40C, an octabam CLYPS test image, the author's unit, 2026-12-04
+- **Seen:** once, not reproduced, a Part held more than two OCTA-303 / WAVE machines. In the same image a refused card reload flashed both messages too fast to read.
+- **Cause (code reading):** a load that waits for its cue (DIRECT JUMP off) was checked against the machine limit only at the key press; the limit check did not see Clyps' waiting loads. The refused path closed its own message early.
+- **Fix:** waiting loads are checked again after every UI message and just before they land, and a refused one is cancelled with "Tn LOAD CANCELLED"; a refused card reload shows only the limit's message. Later test images passed these cases on the MKI, promoted FINAL 2026-12-05.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom, fix runs) / `[?]` (cause) {kyoti-1206}
+- **Rule:** A140
+
+### I313. A note from an external keyboard hung, and the first key after STOP was silent (MULTI-SAMPLER main 2026-12-05, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, MULTI-SAMPLER main of 2026-12-05 (README known issues)
+- **Seen:** rarely, a note played from an external keyboard hung; separately, the first key after STOP could be silent while the second one played.
+- **Cause:** not known (the project says so).
+- **Fix:** none yet.
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[?]` (the README does not say whether this was seen on the unit) {multi-sampler-1206}
+- **Rule:** A44
 
 ## E. Emulator or toolchain disagreed with the unit
 
@@ -3424,3 +3494,13 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Update 2026-11-30:** with RS cleared alone about 5 of 16 RAM boots came back with no USB (2026-11-22); with a controller reset added, 2 of 2 twin boots came back; one release-to-twin boot did not and needed a power cycle. {modwerk-1130}
 - **Rule:** A96
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
+
+### I314. A trial's rollback was refused as unsafe, and the unit needed a power cycle (Modwerk Glitchbox build, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, the author's flashed base, the author's unit, about 2026-12-01
+- **Seen:** of four 120 s RAM trials of one build, the rollback of the second was refused by the unit ("unsafe"). After a power cycle the later trials rolled back cleanly.
+- **Cause:** not stated. A stale recorder state gave the same refusal before (I233); no link is shown.
+- **Fix:** none
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[hw]` {modwerk-1206}
+- **Rule:** A54

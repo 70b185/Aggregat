@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `2de379fa2432` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `f5ead08ffe21` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `2de379fa2432` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `f5ead08ffe21` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -159,6 +159,7 @@ emulator, `doc` = read in code or documents.
 | H67 | G7 | On stock Octatrack OS 1.40C, erasing a MIDI trigless lock's trigs in LIVE REC ([NO] + [TRACK] while the playhead passes) leaves the step's trigless-lock flag (`+0x10`) set over an empty lock row, and the trig row keeps showing a trigless lock there, while the same gesture on an audio track clears it. | Octatrack | On a stock unit, place a MIDI trigless lock with a locked CC, erase it with [NO] + [TRACK] in LIVE REC and look at the step in GRID REC; repeat on an audio track. |
 | H65 | G8 | Binding a DSP module at about 95 % CPU stalls the Octatrack's DSP frame exchange: four field stalls on Modwerk bases before 0.7.9 had the manager binding, core 0's last packet a BIND, every earlier frame on time. | Octatrack | On base 0.7.9 or later, bind a module at about 95 % CPU and read the stall record; the emulator cannot show it (it never places DSP code). |
 | H72 | G8 | Other Octatrack mods that cancel a stock soft timer with `UNTIMER` from inside that timer's callback carry the same latent fault as octabam's MORPH (I264): every other pending timer stops. | Octatrack | Search the published Octatrack mods for calls to `0x40031abc` reached from a timer callback; on a unit, arm two timers and cancel one from its callback, then see whether the other still fires. |
+| H74 | G4 | The Wishes v1.0.0 report "BRIGHT cue leaves the track on the main" (Digitone II OS 1.12, 2026-12-04) came from how the user listened, not from the routing: both emulators take a BRIGHT-cued track off the main bus, but the FM-1's headphones carry the cued track by design, and DIM and BRIGHT light the same LED. | Digitone II | On v1.0.0, cue a track with BRIGHT (hold [TRIG] over 0.4 s in cue mode), read the live status byte that names the cue mode, and listen at MAIN OUT, not on the FM-1's headphones. |
 
 ## Open conflicts between projects
 

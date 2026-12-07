@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: OctaSlice (Tool, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octaslice"/>
+    <id>https://70b185.github.io/Aggregat/#project-octaslice</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Browser app (no backend) that takes full WAV tracks, finds the tempo and the 4/4 bar grid, cuts the whole track into sections with start, loop and end points, and exports 44.1 kHz WAVs with matching 832-byte Octatrack .ot slice files, one by one, as a zip or straight to the CF …</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Digitakt MK1 QoL (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitakt-mk1-qol"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitakt-mk1-qol</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A small TELOS mod (an external .elemod, not a firmware image) that colours the Digitakt mk1's sequencer trig LEDs by what each trig carries: stock red for plain trigs, a purple for parameter locks, blue for micro timing and yellow for trig conditions or probability. …</summary>
+  </entry>
   <entry>
     <title>Update 2026-12-06: 15 change reports folded, 1 ignored, I307-I314, H74, A137-A140, E6</title>
     <link href="https://github.com/70b185/Aggregat/commit/e4ae4fffe3d451e39cf8866319acb4702998da50"/>
@@ -337,13 +353,6 @@
     <summary>MIDI tracks 9-16 set to an audio track's channel, the FX control channel or the auto channel control that track or the master FX inside the unit (CCs, locks, notes, MIDI LFO as a third LFO); other channels still go out as usual. Switched in SETTINGS &gt; MIDI LOOPBACK. Also shows …</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-20: 26 change reports folded, 4 repos added, 1 moved from candidates, 1 moved, 6 ignored, I158-I171, O39-O45, H54-H65, A80-A83</title>
-    <link href="https://github.com/70b185/Aggregat/commit/77ae8f501ee77c54f6dd443d99a83e940a7203ef"/>
-    <id>https://70b185.github.io/Aggregat/#commit-77ae8f501ee7</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitone2-mods-vitel2"/>
     <id>https://70b185.github.io/Aggregat/#project-digitone2-mods-vitel2</id>
@@ -358,13 +367,6 @@
     <updated>2026-11-19T00:00:00Z</updated>
     <category term="project"/>
     <summary>An elekloader mod with 21 games on one master page (FUNC + LFO, then the ARC page). Many play along with the pattern: notes fall on the steps, enemies march to the tempo, and games play the user's own track sounds (knob D picks the track). While a game is open the trig keys …</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-19: 14 change reports folded, 2 repos added, 1 revived, 2 candidates, 4 ignored, I153-I157, SB31-SB34, O37-O38, S24, H53, A79</title>
-    <link href="https://github.com/70b185/Aggregat/commit/3d2faf16090159e0297b1e3dedfb0f22be56a834"/>
-    <id>https://70b185.github.io/Aggregat/#commit-3d2faf160901</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
   <entry>
     <title>Watch forum-only projects; find Analog Heat repos by their real names</title>
@@ -438,24 +440,27 @@
     <summary>A collection of 22 elekloader mods for the Digitakt MKI, each its own .elemod in the releases; every mod works alone and with the others, and with all 22 in one build the OS is close to its memory limit (VISUALS, about 11 KB, and FREQSEQ are the largest). Key combinations are …</summary>
   </entry>
   <entry>
-    <title>Stock OS register: hashes for every device, OS camps and port times</title>
-    <link href="https://github.com/70b185/Aggregat/commit/fe6b5dd835ddfa095eb9991a99a8a018dc4b05e9"/>
-    <id>https://70b185.github.io/Aggregat/#commit-fe6b5dd835dd</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: ZIBENS (drum-synth machine) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=zibens"/>
+    <id>https://70b185.github.io/Aggregat/#project-zibens</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Elekloader machine mod (machine 34) laid out like a four-voice drum synth. Voices run at 24 kHz and are filled out to 48 kHz; a track costs nothing once sound and echoes have died. Page 2 uses sound slots 46-52, so FX Locks and Deja Vu RND destinations must not be used on a …</summary>
   </entry>
   <entry>
-    <title>Catalog fixes from the DT2/DN2 git-history scan (2026-11-18)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/946fd05bdccaf2ae2c50cca5500d41c33374bc2f"/>
-    <id>https://70b185.github.io/Aggregat/#commit-946fd05bdcca</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: Syntakt Performance Mods (JOG page, PERFORM DJ filter) (Mod, Syntakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=syntakt-performance-mods"/>
+    <id>https://70b185.github.io/Aggregat/#project-syntakt-performance-mods</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Performance mods built from the user's own official Syntakt OS file: a desktop builder (Python/Tk, Windows launchers), a browser builder (the same builder ported to JavaScript, the firmware tool compiled to WebAssembly, byte-identical output in the tests) and an add-on that …</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-18 (afternoon): 2 change reports folded, no new repos</title>
-    <link href="https://github.com/70b185/Aggregat/commit/24733f66ddc092a50c53c1d7567d52b8ff13600f"/>
-    <id>https://70b185.github.io/Aggregat/#commit-24733f66ddc0</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: Machinedrum WebLoader (MDX user machines) (Tool, Machinedrum)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=md-webloader"/>
+    <id>https://70b185.github.io/Aggregat/#project-md-webloader</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Mobile-first web page (German UI) that loads MDS user machines onto a Machinedrum running MDX X.20 over WebMIDI: a library of 71 machines with PNG descriptions (dbx, murdenihcam, waftlord folders, unchanged originals), a slot view and a load queue, plus a dry run without a …</summary>
   </entry>
 </feed>

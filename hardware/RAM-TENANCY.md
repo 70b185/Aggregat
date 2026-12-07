@@ -145,6 +145,8 @@ Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build 
 
 RIFT v0.48 keeps the guard's last samples (`LASTS`, 16 words) at L1 `0x2E4F00-0x2E4F40`, with `AT` and `RUN` beside them, below JUNCTION's metal words; this overlaps the end of Digiwerk's `0x2e2900-0x2e4f46` (separate firmwares). The kittito fork's test build 0.648-t3 (1.11) puts the sample decimator's four coefficients in L1 scratch `0x2e00a0-0x2e00b0`. Wishes (1.12) keeps `ampsw.asm`'s data at `0x2e1b40-0x2e1c00` and its machine lookup `LOOKUP16_DM` at `0x2dee04` (63 words, types 0..62) before the sample voices' state at `0x2def00`. `[doc]` {dn2-rift-1206} {mnm-fx-routing-1206} {dn2-wishes-1206}
 
+RIFT v0.50's frame guard keeps its hard deadline word `guard.HARD` at L1 `0x2DE15C` and `guard.KILLS` (deadline kills plus dropped trigs) at `0x2DE160`, with spare guard words up to `0x2DE180` (OS 1.11). `[doc]` {dn2-rift-1207}
+
 ## Digitone II SHARC DDR (`digitone-2`)
 
 | start | end | user | use | OS | evidence |

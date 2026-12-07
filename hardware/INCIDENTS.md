@@ -1192,6 +1192,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix:** after NO closed the window, `device -- recover` rolled the trial back; a second trial with the window closed rolled back at once. The site's handling of a trial that ends with a window open is not yet tested.
 - **Later (2026-11-20):** a Micro Timing 0.1.1-experimental trial on a RAM-booted development twin (OS 1.40C, 2026-11-19, about 180 s, no crash, stall or skipped track) ended with its automatic rollback refused (`needs-recovery`); the cause is not stated. The unit came back on the flashed base `c889442d` with the same 24 kept modules and no trace of the trial. On 2026-11-18 (flashed base `931a91bd`) removing the module was refused (loader refusal 11, `RUNTIME_UI_OPEN`) while TRACK TRIG EDIT's key layer was up, even after leaving the list for the grid; after a power cycle with the menus closed it went. `[hw]` {modwerk-1120}
 - **Later (2026-11-21):** the Micro Timing case had a second cause: with a module's page open when the trial ended, the base counted the module's own change to the stock page as a use, so Undo stayed refused even after the page was closed and only a power cycle helped (USB unplug did not). Base 0.7.10 judges the page as it will read once the module is out; with the page still open Undo waits, and after closing it `device -- recover` finishes without a restart (MKII, MICRO T highlighted in TRACK TRIG EDIT, 2026-11-19). `[hw]` {modwerk-1121}
+- **Later (2026-11-29 and 2026-12-06):** on a twin of flashed base `ddb56b72` (MKII), removing Micro Timing with TRACK TRIG EDIT open was accepted, with no refusal 11; the old page stayed drawn under stock's MEMORY USED box until the next key. `[hw]` {modwerk-1207}
 - **Status:** worked around; open for the site's sync dialog.
 - **Fix checked:** not-stated
 - **Evidence:** `[hw]` {modwerk-1117}
@@ -2797,6 +2798,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with more than 16 samples ticked in the +DRIVE browser, LOAD TO PROJECT loaded 16 and quietly dropped the others; a full pool also gave no message.
 - **Cause:** not stated beyond the limit of 16.
 - **Fix:** v0.84 loads every ticked sample one after another and shows POOL FULL: n NOT LOADED; the gate asks for 20 samples at once and checks all land, then fills the pool. Not yet reported from a unit.
+- **Later (v0.84-t7 notes, 2026-12):** a tester's report from a unit that long samples did not load (t4/t5 builds) was the pool filling up without a word; v0.84's POOL FULL message is the answer. {dn2mk2-1207}
 - **Status:** fixed in v0.84
 - **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2mk2-1205}
@@ -2807,6 +2809,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with many JUNCTION tracks playing busy patterns, hits sounded broken up and crunchy when the DSP ran out of time; nothing on the screen showed it.
 - **Cause:** a block the voice did run cleared the hit's strike count, so the load guard let the same hit in and out block by block, and a kept strike could outrank one already sounding. The CPU sign has been compiled out since v0.41.
 - **Fix:** v0.48 (2026-12-05): JUNCTION and SILT keep their strikes and are stolen after 3 left-out blocks (forgiven after 64 clean blocks); a left-out block fades from the last sample over 32 samples; hits struck together keep their order; new runner gate steps. Still open for v0.50: under heavy load CLAP and TOM play one block and a fade.
+- **Later (v0.49/v0.50, 2026-12-06):** v0.49 makes JUNCTION 15-19 % lighter and rebooks a block after a strike; v0.50 adds a DSP deadline in JUNCTION, SILT and FASCIA and fades a retriggered drum hit. Both ran in the emulator and SHARC runner only; the owner's test list asks for seven JUNCTION tracks struck together. {dn2-rift-1207}
 - **Status:** fixed in v0.48; not yet reported from a unit
 - **Fix checked:** emulator
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {dn2-rift-1206}
@@ -2871,6 +2874,36 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** open
 - **Evidence:** `[?]` (the README does not say whether this was seen on the unit) {multi-sampler-1206}
 - **Rule:** A44
+
+### I315. A DSP effect build that matched the host model bit for bit stopped the DSP until a power cycle (Modwerk Grainbox cost-pass build, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a RAM twin of flashed base `ddb56b72`, Grainbox package `d0f0c4e5`, the author's unit, 2026-12-06
+- **Seen:** during test-procedure step 7 the DSP frames stopped while the knobs were swept; both cores' last packet was a PEEK and the host interrupt held a word the ColdFire never took. The DSP stayed stopped until a power cycle.
+- **Cause:** not known. The build matched `dsp_host` bit for bit, but used register roles and instruction forms no shipped module had used (r2/m2/n2 and r6/n6/m6 in new roles, parallel moves, a `do #5` loop with `brkle`).
+- **Fix:** a conservative rebuild (`808a2cdb`) with only the original register roles and instruction forms already shipped; it passed steps 1-11 on the unit and the author kept it on the flashed base.
+- **Status:** fixed; cause not known
+- **Fix checked:** unit
+- **Evidence:** `[hw]` (symptom, fix run) / `[?]` (cause) {modwerk-1207}
+- **Rule:** A141
+
+### I316. The recorder said NO ROOM in an empty project (DN2-Rift v0.38-v0.49, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.38-v0.49; reported by the owner, who could not record (2026-12-06)
+- **Seen:** recording in an empty project was refused with NO ROOM.
+- **Cause (from the project's notes):** every project's list, legacy and deleted projects' included, kept its takes reserved in the one recordings' area of the shared pool, so the area filled up.
+- **Fix:** v0.50 gives the area to the open project only; a load deletes nothing, and takes come back from +DRIVE > RECORDED. The review before the gate found that the first version of the fix would have deleted every take with no RECORDED copy at the first load of each old project, that switching projects while takes came back dropped them, and that one project's takes could land in another; all three were fixed in the source. The fix ran in the emulator gate with the state set by hand. dn2mk2 plans the same fix for v0.88.
+- **Status:** fixed in v0.50; not yet reported from a unit
+- **Fix checked:** emulator
+- **Evidence:** `[?]` (symptom; the notes imply the owner's unit) / `[emu]` (fix) {dn2-rift-1207}
+- **Rule:** A142
+
+### I317. A FLEX recorder take could be saved over a manual recording (dn2mk2 v0.41-v0.86, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.41-v0.86 (release notes of v0.87, 2026-12-06)
+- **Seen:** the notes say a recording from a session with FLEX trigs that sounds wrong at its end has this cause; in v0.86 every recorder trig was also refused. How it was first noticed is not stated.
+- **Cause:** any other command the mod sent the DSP while a take recorded made the take look like a manual recording, so a trig take that ended after a manual recording could be written into that recording's slot.
+- **Fix:** v0.87 keeps a manual recording from ever being re-saved by a buffer take, and a recorder trig into its own running take restarts it; proven in the emulator only.
+- **Status:** fixed in v0.87; not yet reported from a unit
+- **Fix checked:** emulator
+- **Evidence:** `[doc]` {dn2mk2-1207}
+- **Rule:** A142
 
 ## E. Emulator or toolchain disagreed with the unit
 

@@ -3,12 +3,13 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 
-## Digitakt (MKI) (148 addresses)
+## Digitakt (MKI) (165 addresses)
 
 | Address | Facts |
 |---|---|
+| `0x0001ec5a` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x00060000` | [doc] [hw] [digitakt.md:110](../hardware/devices/digitakt.md#L110) LED colours mod on the unit (OS 1.54, 2026-11-16)<br>[doc] [digitakt.md:134](../hardware/devices/digitakt.md#L134) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x00060040` | [doc] [digitakt.md:134](../hardware/devices/digitakt.md#L134) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x0006004c` | [doc] [digitakt.md:134](../hardware/devices/digitakt.md#L134) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
@@ -45,12 +46,18 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x40030daa` | [hw] [digitakt.md:92](../hardware/devices/digitakt.md#L92) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11)<br>[doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
 | `0x40032d16` | [doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
 | `0x40032d36` | [doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
+| `0x40035894` | [doc] [digitakt.md:163](../hardware/devices/digitakt.md#L163) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x400358ee` | [doc] [digitakt.md:163](../hardware/devices/digitakt.md#L163) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x400358f4` | [doc] [digitakt.md:163](../hardware/devices/digitakt.md#L163) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x400359a6` | [doc] [digitakt.md:163](../hardware/devices/digitakt.md#L163) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x400368e0` | [doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
 | `0x40038f80` | [emu] [digitakt.md:86](../hardware/devices/digitakt.md#L86) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x4004f1f2` | [doc] [digitakt.md:138](../hardware/devices/digitakt.md#L138) flexmods 1.5: per-project storage and project hooks (OS 1.54, 2026-11-23) |
 | `0x400583fc` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
 | `0x40058800` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
 | `0x400601f0` | [doc] [digitakt.md:87](../hardware/devices/digitakt.md#L87) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
+| `0x4006e816` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x4006e8fe` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4006f4be` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4006f4dc` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4006f51a` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
@@ -70,6 +77,8 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x4006f98a` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4006f9a6` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4006fb82` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
+| `0x40070a98` | [?] [digitakt.md:159](../hardware/devices/digitakt.md#L159) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x40070ba0` | [?] [digitakt.md:159](../hardware/devices/digitakt.md#L159) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x400716c0` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12)<br>[doc] [digitakt.md:18](../hardware/devices/digitakt.md#L18) Memory and code placement (core 2.x, elekloader) |
 | `0x400721e6` | [doc] [digitakt.md:78](../hardware/devices/digitakt.md#L78) elekloader core 4.1-4.3 and compatibility (2026-11-10)<br>[doc] [digitakt.md:83](../hardware/devices/digitakt.md#L83) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x40073304` | [emu] [digitakt.md:101](../hardware/devices/digitakt.md#L101) Digi CMI on the unit (OS 1.54, 2026-11-12) |
@@ -110,10 +119,12 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x400e0b94` | [hw] [digitakt.md:91](../hardware/devices/digitakt.md#L91) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11)<br>[emu] [digitakt.md:123](../hardware/devices/digitakt.md#L123) Modwerk CC Remap: the incoming-CC path (OS 1.54, Core 2.1, 2026-10-29 to 11-12) |
 | `0x400e2c14` | [doc] [hw] [digitakt.md:110](../hardware/devices/digitakt.md#L110) LED colours mod on the unit (OS 1.54, 2026-11-16)<br>[doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x400e2dfa` | [doc] [hw] [digitakt.md:110](../hardware/devices/digitakt.md#L110) LED colours mod on the unit (OS 1.54, 2026-11-16)<br>[doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
+| `0x400eaf66` | [?] [digitakt.md:159](../hardware/devices/digitakt.md#L159) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x40138882` | [doc] [digitakt.md:145](../hardware/devices/digitakt.md#L145) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x401389c4` | [doc] [digitakt.md:145](../hardware/devices/digitakt.md#L145) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4013c42c` | [doc] [digitakt.md:145](../hardware/devices/digitakt.md#L145) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4017af20` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
+| `0x4018ed20` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x401a9d9c` | [doc] [digitakt.md:27](../hardware/devices/digitakt.md#L27) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x401ab34c` | [doc] [digitakt.md:87](../hardware/devices/digitakt.md#L87) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x40200000` | [doc] [memory-maps.md:94](../hardware/common/memory-maps.md#L94) Details per device |
@@ -130,9 +141,15 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x4199dc38` | [doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x4199dd64` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x4199df54` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12) |
+| `0x4199ebbc` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x4199ebfc` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x4199ec0c` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x4199ec1c` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4199ec2c` | [doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
-| `0x4199ec38` | [emu] [digitakt.md:142](../hardware/devices/digitakt.md#L142) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)<br>[doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
+| `0x4199ec38` | [emu] [digitakt.md:142](../hardware/devices/digitakt.md#L142) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)<br>[doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20)<br>[?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4199ec40` | [emu] [digitakt.md:142](../hardware/devices/digitakt.md#L142) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
+| `0x4199ec71` | [?] [emu] [digitakt.md:160](../hardware/devices/digitakt.md#L160) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
+| `0x4199ed0b` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4199ed64` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x4199ef54` | [emu] [digitakt.md:101](../hardware/devices/digitakt.md#L101) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x421f9b90` | [doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
@@ -875,7 +892,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0xec074000` | [emu] [digitone.md:131](../hardware/devices/digitone.md#L131) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:131](../hardware/devices/digitone.md#L131) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (709 addresses)
+## Digitone II (712 addresses)
 
 | Address | Facts |
 |---|---|
@@ -954,6 +971,9 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x002de000` | [doc] [digitone-2-machines-sampler-sharc.md:25](../hardware/devices/digitone-2-machines-sampler-sharc.md#L25) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x002de118` | [emu] [digitone-2.md:248](../hardware/devices/digitone-2.md#L248) RIFT v0.32-v0.34 and dn2mk2 v0.77, v0.76-t2/t3: when to steal a left-out voice, CHORUS, CONTOUR feedback, stereo on every voice (OS 1.11, 2026-11-29/30) |
 | `0x002de140` | [emu] [digitone-2.md:245](../hardware/devices/digitone-2.md#L245) RIFT v0.32-v0.34 and dn2mk2 v0.77, v0.76-t2/t3: when to steal a left-out voice, CHORUS, CONTOUR feedback, stereo on every voice (OS 1.11, 2026-11-29/30) |
+| `0x002de15c` | [doc] [emu] [digitone-2.md:310](../hardware/devices/digitone-2.md#L310) RIFT v0.49/v0.50 and dn2mk2 v0.87: a DSP deadline, tables in L2, the recorder's area per project (OS 1.11, 2026-12-05/06) |
+| `0x002de160` | [doc] [emu] [digitone-2.md:310](../hardware/devices/digitone-2.md#L310) RIFT v0.49/v0.50 and dn2mk2 v0.87: a DSP deadline, tables in L2, the recorder's area per project (OS 1.11, 2026-12-05/06) |
+| `0x002de180` | [doc] [emu] [digitone-2.md:310](../hardware/devices/digitone-2.md#L310) RIFT v0.49/v0.50 and dn2mk2 v0.87: a DSP deadline, tables in L2, the recorder's area per project (OS 1.11, 2026-12-05/06) |
 | `0x002df000` | [doc] [digitone-2-machines-sampler-sharc.md:25](../hardware/devices/digitone-2-machines-sampler-sharc.md#L25) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x002e0000` | [doc] [digitone-2-machines-sampler-sharc.md:25](../hardware/devices/digitone-2-machines-sampler-sharc.md#L25) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x002e00a0` | [emu] [digitone-2.md:298](../hardware/devices/digitone-2.md#L298) RIFT v0.47/v0.48, dn2mk2 v0.86, Wishes v1.0, the kittito fork's DSP speed-ups: left-out voices, slow memory, stale slots, the cue (OS 1.11/1.12, 2026-12-04/05) |
@@ -1589,7 +1609,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0xfc0cc024` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitone-2-internals.md:119](../hardware/devices/digitone-2-internals.md#L119) More from dnfw's notes (read 2026-11-02)<br>[hw] [digitone-2-os111-reference.md:33](../hardware/devices/digitone-2-os111-reference.md#L33) Free memory |
 
-## Syntakt (575 addresses)
+## Syntakt (582 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1818,28 +1838,32 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x4008d15c` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x4008d1a8` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008d1ca` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
+| `0x4008ec34` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x4008ef8c` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4008f024` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4008f0b6` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4008f1ca` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16)<br>[doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
-| `0x4008f242` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4008f242` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4008fb38` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
+| `0x40090442` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x4009053e` | [doc] [hw] [syntakt.md:278](../hardware/devices/syntakt.md#L278) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x400905b6` | [doc] [hw] [syntakt.md:278](../hardware/devices/syntakt.md#L278) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x400905da` | [doc] [hw] [syntakt.md:278](../hardware/devices/syntakt.md#L278) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x400966e0` | [doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4009687a` | [doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x40096890` | [doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path |
-| `0x40096908` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
+| `0x40096908` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x40096e3c` | [doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path |
-| `0x40096eb4` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
+| `0x40096eb4` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x4009748c` | [doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x400979ca` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
+| `0x400979ca` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
+| `0x40097a38` | [emu] [syntakt.md:438](../hardware/devices/syntakt.md#L438) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x40097afc` | [doc] [emu] [syntakt.md:170](../hardware/devices/syntakt.md#L170) Synfact core and SMZ4 banks (OS 1.41, 2026-11-10)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40097b08` | [emu] [syntakt.md:417](../hardware/devices/syntakt.md#L417) SY MnM 0.9 cost model; digikit task facts (OS 1.42, 2026-12-02/03) |
 | `0x40097b24` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x40097b3e` | [emu] [syntakt.md:247](../hardware/devices/syntakt.md#L247) Upgrade receiver, transport state, native bitmaps (OS 1.42, 2026-11-18) |
 | `0x40097b74` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4009f1be` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x400a1792` | [doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
 | `0x400a2058` | [doc] [emu] [syntakt.md:222](../hardware/devices/syntakt.md#L222) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x400a290c` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
@@ -1853,7 +1877,10 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x400a42f0` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x400a443a` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x400a44e4` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
+| `0x400a4b56` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x400a4c3e` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
+| `0x400a4c46` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
+| `0x400a4d0e` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x400a4fce` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x400a5046` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x400a64f2` | [doc] [syntakt.md:322](../hardware/devices/syntakt.md#L322) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
@@ -1949,7 +1976,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x40117b58` | [doc] [syntakt.md:234](../hardware/devices/syntakt.md#L234) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x401181ec` | [emu] [hw] [syntakt.md:291](../hardware/devices/syntakt.md#L291) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21)<br>[doc] [syntakt.md:292](../hardware/devices/syntakt.md#L292) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x40119266` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
-| `0x4011942a` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4011942a` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4011aad4` | [doc] [syntakt.md:234](../hardware/devices/syntakt.md#L234) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4012c1ba` | [doc] [syntakt.md:295](../hardware/devices/syntakt.md#L295) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x4012c49a` | [doc] [syntakt.md:295](../hardware/devices/syntakt.md#L295) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
@@ -2072,7 +2099,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x4584f2c0` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4584f2c5` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x458b0000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:441](../hardware/devices/syntakt.md#L441) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x46010000` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x47000000` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47020000` | [emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
@@ -2194,7 +2221,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
-## Octatrack (MKI, MKII) (726 addresses)
+## Octatrack (MKI, MKII) (729 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2580,6 +2607,8 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x4007b318` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x4007b36e` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x4007b37c` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b7f2` | [hw] [octatrack.md:695](../hardware/devices/octatrack.md#L695) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
+| `0x4007c07a` | [hw] [octatrack.md:695](../hardware/devices/octatrack.md#L695) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
 | `0x4007c0d0` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
 | `0x4007e760` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x4007e81c` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
@@ -2769,6 +2798,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x40a999ae` | [doc] [octatrack.md:499](../hardware/devices/octatrack.md#L499) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
 | `0x40af0000` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
 | `0x40af0600` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
+| `0x40d00000` | [emu] [octatrack.md:701](../hardware/devices/octatrack.md#L701) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
 | `0x460ba98c` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x460bb3c0` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x460bb422` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
@@ -2925,7 +2955,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0xfc0b0140` | [doc] [hw] [octatrack.md:534](../hardware/devices/octatrack.md#L534) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0xfff80000` | [hw] [octatrack.md:148](../hardware/devices/octatrack.md#L148) octabam findings (2026-11-11) |
 
-## Analog Rytm (MKI, MKII) (406 addresses)
+## Analog Rytm (MKI, MKII) (407 addresses)
 
 | Address | Facts |
 |---|---|
@@ -3211,6 +3241,7 @@ Data checked 2026-12-06, research snapshot `f5ead08ffe21`.
 | `0x401cccb4` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x401db6f8` | [emu] [hw] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x401e1394` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401e146c` | [hw] [analog-rytm.md:450](../hardware/devices/analog-rytm.md#L450) Modwerk Sidechain Shaper: voices through the DAC, the COMP view's spare LED slot (MKII OS 1.74, 2026-12-05/06) |
 | `0x401e1b08` | [doc] [analog-rytm.md:373](../hardware/devices/analog-rytm.md#L373) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
 | `0x401e2bbc` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x401e2ef0` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |

@@ -443,3 +443,11 @@ Sidecar 0.4.3: every remote redraw the Sidecar's patched Rytm firmware receives 
 - **Trig-key LEDs:** the LED setter `0x400a05aa(manager, led, mode, colour, level)` ignores the colour on the trig keys, which light white: mode 0 and 4 off, 1 steady, 2 and 3 blink, level 1-15 the brightness. Stock's `0x40095fc0(id, palette)` lights them in colour: ids 0-15 for trigs 1-16, palette 0-15 a ramp from off to bright red on a MKII. In MUTE, CHRO and PLAY mode the trig keys and their LEDs are stock's. `[doc]` {modwerk-1206}
 - **Two AMP presses back to back landed on COMP,** not on a module page behind it; 500 ms between the keys worked (rytm-emu and a MKII). `[hw]` {modwerk-1206}
 - **CPUSHL needs the line's address:** on the MCF5441x of the Rytm MKII and A4 MKII, CPUSHL given a set-and-way index pushed nothing to DDR; only the line's own address did (probed on a Rytm unit). Loaders that pushed by set and way got their code into DDR only when eviction wrote it back before the first fetch; drive-loader-ar2 0.16 and drive-loader-a4mk2 0.4 push each line by address. `[hw]` (commit statement) {elekloader-1206}
+
+## Modwerk Sidechain Shaper: voices through the DAC, the COMP view's spare LED slot (MKII OS 1.74, 2026-12-05/06) {modwerk-1207}
+RAM boots on the author's MKII (never flashed).
+- **Voices off the analog main bus, back through the DAC:** the module sets stock's main-disable mask so every voice leaves the analog main bus, then adds each voice back at stock's VCA level and pan into the PRE return pair, so the sound leaves through the DAC. The DAC route matched the analog bus within 0.31 dB (SD: -21.76 dBFS peak on the bus, -21.45 dBFS through the DAC). It conflicts with Voice DAC. `[hw]`
+- **Spare LED slot:** the compressor view's LED slot `0x401e146c` is empty on stock; the module uses it to light the trig keys. `[hw]`
+- **Audio load:** with a pattern playing, the base's audio load was 39.6 % mean with no track picked and 44.9 % with two picked. `[hw]`
+- **Shared mod area:** 3,688,332 bytes are free with the base alone; Sidechain Shaper takes 11,028 of them (no absolute address published). `[hw]` / `[doc]`
+- **Kit storage per mod is 64 bits a kit:** the send-bus base uses 62 and Improved FX Routing 31, so CHORUS and Improved FX Routing cannot be linked together (93 bits). `[doc]` (Modwerk's linker)

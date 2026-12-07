@@ -222,3 +222,8 @@ Supermodel's Syntakt-engine bridge measures the audio function every block and f
 - **Screenshot:** stock answers Elektron's screenshot request (command 0x04, reply 0x84) with 128 x 64 pixels packed by column, bit 0 the top row; a set bit is a dark pixel, the opposite of the Digitakt. `[hw]`
 - **Stock writes its working state back without a save:** a track loaded on stock came back as CHORD on the base until the project was loaded from the list. `[hw]`
 - **Footprint:** the base takes 53,701-55,161 B of code, 125,356 B of bss and 94 B of boot code, with a 64 KiB module pool and 32 KiB staging inside `0x47E00000-0x47E40000`. `[doc]`
+
+## Modwerk Control All Config (Model:Cycles OS 1.13, 2026-11-23..12-07) {modwerk-1207}
+- **Control All runs through five stock loops:** the mod patches those five loops so tracks can be left out; volume and pan sent through Control All go another way and bypass them. Ran as a flashed OS update on a unit (image CC01, 2026-12-03). `[hw]`
+- **Footprint:** 528 bytes of code and 4 bytes of state in the shared DDR area; no address is published. `[doc]`
+- **A digiemu restart is not a cold boot:** RAM state survived a restart in the emulator, while a power cycle on the unit cleared it. Test power-on behaviour on a unit or with a cleared RAM image. `[emu]`/`[hw]`

@@ -153,3 +153,11 @@ Distribution is uniform: every mod is an elekloader mod patching the user's own 
 - **Core 4.5** adds `ev_card_ready`, `ev_fs_ready`, `ev_sysex`, `ev_crash`, `core_restart`, card and filesystem calls, project slot-write/saved/loaded events, `fw_sysex_send`, `core_tasks` and `core_stock_info`. `[doc]`
 - **Set-dirty routine:** `0x400ca356` (1.53) / `0x400ca57e` (1.54); a TELOS site check ran there in digiemu. Image end `0x4025ca40` / `0x4025da40`. `[emu]`
 - **TELOS store:** a +Drive file `/telos/store`, project lists in `/telos/projects`; a +Drive format erases both. `[doc]`
+
+## The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) {modwerk-1207}
+From Modwerk's playhead research; never checked on a unit.
+- **Sequencer interrupt:** the level-2 sequencer interrupt walks the 16 tracks at `0x40070a98`-`0x40070ba0`; on each wrap of a track it calls `0x400eaf66(track)`. `[?]`
+- **Per-track arrays:** track running `0x4199ebbc` (u32[16]) `[?]`; ticks into the current step `0x4199ec0c` (s8[16]; step length from `0x4018ed20[speed]`) `[?]`; step playing now `0x4199ec1c` (u8[16]) `[emu]`; next step `0x4199ebfc` (u8[16]) `[emu]`; speed index `0x4199ec71` (s8[16], from track `+0x38b` or pattern `+0x1ec5a`) `[?]`.
+- **Wrap and data:** the next step wraps at the track length (track `+0x388`), or at the pattern length (pattern `+0x54`) in per-pattern scale mode; each track's data in the playing pattern is at `0x4199ec38 + t*0x38f`. The PLAY routine `0x4006e816`-`0x4006e8fe` seeds the next step from `0x4199ed0b`. `[?]`
+- **Emulator note:** digiemu advances the sequencer only with audio on (`audio=True`). `[emu]`
+- **Trig LEDs from a TELOS mod:** the Digitakt MK1 QoL mod (v1.5.0, OS 1.54, core 4.5) takes the grid page's call at `0x40035894` (stock `4eb94001d422`) and three LED-setting sites at `0x400358ee`, `0x400359a6` and `0x400358f4`, per its `mod.json`. `[doc]` {dt1-qol-1207}

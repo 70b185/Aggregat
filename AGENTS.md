@@ -26,7 +26,8 @@ firmware and no code from those projects. Custom firmware can brick a unit.
    another OS version: `python3 mcp/aggregat_mcp.py --call check_ram '{"device": "DN2", "os_version": "1.12", "ranges": ["0x46708000-0x46708140"]}'`.
 5. **Query instead of reading** when you need something specific:
    - the MCP server in [`mcp/`](mcp/README.md) (`search_facts`, `rules_for`, `check_address`, `check_ram`, `preflight`, ...), or
-   - SQLite directly: `sqlite3 export/aggregat.sqlite` (tables and example queries in
+   - SQLite directly: `python3 mcp/make_db.py` once (builds the database from `export/aggregat.json`; it is not kept
+     in git), then `sqlite3 export/aggregat.sqlite` (tables and example queries in
      [`export/README.md`](export/README.md)).
 
 **Evidence tags.** `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]`

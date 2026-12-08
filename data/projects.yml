@@ -12,6 +12,12 @@
 #   links          other URLs: homepage / releases / forum thread
 #   status         unreachable (repo gone or private) | active | beta | alpha | stable | wip | pre-release | released | done | request
 #                  | unlabeled (README gives no maturity label) | unknown (could not be determined)
+#                  | dormant, inactive (the sources say work has stopped) | archived (the repo is archived on GitHub)
+#                  | unverified (data/candidates.yml only: taken from a list or a search, not read by us yet).
+#                  The status is the project's own word for its maturity, or ours when it gives none; it does not say
+#                  how recently anybody worked on it. For that the pages show the repo's last push (state/repo_meta.json,
+#                  refreshed twice a day), and name it when an entry called active, wip, beta or alpha has had none
+#                  for three months.
 #   base_os        stock OS versions the project targets (as stated by the author)
 #   version        latest version/release named in the sources
 #   last_activity  YYYY-MM-DD of the latest forum post / release we saw (not a commit date)

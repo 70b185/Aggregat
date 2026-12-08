@@ -2,7 +2,8 @@
 """Aggregat MCP server: the Aggregat database as query tools for coding agents.
 
 Standard library only (no `pip install`): speaks the Model Context Protocol over stdio (newline-delimited JSON-RPC 2.0)
-and reads export/aggregat.sqlite. Read-only; it never writes to the database or the repository.
+and reads export/aggregat.sqlite, which it builds from export/aggregat.json on first use (the SQLite file is not
+kept in git). Read-only otherwise: it never changes the data.
 
 Run:   python3 mcp/aggregat_mcp.py                  (from a clone of the repo)
 Env:   AGGREGAT_DB=/path/to/aggregat.sqlite         (default: ../export/aggregat.sqlite next to this file)
@@ -25,10 +26,17 @@ EV_RANK = "CASE WHEN {c} LIKE '%hw%' THEN 0 WHEN {c} LIKE '%emu%' THEN 1 WHEN {c
 HEX = re.compile(r"^(0x)?[0-9a-fA-F]{5,8}$")
 
 
+_db_path = None
+
+
 def db():
-    if not DB.exists():
-        raise RuntimeError(f"database not found at {DB}; run python3 scripts/export_db.py or set AGGREGAT_DB")
-    con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+    """Open the database read-only. export/aggregat.sqlite is not kept in git: on first use it is built from
+    export/aggregat.json next to it (make_db.py, a second or two), and again whenever the JSON is newer."""
+    global _db_path
+    if _db_path is None or not Path(_db_path).exists():
+        import make_db
+        _db_path = make_db.ensure(DB, DB.with_name("aggregat.json"))
+    con = sqlite3.connect(f"file:{_db_path}?mode=ro", uri=True)
     con.row_factory = sqlite3.Row
     return con
 

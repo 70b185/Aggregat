@@ -33,5 +33,5 @@ Original notes:
 
 ## Project (from the review on 2026-11-11, after the elektronmods.com post)
 - ~~Create the beginner issues~~ Done 2026-11-12 (label `good first test`); H5 and H24 held back on purpose, see `NOT_FOR_NEWCOMERS` in the script. Visitor tracking: decided against on 2026-11-12; GitHub's own traffic page is enough.
-- Release assets instead of commits for the database: `export/aggregat.sqlite` (2 MB) has been committed about 70 times since 2026-10-31. Building it in the workflow and attaching it to a rolling release would keep the history small; the website and MCP server would need the new URL.
+- ~~Release assets instead of commits for the database~~ Done differently 2026-12-09: `export/aggregat.sqlite` left git; `export/aggregat.json` is the committed form and `mcp/make_db.py` builds the database from it (standard library only), so the website, the MCP server and every URL but the SQLite file's stay as they were. Original note: `export/aggregat.sqlite` (2 MB) has been committed about 70 times since 2026-10-31. Building it in the workflow and attaching it to a rolling release would keep the history small; the website and MCP server would need the new URL.
 - Shorter entry for musicians: the README and the website lead with many links; a musician needs "pick your device, see its mods" first.

@@ -92,7 +92,8 @@ def test_web_split_has_everything_but_facts(repo):
     core = json.loads((repo / "export" / "web" / "core.json").read_text(encoding="utf-8"))
     full = json.loads((repo / "export" / "aggregat.json").read_text(encoding="utf-8"))
     assert "facts" not in core
-    assert set(full) - set(core) == {"facts"}
+    # addresses and own_mods are derived tables: the website reads them from facts and from projects[].own_mods
+    assert set(full) - set(core) == {"facts", "addresses", "own_mods"}
     assert len(json.loads((repo / "export" / "web" / "facts.json").read_text(encoding="utf-8"))) == len(full["facts"])
 
 
@@ -473,3 +474,18 @@ def test_audit_sample_and_totals(repo):
     run("ecosystem_stats.py", repo)
     stats = (repo / "research" / "ECOSYSTEM-STATS.md").read_text(encoding="utf-8")
     assert f"## Audit" in stats and f"{len(done)} so far" in stats
+
+
+def test_database_is_built_from_the_json(repo, tmp_path):
+    """export/aggregat.sqlite is not in git: mcp/make_db.py rebuilds the same file from export/aggregat.json."""
+    sys.path.insert(0, str(repo / "mcp"))
+    import importlib
+    make_db = importlib.import_module("make_db")
+    src, built = repo / "export" / "aggregat.json", repo / "export" / "aggregat.sqlite"
+    again = make_db.build(json.loads(src.read_text(encoding="utf-8")), tmp_path / "again.sqlite")
+    assert sha(again) == sha(built)
+    missing = tmp_path / "x" / "aggregat.sqlite"
+    missing.parent.mkdir()
+    shutil.copy(src, missing.with_name("aggregat.json"))
+    assert make_db.ensure(missing, missing.with_name("aggregat.json")) == missing and sha(missing) == sha(built)
+    assert "export/aggregat.sqlite" in (ROOT / ".gitignore").read_text(encoding="utf-8")

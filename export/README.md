@@ -6,8 +6,8 @@ The output is deterministic: an unchanged repo gives byte-identical files.
 
 | file | what |
 |---|---|
-| `aggregat.sqlite` | one SQLite file, queryable with `sqlite3` or any SQLite library |
-| `aggregat.json` | the same tables as JSON arrays, for tools without SQLite |
+| `aggregat.json` | every table as JSON arrays; the committed form of the database |
+| `aggregat.sqlite` | the same tables as one SQLite file with full-text search, queryable with `sqlite3` or any SQLite library. **Not kept in git** since 2026-12-09 (a binary that changed with every update): build it with `python3 mcp/make_db.py` (standard library only, a second or two). The MCP server and the scripts build it themselves when it is missing |
 | `context/<device>.md`, `context/<device>-brief.md` | one file per device for agents: rules, recovery, stock bugs, incidents, open questions, and (full version) every fact; [index with token counts](context/README.md). From `scripts/agent_packs.py` |
 | `web/core.json`, `web/facts.json`, `web/news.json` | what the website loads: everything but the facts at start, the facts and the news only when a tab needs them |
 

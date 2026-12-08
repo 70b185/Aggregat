@@ -11,6 +11,8 @@ Deterministic. Usage: python3 scripts/site_pages.py   (run by scripts/rebuild.py
 """
 from html import escape
 from pathlib import Path
+import datetime
+import json
 import re
 import shutil
 
@@ -87,6 +89,23 @@ def link(url, text=None):
     return f'<a href="{escape(url)}" rel="nofollow">{escape(text or re.sub(r"^https?://", "", url).rstrip("/"))}</a>'
 
 
+IN_PROGRESS = ("active", "wip", "beta", "alpha", "pre-release")
+PUSHED, CHECKED = {}, None          # filled in main(): last push per GitHub repo, and the date of the last check
+
+
+def last_push(p):
+    """(date, days before the last check) of the repo's last push, or (None, 0) when GitHub's numbers do not have it."""
+    m = re.match(r"https?://github\.com/([^/]+/[^/#?]+)", p.get("repo") or "")
+    d = PUSHED.get(m.group(1).removesuffix(".git").lower()) if m else None
+    return (d, (CHECKED - datetime.date.fromisoformat(d)).days) if d and CHECKED else (None, 0)
+
+
+def quiet(p):
+    """'no push since YYYY-MM' for an entry whose status says work goes on and whose repo has been still for 90 days."""
+    d, days = last_push(p)
+    return f"no push since {d[:7]}" if d and days >= 90 and p["status"] in IN_PROGRESS else ""
+
+
 def entry_page(p, devs, by_id):
     pid = p["id"]
     is_mod = IN_MODS(p) and p["kind"] != "loader"
@@ -106,6 +125,11 @@ def entry_page(p, devs, by_id):
                        ("Last activity seen", "last_activity")):
         if p.get(key):
             rows.append((label, escape(short(p[key], 220))))
+    pushed, days = last_push(p)
+    if pushed:
+        rows.append(("Last push", escape(pushed) + (f' <span class="m">({days // 30} months before the last check'
+                     + (f'; the status "{escape(p["status"])}" is from the project\'s pages' if quiet(p) else "") + ")</span>"
+                     if days >= 60 else "")))
     via = [by_id[r["id"]] for r in p.get("relations") or [] if r["type"] == "mod_for" and r["id"] in by_id]
     if via:
         rows.append(("Installs with", ", ".join(f'<a href="../{escape(v["id"])}/">{escape(v["name"])}</a>' for v in via)))
@@ -141,7 +165,7 @@ def device_page(d, projects):
     rest = [p for p in here if not IN_MODS(p)]
 
     def item(p):
-        bits = [TESTED.get(p.get("tested"), ""), f"needs {short(p['base_os'], 70)}" if p.get("base_os") else ""]
+        bits = [TESTED.get(p.get("tested"), ""), f"needs {short(p['base_os'], 70)}" if p.get("base_os") else "", quiet(p)]
         what = short("; ".join(p["features"][:3]) if p.get("features") else intro(p.get("notes")), 200)
         return (f'<li><a href="../../p/{escape(p["id"])}/">{escape(p["name"])}</a> <span class="m">by {escape(short(p["author"], 50))}'
                 + "".join(f" · {escape(b)}" for b in bits if b) + f"</span><br>{escape(what)}</li>")
@@ -168,7 +192,13 @@ def device_page(d, projects):
 def main():
     devices = yaml.safe_load((ROOT / "data/devices.yml").read_text(encoding="utf-8"))["devices"]
     devs = {d["slug"]: d["name"].split(" (")[0] for d in devices}
-    projects = yaml.safe_load((ROOT / "data/projects.yml").read_text(encoding="utf-8"))["projects"]
+    global CHECKED
+    catalogue = yaml.safe_load((ROOT / "data/projects.yml").read_text(encoding="utf-8"))
+    projects = catalogue["projects"]
+    CHECKED = datetime.date.fromisoformat(str(catalogue["checked"]))
+    meta = ROOT / "state" / "repo_meta.json"
+    if meta.exists():
+        PUSHED.update({k.lower(): v["pushed"] for k, v in json.loads(meta.read_text(encoding="utf-8")).items() if v.get("pushed")})
     by_id = {p["id"]: p for p in projects}
     for out in (OUT, DEV_OUT):
         if out.exists():

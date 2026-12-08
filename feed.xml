@@ -30,6 +30,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Weekly audit with a first sample, gaps report for mods, watchdog for the daily run</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8e8eaacb84222504fabbb93eed17ef0cc7a6ff48"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8e8eaacb8422</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Severity for every incident; brief packs capped at about 12,000 tokens</title>
     <link href="https://github.com/70b185/Aggregat/commit/6164ae013af5c99db2f7310cbf2ee20bfc418074"/>
     <id>https://70b185.github.io/Aggregat/#commit-6164ae013af5</id>
@@ -452,13 +459,5 @@
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="project"/>
     <summary>A drum voice for the Sidecar expander (a Raspberry Pi beside the Analog Rytm MKII) as a Pi user machine (.rmp): a modified port of the open-source Erica Synths LXR-02 drum voice, rewritten for float processing at 48 kHz with new envelopes and filter; the LXR wavetables and …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: flexmods (Digitakt elekloader mods) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=flexmods"/>
-    <id>https://70b185.github.io/Aggregat/#project-flexmods</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A collection of 22 elekloader mods for the Digitakt MKI, each its own .elemod in the releases; every mod works alone and with the others, and with all 22 in one build the OS is close to its memory limit (VISUALS, about 11 KB, and FREQSEQ are the largest). Key combinations are …</summary>
   </entry>
 </feed>

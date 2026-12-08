@@ -2,7 +2,8 @@
 
 Query tools over the Aggregat database for coding agents. One Python file, **standard library only**: no
 `pip install`, works with Python 3.9 and later. Read-only. It speaks the
-[Model Context Protocol](https://modelcontextprotocol.io) over stdio and reads `export/aggregat.sqlite`.
+[Model Context Protocol](https://modelcontextprotocol.io) over stdio and reads `export/aggregat.sqlite`. That file is not kept in git: the server builds it from
+`export/aggregat.json` on first use and again after a `git pull` brought newer data (a second or two).
 
 ## Set up
 

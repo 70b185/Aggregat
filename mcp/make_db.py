@@ -26,7 +26,7 @@ DB = ROOT / "export" / "aggregat.sqlite"
 SCHEMA = {
     "meta": "key TEXT PRIMARY KEY, value TEXT",
     "devices": "slug TEXT PRIMARY KEY, name TEXT, family TEXT, phase INTEGER, recovery TEXT, recovery_note TEXT",
-    "projects": "id TEXT PRIMARY KEY, name TEXT, author TEXT, kind TEXT, list TEXT, own_mods TEXT, devices TEXT, repo TEXT, "
+    "projects": "id TEXT PRIMARY KEY, name TEXT, summary TEXT, author TEXT, kind TEXT, list TEXT, own_mods TEXT, devices TEXT, repo TEXT, "
                 "license TEXT, status TEXT, base_os TEXT, version TEXT, last_activity TEXT, tested TEXT, tested_note TEXT, install TEXT, contains TEXT, features TEXT, first_seen TEXT, notes TEXT, links TEXT, "
                 "sources TEXT, owner TEXT, created TEXT, pushed TEXT, stars INTEGER, forks INTEGER, language TEXT, gh_fork INTEGER, gh_license TEXT",
     "relations": "project TEXT, type TEXT, target TEXT, evidence TEXT",

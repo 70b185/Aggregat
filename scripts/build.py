@@ -85,6 +85,8 @@ for d in devices:
         md.append("\n## Details\n")
         for p in rows:
             md.append(f"### {p['name']}\n")
+            if p.get("summary"):
+                md.append(f"**{p['summary']}**\n")
             md.append(" ".join(str(p.get("notes", "")).split()) + "\n")
             if p.get("latest_seen"):
                 md.append("_Latest seen (2026-10-31, secondary directories): " + " ".join(str(p["latest_seen"]).split()) + "_\n")
@@ -123,6 +125,8 @@ def which_list(p):
 
 
 def short(p, n=170):
+    if p.get("summary"):   # one sentence of at most 160 characters that says what the project is
+        return p["summary"].replace("|", "/")
     t = " ".join(str(p.get("notes", "")).split())
     m = re.search(r"(?<=[a-z0-9)\]])\. ", t)
     t = t[: m.start() + 1] if m and m.start() < n else t

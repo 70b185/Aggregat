@@ -19,6 +19,7 @@ projects:
   # ------------------------------------------------------------- Octatrack
   - id: ot-dpo-acid
     name: ot-dpo-4ms-ensemble-folding-acid-style
+    summary: "An early attempt at a bass voice with a complex oscillator and an acid filter for the Octatrack; no firmware code yet."
     author: seren-a
     kind: mod
     devices: [octatrack]
@@ -36,6 +37,7 @@ projects:
     sources: [GitHub search 2026-11-14, "README, model-v0 README and docs/BEFUNDE.md (2026-11-20)"]
   - id: fracture-os
     name: FRACTURE-OS
+    summary: "An announced custom firmware for the Digitone II; the repo has no content yet."
     author: Humgic
     kind: mod
     devices: [digitone-2]
@@ -49,6 +51,7 @@ projects:
 
   - id: digitone-ii-haddersbadders
     name: Digitone-II (haddersbadders)
+    summary: "An empty repo whose name points at the Digitone II."
     author: haddersbadders
     kind: mod
     devices: [digitone-2]
@@ -60,6 +63,7 @@ projects:
     sources: [GitHub search 2026-11-17]
   - id: dn2-pattern-commander
     name: Digitone II Pattern Commander
+    summary: "A free, closed-source browser tool that copies and moves patterns between Digitone II projects."
     author: Dissonant Witchcraft
     kind: tool
     devices: [digitone-2]
@@ -75,6 +79,7 @@ projects:
 
   - id: model-cycles-dev-janneruohomaki
     name: elektron-model-cycles-dev
+    summary: "An empty repo whose name points at Model:Cycles development."
     author: janneruohomaki
     kind: mod
     devices: [model-cycles]
@@ -87,6 +92,7 @@ projects:
 
   - id: octacloudz
     name: Octacloudz
+    summary: "An announced granular effect module for the Octatrack MKII; the repo has no content yet."
     author: davidecaldarola1-ship-it
     kind: mod
     devices: [octatrack]
@@ -99,6 +105,7 @@ projects:
 
   - id: digitone-degrader
     name: Digitone Degrader
+    summary: "A planned lo-fi master effect for the Digitone mk1."
     author: morriess
     kind: mod
     devices: [digitone]
@@ -116,6 +123,7 @@ projects:
 
   - id: sidecar-mk1
     name: Sidecar MK1
+    summary: "A website for seven digital machines for the Analog Rytm MK1; no firmware is distributed yet."
     author: tmk009
     kind: mod
     devices: [analog-rytm]
@@ -130,6 +138,7 @@ projects:
 
   - id: digitn2emu
     name: DigiTN2EMU
+    summary: "An announced Digitone II emulator for Akai MPC OS; no code yet."
     author: sunskiefer
     kind: emulator
     devices: [digitone-2]
@@ -142,6 +151,7 @@ projects:
 
   - id: syntktemu
     name: SyntktEMU
+    summary: "An announced Syntakt emulator port; no code yet."
     author: sunskiefer
     kind: emulator
     devices: [syntakt]
@@ -154,6 +164,7 @@ projects:
 
   - id: dn1-lab-jickssa
     name: DN1-LAB 0.2.1 alpha
+    summary: "A repo that holds only a title; the name points at a Digitone mk1 lab build."
     author: Jickssa
     kind: mod
     devices: [digitone]
@@ -167,6 +178,7 @@ projects:
 
   - id: ghostbreak
     name: Ghostbreak
+    summary: "A planned generator of drum breaks written as Octatrack projects; research notes only so far."
     author: pmsorhaindo
     kind: tool
     devices: [octatrack]
@@ -182,6 +194,7 @@ projects:
   # ------------------------------------------------------------- Analog Heat
   - id: heatfx-multimode
     name: Analog Heat FX+ MultiMode (beta 0.1)
+    summary: "An announced custom firmware for the Analog Heat +FX; screenshots only so far."
     author: sapfir365karat (elektronmods.com)
     kind: mod
     devices: [analog-heat]
@@ -196,7 +209,7 @@ projects:
       watched by scripts/check_updates.py since 2026-11-29, so a reply or a GitHub link shows in state/CHANGES.md.
 
   # ------------------------------------------------------------- cross-device tools (device support to verify)
-  - {id: selache, name: selache (SHARC+ toolchain), author: "js216 (ElekLabs keeps a fork)", kind: tool, devices: [digitakt-2, digitone-2], repo: "https://github.com/js216/selache", status: unverified, notes: "Open-source toolchain for SHARC+ DSP (assembler/C compiler), GPL-3.0. Named in the dn2mk2 and dn2-cfw docs as the way to build Digitone II DSP code; ElekLabs/selache is a fork updated 2026-10-30. README read 2026-12-02: a general SHARC+ toolchain in Rust (assembler selas, C99 compiler selcc, LDF-driven linker seld, boot-stream writer selload, ELF tools, a host simulator selsim); the toolchain is GPL-3.0, the runtime library libsel MIT. It names no Elektron device, so it stays a candidate: a dependency of DN2/DT2 projects (RIFT v0.40 cites its selmap decoder), not a project for a device.", sources: [dn2mk2 README, ElekLabs org page, "README (2026-12-02)"]}
-  - {id: dn-deobfuscator, name: dn-deobfuscator, author: zerubeus, kind: research, devices: [digitone-2], repo: "https://github.com/zerubeus/dn-deobfuscator", status: unreachable, notes: "2026-10-31: repo no longer answers git requests (deleted or private). Named by SYXGRID as research on the .dn2prj Digitone II project-file format. Not opened by us yet.", sources: [SYXGRID README]}
-  - {id: model-cycles-mods-100demons, name: model-cycles-mods (100demons), author: 100demons, kind: mod, devices: [model-cycles], repo: "https://github.com/100demons/model-cycles-mods", status: unverified, notes: "2026-11-10 (NEW.md triage): two commits, a one-line README ('Individual mods') and three zip packages (blast-addon, tear-addon, tiny2-component); BLAST is in cycles-engines, 'tear' and 'tiny2' are not described anywhere. Not unpacked. List once a README says what they are."}
-  - {id: soundedit-audiofile, name: SoundEdit (Audiofile Engineering), author: Audiofile Engineering, kind: tool, devices: [digitakt, digitakt-2, analog-rytm, octatrack, model-samples], repo: null, status: unverified, links: {homepage: "https://audiofile.engineering/soundedit/"}, notes: "Found in the altstrument data folder (2026-12-07). A paid, closed-source macOS audio editor and sample manager: records a Digitakt or Analog Rytm over Overbridge into one multichannel file, slices on transients, and with its Pro add-on writes copies of samples in the format of about 45 samplers, Elektron ones among them, for Elektron Transfer. Writes nothing to firmware. Kept as a candidate: a general audio editor with Elektron support as one feature, not a tool made for an Elektron device; the catalogue's closed tools so far are made for one.", sources: ["altstrument soundedit.yaml (2026-12-07)"]}
+  - {id: selache, name: selache (SHARC+ toolchain), summary: "An open-source toolchain (assembler and C compiler) for the SHARC+ DSP.", author: "js216 (ElekLabs keeps a fork)", kind: tool, devices: [digitakt-2, digitone-2], repo: "https://github.com/js216/selache", status: unverified, notes: "Open-source toolchain for SHARC+ DSP (assembler/C compiler), GPL-3.0. Named in the dn2mk2 and dn2-cfw docs as the way to build Digitone II DSP code; ElekLabs/selache is a fork updated 2026-10-30. README read 2026-12-02: a general SHARC+ toolchain in Rust (assembler selas, C99 compiler selcc, LDF-driven linker seld, boot-stream writer selload, ELF tools, a host simulator selsim); the toolchain is GPL-3.0, the runtime library libsel MIT. It names no Elektron device, so it stays a candidate: a dependency of DN2/DT2 projects (RIFT v0.40 cites its selmap decoder), not a project for a device.", sources: [dn2mk2 README, ElekLabs org page, "README (2026-12-02)"]}
+  - {id: dn-deobfuscator, name: dn-deobfuscator, summary: "Research on the Digitone II project-file format; the repo is no longer reachable.", author: zerubeus, kind: research, devices: [digitone-2], repo: "https://github.com/zerubeus/dn-deobfuscator", status: unreachable, notes: "2026-10-31: repo no longer answers git requests (deleted or private). Named by SYXGRID as research on the .dn2prj Digitone II project-file format. Not opened by us yet.", sources: [SYXGRID README]}
+  - {id: model-cycles-mods-100demons, name: model-cycles-mods (100demons), summary: "A small set of Model:Cycles mod packages with almost no description.", author: 100demons, kind: mod, devices: [model-cycles], repo: "https://github.com/100demons/model-cycles-mods", status: unverified, notes: "2026-11-10 (NEW.md triage): two commits, a one-line README ('Individual mods') and three zip packages (blast-addon, tear-addon, tiny2-component); BLAST is in cycles-engines, 'tear' and 'tiny2' are not described anywhere. Not unpacked. List once a README says what they are."}
+  - {id: soundedit-audiofile, name: SoundEdit (Audiofile Engineering), summary: "A paid, closed-source macOS audio editor and sample manager with support for Elektron devices.", author: Audiofile Engineering, kind: tool, devices: [digitakt, digitakt-2, analog-rytm, octatrack, model-samples], repo: null, status: unverified, links: {homepage: "https://audiofile.engineering/soundedit/"}, notes: "Found in the altstrument data folder (2026-12-07). A paid, closed-source macOS audio editor and sample manager: records a Digitakt or Analog Rytm over Overbridge into one multichannel file, slices on transients, and with its Pro add-on writes copies of samples in the format of about 45 samplers, Elektron ones among them, for Elektron Transfer. Writes nothing to firmware. Kept as a candidate: a general audio editor with Elektron support as one feature, not a tool made for an Elektron device; the catalogue's closed tools so far are made for one.", sources: ["altstrument soundedit.yaml (2026-12-07)"]}

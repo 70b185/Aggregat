@@ -4,6 +4,7 @@ The generators work on the whole repository, so most tests run them on a copy in
 output. Nothing here needs the network.
 """
 from pathlib import Path
+import datetime
 import hashlib
 import json
 import re
@@ -13,6 +14,7 @@ import subprocess
 import sys
 
 import pytest
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 PY = sys.executable
@@ -489,3 +491,28 @@ def test_database_is_built_from_the_json(repo, tmp_path):
     shutil.copy(src, missing.with_name("aggregat.json"))
     assert make_db.ensure(missing, missing.with_name("aggregat.json")) == missing and sha(missing) == sha(built)
     assert "export/aggregat.sqlite" in (ROOT / ".gitignore").read_text(encoding="utf-8")
+
+
+def test_every_entry_has_a_summary():
+    for name in ("projects.yml", "candidates.yml"):
+        for p in yaml.safe_load((ROOT / "data" / name).read_text(encoding="utf-8"))["projects"]:
+            s = p.get("summary") or ""
+            assert 20 <= len(s) <= 160 and s.endswith(".") and "\n" not in s, p["id"]
+            assert not re.search(r"\d{4}-\d{2}-\d{2}", s), p["id"]
+
+
+def test_weekly_digest_takes_new_entries_and_dated_notes():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import weekly_digest as w
+    assert w.additions("A machine. 2026-12-01 (README): v2 adds a filter (0x40001234, tested). More. 2026-12-05: gone.") == [
+        ("2026-12-01", "v2 adds a filter (0x40001234, tested). More."), ("2026-12-05", "gone.")]
+    assert w.sentence("v2 adds a filter (0x40001234, tested). More.") == "v2 adds a filter"
+    base = {"kind": "mod", "devices": ["digitakt"], "status": "active", "summary": "A thing."}
+    projects = [dict(base, id="new", name="New One", notes="Fresh."),
+                dict(base, id="old", name="Old One", notes="A machine. 2026-12-05 (README): v2 adds a filter. More."),
+                dict(base, id="still", name="Still One", notes="A machine. 2026-11-01: old news."),
+                dict(base, id="gone", name="Gone One", status="unreachable", notes="2026-12-06: the repo no longer answers.")]
+    text = w.build(projects, {"digitakt": "Digitakt (mk1)"}, {"new": "2026-12-07", "old": "2026-10-01"}, datetime.date(2026, 12, 8))
+    assert "- New One (mod, Digitakt): A thing." in text and "- Old One (mod, Digitakt), 2026-12-05: v2 adds a filter." in text
+    assert "Still One" not in text and "Gone One" not in text and "`" not in text.split("---")[1]
+    assert text.rstrip().endswith("---") and "\n70b185\n" in text

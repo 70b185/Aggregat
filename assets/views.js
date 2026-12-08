@@ -176,6 +176,7 @@
         <button class="md-x" id="pj-copy">copy link</button></div>
       ${fs.length ? `<h3>What it does</h3><ul class="pj-feat">${fs.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
         <p class="meta">In our words, from the sources listed below.</p>` : ""}
+      ${p.summary ? `<p class="pj-sum">${esc(p.summary)}</p>` : ""}
       <div class="text pj-notes">${md(p.notes, "data/projects.yml")}</div>
       ${p.contains ? `<h3>What is inside</h3><p class="text">${esc(p.contains)}</p>` : ""}
       ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}</span></li>`).join("")}</ul>` : ""}

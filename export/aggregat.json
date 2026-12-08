@@ -142,6 +142,7 @@
   {
    "id": "elekloader",
    "name": "elekloader",
+   "summary": "A mod loader that builds a custom OS from your own stock file and the mods you pick in its shop, with a core for each supported device.",
    "author": "pina (irpina)",
    "kind": "loader",
    "list": "mods",
@@ -174,6 +175,7 @@
   {
    "id": "modwerk",
    "name": "Modwerk (formerly Octamod)",
+   "summary": "A modular firmware builder (formerly Octamod) with a module library and bases for the Octatrack, Analog Rytm, Digitakt, Digitone and more.",
    "author": "not named in sources (SDK repo owner repeat98)",
    "kind": "loader",
    "list": "mods",
@@ -206,6 +208,7 @@
   {
    "id": "elektron-firmware-tool",
    "name": "elektron-firmware-tool",
+   "summary": "A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.",
    "author": "mischa85",
    "kind": "tool",
    "list": "dev",
@@ -238,6 +241,7 @@
   {
    "id": "digiemu",
    "name": "digiemu",
+   "summary": "An emulator for testing Digitakt mk1 and Digitone mk1 mods without hardware.",
    "author": "pina (irpina)",
    "kind": "emulator",
    "list": "dev",
@@ -270,6 +274,7 @@
   {
    "id": "digineighbor",
    "name": "Digineighbor (NEIGHBOR machine)",
+   "summary": "A NEIGHBOR machine for the Digitakt mk1: a track plays another track's audio through its own effects.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -302,6 +307,7 @@
   {
    "id": "digisophie",
    "name": "Digisophie / Sophie for Digitakt",
+   "summary": "SOPHIE, a metallic percussion machine for the Digitakt mk1, adapted from Sophie for Schwung.",
    "author": "Soejrd",
    "kind": "mod",
    "list": "mods",
@@ -334,6 +340,7 @@
   {
    "id": "takt1ccname",
    "name": "takt1ccname (MIDI CC naming)",
+   "summary": "Lets you give the CC knobs of the Digitakt mk1's MIDI tracks your own four-letter names.",
    "author": "vegadw",
    "kind": "mod",
    "list": "mods",
@@ -366,6 +373,7 @@
   {
    "id": "digirequests",
    "name": "digirequests (Digitakt request mods)",
+   "summary": "A collection of Digitakt mk1 mods made on request, such as MIDI retrig, CC names and Euclidean sequencing.",
    "author": "sumedho",
    "kind": "mod",
    "list": "mods",
@@ -398,6 +406,7 @@
   {
    "id": "digitakt-ii-research",
    "name": "digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)",
+   "summary": "Digitakt II mods with a Windows builder: waveform zoom, automatic slice points, Deja Vu LFOs and more.",
    "author": "kariGardarsson",
    "kind": "mod",
    "list": "mods",
@@ -430,6 +439,7 @@
   {
    "id": "ringtone",
    "name": "RingTone (master ring mod / wavefold / EQ)",
+   "summary": "Master effects for the Digitone mk1: ring modulator, wavefolder, tilt EQ and bitcrusher on a DIGI FX page.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -462,6 +472,7 @@
   {
    "id": "overtone",
    "name": "Overtone",
+   "summary": "A Digitone II mod that adds SOPHIE, MACHINEDRUM, LOOP and THRU machines, built by a patcher from your own OS 1.12.",
    "author": "complex-ping",
    "kind": "mod",
    "list": "mods",
@@ -494,6 +505,7 @@
   {
    "id": "x0x",
    "name": "x0x (808/909 kick machines)",
+   "summary": "808 and 909 kick machines for the Digitakt mk1, Digitone mk1 and Digitone II that play through the device's own filters and effects.",
    "author": "simonjohansson",
    "kind": "mod",
    "list": "mods",
@@ -526,6 +538,7 @@
   {
    "id": "motorcycles",
    "name": "Motor:Cycles (rhythmic-noise firmware)",
+   "summary": "A Model:Cycles firmware for rhythmic noise, with generators for patches, kits, phrases and patterns and its own sound engines.",
    "author": "nzimas",
    "kind": "mod",
    "list": "mods",
@@ -558,6 +571,7 @@
   {
    "id": "digirust",
    "name": "DigiRust",
+   "summary": "Experimental Digitone II tools from a macOS patcher: generators for patches, kits, patterns and phrases, a drone latch and more.",
    "author": "nzimas",
    "kind": "mod",
    "list": "mods",
@@ -590,6 +604,7 @@
   {
    "id": "syxgrid",
    "name": "SYXGRID v2",
+   "summary": "A free browser pattern editor for the Digitone II, with a public map of its SysEx format.",
    "author": "xrcstrecords",
    "kind": "editor",
    "list": "musician",
@@ -622,6 +637,7 @@
   {
    "id": "dn2-dt2-firmware-research",
    "name": "DN2 DT2 firmware research",
+   "summary": "Source-only recipes that bring six Digitakt II sample machines, stereo samples and sample browsing to the Digitone II.",
    "author": "armio",
    "kind": "mod",
    "list": "mods",
@@ -654,6 +670,7 @@
   {
    "id": "synthack-os",
    "name": "Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)",
+   "summary": "Several Syntakt mods in one build from a Windows builder: master compressor, dual mono input, beat repeat, a third send effect and SY FM4.",
    "author": "kariGardarsson",
    "kind": "mod",
    "list": "mods",
@@ -686,6 +703,7 @@
   {
    "id": "syntakt-performance-mods",
    "name": "Syntakt Performance Mods (JOG page, PERFORM DJ filter)",
+   "summary": "Performance mods for the Syntakt: a JOG page that nudges and brakes like a DJ platter, and a DJ filter in PERFORM.",
    "author": "GHNMrec",
    "kind": "mod",
    "list": "mods",
@@ -718,6 +736,7 @@
   {
    "id": "req-d50-pcm-machine",
    "name": "Request: D50-type PCM / sample machine",
+   "summary": "An open request for a D50-type PCM or sample machine on the Digitone II.",
    "author": "River5tyx",
    "kind": "request",
    "list": "",
@@ -750,6 +769,7 @@
   {
    "id": "req-sequencer-pages",
    "name": "Request: additional sequencer pages for DN1/DT1",
+   "summary": "An open request for additional sequencer pages on the Digitone mk1 and Digitakt mk1.",
    "author": "ChopChop",
    "kind": "request",
    "list": "",
@@ -782,6 +802,7 @@
   {
    "id": "req-midi-retrigger",
    "name": "Request: DT MIDI retrigger",
+   "summary": "An open request for MIDI retrigger on the Digitakt.",
    "author": "TGN",
    "kind": "request",
    "list": "",
@@ -814,6 +835,7 @@
   {
    "id": "elektron-firmware-download-list",
    "name": "Elektron Firmware Download List",
+   "summary": "A forum thread that lists where to find Elektron's stock firmware files.",
    "author": "elektronmods forum",
    "kind": "resource",
    "list": "",
@@ -846,6 +868,7 @@
   {
    "id": "digistring",
    "name": "digistring",
+   "summary": "STRING, a Karplus-Strong plucked and bowed string machine for the Digitakt mk1.",
    "author": "Alez22",
    "kind": "mod",
    "list": "mods",
@@ -878,6 +901,7 @@
   {
    "id": "digifilter",
    "name": "DigiFilter",
+   "summary": "Extra per-track filter modes for the Digitakt mk1: band-pass, comb, TRASH and Oberheim-style types.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -910,6 +934,7 @@
   {
    "id": "filter-plus",
    "name": "Filter+ (13 filter types)",
+   "summary": "Thirteen extra filter types per track for the Digitakt mk1 and Digitone mk1, from band-pass and comb to notch and 4-pole.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -942,6 +967,7 @@
   {
    "id": "drum-plus",
    "name": "DRUM+ (FM drum machine for Digitone mk1)",
+   "summary": "DRUM+, a one-shot percussion machine on the Digitone mk1's FM voice with eight models from kick to zap.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -974,6 +1000,7 @@
   {
    "id": "digisplash",
    "name": "DigiSplash",
+   "summary": "Custom boot splashes for the Digitakt mk1 and Digitone mk1, animated ones included, with a generator for your own images.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -1006,6 +1033,7 @@
   {
    "id": "digi1-mods",
    "name": "digi1_mods",
+   "summary": "A patch set for the Digitakt mk1 with chords on audio tracks, synth machines, Plaits-style engines and utility pages.",
    "author": "gdeo607",
    "kind": "mod",
    "list": "mods",
@@ -1038,6 +1066,7 @@
   {
    "id": "digicmi",
    "name": "Digi CMI",
+   "summary": "A Fairlight CMI-style instrument for the Digitakt mk1: one sample played polyphonically by eight voices.",
    "author": "neutronrabbit",
    "kind": "mod",
    "list": "mods",
@@ -1070,6 +1099,7 @@
   {
    "id": "digislicer",
    "name": "digislicer",
+   "summary": "A SLICE machine with a slice editor for the Digitakt mk1: slice by hand, on transients or on a grid.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -1102,6 +1132,7 @@
   {
    "id": "dt-fm",
    "name": "DT-FM",
+   "summary": "A four-operator FM synth machine for the Digitakt mk1.",
    "author": "mtalikka",
    "kind": "mod",
    "list": "mods",
@@ -1134,6 +1165,7 @@
   {
    "id": "digidrum",
    "name": "Digidrum",
+   "summary": "Machinedrum-style drum sounds for the Digitakt mk1, in an early alpha state.",
    "author": "soejrd",
    "kind": "mod",
    "list": "mods",
@@ -1166,6 +1198,7 @@
   {
    "id": "digigrain",
    "name": "digigrain",
+   "summary": "A granular playback machine for the Digitakt mk1 with grain rate, spread, position and length controls.",
    "author": "lucykowal",
    "kind": "mod",
    "list": "mods",
@@ -1198,6 +1231,7 @@
   {
    "id": "digihealth",
    "name": "digihealth",
+   "summary": "A performance and diagnostics mod for the Digitakt mk1 and Digitone mk1: lower DSP load and a SYSTEM INFO page.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -1230,6 +1264,7 @@
   {
    "id": "digirta",
    "name": "digirta",
+   "summary": "A real-time analyser for the Digitakt mk1 that shows ten octave bands of the outputs or inputs.",
    "author": "Alez22",
    "kind": "mod",
    "list": "mods",
@@ -1262,6 +1297,7 @@
   {
    "id": "digicandy",
    "name": "DigiCandy",
+   "summary": "Shows full-screen images and animations on the Digitakt mk1 or Digitone mk1 at a key combination.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -1294,6 +1330,7 @@
   {
    "id": "elek-view",
    "name": "Elek View (screen viewer in the browser)",
+   "summary": "Shows an Elektron device's screen in the browser over Web MIDI.",
    "author": "BlueSGL",
    "kind": "tool",
    "list": "musician",
@@ -1326,6 +1363,7 @@
   {
    "id": "screendump",
    "name": "screendump",
+   "summary": "A terminal tool that dumps the Digitakt's screen buffer.",
    "author": "jakobbak",
    "kind": "tool",
    "list": "musician",
@@ -1358,6 +1396,7 @@
   {
    "id": "digitables",
    "name": "digitables",
+   "summary": "M8-style pitch tables for the Digitone mk1: 16 steps of semitone offsets with a loop point, 16 tables per project.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -1390,6 +1429,7 @@
   {
    "id": "tone-fx",
    "name": "Tone+FX",
+   "summary": "A master effects suite for the Digitone mk1 and Digitakt mk1: ring modulator, wavefolder, tilt EQ, lo-fi and stereo effects.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -1422,6 +1462,7 @@
   {
    "id": "digicosm",
    "name": "DigiCosm",
+   "summary": "Microcosm-style effects for the Digitone mk1's audio inputs.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -1454,6 +1495,7 @@
   {
    "id": "digichroma",
    "name": "DigiChroma",
+   "summary": "A Chroma Console-style effects pedal for the Digitone mk1's audio inputs, with four reorderable modules.",
    "author": "pina (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -1486,6 +1528,7 @@
   {
    "id": "digikit",
    "name": "digikit",
+   "summary": "A Rust emulator that runs the main and DSP firmware of the Digitakt II, Digitone II and Syntakt together, with a patch toolchain.",
    "author": "Em D (GitHub m-dwyer); develops in the ElekLabs organisation repo",
    "kind": "emulator",
    "list": "dev",
@@ -1518,6 +1561,7 @@
   {
    "id": "dt2-firmware-research",
    "name": "digitakt-ii-firmware-research",
+   "summary": "Architecture documentation of the Digitakt II firmware, written as notes and not as a mod.",
    "author": "lalzart",
    "kind": "research",
    "list": "dev",
@@ -1550,6 +1594,7 @@
   {
    "id": "digi-roll",
    "name": "digi-roll",
+   "summary": "A browser piano roll that writes patterns to the Digitakt II and Digitone II over SysEx.",
    "author": "zooloo303",
    "kind": "editor",
    "list": "musician",
@@ -1582,6 +1627,7 @@
   {
    "id": "digitakt2-perform",
    "name": "digitakt2-perform",
+   "summary": "PERFORM KIT mods for the Digitakt II: the PRESET key toggles the mode directly and track levels stay when you leave it.",
    "author": "toonst",
    "kind": "mod",
    "list": "mods",
@@ -1614,6 +1660,7 @@
   {
    "id": "dt2-machine-lab",
    "name": "dt2-machine-lab",
+   "summary": "Source, builds and offline tests for experimental custom Digitakt II machines.",
    "author": "lalzart",
    "kind": "research",
    "list": "dev",
@@ -1646,6 +1693,7 @@
   {
    "id": "digisplash-ii",
    "name": "DigiSplash-II",
+   "summary": "Puts your own boot logo or animation into your own Digitakt II firmware file.",
    "author": "Fadedlimes",
    "kind": "mod",
    "list": "mods",
@@ -1678,6 +1726,7 @@
   {
    "id": "dn2-firmware-explore",
    "name": "dn2_firmware_explore",
+   "summary": "Tools to inspect and rebuild Digitone II firmware, with 17 mods for OS 1.11 such as a wavetable machine and a fourth LFO.",
    "author": "angellinares",
    "kind": "research",
    "list": "dev,mods",
@@ -1710,6 +1759,7 @@
   {
    "id": "dn2-cfw",
    "name": "dn2-cfw",
+   "summary": "A public lab notebook on Digitone II custom firmware, with new effects such as a flanger, a tape echo and a 3-band compressor.",
    "author": "naturarum",
    "kind": "research",
    "list": "dev,mods",
@@ -1742,6 +1792,7 @@
   {
    "id": "digi2core",
    "name": "Digi2Core (machines-dt2 and sdk-dt2)",
+   "summary": "The shared companion mods that the Digi2 machine mods for the Digitakt II need beside elekloader's core.",
    "author": "gdeo607",
    "kind": "mod",
    "list": "mods",
@@ -1774,6 +1825,7 @@
   {
    "id": "digi2macroosc",
    "name": "Digi2MacroOSC (MACRO)",
+   "summary": "MACRO, a macro-oscillator machine for the Digitakt II with 25 synthesis models after Plaits and four DX7 patch banks.",
    "author": "gdeo607",
    "kind": "mod",
    "list": "mods",
@@ -1806,6 +1858,7 @@
   {
    "id": "digi2elixir",
    "name": "Digi2ElixirPotionsDRUM (ELIXIR)",
+   "summary": "ELIXIR, a drum-synthesis machine for the Digitakt II after the LXR drum machine, with drum, snare, cymbal and hi-hat models.",
    "author": "gdeo607",
    "kind": "mod",
    "list": "mods",
@@ -1838,6 +1891,7 @@
   {
    "id": "digi2string",
    "name": "Digi2String (STRING)",
+   "summary": "The Karplus-Strong STRING machine from the Digitakt mk1, ported to the Digitakt II.",
    "author": "gdeo607 (port); Alez22 (STRING)",
    "kind": "mod",
    "list": "mods",
@@ -1870,6 +1924,7 @@
   {
    "id": "digi2sophie",
    "name": "Digi2Sophie (SOPHIE)",
+   "summary": "SOPHIE metallic percussion for the Digitakt II, with seven models.",
    "author": "gdeo607 (port); Matt Estela, soejrd (SOPHIE)",
    "kind": "mod",
    "list": "mods",
@@ -1902,6 +1957,7 @@
   {
    "id": "digi2digiseq",
    "name": "Digi2Digiseq (DIGISEQ)",
+   "summary": "The DIGISEQ sequencers for the Digitakt II: each track picks a sequencer type that plays instead of its trigs.",
    "author": "gdeo607 (port); Robbie / ClaidArremer (DIGISEQ)",
    "kind": "mod",
    "list": "mods",
@@ -1934,6 +1990,7 @@
   {
    "id": "syntakt-firmware-workbench",
    "name": "syntakt-firmware-workbench",
+   "summary": "A browser workbench that replaces the waves of the Syntakt's SY CHORD machine with your own single-cycle WAV files.",
    "author": "Bezronczek",
    "kind": "mod",
    "list": "mods",
@@ -1966,6 +2023,7 @@
   {
    "id": "sympakt",
    "name": "sympakt",
+   "summary": "A browser sample-pack manager for the Syntakt with 64-slot banks, preview and export.",
    "author": "sinedied",
    "kind": "tool",
    "list": "musician",
@@ -1998,6 +2056,7 @@
   {
    "id": "elektroid",
    "name": "Elektroid",
+   "summary": "A sample and SysEx manager for many Elektron devices.",
    "author": "dagargo",
    "kind": "tool",
    "list": "musician",
@@ -2030,6 +2089,7 @@
   {
    "id": "overwitch",
    "name": "Overwitch",
+   "summary": "Multitrack Overbridge audio on Linux for all Overbridge 2 devices, as JACK clients.",
    "author": "dagargo",
    "kind": "tool",
    "list": "musician",
@@ -2062,6 +2122,7 @@
   {
    "id": "openbridge-digitone-2",
    "name": "OpenBridge - Digitone II",
+   "summary": "A Linux implementation of Overbridge for the Digitone II as a VST3 plug-in.",
    "author": "Donmanouche",
    "kind": "tool",
    "list": "musician",
@@ -2094,6 +2155,7 @@
   {
    "id": "ghidra-dsp56300",
    "name": "ghidra-dsp56300",
+   "summary": "A Ghidra processor module for the DSP56300 chip family.",
    "author": "roblg",
    "kind": "research",
    "list": "dev",
@@ -2126,6 +2188,7 @@
   {
    "id": "dn2mk2",
    "name": "DN2 mk2 Mod (dn2mk2-firmware)",
+   "summary": "A large Digitone II mod with Digitakt II sample machines, Machinedrum and Monomachine voices and performance macros.",
    "author": "De-Pattern (builds on dn2_firmware_explore: the history holds 1,149 commits by its author Ángel Linares García and 11 commits identical to dnfw's; git log 2026-11-18)",
    "kind": "mod",
    "list": "mods",
@@ -2158,6 +2221,7 @@
   {
    "id": "digitone-2-modding-skill",
    "name": "digitone-2-modding-skill",
+   "summary": "An agent skill for coding agents that develop Digitone II firmware mods.",
    "author": "complex-ping",
    "kind": "agent-skill",
    "list": "dev",
@@ -2190,6 +2254,7 @@
   {
    "id": "coldfire-rs",
    "name": "coldfire-rs",
+   "summary": "A Rust toolchain, runtime and hardware layer for the ColdFire V4e (MCF5441x) processor.",
    "author": "FirestormAudio",
    "kind": "tool",
    "list": "dev",
@@ -2222,6 +2287,7 @@
   {
    "id": "digi-roll-studio",
    "name": "digi-roll-studio",
+   "summary": "A desktop sequencer in Rust for the Digitakt II, Digitone II and Analog Four, with piano roll, drum grid and kit builder.",
    "author": "zooloo303",
    "kind": "editor",
    "list": "musician",
@@ -2254,6 +2320,7 @@
   {
    "id": "digitone-syx-toolkit",
    "name": "digitone-syx-toolkit",
+   "summary": "A Python tool to capture, replay, compare and view SysEx, and to generate Digitone II pattern files.",
    "author": "emnyeca",
    "kind": "tool",
    "list": "dev",
@@ -2286,6 +2353,7 @@
   {
    "id": "digitakt-midi-mcp",
    "name": "digitakt-midi-mcp",
+   "summary": "An MCP server that controls a Digitakt II over MIDI: notes, CC, NRPN, transport and raw SysEx.",
    "author": "feamster",
    "kind": "tool",
    "list": "musician",
@@ -2318,6 +2386,7 @@
   {
    "id": "greipr",
    "name": "Greipr (Digitakt II MIDI mediator for norns)",
+   "summary": "A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing.",
    "author": "sasha-ilatovskii",
    "kind": "tool",
    "list": "musician",
@@ -2350,6 +2419,7 @@
   {
    "id": "elk-herd",
    "name": "elk-herd",
+   "summary": "A browser manager for Digitakt and Digitakt II projects: transfer whole projects and reorder patterns, samples and sounds.",
    "author": "mzero",
    "kind": "tool",
    "list": "musician",
@@ -2382,6 +2452,7 @@
   {
    "id": "synthack-os-upstream",
    "name": "SyntHack OS (upstream)",
+   "summary": "A modular patch set for the Syntakt: bus compressor, dual mono input, readable parameter values and performance effects.",
    "author": "Angelo-politek",
    "kind": "mod",
    "list": "mods",
@@ -2414,6 +2485,7 @@
   {
    "id": "sy-fm4",
    "name": "SY FM4",
+   "summary": "A four-operator FM machine for the Syntakt that replaces SY TONE, with eleven algorithms.",
    "author": "Rxuting",
    "kind": "mod",
    "list": "mods",
@@ -2446,6 +2518,7 @@
   {
    "id": "syntakt-machine45-research",
    "name": "syntakt-machine45-research",
+   "summary": "Documentation and check tools for adding a separate 46th machine to the Syntakt.",
    "author": "Humgic",
    "kind": "research",
    "list": "dev",
@@ -2478,6 +2551,7 @@
   {
    "id": "dnx",
    "name": "DNX",
+   "summary": "Browser tools for Digitone and Digitone II projects, such as moving sound-locked Digitone mk1 sounds onto Digitone II tracks.",
    "author": "NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)",
    "kind": "tool",
    "list": "musician",
@@ -2510,6 +2584,7 @@
   {
    "id": "elektron-emu",
    "name": "Elektron Emu",
+   "summary": "VST3 plug-ins that run the real OS of the Digitakt II, Syntakt, Rytm MKII, Digitone II and Model:Cycles in an emulated CPU.",
    "author": "xerydian",
    "kind": "emulator",
    "list": "dev",
@@ -2542,6 +2617,7 @@
   {
    "id": "digiscreen",
    "name": "digiscreen",
+   "summary": "An Android web page that mirrors the screen of a Digitakt mk1, Digitone mk1 or Model over USB MIDI.",
    "author": "irpina",
    "kind": "tool",
    "list": "musician",
@@ -2574,6 +2650,7 @@
   {
    "id": "digipools",
    "name": "DigiPools",
+   "summary": "POOL, a Digitakt mk1 machine that plays the project's samples from the chromatic keyboard, one sample slot per key.",
    "author": "freeze157-prog",
    "kind": "mod",
    "list": "mods",
@@ -2606,6 +2683,7 @@
   {
    "id": "plock2sound",
    "name": "plock2sound",
+   "summary": "Turns the parameter locks of one Digitone mk1 step into a sound you can save.",
    "author": "AvroraPolnareff",
    "kind": "mod",
    "list": "mods",
@@ -2638,6 +2716,7 @@
   {
    "id": "analog-rytm-mkii-research",
    "name": "analog-rytm-mkii-research",
+   "summary": "A reverse-engineering workspace for the Analog Rytm MKII OS 1.72, with an emulator that boots your own OS file.",
    "author": "genosdk",
    "kind": "research",
    "list": "dev",
@@ -2670,6 +2749,7 @@
   {
    "id": "chopshop",
    "name": "Chopshop",
+   "summary": "A browser builder of mods for the Analog Rytm (CHOP with step locks, per-track cuts) and Analog Keys (chord memory).",
    "author": "Jesus Triana (bandersong)",
    "kind": "mod",
    "list": "mods",
@@ -2702,6 +2782,7 @@
   {
    "id": "libanalogrytm",
    "name": "libanalogrytm",
+   "summary": "A C library that decodes and encodes Analog Rytm SysEx: kits, sounds, patterns, settings and projects.",
    "author": "bsp2",
    "kind": "library",
    "list": "dev",
@@ -2734,6 +2815,7 @@
   {
    "id": "rytm-builder",
    "name": "rytm-builder",
+   "summary": "Assembles Analog Rytm project SysEx from a library of pattern and kit dumps.",
    "author": "stampman3000-jpg",
    "kind": "tool",
    "list": "musician",
@@ -2766,6 +2848,7 @@
   {
    "id": "rytm-fw-re",
    "name": "rytm-fw-re",
+   "summary": "Reverse-engineering notes for the Analog Rytm MKII OS 1.74 and a tiny replacement OS built from source that boots on a unit.",
    "author": "ethernet",
    "kind": "research",
    "list": "dev,mods",
@@ -2798,6 +2881,7 @@
   {
    "id": "rytm-mods-src",
    "name": "rytm-mods-src",
+   "summary": "MrScruff's mods for the Analog Rytm MKII OS 1.73: Euclidean accents, velocity humanise, random LFO, slice loop and more.",
    "author": "MrScruff (published with permission by Iced-Cream)",
    "kind": "mod",
    "list": "mods",
@@ -2830,6 +2914,7 @@
   {
    "id": "rytm1-mods",
    "name": "rytm1_mods",
+   "summary": "A port of the rytm-mods to the Analog Rytm MK1: per-track cuts, random LFO, Euclidean accents and humanise.",
    "author": "gdeo607",
    "kind": "mod",
    "list": "mods",
@@ -2862,6 +2947,7 @@
   {
    "id": "ems-machinedrum-firmware",
    "name": "ems-machinedrum-firmware",
+   "summary": "A custom Machinedrum OS with independent track lengths and speeds, trig conditions, microtiming and 128 kits.",
    "author": "June Kiff (emuyia)",
    "kind": "mod",
    "list": "mods",
@@ -2894,6 +2980,7 @@
   {
    "id": "fsdsp56k",
    "name": "fsdsp56k",
+   "summary": "An F# toolchain for writing DSP56300 machines for the Machinedrum and packing them for MDX.",
    "author": "smoothdeveloper",
    "kind": "tool",
    "list": "dev",
@@ -2926,6 +3013,7 @@
   {
    "id": "gearmulator-md-mm",
    "name": "Gearmulator MD/MM",
+   "summary": "A plug-in and standalone emulation of the Machinedrum and Monomachine that boots your own OS file.",
    "author": "Joe Landers",
    "kind": "emulator",
    "list": "dev",
@@ -2958,6 +3046,7 @@
   {
    "id": "kitbasher",
    "name": "Kitbasher",
+   "summary": "A browser tool that adds new sound models next to the stock machines of a Machinedrum OS you load.",
    "author": "etcetc000",
    "kind": "mod",
    "list": "mods",
@@ -2990,6 +3079,7 @@
   {
    "id": "machinedrum-kit",
    "name": "machinedrum-kit",
+   "summary": "Documentation and a Python toolkit for building your own Machinedrum machines, with an emulator and examples.",
    "author": "Janne Heikkarainen",
    "kind": "research",
    "list": "dev,mods",
@@ -3022,6 +3112,7 @@
   {
    "id": "mdmm",
    "name": "MDMM (Machinedrum and Monomachine Editors)",
+   "summary": "Desktop editors for the Machinedrum and Monomachine that run the unit's own OS in an emulator.",
    "author": "radekdymacz",
    "kind": "tool",
    "list": "musician",
@@ -3054,6 +3145,7 @@
   {
    "id": "mds",
    "name": "MDS (Machine Dump Standard)",
+   "summary": "The Machine Dump Standard: a format for installing new DSP machines into the user slots of the Machinedrum's MDX OS.",
    "author": "Justin Mammarella",
    "kind": "library",
    "list": "dev,mods",
@@ -3086,6 +3178,7 @@
   {
    "id": "rytmrandomizer",
    "name": "RytmRandomizer",
+   "summary": "A performance tool for the Analog Rytm MKII and Analog Four MKII that builds and checks kits from recipes over SysEx.",
    "author": "buzzijose-hub",
    "kind": "tool",
    "list": "musician",
@@ -3118,6 +3211,7 @@
   {
    "id": "mds-tools",
    "name": "mds-tools (MDS packer and certifier)",
+   "summary": "Tools that pack and certify Machinedrum user machines in the MDS format.",
    "author": "Justin Mammarella",
    "kind": "tool",
    "list": "dev",
@@ -3150,6 +3244,7 @@
   {
    "id": "mdx",
    "name": "MDX",
+   "summary": "An extended Machinedrum OS with a bigger sequencer, new machines and MIDI additions.",
    "author": "Justin Mammarella, Yatao Li",
    "kind": "mod",
    "list": "mods",
@@ -3182,6 +3277,7 @@
   {
    "id": "murdenihcam-usr-machines",
    "name": "murdenihcam USR machines",
+   "summary": "User machines for the Machinedrum's MDX OS: a slicer, a time stretcher, a granulator and a modulation effect.",
    "author": "murdenihcam",
    "kind": "mod",
    "list": "mods",
@@ -3214,6 +3310,7 @@
   {
    "id": "machinedrum-usr-drelva",
    "name": "Machinedrum USR machines by Drelva",
+   "summary": "User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.",
    "author": "Zzzzzpt",
    "kind": "mod",
    "list": "mods",
@@ -3246,6 +3343,7 @@
   {
    "id": "1-bit-editor",
    "name": "1-Bit Editor",
+   "summary": "A browser pixel editor for the 1-bit icons and sprites of Model:Cycles and Model:Samples mods.",
    "author": "durchgemacht",
    "kind": "tool",
    "list": "dev",
@@ -3278,6 +3376,7 @@
   {
    "id": "chord-keys",
    "name": "Chord Keys",
+   "summary": "Turns the Model:Cycles trig keys into a scale-locked chord keyboard on a CHORD track.",
    "author": "Nico Heuser",
    "kind": "mod",
    "list": "mods",
@@ -3310,6 +3409,7 @@
   {
    "id": "cycles-control-all-config",
    "name": "Control All Config",
+   "summary": "Lets you choose which Model:Cycles tracks follow Control All.",
    "author": "durchgemacht",
    "kind": "mod",
    "list": "mods",
@@ -3342,6 +3442,7 @@
   {
    "id": "cycles-one-shot",
    "name": "Cycles One-Shot",
+   "summary": "A SAMPLE machine for the Model:Cycles that plays one-shots from the internal storage.",
    "author": "durchgemacht",
    "kind": "mod",
    "list": "mods",
@@ -3374,6 +3475,7 @@
   {
    "id": "cyclesbridge",
    "name": "CyclesBridge",
+   "summary": "A Windows app and VST3 that bring six USB audio tracks of a modded Model:Cycles into a DAW.",
    "author": "robertfrombadlistener",
    "kind": "tool",
    "list": "musician",
@@ -3406,6 +3508,7 @@
   {
    "id": "modded-cycles",
    "name": "Modded Cycles",
+   "summary": "A community OS for the Model:Cycles built in the browser: a sampler, Syntakt engines, Braids and acid machines, extra LFOs.",
    "author": "18nelli18, Modded-Cycles contributors",
    "kind": "mod",
    "list": "mods",
@@ -3438,6 +3541,7 @@
   {
    "id": "model-tg",
    "name": "Model-TG",
+   "summary": "A sampler machine for the Model:Cycles with one-shot, loop, slice, granular, stretch and wavetable modes.",
    "author": "TinyGregAudio",
    "kind": "mod",
    "list": "mods",
@@ -3470,6 +3574,7 @@
   {
    "id": "model27",
    "name": "model27",
+   "summary": "A fork of Modded Cycles whose browser builder lets you combine added machines and checks that they fit together.",
    "author": "durchgemacht, 18nelli18",
    "kind": "mod",
    "list": "mods",
@@ -3502,6 +3607,7 @@
   {
    "id": "plaits-on-models",
    "name": "plaits-on-models",
+   "summary": "A PLAITS machine for the Model:Cycles with eleven Plaits engines in fixed point.",
    "author": "DMDaudio",
    "kind": "mod",
    "list": "mods",
@@ -3534,6 +3640,7 @@
   {
    "id": "spokes",
    "name": "SPOKES",
+   "summary": "A browser hub that builds a chosen Model:Cycles community firmware from your own OS file and sends it over Web MIDI.",
    "author": "A.V.",
    "kind": "tool",
    "list": "mods",
@@ -3566,6 +3673,7 @@
   {
    "id": "supermodel-edition",
    "name": "Supermodel Edition",
+   "summary": "A fork of Modded Cycles with a sampler machine, Syntakt engines, an ACID machine and a second LFO.",
    "author": "A.V., 18nelli18",
    "kind": "mod",
    "list": "mods",
@@ -3598,6 +3706,7 @@
   {
    "id": "vladiktron-spoke",
    "name": "Vladiktron Spoke",
+   "summary": "A macOS app that runs the Model:Cycles' own OS on an emulated board, with screen, controls, audio and MIDI.",
    "author": "imaf6971",
    "kind": "emulator",
    "list": "dev",
@@ -3630,6 +3739,7 @@
   {
    "id": "elektron-model-tweaks",
    "name": "elektron-model-tweaks",
+   "summary": "Tweaks for the Model:Samples and Model:Cycles: latching mute, trig preview, 16-channel USB audio and stereo samples.",
    "author": "drumkilla",
    "kind": "mod",
    "list": "mods",
@@ -3662,6 +3772,7 @@
   {
    "id": "ms-multi-output",
    "name": "ms-multi-output",
+   "summary": "Six USB audio channels, one per track, for the Model:Samples and Model:Cycles.",
    "author": "Scott Metoyer",
    "kind": "mod",
    "list": "mods",
@@ -3694,6 +3805,7 @@
   {
    "id": "ems-monomachine-firmware",
    "name": "ems-monomachine-firmware",
+   "summary": "A custom Monomachine OS with independent track lengths and speeds, trig conditions and a reworked song workflow.",
    "author": "June Kiff (emuyia)",
    "kind": "mod",
    "list": "mods",
@@ -3726,6 +3838,7 @@
   {
    "id": "monomodule",
    "name": "Monomodule",
+   "summary": "DAW plug-ins that run the Monomachine engine in a DSP emulator from your own OS file.",
    "author": "shnolk",
    "kind": "emulator",
    "list": "dev",
@@ -3758,6 +3871,7 @@
   {
    "id": "ems-octakit",
    "name": "ems-octakit",
+   "summary": "Replaces the Octatrack's four parts per bank with 256 kits per project.",
    "author": "June Kiff (emuyia)",
    "kind": "mod",
    "list": "mods",
@@ -3790,6 +3904,7 @@
   {
    "id": "midisc-patcher",
    "name": "midisc-patcher",
+   "summary": "A browser patcher that builds the Octatrack OS with MIDI scene locks from your own OS 1.40C file.",
    "author": "bkkbrls-del",
    "kind": "tool",
    "list": "mods",
@@ -3822,6 +3937,7 @@
   {
    "id": "midisc",
    "name": "midisc",
+   "summary": "MIDI scene locks for the Octatrack.",
    "author": "bkkbrls-del",
    "kind": "mod",
    "list": "mods",
@@ -3854,6 +3970,7 @@
   {
    "id": "octa-panel",
    "name": "octa-panel",
+   "summary": "A real-time Octatrack emulator in the browser with sound and a virtual panel, for testing mods.",
    "author": "Tim Hastie",
    "kind": "emulator",
    "list": "dev",
@@ -3886,6 +4003,7 @@
   {
    "id": "octabam",
    "name": "octabam",
+   "summary": "A modular builder for the Octatrack: pick effects, machines, USB audio and bug fixes and build your own OS in the browser.",
    "author": "Sam Banks, Contributors credited per module",
    "kind": "mod",
    "list": "mods",
@@ -3918,6 +4036,7 @@
   {
    "id": "octachainer2",
    "name": "OctaChainer 2",
+   "summary": "A desktop app and VST3 that chain audio files and write the matching Octatrack slice file.",
    "author": "Kai Drange",
    "kind": "tool",
    "list": "musician",
@@ -3950,6 +4069,7 @@
   {
    "id": "octamax",
    "name": "OCTAMAX",
+   "summary": "Opt-in behaviour patches for the Octatrack MKII, such as lazy part transitions and more arpeggiator scales.",
    "author": "Maxolydian (mxldyn)",
    "kind": "mod",
    "list": "mods",
@@ -3982,6 +4102,7 @@
   {
    "id": "octaplay",
    "name": "Octaplay",
+   "summary": "Playhead modes for the Octatrack: reverse, ping-pong, random and shuffle, per track or shared.",
    "author": "devilfish707",
    "kind": "mod",
    "list": "mods",
@@ -4014,6 +4135,7 @@
   {
    "id": "octatrack-kyoti-fw",
    "name": "OT Kyoti FW",
+   "summary": "Octatrack builds that keep the stock feel and add mute modes, pattern jump, a sidechain compressor and varispeed.",
    "author": "Zac Kyoti",
    "kind": "mod",
    "list": "mods",
@@ -4046,6 +4168,7 @@
   {
    "id": "octatrack-manager",
    "name": "Octatrack Manager",
+   "summary": "A desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on cards and backups.",
    "author": "David Ferlay",
    "kind": "tool",
    "list": "musician",
@@ -4078,6 +4201,7 @@
   {
    "id": "octatrick",
    "name": "Octatrick",
+   "summary": "Additions for the Octatrack: a two-operator FM machine, a scale quantiser, direct pattern jump and a tuner.",
    "author": "Tim Hastie",
    "kind": "mod",
    "list": "mods",
@@ -4110,6 +4234,7 @@
   {
    "id": "octemu",
    "name": "octemu",
+   "summary": "An Octatrack emulator and development environment for firmware changes.",
    "author": "Mark Roberts (markandrus)",
    "kind": "emulator",
    "list": "dev",
@@ -4142,6 +4267,7 @@
   {
    "id": "passos",
    "name": "PassOS",
+   "summary": "An Octatrack MKI mod with the 36 Digitone II scales on MIDI tracks and a guard against stopping by accident.",
    "author": "theremoteviewer",
    "kind": "mod",
    "list": "mods",
@@ -4174,6 +4300,7 @@
   {
    "id": "vampire-manga-os",
    "name": "Vampire Manga OS",
+   "summary": "A combined OS for the Digitakt mk1 and Digitone mk1 with new synth engines, a sound library and 34 insert effects.",
    "author": "karlalex732-dotcom",
    "kind": "mod",
    "list": "mods",
@@ -4206,6 +4333,7 @@
   {
    "id": "synfact",
    "name": "Synfact",
+   "summary": "A mod system that brings Digitakt sample machines and a per-project sample pool to the Syntakt.",
    "author": "GSM1980",
    "kind": "mod",
    "list": "mods",
@@ -4238,6 +4366,7 @@
   {
    "id": "syncrackd",
    "name": "SynCrackd",
+   "summary": "A sampler for the Syntakt's digital tracks: 64 slots, loops, slices across the keys and time stretch.",
    "author": "Vuulgaris",
    "kind": "mod",
    "list": "mods",
@@ -4270,6 +4399,7 @@
   {
    "id": "digitide",
    "name": "DigiTide",
+   "summary": "A two-channel pedal for the Digitone mk1's audio inputs: reverb, delay and freeze beside an always-listening micro-looper.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -4302,6 +4432,7 @@
   {
    "id": "digitriad",
    "name": "DigiTriad",
+   "summary": "A three-voice pitch shifter for the Digitone mk1's audio inputs, chromatic or in a detected key.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -4334,6 +4465,7 @@
   {
    "id": "digireel",
    "name": "DigiReel",
+   "summary": "A time-warp pedal for the Digitone mk1's audio inputs: an always-listening tape played at -2x to +2x.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -4366,6 +4498,7 @@
   {
    "id": "digihoard",
    "name": "DigiHoard",
+   "summary": "An echo collector for the Digitone mk1's audio inputs: a delay that plays from a three-minute memory.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -4398,6 +4531,7 @@
   {
    "id": "digihalo",
    "name": "DigiHalo",
+   "summary": "A reverb pedal for the Digitone mk1's audio inputs with twelve reverb machines.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -4430,6 +4564,7 @@
   {
    "id": "digitakt-digitone-mcp",
    "name": "digitakt-digitone-mcp",
+   "summary": "MCP servers that let a language model play and edit a Digitakt or Digitone over MIDI.",
    "author": "jamiew",
    "kind": "tool",
    "list": "musician",
@@ -4462,6 +4597,7 @@
   {
    "id": "lfox",
    "name": "LFOX",
+   "summary": "A third LFO for the Digitone mk1 with its own page and all stock LFO controls.",
    "author": "x2k77m1",
    "kind": "mod",
    "list": "mods",
@@ -4494,6 +4630,7 @@
   {
    "id": "sayit",
    "name": "SAY IT",
+   "summary": "SAY IT, the 1982 S.A.M. speech synthesiser as a machine: type a phrase and play its words.",
    "author": "DigiAlchemydsp (formerly x2k77m1)",
    "kind": "mod",
    "list": "mods",
@@ -4526,6 +4663,7 @@
   {
    "id": "sampletone",
    "name": "SampleTone",
+   "summary": "A sample playback machine for the Digitone mk1: one mono one-shot per voice with loop, reverse and pitch tracking.",
    "author": "x2k77m1",
    "kind": "mod",
    "list": "mods",
@@ -4558,6 +4696,7 @@
   {
    "id": "phreakoid",
    "name": "PHREAKOID",
+   "summary": "PHREAKOID, a monophonic acid machine for the Digitone mk1 with a four-pole ladder filter, accent and slide.",
    "author": "x2k77m1",
    "kind": "mod",
    "list": "mods",
@@ -4590,6 +4729,7 @@
   {
    "id": "vawt",
    "name": "VAWT",
+   "summary": "A virtual-analogue and wavetable machine for the Digitone mk1 with 24 replaceable wavetable banks.",
    "author": "x2k77m1",
    "kind": "mod",
    "list": "mods",
@@ -4622,6 +4762,7 @@
   {
    "id": "digiseq-digitakt",
    "name": "DIGISEQ (Digitakt)",
+   "summary": "DIGISEQ for the Digitakt mk1: each track picks a sequencer type, such as SNAKE, that plays instead of its trigs.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4654,6 +4795,7 @@
   {
    "id": "glide-digitakt",
    "name": "GLIDE (Digitakt)",
+   "summary": "Digitone-style portamento and legato for every audio track of the Digitakt mk1.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4686,6 +4828,7 @@
   {
    "id": "digiseq-digitone",
    "name": "DIGISEQ (Digitone)",
+   "summary": "DIGISEQ for the Digitone mk1: each track picks a sequencer type that plays instead of its trigs.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4718,6 +4861,7 @@
   {
    "id": "pump-digitakt",
    "name": "PUMP (Digitakt)",
+   "summary": "PUMP, an SP-303 Vinyl Sim-style levelling master compressor for the Digitakt mk1.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4750,6 +4894,7 @@
   {
    "id": "pump-digitone",
    "name": "PUMP (Digitone)",
+   "summary": "PUMP, an SP-303 Vinyl Sim-style levelling master compressor for the Digitone mk1.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4782,6 +4927,7 @@
   {
    "id": "directjump-digitakt",
    "name": "DIRECT JUMP (Digitakt)",
+   "summary": "Direct pattern jump for the Digitakt mk1: the next pattern takes over on the next step or the next bar.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4814,6 +4960,7 @@
   {
    "id": "directjump-digitone",
    "name": "DIRECT JUMP (Digitone)",
+   "summary": "Direct pattern jump for the Digitone mk1: the next pattern takes over on the next step or the next bar.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4846,6 +4993,7 @@
   {
    "id": "digisnake-digitakt",
    "name": "DIGISNAKE (Digitakt)",
+   "summary": "DIGISNAKE, a Cartesian grid sequencer for the Digitakt mk1 after MDD Snake and Make Noise René.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4878,6 +5026,7 @@
   {
    "id": "digisnake-digitone",
    "name": "DIGISNAKE (Digitone)",
+   "summary": "DIGISNAKE, a Cartesian grid sequencer for the Digitone mk1 after MDD Snake and Make Noise René.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -4910,6 +5059,7 @@
   {
    "id": "sidecar-digitakt",
    "name": "Sidecar (Digitakt mod)",
+   "summary": "Lets each Digitakt mk1 audio track play a Sidecar machine that runs on a Raspberry Pi.",
    "author": "trigcondition",
    "kind": "mod",
    "list": "mods",
@@ -4942,6 +5092,7 @@
   {
    "id": "digitakt-sidecar-pi",
    "name": "Digitakt integrated sidecar",
+   "summary": "An early prototype that plays a Machinedrum-style engine on a Raspberry Pi from a Digitakt mk1 audio track.",
    "author": "soejrd",
    "kind": "research",
    "list": "dev,mods",
@@ -4974,6 +5125,7 @@
   {
    "id": "analog-emu",
    "name": "analog-emu (rytm-emu)",
+   "summary": "An emulator for the Analog Rytm, Analog Four and Keys and the Syntakt that boots your own OS file, for testing mods.",
    "author": "trigcondition",
    "kind": "emulator",
    "list": "dev",
@@ -5006,6 +5158,7 @@
   {
    "id": "elektron-screen-tool",
    "name": "Elektron-Screen-Tool",
+   "summary": "Shows the instrument's screen live in a terminal or window at 30 fps, for screen capture.",
    "author": "Fadedlimes",
    "kind": "tool",
    "list": "musician",
@@ -5038,6 +5191,7 @@
   {
    "id": "reslicer-digitakt",
    "name": "reslicer",
+   "summary": "RESLICER, a Digitakt mk1 machine that slices in beat divisions at the project tempo and can shuffle the slices.",
    "author": "tonyrewin",
    "kind": "mod",
    "list": "mods",
@@ -5070,6 +5224,7 @@
   {
    "id": "keyframer-lab",
    "name": "Frame Lab (keyframer-lab)",
+   "summary": "The Digitakt II's keyframer time stretcher and transient detector, runnable in the browser.",
    "author": "heavylight-industries",
    "kind": "tool",
    "list": "dev",
@@ -5102,6 +5257,7 @@
   {
    "id": "dt2-capicola",
    "name": "dt2-capicola (Capicola time stretch for STRETCH/REPITCH/SLICE/GRID)",
+   "summary": "A Digitakt II custom OS that replaces the time-stretch and repitch engine with one built on Capicola.",
    "author": "hy3na-k1ng",
    "kind": "mod",
    "list": "mods",
@@ -5134,6 +5290,7 @@
   {
    "id": "digi-macro",
    "name": "macro-mode (digi_macro)",
+   "summary": "Eight performance macros for the Digitakt II and Digitone II, each moving up to four parameters on chosen tracks.",
    "author": "toonst",
    "kind": "mod",
    "list": "mods",
@@ -5166,6 +5323,7 @@
   {
    "id": "digitakt-mods-hillzeealex",
    "name": "digitakt-mods",
+   "summary": "A French-language collection of open-source Digitakt mods, checked together and offered as ready packs with a guide.",
    "author": "hillzeealex",
    "kind": "tool",
    "list": "mods",
@@ -5198,6 +5356,7 @@
   {
    "id": "digitone-2-mod-hack",
    "name": "digitone-2-mod-hack",
+   "summary": "A SINE synth machine and a LOWPASS filter mode for the Digitone II, both written in C.",
    "author": "simonjohansson",
    "kind": "mod",
    "list": "mods",
@@ -5230,6 +5389,7 @@
   {
    "id": "elektrob-1",
    "name": "OB-1 (elektrob-1)",
+   "summary": "OB-1, a machine after the Oberheim OB-1 oscillator section for the Digitakt mk1 and Digitone mk1.",
    "author": "simonjohansson",
    "kind": "mod",
    "list": "mods",
@@ -5262,6 +5422,7 @@
   {
    "id": "diginular",
    "name": "diginular",
+   "summary": "GRAIN, a granular machine for the Digitakt mk1 that reads up to eight grains from the track's sample.",
    "author": "Horhik",
    "kind": "mod",
    "list": "mods",
@@ -5294,6 +5455,7 @@
   {
    "id": "elkflash",
    "name": "elkflash",
+   "summary": "A command-line flasher that sends an Elektron OS file to a unit over USB.",
    "author": "Iced-Cream",
    "kind": "tool",
    "list": "dev",
@@ -5326,6 +5488,7 @@
   {
    "id": "emu-elektron-joshklomp",
    "name": "Elektron Emu (joshklomp)",
+   "summary": "A copy of the Elektron Emu plug-ins, which run the real OS of several Elektron machines in an emulated CPU.",
    "author": "joshklomp",
    "kind": "emulator",
    "list": "dev",
@@ -5358,6 +5521,7 @@
   {
    "id": "taktone",
    "name": "taktone",
+   "summary": "Runs Digitakt mk1 firmware, stock or modded, on Digitone mk1 hardware.",
    "author": "water-feature",
    "kind": "mod",
    "list": "mods",
@@ -5390,6 +5554,7 @@
   {
    "id": "digitone-arp-mod",
    "name": "Digitone arp modifications",
+   "summary": "Arpeggiator builds for the Digitone mk1: scale lock, offsets as scale degrees, notes over DIN MIDI and an arp on MIDI tracks.",
    "author": "scotblock",
    "kind": "mod",
    "list": "mods",
@@ -5422,6 +5587,7 @@
   {
    "id": "trig-pages",
    "name": "TRIG pages",
+   "summary": "A framework that adds TRIG pages to the Digitakt mk1 where each track picks a generator; TURING is the first.",
    "author": "digitaktplus",
    "kind": "mod",
    "list": "mods",
@@ -5454,6 +5620,7 @@
   {
    "id": "dt-song-mgmt",
    "name": "dt_song_mgmt",
+   "summary": "Dumps and restores the song slots of a Digitakt II project file.",
    "author": "zhelnov",
    "kind": "tool",
    "list": "musician",
@@ -5486,6 +5653,7 @@
   {
    "id": "digialchemy-gamepack-1",
    "name": "DigiAlchemy GamePack Vol.1",
+   "summary": "Three small games on the Digitone mk1's screen: a raycaster, Space Invaders and Snake.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -5518,6 +5686,7 @@
   {
    "id": "fadedlimes-dt2-kb",
    "name": "Digitakt II reverse-engineering knowledge base",
+   "summary": "A personal reverse-engineering knowledge base of the Digitakt II.",
    "author": "Fadedlimes",
    "kind": "research",
    "list": "dev",
@@ -5550,6 +5719,7 @@
   {
    "id": "digitakt-ii-splash-screens",
    "name": "Digitakt II splash screens",
+   "summary": "A 16-byte patch that lets the Digitakt II rotate through all five stock boot animations.",
    "author": "octplane",
    "kind": "mod",
    "list": "mods",
@@ -5582,6 +5752,7 @@
   {
    "id": "digi-battery",
    "name": "Digi Battery",
+   "summary": "A hardware mod that fits an internal battery to the Digitakt and Digitone, mk1 and II; it needs soldering.",
    "author": "JGuzak",
    "kind": "research",
    "list": "dev,mods",
@@ -5614,6 +5785,7 @@
   {
    "id": "elektron-mods-rumorismo",
    "name": "Digitone MK1 Modding Project",
+   "summary": "A Digitone mk1 modding workspace with notes and two mods: an 8-track expansion and ported mono machines.",
    "author": "rumorismo",
    "kind": "research",
    "list": "dev,mods",
@@ -5646,6 +5818,7 @@
   {
    "id": "dtdump",
    "name": "dtdump",
+   "summary": "A 2019 proof of concept of an open Overbridge protocol implementation for the Digitakt.",
    "author": "droelfdroelf",
    "kind": "tool",
    "list": "dev",
@@ -5678,6 +5851,7 @@
   {
    "id": "analoghealth",
    "name": "analoghealth",
+   "summary": "digihealth's SYSTEM INFO and remote keys ported to the Analog Rytm and Analog Four.",
    "author": "Iced-Cream",
    "kind": "mod",
    "list": "mods",
@@ -5710,6 +5884,7 @@
   {
    "id": "rytm2-mods",
    "name": "rytm2_mods",
+   "summary": "MrScruff's Analog Rytm MKII mods ported to elekloader: filter frequency in Hz, control-all, slice loop, Euclidean accents and more.",
    "author": "Iced-Cream",
    "kind": "mod",
    "list": "mods",
@@ -5742,6 +5917,7 @@
   {
    "id": "cycles-mods-100demons",
    "name": "Cycles Mods",
+   "summary": "Open-source Model:Cycles mods, one folder each, such as OPL2-style FM percussion and tonal FM machines.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -5774,6 +5950,7 @@
   {
    "id": "model-machinedrum",
    "name": "Elektron-Model-Machinedrum",
+   "summary": "Adds three Machinedrum TRX machines to the Model:Cycles.",
    "author": "Talachan12",
    "kind": "mod",
    "list": "mods",
@@ -5806,6 +5983,7 @@
   {
    "id": "mmodule",
    "name": "MoDule (MD Drums)",
+   "summary": "The Machinedrum's synthesis engines as a VST3 instrument.",
    "author": "c0remusic",
    "kind": "emulator",
    "list": "dev",
@@ -5838,6 +6016,7 @@
   {
    "id": "analog-rytm-agent-bridge",
    "name": "analog-rytm-agent-bridge",
+   "summary": "An MCP server that lets a coding agent operate an Analog Rytm MKII: patterns, kits, scenes and songs.",
    "author": "algonormative",
    "kind": "tool",
    "list": "musician",
@@ -5870,6 +6049,7 @@
   {
    "id": "digiprism",
    "name": "DigiPrism",
+   "summary": "Turns the Digitone mk1 into an effects pedal for its audio inputs: four reorderable modules with five effects each.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -5902,6 +6082,7 @@
   {
    "id": "digiswarm",
    "name": "DigiSwarm",
+   "summary": "A granular and loop effects engine for the Digitone mk1's two audio inputs, with eleven engines and a 60-second looper.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -5934,6 +6115,7 @@
   {
    "id": "a4-mk1-mods",
    "name": "Analog Four / Keys MK1 OS 1.56 mods",
+   "summary": "Mods for the Analog Four and Keys MK1: a scale lock, 303-style slides, a per-track digital path and digital oscillators.",
    "author": "hugz202",
    "kind": "mod",
    "list": "mods",
@@ -5966,6 +6148,7 @@
   {
    "id": "cycles-engines",
    "name": "Cycles Engines",
+   "summary": "A web flasher that combines any set of engine packages into your own Model:Cycles OS file and sends it over USB.",
    "author": "100demons",
    "kind": "loader",
    "list": "mods",
@@ -5998,6 +6181,7 @@
   {
    "id": "cycles-mod-standard",
    "name": "Cycles Mod Standard",
+   "summary": "A draft standard for how Model:Cycles mods describe themselves so that they fit together.",
    "author": "durchgemacht",
    "kind": "research",
    "list": "dev",
@@ -6030,6 +6214,7 @@
   {
    "id": "model909",
    "name": "model909",
+   "summary": "Replaces the six stock Model:Cycles machines with circuit-modelled TR-909 voices.",
    "author": "DMDaudio",
    "kind": "mod",
    "list": "mods",
@@ -6062,6 +6247,7 @@
   {
    "id": "octatrack-modules-radiohagen",
    "name": "Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)",
+   "summary": "The source of several octabam modules for the Octatrack: MIDI scales, loopback, follow, harmony and a Euclid LFO.",
    "author": "radiohagen",
    "kind": "mod",
    "list": "mods",
@@ -6094,6 +6280,7 @@
   {
    "id": "midisc-sambanks",
    "name": "midisc (1.40MSC)",
+   "summary": "MIDI scene locks for the Octatrack, with scene hold edits, crossfader morph and scene copy and paste.",
    "author": "sambanks",
    "kind": "mod",
    "list": "mods",
@@ -6126,6 +6313,7 @@
   {
    "id": "rebirth2octatrack",
    "name": "ReBirth to Octatrack",
+   "summary": "A browser tool that converts ReBirth RB-338 songs into Octatrack projects.",
    "author": "alexandrubelc",
    "kind": "tool",
    "list": "musician",
@@ -6158,6 +6346,7 @@
   {
    "id": "kitsmith",
    "name": "Kitsmith",
+   "summary": "A desktop manager for the Analog Rytm MKII that moves samples, kits and patterns between projects.",
    "author": "Alina-sul",
    "kind": "tool",
    "list": "musician",
@@ -6190,6 +6379,7 @@
   {
    "id": "sidecar-expander",
    "name": "Sidecar | Expander",
+   "summary": "A Raspberry Pi on the Analog Rytm's USB port that adds digital voices, effects and a sequencer.",
    "author": "trigcondition",
    "kind": "mod",
    "list": "mods",
@@ -6222,6 +6412,7 @@
   {
    "id": "c7",
    "name": "C7",
+   "summary": "A desktop app that controls the Machinedrum and Monomachine over SysEx and MIDI, with a DAW bridge plug-in.",
    "author": "sata1000000",
    "kind": "editor",
    "list": "musician",
@@ -6254,6 +6445,7 @@
   {
    "id": "octalib",
    "name": "OctaLib",
+   "summary": "A librarian for Octatrack projects that swaps banks and more by rewriting the project files.",
    "author": "snugsound",
    "kind": "tool",
    "list": "musician",
@@ -6286,6 +6478,7 @@
   {
    "id": "moduledrum",
    "name": "ModuleDrum",
+   "summary": "A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library.",
    "author": "K-X420",
    "kind": "emulator",
    "list": "dev",
@@ -6318,6 +6511,7 @@
   {
    "id": "machinemodule-mpc",
    "name": "Machinemodule for MPC OS",
+   "summary": "The Machinedrum's DSP engine as a plug-in for Akai MPC and Force standalone devices.",
    "author": "sd88me",
    "kind": "emulator",
    "list": "dev",
@@ -6350,6 +6544,7 @@
   {
    "id": "md-drum-engine",
    "name": "MD Drum Engine (Max for Live)",
+   "summary": "A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.",
    "author": "kansuaudio",
    "kind": "emulator",
    "list": "dev",
@@ -6382,6 +6577,7 @@
   {
    "id": "monomodule-mpc",
    "name": "Monomodule for MPC OS",
+   "summary": "The Monomodule Monomachine engine as plug-ins for Akai MPC and Force standalone devices.",
    "author": "sd88me",
    "kind": "emulator",
    "list": "dev",
@@ -6414,6 +6610,7 @@
   {
    "id": "machinemodule-desktop",
    "name": "MachineModule (desktop)",
+   "summary": "A Windows and macOS standalone and VST3 port of the Machinemodule Machinedrum engine.",
    "author": "AcidReff",
    "kind": "emulator",
    "list": "dev",
@@ -6446,6 +6643,7 @@
   {
    "id": "schwung-monomodule",
    "name": "Monomodule for Schwung",
+   "summary": "A port of the Monomodule Monomachine engine to Ableton Move.",
    "author": "legsmechanical",
    "kind": "emulator",
    "list": "dev",
@@ -6478,6 +6676,7 @@
   {
    "id": "mdkit",
    "name": "mdkit",
+   "summary": "The Machinedrum's EFM, TRX and P-I voice families as standalone C code for porting, with a web demo.",
    "author": "soejrd",
    "kind": "library",
    "list": "dev",
@@ -6510,6 +6709,7 @@
   {
    "id": "op-xy-mnmd",
    "name": "OP-XY MNMD",
+   "summary": "Machinedrum and Monomachine engines written from scratch for the Teenage Engineering OP-XY.",
    "author": "mmockett",
    "kind": "emulator",
    "list": "dev",
@@ -6542,6 +6742,7 @@
   {
    "id": "bsp-machinedrum",
    "name": "BSP Machinedrum",
+   "summary": "Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum and Monomachine plug-ins.",
    "author": "ABarracu87",
    "kind": "tool",
    "list": "musician",
@@ -6574,6 +6775,7 @@
   {
    "id": "rytm-mk1-mods-hugz202",
    "name": "Analog Rytm MK1 OS 1.74 mods",
+   "summary": "Mods for the Analog Rytm MK1 OS 1.74: Machinedrum drum machines, a chorus send and a sidechain-style duck.",
    "author": "hugz202",
    "kind": "mod",
    "list": "mods",
@@ -6606,6 +6808,7 @@
   {
    "id": "rytm-mods-boot-report",
    "name": "rytm-mods boot report",
+   "summary": "Test evidence that a modified OS boots on an Analog Rytm MKII and that the unit recovers with stock.",
    "author": "Iced-Cream",
    "kind": "research",
    "list": "dev",
@@ -6638,6 +6841,7 @@
   {
    "id": "trackpatterns",
    "name": "TrackPatterns",
+   "summary": "Lets each of the Octatrack's 16 tracks play its own pattern of the bank, as in a clip-style workflow.",
    "author": "pgstath",
    "kind": "mod",
    "list": "mods",
@@ -6670,6 +6874,7 @@
   {
    "id": "otype",
    "name": "OType",
+   "summary": "A scripting language for the Octatrack: scripts on the card reach almost every editable parameter.",
    "author": "nordseele",
    "kind": "mod",
    "list": "mods",
@@ -6702,6 +6907,7 @@
   {
    "id": "octalab",
    "name": "octalab",
+   "summary": "An Octatrack firmware workshop built on octabam: randomisation, grooves, pattern generators and more.",
    "author": "nordseele",
    "kind": "research",
    "list": "dev",
@@ -6734,6 +6940,7 @@
   {
    "id": "octadraw",
    "name": "OctaDraw",
+   "summary": "A browser pixel editor for the Octatrack's screen that exports the drawing as code for a firmware module.",
    "author": "nordseele",
    "kind": "tool",
    "list": "dev",
@@ -6766,6 +6973,7 @@
   {
    "id": "octa-bt-pt",
    "name": "octa-bt-pt",
+   "summary": "A web tool that writes parameter defaults, such as effect settings, into your own Octatrack OS file.",
    "author": "bryantysinger",
    "kind": "mod",
    "list": "mods",
@@ -6798,6 +7006,7 @@
   {
    "id": "acidtrack-modules",
    "name": "aCiDtRacK modules",
+   "summary": "octabam modules for the Octatrack: a circuit-modelled TB-303 voice per track, Devil Fish mods, a distortion and a compressor.",
    "author": "braikomarko-hub",
    "kind": "mod",
    "list": "mods",
@@ -6830,6 +7039,7 @@
   {
    "id": "machinedrum-rasp",
    "name": "Machinedrum USR machines (RASP, KOOK, SMSH...)",
+   "summary": "User machines for the Machinedrum's MDX OS, such as RASP, KOOK and SMSH.",
    "author": "SamplesAndSnacks",
    "kind": "mod",
    "list": "mods",
@@ -6862,6 +7072,7 @@
   {
    "id": "monomachine-lab",
    "name": "Monomachine Lab",
+   "summary": "A plug-in that runs one Monomachine track's original DSP code, with its synth and effect machines.",
    "author": "Jick238",
    "kind": "emulator",
    "list": "dev",
@@ -6894,6 +7105,7 @@
   {
    "id": "maschine-md-mm",
    "name": "Maschine MD-MM",
+   "summary": "A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration.",
    "author": "sid366",
    "kind": "emulator",
    "list": "dev",
@@ -6926,6 +7138,7 @@
   {
    "id": "mddt",
    "name": "MDDT (Machinedrum Data Tool)",
+   "summary": "A browser tool for Machinedrum data over SysEx.",
    "author": "waftlord",
    "kind": "editor",
    "list": "musician",
@@ -6958,6 +7171,7 @@
   {
    "id": "mpc-tributary",
    "name": "Tributary",
+   "summary": "Plays Overbridge USB audio on Akai MPC standalone tracks; tried with a Digitone II.",
    "author": "stampman3000-jpg",
    "kind": "tool",
    "list": "musician",
@@ -6990,6 +7204,7 @@
   {
    "id": "turbomidi-cpp",
    "name": "TurboMIDI (C++)",
+   "summary": "A header-only C++ implementation of Elektron's TurboMIDI speed negotiation.",
    "author": "DatanoiseTV",
    "kind": "library",
    "list": "dev",
@@ -7022,6 +7237,7 @@
   {
    "id": "rytm-rs",
    "name": "rytm-rs / rytm-sys",
+   "summary": "Rust abstractions over the Analog Rytm's SysEx format.",
    "author": "alisomay",
    "kind": "library",
    "list": "dev",
@@ -7054,6 +7270,7 @@
   {
    "id": "a4-sound-sysex-tables",
    "name": "Analog Four sound SysEx cheatsheet",
+   "summary": "Tables of the Analog Four's sound SysEx bytes, from reverse engineering.",
    "author": "kimasendorf",
    "kind": "research",
    "list": "dev",
@@ -7086,6 +7303,7 @@
   {
    "id": "ot-tools-io",
    "name": "ot-tools-io",
+   "summary": "A Rust crate that reads and writes the Octatrack's project, bank and marker files.",
    "author": "jhw",
    "kind": "library",
    "list": "dev",
@@ -7118,6 +7336,7 @@
   {
    "id": "model-cycles-mcpst",
    "name": "Model:Cycles .mcpst format notes",
+   "summary": "Notes on the layout of the Model:Cycles preset files, with dump and compare scripts.",
    "author": "kg4zow",
    "kind": "research",
    "list": "dev",
@@ -7150,6 +7369,7 @@
   {
    "id": "plock",
    "name": "Plock (Rytm pattern editor)",
+   "summary": "A browser pattern editor for the Analog Rytm: edit trigs, parameter locks, retrigs and micro-timing in a step grid.",
    "author": "plentyofnames",
    "kind": "editor",
    "list": "musician",
@@ -7182,6 +7402,7 @@
   {
    "id": "digitakt-pattern-editor-juce",
    "name": "Digitakt Pattern Editor (JUCE)",
+   "summary": "A desktop pattern editor for the Digitakt that edits the step grid and sample locks over USB MIDI.",
    "author": "mk3stn3r",
    "kind": "editor",
    "list": "musician",
@@ -7214,6 +7435,7 @@
   {
    "id": "digitakt-reorder",
    "name": "digitakt-reorder",
+   "summary": "Reorders and de-duplicates the sample pool of a Digitakt project dump and fixes every reference to it.",
    "author": "daguilarc",
    "kind": "tool",
    "list": "musician",
@@ -7246,6 +7468,7 @@
   {
    "id": "elekprep",
    "name": "ElekPrep (elektron-sample-prep)",
+   "summary": "A browser sample prep page: trims at zero crossings, converts to 48 kHz 16-bit WAV and works out loop lengths.",
    "author": "luizvarela",
    "kind": "tool",
    "list": "musician",
@@ -7278,6 +7501,7 @@
   {
    "id": "elekprep-transfer",
    "name": "ElekPrep Transfer",
+   "summary": "A closed-source browser app that preps audio and sends it to the +Drive over Web MIDI.",
    "author": "unknown",
    "kind": "tool",
    "list": "musician",
@@ -7310,6 +7534,7 @@
   {
    "id": "digitone-2-pattern-manager",
    "name": "Digitone 2 Pattern Manager",
+   "summary": "A closed-source browser app that keeps a library of Digitone II patterns and kits and sends them back to any slot.",
    "author": "morukutsu",
    "kind": "tool",
    "list": "musician",
@@ -7342,6 +7567,7 @@
   {
    "id": "machinedrandom",
    "name": "MachineDrandom",
+   "summary": "A closed-source browser app that randomises the loaded Machinedrum kit live over Web MIDI.",
    "author": "Kerem Ergener (per altstrument)",
    "kind": "tool",
    "list": "musician",
@@ -7374,6 +7600,7 @@
   {
    "id": "say-a",
    "name": "Say A! (MCL chromatic A tool)",
+   "summary": "A browser tool that prepares and transfers samples for the Machinedrum UW, tuned for MegaCommand's chromatic mode.",
    "author": "BartBral",
    "kind": "tool",
    "list": "musician",
@@ -7406,6 +7633,7 @@
   {
    "id": "fyris-sm",
    "name": "SM (Machinedrum sample manager)",
+   "summary": "A closed-source browser sample manager for the Machinedrum UW.",
    "author": "Fyris",
    "kind": "tool",
    "list": "musician",
@@ -7438,6 +7666,7 @@
   {
    "id": "model-cycles-web-editor",
    "name": "Model:Cycles Web Editor",
+   "summary": "A browser piano-roll editor and sequencer for the Model:Cycles over Web MIDI.",
    "author": "tkawamu0622-cmd",
    "kind": "editor",
    "list": "musician",
@@ -7470,6 +7699,7 @@
   {
    "id": "bias",
    "name": "BIAS (six-oscillator percussion machine)",
+   "summary": "BIAS, a percussion machine for the Model:Cycles with six oscillators and a wavefolder.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -7502,6 +7732,7 @@
   {
    "id": "ctrl-plus",
    "name": "CTRL+ / USER CFG (Digitone mk1)",
+   "summary": "Brings the Digitone Keys' User Mode page to the regular Digitone mk1, with a page to assign the eight encoders.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -7534,6 +7765,7 @@
   {
    "id": "digichoke",
    "name": "CHOKE GROUPS (Digitone mk1)",
+   "summary": "Two choke groups for the Digitone mk1, set per track: a note fades out the other tracks of its group.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -7566,6 +7798,7 @@
   {
    "id": "digipcsound",
    "name": "PROGRAM CHANGE -> SOUND (Digitone mk1)",
+   "summary": "A MIDI program change loads the matching pool sound onto a Digitone mk1 track.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -7598,6 +7831,7 @@
   {
    "id": "digiloop",
    "name": "MIDI LOOPBACK (Digitone mk1)",
+   "summary": "An internal MIDI loopback for the Digitone mk1, so MIDI tracks can sequence and lock the synth tracks and effects.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -7630,6 +7864,7 @@
   {
    "id": "digisolo",
    "name": "SOLO & MUTE GROUPS (Digitone mk1)",
+   "summary": "Track solo and four mute groups for the Digitone mk1.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -7662,6 +7897,7 @@
   {
    "id": "digiarpmenu",
    "name": "ARP MENU (Digitone mk1)",
+   "summary": "A long FUNC + KEYBOARD press opens the ARP menu on the Digitone mk1; a quick press still toggles the arpeggiator.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -7694,6 +7930,7 @@
   {
    "id": "mezclando",
    "name": "Mezclando (transition mode for Digitakt II)",
+   "summary": "A DJ-style mix mode for the Digitakt II that brings a second pattern's tracks into the playing one, track by track.",
    "author": "Lucioic (Oicul)",
    "kind": "mod",
    "list": "mods",
@@ -7726,6 +7963,7 @@
   {
    "id": "digimod",
    "name": "digimod (Digitakt II mod builder)",
+   "summary": "A local mod builder for the Digitakt II that packs an OS file from the mods you tick and checks it before download.",
    "author": "endlea",
    "kind": "loader",
    "list": "mods",
@@ -7758,6 +7996,7 @@
   {
    "id": "digitakt-led-colors",
    "name": "Digitakt LED colours",
+   "summary": "An LED theme editor for the Digitakt mk1 with six themes, custom colours and a standby light show.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7790,6 +8029,7 @@
   {
    "id": "zibens",
    "name": "ZIBENS (drum-synth machine)",
+   "summary": "ZIBENS, a four-voice drum-synth machine for the Digitakt mk1: kick, low, snare and hats.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7822,6 +8062,7 @@
   {
    "id": "vilnis",
    "name": "VILNIS (west coast machine)",
+   "summary": "VILNIS, a west coast machine for the Digitakt mk1: a complex oscillator with FM, AM and a wavefolder.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7854,6 +8095,7 @@
   {
    "id": "undertone",
    "name": "UNDERTONE (subharmonic machine)",
+   "summary": "UNDERTONE, a subharmonic machine for the Digitakt mk1: two oscillators with two subharmonics each.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7886,6 +8128,7 @@
   {
    "id": "digiarcade",
    "name": "DigiARCADE (games)",
+   "summary": "21 games on the Digitakt mk1, many of which play along with the pattern.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7918,6 +8161,7 @@
   {
    "id": "digiwave",
    "name": "DIGIWAVE (PPG-style wavetable machine)",
+   "summary": "DIGIWAVE, a PPG-style wavetable machine for the Digitakt mk1 with two wavetable oscillators and a sub per track.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7950,6 +8194,7 @@
   {
    "id": "digitakt-fx-locks",
    "name": "FX Locks (delay and reverb locks, Digitakt)",
+   "summary": "Parameter locks on the delay and reverb of the Digitakt mk1, set from the audio tracks.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -7982,6 +8227,7 @@
   {
    "id": "digi-expression",
    "name": "MIDI Expression for the Digitakt (Digi-Expression)",
+   "summary": "Pitch bend, mod wheel, aftertouch and breath from an external keyboard for the Digitakt mk1's tracks.",
    "author": "tekomelu",
    "kind": "mod",
    "list": "mods",
@@ -8014,6 +8260,7 @@
   {
    "id": "ms-mods-yanhugman",
    "name": "Elektron Model:Samples mods (Yan Hugman)",
+   "summary": "Small mods for the Model:Samples, such as the project name on the main screen, longer sample names and a song mode.",
    "author": "YanHugman",
    "kind": "mod",
    "list": "mods",
@@ -8046,6 +8293,7 @@
   {
    "id": "modded-cycles-techno",
    "name": "Modded Cycles Techno Edition",
+   "summary": "A techno edition of Modded Cycles: 909, 808 and 606 voices, acid basses and a sampler among its added machines.",
    "author": "mbreilly (m_reilly)",
    "kind": "mod",
    "list": "mods",
@@ -8078,6 +8326,7 @@
   {
    "id": "whiplash",
    "name": "Whiplash (agent plays a Digitakt II)",
+   "summary": "An agent plugin that jams on a Digitakt II over USB MIDI: starts patterns, changes sounds and mutes tracks.",
    "author": "hejijunhao",
    "kind": "tool",
    "list": "musician",
@@ -8110,6 +8359,7 @@
   {
    "id": "dbx-k2",
    "name": "DBX-K2 (resonator kick for MDX)",
+   "summary": "DBX-K2, a resonator kick user machine with a falling pitch sweep for the Machinedrum's MDX OS.",
    "author": "MonCalamari",
    "kind": "mod",
    "list": "mods",
@@ -8142,6 +8392,7 @@
   {
    "id": "mutiny",
    "name": "MUTINY (modular sequencers for Digitone mk1)",
+   "summary": "Three generative sequencers for the Digitone mk1's synth tracks: Euclidean, Turing Machine and TB-303-style acid.",
    "author": "mbaumannn",
    "kind": "mod",
    "list": "mods",
@@ -8174,6 +8425,7 @@
   {
    "id": "dbx-dr",
    "name": "DBX-DR (dark drone for MDX)",
+   "summary": "DBX-DR, a dark drone user machine for the Machinedrum's MDX OS: three detuned saws and a sub into a ladder filter.",
    "author": "MonCalamari",
    "kind": "mod",
    "list": "mods",
@@ -8206,6 +8458,7 @@
   {
    "id": "md-webloader",
    "name": "Machinedrum WebLoader (MDX user machines)",
+   "summary": "A mobile web page that loads user machines from a library onto a Machinedrum running MDX, over Web MIDI.",
    "author": "gerdtanck",
    "kind": "tool",
    "list": "musician",
@@ -8238,6 +8491,7 @@
   {
    "id": "wtb-03-packer",
    "name": "WTB-03 Packer",
+   "summary": "A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.",
    "author": "minimal3734",
    "kind": "tool",
    "list": "musician",
@@ -8270,6 +8524,7 @@
   {
    "id": "elektron-project-companion",
    "name": "Elektron Project Companion",
+   "summary": "A Windows editor that arranges live sets from Analog Rytm MKII and Digitakt II project backups.",
    "author": "Claptom-music",
    "kind": "tool",
    "list": "musician",
@@ -8302,6 +8557,7 @@
   {
    "id": "sample-shepherd",
    "name": "sample-shepherd",
+   "summary": "Organises a sample library and syncs it to a sampler without breaking the projects that use the samples.",
    "author": "julesyoungberg",
    "kind": "tool",
    "list": "musician",
@@ -8334,6 +8590,7 @@
   {
    "id": "model-samples-battery-base",
    "name": "Model:Samples battery base",
+   "summary": "An open-hardware, 3D-printable battery base for the Model:Samples, with CAD files and a build guide.",
    "author": "malthelm",
    "kind": "research",
    "list": "dev,mods",
@@ -8366,6 +8623,7 @@
   {
    "id": "digisendfx",
    "name": "SEND FX (Digitone mk1)",
+   "summary": "More from the Digitone mk1's send effects: a new chorus, LFOs for the effect parameters and more.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -8398,6 +8656,7 @@
   {
    "id": "flex-plus",
    "name": "Flex+ (FlexBus machine)",
+   "summary": "Flex+, a machine that routes the audio inputs or other tracks into a track, with a pitch shifter and an oscilloscope.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -8430,6 +8689,7 @@
   {
    "id": "digiarp-midi",
    "name": "DigiArp MIDI (DA27)",
+   "summary": "An arpeggiator for the Digitone mk1's four MIDI tracks, controlled from the stock ARP page.",
    "author": "aleks-karachevtsev",
    "kind": "mod",
    "list": "mods",
@@ -8462,6 +8722,7 @@
   {
    "id": "octatrack-step-view",
    "name": "STEP VIEW (Octatrack step editor)",
+   "summary": "A step editor and piano-roll view for the Octatrack's eight MIDI tracks.",
    "author": "Slingdinger",
    "kind": "mod",
    "list": "mods",
@@ -8494,6 +8755,7 @@
   {
    "id": "multi-sampler",
    "name": "MULTI-SAMPLER (Octatrack multisampler)",
+   "summary": "MULTI, a multisampler machine for the Octatrack with up to eight voices on one audio track.",
    "author": "Slingdinger",
    "kind": "mod",
    "list": "mods",
@@ -8526,6 +8788,7 @@
   {
    "id": "feral",
    "name": "FERAL (nine noisy models)",
+   "summary": "FERAL, a Model:Cycles machine with nine noisy synthesis models.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -8558,6 +8821,7 @@
   {
    "id": "blast",
    "name": "BLAST (OPL2-style FM)",
+   "summary": "BLAST, a Model:Cycles machine with fourteen melodic OPL2-style FM models.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -8590,6 +8854,7 @@
   {
    "id": "punch",
    "name": "PUNCH (OPL2-style FM percussion)",
+   "summary": "PUNCH, a Model:Cycles machine with twelve OPL2-style FM percussion engines.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -8622,6 +8887,7 @@
   {
    "id": "esoterika",
    "name": "ESOTERIKA (four Digitone voices)",
+   "summary": "Extra voices and effects for the Digitone mk1 (RUIN, XTAL, VOID, CREPUS, SHRDZ), each as its own mod or all in one.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -8654,6 +8920,7 @@
   {
    "id": "filter-fx",
    "name": "Filter-FX (seven filter effects)",
+   "summary": "Seven filter-based effect modes per track for the Digitakt mk1 and Digitone mk1, from VOWEL to FLANGER.",
    "author": "DigiAlchemydsp",
    "kind": "mod",
    "list": "mods",
@@ -8686,6 +8953,7 @@
   {
    "id": "octabam2elemod",
    "name": "octabam2elemod (octabam modules as elekloader mods)",
+   "summary": "octabam's Octatrack modules repackaged as elekloader mods, so they can be picked in the elekloader shop.",
    "author": "irpina",
    "kind": "mod",
    "list": "mods",
@@ -8718,6 +8986,7 @@
   {
    "id": "eucplus",
    "name": "EUC+ (melodies for the Euclidean sequencer)",
+   "summary": "Adds generated melodies in the style of the Torso T-1 to the Digitakt II's Euclidean sequencer.",
    "author": "joesciii",
    "kind": "mod",
    "list": "mods",
@@ -8750,6 +9019,7 @@
   {
    "id": "digisophie-dn",
    "name": "Digisophie-DN (SOPHIE for the Digitone)",
+   "summary": "SOPHIE metallic percussion ported from the Digitakt mk1 to the Digitone mk1, with four models.",
    "author": "x2k77m1 (port); soejrd (Digisophie)",
    "kind": "mod",
    "list": "mods",
@@ -8782,6 +9052,7 @@
   {
    "id": "modeldigi",
    "name": "ModelDigi (Model D oscillators)",
+   "summary": "A Minimoog Model D-style oscillator section for the Digitakt mk1, with three oscillators.",
    "author": "simonjohansson",
    "kind": "mod",
    "list": "mods",
@@ -8814,6 +9085,7 @@
   {
    "id": "sidecar-mods",
    "name": "Sidecar | Expander: Rytm mods",
+   "summary": "The source of the Analog Rytm MKII OS mods that the Sidecar expander needs.",
    "author": "trigcondition",
    "kind": "mod",
    "list": "mods",
@@ -8846,6 +9118,7 @@
   {
    "id": "cyclesemu",
    "name": "CyclesEmu (Model:Cycles engine as plug-ins)",
+   "summary": "Unofficial macOS plug-ins that run the Model:Cycles' own sound engine, translated from your own OS file.",
    "author": "Jackherz",
    "kind": "tool",
    "list": "musician",
@@ -8878,6 +9151,7 @@
   {
    "id": "mono-chorus-clap",
    "name": "Mono Chorus CLAP",
+   "summary": "A small stereo chorus plug-in after the Monomachine's chorus effect, rebuilt in floating point.",
    "author": "nerazin",
    "kind": "tool",
    "list": "musician",
@@ -8910,6 +9184,7 @@
   {
    "id": "dn2-tools-depattern",
    "name": "DN2 Tools (dn2mk2 browser tools)",
+   "summary": "Browser tools for the dn2mk2 Digitone II mod, such as sending samples to the mod's sampler over USB.",
    "author": "De-Pattern",
    "kind": "tool",
    "list": "musician",
@@ -8942,6 +9217,7 @@
   {
    "id": "elkbench",
    "name": "elkbench (hardware tests as an MCP server)",
+   "summary": "A local MCP server that gives AI agents shared tools for testing Elektron units and their emulators.",
    "author": "Iced-Cream",
    "kind": "tool",
    "list": "dev",
@@ -8974,6 +9250,7 @@
   {
    "id": "sidecar-emu",
    "name": "sidecar-emu (Sidecar emulator)",
+   "summary": "An emulator of the Raspberry Pi that runs the Sidecar engine, with a stand-in for the Analog Rytm MKII.",
    "author": "Iced-Cream",
    "kind": "emulator",
    "list": "dev",
@@ -9006,6 +9283,7 @@
   {
    "id": "aeria-os",
    "name": "AERIA OS",
+   "summary": "An operating system of its own for the Octatrack MKII: a weather-driven multi-effect and a sequencer.",
    "author": "sadnoise (femifleming)",
    "kind": "mod",
    "list": "mods",
@@ -9038,6 +9316,7 @@
   {
    "id": "terrain-dn2",
    "name": "TERRAIN for Digitone II",
+   "summary": "A custom OS for the Digitone II that adds TERRAIN, a wave-terrain synth machine.",
    "author": "ycmdynp9vw-coder",
    "kind": "mod",
    "list": "mods",
@@ -9070,6 +9349,7 @@
   {
    "id": "mnm-fx-routing-dn2",
    "name": "Monomachine FX and routing for Digitone II (DN2mod fork)",
+   "summary": "A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.",
    "author": "marky1389 (kittito)",
    "kind": "mod",
    "list": "mods",
@@ -9102,6 +9382,7 @@
   {
    "id": "dn2-rift",
    "name": "RIFT (second Digitone II firmware)",
+   "summary": "RIFT, a second Digitone II firmware by the dn2mk2 author, with engines of its own.",
    "author": "De-Pattern",
    "kind": "mod",
    "list": "mods",
@@ -9134,6 +9415,7 @@
   {
    "id": "mashup-digitakt",
    "name": "MASHUP (Digitakt)",
+   "summary": "MASHUP, performance repeats for the Digitakt mk1: the trig keys replay and scramble the last seconds of the mix.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -9166,6 +9448,7 @@
   {
    "id": "gestalt-digitakt",
    "name": "GESTALT (Digitakt)",
+   "summary": "GESTALT, a master chain for the Digitakt mk1: wave-table destruction into the PUMP levelling compressor.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -9198,6 +9481,7 @@
   {
    "id": "gestalt-digitone",
    "name": "GESTALT (Digitone)",
+   "summary": "GESTALT, a master chain for the Digitone mk1: a sine wavefolder before the PUMP levelling compressor.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -9230,6 +9514,7 @@
   {
    "id": "ot-mods-hteah",
    "name": "OT MODS (Hteah)",
+   "summary": "Mods for the Octatrack MKI built on octabam, such as machines that let a track record itself and a 909-style accent.",
    "author": "Hteah",
    "kind": "mod",
    "list": "mods",
@@ -9262,6 +9547,7 @@
   {
    "id": "mds-harness",
    "name": "mds-harness (Machinedrum user machine harness)",
+   "summary": "A development harness that loads Machinedrum user machines into an emulator and plays them from a browser page.",
    "author": "bento909",
    "kind": "tool",
    "list": "dev",
@@ -9294,6 +9580,7 @@
   {
    "id": "mcl",
    "name": "MCL (MegaCommand Live)",
+   "summary": "Firmware for the MegaCommand MIDI controller: a sequencer and live performance system built around the Machinedrum.",
    "author": "Justin Mammarella",
    "kind": "tool",
    "list": "dev",
@@ -9326,6 +9613,7 @@
   {
    "id": "telos",
    "name": "telos (elekloader OS)",
+   "summary": "An elekloader build that is flashed once and then loads mods from a store on the unit at every boot.",
    "author": "elekloader",
    "kind": "loader",
    "list": "mods",
@@ -9358,6 +9646,7 @@
   {
    "id": "trig-seedr",
    "name": "trig-seedr",
+   "summary": "Pattern generators as a third TRIG page: rhythms, notes, accents and conditions from a recipe per track.",
    "author": "a1o1",
    "kind": "mod",
    "list": "mods",
@@ -9390,6 +9679,7 @@
   {
    "id": "a4mk1-arplocks",
    "name": "a4mk1-arplocks (ARP page p-locks)",
+   "summary": "Parameter locks for every control of the ARP page on the Analog Four MK1.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -9422,6 +9712,7 @@
   {
    "id": "a4mk1-mpe",
    "name": "a4mk1-mpe (MPE for the Analog Four MK1)",
+   "summary": "MPE for the poly mode of the Analog Four MK1: per-note bend, slide and pressure on the four voices.",
    "author": "ClaidArremer",
    "kind": "mod",
    "list": "mods",
@@ -9454,6 +9745,7 @@
   {
    "id": "digiarp-dt1",
    "name": "DigiArp (Digitakt arpeggiator and melody engine)",
+   "summary": "DigiArp, an arpeggiator and melody engine for the Digitakt mk1 that turns a trig into an arpeggio or an evolving phrase.",
    "author": "MatthCrn (BonVoyage ModularForms)",
    "kind": "mod",
    "list": "mods",
@@ -9486,6 +9778,7 @@
   {
    "id": "digitone-drum-mode",
    "name": "Digitone Drum Mode",
+   "summary": "Drum Mode for the Digitone mk1: a MIDI track becomes an eight-lane drum sequencer played from the trig keys.",
    "author": "morriess",
    "kind": "mod",
    "list": "mods",
@@ -9518,6 +9811,7 @@
   {
    "id": "digitone-multitrack-sequencer",
    "name": "Digitone Multitrack Sequencer",
+   "summary": "Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.",
    "author": "morriess",
    "kind": "mod",
    "list": "mods",
@@ -9550,6 +9844,7 @@
   {
    "id": "supersaw-ot",
    "name": "SuperSAW-OT",
+   "summary": "A SuperSAW machine for the Octatrack with one to seven detuned saws.",
    "author": "jokobol",
    "kind": "mod",
    "list": "mods",
@@ -9582,6 +9877,7 @@
   {
    "id": "ms-vis",
    "name": "ms-vis (Model:Samples visualizer)",
+   "summary": "An audio-reactive visualizer in one web page that follows the Model:Samples' notes, CCs and clock.",
    "author": "kirillrybin",
    "kind": "tool",
    "list": "musician",
@@ -9614,6 +9910,7 @@
   {
    "id": "flexmods",
    "name": "flexmods (Digitakt elekloader mods)",
+   "summary": "A collection of 22 mods for the Digitakt mk1, from trig modes, scenes and fills to generative sequencing.",
    "author": "ceredmeat",
    "kind": "mod",
    "list": "mods",
@@ -9646,6 +9943,7 @@
   {
    "id": "ledrum",
    "name": "LEDrum (Sidecar drum voice)",
+   "summary": "LEDrum, a drum voice for the Sidecar expander beside the Analog Rytm MKII, after the LXR-02.",
    "author": "amnmkkr",
    "kind": "mod",
    "list": "mods",
@@ -9678,6 +9976,7 @@
   {
    "id": "supermodel-redux",
    "name": "Supermodel REDUX",
+   "summary": "A modular Model:Cycles firmware built by a desktop Workbench: pick from about 30 added engines, effects and add-ons.",
    "author": "AveyCole",
    "kind": "mod",
    "list": "mods",
@@ -9710,6 +10009,7 @@
   {
    "id": "digitone2-mods-vitel2",
    "name": "Digitone II mods (vitel2)",
+   "summary": "Four small mods for the Digitone II, each its own file, installed from the elekloader shop.",
    "author": "vitel2",
    "kind": "mod",
    "list": "mods",
@@ -9742,6 +10042,7 @@
   {
    "id": "sidecar-machines",
    "name": "Sidecar community machine registry",
+   "summary": "The registry of community machines and effects for the Sidecar expander.",
    "author": "trigcondition",
    "kind": "mod",
    "list": "mods",
@@ -9774,6 +10075,7 @@
   {
    "id": "soundlab-a4-dg",
    "name": "Elektron SoundLab (Analog Four and Digitone)",
+   "summary": "A local sound library and audition app for the Analog Four MKI and Keys and the Digitone mk1.",
    "author": "Jickssa",
    "kind": "tool",
    "list": "musician",
@@ -9806,6 +10108,7 @@
   {
    "id": "t9-keyscale",
    "name": "T9-KeyScale (Digitakt mk1)",
+   "summary": "Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.",
    "author": "zambari",
    "kind": "mod",
    "list": "mods",
@@ -9838,6 +10141,7 @@
   {
    "id": "transpose-dt",
    "name": "TRANSPOSE (Digitakt mk1)",
+   "summary": "Live transpose of a Digitakt mk1 track from an overlay, picked with the trig keys.",
    "author": "ntrrptr",
    "kind": "mod",
    "list": "mods",
@@ -9870,6 +10174,7 @@
   {
    "id": "midi-loopback-dt",
    "name": "MIDI Loopback (Digitakt mk1)",
+   "summary": "An internal MIDI loopback for the Digitakt mk1: MIDI tracks control the audio tracks and the master effects.",
    "author": "ntrrptr",
    "kind": "mod",
    "list": "mods",
@@ -9902,6 +10207,7 @@
   {
    "id": "noinput-dt",
    "name": "NO INPUT (Digitakt mk1)",
+   "summary": "NO INPUT, a Digitakt mk1 machine that makes each track a self-feedback loop, like a no-input mixer.",
    "author": "ntrrptr",
    "kind": "mod",
    "list": "mods",
@@ -9934,6 +10240,7 @@
   {
    "id": "digiglide",
    "name": "DigiGlide",
+   "summary": "A Digitone II mod in which a track holds a chord and its voices glide into the next chord.",
    "author": "michaeltietjen",
    "kind": "mod",
    "list": "mods",
@@ -9966,6 +10273,7 @@
   {
    "id": "syntakt-project-bengleg",
    "name": "Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier)",
+   "summary": "Syntakt mods built on SyntHack OS: a freeze and beat repeat on the delay, a DJ filter and a drive rectifier.",
    "author": "bengleg",
    "kind": "mod",
    "list": "mods",
@@ -9998,6 +10306,7 @@
   {
    "id": "synpat",
    "name": "SynPat (Syntakt pattern manager)",
+   "summary": "Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.",
    "author": "nrdsrfr",
    "kind": "tool",
    "list": "musician",
@@ -10030,6 +10339,7 @@
   {
    "id": "multitone",
    "name": "Multitone (shared multi-boot kernel design for Digitone II firmwares)",
+   "summary": "A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.",
    "author": "w0ts",
    "kind": "research",
    "list": "dev",
@@ -10062,6 +10372,7 @@
   {
    "id": "play-dt",
    "name": "PLAY+ (Digitakt mk1)",
+   "summary": "PLAY+, nine new play modes for the ONESHOT machine of the Digitakt mk1.",
    "author": "JohanStache",
    "kind": "mod",
    "list": "mods",
@@ -10094,6 +10405,7 @@
   {
    "id": "amp-dt",
    "name": "AMP+ (Digitakt mk1)",
+   "summary": "AMP+, five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1.",
    "author": "JohanStache",
    "kind": "mod",
    "list": "mods",
@@ -10126,6 +10438,7 @@
   {
    "id": "dn2-wishes",
    "name": "DN2 WISHES",
+   "summary": "A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.",
    "author": "w0ts",
    "kind": "mod",
    "list": "mods",
@@ -10158,6 +10471,7 @@
   {
    "id": "std-showcase",
    "name": "MIDI MONITOR (elekloader std-showcase)",
+   "summary": "A MIDI monitor page written once against elekloader's standard events, so it builds for every device that maps them.",
    "author": "elekloader (irpina)",
    "kind": "mod",
    "list": "mods",
@@ -10190,6 +10504,7 @@
   {
    "id": "digitakt-mk1-qol",
    "name": "Digitakt MK1 QoL",
+   "summary": "Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.",
    "author": "sumuglitch",
    "kind": "mod",
    "list": "mods",
@@ -10222,6 +10537,7 @@
   {
    "id": "octaslice",
    "name": "OctaSlice",
+   "summary": "A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files.",
    "author": "slevental",
    "kind": "tool",
    "list": "musician",
@@ -10254,6 +10570,7 @@
   {
    "id": "ot-dpo-acid",
    "name": "ot-dpo-4ms-ensemble-folding-acid-style",
+   "summary": "An early attempt at a bass voice with a complex oscillator and an acid filter for the Octatrack; no firmware code yet.",
    "author": "seren-a",
    "kind": "mod",
    "list": "mods",
@@ -10286,6 +10603,7 @@
   {
    "id": "fracture-os",
    "name": "FRACTURE-OS",
+   "summary": "An announced custom firmware for the Digitone II; the repo has no content yet.",
    "author": "Humgic",
    "kind": "mod",
    "list": "mods",
@@ -10318,6 +10636,7 @@
   {
    "id": "digitone-ii-haddersbadders",
    "name": "Digitone-II (haddersbadders)",
+   "summary": "An empty repo whose name points at the Digitone II.",
    "author": "haddersbadders",
    "kind": "mod",
    "list": "mods",
@@ -10350,6 +10669,7 @@
   {
    "id": "dn2-pattern-commander",
    "name": "Digitone II Pattern Commander",
+   "summary": "A free, closed-source browser tool that copies and moves patterns between Digitone II projects.",
    "author": "Dissonant Witchcraft",
    "kind": "tool",
    "list": "dev",
@@ -10382,6 +10702,7 @@
   {
    "id": "model-cycles-dev-janneruohomaki",
    "name": "elektron-model-cycles-dev",
+   "summary": "An empty repo whose name points at Model:Cycles development.",
    "author": "janneruohomaki",
    "kind": "mod",
    "list": "mods",
@@ -10414,6 +10735,7 @@
   {
    "id": "octacloudz",
    "name": "Octacloudz",
+   "summary": "An announced granular effect module for the Octatrack MKII; the repo has no content yet.",
    "author": "davidecaldarola1-ship-it",
    "kind": "mod",
    "list": "mods",
@@ -10446,6 +10768,7 @@
   {
    "id": "digitone-degrader",
    "name": "Digitone Degrader",
+   "summary": "A planned lo-fi master effect for the Digitone mk1.",
    "author": "morriess",
    "kind": "mod",
    "list": "mods",
@@ -10478,6 +10801,7 @@
   {
    "id": "sidecar-mk1",
    "name": "Sidecar MK1",
+   "summary": "A website for seven digital machines for the Analog Rytm MK1; no firmware is distributed yet.",
    "author": "tmk009",
    "kind": "mod",
    "list": "mods",
@@ -10510,6 +10834,7 @@
   {
    "id": "digitn2emu",
    "name": "DigiTN2EMU",
+   "summary": "An announced Digitone II emulator for Akai MPC OS; no code yet.",
    "author": "sunskiefer",
    "kind": "emulator",
    "list": "dev",
@@ -10542,6 +10867,7 @@
   {
    "id": "syntktemu",
    "name": "SyntktEMU",
+   "summary": "An announced Syntakt emulator port; no code yet.",
    "author": "sunskiefer",
    "kind": "emulator",
    "list": "dev",
@@ -10574,6 +10900,7 @@
   {
    "id": "dn1-lab-jickssa",
    "name": "DN1-LAB 0.2.1 alpha",
+   "summary": "A repo that holds only a title; the name points at a Digitone mk1 lab build.",
    "author": "Jickssa",
    "kind": "mod",
    "list": "mods",
@@ -10606,6 +10933,7 @@
   {
    "id": "ghostbreak",
    "name": "Ghostbreak",
+   "summary": "A planned generator of drum breaks written as Octatrack projects; research notes only so far.",
    "author": "pmsorhaindo",
    "kind": "tool",
    "list": "dev",
@@ -10638,6 +10966,7 @@
   {
    "id": "heatfx-multimode",
    "name": "Analog Heat FX+ MultiMode (beta 0.1)",
+   "summary": "An announced custom firmware for the Analog Heat +FX; screenshots only so far.",
    "author": "sapfir365karat (elektronmods.com)",
    "kind": "mod",
    "list": "mods",
@@ -10670,6 +10999,7 @@
   {
    "id": "selache",
    "name": "selache (SHARC+ toolchain)",
+   "summary": "An open-source toolchain (assembler and C compiler) for the SHARC+ DSP.",
    "author": "js216 (ElekLabs keeps a fork)",
    "kind": "tool",
    "list": "dev",
@@ -10702,6 +11032,7 @@
   {
    "id": "dn-deobfuscator",
    "name": "dn-deobfuscator",
+   "summary": "Research on the Digitone II project-file format; the repo is no longer reachable.",
    "author": "zerubeus",
    "kind": "research",
    "list": "dev",
@@ -10734,6 +11065,7 @@
   {
    "id": "model-cycles-mods-100demons",
    "name": "model-cycles-mods (100demons)",
+   "summary": "A small set of Model:Cycles mod packages with almost no description.",
    "author": "100demons",
    "kind": "mod",
    "list": "mods",
@@ -10766,6 +11098,7 @@
   {
    "id": "soundedit-audiofile",
    "name": "SoundEdit (Audiofile Engineering)",
+   "summary": "A paid, closed-source macOS audio editor and sample manager with support for Elektron devices.",
    "author": "Audiofile Engineering",
    "kind": "tool",
    "list": "dev",

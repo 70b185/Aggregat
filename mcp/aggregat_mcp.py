@@ -279,13 +279,13 @@ def find_projects(query: str = None, device: str = None, kind: str = None, teste
     """Catalogued projects. kind: mod|firmware|loader|emulator|editor|tool|research|library; tested: unit|partly|emulator|not-stated."""
     slug = dev_slug(device)
     dc, da = dev_clause("devices", slug)
-    sql, args = f"SELECT id, name, author, kind, status, tested, base_os, version, devices, repo, notes FROM projects WHERE 1=1{dc}", list(da)
+    sql, args = f"SELECT id, name, summary, author, kind, status, tested, base_os, version, devices, repo, notes FROM projects WHERE 1=1{dc}", list(da)
     if kind:
         sql += " AND kind = ?"; args.append(kind)
     if tested:
         sql += " AND COALESCE(tested,'not-stated') = ?"; args.append(tested)
     for w in (query or "").split():
-        sql += " AND (name || ' ' || COALESCE(notes,'') || ' ' || COALESCE(author,'') || ' ' || id) LIKE ?"; args.append(f"%{w}%")
+        sql += " AND (name || ' ' || COALESCE(summary,'') || ' ' || COALESCE(notes,'') || ' ' || COALESCE(author,'') || ' ' || id) LIKE ?"; args.append(f"%{w}%")
     sql += " ORDER BY COALESCE(pushed, last_activity) DESC LIMIT ?"; args.append(max(1, min(int(limit or 30), 200)))
     found = rows(sql, *args)
     return {"count": len(found), "projects": found}

@@ -79,6 +79,9 @@ def list_of(s):
 
 
 # ---------------------------------------------------------------- facts from the prose
+WEAK_TAGS = {"doc", "?"}
+
+
 def extract_facts(path):
     rel = path.relative_to(ROOT).as_posix()
     lines = path.read_text(encoding="utf-8").split("\n")
@@ -103,8 +106,11 @@ def extract_facts(path):
             head_keys = KEYS.findall(head_text)
             keys = set(KEYS.findall(body)) | set(head_keys) | sec["keys"]
             keys = sorted(keys or file_keys)
-            # evidence: the bullet's own tag, else a tag in the section's prose, its headings, or the file intro
-            evid = sorted(set(EVID.findall(body)) or sec["evid"] or set(EVID.findall(head_text)) or file_evid)
+            # evidence: the bullet's own tag, else a tag in the section's prose or its headings, else a weak tag
+            # ([doc], [?]) from the file intro. [hw] and [emu] are never taken from the intro: there they are usually
+            # a legend ("results marked [hw] ran on a unit"), and the audit of 2026-12-08 found facts from a cycle
+            # model exported as [hw] that way. Such a fact is exported untagged and shows in WEAK-EVIDENCE.md.
+            evid = sorted(set(EVID.findall(body)) or sec["evid"] or set(EVID.findall(head_text)) or (file_evid & WEAK_TAGS))
             devs = FILE_DEVICE.get(path.name) or devices_in(text + " " + head_text)
             if len(text) > 25:
                 facts.append({

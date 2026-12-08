@@ -8,16 +8,16 @@ Data checked 2026-12-08, research snapshot `f5ead08ffe21`.
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~6,709 | [digitakt.md](digitakt.md) | ~23,830 | 112 | 3 | 0 |
-| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~7,798 | [digitakt-2.md](digitakt-2.md) | ~91,375 | 490 | 24 | 2 |
+| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~7,798 | [digitakt-2.md](digitakt-2.md) | ~91,422 | 490 | 24 | 2 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~6,703 | [digitone.md](digitone.md) | ~24,540 | 106 | 9 | 1 |
-| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,088 | [digitone-2.md](digitone-2.md) | ~134,987 | 641 | 66 | 12 |
+| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,088 | [digitone-2.md](digitone-2.md) | ~135,010 | 641 | 66 | 12 |
 | Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~6,127 | [syntakt.md](syntakt.md) | ~57,276 | 285 | 27 | 4 |
 | Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,503 | [analog-heat.md](analog-heat.md) | ~17,539 | 89 | 0 | 0 |
-| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~11,118 | [octatrack.md](octatrack.md) | ~112,634 | 527 | 138 | 25 |
+| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~11,118 | [octatrack.md](octatrack.md) | ~112,650 | 527 | 138 | 25 |
 | Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~6,546 | [analog-rytm.md](analog-rytm.md) | ~61,575 | 320 | 32 | 10 |
 | Analog Four / Analog Keys | [analog-four-keys-brief.md](analog-four-keys-brief.md) | ~5,012 | [analog-four-keys.md](analog-four-keys.md) | ~18,511 | 88 | 3 | 1 |
-| Model:Cycles | [model-cycles-brief.md](model-cycles-brief.md) | ~5,251 | [model-cycles.md](model-cycles.md) | ~28,825 | 136 | 10 | 1 |
-| Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~4,277 | [model-samples.md](model-samples.md) | ~25,366 | 132 | 1 | 1 |
+| Model:Cycles | [model-cycles-brief.md](model-cycles-brief.md) | ~5,251 | [model-cycles.md](model-cycles.md) | ~28,819 | 136 | 10 | 1 |
+| Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~4,277 | [model-samples.md](model-samples.md) | ~25,360 | 132 | 1 | 1 |
 | Machinedrum (incl. UW) | [machinedrum-brief.md](machinedrum-brief.md) | ~4,438 | [machinedrum.md](machinedrum.md) | ~15,536 | 78 | 2 | 1 |
 | Monomachine | [monomachine-brief.md](monomachine-brief.md) | ~4,270 | [monomachine.md](monomachine.md) | ~15,540 | 79 | 2 | 1 |
 

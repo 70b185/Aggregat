@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [analog-four-keys.md](analog-four-keys.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [analog-four-keys.md](analog-four-keys.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -128,11 +128,13 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 2. Rules that name the Analog Four / Analog Keys
 
-- **F5** (F) Never run parsers across device generations (Digitone mk1 device ID 0x0D vs Digitone II, Analog Four gen-1 vs gen-2). `[doc]` {syxgrid} {digi-roll-studio}
+Titles only. Full text in the full pack [analog-four-keys.md](analog-four-keys.md), or ask `rules_for`.
+
+- **F5** 
 
 ## 3. Recovery and flashing
 
-- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`, [hardware/common/recovery.md:37](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L37))
+- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`)
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
@@ -140,44 +142,46 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I103** Stock Analog Four MKII 1.56 hung on its own restart after writing a new OS. Cause: the restart masks every interrupt and then waits for a serial queue that only those interrupts drain. Fix: power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power cycle. Fix checked: open. Rules: A23.
-- **I11** Uncached state in a chord oscillator slowed the UI and could crash the unit. Cause: only `0x40000000-0x43ffffff` is cached; mod state beside the effect delay lines (`0x468xxxxx`) was uncached; ~1,000 accesses per block per voice. Fix: copy state to the stack once per block, work there, write it back. Fix checked: not-stated. Rules: A48.
-- **I201** A pattern write to a blank Analog Four pattern failed its readback on the kit byte (digi-roll-studio). Cause: a blank pattern holds 0xFF as its kit reference; after a note write the unit stored 0 there. Fix: track writes now refuse a pattern with an unset kit reference before anything is sent (v0.6.0/v0.6.1). Fix checked: not-stated. Rules: F3.
+3 incidents. The 2 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [analog-four-keys.md](analog-four-keys.md); or ask `list_incidents`.
+
+- **I11** [crash] Uncached state in a chord oscillator slowed the UI and could crash the unit. Fix: copy state to the stack once per block, work there, write it back. Fix checked: not-stated. Rules: A48.
+- **I103** [crash] Stock Analog Four MKII 1.56 hung on its own restart after writing a new OS. Fix: power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power … Fix checked: open. Rules: A23.
+- [function] 1 more: I201
 
 ## 6. Open conflicts (sources disagree)
 
-- **O16** What section 8 is for: A) the Outbox 8 accessory (dnfw: the image arrived in the DN2 release that added Outbox support; an inference from timing) B) the panel MCU firmware (analog-emu)
-- **O14** Analog Rytm MKII CPU: A) rytm-fw-re: MCF5445x (`-mcpu=54455`) B) analog-emu and analog-rytm-mkii-research: MCF5441x (same entry code, CACR/ACR and peripheral blocks as the A4 MKII)
+- **O16** What section 8 is for
+- **O14** Analog Rytm MKII CPU
 
 ## 7. Open tests and tasks you could settle
 
-- **T12** (needs files, effort M) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio hardware, not PCM work on the ColdFire; and three bitstreams are exactly 54,664 bytes - Heat +FX section 1, A4 MKII section 1, and the Digitone mk1's (inside section 7, loaded by the second CPU)
+- **T12** (needs files) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio …
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **analog-emu (rytm-emu)** (emulator, wip, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
-- **sidecar-emu (Sidecar emulator)** (emulator, wip, tested: not stated) https://github.com/Iced-Cream/sidecar-emu
-- **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
-- **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (preview, downloads off); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk
-- **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
-- **a4mk1-arplocks (ARP page p-locks)** (mod, wip, tested: unit, base OS Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)) https://github.com/ClaidArremer/a4mk1-arplocks
-- **a4mk1-mpe (MPE for the Analog Four MK1)** (mod, wip, tested: unit, base OS Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)) https://github.com/ClaidArremer/a4mk1-mpe
-- **Analog Four / Keys MK1 OS 1.56 mods** (mod, wip, tested: not-stated, base OS Analog Four / Analog Keys MK1, OS 1.56 only (not MKII)) https://github.com/hugz202/AE-analog-four-mods
-- **analoghealth** (mod, wip, tested: unit, base OS Rytm MKII 1.74, A4 MKII 1.56) https://github.com/Iced-Cream/analoghealth
-- **Chopshop** (mod, active, tested: partly, base OS 1.73 (Rytm), 1.56 (Keys); not 1.74) https://github.com/bandersong/chopshop
-- **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
-- **Sidecar | Expander** (mod, wip, tested: emulator, base OS Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)) https://github.com/trigcondition/sidecar-expander
-- **Sidecar | Expander: Rytm mods** (mod, active, tested: unit, base OS Analog Rytm MKII OS 1.74 (0.5.0 has no 1.73 build; the tree still builds 1.73); Analog Four MKII (a4/)) https://github.com/trigcondition/sidecar-mods
+- **analog-emu (rytm-emu)** (emulator, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
+- **sidecar-emu (Sidecar emulator)** (emulator, tested: not stated) https://github.com/Iced-Cream/sidecar-emu
+- **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
+- **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
+- **a4mk1-arplocks (ARP page p-locks)** (mod, tested: unit, base OS Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)) https://github.com/ClaidArremer/a4mk1-arplocks
+- **a4mk1-mpe (MPE for the Analog Four MK1)** (mod, tested: unit, base OS Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)) https://github.com/ClaidArremer/a4mk1-mpe
+- **Analog Four / Keys MK1 OS 1.56 mods** (mod, tested: not-stated, base OS Analog Four / Analog Keys MK1, OS 1.56 only (not MKII)) https://github.com/hugz202/AE-analog-four-mods
+- **analoghealth** (mod, tested: unit, base OS Rytm MKII 1.74, A4 MKII 1.56) https://github.com/Iced-Cream/analoghealth
+- **Chopshop** (mod, tested: partly, base OS 1.73 (Rytm), 1.56 (Keys); not 1.74) https://github.com/bandersong/chopshop
+- **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
+- **Sidecar | Expander** (mod, tested: emulator, base OS Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware …) https://github.com/trigcondition/sidecar-expander
+- **Sidecar | Expander: Rytm mods** (mod, tested: unit, base OS Analog Rytm MKII OS 1.74 (0.5.0 has no 1.73 build; the …) https://github.com/trigcondition/sidecar-mods
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.56 (A4 MKI / Analog Keys): `Analog-Four_Analog-Keys_OS1.56.syx` `cda4459d14bfba40635440ad9dfa8fc183e5317e5e3ffa7116704f307fdf7010` (pinned by 5 catalogued repos)
-- 1.55D (A4 MKI / Analog Keys): `Analog-Four_Analog-Keys_OS1.55D.syx` `6449d1a7718371332c48081ca8ac514da76e7ff47613511b2eb00f6d4118582b` (pinned by 1 catalogued repos)
-- 1.55B (A4 MKI / Analog Keys): `Analog-Four_Analog-Keys_OS1.55B.syx` `80d9ada793aabe35adbd32bab0bad8bd6e937bcdc5008d3d08d2f657cbb5f6a6` (pinned by 1 catalogued repos)
-- 1.56 (A4 MKII): `Analog-Four_MKII_OS1.56.syx` `5aea489db3e747547f71d5e08a2d20253149fe6258defad60306402d2fc23cb5` (pinned by 5 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.56 (A4 MKI / Analog Keys): `cda4459d14bfba40635440ad9dfa8fc183e5317e5e3ffa7116704f307fdf7010`
+- 1.55D (A4 MKI / Analog Keys): `6449d1a7718371332c48081ca8ac514da76e7ff47613511b2eb00f6d4118582b`
+- 1.55B (A4 MKI / Analog Keys): `80d9ada793aabe35adbd32bab0bad8bd6e937bcdc5008d3d08d2f657cbb5f6a6`
+- 1.56 (A4 MKII): `5aea489db3e747547f71d5e08a2d20253149fe6258defad60306402d2fc23cb5`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

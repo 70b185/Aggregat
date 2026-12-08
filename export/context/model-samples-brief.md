@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [model-samples.md](model-samples.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [model-samples.md](model-samples.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -136,7 +136,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I156** The first USB OS send to a Model:Samples stalls at 0-1 % (Modded-Cycles protocol flashers). Cause: unknown; the guess is that the first reply after the MIDI ports are reopened is lost (macOS/Chrome), or that the unit answers slowly on its first start. Fix: model27 0.73 waits 2 s, reopens the ports, identifies the unit again and resends the whole file once (nothing is written before the user confirms on the unit). Fix checked: open. Rules: A11.
+1 incidents. The 0 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [model-samples.md](model-samples.md); or ask `list_incidents`.
+
+- [function] 1 more: I156
 
 ## 6. Open conflicts (sources disagree)
 
@@ -144,27 +146,27 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 7. Open tests and tasks you could settle
 
-- **H45** (stock) A Model:Samples running a Cycles OS that checks with the Cycles key refuses a Samples-signed OS file at the last block, after all packets were sent (the check covers the whole file). Test: Only with a recovery path ready (MIDI startup menu): on a Samples with such an OS, send a Samples-signed OS by USB with a tool that logs each reply; note which block gets an error, and what the screen says.
+- **H45** (stock) A Model:Samples running a Cycles OS that checks with the Cycles key refuses a Samples-signed OS file at the last block, after all packets were sent (the check covers the whole file).
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
-- **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
-- **Elektron Model:Samples mods (Yan Hugman)** (mod, released, tested: unit, base OS Model:Samples OS 1.13 only; built in Elekloader (core added automatically)) https://github.com/YanHugman/hugman-ms-mods
-- **elektron-model-tweaks** (mod, active, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
-- **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
-- **Modded Cycles** (mod, active, tested: unit, base OS 1.13) https://github.com/18nelli18/Modded-Cycles
-- **Modded Cycles Techno Edition** (mod, active, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/mbreilly/Modded_cycles_techno_edition
-- **model909** (mod, wip, tested: unit, base OS Model:Cycles OS 1.13 (also Model:Samples running the Cycles OS)) https://github.com/DMDaudio/model909
-- **ms-multi-output** (mod, active, tested: partly, base OS 1.13) https://github.com/scottmetoyer/ms-multi-output
-- **plaits-on-models** (mod, active, tested: emulator, base OS 1.13) https://github.com/DMDaudio/plaits-on-models
+- **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
+- **Elektron Model:Samples mods (Yan Hugman)** (mod, tested: unit, base OS Model:Samples OS 1.13 only; built in Elekloader (core …) https://github.com/YanHugman/hugman-ms-mods
+- **elektron-model-tweaks** (mod, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
+- **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
+- **Modded Cycles** (mod, tested: unit, base OS 1.13) https://github.com/18nelli18/Modded-Cycles
+- **Modded Cycles Techno Edition** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/mbreilly/Modded_cycles_techno_edition
+- **model909** (mod, tested: unit, base OS Model:Cycles OS 1.13 (also Model:Samples running the …) https://github.com/DMDaudio/model909
+- **ms-multi-output** (mod, tested: partly, base OS 1.13) https://github.com/scottmetoyer/ms-multi-output
+- **plaits-on-models** (mod, tested: emulator, base OS 1.13) https://github.com/DMDaudio/plaits-on-models
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.13: `model-samples_OS1.13.syx` `e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8` (pinned by 16 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.13: `e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

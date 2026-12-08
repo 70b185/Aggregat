@@ -136,8 +136,8 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I38** Low-window flash pointers boot in the emulator and hang on the unit. Cause: after the OS remaps CS0, nothing decodes the low window on hardware; the emulator maps flash at `0x0` and `0x10000000`. Fix: link and point through `0x10000000`; scan images for low pointers. Fix checked: none. Rules: A53.
-- **I143** Gearmulator's DSP56300 JIT misexecuted `cmpm` and X/Y half writes (gearmulator-md-mm). Cause: JIT code generation bugs (the interpreter was right; the `cmpm` fix came from upstream dsp56300). Fix: dsp56300 submodule moved to the fixed release branch; an interpreter-versus-JIT test for X/Y half writes was added. Fix checked: emulator. Rules: C4.
+- **I38** Low-window flash pointers boot in the emulator and hang on the unit. Cause: after the OS remaps CS0, nothing decodes the low window on hardware; the emulator maps flash at `0x0` and `0x10000000`. Fix: link and point through `0x10000000`; scan images for low pointers. Severity: no-boot. Fix checked: none. Rules: A53.
+- **I143** Gearmulator's DSP56300 JIT misexecuted `cmpm` and X/Y half writes (gearmulator-md-mm). Cause: JIT code generation bugs (the interpreter was right; the `cmpm` fix came from upstream dsp56300). Fix: dsp56300 submodule moved to the fixed release branch; an interpreter-versus-JIT test for X/Y half writes was added. Severity: none. Fix checked: emulator. Rules: C4.
 
 ## 6. Open conflicts (sources disagree)
 

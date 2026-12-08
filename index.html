@@ -443,10 +443,10 @@ const VIEWS = {
   },
   incidents: {
     rows: () => D.incidents || [],
-    hay: i => [i.id, i.group, i.title, i.unit, i.seen, i.cause, i.cause_found_by, i.fix, i.status, i.fix_checked, i.rules].join(" "),
+    hay: i => [i.id, i.group, i.title, i.unit, i.seen, i.cause, i.cause_found_by, i.fix, i.status, i.fix_checked, i.severity, i.rules].join(" "),
     dev: i => i.devices,
     ev: i => i.evidence,
-    html: (i, w) => `<div class="head"><span class="title">${esc(i.id)}</span> <span class="chip">${esc(INC_GROUP[i.group] || i.group)}</span> ${evChip(i.evidence)}
+    html: (i, w) => `<div class="head"><span class="title">${esc(i.id)}</span> <span class="chip">${esc(INC_GROUP[i.group] || i.group)}</span>${i.severity ? ` <span class="chip" title="the worst thing the incident did to a unit, as we read it">${esc(i.severity)}</span>` : ""} ${evChip(i.evidence)}
         <span class="title">${hl(esc(i.title), w)}</span> ${devChips(i.devices)}</div>
         <div class="meta">${hl(esc(i.unit), w)}</div>
         <div class="text"><b>Seen:</b> ${hl(md(i.seen, "hardware/INCIDENTS.md"), w)}</div>

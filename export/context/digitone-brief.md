@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [digitone.md](digitone.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [digitone.md](digitone.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -128,12 +128,14 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 2. Rules that name the Digitone (MKI) / Digitone Keys
 
-- **D10** (D) Disclose AI-generated code the way DT-FM does ("largely AI-generated, not proofread"). Not a technical rule, but readers decide on risk from it. `[doc]` {dt-fm} D10b. Device-specific core rules (elekloader ADAPTING.md, 2026-10): Digitakt II has no render events (audio runs on the DSP) - subscribe only `.run` code to `ev_key`/`ev_enc` before the first tick; Digitone II has no `.fast` code (such mods are refused), remote panel input uses `core_keys_set`/`core_keys_clear`, SysEx uses `ev_sysex`, SHARC mods run at the master output in 32-sample blocks at 48 kHz with a 428-byte stack; RAM budgets: Digitakt mk1 128 KB (256 KB with core 4.0) plus 2,304 B fast SRAM, Analog Rytm MKII 128 KB and no fast SRAM; Digitone mk1 core 4.1.1 changed SETTINGS-row allocation (before it two rows could stall a first boot); each feature needs a minimum core version in `resources.core`. `[doc]` {elekloader-adapting}
-- **F5** (F) Never run parsers across device generations (Digitone mk1 device ID 0x0D vs Digitone II, Analog Four gen-1 vs gen-2). `[doc]` {syxgrid} {digi-roll-studio}
+Titles only. Full text in the full pack [digitone.md](digitone.md), or ask `rules_for`.
+
+- **D10** Disclose AI-generated code
+- **F5** 
 
 ## 3. Recovery and flashing
 
-- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`, [hardware/common/recovery.md:37](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L37))
+- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`)
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
@@ -141,96 +143,92 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I118** Card-loaded mods copied stock bytes the flashed build had already patched (Digitone mk1, Octatrack). Cause: a loader that fills a mod's replayed stock instructions from the running OS reads the flashed core's or companions' patches instead; the OS also changes some image data before the load point (1,238 bytes on the Digitone from `0x4018fefc`; Octatrack data in `0x400b9000..0x400e2324`). Fix: the build descriptor carries a stock shadow of every range the flashed build writes (ABI 1.2), and the core keeps a copy of the OS image made before the OS runs. Fix checked: unit. Rules: A69.
-- **I136** One held key with the sequencer stopped played a run of different notes (DigiArp MIDI, Digitone mk1). Cause: ruled out: hook arguments, interleaved DIN bytes (the send routine masks interrupts), release with a different note, ARP page vs engine bytes, the engine maths. Suspects: sequencer notes left after STOP; a release path (release-all `0x4003bc0e`) that bypasses the note-off hook; the worker sharing RTOS priority 1 with a stock task, making timing cases likelier on a unit than in the emulator. Fix: none known; a proposed guard clears the track's engine notes while stopped with no keys held. Fix checked: open. Rules: C11.
-- **I141** Drum Mode's lane strip disappeared on page switches (Digitone mk1). Cause: unknown; suspected stock repainting the whole page after the mod drew, while the mod redraws only on a change. Fix: proposed: redraw whenever the shown page changes. Fix checked: unit. Rules: C11.
-- **I193** Drum Mode kept the trig keys from the stock SCALE menu and covered the PTN/BANK LEDs (Digitone mk1). Cause: Drum Mode handed the trig keys back to the stock only while PTN or BANK was held, the pattern/bank select was open or a chain's key was held; the SCALE menu was not on that list, and its LED painting ignored all of these states. The emulator tests did not cover either case. Fix: 0.10.1 leaves the trig key LEDs to the stock in those states; 0.10.2 leaves the trig keys and their LEDs to the stock while the SCALE menu is open. `test_stock_keys.py` grew from 25 to 33 checks. Fix checked: unit. Rules: A59.
-- **I194** A MIDI track showed "Drum Mode off" and then could not be used (Drum Mode 0.10). Cause: not a bug. The stock keeps the last page open across a track change, so the DRUM page of a Drum Mode track stayed on screen on a MIDI track without Drum Mode, which ignored its knobs and gave no hint how to leave it. {drum-mode-1125} Fix: the DRUM page now reads DRUM MODE IS OFF on such tracks, and the MANUAL's troubleshooting explains it. Fix checked: none. Rules: C11.
-- **I211** Drum Mode's page counters and running light looked wrong on the unit (Digitone mk1). Cause: the stock counts a mod page in the LFO group when it numbers pages; the half-step blink, which the emulator could not judge. Fix: 0.10.5 writes the whole title bar and its own counter; 0.10.6 lights the step red for the whole step, as the stock playhead does. Fix checked: unit. Rules: A59.
-- **I217** A pattern reload brought back the wrong Drum Mode kit (Digitone mk1, Drum Mode 0.10.6). Cause: a pattern keeps only its kit's number in the mod's project block, and kits were edited in place, shared and freed, so the kit a saved pattern pointed to could change or be reused after the save. Core also reported the reload before the stock's own checks, and 0.10 let go of the kits at once, so even a reload the stock refused ("Prj must be re-saved!") lost the pattern's kit. Fix: 0.11.0 pins the kits of the last 8 saved pattern tracks (never edited in place: an edit makes a copy; the oldest pin goes with `PINS FULL`), cuts the kit limit from 10 to 8 to make room, and swaps the kits only once the pattern has been read back. A 0.10 project's ninth and tenth kit are dropped. Fix checked: emulator. Rules: A95.
-- **I153** Live-recorded beats went into pattern A01: every emulator test had run on A01 (Drum Mode 0.8/0.8.1). Cause: the project holds one set of track edit objects per pattern (128 sets `0x38c` apart); 0.8 always wrote through A01's set, 0.8.1 through A01's or A02's, so on H02 the beats went into A01. Found with three debug builds that printed the playback path's view on the unit's screen, then by hooking the stock trig setter in digiemu on the same pattern. Fix: 0.8.2 uses the active pattern's own set (checked by its data pointer, all 128 searched otherwise); a test now records on H02. Fix checked: unit. Rules: A79.
-- **I45** Recovery used on a Digitone MK1 after a logo hang. Cause: the build. Fix: startup menu; not EMPTY RESET or FACTORY RESET. Fix checked: none. Rules: A2,A36.
+9 incidents. The 2 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitone.md](digitone.md); or ask `list_incidents`.
+
+- **I45** [no-boot] Recovery used on a Digitone MK1 after a logo hang. Fix: startup menu; not EMPTY RESET or FACTORY RESET. Fix checked: none. Rules: A2,A36.
+- **I118** [crash] Card-loaded mods copied stock bytes the flashed build had already patched (Digitone mk1, Octatrack). Fix: the build descriptor carries a stock shadow of every range the flashed build writes (ABI 1.2), and the core keeps a copy of the OS image made before the OS runs. Fix checked: unit. Rules: A69.
+- [function] 7 more: I136, I141, I153, I193, I194, I211, I217
 
 ## 6. Open conflicts (sources disagree)
 
-- **O53** Is Digitone mk1 DDR from `0x44000000` free for an effect's bulk buffer under core-dn1 5.4?: A) yes: DigiSwarm 0.2.0 declares `0x44000000-0x45b00000`, and Modwerk builds it on core 5.4 {modwerk-1128} B) no: core-dn1 5.4's `core_stock_info` copies the OS image to `0x44200000` (digitone.md)
+- **O53** Is Digitone mk1 DDR from `0x44000000` free for an effect's bulk buffer under core-dn1 5.4?
 
 ## 7. Open tests and tasks you could settle
 
-- **H63** (probe) The stock Digitone mk1 (OS 1.44) bank select swallows the release of the trig key used to pick a bank, as digiemu shows; Drum Mode 0.9.2 works around it with a 1.5 s timeout. Test: With a key-event logger build, press BANK + trig 9 and release: does a release event arrive? If it does, it is a digiemu artefact.
-- **H38** (build) The Digitone mk1 trig-key LED palette indices 2 dark, 3 red, 5 dim red, 20 white, 21 dim white (from digiemu's copy of the panel's colour table) give those colours on a unit. Test: Set each index with the setter `0x40016e62` on a unit and compare with the stock trig and dim-white LEDs.
-- **H43** (build) The Drum Mode UI hang (Mod Menu opened with YES right after releasing the track key, after trig key 1 with Drum Mode off) is an emulator artefact and does not happen on a unit. Test: Run the same key sequence on a unit with Drum Mode 0.8; check YES/NO/page keys in the Mod Menu.
-- **H39** (build) On a Digitone mk1 (OS 1.44), a mod page inserted right after MIDI page 20 (MIDI Source) breaks FUNC + push A (CHAN enable) on a unit too, as measured in digiemu. Test: Build with the extra page after 20, try FUNC + push A on a MIDI track's SRC page.
-- **T3** (needs unit + a USB mod, effort M) Test rule A39 (no EP0 stage of a multiple of 64 bytes) on a small box with a vendor request. The DT2 has the same EHCI-style controller with EP0 max packet 64 and its own EP0 vendor requests (digikit 42), so it is the best candidate
-- **T12** (needs files, effort M) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio hardware, not PCM work on the ColdFire; and three bitstreams are exactly 54,664 bytes - Heat +FX section 1, A4 MKII section 1, and the Digitone mk1's (inside section 7, loaded by the second CPU)
+- **H63** (probe) The stock Digitone mk1 (OS 1.44) bank select swallows the release of the trig key used to pick a bank, as digiemu shows; Drum Mode 0.9.2 works around it with a 1.5 s timeout.
+- **H38** (build) The Digitone mk1 trig-key LED palette indices 2 dark, 3 red, 5 dim red, 20 white, 21 dim white (from digiemu's copy of the panel's colour table) give those colours on a unit.
+- **H43** (build) The Drum Mode UI hang (Mod Menu opened with YES right after releasing the track key, after trig key 1 with Drum Mode off) is an emulator artefact and does not happen on a unit.
+- **H39** (build) On a Digitone mk1 (OS 1.44), a mod page inserted right after MIDI page 20 (MIDI Source) breaks FUNC + push A (CHAN enable) on a unit too, as measured in digiemu.
+- **T3** (needs unit + a USB mod) Test rule A39 (no EP0 stage of a multiple of 64 bytes) on a small box with a vendor request. The DT2 has the same EHCI-style controller with EP0 max packet 64 and its own EP0 vendor requests …
+- **T12** (needs files) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio …
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **digiemu** (emulator, stable, tested: not stated, base OS firmware from the forum's firmware list; one user reports it needs 1.43) https://github.com/elekloader/digiemu
-- **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
-- **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (preview, downloads off); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk
-- **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
-- **ARP MENU (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digiarpmenu
-- **CHOKE GROUPS (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 3.1 or later) https://github.com/irpina/digichoke
-- **CTRL+ / USER CFG (Digitone mk1)** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44; core-dn1 4.0) https://github.com/DigiAlchemydsp/CTRL-PLUS
-- **DigiAlchemy GamePack Vol.1** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1
-- **DigiArp MIDI (DA27)** (mod, beta, tested: unit, base OS Digitone mk1 OS 1.44; elekloader core 4.1.1 + seq-events 0.1) https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator
-- **DigiCandy** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiCandy
-- **DigiChroma** (mod, pre-release, tested: emulator, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2; source option DIGITONE needs unreleased core-dn1 3.3)) https://github.com/irpina/digichroma
-- **DigiCosm** (mod, pre-release, tested: unit, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2), checked in digikit's emulator) https://github.com/irpina/digicosm
-- **DigiHalo** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihalo
-- **digihealth** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys OS 1.43 (1.1, SYSTEM INFO only)) https://github.com/elekloader/digihealth
-- **DigiHoard** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihoard
-- **DigiPrism** (mod, wip, tested: unit, base OS Digitone mk1 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiprism
-- **DigiReel** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digireel
-- **DIGISEQ (Digitone)** (mod, wip, tested: unit, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digiseq
-- **DIGISNAKE (Digitone)** (mod, unreachable, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digisnake
-- **Digisophie-DN (SOPHIE for the Digitone)** (mod, unreachable, tested: unit, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/x2k77m1/digisophie-dn
-- **DigiSplash** (mod, unlabeled, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiSplash
-- **DigiSwarm** (mod, wip, tested: unit, base OS Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiswarm
-- **digitables** (mod, released, tested: partly, base OS Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys same OS file, untried) https://github.com/irpina/digitables
-- **DigiTide** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitide
-- **Digitone arp modifications** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/scotblock/digitone-arp-mod
-- **Digitone Degrader** (mod, unreachable, tested: not stated) https://github.com/morriess/Digitone-Degrader
-- **Digitone Drum Mode** (mod, beta, tested: partly, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later (the build pins 5.4) and seq-events) https://github.com/morriess/Digitone-Drum-Mode
-- **Digitone Multitrack Sequencer** (mod, beta, tested: emulator, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later and seq-events) https://github.com/morriess/Digitone-Multitrack-Sequencer
-- **DigiTriad** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitriad
-- **DIRECT JUMP (Digitone)** (mod, wip, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/ClaidArremer/digitone-directjump
-- **DN1-LAB 0.2.1 alpha** (mod, unverified, tested: not stated) https://github.com/Jickssa/DN1-LAB-0.2.1-alpha
-- **DRUM+ (FM drum machine for Digitone mk1)** (mod, released, tested: unit, base OS Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and machines companion 0.2)) https://github.com/DigiAlchemydsp/DRUM-PLUS
-- **ESOTERIKA (four Digitone voices)** (mod, active, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/ESOTERIKA
-- **Filter+ (13 filter types)** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
-- **Filter-FX (seven filter effects)** (mod, active, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
-- **Flex+ (FlexBus machine)** (mod, active, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); Digitakt mk1 OS 1.54 (core 4.0 + machine-pages 1.1)) https://github.com/DigiAlchemydsp/Flex-Plus
-- **GESTALT (Digitone)** (mod, wip, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (1.43 untested), elekloader core-dn1 4.0 or later) https://github.com/ClaidArremer/digitone-gestalt
-- **LFOX** (mod, unreachable, tested: unit, base OS Digitone mk1 / Keys OS 1.44 only; elekloader core-dn1 4.0) https://github.com/x2k77m1/lfox
-- **MIDI LOOPBACK (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digiloop
-- **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
-- **MUTINY (modular sequencers for Digitone mk1)** (mod, active, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/mbaumannn/mutiny
-- **OB-1 (elektrob-1)** (mod, wip, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
-- **PHREAKOID** (mod, unreachable, tested: unit, base OS Digitone mk1) https://github.com/x2k77m1/phreakoid
-- **plock2sound** (mod, unreachable, tested: not-stated, base OS 1.43 (Digitone mk1 and Keys)) https://github.com/AvroraPolnareff/plock2sound
-- **PROGRAM CHANGE -> SOUND (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digipcsound
-- **PUMP (Digitone)** (mod, wip, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-pump
-- **RingTone (master ring mod / wavefold / EQ)** (mod, wip, tested: unit, base OS Digitone mk1 / Digitone Keys OS 1.43) https://github.com/DigiAlchemydsp/RingTone
-- **SampleTone** (mod, unreachable, tested: not-stated, base OS Digitone mk1 / Keys OS 1.44) https://github.com/x2k77m1/sampletone
-- **SAY IT** (mod, wip, tested: emulator, base OS Digitone mk1, Digitakt mk1) https://github.com/DigiAlchemydsp/sayit
-- **SEND FX (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/irpina/digisendfx
-- **SOLO & MUTE GROUPS (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digisolo
-- **taktone** (mod, wip, tested: not-stated, base OS Digitakt 1.53/1.54 on Digitone mk1 hardware) https://github.com/water-feature/taktone
-- **Tone+FX** (mod, wip, tested: unit, base OS Digitone mk1 + Keys OS 1.44 (core-dn1 4.1); Digitakt mk1 OS 1.54 (core-4.0.1, shipped with the release)) https://github.com/DigiAlchemydsp/Tone-FX
-- **Vampire Manga OS** (mod, beta, tested: not-stated) https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG
-- **VAWT** (mod, unreachable, tested: unit, base OS Digitone mk1 / Keys OS 1.43, 1.44) https://github.com/x2k77m1/VAWT
-- **x0x (808/909 kick machines)** (mod, wip, tested: not-stated, base OS Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 (Digitakt II not supported)) https://github.com/simonjohansson/x0x
+- **digiemu** (emulator, tested: not stated, base OS firmware from the forum's firmware list; one user reports …) https://github.com/elekloader/digiemu
+- **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
+- **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
+- **ARP MENU (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 …) https://github.com/irpina/digiarpmenu
+- **CHOKE GROUPS (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 3.1 or later) https://github.com/irpina/digichoke
+- **CTRL+ / USER CFG (Digitone mk1)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44; core-dn1 4.0) https://github.com/DigiAlchemydsp/CTRL-PLUS
+- **DigiAlchemy GamePack Vol.1** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1
+- **DigiArp MIDI (DA27)** (mod, tested: unit, base OS Digitone mk1 OS 1.44; elekloader core 4.1.1 + seq-events 0.1) https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator
+- **DigiCandy** (mod, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiCandy
+- **DigiChroma** (mod, tested: emulator, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2; source option …) https://github.com/irpina/digichroma
+- **DigiCosm** (mod, tested: unit, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2), checked in …) https://github.com/irpina/digicosm
+- **DigiHalo** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihalo
+- **digihealth** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys …) https://github.com/elekloader/digihealth
+- **DigiHoard** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihoard
+- **DigiPrism** (mod, tested: unit, base OS Digitone mk1 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiprism
+- **DigiReel** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digireel
+- **DIGISEQ (Digitone)** (mod, tested: unit, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digiseq
+- **DIGISNAKE (Digitone)** (mod, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digisnake
+- **Digisophie-DN (SOPHIE for the Digitone)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/x2k77m1/digisophie-dn
+- **DigiSplash** (mod, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiSplash
+- **DigiSwarm** (mod, tested: unit, base OS Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 …) https://github.com/irpina/digiswarm
+- **digitables** (mod, tested: partly, base OS Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys …) https://github.com/irpina/digitables
+- **DigiTide** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitide
+- **Digitone arp modifications** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/scotblock/digitone-arp-mod
+- **Digitone Degrader** (mod, tested: not stated) https://github.com/morriess/Digitone-Degrader
+- **Digitone Drum Mode** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or …) https://github.com/morriess/Digitone-Drum-Mode
+- **Digitone Multitrack Sequencer** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or …) https://github.com/morriess/Digitone-Multitrack-Sequencer
+- **DigiTriad** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitriad
+- **DIRECT JUMP (Digitone)** (mod, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/ClaidArremer/digitone-directjump
+- **DN1-LAB 0.2.1 alpha** (mod, tested: not stated) https://github.com/Jickssa/DN1-LAB-0.2.1-alpha
+- **DRUM+ (FM drum machine for Digitone mk1)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and …) https://github.com/DigiAlchemydsp/DRUM-PLUS
+- **ESOTERIKA (four Digitone voices)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/ESOTERIKA
+- **Filter+ (13 filter types)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
+- **Filter-FX (seven filter effects)** (mod, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
+- **Flex+ (FlexBus machine)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); …) https://github.com/DigiAlchemydsp/Flex-Plus
+- **GESTALT (Digitone)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (1.43 untested), elekloader …) https://github.com/ClaidArremer/digitone-gestalt
+- **LFOX** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44 only; elekloader core-dn1 4.0) https://github.com/x2k77m1/lfox
+- **MIDI LOOPBACK (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 …) https://github.com/irpina/digiloop
+- **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
+- **MUTINY (modular sequencers for Digitone mk1)** (mod, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/mbaumannn/mutiny
+- **OB-1 (elektrob-1)** (mod, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
+- **PHREAKOID** (mod, tested: unit, base OS Digitone mk1) https://github.com/x2k77m1/phreakoid
+- **plock2sound** (mod, tested: not-stated, base OS 1.43 (Digitone mk1 and Keys)) https://github.com/AvroraPolnareff/plock2sound
+- **PROGRAM CHANGE -> SOUND (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 …) https://github.com/irpina/digipcsound
+- **PUMP (Digitone)** (mod, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-pump
+- **RingTone (master ring mod / wavefold / EQ)** (mod, tested: unit, base OS Digitone mk1 / Digitone Keys OS 1.43) https://github.com/DigiAlchemydsp/RingTone
+- **SampleTone** (mod, tested: not-stated, base OS Digitone mk1 / Keys OS 1.44) https://github.com/x2k77m1/sampletone
+- **SAY IT** (mod, tested: emulator, base OS Digitone mk1, Digitakt mk1) https://github.com/DigiAlchemydsp/sayit
+- **SEND FX (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/irpina/digisendfx
+- **SOLO & MUTE GROUPS (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 …) https://github.com/irpina/digisolo
+- **taktone** (mod, tested: not-stated, base OS Digitakt 1.53/1.54 on Digitone mk1 hardware) https://github.com/water-feature/taktone
+- **Tone+FX** (mod, tested: unit, base OS Digitone mk1 + Keys OS 1.44 (core-dn1 4.1); Digitakt mk1 …) https://github.com/DigiAlchemydsp/Tone-FX
+- **Vampire Manga OS** (mod, tested: not-stated) https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG
+- **VAWT** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.43, 1.44) https://github.com/x2k77m1/VAWT
+- **x0x (808/909 kick machines)** (mod, tested: not-stated, base OS Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 …) https://github.com/simonjohansson/x0x
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.44: `Digitone_and_Digitone_Keys_OS1.44.syx` `d4f200d04484333d82822db7744e6484d0def8f2db8ddf55ee2b780cc13c9659` (pinned by 26 catalogued repos)
-- 1.43: `Digitone_and_Digitone_Keys_OS1.43.syx` `c5a54cc05b921f2e4bd814834c5365c2a5aa01d7772a9a2961fac1c3095bf9aa` (pinned by 18 catalogued repos)
-- 1.42: `Digitone_and_Digitone_Keys_OS1.42.syx` `0de87bf55e6bc48bebef5479e0d054f262fb7a0c7f81052dbd195d38569fdfda` (pinned by 2 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.44: `d4f200d04484333d82822db7744e6484d0def8f2db8ddf55ee2b780cc13c9659`
+- 1.43: `c5a54cc05b921f2e4bd814834c5365c2a5aa01d7772a9a2961fac1c3095bf9aa`
+- 1.42: `0de87bf55e6bc48bebef5479e0d054f262fb7a0c7f81052dbd195d38569fdfda`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

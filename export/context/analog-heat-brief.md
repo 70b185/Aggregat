@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [analog-heat.md](analog-heat.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [analog-heat.md](analog-heat.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -128,11 +128,11 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 3. Recovery and flashing
 
-- [doc] Two upgrade paths: from within the OS (Transfer, DROP page, confirm with YES on the device; devices whose OS does not fully support Transfer are sent to the LEGACY OS UPGRADE page) and from the Startup Menu (device's MIDI port, not USB; hold FUNC while powering on; TRIG 4 = OS UPGRADE; Transfer in LEGACY OS UPGRADE mode). `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} (`recovery#67684a45`, [hardware/common/recovery.md:28](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L28))
-- [doc] "Some upgrades also upgrade the bootstrap" right after the first restart; do not turn the power off then. `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} {elektron-heat-fx-notes} (`recovery#065677fb`, [hardware/common/recovery.md:29](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L29))
-- [doc] Downgrading is not supported and is at the user's own risk; user content may be lost. `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} (`recovery#258d6d79`, [hardware/common/recovery.md:30](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L30))
-- [doc] Digitakt II, first reboot after upgrading to OS 1.15: a file-system integrity check (up to a minute). On errors: back up all projects and samples with Transfer, SETTINGS > SYSTEM > FORMAT +DRIVE (tick SAMPLES), re-import. `[doc]` {elektron-dt2-notes} (`recovery#00f8aff4`, [hardware/common/recovery.md:31](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L31))
-- [doc] Heat +FX: in-OS path is SETTINGS > SYSTEM > OS UPGRADE with the file sent through MIDI In or USB MIDI In; the startup path takes MIDI In only. `[doc]` {elektron-heat-fx-notes} (`recovery#2a7bab5e`, [hardware/common/recovery.md:32](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L32))
+- [doc] Two upgrade paths: from within the OS (Transfer, DROP page, confirm with YES on the device; devices whose OS does not fully support Transfer are sent to the LEGACY OS UPGRADE page) and from the Startup Menu (device's MIDI port, not USB; hold FUNC while powering on; TRIG 4 = OS UPGRADE; Transfer in LEGACY OS UPGRADE mode). `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} (`recovery#67684a45`)
+- [doc] "Some upgrades also upgrade the bootstrap" right after the first restart; do not turn the power off then. `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} {elektron-heat-fx-notes} (`recovery#065677fb`)
+- [doc] Downgrading is not supported and is at the user's own risk; user content may be lost. `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} (`recovery#258d6d79`)
+- [doc] Digitakt II, first reboot after upgrading to OS 1.15: a file-system integrity check (up to a minute). On errors: back up all projects and samples with Transfer, SETTINGS > SYSTEM > FORMAT +DRIVE (tick SAMPLES), re-import. `[doc]` {elektron-dt2-notes} (`recovery#00f8aff4`)
+- [doc] Heat +FX: in-OS path is SETTINGS > SYSTEM > OS UPGRADE with the file sent through MIDI In or USB MIDI In; the startup path takes MIDI In only. `[doc]` {elektron-heat-fx-notes} (`recovery#2a7bab5e`)
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
@@ -148,26 +148,26 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 7. Open tests and tasks you could settle
 
-- **H5** (stock) Overbridge rejects a modified OS whose container version field differs from stock (shown on the DN2, Digiwerk OB01). Test: No new flash needed if you already have builds: does Overbridge connect to a build whose version field was changed, and to one where it was kept?
-- **H18** (stock) The Heat +FX answers the screen request (RPC framing `F0 00 20 3C 10 00`), as the Heat MKII does, so its screen can be mirrored and read without a mod. Test: Open Elek View (bluesgl.github.io/Elek_View) with nothing else on the MIDI port, select the unit, Start.
-- **H16** (build) Heat +FX builds need a cold-start test like other ColdFire units: a startup change can pass quick restarts and fail after minutes off (A40). Test: For the next startup-touching build: power off for 10 minutes before judging.
-- **H17** (build) Code costs on the Heat +FX follow the DT1's ColdFire lessons (EMAC mode switches, D16 hot-path hooks), since both run audio on an MCF5441x ColdFire. Test: Measure an audio-ISR hook with and without a MACSR switch per block.
-- **T10** (needs unit, effort M) Port a DMA-timer load probe (digihealth / A4 0011-style) to the Heat +FX and measure all FX on
-- **T11** (needs files, effort S) Unpack the MKI and MKII OS files: sections, container, CPU (peripheral census), any DSP section
-- **T12** (needs files, effort M) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio hardware, not PCM work on the ColdFire; and three bitstreams are exactly 54,664 bytes - Heat +FX section 1, A4 MKII section 1, and the Digitone mk1's (inside section 7, loaded by the second CPU)
+- **H5** (stock) Overbridge rejects a modified OS whose container version field differs from stock (shown on the DN2, Digiwerk OB01).
+- **H18** (stock) The Heat +FX answers the screen request (RPC framing `F0 00 20 3C 10 00`), as the Heat MKII does, so its screen can be mirrored and read without a mod.
+- **H16** (build) Heat +FX builds need a cold-start test like other ColdFire units: a startup change can pass quick restarts and fail after minutes off (A40).
+- **H17** (build) Code costs on the Heat +FX follow the DT1's ColdFire lessons (EMAC mode switches, D16 hot-path hooks), since both run audio on an MCF5441x ColdFire.
+- **T10** (needs unit) Port a DMA-timer load probe (digihealth / A4 0011-style) to the Heat +FX and measure all FX on
+- **T11** (needs files) Unpack the MKI and MKII OS files: sections, container, CPU (peripheral census), any DSP section
+- **T12** (needs files) Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. Leads: on the Rytm MKII, sample bit reduction is a command word sent to the external audio …
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **Analog Heat FX+ MultiMode (beta 0.1)** (mod, unverified, tested: not stated)
+- **Analog Heat FX+ MultiMode (beta 0.1)** (mod, tested: not stated)
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.02 (+FX): `Analog-Heat+FX_OS1.02.syx` `85abe773c9e2284cd1b2aaaf1f599ec0f800f56f4b34127214fe998f1a2cfe63` (pinned by 1 catalogued repos)
-- 1.22 (MKII): `Analog-Heat_MKII_OS1.22.syx` `5401d6286a9a79366e6ed4bc0e1f9c849aa39c1c035360cccce2e7f78039a35d` (pinned by 1 catalogued repos)
-- 1.22 (MKI): `Analog-Heat_OS1.22.syx` `4473055689e5982df49406a76e818c06dcf82d3831cfb86c587b97b88f33e109` (pinned by 1 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.02 (+FX): `85abe773c9e2284cd1b2aaaf1f599ec0f800f56f4b34127214fe998f1a2cfe63`
+- 1.22 (MKII): `5401d6286a9a79366e6ed4bc0e1f9c849aa39c1c035360cccce2e7f78039a35d`
+- 1.22 (MKI): `4473055689e5982df49406a76e818c06dcf82d3831cfb86c587b97b88f33e109`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

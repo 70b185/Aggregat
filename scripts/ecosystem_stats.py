@@ -248,6 +248,21 @@ def main():
           f"{sum(1 for s in stars if s == 0)} entries have none. {len(owners)} GitHub owners; the five with the most "
           "entries: " + ", ".join(f"{o} ({n})" for o, n in owners.most_common(5)) + ".", ""]
 
+    # Audit ------------------------------------------------------------------------------------------------------
+    audit = ROOT / "hardware" / "AUDIT.md"
+    rows = re.findall(r"^\| (\d{4}-\d{2}-\d{2}) \| `?([^|`]+?)`? \| [^|]* \| (confirmed|differs|source-gone|cannot-check) \|",
+                      audit.read_text(encoding="utf-8"), re.M) if audit.exists() else []
+    if rows:
+        v = collections.Counter(r[2] for r in rows)
+        judged = v["confirmed"] + v["differs"]
+        L += ["## Audit", "",
+              f"Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each "
+              f"week): {len(rows)} so far, the last on {max(r[0] for r in rows)}. Confirmed {v['confirmed']}, differs "
+              f"{v['differs']}, source gone {v['source-gone']}, could not be checked {v['cannot-check']}. Of the "
+              f"{judged} that could be compared, {pct(v['confirmed'], judged)} matched their source. "
+              f"{sum(1 for r in rows if not r[1].startswith('I'))} were facts, {sum(1 for r in rows if r[1].startswith('I'))} incidents. "
+              "A small sample: read it as a spot check, not as a rate for the whole collection.", ""]
+
     OUT.write_text("\n".join(L).rstrip() + "\n", encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)}")
 

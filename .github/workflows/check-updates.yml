@@ -66,3 +66,13 @@ jobs:
             gen
           done
           echo "could not push after 3 attempts"; exit 1
+      - name: The daily update run is alive (fails, and so sends GitHub's failure mail, when it has not run for two days)
+        if: always()
+        run: |
+          checked=$(sed -n 's/^checked: *//p' data/projects.yml | head -1 | tr -d "'\" ")
+          age=$(( ( $(date -u +%s) - $(date -u -d "$checked" +%s) ) / 86400 ))
+          echo "data/projects.yml checked: $checked ($age days ago)"
+          if [ "$age" -gt 2 ]; then
+            echo "::error::The daily update run last set 'checked' on $checked, $age days ago. Check the scheduled agent session (docs/UPDATING.md)."
+            exit 1
+          fi

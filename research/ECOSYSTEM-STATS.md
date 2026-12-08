@@ -171,3 +171,7 @@ Rules confirmed by the most incidents:
 ## Attention and authorship
 
 GitHub stars over all entries: 4975; the ten most starred hold 49 %, 107 entries have none. 191 GitHub owners; the five with the most entries: irpina (20), claidarremer (14), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+
+## Audit
+
+Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 15 so far, the last on 2026-12-08. Confirmed 13, differs 1, source gone 0, could not be checked 1. Of the 14 that could be compared, 93 % matched their source. 10 were facts, 5 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.

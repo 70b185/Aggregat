@@ -60,7 +60,8 @@ The long way, file by file: [`hardware/README.md`](hardware/README.md) (the ten 
 
 Evidence tags: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear
 or inferred. Everything is second-hand: check addresses and byte patterns against the original source. Source keys
-like `{dn2-ele3}` resolve in [`hardware/SOURCES.md`](hardware/SOURCES.md).
+like `{dn2-ele3}` resolve in [`hardware/SOURCES.md`](hardware/SOURCES.md). A weekly random sample is read again against its
+source; the results are in [`hardware/AUDIT.md`](hardware/AUDIT.md).
 
 **Starting a new project?** Copy [`research/AGGREGAT_RESEARCH.md`](research/AGGREGAT_RESEARCH.md) into its root on
 day one and let your agent keep its results table. It holds the shared goals, tasks and tests as of that day; we merge

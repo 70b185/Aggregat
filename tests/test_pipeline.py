@@ -103,6 +103,7 @@ def test_context_pack_per_device(repo):
         brief = (repo / "export" / "context" / f"{s}-brief.md").read_text(encoding="utf-8")
         full = (repo / "export" / "context" / f"{s}.md").read_text(encoding="utf-8")
         assert "## 1. Safety rules" in brief and "**A1**" in brief
+        assert len(brief) / 4 <= 12_000, f"{s}-brief.md is over the brief limit"
         assert len(full) >= len(brief)
         assert "](../" not in full.replace("[`../", "")   # relative links are resolved to absolute URLs
 
@@ -237,6 +238,12 @@ def test_feed_and_share_pages(repo):
     assert news and all({"date", "type", "title", "link"} <= set(e) for e in news)
     page = (repo / "p" / "elekloader" / "index.html").read_text(encoding="utf-8")
     assert 'property="og:title"' in page and "?p=elekloader" in page
+    assert "http-equiv" not in page and "location.replace" not in page       # a real page, not a redirect
+    assert "<h1>" in page and "Mods it ships" in page
+    dev = (repo / "d" / "digitakt-2" / "index.html").read_text(encoding="utf-8")
+    assert "<h1>Digitakt II" in dev and "../../p/" in dev and "?t=mods&amp;d=digitakt-2" in dev
+    sitemap = (repo / "sitemap.xml").read_text(encoding="utf-8")
+    assert "/d/digitakt-2/</loc>" in sitemap and "/p/elekloader/</loc>" in sitemap
     ET.parse(repo / "sitemap.xml")
 
 
@@ -318,6 +325,14 @@ def test_every_incident_says_where_its_fix_was_checked(repo):
     vals = {c for (c,) in con.execute("SELECT fix_checked FROM incidents")}
     con.close()
     assert vals <= {"unit", "emulator", "source", "not-stated", "open", "none"}
+
+
+def test_every_incident_has_a_severity(repo):
+    con = sqlite3.connect(repo / "export" / "aggregat.sqlite")
+    vals = {c for (c,) in con.execute("SELECT severity FROM incidents")}
+    assert vals and vals <= {"no-boot", "data-loss", "crash", "audio", "function", "none"}
+    brief = (repo / "export" / "context" / "octatrack-brief.md").read_text(encoding="utf-8")
+    assert "[crash]" in brief and "[function]" in brief and "more: I" in brief
 
 
 def test_validate_catches_missing_fix_checked(tmp_path):
@@ -424,3 +439,13 @@ def test_forum_only_candidates_are_watched():
     targets, _ = cu.load_targets()
     assert targets["heatfx-multimode"]["kind"] == "page"
     assert cu.is_page("https://elektronmods.com/thread-92-x") and not cu.is_page("https://elektronauts.com/t/x")
+
+
+def test_validate_catches_bad_severity(tmp_path):
+    dst = tmp_path / "Aggregat"
+    shutil.copytree(ROOT, dst, ignore=shutil.ignore_patterns(".git", "__pycache__", "export"))
+    inc = dst / "hardware" / "INCIDENTS.md"
+    text = inc.read_text(encoding="utf-8")
+    inc.write_text(text.replace("- **Severity:** ", "- **Severity:** maybe-", 1), encoding="utf-8")
+    r = subprocess.run([PY, str(dst / "scripts" / "validate.py")], cwd=dst, capture_output=True, text=True)
+    assert r.returncode != 0 and "Severity 'maybe-" in r.stdout + r.stderr

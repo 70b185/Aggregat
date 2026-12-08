@@ -74,7 +74,7 @@ Data last verified: 2026-12-08
 | **DigiChroma** (pina (irpina)) | mod | - | 0.1; Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2; source option DIGITONE needs unreleased core-dn1 3.3) | v0.2 | - | [repo](https://github.com/irpina/digichroma) |
 | **Elektroid** (dagargo) | tool | - | 3.4 (2026-08-22) | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **plock2sound** (AvroraPolnareff) | mod | repo unreachable | v1.0; 1.43 (Digitone mk1 and Keys) | - | - | [repo](https://github.com/AvroraPolnareff/plock2sound) · [forum](https://elektronmods.com/mods.php?id=29) |
-| **Digitone Degrader** (morriess) | mod | unverified entry | - | - | - | [repo](https://github.com/morriess/Digitone-Degrader) |
+| **Digitone Degrader** (morriess) | mod | repo unreachable | - | - | - | [repo](https://github.com/morriess/Digitone-Degrader) |
 | **DN1-LAB 0.2.1 alpha** (Jickssa) | mod | unverified entry | - | - | - | [repo](https://github.com/Jickssa/DN1-LAB-0.2.1-alpha) |
 
 ## Details
@@ -625,9 +625,9 @@ _Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01)_
 
 ### Digitone Degrader
 
-Planned lo-fi master-bus effect for the Digitone mk1 (OS 1.44) on elekloader's core-dn1 and fxkit, modelled on the Tonverk manual's description of its Degrader (bit and sample-rate reduction, overdrive, drop-outs, ring modulation, tempo-synced stutters). README (2026-11-24): design phase, no firmware code yet; the repo holds a design spec and a plain C DSP with a desktop WAV renderer. No licence file. Same author as Digitone Drum Mode. Found by GitHub search 2026-11-25; list it once a mod build exists. 2026-11-26: check_updates cannot read the repo any more (asks for credentials: private or deleted); not searched for elsewhere.
+Planned lo-fi master-bus effect for the Digitone mk1 (OS 1.44) on elekloader's core-dn1 and fxkit, modelled on the Tonverk manual's description of its Degrader (bit and sample-rate reduction, overdrive, drop-outs, ring modulation, tempo-synced stutters). README (2026-11-24): design phase, no firmware code yet; the repo holds a design spec and a plain C DSP with a desktop WAV renderer. No licence file. Same author as Digitone Drum Mode. Found by GitHub search 2026-11-25; list it once a mod build exists. 2026-11-26: check_updates cannot read the repo any more (asks for credentials: private or deleted); not searched for elsewhere. 2026-12-08: still "repository not found" on every run since, so the status is now unreachable; check_updates reports it as back online if it returns.
 
-_Sources: state/NEW.md 2026-11-25, README, file list (2026-11-25), check_updates 2026-11-26_
+_Sources: state/NEW.md 2026-11-25, README, file list (2026-11-25), check_updates 2026-11-26, check_updates 2026-12-08_
 
 ### DN1-LAB 0.2.1 alpha
 

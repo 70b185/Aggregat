@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [digitakt.md](digitakt.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [digitakt.md](digitakt.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -128,14 +128,16 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 2. Rules that name the Digitakt (MKI)
 
-- **C1** (C) One mod = one OS version. Addresses and stock bytes are version-specific (hash-pinned). A mod for Digitakt mk1 1.53 is refused on 1.54; Digitakt II 1.17 addresses do not carry to 1.18+. Porting = find every address again. Keep a separate build per OS version. `[doc]` {elekloader-adapting} {digitakt2-perform}
-- **D6** (D) Custom machine IDs are permanent once kits store them. Range 4-127. Claim `machine:<id>`. Known claims (Digitakt mk1, core 2.1): 4 = NEIGHBOR, 5 = DIGISLICER. Pick a free ID, then register it in [`devices/digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md). `[doc]` {elekloader-adapting} D6b. Digitone II machine IDs: synths 5-31 and filters 6-31 are separate namespaces, permanent, and there is no allocator - agree IDs with other authors before shipping; saved sounds of an absent mod keep their ID and show as MISSING. `[doc]` {elekloader-machines-dn2} D6c. Analog Rytm MKII mod machines take the hidden slots 34-43 (from elekloader core-ar2 0.13 also the TEST slots 44-52), claimed as `machine:<slot>`. Kits store the slot; on a build without the mod the kit loads it as DISABLE. elekloader refuses two mods with the same slot, and Modwerk also records claims on its agent board. Each slot has fixed knob positions, so give meaning to a sound index, not to a knob letter. `[doc]` {modwerk-rytm-machines}
-- **D10** (D) Disclose AI-generated code the way DT-FM does ("largely AI-generated, not proofread"). Not a technical rule, but readers decide on risk from it. `[doc]` {dt-fm} D10b. Device-specific core rules (elekloader ADAPTING.md, 2026-10): Digitakt II has no render events (audio runs on the DSP) - subscribe only `.run` code to `ev_key`/`ev_enc` before the first tick; Digitone II has no `.fast` code (such mods are refused), remote panel input uses `core_keys_set`/`core_keys_clear`, SysEx uses `ev_sysex`, SHARC mods run at the master output in 32-sample blocks at 48 kHz with a 428-byte stack; RAM budgets: Digitakt mk1 128 KB (256 KB with core 4.0) plus 2,304 B fast SRAM, Analog Rytm MKII 128 KB and no fast SRAM; Digitone mk1 core 4.1.1 changed SETTINGS-row allocation (before it two rows could stall a first boot); each feature needs a minimum core version in `resources.core`. `[doc]` {elekloader-adapting}
-- **E5** (E) Test incremental working-state persistence separately from SAVE PROJECT. A mod's companion can pass explicit save/reload while remaining stale in the unsaved working backup. On DN2 1.11, native settings updates bypass the whole-project serializer; armio's sample extension missed that path. Exercise load, change and unload through real notifications, serialize the working backup, then restore into a fresh emulator without retaining its heap. Keep current-project ownership/UID checks and the same lock as pool mutations; do not replace a saved checkpoint or add storage work to the shutdown interrupt. A passing replay does not prove physical power-loss recovery or that a frozen task completed its queue. `[emu]` {armio-r022} Incidents: [I77](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i77-knob-assignments-a-mod-kept-in-a-kits-spare-bytes-were-lost-at-power-on) (Digitakt mk1: a cold boot after SAVE PROJECT drops kit spare bytes that LOAD PROJECT keeps), [I52](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i52-new-project-samples-were-missing-after-reboot), [I116](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i116-a-step-order-mod-missed-two-readers-of-its-state-syntakt) (Syntakt: a power cycle without a save restores kits from mirror slots that only `KitActive::kitChanged` re-encodes). The power-on restore has its own traps: [I284](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i284-the-working-projects-machines-came-back-as-fm-tone-at-every-power-on-dn2mk2-digitone-ii), SB51, A128. {dn2mk2-1203}
+Titles only. Full text in the full pack [digitakt.md](digitakt.md), or ask `rules_for`.
+
+- **C1** One mod = one OS version.
+- **D6** Custom machine IDs are permanent once kits store them.
+- **D10** Disclose AI-generated code
+- **E5** Test incremental working-state persistence separately from SAVE PROJECT.
 
 ## 3. Recovery and flashing
 
-- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`, [hardware/common/recovery.md:37](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md#L37))
+- [doc] Other Elektron devices, from elekloader's BUILDING.md (for reference): Analog Rytm MKII and Analog Four MKII - FUNC at power-on (STARTUP menu), TRIG 4, stock `.syx` over 5-pin DIN MIDI, USB does not work. Octatrack - hold FUNC at power-on, TRIG 3 = MIDI UPGRADE, DIN MIDI; normal flashing from the card (PROJECT > SYSTEM > USB DISK MODE, copy the `.bin`, then PROJECT > SYSTEM > OS UPGRADE, power-cycle once more before judging). Digitakt mk1 / Digitone mk1: FUNC, TRIG 4, legacy mode; the connection is not stated for these two. Per-device notes: [`analog-rytm.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/analog-rytm.md), [`digitakt.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitakt.md), [`digitone.md`](https://github.com/70b185/Aggregat/blob/master/hardware/devices/digitone.md). `[doc]` {elekloader-building} (`recovery#ff8f0917`)
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
@@ -143,9 +145,10 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I24** A granular engine froze the UI at low pitch. Cause: fixed-length source grains became long, the pool filled and every voice ran its worst case. Fix: grain length independent of pitch; overlap capped. Fix checked: not-stated. Rules: A34,D12.
-- **I134** A held-key view stayed on after the key was released (Digitakt LED colours). Cause: the mod missed TRK's release (it did not read the release the way the firmware does). Fix: 0.5 reads TRK's release as the firmware does, and as a safety net ends the view 2 s after the last TRK key, colour change or track change. 0.5 tested on a unit by the author. Fix checked: not-stated. Rules: C11.
-- **I137** A per-track colour hid the stock quick-mute colours (Digitakt LED colours). Cause: the mod's track colour replaces the theme's red everywhere, including the quick-mute view. Fix: 0.7 shows the stock mute colours while TRK + FUNC is held; track colours return when FUNC is released. Fix checked: unit. Rules: C11.
+3 incidents. The 1 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt.md](digitakt.md); or ask `list_incidents`.
+
+- **I24** [crash] A granular engine froze the UI at low pitch. Fix: grain length independent of pitch; overlap capped. Fix checked: not-stated. Rules: A34,D12.
+- [function] 2 more: I134, I137
 
 ## 6. Open conflicts (sources disagree)
 
@@ -153,87 +156,87 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 7. Open tests and tasks you could settle
 
-- **H2** (stock) Unsaved edits survive a power cycle on the DT2 and the DT1 as on the DN2, because the stock edit writer stores each edit in the sound record at once. Test: On a throwaway project, turn a filter knob, do not save, power-cycle. Is the value still there? Also try a parameter lock.
-- **H3** (stock) A received pattern dump lands in the slot armed on the unit, not in the slot its index byte names (shown on the DN2 by syxgrid). Test: On a throwaway project, send a pattern dump with index A05 while A02 is armed, using Elektroid or digi-roll. Where does it land?
-- **H4** (stock) The DT1 recorder holds at most 33.0 s (1,584,000 frames at 48 kHz, mono). Test: Record with free length until it stops; time it.
-- **H18** (stock) The Heat +FX answers the screen request (RPC framing `F0 00 20 3C 10 00`), as the Heat MKII does, so its screen can be mirrored and read without a mod. Test: Open Elek View (bluesgl.github.io/Elek_View) with nothing else on the MIDI port, select the unit, Start.
-- **T3** (needs unit + a USB mod, effort M) Test rule A39 (no EP0 stage of a multiple of 64 bytes) on a small box with a vendor request. The DT2 has the same EHCI-style controller with EP0 max packet 64 and its own EP0 vendor requests (digikit 42), so it is the best candidate
-- **T5** (needs files, effort S) Check the trailer and HMAC of 1.40A/1.41/1.42 with your own files (elektron-firmware-tool, digikit)
+- **H2** (stock) Unsaved edits survive a power cycle on the DT2 and the DT1 as on the DN2, because the stock edit writer stores each edit in the sound record at once.
+- **H3** (stock) A received pattern dump lands in the slot armed on the unit, not in the slot its index byte names (shown on the DN2 by syxgrid).
+- **H4** (stock) The DT1 recorder holds at most 33.0 s (1,584,000 frames at 48 kHz, mono).
+- **H18** (stock) The Heat +FX answers the screen request (RPC framing `F0 00 20 3C 10 00`), as the Heat MKII does, so its screen can be mirrored and read without a mod.
+- **T3** (needs unit + a USB mod) Test rule A39 (no EP0 stage of a multiple of 64 bytes) on a small box with a vendor request. The DT2 has the same EHCI-style controller with EP0 max packet 64 and its own EP0 vendor requests …
+- **T5** (needs files) Check the trailer and HMAC of 1.40A/1.41/1.42 with your own files (elektron-firmware-tool, digikit)
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **analog-emu (rytm-emu)** (emulator, wip, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
-- **digiemu** (emulator, stable, tested: not stated, base OS firmware from the forum's firmware list; one user reports it needs 1.43) https://github.com/elekloader/digiemu
-- **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
-- **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (preview, downloads off); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk
-- **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
-- **AMP+ (Digitakt mk1)** (mod, beta, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+) https://github.com/JohanStache/amp-dt
-- **Digi CMI** (mod, active, tested: partly, base OS Digitakt mk1 OS 1.54 (1.53 untested); elekloader core 4.3 and machine-pages 1.10) https://github.com/neutronrabbit/digicmi
-- **digi1_mods** (mod, wip, tested: partly, base OS Digitakt mk1 OS 1.53) https://github.com/gdeo607/digi1_mods
-- **DigiARCADE (games)** (mod, wip, tested: not-stated, base OS Digitakt MKI OS 1.54 only; elekloader core 4.4 and seq-events; ledcolors 1.0+ optional for the trig lights) https://github.com/ceredmeat/DigiArcade
-- **DigiArp (Digitakt arpeggiator and melody engine)** (mod, beta, tested: unit, base OS Digitakt mk1 OS 1.54; elekloader core 4.1) https://github.com/MatthCrn/DigiArp
-- **DigiCandy** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiCandy
-- **Digidrum** (mod, unreachable, tested: not-stated, base OS Digitakt mk1 OS 1.53 (Digitone and Syntakt are stated goals, not current targets)) https://github.com/soejrd/digidrum
-- **DigiFilter** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 (Digitakt II explicitly out of scope)) https://github.com/DigiAlchemydsp/DigiFilter
-- **digigrain** (mod, wip, tested: emulator, base OS Digitakt mk1 OS 1.53) https://github.com/lucykowal/digigrain
-- **digihealth** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys OS 1.43 (1.1, SYSTEM INFO only)) https://github.com/elekloader/digihealth
-- **Digineighbor (NEIGHBOR machine)** (mod, alpha, tested: partly, base OS Digitakt mk1 1.53, 1.54) https://github.com/irpina/digineighbor
-- **diginular** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/Horhik/diginular
-- **DigiPools** (mod, unknown, tested: not-stated, base OS Digitakt mk1 OS 1.54) https://github.com/freeze157-prog/digipools
-- **digirequests (Digitakt request mods)** (mod, unknown, tested: not-stated) https://github.com/sumedho/digirequests
-- **digirta** (mod, unlabeled, tested: not-stated, base OS Digitakt mk1 OS 1.53 only) https://github.com/Alez22/digirta
-- **DIGISEQ (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54 and 1.53 (elemod files for both)) https://github.com/ClaidArremer/digitakt-digiseq
-- **digislicer** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53 only) https://github.com/irpina/digislicer
-- **DIGISNAKE (Digitakt)** (mod, unreachable, tested: partly, base OS Digitakt mk1) https://github.com/ClaidArremer/digitakt-digisnake
-- **Digisophie / Sophie for Digitakt** (mod, unknown, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/soejrd/digisophie
-- **DigiSplash** (mod, unlabeled, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiSplash
-- **digistring** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53 only) https://github.com/Alez22/digistring
-- **Digitakt LED colours** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.0.1 or later and seq-events (since 0.6); djfilter 0.6+ optional) https://github.com/ceredmeat/DIGITAKT-LED-COLORS
-- **Digitakt MK1 QoL** (mod, unlabeled, tested: not-stated, base OS Digitakt mk1 OS 1.54 with elekloader core 4.5, installed through TELOS) https://github.com/sumuglitch/digitakt_mk1_mods
-- **DIGIWAVE (PPG-style wavetable machine)** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core and machine-pages 1.5 or newer) https://github.com/ceredmeat/DIGIWAVE
-- **DIRECT JUMP (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/ClaidArremer/digitakt-directjump
-- **DT-FM** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/mtalikka/DT-FM
-- **Filter+ (13 filter types)** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
-- **Filter-FX (seven filter effects)** (mod, active, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
-- **Flex+ (FlexBus machine)** (mod, active, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); Digitakt mk1 OS 1.54 (core 4.0 + machine-pages 1.1)) https://github.com/DigiAlchemydsp/Flex-Plus
-- **flexmods (Digitakt elekloader mods)** (mod, active, tested: unit, base OS Digitakt MKI OS 1.54 (1.53 not supported); elekloader core 4.4, seq-events for most mods; G-EQ and SONIC MAX also need digihealth (its fast audio memory runs their busiest code)) https://github.com/ceredmeat/FLEXMODS
-- **FX Locks (delay and reverb locks, Digitakt)** (mod, wip, tested: not-stated, base OS Digitakt MKI OS 1.54; elekloader core and seq-events) https://github.com/ceredmeat/digitakt-fx-locks
-- **GESTALT (Digitakt)** (mod, wip, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-gestalt
-- **GLIDE (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/ClaidArremer/digitakt-glide
-- **MASHUP (Digitakt)** (mod, wip, tested: emulator, base OS Digitakt mk1 OS 1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-mashup
-- **MIDI Expression for the Digitakt (Digi-Expression)** (mod, wip, tested: emulator, base OS Digitakt MKI OS 1.54) https://github.com/tekomelu/Digi-Expression
-- **MIDI Loopback (Digitakt mk1)** (mod, beta, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1) https://github.com/ntrrptr/midi-loopback-dt
-- **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
-- **ModelDigi (Model D oscillators)** (mod, active, tested: not-stated, base OS Digitakt mk1 OS 1.54 (FAST AUDIO on)) https://github.com/simonjohansson/ModelDigi
-- **NO INPUT (Digitakt mk1)** (mod, beta, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and machine-pages 1.5+) https://github.com/ntrrptr/noinput-dt
-- **OB-1 (elektrob-1)** (mod, wip, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
-- **PLAY+ (Digitakt mk1)** (mod, beta, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+ and machine-pages (render event)) https://github.com/JohanStache/play-dt
-- **PUMP (Digitakt)** (mod, done, tested: partly, base OS Digitakt mk1) https://github.com/ClaidArremer/digitakt-pump
-- **reslicer** (mod, wip, tested: not-stated, base OS Digitakt mk1) https://github.com/tonyrewin/reslicer-digitakt
-- **SAY IT** (mod, wip, tested: emulator, base OS Digitone mk1, Digitakt mk1) https://github.com/DigiAlchemydsp/sayit
-- **Sidecar (Digitakt mod)** (mod, wip, tested: emulator, base OS Digitakt mk1) https://github.com/trigcondition/sidecar-digitakt
-- **Sidecar | Expander** (mod, wip, tested: emulator, base OS Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)) https://github.com/trigcondition/sidecar-expander
-- **T9-KeyScale (Digitakt mk1)** (mod, beta, tested: not-stated, base OS Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events) https://github.com/zambari/t9-keyscale
-- **takt1ccname (MIDI CC naming)** (mod, done, tested: emulator, base OS Digitakt mk1) https://github.com/triode-the-andrewsarchus/takt1ccname
-- **taktone** (mod, wip, tested: not-stated, base OS Digitakt 1.53/1.54 on Digitone mk1 hardware) https://github.com/water-feature/taktone
-- **Tone+FX** (mod, wip, tested: unit, base OS Digitone mk1 + Keys OS 1.44 (core-dn1 4.1); Digitakt mk1 OS 1.54 (core-4.0.1, shipped with the release)) https://github.com/DigiAlchemydsp/Tone-FX
-- **TRANSPOSE (Digitakt mk1)** (mod, beta, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and seq-events 0.2) https://github.com/ntrrptr/transpose-dt
-- **TRIG pages** (mod, wip, tested: not-stated, base OS Digitakt mk1 OS 1.53) https://github.com/digitaktplus/trig-pages
-- **UNDERTONE (subharmonic machine)** (mod, released, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages 1.5 or newer) https://github.com/ceredmeat/UNDERTONE
-- **Vampire Manga OS** (mod, beta, tested: not-stated) https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG
-- **VILNIS (west coast machine)** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages 1.11) https://github.com/ceredmeat/VILNIS
-- **x0x (808/909 kick machines)** (mod, wip, tested: not-stated, base OS Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 (Digitakt II not supported)) https://github.com/simonjohansson/x0x
-- **ZIBENS (drum-synth machine)** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages) https://github.com/ceredmeat/ZIBENS
+- **analog-emu (rytm-emu)** (emulator, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
+- **digiemu** (emulator, tested: not stated, base OS firmware from the forum's firmware list; one user reports …) https://github.com/elekloader/digiemu
+- **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
+- **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
+- **AMP+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+) https://github.com/JohanStache/amp-dt
+- **Digi CMI** (mod, tested: partly, base OS Digitakt mk1 OS 1.54 (1.53 untested); elekloader core 4.3 …) https://github.com/neutronrabbit/digicmi
+- **digi1_mods** (mod, tested: partly, base OS Digitakt mk1 OS 1.53) https://github.com/gdeo607/digi1_mods
+- **DigiARCADE (games)** (mod, tested: not-stated, base OS Digitakt MKI OS 1.54 only; elekloader core 4.4 and …) https://github.com/ceredmeat/DigiArcade
+- **DigiArp (Digitakt arpeggiator and melody engine)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; elekloader core 4.1) https://github.com/MatthCrn/DigiArp
+- **DigiCandy** (mod, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiCandy
+- **Digidrum** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53 (Digitone and Syntakt are stated …) https://github.com/soejrd/digidrum
+- **DigiFilter** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 (Digitakt II explicitly out of scope)) https://github.com/DigiAlchemydsp/DigiFilter
+- **digigrain** (mod, tested: emulator, base OS Digitakt mk1 OS 1.53) https://github.com/lucykowal/digigrain
+- **digihealth** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys …) https://github.com/elekloader/digihealth
+- **Digineighbor (NEIGHBOR machine)** (mod, tested: partly, base OS Digitakt mk1 1.53, 1.54) https://github.com/irpina/digineighbor
+- **diginular** (mod, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/Horhik/diginular
+- **DigiPools** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.54) https://github.com/freeze157-prog/digipools
+- **digirequests (Digitakt request mods)** (mod, tested: not-stated) https://github.com/sumedho/digirequests
+- **digirta** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53 only) https://github.com/Alez22/digirta
+- **DIGISEQ (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54 and 1.53 (elemod files for both)) https://github.com/ClaidArremer/digitakt-digiseq
+- **digislicer** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 only) https://github.com/irpina/digislicer
+- **DIGISNAKE (Digitakt)** (mod, tested: partly, base OS Digitakt mk1) https://github.com/ClaidArremer/digitakt-digisnake
+- **Digisophie / Sophie for Digitakt** (mod, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/soejrd/digisophie
+- **DigiSplash** (mod, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiSplash
+- **digistring** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 only) https://github.com/Alez22/digistring
+- **Digitakt LED colours** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.0.1 or later and …) https://github.com/ceredmeat/DIGITAKT-LED-COLORS
+- **Digitakt MK1 QoL** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.54 with elekloader core 4.5, installed …) https://github.com/sumuglitch/digitakt_mk1_mods
+- **DIGIWAVE (PPG-style wavetable machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core and machine-pages …) https://github.com/ceredmeat/DIGIWAVE
+- **DIRECT JUMP (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/ClaidArremer/digitakt-directjump
+- **DT-FM** (mod, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/mtalikka/DT-FM
+- **Filter+ (13 filter types)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
+- **Filter-FX (seven filter effects)** (mod, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
+- **Flex+ (FlexBus machine)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); …) https://github.com/DigiAlchemydsp/Flex-Plus
+- **flexmods (Digitakt elekloader mods)** (mod, tested: unit, base OS Digitakt MKI OS 1.54 (1.53 not supported); elekloader core …) https://github.com/ceredmeat/FLEXMODS
+- **FX Locks (delay and reverb locks, Digitakt)** (mod, tested: not-stated, base OS Digitakt MKI OS 1.54; elekloader core and seq-events) https://github.com/ceredmeat/digitakt-fx-locks
+- **GESTALT (Digitakt)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-gestalt
+- **GLIDE (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/ClaidArremer/digitakt-glide
+- **MASHUP (Digitakt)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-mashup
+- **MIDI Expression for the Digitakt (Digi-Expression)** (mod, tested: emulator, base OS Digitakt MKI OS 1.54) https://github.com/tekomelu/Digi-Expression
+- **MIDI Loopback (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1) https://github.com/ntrrptr/midi-loopback-dt
+- **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
+- **ModelDigi (Model D oscillators)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.54 (FAST AUDIO on)) https://github.com/simonjohansson/ModelDigi
+- **NO INPUT (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and …) https://github.com/ntrrptr/noinput-dt
+- **OB-1 (elektrob-1)** (mod, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
+- **PLAY+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+ and …) https://github.com/JohanStache/play-dt
+- **PUMP (Digitakt)** (mod, tested: partly, base OS Digitakt mk1) https://github.com/ClaidArremer/digitakt-pump
+- **reslicer** (mod, tested: not-stated, base OS Digitakt mk1) https://github.com/tonyrewin/reslicer-digitakt
+- **SAY IT** (mod, tested: emulator, base OS Digitone mk1, Digitakt mk1) https://github.com/DigiAlchemydsp/sayit
+- **Sidecar (Digitakt mod)** (mod, tested: emulator, base OS Digitakt mk1) https://github.com/trigcondition/sidecar-digitakt
+- **Sidecar | Expander** (mod, tested: emulator, base OS Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware …) https://github.com/trigcondition/sidecar-expander
+- **T9-KeyScale (Digitakt mk1)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events) https://github.com/zambari/t9-keyscale
+- **takt1ccname (MIDI CC naming)** (mod, tested: emulator, base OS Digitakt mk1) https://github.com/triode-the-andrewsarchus/takt1ccname
+- **taktone** (mod, tested: not-stated, base OS Digitakt 1.53/1.54 on Digitone mk1 hardware) https://github.com/water-feature/taktone
+- **Tone+FX** (mod, tested: unit, base OS Digitone mk1 + Keys OS 1.44 (core-dn1 4.1); Digitakt mk1 …) https://github.com/DigiAlchemydsp/Tone-FX
+- **TRANSPOSE (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and …) https://github.com/ntrrptr/transpose-dt
+- **TRIG pages** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53) https://github.com/digitaktplus/trig-pages
+- **UNDERTONE (subharmonic machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and …) https://github.com/ceredmeat/UNDERTONE
+- **Vampire Manga OS** (mod, tested: not-stated) https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG
+- **VILNIS (west coast machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and …) https://github.com/ceredmeat/VILNIS
+- **x0x (808/909 kick machines)** (mod, tested: not-stated, base OS Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 …) https://github.com/simonjohansson/x0x
+- **ZIBENS (drum-synth machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages) https://github.com/ceredmeat/ZIBENS
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.54: `Digitakt_OS1.54.syx` `f78ba80fa7b1da5fb0e1ff61ad61e9e71aafe79f4364fc49679f3651353e3cf6` (pinned by 31 catalogued repos)
-- 1.53: `Digitakt_OS1.53.syx` `9bdd44bb6102fb25c143cfab97bc92b7a89c463f795d3112dce89771e29bcc92` (pinned by 25 catalogued repos)
-- 1.52A: `Digitakt_OS1.52A.syx` `01315133041dcdb8b432146190cc74fc8695c47d8466b0f31bd78cef96fa56a4` (pinned by 1 catalogued repos)
-- 1.52: `Digitakt_OS1.52.syx` `0a8250f799904194cfb5c12b88adef2352f3645f8a5c6e57eb8539998aff1e45` (pinned by 1 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.54: `f78ba80fa7b1da5fb0e1ff61ad61e9e71aafe79f4364fc49679f3651353e3cf6`
+- 1.53: `9bdd44bb6102fb25c143cfab97bc92b7a89c463f795d3112dce89771e29bcc92`
+- 1.52A: `01315133041dcdb8b432146190cc74fc8695c47d8466b0f31bd78cef96fa56a4`
+- 1.52: `0a8250f799904194cfb5c12b88adef2352f3645f8a5c6e57eb8539998aff1e45`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

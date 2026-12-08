@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [machinedrum.md](machinedrum.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [machinedrum.md](machinedrum.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -132,12 +132,14 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
-- **SB24** Live recording records nothing after a sample arrives by SDS (Machinedrum, OS 1.63; open; seen on the unmodified OS in the emulator, a real unit "very likely" the same but not tried.). Workaround: restart the machine after sending samples, before live recording.
+- **SB24** Live recording records nothing after a sample arrives by SDS (Machinedrum, OS 1.63; open; seen on the unmodified OS in the …). Workaround: restart the machine after sending samples, before live recording.
 
 ## 5. What went wrong on real units
 
-- **I38** Low-window flash pointers boot in the emulator and hang on the unit. Cause: after the OS remaps CS0, nothing decodes the low window on hardware; the emulator maps flash at `0x0` and `0x10000000`. Fix: link and point through `0x10000000`; scan images for low pointers. Fix checked: none. Rules: A53.
-- **I143** Gearmulator's DSP56300 JIT misexecuted `cmpm` and X/Y half writes (gearmulator-md-mm). Cause: JIT code generation bugs (the interpreter was right; the `cmpm` fix came from upstream dsp56300). Fix: dsp56300 submodule moved to the fixed release branch; an interpreter-versus-JIT test for X/Y half writes was added. Fix checked: emulator. Rules: C4.
+2 incidents. The 1 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [machinedrum.md](machinedrum.md); or ask `list_incidents`.
+
+- **I38** [no-boot] Low-window flash pointers boot in the emulator and hang on the unit. Fix: link and point through `0x10000000`; scan images for low pointers. Fix checked: none. Rules: A53.
+- [none] 1 more: I143
 
 ## 6. Open conflicts (sources disagree)
 
@@ -151,27 +153,27 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **Gearmulator MD/MM** (emulator, active, tested: emulator, base OS Machinedrum and Monomachine OS files (supplied by you)) https://github.com/joelanders/gearmulator-md-mm
-- **MachineModule (desktop)** (emulator, active, tested: not stated) https://github.com/AcidReff/MachineModule
-- **Machinemodule for MPC OS** (emulator, active, tested: not stated) https://github.com/sd88me/mpc-vst-machinedrum
-- **Maschine MD-MM** (emulator, active, tested: not stated) https://github.com/sid366/maschine-md-mm-combined
-- **MD Drum Engine (Max for Live)** (emulator, active, tested: not-stated) https://github.com/kansuaudio/md-drum-engine
-- **MoDule (MD Drums)** (emulator, active, tested: not stated) https://github.com/c0remusic/MModule
-- **ModuleDrum** (emulator, active, tested: not-stated) https://github.com/K-X420/ModuleDrum
-- **OP-XY MNMD** (emulator, active, tested: not stated) https://github.com/mmockett/OP-XY-MNMD
-- **DBX-DR (dark drone for MDX)** (mod, active, tested: unit, base OS Machinedrum MKI/MKII running MDX X.20 (MDS 1.1)) https://github.com/MonCalamari/DBX-DR
-- **DBX-K2 (resonator kick for MDX)** (mod, active, tested: unit, base OS Machinedrum MKI/MKII running MDX X.20) https://github.com/MonCalamari/DBX-K2
-- **ems-machinedrum-firmware** (mod, active, tested: not-stated) https://github.com/emuyia/ems-machinedrum-firmware
-- **Kitbasher** (mod, active, tested: partly, base OS 1.63 / X.14 / 26A09 beta / MDX X.20 B) https://github.com/etcetc000/kitbasher
-- **Machinedrum USR machines (RASP, KOOK, SMSH...)** (mod, active, tested: not-stated, base OS Machinedrum with MDX X.20) https://github.com/SamplesAndSnacks/machinedrum-rasp
-- **Machinedrum USR machines by Drelva** (mod, active, tested: unit, base OS MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed)) https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva
-- **MDX** (mod, active, tested: not-stated)
-- **murdenihcam USR machines** (mod, active, tested: not-stated, base OS MDX X.20 B) https://github.com/murdenihcam/murdenihcam-usr-machines
+- **Gearmulator MD/MM** (emulator, tested: emulator, base OS Machinedrum and Monomachine OS files (supplied by you)) https://github.com/joelanders/gearmulator-md-mm
+- **MachineModule (desktop)** (emulator, tested: not stated) https://github.com/AcidReff/MachineModule
+- **Machinemodule for MPC OS** (emulator, tested: not stated) https://github.com/sd88me/mpc-vst-machinedrum
+- **Maschine MD-MM** (emulator, tested: not stated) https://github.com/sid366/maschine-md-mm-combined
+- **MD Drum Engine (Max for Live)** (emulator, tested: not-stated) https://github.com/kansuaudio/md-drum-engine
+- **MoDule (MD Drums)** (emulator, tested: not stated) https://github.com/c0remusic/MModule
+- **ModuleDrum** (emulator, tested: not-stated) https://github.com/K-X420/ModuleDrum
+- **OP-XY MNMD** (emulator, tested: not stated) https://github.com/mmockett/OP-XY-MNMD
+- **DBX-DR (dark drone for MDX)** (mod, tested: unit, base OS Machinedrum MKI/MKII running MDX X.20 (MDS 1.1)) https://github.com/MonCalamari/DBX-DR
+- **DBX-K2 (resonator kick for MDX)** (mod, tested: unit, base OS Machinedrum MKI/MKII running MDX X.20) https://github.com/MonCalamari/DBX-K2
+- **ems-machinedrum-firmware** (mod, tested: not-stated) https://github.com/emuyia/ems-machinedrum-firmware
+- **Kitbasher** (mod, tested: partly, base OS 1.63 / X.14 / 26A09 beta / MDX X.20 B) https://github.com/etcetc000/kitbasher
+- **Machinedrum USR machines (RASP, KOOK, SMSH...)** (mod, tested: not-stated, base OS Machinedrum with MDX X.20) https://github.com/SamplesAndSnacks/machinedrum-rasp
+- **Machinedrum USR machines by Drelva** (mod, tested: unit, base OS MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed)) https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva
+- **MDX** (mod, tested: not-stated)
+- **murdenihcam USR machines** (mod, tested: not-stated, base OS MDX X.20 B) https://github.com/murdenihcam/murdenihcam-usr-machines
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.63 (SPS-1UW): `Elektron_SPS1-1UW_OS1.63.syx` `a58cd61f2efacfb07add0c643162fb4365c30e73831f2021c17b4aa3b42cabd5` (pinned by 3 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.63 (SPS-1UW): `a58cd61f2efacfb07add0c643162fb4365c30e73831f2021c17b4aa3b42cabd5`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

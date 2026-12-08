@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [model-cycles.md](model-cycles.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [model-cycles.md](model-cycles.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -128,7 +128,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 2. Rules that name the Model:Cycles
 
-- **F8** (F) A mod that sends its own SysEx from the device must never send between the parts of a stock multi-message dump: wait on the OS's own SysEx-in-progress state, not only on the MIDI lock, and bound the wait. On the receiving side, a report missing during a long stock transfer is not a lost link. `[emu]` {sidecar-mods-1116} Incident: [I111](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i111-a-mods-own-sysex-report-cut-a-stock-pattern-dump-on-an-analog-rytm). The Model:Cycles shows why the lock alone is not enough: stock's USB lock is free between the 144-byte parts of a message, and stock answers Transfer from the MIDI task while the UI task sends too; Modwerk's link holds the lock for its whole reply, waits (bounded, about 1 s) while the USB writer's SysEx state is open, and holds a reply rather than dropping it (419 requests beside a connected Transfer, none dropped). `[hw]` {modwerk-1126} Full loop, spec questions and triage in [`common/agent-workflow.md`](https://github.com/70b185/Aggregat/blob/master/hardware/common/agent-workflow.md). Short form:
+Titles only. Full text in the full pack [model-cycles.md](model-cycles.md), or ask `rules_for`.
+
+- **F8** 
 
 ## 3. Recovery and flashing
 
@@ -140,68 +142,64 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I88** Turned knobs did not reach the sample being previewed. Cause: the OS copies the browser's sound into its own preview buffer (two take turns), and preview notes read that copy, not the sound the mod handed out. Fix: One-Shot 0.17 writes the track's knobs (not the key) into the buffer that holds the copy on each tick. Fix checked: unit. Rules: A64.
-- **I113** A previewed sample played to its end however short the key press (Model:Cycles). Cause: the mod sent the note-off at once; the OS chained it with the note into one batch, and the amp envelope ignores an end that comes in the trig's own block, so with GATE on the note stayed in hold. The project's notes had claimed the preview no longer held, without a check. Fix: One-Shot 0.18 / model27 0.66 records the note and raises the voice's end flag (+0x3c) in the first block without a trig, and hooks both releases (pad `0x4001d0fc`, TRIG keys `0x40019c84`); flashed from the live page 2026-11-15: taps stay short, held keys sound until let go. Fix checked: not-stated. Rules: A67,A31.
-- **I125** A bit-exact sub oscillator sounded as buzz and crackle on the unit (model27 MAXSAW, Model:Cycles). Cause: the device did what the design said: Sub shifted the centre's naive sawtooth two octaves down, which brings as many overtones as fundamental (its reset every 15 ms a buzz), and the pitch-tracked high-pass moved down with it and let 4-8 dB more aliasing through. Recordings matched the host core within 0.6 dB in third-octave bands, so every proof (interpreter, Unicorn bit-exact) had passed. Fix: a listening page of seven sub variants; the maintainer chose an extra naive sawtooth two octaves down through a 2-pole low-pass at the note, added after the high-pass (MAXSAW 0.2); on the unit "sub klingt jetzt gut" (the sub sounds good now). Released in 0.69, flashed from the page with every card. Fix checked: not-stated. Rules: A58.
-- **I140** A 70 % CPU budget greyed out every heavier machine on old projects (Modded Cycles Techno Edition). Cause: the project keeps the six stock machines, which with the rest of the OS already count about 74 % against the CPU Lim default of 70 %. Fix: v1.4.1 sets the default to 80 % (a user who had chosen 80 % now reads 70 % and must step it on). New projects start with EMPTY on all six tracks. Fix checked: not-stated. Rules: A65.
-- **I144** An added machine clicked at trigs through the stock VCA (model27 TERRA, Model:Cycles). Cause: the stock VCA (`0x400a9430`) cuts the level in a trig's block and jumps at the attack. TONE's chain does that to TERRA's output, which runs on through the trig without a reset. Fix: TERRA 0.2 clears voice `+0x34` and `+0x38` only for the VCA call and restores them before PUNCH; the VCA ramps from its last level each block. Unicorn retrig check at DECAY 127/60/30: gain never dips toward zero, largest step a frame 0.0014/0.0064/0.0190. Fix checked: unit. Rules: A75.
-- **I160** A chord set just before a live note slid in from the old chord (model27 Chord Joy, Model:Cycles). Cause: the set reaches the voice target at once, but the audio side smooths every target per block, and CHORD reads the smoothed word. The OS snaps the smoothing state only when a note brings another sound, not for a live note on the track's own sound. A second bug found while reading: a degree pressed while another was held released the wrong root. Fix: after each SHAPE set, Chord Joy also writes the smoothing state of that parameter before the note's event; the sounding root is tracked. The fixed build passed on the unit the same day. Fix checked: unit. Rules: A80.
-- **I162** A drone kept sounding on a muted track (Modded Cycles Techno Edition ATMOS, before v1.9). Cause: the Cycles' mute only holds back the sequencer's trigs; the GATE drone plays without a trig. Fix: v1.9 ends the drone on mute (FUNC + track or latched mute) and fades its reverb tail in about a second; unmute starts it again. Fix checked: emulator. Rules: A81.
-- **I277** Switching Mod from PTN to TRK in the PAGE menu stopped the unit with an exception (Modded Cycles Techno Edition v1.16-v1.18, Model:Cycles). Cause: not stated. Fix: v1.19. Fix checked: emulator. Rules: A8.
-- **I291** Stock froze opening a project that held a mod's added machine (Modwerk base, Model:Cycles). Cause: Stock read the machine's record from before the start of its table (the added number is out of stock's range). Fix: From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that stock 1.13 opens an unknown machine as CHORD (O58). Fix checked: not-stated. Rules: A130,A128.
-- **I221** A refused RAM boot left "Upgrade OS now?" on a Model:Cycles, and YES flashed the image (Modwerk). Cause: the tool checked the arm only after the upload; stock's upgrade prompt stays once an image has arrived. Fix: `mc_link.py ramboot` reads the arm first and uploads nothing while the link is disarmed; if the unit asks anyway, answer NO (the running OS stays, no restart). Fix checked: unit. Rules: A96.
+10 incidents. The 2 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [model-cycles.md](model-cycles.md); or ask `list_incidents`.
+
+- **I277** [crash] Switching Mod from PTN to TRK in the PAGE menu stopped the unit with an exception (Modded Cycles Techno Edition v1.16-v1.18, Model:Cycles). Fix: v1.19. Fix checked: emulator. Rules: A8.
+- **I291** [crash] Stock froze opening a project that held a mod's added machine (Modwerk base, Model:Cycles). Fix: From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that … Fix checked: not-stated. Rules: A130,A128.
+- [audio] 4 more: I125, I144, I160, I162
+- [function] 4 more: I88, I113, I140, I221
 
 ## 6. Open conflicts (sources disagree)
 
-- **O28** Model:Cycles song tempo address (OS 1.13): A) model-cycles-samples.md: tempo pending / applied (1/120 BPM) at `0x40058bb4` / `0x40058b62` {modded-cycles} B) model27 notes/83: the song's tempo is read from `0x40149310` (1/120 BPM) {model27-chips}
-- **O33** Model:Cycles CPU load with six tracks: A) model-cycles-samples.md: the stock OS takes about 77 % of each block even when stopped {modded-cycles} B) model27's CPU page: six TERRA tracks (1.34 × six TONE in Unicorn) show CPU 67 %, peak 80 % on a unit; six SOLID tracks about 60 % {model27-1118} {model27-solid}
-- **O57** Does the Model:Cycles 1.13 act on incoming NRPNs?: A) yes: model-cycles-samples.md lists stock NRPNs 1:26-1:30 and more `[doc]` B) no: Modwerk sent NRPN 1:30 and nothing happened; the NRPN handler `0x4000ecb6` is empty on 1.13 `[hw]` {modwerk-1204}
-- **O58** What does stock Model:Cycles 1.13 do with a machine number it does not know?: A) plays CHORD with wrong settings, shows *Error*, no crash (model-cycles-samples.md, from mcte) `[doc]` B) Modwerk's base PP02: opening MACHINES on stock with an added machine froze the unit (stock read before the start of its table) `[hw]` {modwerk-1204} ([I291](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i291-stock-froze-opening-a-project-that-held-a-mods-added-machine-modwerk-base-modelcycles))
+- **O28** Model:Cycles song tempo address (OS 1.13)
+- **O33** Model:Cycles CPU load with six tracks
+- **O57** Does the Model:Cycles 1.13 act on incoming NRPNs?
+- **O58** What does stock Model:Cycles 1.13 do with a machine number it does not know?
 
 ## 7. Open tests and tasks you could settle
 
-- **H42** (stock) On a Model:Cycles with stock OS 1.13, a project track holding an out-of-range machine number plays CHORD with wrong settings, shows *Error* on MACHINES, and is repaired by turning LEVEL/DATA, without any crash. Test: Save a project with an added machine on a mod, flash stock, open it and play; then turn LEVEL/DATA on MACHINES.
-- **H46** (stock) A Model:Cycles OS `.syx` with more than 16,270 packets (packet numbers past 16,383) is refused or fails during the update. Test: Do not flash such a file. Instead count the packets of your build and check that each packet number's two bytes are below 0x80.
-- **H56** (stock) Stock Model:Cycles OS 1.13 plays an LFO WAVE value past RND (a sound saved by the Techno Edition with its T3-T16 waves) as RND and does not crash. Test: Load such a sound on the official OS (back up first); check the LFO page and listen.
-- **H57** (stock) On stock Model:Cycles OS 1.13, muting a track does not stop a note already sounding; only later trigs are held back (I162). Test: Play a long-decay note (CHORD or TONE), mute the track mid-note, listen.
+- **H42** (stock) On a Model:Cycles with stock OS 1.13, a project track holding an out-of-range machine number plays CHORD with wrong settings, shows *Error* on MACHINES, and is repaired by turning LEVEL/DATA, …
+- **H46** (stock) A Model:Cycles OS `.syx` with more than 16,270 packets (packet numbers past 16,383) is refused or fails during the update.
+- **H56** (stock) Stock Model:Cycles OS 1.13 plays an LFO WAVE value past RND (a sound saved by the Techno Edition with its T3-T16 waves) as RND and does not crash.
+- **H57** (stock) On stock Model:Cycles OS 1.13, muting a track does not stop a note already sounding; only later trigs are held back (I162).
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **Vladiktron Spoke** (emulator, active, tested: not stated, base OS 1.13) https://github.com/imaf6971/vladiktron-spoke
-- **Cycles Engines** (loader, wip, tested: not-stated, base OS Model:Cycles OS 1.13 only) https://github.com/100demons/cycles-engines
-- **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
-- **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (preview, downloads off); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk
-- **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
-- **BIAS (six-oscillator percussion machine)** (mod, active, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/bias
-- **BLAST (OPL2-style FM)** (mod, active, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/blast
-- **Chord Keys** (mod, active, tested: unit, base OS 1.13) https://github.com/byNicoHeuser/Modded-Cycles
-- **Control All Config** (mod, unreachable, tested: not-stated, base OS 1.13) https://github.com/durchgemacht/cycles-control-all-config
-- **Cycles Mods** (mod, active, tested: partly, base OS Model:Cycles) https://github.com/100demons/cycles-mods
-- **Cycles One-Shot** (mod, unreachable, tested: unit, base OS 1.13) https://github.com/durchgemacht/cycles-one-shot
-- **elektron-model-cycles-dev** (mod, unverified, tested: not stated) https://github.com/janneruohomaki/elektron-model-cycles-dev
-- **Elektron-Model-Machinedrum** (mod, wip, tested: not-stated, base OS Model:Cycles) https://github.com/Talachan12/Elektron-Model-Machinedrum
-- **elektron-model-tweaks** (mod, active, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
-- **FERAL (nine noisy models)** (mod, active, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/feral
-- **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
-- **Modded Cycles** (mod, active, tested: unit, base OS 1.13) https://github.com/18nelli18/Modded-Cycles
-- **Modded Cycles Techno Edition** (mod, active, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/mbreilly/Modded_cycles_techno_edition
-- **model-cycles-mods (100demons)** (mod, unverified, tested: not stated) https://github.com/100demons/model-cycles-mods
-- **Model-TG** (mod, active, tested: not-stated, base OS 1.13) https://github.com/TinyGregAudio/Model-TG
-- **model27** (mod, active, tested: unit, base OS 1.13) https://github.com/durchgemacht/model27
-- **model909** (mod, wip, tested: unit, base OS Model:Cycles OS 1.13 (also Model:Samples running the Cycles OS)) https://github.com/DMDaudio/model909
-- **Motor:Cycles (rhythmic-noise firmware)** (mod, wip, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/nzimas/motorcycles
-- **ms-multi-output** (mod, active, tested: partly, base OS 1.13) https://github.com/scottmetoyer/ms-multi-output
-- **plaits-on-models** (mod, active, tested: emulator, base OS 1.13) https://github.com/DMDaudio/plaits-on-models
-- **PUNCH (OPL2-style FM percussion)** (mod, active, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/punch
-- **Supermodel Edition** (mod, active, tested: unit, base OS 1.13) https://github.com/AveyCole/Supermodel
-- **Supermodel REDUX** (mod, active, tested: not-stated, base OS Model:Cycles OS 1.13 (the user's own .syx, checked by the builder)) https://github.com/AveyCole/Supermodel-REDUX
+- **Vladiktron Spoke** (emulator, tested: not stated, base OS 1.13) https://github.com/imaf6971/vladiktron-spoke
+- **Cycles Engines** (loader, tested: not-stated, base OS Model:Cycles OS 1.13 only) https://github.com/100demons/cycles-engines
+- **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
+- **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
+- **BIAS (six-oscillator percussion machine)** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/bias
+- **BLAST (OPL2-style FM)** (mod, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/blast
+- **Chord Keys** (mod, tested: unit, base OS 1.13) https://github.com/byNicoHeuser/Modded-Cycles
+- **Control All Config** (mod, tested: not-stated, base OS 1.13) https://github.com/durchgemacht/cycles-control-all-config
+- **Cycles Mods** (mod, tested: partly, base OS Model:Cycles) https://github.com/100demons/cycles-mods
+- **Cycles One-Shot** (mod, tested: unit, base OS 1.13) https://github.com/durchgemacht/cycles-one-shot
+- **elektron-model-cycles-dev** (mod, tested: not stated) https://github.com/janneruohomaki/elektron-model-cycles-dev
+- **Elektron-Model-Machinedrum** (mod, tested: not-stated, base OS Model:Cycles) https://github.com/Talachan12/Elektron-Model-Machinedrum
+- **elektron-model-tweaks** (mod, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
+- **FERAL (nine noisy models)** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/feral
+- **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
+- **Modded Cycles** (mod, tested: unit, base OS 1.13) https://github.com/18nelli18/Modded-Cycles
+- **Modded Cycles Techno Edition** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/mbreilly/Modded_cycles_techno_edition
+- **model-cycles-mods (100demons)** (mod, tested: not stated) https://github.com/100demons/model-cycles-mods
+- **Model-TG** (mod, tested: not-stated, base OS 1.13) https://github.com/TinyGregAudio/Model-TG
+- **model27** (mod, tested: unit, base OS 1.13) https://github.com/durchgemacht/model27
+- **model909** (mod, tested: unit, base OS Model:Cycles OS 1.13 (also Model:Samples running the …) https://github.com/DMDaudio/model909
+- **Motor:Cycles (rhythmic-noise firmware)** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/nzimas/motorcycles
+- **ms-multi-output** (mod, tested: partly, base OS 1.13) https://github.com/scottmetoyer/ms-multi-output
+- **plaits-on-models** (mod, tested: emulator, base OS 1.13) https://github.com/DMDaudio/plaits-on-models
+- **PUNCH (OPL2-style FM percussion)** (mod, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/punch
+- **Supermodel Edition** (mod, tested: unit, base OS 1.13) https://github.com/AveyCole/Supermodel
+- **Supermodel REDUX** (mod, tested: not-stated, base OS Model:Cycles OS 1.13 (the user's own .syx, checked by the …) https://github.com/AveyCole/Supermodel-REDUX
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.13: `model-cycles_OS1.13.syx` `44fe586269631a0ca7da25a3383fc6733c314809505fc3cc52f1e0ed9800640c` (pinned by 21 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.13: `44fe586269631a0ca7da25a3383fc6733c314809505fc3cc52f1e0ed9800640c`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

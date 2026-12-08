@@ -30,6 +30,7 @@ errors, warnings = [], []
 
 
 FIX_CHECKED = ("unit", "emulator", "source", "not-stated", "open", "none")
+SEVERITY = ("no-boot", "data-loss", "crash", "audio", "function", "none")      # worst first; agent_packs.py sorts by it
 
 
 def err(msg):
@@ -80,7 +81,7 @@ LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 def broken_links():
     """(file, line, target) for every relative Markdown link whose target file or folder is missing."""
     out = []
-    skip = ("export/context/", "p/")          # generated with absolute URLs, or HTML
+    skip = ("export/context/", "p/", "d/")          # generated with absolute URLs, or HTML
     for f in sorted(ROOT.rglob("*.md")):
         rel = f.relative_to(ROOT).as_posix()
         if rel.startswith((".git/", ".pytest_cache/")) or rel.startswith(skip):
@@ -238,6 +239,11 @@ def main(sync=False):
                 "not-stated, open or none; see the file's intro)")
         elif h and fc.group(1) not in FIX_CHECKED:
             err(f"hardware/INCIDENTS.md {h.group(1)}: Fix checked '{fc.group(1)}' is not one of {', '.join(FIX_CHECKED)}")
+        sv = re.search(r"^- \*\*Severity:\*\* (\S+)\s*$", block, re.M)
+        if h and not sv:
+            err(f"hardware/INCIDENTS.md {h.group(1)}: no '- **Severity:** ...' line ({', '.join(SEVERITY)}; see the file's intro)")
+        elif h and sv.group(1) not in SEVERITY:
+            err(f"hardware/INCIDENTS.md {h.group(1)}: Severity '{sv.group(1)}' is not one of {', '.join(SEVERITY)}")
         if h and m:
             for r in re.findall(r"\b([A-G]\d+)\b", m.group(1)):
                 if r not in rules:

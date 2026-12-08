@@ -261,7 +261,6 @@ Some entries bundle many mods or modules. These are the names their repos list; 
 
 | Mod | What it does | Install via | Needs OS | Tested | Updated | Links |
 |---|---|---|---|---|---|---|
-| **Digitone Degrader** <br>morriess | Planned lo-fi master-bus effect for the Digitone mk1 (OS 1.44) on elekloader's core-dn1 and fxkit, modelled on the Tonverk manual's description of … | see repo | - | unverified lead | - | [repo](https://github.com/morriess/Digitone-Degrader) |
 | **DN1-LAB 0.2.1 alpha** <br>Jickssa | Created 2026-11-17 by the author of SoundLab-A4-DG; one commit with a licence and a README that holds only the title. | see repo | - | unverified lead | - | [repo](https://github.com/Jickssa/DN1-LAB-0.2.1-alpha) |
 
 ### Unreachable (repo gone or private)
@@ -275,6 +274,7 @@ Some entries bundle many mods or modules. These are the names their repos list; 
 | **VAWT** <br>x2k77m1 | virtual-analogue and wavetable machine; 24 wavetable banks you can replace; unison twin oscillator, sub, noise, wavefolder | see repo | Digitone mk1 / Keys OS 1.43, 1.44 | yes, on a unit (README: tested on a Digitone mk1 (1.43 and 1.44 builds) (read 2026-11-11)) | 2026-10-19 | [repo](https://github.com/x2k77m1/VAWT) |
 | **Digisophie-DN (SOPHIE for the Digitone)** <br>x2k77m1 (port); soejrd (Digisophie) | SOPH machine: SOPHIE metallic percussion on the Digitone; four models: FUSE, BOOM, PIPE, SHARD; runs through the Digitone's filter, effects and AMP envelope | elekloader | Digitone mk1 / Keys OS 1.43 and 1.44 | yes, on a unit (README: performance guidance is hardware-tested (one SOPHIE track safe), hardware photos of both pages) | 2026-10-14 | [repo](https://github.com/x2k77m1/digisophie-dn) |
 | **plock2sound** <br>AvroraPolnareff | turns one step's parameter locks into a sound you can save | elekloader | 1.43 (Digitone mk1 and Keys) | not stated | - | [repo](https://github.com/AvroraPolnareff/plock2sound) · [forum](https://elektronmods.com/mods.php?id=29) |
+| **Digitone Degrader** <br>morriess | Planned lo-fi master-bus effect for the Digitone mk1 (OS 1.44) on elekloader's core-dn1 and fxkit, modelled on the Tonverk manual's description of … | see repo | - | not stated | - | [repo](https://github.com/morriess/Digitone-Degrader) |
 
 ## Digitone II
 

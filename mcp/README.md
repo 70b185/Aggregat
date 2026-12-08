@@ -47,7 +47,7 @@ To use a database somewhere else, set `AGGREGAT_DB=/path/to/aggregat.sqlite` in 
 | `check_address(address, device?, window?)` | Facts at and near an address, and which mod platforms claim that RAM ([RAM-TENANCY.md](../hardware/RAM-TENANCY.md)) |
 | `rules_for(device?, section?, full_text?, query?)` | Safety rules plus the rules that name the device |
 | `list_stock_bugs(device?)` | Bugs in Elektron's own OS |
-| `list_incidents(device?, query?)` | What went wrong on real units, cause, fix, rule |
+| `list_incidents(device?, query?, severity?)` | What went wrong on real units, cause, fix, rule; `severity="no-boot,data-loss"` narrows it to what cost a working unit or saved work |
 | `find_projects(query?, device?, kind?, tested?)` | Catalogued mods, firmware, loaders, tools |
 | `open_questions(device?)` | Open conflicts, tests and tasks, with the link to report a result |
 | `what_changed(since?)` | The latest change report; commits to the knowledge base since a date |

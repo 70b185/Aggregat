@@ -290,11 +290,22 @@ def list_stock_bugs(device: str = None):
     return {"device": slug, "stock_bugs": rows(f"SELECT * FROM stock_bugs WHERE 1=1{dc}", *da)}
 
 
-def list_incidents(device: str = None, query: str = None):
-    """What went wrong on real units, the cause, the fix and the rule it taught."""
+SEVERITY = ("no-boot", "data-loss", "crash", "audio", "function", "none")
+
+
+def list_incidents(device: str = None, query: str = None, severity: str = None):
+    """What went wrong on real units, the cause, the fix and the rule it taught. severity: one or more of
+    no-boot, data-loss, crash, audio, function, none (comma-separated), e.g. "no-boot,data-loss" for what cost a
+    working unit or saved work."""
     slug = dev_slug(device)
     dc, da = dev_clause("devices", slug)
     sql, args = f"SELECT * FROM incidents WHERE 1=1{dc}", list(da)
+    want = [s.strip() for s in (severity or "").split(",") if s.strip()]
+    bad = [s for s in want if s not in SEVERITY]
+    if bad:
+        raise ValueError(f"unknown severity {bad[0]!r}; use one of {', '.join(SEVERITY)}")
+    if want:
+        sql += f" AND severity IN ({','.join('?' * len(want))})"; args += want
     for w in (query or "").split():
         sql += " AND (title||' '||cause||' '||fix||' '||seen) LIKE ?"; args.append(f"%{w}%")
     return {"device": slug, "incidents": rows(sql, *args)}
@@ -319,7 +330,7 @@ def open_questions(device: str = None):
 
 
 def context_pack(device: str, brief: bool = True):
-    """The generated context pack for a device as Markdown (brief: rules, recovery, bugs, incidents; full: plus all facts)."""
+    """The generated context pack for a device as Markdown (brief: rule titles, recovery, stock bugs, the severe incidents, at most about 12,000 tokens; full: the full text of each plus all facts)."""
     slug = dev_slug(device)
     f = ROOT / "export" / "context" / (f"{slug}-brief.md" if brief else f"{slug}.md")
     if not f.exists():
@@ -377,7 +388,7 @@ TOOLS = {
     "preflight": (preflight, {"device": DEV, "os_version": {**S, "description": "e.g. 1.12"}}, ["device"]),
     "find_projects": (find_projects, {"query": S, "device": DEV, "kind": S, "tested": S, "limit": I}, []),
     "list_stock_bugs": (list_stock_bugs, {"device": DEV}, []),
-    "list_incidents": (list_incidents, {"device": DEV, "query": S}, []),
+    "list_incidents": (list_incidents, {"device": DEV, "query": S, "severity": S}, []),
     "open_questions": (open_questions, {"device": DEV}, []),
     "context_pack": (context_pack, {"device": DEV, "brief": B}, ["device"]),
     "what_changed": (what_changed, {"since": {**S, "description": "YYYY-MM-DD"}}, []),

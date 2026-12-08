@@ -140,9 +140,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I103** Stock Analog Four MKII 1.56 hung on its own restart after writing a new OS. Cause: the restart masks every interrupt and then waits for a serial queue that only those interrupts drain. Fix: power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power cycle. Fix checked: open. Rules: A23.
-- **I11** Uncached state in a chord oscillator slowed the UI and could crash the unit. Cause: only `0x40000000-0x43ffffff` is cached; mod state beside the effect delay lines (`0x468xxxxx`) was uncached; ~1,000 accesses per block per voice. Fix: copy state to the stack once per block, work there, write it back. Fix checked: not-stated. Rules: A48.
-- **I201** A pattern write to a blank Analog Four pattern failed its readback on the kit byte (digi-roll-studio). Cause: a blank pattern holds 0xFF as its kit reference; after a note write the unit stored 0 there. Fix: track writes now refuse a pattern with an unset kit reference before anything is sent (v0.6.0/v0.6.1). Fix checked: not-stated. Rules: F3.
+- **I11** Uncached state in a chord oscillator slowed the UI and could crash the unit. Cause: only `0x40000000-0x43ffffff` is cached; mod state beside the effect delay lines (`0x468xxxxx`) was uncached; ~1,000 accesses per block per voice. Fix: copy state to the stack once per block, work there, write it back. Severity: crash. Fix checked: not-stated. Rules: A48.
+- **I103** Stock Analog Four MKII 1.56 hung on its own restart after writing a new OS. Cause: the restart masks every interrupt and then waits for a serial queue that only those interrupts drain. Fix: power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power cycle. Severity: crash. Fix checked: open. Rules: A23.
+- **I201** A pattern write to a blank Analog Four pattern failed its readback on the kit byte (digi-roll-studio). Cause: a blank pattern holds 0xFF as its kit reference; after a note write the unit stored 0 there. Fix: track writes now refuse a pattern with an unset kit reference before anything is sent (v0.6.0/v0.6.1). Severity: function. Fix checked: not-stated. Rules: F3.
 
 ## 6. Open conflicts (sources disagree)
 

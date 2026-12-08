@@ -3,7 +3,7 @@
 
 Data checked 2026-12-08, research snapshot `f5ead08ffe21`. Generated from the Aggregat database; every item links back to the Markdown that is the source of truth. Everything here is second-hand: re-check addresses and byte patterns against the cited source before you rely on them. Evidence: `[hw]` seen on a real unit, `[emu]` emulator only, `[doc]` stated without a test result, `[?]` unclear or inferred.
 
-Brief version: rules, recovery, bugs, incidents and open questions. The full pack [monomachine.md](monomachine.md) adds all facts.
+Brief version, at most about 12,000 tokens: every safety rule, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions and projects, most in one line each. The full pack [monomachine.md](monomachine.md) has the full text of each and all facts.
 
 ## 1. Safety rules (all devices, never skip)
 
@@ -132,12 +132,14 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
-- **SB16** Eleven sequencer and UI bugs fixed by ems-monomachine-firmware (Monomachine, OS 1.32B; open in stock; fixed by a custom firmware). Workaround: fixed in ems-monomachine-firmware (beta).
+- **SB16** Eleven sequencer and UI bugs fixed by ems-monomachine-firmware (Monomachine, OS 1.32B; open in stock; fixed by a custom …). Workaround: fixed in ems-monomachine-firmware (beta).
 
 ## 5. What went wrong on real units
 
-- **I38** Low-window flash pointers boot in the emulator and hang on the unit. Cause: after the OS remaps CS0, nothing decodes the low window on hardware; the emulator maps flash at `0x0` and `0x10000000`. Fix: link and point through `0x10000000`; scan images for low pointers. Fix checked: none. Rules: A53.
-- **I143** Gearmulator's DSP56300 JIT misexecuted `cmpm` and X/Y half writes (gearmulator-md-mm). Cause: JIT code generation bugs (the interpreter was right; the `cmpm` fix came from upstream dsp56300). Fix: dsp56300 submodule moved to the fixed release branch; an interpreter-versus-JIT test for X/Y half writes was added. Fix checked: emulator. Rules: C4.
+2 incidents. The 1 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [monomachine.md](monomachine.md); or ask `list_incidents`.
+
+- **I38** [no-boot] Low-window flash pointers boot in the emulator and hang on the unit. Fix: link and point through `0x10000000`; scan images for low pointers. Fix checked: none. Rules: A53.
+- [none] 1 more: I143
 
 ## 6. Open conflicts (sources disagree)
 
@@ -145,25 +147,25 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 7. Open tests and tasks you could settle
 
-- **H44** (stock) A Monomachine (OS 1.32B) sometimes reads a pattern status request sent right after a kit dump and never answers it; the same request sent again is answered. Test: Send a kit dump, then a pattern status request at once, 50 times; count requests with no reply within 3 s.
+- **H44** (stock) A Monomachine (OS 1.32B) sometimes reads a pattern status request sent right after a kit dump and never answers it; the same request sent again is answered.
 
 Report results with the [test-result issue form](https://github.com/70b185/Aggregat/issues/new?template=test-result.yml).
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **Gearmulator MD/MM** (emulator, active, tested: emulator, base OS Machinedrum and Monomachine OS files (supplied by you)) https://github.com/joelanders/gearmulator-md-mm
-- **Maschine MD-MM** (emulator, active, tested: not stated) https://github.com/sid366/maschine-md-mm-combined
-- **Monomachine Lab** (emulator, wip, tested: not stated, base OS Monomachine OS 1.32B (user-supplied)) https://github.com/Jick238/monomachine-lab
-- **Monomodule** (emulator, active, tested: not stated, base OS Monomachine OS 1.32B (supplied by you)) https://github.com/shnolk/monomodule
-- **Monomodule for MPC OS** (emulator, active, tested: not stated) https://github.com/sd88me/mpc-vst-monomodule
-- **Monomodule for Schwung** (emulator, active, tested: not stated) https://github.com/legsmechanical/schwung-monomodule
-- **OP-XY MNMD** (emulator, active, tested: not stated) https://github.com/mmockett/OP-XY-MNMD
-- **ems-monomachine-firmware** (mod, active, tested: not-stated, base OS 1.32B) https://github.com/emuyia/ems-monomachine-firmware
+- **Gearmulator MD/MM** (emulator, tested: emulator, base OS Machinedrum and Monomachine OS files (supplied by you)) https://github.com/joelanders/gearmulator-md-mm
+- **Maschine MD-MM** (emulator, tested: not stated) https://github.com/sid366/maschine-md-mm-combined
+- **Monomachine Lab** (emulator, tested: not stated, base OS Monomachine OS 1.32B (user-supplied)) https://github.com/Jick238/monomachine-lab
+- **Monomodule** (emulator, tested: not stated, base OS Monomachine OS 1.32B (supplied by you)) https://github.com/shnolk/monomodule
+- **Monomodule for MPC OS** (emulator, tested: not stated) https://github.com/sd88me/mpc-vst-monomodule
+- **Monomodule for Schwung** (emulator, tested: not stated) https://github.com/legsmechanical/schwung-monomodule
+- **OP-XY MNMD** (emulator, tested: not stated) https://github.com/mmockett/OP-XY-MNMD
+- **ems-monomachine-firmware** (mod, tested: not-stated, base OS 1.32B) https://github.com/emuyia/ems-monomachine-firmware
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)
 
-- 1.32B (SFX-6/60): `Elektron_SFX6-60_OS1.32B.syx` `fe13c09f661cdba5fe57813240fa1574de1ee0a3ddd7047fc39d0318cba1a710` (pinned by 4 catalogued repos)
-- Details and sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
+- 1.32B (SFX-6/60): `fe13c09f661cdba5fe57813240fa1574de1ee0a3ddd7047fc39d0318cba1a710`
+- File names, who needs which version, sources: [hardware/STOCK-OS.md](https://github.com/70b185/Aggregat/blob/master/hardware/STOCK-OS.md)
 
 ## Fact files for this device
 

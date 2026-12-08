@@ -136,7 +136,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I156** The first USB OS send to a Model:Samples stalls at 0-1 % (Modded-Cycles protocol flashers). Cause: unknown; the guess is that the first reply after the MIDI ports are reopened is lost (macOS/Chrome), or that the unit answers slowly on its first start. Fix: model27 0.73 waits 2 s, reopens the ports, identifies the unit again and resends the whole file once (nothing is written before the user confirms on the unit). Fix checked: open. Rules: A11.
+- **I156** The first USB OS send to a Model:Samples stalls at 0-1 % (Modded-Cycles protocol flashers). Cause: unknown; the guess is that the first reply after the MIDI ports are reopened is lost (macOS/Chrome), or that the unit answers slowly on its first start. Fix: model27 0.73 waits 2 s, reopens the ports, identifies the unit again and resends the whole file once (nothing is written before the user confirms on the unit). Severity: function. Fix checked: open. Rules: A11.
 
 ## 6. Open conflicts (sources disagree)
 

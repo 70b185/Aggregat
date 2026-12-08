@@ -143,9 +143,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 
 ## 5. What went wrong on real units
 
-- **I24** A granular engine froze the UI at low pitch. Cause: fixed-length source grains became long, the pool filled and every voice ran its worst case. Fix: grain length independent of pitch; overlap capped. Fix checked: not-stated. Rules: A34,D12.
-- **I134** A held-key view stayed on after the key was released (Digitakt LED colours). Cause: the mod missed TRK's release (it did not read the release the way the firmware does). Fix: 0.5 reads TRK's release as the firmware does, and as a safety net ends the view 2 s after the last TRK key, colour change or track change. 0.5 tested on a unit by the author. Fix checked: not-stated. Rules: C11.
-- **I137** A per-track colour hid the stock quick-mute colours (Digitakt LED colours). Cause: the mod's track colour replaces the theme's red everywhere, including the quick-mute view. Fix: 0.7 shows the stock mute colours while TRK + FUNC is held; track colours return when FUNC is released. Fix checked: unit. Rules: C11.
+- **I24** A granular engine froze the UI at low pitch. Cause: fixed-length source grains became long, the pool filled and every voice ran its worst case. Fix: grain length independent of pitch; overlap capped. Severity: crash. Fix checked: not-stated. Rules: A34,D12.
+- **I134** A held-key view stayed on after the key was released (Digitakt LED colours). Cause: the mod missed TRK's release (it did not read the release the way the firmware does). Fix: 0.5 reads TRK's release as the firmware does, and as a safety net ends the view 2 s after the last TRK key, colour change or track change. 0.5 tested on a unit by the author. Severity: function. Fix checked: not-stated. Rules: C11.
+- **I137** A per-track colour hid the stock quick-mute colours (Digitakt LED colours). Cause: the mod's track colour replaces the theme's red everywhere, including the quick-mute view. Fix: 0.7 shows the stock mute colours while TRK + FUNC is held; track colours return when FUNC is released. Severity: function. Fix checked: unit. Rules: C11.
 
 ## 6. Open conflicts (sources disagree)
 

@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PLAY+ (Digitakt mk1) - Mod for Digitakt - Aggregat</title>
 <meta name="description" content="emulator only · needs Digitakt mk1 OS 1.54; elekloader core 4.1+ and …. Nine new values for the ONESHOT machine&#x27;s PLAY knob after the stock four; in each, LOOP becomes that mode&#x27;s control and is renamed on the SRC and LFO pages. Raises the ONESHOT …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=play-dt">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/play-dt/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="PLAY+ (Digitakt mk1) - Mod for Digitakt">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/play-dt/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=play-dt">
-<script>location.replace("../../?p=play-dt");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=play-dt">PLAY+ (Digitakt mk1) - Mod for Digitakt</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>PLAY+ (Digitakt mk1)</h1>
+<p class="m">Mod for Digitakt</p>
+<p>Nine new values for the ONESHOT machine&#x27;s PLAY knob after the stock four; in each, LOOP becomes that mode&#x27;s control and is renamed on the SRC and LFO pages. Raises the ONESHOT descriptor&#x27;s PLAY maximum (0x401ab6cc) from 3 to 12; stock plays values above 3 as FWD, and the mod replaces the block in machine-pages&#x27; render event, reading the voice record at 0x8000edc4 + 94 x track. It hooks the same PLAY text site as …</p>
+<p><a class="go" href="../../?p=play-dt">Open in the catalogue</a><a class="go" href="https://github.com/JohanStache/play-dt" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>JohanStache</dd><dt>Devices</dt><dd><a href="../../d/digitakt/">Digitakt</a></dd><dt>Status</dt><dd>beta <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>emulator only: README: checked in digiemu on the real build over a resumed OS 1.54 snapshot; not tested on a unit (read 2026-11-23) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 OS 1.54; elekloader core 4.1+ and machine-pages (render event)</dd><dt>Version</dt><dd>0.4 (2026-11-22, untagged): DRNK added as PLAY value 12</dd><dt>Install</dt><dd>add elemods/play-dt-0.4-os1.54.elemod to an elekloader build with core 4.1+ and machine-pages, from your own Digitakt_OS1.54.syx</dd><dt>Licence</dt><dd>GPL-2.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-22</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/JohanStache/play-dt" rel="nofollow">github.com/JohanStache/play-dt</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>nine new ONESHOT PLAY modes: PING, VARI, STUT, SCRB, HALF, SWEL, CRWL, SKIP, DRNK</li><li>LOOP becomes each mode&#x27;s control (turnaround point, drift rate, stutter note, scrub position...)</li><li>tempo-synced stutter, tape-style half speed, reverse swell, grain crawl, tape skips and a drunk walk</li></ul>
+<p class="m">Sources: state/NEW.md 2026-11-23; README, mod.json (2026-11-23)</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

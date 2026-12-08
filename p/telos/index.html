@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>telos (elekloader OS) - Mod loader for Digitone, Digitakt, Digitakt II, Digitone II, Model:Cycles, Model:Samples, Octatrack, Analog Rytm, Analog Four / Analog Keys - Aggregat</title>
 <meta name="description" content="partly tested on a unit · needs Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …. An elekloader build that is flashed once and then links more mods at every boot from a store on the unit, so new mods need no new firmware: .elemod files go over USB …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=telos">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/telos/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="telos (elekloader OS) - Mod loader for Digitone, Digitakt, Digitakt II, Digitone II, …">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/telos/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=telos">
-<script>location.replace("../../?p=telos");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=telos">telos (elekloader OS) - Mod loader for Digitone, Digitakt, Digitakt II, Digitone II, Model:Cycles, Model:Samples, Octatrack, Analog Rytm, Analog Four / Analog Keys</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>telos (elekloader OS)</h1>
+<p class="m">Mod loader for Digitone, Digitakt, Digitakt II, Digitone II, Model:Cycles, Model:Samples, Octatrack, Analog Rytm, Analog Four / Analog Keys</p>
+<p>An elekloader build that is flashed once and then links more mods at every boot from a store on the unit, so new mods need no new firmware: .elemod files go over USB (SysEx with the non-commercial id 0x7D, each file read back and checked by CRC-32), and a MODS (TELOS) page at the end of SETTINGS switches them on or off for the next boot. A boot that crashes within 10 s of linking makes the next boot link nothing …</p>
+<p><a class="go" href="../../?p=telos">Open in the catalogue</a><a class="go" href="https://github.com/elekloader/telos" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod loader</dd><dt>By</dt><dd>elekloader</dd><dt>Devices</dt><dd><a href="../../d/digitone/">Digitone</a>, <a href="../../d/digitakt/">Digitakt</a>, <a href="../../d/digitakt-2/">Digitakt II</a>, <a href="../../d/digitone-2/">Digitone II</a>, <a href="../../d/model-cycles/">Model:Cycles</a>, <a href="../../d/model-samples/">Model:Samples</a>, <a href="../../d/octatrack/">Octatrack</a>, <a href="../../d/analog-rytm/">Analog Rytm</a>, <a href="../../d/analog-four-keys/">Analog Four / Analog Keys</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit: 0.4.1 (2026-12-04): the A4 MKII (OS 1.56) and Rytm MKII (OS 1.74) builds run on a unit, each after elkbench&#x27;s emulator gate; the README does not say which functions were checked, and elekloader&#x27;s TELOS.md still marks both beta with the hardware status open. 0.4 (2026-12-01): DT1 and the Models run in digiemu only; DT2 and DN2 in digikit&#x27;s emulator only (store, page, crash guard and LOAD PROJECT MODS? checked); nothing new on a unit, Digitone mk1 stays the only unit run. 0.2 ran on a Digitone mk1 with OS 1.44 (three mods sent over USB, restarted into, switched off and on from the unit); OS 1.43 only in digiemu; 2026-11-15 the poc branch loaded each kind of shop mod from the store on a Digitone mk1 (OS 1.44; PRG/CHK/LOOP, GAIN, SINE, EUCLID, digihealth, DigiTide, Mutiny, Tone+FX), not yet all thirteen in one boot; the Octatrack 0.4 port (octatrack/) runs in octabam&#x27;s emulator only (read 2026-11-17); the Rytm MKII 0.1 and A4 MKII 0.3 ports are built and linted only, not run (read 2026-11-22) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is …</dd><dt>Version</dt><dd>v0.4.2 (tag, 2026-12-06): Digitakt mk1 machine mods from the store need elekloader machine-pages 1.12 or newer, which TELOS asks to read the machine list again after its link (before, such a machine got SLICE&#x27;s page …</dd><dt>Licence</dt><dd>GPL-2.0-or-later (mod.json files; LICENSE holds the GPL-2.0 text)</dd><dt>Last activity seen</dt><dd>2026-12-06</dd><dt>Source</dt><dd><a href="https://github.com/elekloader/telos" rel="nofollow">github.com/elekloader/telos</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>flash once, then add and remove mods without new firmware</li><li>mods sent over USB from a command-line tool or web page, or copied to the CF card (Octatrack), each checked by CRC-32</li><li>MODS page: switch mods on or off with a check for clashes, apply and restart</li><li>crash guard: a boot that crashes right after linking is followed by one safe boot (Octatrack, Rytm MKII, A4 MKII: holding NO at power-on also skips the mods)</li><li>projects remember their mods and offer to switch to them on load (Digitone, Octatrack, Rytm MKII, A4 MKII)</li><li>Rytm MKII and A4 MKII: elekloader&#x27;s Drive Loader under TELOS&#x27;s name; mods sent over SysEx or uploaded with Transfer</li><li>Octatrack: card mods may patch the OS and send DSP code (via dspload-ot)</li></ul>
+<p class="m">Sources: state/NEW.md 2026-11-15; README (2026-11-15); README, POC.md, octatrack/README.md and design/*.md (2026-11-17); README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22); README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02); README (2026-12-03; read 2026-12-04); README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05); …</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

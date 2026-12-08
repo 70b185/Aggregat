@@ -237,6 +237,12 @@ def test_feed_and_share_pages(repo):
     assert news and all({"date", "type", "title", "link"} <= set(e) for e in news)
     page = (repo / "p" / "elekloader" / "index.html").read_text(encoding="utf-8")
     assert 'property="og:title"' in page and "?p=elekloader" in page
+    assert "http-equiv" not in page and "location.replace" not in page       # a real page, not a redirect
+    assert "<h1>" in page and "Mods it ships" in page
+    dev = (repo / "d" / "digitakt-2" / "index.html").read_text(encoding="utf-8")
+    assert "<h1>Digitakt II" in dev and "../../p/" in dev and "?t=mods&amp;d=digitakt-2" in dev
+    sitemap = (repo / "sitemap.xml").read_text(encoding="utf-8")
+    assert "/d/digitakt-2/</loc>" in sitemap and "/p/elekloader/</loc>" in sitemap
     ET.parse(repo / "sitemap.xml")
 
 

@@ -72,8 +72,13 @@ def catalogue_owners():
     return owners
 
 
+LONG_LIMIT = "rate limit too long"
+MAX_WAIT = 70.0     # seconds we are willing to wait for a rate limit; a longer wait is reported as LONG_LIMIT
+
+
 def gh_json(args, tries=3):
-    """Run gh and parse its JSON; on a rate limit (HTTP 429/403 "try again in N s") wait as told and retry."""
+    """Run gh and parse its JSON; on a rate limit (HTTP 429/403 "try again in N s") wait as told and retry.
+    When GitHub asks for more than MAX_WAIT the call gives up at once and the error starts with LONG_LIMIT."""
     for _ in range(tries):
         r = subprocess.run(["gh"] + args, capture_output=True, text=True)
         if not r.returncode:
@@ -81,7 +86,10 @@ def gh_json(args, tries=3):
         m = re.search(r"try again in ([0-9.]+)s|rate limit", r.stderr, re.I)
         if not m:
             break
-        time.sleep(min(70.0, float(m.group(1) or 60) + 2))
+        wait = float(m.group(1) or 60) + 2
+        if wait > MAX_WAIT:
+            return None, f"{LONG_LIMIT}: GitHub asks to wait {int(wait)} s"
+        time.sleep(wait)
     return None, r.stderr.strip()[:120]
 
 
@@ -111,8 +119,14 @@ def main():
     known = known_repos()
     code_hits = {}
     if a.code:
-        for q in CODE_QUERIES:
+        for i, q in enumerate(CODE_QUERIES):
             res, err = gh_json(["search", "code", q, "--limit", "60", "--json", "repository"])
+            if res is None and err.startswith(LONG_LIMIT):
+                # the hourly code-search budget is spent (usual for the Action's token): the remaining queries would
+                # fail the same way, so say it once and stop; the daily update run searches with its own budget
+                out(f"- code search stopped at query {i + 1} of {len(CODE_QUERIES)} (`{q}`): {err[len(LONG_LIMIT) + 2:]}; "
+                    "the queries after it were not run")
+                break
             time.sleep(7)                        # code search: 10 requests a minute
             if res is None:
                 out(f"- code search failed: `{q}`: {err}")

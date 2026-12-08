@@ -204,7 +204,8 @@ def check(tid, t, prev, want_diff):
     try:
         head, tags = remote_state(t["repo"])
     except Exception as e:  # repo gone, renamed, private, network
-        res["status"] = "error"
+        # a repo without a commit is not a fault: nothing to read yet, and it is checked again on every run
+        res["status"] = "empty" if "repo is empty" in str(e) else "error"
         res["error"] = str(e)[:200]
         return res
     res.update(head=head, tags=tags)
@@ -255,10 +256,10 @@ def main():
 
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     waiting = fixes_waiting()
-    by = {s: [r for r in results if r["status"] == s] for s in ("changed", "code-only", "new", "error", "unchanged")}
+    by = {s: [r for r in results if r["status"] == s] for s in ("changed", "code-only", "new", "error", "empty", "unchanged")}
     lines = [f"# Change report {now}", "",
              f"changed {len(by['changed'])} | code-only {len(by['code-only'])} | new {len(by['new'])} | "
-             f"errors {len(by['error'])} | unchanged {len(by['unchanged'])} | back online {len(back)}", ""]
+             f"errors {len(by['error'])} | empty {len(by['empty'])} | unchanged {len(by['unchanged'])} | back online {len(back)}", ""]
     for r in by["changed"]:
         bits = []
         if r["new_tags"]:
@@ -272,6 +273,8 @@ def main():
         lines.append("- code-only (HEAD moved, no watched file or tag changed): " + ", ".join(r["id"] for r in by["code-only"]))
     if by["new"]:
         lines.append("- new baseline: " + ", ".join(r["id"] for r in by["new"]))
+    if by["empty"]:
+        lines.append("- empty (repo exists, no commit yet; nothing to do): " + ", ".join(r["id"] for r in by["empty"]))
     for r in by["error"]:
         lines.append(f"- ERROR {r['id']} {r['repo']}: {r['error']}")
     for k in back:
@@ -287,7 +290,7 @@ def main():
 
     if a.update:
         for r in results:
-            if r["status"] == "error":
+            if r["status"] in ("error", "empty"):
                 continue
             state[r["id"]] = {"repo": r["repo"], "head": r["head"], "tags": r["tags"],
                               "files": r["files"], "watch": targets[r["id"]]["watch"],

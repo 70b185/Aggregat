@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>digimod (Digitakt II mod builder) - Mod loader for Digitakt II - Aggregat</title>
 <meta name="description" content="partly tested on a unit · needs Digitakt II OS 1.16. A local web service (Docker, or native on macOS) that packs a Digitakt II .syx from ticked mods, checks it before download and, on a Mac, boots it in a built-in DT2 emulator. Mods: Polyphony (VOICES 1-8 …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=digimod">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/digimod/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="digimod (Digitakt II mod builder) - Mod loader for Digitakt II">
@@ -12,8 +13,28 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/digimod/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=digimod">
-<script>location.replace("../../?p=digimod");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=digimod">digimod (Digitakt II mod builder) - Mod loader for Digitakt II</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>digimod (Digitakt II mod builder)</h1>
+<p class="m">Mod loader for Digitakt II</p>
+<p>A local web service (Docker, or native on macOS) that packs a Digitakt II .syx from ticked mods, checks it before download and, on a Mac, boots it in a built-in DT2 emulator. Mods: Polyphony (VOICES 1-8 per track, borrowing idle tracks&#x27; channels), Plaits (25 models and four DX7 banks on the DSP), Musical WAVE / Deja Vu, One-Shot Zoom and System Load; each mod&#x27;s README says what was checked in the emulator and what …</p>
+<p><a class="go" href="../../?p=digimod">Open in the catalogue</a><a class="go" href="https://github.com/endlea/digimod" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod loader</dd><dt>By</dt><dd>endlea</dd><dt>Devices</dt><dd><a href="../../d/digitakt-2/">Digitakt II</a></dd><dt>Status</dt><dd>active <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit: per mod: each mod README says what ran on hardware <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt II OS 1.16</dd><dt>Version</dt><dd>0.2.0 (tag, 2026-11-07; Polyphony mod revised)</dd><dt>Licence</dt><dd>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-07</dd><dt>Source</dt><dd><a href="https://github.com/endlea/digimod" rel="nofollow">github.com/endlea/digimod</a></dd></dl>
+<h2>Mods it ships</h2>
+<ul><li><b>Polyphony</b>: VOICES 1-8 per track, borrowing the DSP channels of idle tracks; chords recorded per trig, a chord editor on the TRIG page <span class="m">(partly tested on a unit)</span></li><li><b>Plaits</b>: Mutable Instruments Plaits as a PLAITS machine on the DSP: 25 models, four DX7 banks (port of digikit&#x27;s Plaits as pinned by the Digitakt II All-in-One) <span class="m">(emulator only)</span></li><li><b>Musical WAVE / Deja Vu</b>: LFO WAVE values 7-15: Deja Vu random loops (fixed or new per trig) and seven scale quantizers for SAMPLE TUNE (Kári Garðarsson&#x27;s Déjà Vu V5.1 and Musical WAVE V4 from the Digitakt II All-in-One, ported from 1.17 to 1.16) <span class="m">(emulator only)</span></li><li><b>One-Shot Zoom</b>: Zoom (1x, 2x, 3.75x) and pan the waveform on the ONESHOT SRC page with encoder C; display only (Kári Garðarsson&#x27;s ONESHOT Zoom V11, ported from 1.17 to 1.16) <span class="m">(emulator only)</span></li><li><b>System Load</b>: SETTINGS &gt; SYSTEM &gt; SYSTEM LOAD: DSP load (now, average, peak) and the voices in use <span class="m">(partly tested on a unit)</span></li></ul>
+<h2>Contains</h2>
+<p>musical-wave (Deja Vu), oneshot-zoom, plaits, polyphony, sysload</p>
+<p class="m">Sources: GitHub search 2026-11-06; README</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

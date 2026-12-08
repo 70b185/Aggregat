@@ -102,7 +102,7 @@ procedure, including finding new projects and merging research results, is in [`
 | [`export/`](export/README.md) | database, JSON and per-device context packs for agents and scripts |
 | [`mcp/`](mcp/README.md), [`scripts/`](scripts/), [`tests/`](tests/) | MCP server, generators and checks |
 | [`docs/`](docs/UPDATING.md), [`state/`](state/CHANGES.md) | how updates work, and the change reports they produce |
-| `index.html`, `assets/`, `p/`, `feed.xml`, `sitemap.xml`, `llms.txt` | the website |
+| `index.html`, `assets/`, `p/`, `d/`, `feed.xml`, `sitemap.xml`, `llms.txt` | the website (`p/` and `d/` are generated static pages, one per entry and one per device) |
 
 ## Related directories
 

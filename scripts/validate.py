@@ -80,7 +80,7 @@ LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 def broken_links():
     """(file, line, target) for every relative Markdown link whose target file or folder is missing."""
     out = []
-    skip = ("export/context/", "p/")          # generated with absolute URLs, or HTML
+    skip = ("export/context/", "p/", "d/")          # generated with absolute URLs, or HTML
     for f in sorted(ROOT.rglob("*.md")):
         rel = f.relative_to(ROOT).as_posix()
         if rel.startswith((".git/", ".pytest_cache/")) or rel.startswith(skip):

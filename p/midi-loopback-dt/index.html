@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MIDI Loopback (Digitakt mk1) - Mod for Digitakt - Aggregat</title>
 <meta name="description" content="tested on a unit · needs Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1. MIDI tracks 9-16 set to an audio track&#x27;s channel, the FX control channel or the auto channel control that track or the master FX inside the unit (CCs, locks, notes, MIDI LFO as a …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=midi-loopback-dt">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/midi-loopback-dt/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="MIDI Loopback (Digitakt mk1) - Mod for Digitakt">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/midi-loopback-dt/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=midi-loopback-dt">
-<script>location.replace("../../?p=midi-loopback-dt");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=midi-loopback-dt">MIDI Loopback (Digitakt mk1) - Mod for Digitakt</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>MIDI Loopback (Digitakt mk1)</h1>
+<p class="m">Mod for Digitakt</p>
+<p>MIDI tracks 9-16 set to an audio track&#x27;s channel, the FX control channel or the auto channel control that track or the master FX inside the unit (CCs, locks, notes, MIDI LFO as a third LFO); other channels still go out as usual. Switched in SETTINGS &gt; MIDI LOOPBACK. Also shows Digitakt parameter names on the MIDI tracks&#x27; CC select page; conflicts with the cc-labels mod. Listed in the elekloader shop (read …</p>
+<p><a class="go" href="../../?p=midi-loopback-dt">Open in the catalogue</a><a class="go" href="https://github.com/ntrrptr/midi-loopback-dt" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>ntrrptr</dd><dt>Devices</dt><dd><a href="../../d/digitakt/">Digitakt</a></dd><dt>Status</dt><dd>beta <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit: elekloader shop catalogue: the author reports it ran on a unit; the README says only that the builds are lint-clean (read 2026-11-20) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1</dd><dt>Version</dt><dd>1.6 (tag, 2026-11-18)</dd><dt>Licence</dt><dd>GPL-3.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-18</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/ntrrptr/midi-loopback-dt" rel="nofollow">github.com/ntrrptr/midi-loopback-dt</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>internal MIDI loopback: MIDI tracks control audio tracks 1-8 and the master FX</li><li>a MIDI LFO works as a third LFO on an audio track</li><li>notes on a MIDI track play an audio track chromatically</li><li>Digitakt parameter names on the MIDI CC select page</li></ul>
+<p class="m">Sources: elekloader shop catalog.json (2026-11-20); README (2026-11-20)</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

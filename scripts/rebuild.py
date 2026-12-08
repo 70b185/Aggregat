@@ -5,7 +5,7 @@
   python3 scripts/rebuild.py --online   first refresh GitHub numbers (scripts/repo_meta.py, needs gh)
 
 Order: first_seen -> build (Markdown lists) -> stock_os (hardware/STOCK-OS.md) -> research_snapshot -> export_db (database) ->
-ecosystem_stats (research/ECOSYSTEM-STATS.md) -> agent_packs (context packs, weak-evidence list, address map, llms.txt) -> find_duplicates -> feed -> site_pages (share pages, sitemap). The change check
+ecosystem_stats (research/ECOSYSTEM-STATS.md) -> agent_packs (context packs, weak-evidence list, address map, llms.txt) -> find_duplicates -> feed -> site_pages (static pages per entry and device, sitemap). The change check
 (scripts/check_updates.py) and the search for new repos (scripts/find_new.py) are separate: see docs/UPDATING.md.
 """
 from pathlib import Path

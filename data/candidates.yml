@@ -103,15 +103,16 @@ projects:
     kind: mod
     devices: [digitone]
     repo: https://github.com/morriess/Digitone-Degrader
-    status: unverified
+    status: unreachable
     notes: >
       Planned lo-fi master-bus effect for the Digitone mk1 (OS 1.44) on elekloader's core-dn1 and fxkit, modelled on the
       Tonverk manual's description of its Degrader (bit and sample-rate reduction, overdrive, drop-outs, ring modulation,
       tempo-synced stutters). README (2026-11-24): design phase, no firmware code yet; the repo holds a design spec and a
       plain C DSP with a desktop WAV renderer. No licence file. Same author as Digitone Drum Mode. Found by GitHub search
       2026-11-25; list it once a mod build exists. 2026-11-26: check_updates cannot read the repo any more (asks for
-      credentials: private or deleted); not searched for elsewhere.
-    sources: [state/NEW.md 2026-11-25, "README, file list (2026-11-25)", "check_updates 2026-11-26"]
+      credentials: private or deleted); not searched for elsewhere. 2026-12-08: still "repository not found" on every
+      run since, so the status is now unreachable; check_updates reports it as back online if it returns.
+    sources: [state/NEW.md 2026-11-25, "README, file list (2026-11-25)", "check_updates 2026-11-26", "check_updates 2026-12-08"]
 
   - id: sidecar-mk1
     name: Sidecar MK1

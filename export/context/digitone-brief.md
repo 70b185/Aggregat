@@ -193,7 +193,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **digitables** (mod, released, tested: partly, base OS Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys same OS file, untried) https://github.com/irpina/digitables
 - **DigiTide** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitide
 - **Digitone arp modifications** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/scotblock/digitone-arp-mod
-- **Digitone Degrader** (mod, unverified, tested: not stated) https://github.com/morriess/Digitone-Degrader
+- **Digitone Degrader** (mod, unreachable, tested: not stated) https://github.com/morriess/Digitone-Degrader
 - **Digitone Drum Mode** (mod, beta, tested: partly, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later (the build pins 5.4) and seq-events) https://github.com/morriess/Digitone-Drum-Mode
 - **Digitone Multitrack Sequencer** (mod, beta, tested: emulator, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later and seq-events) https://github.com/morriess/Digitone-Multitrack-Sequencer
 - **DigiTriad** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitriad

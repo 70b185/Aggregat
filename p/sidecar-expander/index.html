@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sidecar | Expander - Mod for Analog Rytm, Digitakt, Analog Four / Analog Keys - Aggregat</title>
 <meta name="description" content="emulator only · needs Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware …. A Raspberry Pi 4B/5 on the Rytm&#x27;s USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=sidecar-expander">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/sidecar-expander/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="Sidecar | Expander - Mod for Analog Rytm, Digitakt, Analog Four / Analog Keys">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/sidecar-expander/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=sidecar-expander">
-<script>location.replace("../../?p=sidecar-expander");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=sidecar-expander">Sidecar | Expander - Mod for Analog Rytm, Digitakt, Analog Four / Analog Keys</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>Sidecar | Expander</h1>
+<p class="m">Mod for Analog Rytm, Digitakt, Analog Four / Analog Keys</p>
+<p>A Raspberry Pi 4B/5 on the Rytm&#x27;s USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The Teensy variant is frozen. GPL-2.0. On 2026-11-09, Analog Four MKII support since 0.4.0 (A4 firmware a4-v0.12, OS 1.56); 0.4.3 caps the Rytm screen redraws after users saw a sluggish Rytm at 20-40 redraws a second.</p>
+<p><a class="go" href="../../?p=sidecar-expander">Open in the catalogue</a><a class="go" href="https://github.com/trigcondition/sidecar-expander" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>trigcondition</dd><dt>Devices</dt><dd><a href="../../d/analog-rytm/">Analog Rytm</a>, <a href="../../d/digitakt/">Digitakt</a>, <a href="../../d/analog-four-keys/">Analog Four / Analog Keys</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>emulator only: Pi 0.5.3 with Rytm firmware 0.5.3 is the tested pair (README, KNOWN-ISSUES, 2026-12-03); Pi 0.5.3 with Rytm 0.5.2 is not hardware-tested; most feature marks stay &quot;in testing&quot;. Pi 0.5.2 with Rytm firmware 0.5.2 is the tested pair (the Rytm side has run on the maintainer&#x27;s unit since 2026-11-26, I251); Pi 0.5.2 with Rytm 0.5.1.1 or 0.5.0 is not hardware-tested; most feature marks stay in testing (README, what-works-now, 2026-11-28) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)</dd><dt>Version</dt><dd>Sidecar 0.5.3 with Rytm firmware 0.5.3 (2026-12-03; OS 1.74 only, a new flash): a fixes release: less lag on heavy projects, the Rytm stays quiet until a Sidecar says hello, project switches skip the stale keep/trash …</dd><dt>Licence</dt><dd>GPL-2.0</dd><dt>Last activity seen</dt><dd>2026-12-05</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/trigcondition/sidecar-expander" rel="nofollow">github.com/trigcondition/sidecar-expander</a></dd><dt>Firmware repo</dt><dd><a href="https://github.com/trigcondition/sidecar-firmware" rel="nofollow">github.com/trigcondition/sidecar-firmware</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>a Raspberry Pi 4B or 5 on the Rytm&#x27;s USB port adds digital voices, effects and a sequencer</li><li>poly tracks on every Sidecar machine</li><li>moves the Rytm&#x27;s own sound parameters (XY pad, MIDI learn, poly-track p-locks) as an offset; the kit is never written</li><li>user send effects and user machines (Plugin API 3)</li><li>a ready SD card image per screen size; updates itself from its web page with a trial boot and rollback</li><li>a catalog in the web page installs community user machines (hash-checked, not sandboxed)</li><li>Analog Four MKII support (experimental); Digitakt in the emulator only</li><li>MORPH between scenes and a sidechain on every insert chain (0.5.2)</li></ul>
+<p class="m">Sources: GitHub search 2026-11-02; README; README (2026-11-11); README, INSTALL-PI (2026-11-15); README, RELEASE-NOTES, docs (2026-11-16); README, RELEASE-NOTES 0.5.1, docs (2026-11-18); docs troubleshooting, web-ui (2026-11-22); README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs (2026-11-23); README, RELEASE-NOTES 0.5.1.2, install and upgrade docs (2026-11-25); README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, …</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

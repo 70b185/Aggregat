@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Overtone - Mod for Digitone II - Aggregat</title>
 <meta name="description" content="tested on a unit · needs Digitone II OS 1.12 only (patcher refuses any other file); …. Python 3.11+ patcher (patcher/patch.py) that builds Overtone from the user&#x27;s own OS 1.12 and only saves the result if it matches the tested build byte for byte; install …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=overtone">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/overtone/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="Overtone - Mod for Digitone II">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/overtone/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=overtone">
-<script>location.replace("../../?p=overtone");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=overtone">Overtone - Mod for Digitone II</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>Overtone</h1>
+<p class="m">Mod for Digitone II</p>
+<p>Python 3.11+ patcher (patcher/patch.py) that builds Overtone from the user&#x27;s own OS 1.12 and only saves the result if it matches the tested build byte for byte; install via Elektron Transfer over USB. Adds machines SOPHIE, MACHINEDRUM, LOOP, THRU, per-track insert effects, envelope followers, two arpeggiators, parameter slides and GROOVE (replaces swing). 1.0.1 fixes installing an OS sent with Transfer while …</p>
+<p><a class="go" href="../../?p=overtone">Open in the catalogue</a><a class="go" href="https://github.com/complex-ping/overtone" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>complex-ping</dd><dt>Devices</dt><dd><a href="../../d/digitone-2/">Digitone II</a></dd><dt>Status</dt><dd>released <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitone II OS 1.12 only (patcher refuses any other file); NOT compatible with dn2mk2 (OS 1.11)</dd><dt>Version</dt><dd>v1.15 (tag, 2026-11-26): envelope followers saved with their source track, GROOVE keeps the count-in straight and plays with RESET INF. v1.14 (tag, 2026-11-26): arp speed NOTE (one step per trig or played note), undo …</dd><dt>Licence</dt><dd>AGPL-3.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-26</dd><dt>Source</dt><dd><a href="https://github.com/complex-ping/overtone" rel="nofollow">github.com/complex-ping/overtone</a></dd><dt>Forum</dt><dd><a href="https://elektronmods.com/thread-90-overtone-custom-digitone-2-firmware" rel="nofollow">elektronmods.com/thread-90-overtone-custom-digitone-2-firmware</a></dd><dt>Releases</dt><dd><a href="https://github.com/complex-ping/overtone/releases" rel="nofollow">github.com/complex-ping/overtone/releases</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>SOPHIE, MACHINEDRUM, LOOP and THRU machines; LOOP and THRU can take a custom mix of tracks, inputs, send effects and USB</li><li>per-track insert effects</li><li>envelope followers (a track, the main mix, the inputs, USB in or a custom mix)</li><li>two arpeggiators: one in the keyboard scale with SHUF, RAND and free-running modes; a second as a step modulator with range and slide; both also on MIDI tracks</li><li>parameter slides; knobs show the value that is playing</li><li>GROOVE: a step-by-step timing editor instead of swing</li><li>instant pattern switching that keeps the place in the bar</li><li>undo and redo of pattern and kit edits (50 steps)</li></ul>
+<p class="m">Sources: forum thread 90; GitHub README; README (2026-11-11); README (2026-11-16); README v1.6 (2026-11-17); README v1.8 (2026-11-20); README v1.9 (2026-11-22); README rewrite and v1.10 commit message (2026-11-23); README v1.11-v1.13 and tag messages (2026-11-25); README, tags v1.14 and v1.15 (2026-11-27)</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

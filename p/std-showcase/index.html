@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MIDI MONITOR (elekloader std-showcase) - Mod for Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys - Aggregat</title>
 <meta name="description" content="emulator only · needs Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …. A small utility mod written once against elekloader&#x27;s standard events (std1) that builds unchanged for every device whose core maps them: SETTINGS &gt; MIDI MON opens a page listing the …">
-<link rel="canonical" href="https://70b185.github.io/Aggregat/?p=std-showcase">
+<link rel="canonical" href="https://70b185.github.io/Aggregat/p/std-showcase/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="MIDI MONITOR (elekloader std-showcase) - Mod for Digitakt, Digitone, Model:Cycles, …">
@@ -12,8 +13,26 @@
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/std-showcase/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="refresh" content="0; url=../../?p=std-showcase">
-<script>location.replace("../../?p=std-showcase");</script>
+<style>:root{--bg:#fafafa;--fg:#141414;--mute:#6a6a6a;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#ececee;--mute:#9b9ba3;--line:#26262a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h2{font-size:15px;text-transform:uppercase;margin:28px 0 8px}
+a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
+ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
-<body><p><a href="../../?p=std-showcase">MIDI MONITOR (elekloader std-showcase) - Mod for Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys</a> on Aggregat.</p></body>
+<body><main>
+<p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
+<h1>MIDI MONITOR (elekloader std-showcase)</h1>
+<p class="m">Mod for Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys</p>
+<p>A small utility mod written once against elekloader&#x27;s standard events (std1) that builds unchanged for every device whose core maps them: SETTINGS &gt; MIDI MON opens a page listing the last MIDI messages received and the unit&#x27;s own pattern, mode and mute changes. About 4 KB of code and 158 bytes of RAM. Elekloader&#x27;s showcase for portable mods; the std cores it needs are on separate branches until they merge. Found by …</p>
+<p><a class="go" href="../../?p=std-showcase">Open in the catalogue</a><a class="go" href="https://github.com/elekloader/std-showcase" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>elekloader (irpina)</dd><dt>Devices</dt><dd><a href="../../d/digitakt/">Digitakt</a>, <a href="../../d/digitone/">Digitone</a>, <a href="../../d/model-cycles/">Model:Cycles</a>, <a href="../../d/model-samples/">Model:Samples</a>, <a href="../../d/digitakt-2/">Digitakt II</a>, <a href="../../d/digitone-2/">Digitone II</a>, <a href="../../d/analog-rytm/">Analog Rytm</a>, <a href="../../d/analog-four-keys/">Analog Four / Analog Keys</a></dd><dt>Status</dt><dd>alpha <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>emulator only: README (2026-11-30): every device&#x27;s build checked in an emulator only (Digitakt mk1 1.54, Digitone mk1 1.44, Model:Cycles, Digitakt II, Digitone II); Model:Samples, Rytm MKII and A4 MKII builds link but were not run; none has run on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader&#x27;s std1 cores (most still draft …</dd><dt>Version</dt><dd>0.1 (first commit 2026-11-30)</dd><dt>Licence</dt><dd>GPL-2.0</dd><dt>Last activity seen</dt><dd>2026-11-30</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/elekloader/std-showcase" rel="nofollow">github.com/elekloader/std-showcase</a></dd></dl>
+<h2>What it does</h2>
+<ul><li>SETTINGS &gt; MIDI MON: a full-screen list of the last MIDI messages received, newest first</li><li>notes with names, CCs with a value bar and the track they went to, program change, bend, aftertouch, SysEx</li><li>transport, song position, and the unit&#x27;s own pattern, record-mode and mute changes</li><li>one source for eight Elektron devices through elekloader&#x27;s std1 events</li></ul>
+<p class="m">Sources: state/NEW.md 2026-12-01; README, mod.json, LICENSE (2026-12-01)</p>
+<footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
+may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
+</main></body>
 </html>

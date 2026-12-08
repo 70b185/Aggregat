@@ -441,6 +441,12 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Finding the per-block event lists:** through the LEA operand of each core dispatch stub (`core_*_table + 2`, `.run` at `0x46000000`); the bank loader repoints them to lists in the heap, and a first word of 0 means no subscriber. `[doc]`
 - **Resident reserve:** 612 bytes free in core 2.12.3 (20 before), as `modules.c` is now compiled for size; the flash container keeps about 22.6 KB of margin. `[doc]`
 
+## Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) {synfact-1208} {modwerk-1208}
+- **Track pitches once a block:** MAIN writes twelve Q16 pitches (60<<16 = C4) for the physical tracks at `0x80004688`, after note, glide and modulation processing; Synfact core 2.13 hooks right after, at `0x400a4bb8` (stock bytes `203943bdd4c8`, a `jmp`), replays the displaced load and resumes at `0x400a4bbe`. Editing pitches there must keep UNISON's per-voice detune and signed modulation excursions. `[emu]` {synfact-1208}
+- **Core reserve 128 KiB:** from core 2.13.0 the reserve is `0x46000000-0x46020000`, taken from the retired stock sample buffer; in an emulated boot and a 64-slot sample transfer nothing else touched the added 64 KiB. Not yet checked on a unit. `[emu]` {synfact-1208}
+- **Silent mix buses:** in a project, some MAIN bus calls mix a bus that nothing feeds (all gains zero), e.g. 4 of 14 calls a block in Synfact's reference project; writing those 32 frames as zero saves about 0.5 points in the cache model and about 1 point on the owner's unit, with the stock output. `[hw]` {synfact-1208}
+- **Modwerk's 1.42 development base uses the same 64 KiB at `0x46000000`:** it replaces the stock sample loader so MAIN never builds the 30,720,256-byte sample copy (uncached `0x4d84f2c5`, cached `0x4584f2c5..0x4759b3c5` with all 64 five-second slots full) and sends the audio CPU 2 KiB pages from the +Drive; a unit played all 64 full slots, and a readback of the 64 KiB window through both views matched. The earlier idea of moving the initial stack pointer to `0x47fe0000` failed retention on the unit. `[hw]` {modwerk-1208}
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

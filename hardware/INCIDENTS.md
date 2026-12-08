@@ -2889,7 +2889,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Digitone II, OS 1.11, RIFT v0.38-v0.49; reported by the owner, who could not record (2026-12-06)
 - **Seen:** recording in an empty project was refused with NO ROOM.
 - **Cause (from the project's notes):** every project's list, legacy and deleted projects' included, kept its takes reserved in the one recordings' area of the shared pool, so the area filled up.
-- **Fix:** v0.50 gives the area to the open project only; a load deletes nothing, and takes come back from +DRIVE > RECORDED. The review before the gate found that the first version of the fix would have deleted every take with no RECORDED copy at the first load of each old project, that switching projects while takes came back dropped them, and that one project's takes could land in another; all three were fixed in the source. The fix ran in the emulator gate with the state set by hand. dn2mk2 plans the same fix for v0.88.
+- **Fix:** v0.50 gives the area to the open project only; a load deletes nothing, and takes come back from +DRIVE > RECORDED. The review before the gate found that the first version of the fix would have deleted every take with no RECORDED copy at the first load of each old project, that switching projects while takes came back dropped them, and that one project's takes could land in another; all three were fixed in the source. The fix ran in the emulator gate with the state set by hand. dn2mk2 v0.88 RECFIX (2026-12-07) makes the same fix (emulator gate only; a take another project recorded over stays silent, never another project's audio) {dn2mk2-1208}.
 - **Status:** fixed in v0.50; not yet reported from a unit
 - **Fix checked:** emulator
 - **Evidence:** `[?]` (symptom; the notes imply the owner's unit) / `[emu]` (fix) {dn2-rift-1207}
@@ -2904,6 +2904,36 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** emulator
 - **Evidence:** `[doc]` {dn2mk2-1207}
 - **Rule:** A142
+
+### I319. LOAD TO PROJECT said POOL FULL in a new project with an empty pool (dn2mk2 test build v0.84-t7, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 test build v0.84-t7 STEREO; a tester's report, named in the v0.84-t8 notes (2026-12-07)
+- **Seen:** in a new project, loading samples with LOAD TO PROJECT was refused with POOL FULL although the project's own pool was empty. Deleting old projects did not free the room.
+- **Cause (from the project's notes):** the shared sample pool's room was still held by the samples of the user's other projects, deleted projects included; the same kind of fault as the recorder's area (I316).
+- **Fix:** none yet; planned: the sample pool belongs to the open project, and a project's samples come back from the +Drive when it opens. Workaround: load samples straight into the project's slots.
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[hw]` (a tester's unit, as reported) / `[doc]` (cause) {dn2mk2-1208}
+- **Rule:** A142
+
+### I318. BLACKPYRAMIDS 303 with eight DJ EQs stopped the sequencer on both cores (KYOTI V1.8BC, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, KYOTI final V1.8BC, the author's unit, 2026-12-07 (core 0 track) and 2026-12-08 (core 1 track)
+- **Seen:** BLKPYRAMD on one track ran with up to seven DJ EQs in the FX slots; the eighth stopped the sequencer while the UI kept running, and only a restart recovered. On the standalone BP image the same scene had only crackled on core 0 and been clean on core 1 (author, 2026-11-17).
+- **Cause (emulator cost model):** the sidechain compressor's always-on per-core work added about 45 modelled cycles a sample in V1.8BC; BP plus eight DJ EQs already sat at the edge, and those 45 cycles pushed both cores over (core 1 stops between 3,896 and 3,941, core 0 between 3,572 and 3,617 in KYOTI's model). The ColdFire frame was the same with 0, 7 or 8 DJ EQs. Why it now stops instead of crackling is not explained.
+- **Fix:** none yet. Levers named: skip the sidechain work while no compressor is keyed, cut BP's own DSP cycles, or a DSP load guard.
+- **Status:** open
+- **Fix checked:** open
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cause, KYOTI's cost model) {kyoti-1208}
+- **Rule:** A65
+
+### I320. A beat-repeat effect changed its pattern after STOP and PLAY, and its gate clicked (Modwerk Scat Johnson 0.1.1-0.1.2, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, a development twin of base 0.8.5 in RAM, the owner's unit, 2026-12-07
+- **Seen:** the owner heard another pattern after STOP and PLAY, and the gate clicked often. Two later packages still changed the pattern on PLAY.
+- **Cause:** an effect gets no transport. The cycle restarted only after 4 s of silence, and its first hit became step 0 only in part of the grid; after a shorter stop the cycle had kept running; then the first step after PLAY depended on how long the input had been silent, and a hit before the transport flag gave a second step 0. The gate's release was checked once a call, so a repeat could start with the gate still open.
+- **Fix:** 0.1.2/0.1.3 learn of PLAY through the base's new stream channel and clear the cycle on PLAY; a repeat due while the gate is open waits until it closes (at most about 1.5 ms). On the unit six PLAYs after stops of 0.3-9 s matched within 0.025 (10 ms envelopes; stock alone 0.002), and the owner released it.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Evidence:** `[hw]` {modwerk-1208}
+- **Rule:** A139
 
 ## E. Emulator or toolchain disagreed with the unit
 

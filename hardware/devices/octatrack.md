@@ -99,6 +99,7 @@ Key {octabam}. **A different platform from the DT2/DN2:** the ColdFire is an MCF
 - **A core's crash threshold, found on hardware in KYOTI's own cost model:** stock's heaviest effects plus the sidechain compressor model at ~3,516 cycles per sample. The core crashed somewhere between ~3,760 and ~3,830.
   - With DJ EQ in both slots on T5-T8, one extra REPITCH voice (~240) was clean; adding a second (RPS9 ~77 or RPSP ~240) crashed.
   - KYOTI's bar: a feature must not break any configuration that is clean on stock. So **beside stock's heaviest effects a core has room for about one heavy voice**.
+  - 2026-12-08: with BLACKPYRAMIDS 303 plus eight DJ EQs on one core, KYOTI's model put the stop between 3,896 and 3,941 on core 1 and between 3,572 and 3,617 on core 0, so the two cores do not share one threshold in that model. The sidechain compressor's always-on cost (~45 per core) tipped both over ([I318](../INCIDENTS.md#i318-blackpyramids-303-with-eight-dj-eqs-stopped-the-sequencer-on-both-cores-kyoti-v18bc-octatrack)). `[hw]` (stop) / `[emu]` (figures) {kyoti-1208}
   - Note that these "modelled cycles" are KYOTI's estimate, not octabam's measured 4,532 cycles per sample. Compare figures only within one model. `[hw]`
 - **The DSP shared window in work RAM is volatile:** at boot, `0x401086f4` is copied to `0x80000000` (`0x3e88` bytes) and the rest is zero-filled up to `0x80004000`. Nothing of yours survives there across a boot. `[doc]`
 - **One image for MKI and MKII:** the OS probes `0x46c8d18c` and shows 15 (MKI) or 16 (MKII) PERSONALIZE items. `[doc]`

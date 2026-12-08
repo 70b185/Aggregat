@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-08, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (165 addresses)
 
@@ -175,7 +175,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (628 addresses)
+## Digitakt II (647 addresses)
 
 | Address | Facts |
 |---|---|
@@ -186,7 +186,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x00015c00` | [doc] [hw] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x00016000` | [doc] [digitakt-2.md:351](../hardware/devices/digitakt-2.md#L351) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
 | `0x00017000` | [doc] [digitakt-2.md:351](../hardware/devices/digitakt-2.md#L351) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
-| `0x00019200` | [emu] [hw] [digitakt-2-sharc-measured.md:46](../hardware/devices/digitakt-2-sharc-measured.md#L46) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x00019200` | [emu] [hw] [digitakt-2-sharc-measured.md:48](../hardware/devices/digitakt-2-sharc-measured.md#L48) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x0001cef0` | [doc] [hw] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x0001db60` | [doc] [hw] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x0001db8c` | [doc] [digitakt-2.md:182](../hardware/devices/digitakt-2.md#L182) Project and kit storage (digikit finding 121, DT2 1.17) |
@@ -220,7 +220,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x001c642a` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x001c66be` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c66d8` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
-| `0x001c6af1` | [emu] [digitakt-2-sharc-measured.md:39](../hardware/devices/digitakt-2-sharc-measured.md#L39) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x001c6af1` | [emu] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
 | `0x001c6b00` | [doc] [emu] [digitakt-2.md:367](../hardware/devices/digitakt-2.md#L367) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25)<br>[doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x001c6c0d` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c6c13` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
@@ -237,18 +237,18 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x001cdbb2` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x00224601` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x002404b0` | [doc] [digitakt-2-dsp-optimizing.md:99](../hardware/devices/digitakt-2-dsp-optimizing.md#L99) 7. How a stock DSP interrupt saves registers, and what module code must never write (digikit findings 130, DT2 1.17 and DN2 1.12) |
-| `0x002412cc` | [emu] [digitakt-2-sharc-measured.md:40](../hardware/devices/digitakt-2-sharc-measured.md#L40) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[emu] [digitakt-2.md:152](../hardware/devices/digitakt-2.md#L152) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
+| `0x002412cc` | [emu] [digitakt-2-sharc-measured.md:42](../hardware/devices/digitakt-2-sharc-measured.md#L42) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[emu] [digitakt-2.md:152](../hardware/devices/digitakt-2.md#L152) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x0024e8cc` | [doc] [digitakt-2.md:395](../hardware/devices/digitakt-2.md#L395) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
-| `0x002506ec` | [hw] [digitakt-2-sharc-measured.md:42](../hardware/devices/digitakt-2-sharc-measured.md#L42) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
-| `0x00252d50` | [emu] [digitakt-2-sharc-measured.md:40](../hardware/devices/digitakt-2-sharc-measured.md#L40) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x002506ec` | [hw] [digitakt-2-sharc-measured.md:44](../hardware/devices/digitakt-2-sharc-measured.md#L44) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x00252d50` | [emu] [digitakt-2-sharc-measured.md:42](../hardware/devices/digitakt-2-sharc-measured.md#L42) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
 | `0x00252df8` | [emu] [digitakt-2.md:227](../hardware/devices/digitakt-2.md#L227) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
-| `0x002558dc` | [hw] [digitakt-2-sharc-measured.md:42](../hardware/devices/digitakt-2-sharc-measured.md#L42) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x002558dc` | [hw] [digitakt-2-sharc-measured.md:44](../hardware/devices/digitakt-2-sharc-measured.md#L44) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
 | `0x00255970` | [doc] [emu] [digitakt-2.md:367](../hardware/devices/digitakt-2.md#L367) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x00255990` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x002567a0` | [doc] [digitakt-2.md:285](../hardware/devices/digitakt-2.md#L285) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x002567c0` | [doc] [emu] [digitakt-2.md:367](../hardware/devices/digitakt-2.md#L367) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x002577c4` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x00257810` | [emu] [hw] [digitakt-2-sharc-measured.md:51](../hardware/devices/digitakt-2-sharc-measured.md#L51) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator)<br>[emu] [digitakt-2.md:152](../hardware/devices/digitakt-2.md#L152) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
+| `0x00257810` | [emu] [hw] [digitakt-2-sharc-measured.md:53](../hardware/devices/digitakt-2-sharc-measured.md#L53) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator)<br>[emu] [digitakt-2.md:152](../hardware/devices/digitakt-2.md#L152) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x0025f7b0` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x00261ca4` | [hw] [digitakt-2-sharc-measured.md:34](../hardware/devices/digitakt-2-sharc-measured.md#L34) 4. The ColdFire <-> SHARC reply record |
 | `0x00266220` | [hw] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitakt-2-sharc-measured.md:34](../hardware/devices/digitakt-2-sharc-measured.md#L34) 4. The ColdFire <-> SHARC reply record<br>[hw] [digitakt-2-sharc-measured.md:35](../hardware/devices/digitakt-2-sharc-measured.md#L35) 4. The ColdFire <-> SHARC reply record |
@@ -262,7 +262,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x002ca3f4` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x002ca414` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x00300000` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:134](../hardware/common/sysex-and-midi.md#L134) DN2 1.11) |
+| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11) |
 | `0x003ffc00` | [doc] [digitakt-2.md:314](../hardware/devices/digitakt-2.md#L314) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x00400000` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x00414141` | [doc] [dt2-dn2-limits-and-audio-chain.md:36](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L36) 2. Memory |
@@ -289,17 +289,17 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x07674700` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x19000400` | [emu] [digitakt-2.md:147](../hardware/devices/digitakt-2.md#L147) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x20000000` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
-| `0x2001ab7c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 6. Memory rules learned the hard way |
+| `0x2001ab7c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitakt-2-sharc-measured.md:57](../hardware/devices/digitakt-2-sharc-measured.md#L57) 6. Memory rules learned the hard way |
 | `0x2008823c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
 | `0x20088400` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
 | `0x200b0000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200f5a74` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:397](../hardware/devices/digitakt-2.md#L397) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory |
-| `0x200fa000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 6. Memory rules learned the hard way |
-| `0x200fe000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 6. Memory rules learned the hard way |
-| `0x20100000` | [hw] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 6. Memory rules learned the hard way |
+| `0x200f5a74` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:57](../hardware/devices/digitakt-2-sharc-measured.md#L57) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:397](../hardware/devices/digitakt-2.md#L397) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory |
+| `0x200fa000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:57](../hardware/devices/digitakt-2-sharc-measured.md#L57) 6. Memory rules learned the hard way |
+| `0x200fe000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:57](../hardware/devices/digitakt-2-sharc-measured.md#L57) 6. Memory rules learned the hard way |
+| `0x20100000` | [hw] [digitakt-2-sharc-measured.md:57](../hardware/devices/digitakt-2-sharc-measured.md#L57) 6. Memory rules learned the hard way |
 | `0x28240000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x283a0000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
-| `0x30ffe000` | [emu] [hw] [digitakt-2-sharc-measured.md:46](../hardware/devices/digitakt-2-sharc-measured.md#L46) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x30ffe000` | [emu] [hw] [digitakt-2-sharc-measured.md:48](../hardware/devices/digitakt-2-sharc-measured.md#L48) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x40000000` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitakt-2.md:329](../hardware/devices/digitakt-2.md#L329) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x400002fc` | [doc] [digitakt-2.md:331](../hardware/devices/digitakt-2.md#L331) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x40000400` | [doc] [digitakt-2.md:314](../hardware/devices/digitakt-2.md#L314) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -354,7 +354,17 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4001266a` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x4001282e` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40020960` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
+| `0x4002540c` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x40025e8a` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x400277ac` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002795a` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x40027978` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a08` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a10` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a34` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002d3a8` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x4002d4f2` | [doc] [digitakt-2.md:331](../hardware/devices/digitakt-2.md#L331) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
+| `0x4002dd60` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x4002dff4` | [doc] [digitakt-2.md:372](../hardware/devices/digitakt-2.md#L372) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x4002e902` | [doc] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4002e90c` | [doc] [digitakt-2.md:194](../hardware/devices/digitakt-2.md#L194) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:305](../hardware/devices/digitakt-2.md#L305) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
@@ -362,7 +372,14 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4002ec18` | [doc] [digitakt-2.md:262](../hardware/devices/digitakt-2.md#L262) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4002ecd8` | [doc] [digitakt-2.md:262](../hardware/devices/digitakt-2.md#L262) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4002ed34` | [doc] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
+| `0x4002ef90` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f0dc` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f108` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f148` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x4002f17e` | [doc] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
+| `0x4002f1b8` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f1cc` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f1f6` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x400308e0` | [doc] [digitakt-2.md:194](../hardware/devices/digitakt-2.md#L194) UI surfaces for mods (digikit finding 122, DT2 1.17) |
 | `0x40030b50` | [doc] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40030bd0` | [doc] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -514,8 +531,8 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4011d4a2` | [doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x4011df50` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011e150` | [doc] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4011e318` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
-| `0x4011e598` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
+| `0x4011e318` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011e674` | [emu] [digitakt-2.md:64](../hardware/devices/digitakt-2.md#L64) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e87a` | [emu] [digitakt-2.md:64](../hardware/devices/digitakt-2.md#L64) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e954` | [doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -523,14 +540,14 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4011ebd0` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011f08e` | [doc] [digitakt-2.md:414](../hardware/devices/digitakt-2.md#L414) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4011f5c4` | [doc] [digitakt-2.md:414](../hardware/devices/digitakt-2.md#L414) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
-| `0x4011fc8c` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
-| `0x4011ff0c` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
-| `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger |
-| `0x40120006` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
+| `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger |
+| `0x40120006` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x40121adc` | [doc] [digitakt-2.md:378](../hardware/devices/digitakt-2.md#L378) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40121c2c` | [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40121c74` | [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
-| `0x40121d2a` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:378](../hardware/devices/digitakt-2.md#L378) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
+| `0x40121d2a` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:378](../hardware/devices/digitakt-2.md#L378) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x4012bc74` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4012c3ae` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4012c5ba` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
@@ -617,7 +634,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x40217310` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4021cd50` | [emu] [digitakt-2.md:391](../hardware/devices/digitakt-2.md#L391) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x4021dfd8` | [doc] [digitakt-2.md:320](../hardware/devices/digitakt-2.md#L320) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4021e5d2` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger |
+| `0x4021e5d2` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger |
 | `0x4022231c` | [emu] [digitakt-2.md:57](../hardware/devices/digitakt-2.md#L57) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x402227d4` | [doc] [digitakt-2.md:286](../hardware/devices/digitakt-2.md#L286) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:330](../hardware/devices/digitakt-2.md#L330) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x4025dea9` | [doc] [digitakt-2.md:297](../hardware/devices/digitakt-2.md#L297) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
@@ -634,8 +651,8 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x402b45ac` | [doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x402b4a24` | [doc] [memory-maps.md:23](../hardware/common/memory-maps.md#L23) Digitone II, digikit finding 08 and 59) |
 | `0x402b62c8` | [emu] [digitakt-2.md:57](../hardware/devices/digitakt-2.md#L57) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
-| `0x402e4f64` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger |
-| `0x402e609c` | [hw] [digitakt-2-sharc-measured.md:74](../hardware/devices/digitakt-2-sharc-measured.md#L74) 8. Measuring on the unit without a debugger |
+| `0x402e4f64` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger |
+| `0x402e609c` | [hw] [digitakt-2-sharc-measured.md:76](../hardware/devices/digitakt-2-sharc-measured.md#L76) 8. Measuring on the unit without a debugger |
 | `0x402fd000` | [doc] [emu] [digitakt-2.md:389](../hardware/devices/digitakt-2.md#L389) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x403117c4` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[doc] [digitakt-2.md:159](../hardware/devices/digitakt-2.md#L159) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
 | `0x40312000` | [hw] [memory-maps.md:36](../hardware/common/memory-maps.md#L36) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:389](../hardware/devices/digitakt-2.md#L389) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:159](../hardware/devices/digitakt-2.md#L159) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
@@ -764,7 +781,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x8005912c` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono) |
 | `0x8040801b` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x80459388` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono) |
-| `0x8045b3c0` | [hw] [digitakt-2-sharc-measured.md:56](../hardware/devices/digitakt-2-sharc-measured.md#L56) 6. Memory rules learned the hard way |
+| `0x8045b3c0` | [hw] [digitakt-2-sharc-measured.md:58](../hardware/devices/digitakt-2-sharc-measured.md#L58) 6. Memory rules learned the hard way |
 | `0x8045c3c0` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x80531000` | [hw] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x8055c840` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
@@ -772,7 +789,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x8055c874` | [doc] [digitakt-2.md:300](../hardware/devices/digitakt-2.md#L300) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x80a00000` | [hw] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x82a00000` | [hw] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
-| `0x8422b9c8` | [hw] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices<br>[emu] [hw] [digitakt-2-sharc-measured.md:46](../hardware/devices/digitakt-2-sharc-measured.md#L46) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator)<br>[emu] [digitakt-2.md:147](../hardware/devices/digitakt-2.md#L147) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
+| `0x8422b9c8` | [hw] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices<br>[emu] [hw] [digitakt-2-sharc-measured.md:48](../hardware/devices/digitakt-2-sharc-measured.md#L48) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator)<br>[emu] [digitakt-2.md:147](../hardware/devices/digitakt-2.md#L147) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x8c000000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18)<br>[?] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x8c00000f` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x8c000010` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
@@ -781,10 +798,12 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0xa0000005` | [hw] [digitakt-2.md:211](../hardware/devices/digitakt-2.md#L211) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xa50ce100` | [doc] [digitakt-2.md:253](../hardware/devices/digitakt-2.md#L253) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0xa5a5a5a5` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
+| `0xbacef00c` | [doc] [sysex-and-midi.md:60](../hardware/common/sysex-and-midi.md#L60) Dump messages and device ids across generations (task T22, 2026-11-02) |
+| `0xbeefbace` | [doc] [sysex-and-midi.md:60](../hardware/common/sysex-and-midi.md#L60) Dump messages and device ids across generations (task T22, 2026-11-02) |
 | `0xdebb20e3` | [doc] [firmware-container.md:23](../hardware/common/firmware-container.md#L23) Checksums and signing |
 | `0xec038000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0xec070000` | [emu] [sysex-and-midi.md:133](../hardware/common/sysex-and-midi.md#L133) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
-| `0xec074000` | [emu] [sysex-and-midi.md:133](../hardware/common/sysex-and-midi.md#L133) DN2 1.11) |
+| `0xec070000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
+| `0xec074000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11) |
 | `0xec090000` | [untagged] [os-update-protocol.md:38](../hardware/common/os-update-protocol.md#L38) Validation (before any erase; run up to three times) |
 | `0xec09000e` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xec094000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
@@ -806,7 +825,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0xfc090000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 | `0xfc0b0170` | [doc] [digitakt-2.md:208](../hardware/devices/digitakt-2.md#L208) USB take-over failures and card speed (digikit, 2026-11-13) |
-| `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[emu] [hw] [digitakt-2-sharc-measured.md:46](../hardware/devices/digitakt-2-sharc-measured.md#L46) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[emu] [hw] [digitakt-2-sharc-measured.md:48](../hardware/devices/digitakt-2-sharc-measured.md#L48) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 
 ## Digitone (MKI) / Digitone Keys (79 addresses)
 
@@ -993,7 +1012,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x00380000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-machines-sampler-sharc.md:29](../hardware/devices/digitone-2-machines-sampler-sharc.md#L29) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x0039c000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x0039ffff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:134](../hardware/common/sysex-and-midi.md#L134) DN2 1.11)<br>[hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
+| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11)<br>[hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00400000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00414141` | [doc] [dt2-dn2-limits-and-audio-chain.md:36](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L36) 2. Memory |
 | `0x00457fff` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
@@ -1307,14 +1326,14 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4011dc1a` | [doc] [digitone-2-internals.md:295](../hardware/devices/digitone-2-internals.md#L295) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x4011de30` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x4011e110` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x4011e318` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
-| `0x4011e598` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
+| `0x4011e318` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011ed4a` | [emu] [digitone-2-internals.md:200](../hardware/devices/digitone-2-internals.md#L200) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12) |
 | `0x4011ee16` | [doc] [digitone-2.md:165](../hardware/devices/digitone-2.md#L165) elekloader core-dn2 0.5: what a loader on the unit needs (DN2 1.12, 2026-11-19) |
 | `0x4011f3c0` | [emu] [hw] [digitone-2.md:285](../hardware/devices/digitone-2.md#L285) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x4011fac4` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x4011fc8c` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
-| `0x4011ff0c` | [emu] [sysex-and-midi.md:128](../hardware/common/sysex-and-midi.md#L128) DN2 1.12) `[doc]` |
+| `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x401204ce` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x40120a02` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -1586,9 +1605,9 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0xbeefbace` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0xdebb20e3` | [doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image) |
 | `0xec038000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0xec070000` | [emu] [sysex-and-midi.md:133](../hardware/common/sysex-and-midi.md#L133) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
+| `0xec070000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
 | `0xec070004` | [doc] [hw] [digitone-2.md:280](../hardware/devices/digitone-2.md#L280) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
-| `0xec074000` | [emu] [sysex-and-midi.md:133](../hardware/common/sysex-and-midi.md#L133) DN2 1.11) |
+| `0xec074000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11) |
 | `0xec090000` | [doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20)<br>[untagged] [os-update-protocol.md:38](../hardware/common/os-update-protocol.md#L38) Validation (before any erase; run up to three times) |
 | `0xec094000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0xec094018` | [doc] [hw] [digitone-2.md:172](../hardware/devices/digitone-2.md#L172) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |
@@ -1609,7 +1628,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0xfc0cc024` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitone-2-internals.md:119](../hardware/devices/digitone-2-internals.md#L119) More from dnfw's notes (read 2026-11-02)<br>[hw] [digitone-2-os111-reference.md:33](../hardware/devices/digitone-2-os111-reference.md#L33) Free memory |
 
-## Syntakt (582 addresses)
+## Syntakt (586 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1878,6 +1897,8 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x400a443a` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x400a44e4` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x400a4b56` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
+| `0x400a4bb8` | [emu] [syntakt.md:445](../hardware/devices/syntakt.md#L445) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
+| `0x400a4bbe` | [emu] [syntakt.md:445](../hardware/devices/syntakt.md#L445) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
 | `0x400a4c3e` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x400a4c46` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x400a4d0e` | [doc] [syntakt.md:440](../hardware/devices/syntakt.md#L440) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
@@ -2097,13 +2118,14 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x4582f080` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4583f280` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4584f2c0` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x4584f2c5` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4584f2c5` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x458b0000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:441](../hardware/devices/syntakt.md#L441) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[emu] [syntakt.md:446](../hardware/devices/syntakt.md#L446) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:441](../hardware/devices/syntakt.md#L441) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x46010000` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
+| `0x46020000` | [emu] [syntakt.md:446](../hardware/devices/syntakt.md#L446) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
 | `0x47000000` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47020000` | [emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
-| `0x4759b3c5` | [?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4759b3c5` | [hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4784f2c0` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x4784f2c1` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x478af2c1` | [emu] [hw] [syntakt.md:260](../hardware/devices/syntakt.md#L260) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
@@ -2115,13 +2137,13 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x47bf1000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47c00000` | [emu] [hw] [syntakt.md:260](../hardware/devices/syntakt.md#L260) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47e8b000` | [doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x47fe0000` | [hw] [syntakt.md:204](../hardware/devices/syntakt.md#L204) Modwerk's Syntakt plan and limits (GOAL.md, OS 1.42, 2026-11-16)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x47fe0000` | [hw] [syntakt.md:204](../hardware/devices/syntakt.md#L204) Modwerk's Syntakt plan and limits (GOAL.md, OS 1.42, 2026-11-16)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47ff0000` | [doc] [syntakt.md:269](../hardware/devices/syntakt.md#L269) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x47ffffff` | [doc] [syntakt.md:270](../hardware/devices/syntakt.md#L270) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x48000000` | [hw] [syntakt.md:96](../hardware/devices/syntakt.md#L96) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:204](../hardware/devices/syntakt.md#L204) Modwerk's Syntakt plan and limits (GOAL.md, OS 1.42, 2026-11-16)<br>[doc] [syntakt.md:89](../hardware/devices/syntakt.md#L89) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]`<br>[doc] [syntakt.md:199](../hardware/devices/syntakt.md#L199) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:229](../hardware/devices/syntakt.md#L229) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:270](../hardware/devices/syntakt.md#L270) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4804f750` | [doc] [syntakt.md:269](../hardware/devices/syntakt.md#L269) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4d84f280` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
-| `0x4d84f2c5` | [emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
+| `0x4d84f2c5` | [hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4f84f2c1` | [doc] [emu] [syntakt.md:220](../hardware/devices/syntakt.md#L220) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:290](../hardware/devices/syntakt.md#L290) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x4f84f2c2` | [doc] [syntakt.md:290](../hardware/devices/syntakt.md#L290) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x4f84f2c6` | [doc] [syntakt.md:290](../hardware/devices/syntakt.md#L290) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
@@ -2155,6 +2177,7 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 | `0x80003c50` | [doc] [syntakt.md:279](../hardware/devices/syntakt.md#L279) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20)<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x80003cd0` | [doc] [syntakt.md:279](../hardware/devices/syntakt.md#L279) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20)<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x80003d50` | [doc] [emu] [syntakt.md:222](../hardware/devices/syntakt.md#L222) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
+| `0x80004688` | [emu] [syntakt.md:445](../hardware/devices/syntakt.md#L445) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
 | `0x800046b8` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x80004760` | [doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path |
 | `0x80006348` | [doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
@@ -2227,733 +2250,733 @@ Data checked 2026-12-07, research snapshot `f5ead08ffe21`.
 |---|---|
 | `0x00012d05` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
 | `0x000136cb` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
-| `0x00030000` | [hw] [octatrack.md:52](../hardware/devices/octatrack.md#L52) Memory and code placement<br>[emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[?] [hw] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x00033da3` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[doc] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x00033dab` | [emu] [octatrack.md:266](../hardware/devices/octatrack.md#L266) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x00033dcb` | [doc] [octatrack.md:429](../hardware/devices/octatrack.md#L429) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x00033e55` | [doc] [octatrack.md:429](../hardware/devices/octatrack.md#L429) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x00033e5e` | [doc] [octatrack.md:429](../hardware/devices/octatrack.md#L429) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x00033e70` | [doc] [octatrack.md:429](../hardware/devices/octatrack.md#L429) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x00033ffe` | [doc] [octatrack.md:429](../hardware/devices/octatrack.md#L429) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x00033fff` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[hw] [octatrack.md:407](../hardware/devices/octatrack.md#L407) octabam: DARK REV stall narrowed, window placement, DSP audit (OS 1.40C, 2026-11-19/22)<br>[emu] [octatrack.md:266](../hardware/devices/octatrack.md#L266) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x00030000` | [hw] [octatrack.md:52](../hardware/devices/octatrack.md#L52) Memory and code placement<br>[emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[?] [hw] [octatrack.md:331](../hardware/devices/octatrack.md#L331) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x00033da3` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[doc] [octatrack.md:268](../hardware/devices/octatrack.md#L268) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x00033dab` | [emu] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x00033dcb` | [doc] [octatrack.md:430](../hardware/devices/octatrack.md#L430) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x00033e55` | [doc] [octatrack.md:430](../hardware/devices/octatrack.md#L430) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x00033e5e` | [doc] [octatrack.md:430](../hardware/devices/octatrack.md#L430) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x00033e70` | [doc] [octatrack.md:430](../hardware/devices/octatrack.md#L430) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x00033ffe` | [doc] [octatrack.md:430](../hardware/devices/octatrack.md#L430) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x00033fff` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[hw] [octatrack.md:408](../hardware/devices/octatrack.md#L408) octabam: DARK REV stall narrowed, window placement, DSP audit (OS 1.40C, 2026-11-19/22)<br>[emu] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x00034000` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
-| `0x00035000` | [doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x00035000` | [doc] [octatrack.md:497](../hardware/devices/octatrack.md#L497) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
 | `0x00037da2` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
 | `0x00037da3` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
 | `0x00037eff` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
 | `0x00037f00` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
 | `0x00038000` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
 | `0x0003c000` | [emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units) |
-| `0x0003ffff` | [hw] [octatrack.md:52](../hardware/devices/octatrack.md#L52) Memory and code placement<br>[emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[?] [hw] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x0008ed80` | [doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x0008ed90` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x0008ed91` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x0008eda2` | [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x0008f3e2` | [emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x00095048` | [emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x0009504a` | [doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x0009b312` | [doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x0009b332` | [emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x0009b336` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x0009b340` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x0003ffff` | [hw] [octatrack.md:52](../hardware/devices/octatrack.md#L52) Memory and code placement<br>[emu] [hw] [octatrack.md:92](../hardware/devices/octatrack.md#L92) More DSP and boot traps (measured on units)<br>[?] [hw] [octatrack.md:331](../hardware/devices/octatrack.md#L331) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x0008ed80` | [doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x0008ed90` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x0008ed91` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x0008eda2` | [hw] [octatrack.md:641](../hardware/devices/octatrack.md#L641) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x0008f3e2` | [emu] [octatrack.md:462](../hardware/devices/octatrack.md#L462) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x00095048` | [emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x0009504a` | [doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x0009b312` | [doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x0009b332` | [emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x0009b336` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x0009b340` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x001f0000` | [doc] [hw] [octatrack.md:40](../hardware/devices/octatrack.md#L40) OS format, update and recovery |
-| `0x00285ff0` | [emu] [hw] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x007fffff` | [doc] [octatrack.md:210](../hardware/devices/octatrack.md#L210) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
-| `0x00c0ffee` | [doc] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x04000000` | [doc] [octatrack.md:211](../hardware/devices/octatrack.md#L211) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
-| `0x10000000` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x10000004` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x1001614c` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x1001614e` | [emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x1001aa1e` | [emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x1001aa2e` | [emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x100a4ece` | [hw] [octatrack.md:469](../hardware/devices/octatrack.md#L469) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x100a5530` | [emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x100b145e` | [emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x100b14af` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x100b14cc` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x100b14ce` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x100b14cf` | [doc] [hw] [octatrack.md:201](../hardware/devices/octatrack.md#L201) Modwerk findings (2026-11-12/13)<br>[emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x100b14d0` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x100b14d1` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x100b14dc` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x100b14dd` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x100b14f0` | [emu] [octatrack.md:149](../hardware/devices/octatrack.md#L149) octabam findings (2026-11-11) |
-| `0x100d38f0` | [emu] [hw] [octatrack.md:539](../hardware/devices/octatrack.md#L539) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x100f8378` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17)<br>[doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x100f847c` | [emu] [octatrack.md:462](../hardware/devices/octatrack.md#L462) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x100f8480` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100f8598` | [emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x100f859c` | [hw] [octatrack.md:632](../hardware/devices/octatrack.md#L632) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x100f85a0` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100f9800` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100fbdf0` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100fbf00` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100fc000` | [emu] [octatrack.md:355](../hardware/devices/octatrack.md#L355) Modwerk findings: frame guard budget, claim refusals, field records (OS 1.40C, 2026-11-18/19) |
-| `0x100ff800` | [doc] [octatrack.md:194](../hardware/devices/octatrack.md#L194) Modwerk findings (2026-11-12/13) |
-| `0x100ff900` | [doc] [octatrack.md:194](../hardware/devices/octatrack.md#L194) Modwerk findings (2026-11-12/13) |
-| `0x100ffb30` | [doc] [octatrack.md:194](../hardware/devices/octatrack.md#L194) Modwerk findings (2026-11-12/13) |
-| `0x100ffd40` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17)<br>[doc] [octatrack.md:248](../hardware/devices/octatrack.md#L248) Modwerk findings (2026-11-16/17) |
-| `0x100ffe00` | [doc] [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
-| `0x100fff00` | [doc] [octatrack.md:208](../hardware/devices/octatrack.md#L208) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x00285ff0` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x007fffff` | [doc] [octatrack.md:211](../hardware/devices/octatrack.md#L211) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x00c0ffee` | [doc] [octatrack.md:268](../hardware/devices/octatrack.md#L268) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x04000000` | [doc] [octatrack.md:212](../hardware/devices/octatrack.md#L212) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x10000000` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x10000004` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x1001614c` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x1001614e` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x1001aa1e` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x1001aa2e` | [emu] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x100a4ece` | [hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x100a5530` | [emu] [octatrack.md:462](../hardware/devices/octatrack.md#L462) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x100b145e` | [emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x100b14af` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x100b14cc` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x100b14ce` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x100b14cf` | [doc] [hw] [octatrack.md:202](../hardware/devices/octatrack.md#L202) Modwerk findings (2026-11-12/13)<br>[emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x100b14d0` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x100b14d1` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x100b14dc` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x100b14dd` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x100b14f0` | [emu] [octatrack.md:150](../hardware/devices/octatrack.md#L150) octabam findings (2026-11-11) |
+| `0x100d38f0` | [emu] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x100f8378` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17)<br>[doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x100f847c` | [emu] [octatrack.md:463](../hardware/devices/octatrack.md#L463) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x100f8480` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100f8598` | [emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x100f859c` | [hw] [octatrack.md:633](../hardware/devices/octatrack.md#L633) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x100f85a0` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100f9800` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100fbdf0` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100fbf00` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100fc000` | [emu] [octatrack.md:356](../hardware/devices/octatrack.md#L356) Modwerk findings: frame guard budget, claim refusals, field records (OS 1.40C, 2026-11-18/19) |
+| `0x100ff800` | [doc] [octatrack.md:195](../hardware/devices/octatrack.md#L195) Modwerk findings (2026-11-12/13) |
+| `0x100ff900` | [doc] [octatrack.md:195](../hardware/devices/octatrack.md#L195) Modwerk findings (2026-11-12/13) |
+| `0x100ffb30` | [doc] [octatrack.md:195](../hardware/devices/octatrack.md#L195) Modwerk findings (2026-11-12/13) |
+| `0x100ffd40` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17)<br>[doc] [octatrack.md:249](../hardware/devices/octatrack.md#L249) Modwerk findings (2026-11-16/17) |
+| `0x100ffe00` | [doc] [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
+| `0x100fff00` | [doc] [octatrack.md:209](../hardware/devices/octatrack.md#L209) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
 | `0x40000000` | [hw] [octatrack.md:9](../hardware/devices/octatrack.md#L9) Silicon |
-| `0x4000050c` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40000512` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x400005fc` | [doc] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40000c3c` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40001e50` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40001f18` | [emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40002318` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:380](../hardware/devices/octatrack.md#L380) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40002cb2` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x40002cd2` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x40002d24` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x40002df4` | [hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x400031a0` | [hw] [octatrack.md:309](../hardware/devices/octatrack.md#L309) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
-| `0x4000361a` | [hw] [octatrack.md:310](../hardware/devices/octatrack.md#L310) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
-| `0x4000365c` | [doc] [hw] [octatrack.md:651](../hardware/devices/octatrack.md#L651) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x40003704` | [doc] [hw] [octatrack.md:651](../hardware/devices/octatrack.md#L651) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x4000372e` | [doc] [hw] [octatrack.md:651](../hardware/devices/octatrack.md#L651) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x40004008` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000406a` | [emu] [hw] [octatrack.md:317](../hardware/devices/octatrack.md#L317) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
-| `0x4000407a` | [emu] [hw] [octatrack.md:317](../hardware/devices/octatrack.md#L317) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
-| `0x40004100` | [doc] [hw] [octatrack.md:201](../hardware/devices/octatrack.md#L201) Modwerk findings (2026-11-12/13)<br>[doc] [octatrack.md:211](../hardware/devices/octatrack.md#L211) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
-| `0x400041c4` | [hw] [octatrack.md:642](../hardware/devices/octatrack.md#L642) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4000421c` | [doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000432c` | [emu] [hw] [octatrack.md:539](../hardware/devices/octatrack.md#L539) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x400043f4` | [emu] [octatrack.md:381](../hardware/devices/octatrack.md#L381) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x4000463c` | [emu] [octatrack.md:381](../hardware/devices/octatrack.md#L381) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40004768` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x400047f0` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40004b0e` | [doc] [octatrack.md:437](../hardware/devices/octatrack.md#L437) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
-| `0x40004bc2` | [doc] [octatrack.md:437](../hardware/devices/octatrack.md#L437) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
-| `0x40004bd4` | [doc] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x40004d04` | [doc] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x40004d0c` | [doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25)<br>[doc] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x40005030` | [hw] [octatrack.md:418](../hardware/devices/octatrack.md#L418) Modwerk findings: CPU meter cost, Grain, emulator meter (OS 1.40C, 2026-11-21) |
-| `0x40005178` | [?] [hw] [octatrack.md:162](../hardware/devices/octatrack.md#L162) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40005572` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40005e8e` | [emu] [hw] [octatrack.md:665](../hardware/devices/octatrack.md#L665) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40005ff0` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40006820` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:483](../hardware/devices/octatrack.md#L483) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400068e4` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x400068f0` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x400069d6` | [emu] [hw] [octatrack.md:665](../hardware/devices/octatrack.md#L665) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40007960` | [hw] [octatrack.md:642](../hardware/devices/octatrack.md#L642) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[emu] [octatrack.md:483](../hardware/devices/octatrack.md#L483) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x40008f84` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40009094` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10)<br>[emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40009396` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4000939e` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40009e00` | [emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40009ebe` | [doc] [octatrack.md:306](../hardware/devices/octatrack.md#L306) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4000a1e0` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000a200` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000a274` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000aad0` | [hw] [octatrack.md:169](../hardware/devices/octatrack.md#L169) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13)<br>[doc] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25)<br>[doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4000ab26` | [?] [hw] [octatrack.md:136](../hardware/devices/octatrack.md#L136) octabam and octamax findings (2026-11-10) |
-| `0x4000b54a` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x4000bafe` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4000bf62` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4000bf6a` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4000c0b4` | [emu] [hw] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4000c40e` | [emu] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4000c41e` | [emu] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4000c42c` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4000c536` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4000c5a4` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4000c9a4` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4000cf4a` | [doc] [octatrack.md:457](../hardware/devices/octatrack.md#L457) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
-| `0x4000d03e` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x4000d042` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x4000d07a` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x4000d212` | [doc] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4000d446` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4000d486` | [hw] [octatrack.md:418](../hardware/devices/octatrack.md#L418) Modwerk findings: CPU meter cost, Grain, emulator meter (OS 1.40C, 2026-11-21) |
-| `0x4000d568` | [doc] [octatrack.md:522](../hardware/devices/octatrack.md#L522) Modwerk: Midiverb, Mackity, module memory, RAM boots and update tries (OS 1.40C, MKII, 2026-11-20/25) |
-| `0x4000d94e` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x4000d99a` | [emu] [octatrack.md:549](../hardware/devices/octatrack.md#L549) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x4000d9a0` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21)<br>[doc] [octatrack.md:557](../hardware/devices/octatrack.md#L557) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4000d9b0` | [doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4000e74c` | [hw] [octatrack.md:451](../hardware/devices/octatrack.md#L451) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
-| `0x4000f450` | [emu] [octatrack.md:149](../hardware/devices/octatrack.md#L149) octabam findings (2026-11-11)<br>[doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4000fa98` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4000faf0` | [emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4000fd8c` | [emu] [hw] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x4000fe20` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40012254` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x400128a8` | [hw] [octatrack.md:148](../hardware/devices/octatrack.md#L148) octabam findings (2026-11-11) |
-| `0x400131a0` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x400131c8` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40013904` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x40013a08` | [hw] [octatrack.md:108](../hardware/devices/octatrack.md#L108) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40013ad8` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40013cae` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40013f94` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4001660c` | [doc] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400166b8` | [hw] [octatrack.md:108](../hardware/devices/octatrack.md#L108) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
-| `0x4001677c` | [hw] [octatrack.md:108](../hardware/devices/octatrack.md#L108) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
-| `0x40016864` | [hw] [octatrack.md:108](../hardware/devices/octatrack.md#L108) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
-| `0x40018e40` | [doc] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4001cc2c` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001cc32` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001cea4` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001cf4c` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001d030` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001d4b2` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001d630` | [doc] [hw] [octatrack.md:534](../hardware/devices/octatrack.md#L534) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27)<br>[doc] [hw] [octatrack.md:570](../hardware/devices/octatrack.md#L570) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
-| `0x4001d6b8` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001d70a` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001d824` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001d936` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001d960` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4001dd04` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001de64` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001dfbc` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4001e030` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4001e042` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4001e116` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001e2aa` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001e30c` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001e36e` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001e606` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001e91c` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001e952` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4001eb44` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4001ee30` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4001f322` | [hw] [octatrack.md:641](../hardware/devices/octatrack.md#L641) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4001f4dc` | [doc] [octatrack.md:507](../hardware/devices/octatrack.md#L507) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4001fa76` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x4001fb58` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4001fb96` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4001fbd0` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4001fc96` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4001fc9c` | [hw] [octatrack.md:230](../hardware/devices/octatrack.md#L230) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4001ff2c` | [emu] [hw] [octatrack.md:234](../hardware/devices/octatrack.md#L234) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4001ffe4` | [emu] [hw] [octatrack.md:234](../hardware/devices/octatrack.md#L234) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4000050c` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40000512` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x400005fc` | [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40000c3c` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40001e50` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40001f18` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40002318` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:381](../hardware/devices/octatrack.md#L381) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40002cb2` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x40002cd2` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x40002d24` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x40002df4` | [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x400031a0` | [hw] [octatrack.md:310](../hardware/devices/octatrack.md#L310) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
+| `0x4000361a` | [hw] [octatrack.md:311](../hardware/devices/octatrack.md#L311) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
+| `0x4000365c` | [doc] [hw] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x40003704` | [doc] [hw] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x4000372e` | [doc] [hw] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x40004008` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000406a` | [emu] [hw] [octatrack.md:318](../hardware/devices/octatrack.md#L318) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
+| `0x4000407a` | [emu] [hw] [octatrack.md:318](../hardware/devices/octatrack.md#L318) Modwerk findings: stock delay cost, machine prices, card upgrades (OS 1.40C, 2026-11-17/18) |
+| `0x40004100` | [doc] [hw] [octatrack.md:202](../hardware/devices/octatrack.md#L202) Modwerk findings (2026-11-12/13)<br>[doc] [octatrack.md:212](../hardware/devices/octatrack.md#L212) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x400041c4` | [hw] [octatrack.md:643](../hardware/devices/octatrack.md#L643) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4000421c` | [doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000432c` | [emu] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x400043f4` | [emu] [octatrack.md:382](../hardware/devices/octatrack.md#L382) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x4000463c` | [emu] [octatrack.md:382](../hardware/devices/octatrack.md#L382) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40004768` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x400047f0` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40004b0e` | [doc] [octatrack.md:438](../hardware/devices/octatrack.md#L438) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
+| `0x40004bc2` | [doc] [octatrack.md:438](../hardware/devices/octatrack.md#L438) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
+| `0x40004bd4` | [doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x40004d04` | [doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x40004d0c` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25)<br>[doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x40005030` | [hw] [octatrack.md:419](../hardware/devices/octatrack.md#L419) Modwerk findings: CPU meter cost, Grain, emulator meter (OS 1.40C, 2026-11-21) |
+| `0x40005178` | [?] [hw] [octatrack.md:163](../hardware/devices/octatrack.md#L163) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40005572` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40005e8e` | [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40005ff0` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40006820` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400068e4` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x400068f0` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x400069d6` | [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40007960` | [hw] [octatrack.md:643](../hardware/devices/octatrack.md#L643) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[emu] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x40008f84` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40009094` | [hw] [octatrack.md:143](../hardware/devices/octatrack.md#L143) octabam and octamax findings (2026-11-10)<br>[emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40009396` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4000939e` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40009e00` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40009ebe` | [doc] [octatrack.md:307](../hardware/devices/octatrack.md#L307) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4000a1e0` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000a200` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000a274` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000aad0` | [hw] [octatrack.md:170](../hardware/devices/octatrack.md#L170) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13)<br>[doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25)<br>[doc] [octatrack.md:632](../hardware/devices/octatrack.md#L632) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4000ab26` | [?] [hw] [octatrack.md:137](../hardware/devices/octatrack.md#L137) octabam and octamax findings (2026-11-10) |
+| `0x4000b54a` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x4000bafe` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4000bf62` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4000bf6a` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4000c0b4` | [emu] [hw] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4000c40e` | [emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4000c41e` | [emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4000c42c` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4000c536` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4000c5a4` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4000c9a4` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4000cf4a` | [doc] [octatrack.md:458](../hardware/devices/octatrack.md#L458) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x4000d03e` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x4000d042` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x4000d07a` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x4000d212` | [doc] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4000d446` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4000d486` | [hw] [octatrack.md:419](../hardware/devices/octatrack.md#L419) Modwerk findings: CPU meter cost, Grain, emulator meter (OS 1.40C, 2026-11-21) |
+| `0x4000d568` | [doc] [octatrack.md:523](../hardware/devices/octatrack.md#L523) Modwerk: Midiverb, Mackity, module memory, RAM boots and update tries (OS 1.40C, MKII, 2026-11-20/25) |
+| `0x4000d94e` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x4000d99a` | [emu] [octatrack.md:550](../hardware/devices/octatrack.md#L550) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x4000d9a0` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21)<br>[doc] [octatrack.md:558](../hardware/devices/octatrack.md#L558) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4000d9b0` | [doc] [octatrack.md:632](../hardware/devices/octatrack.md#L632) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4000e74c` | [hw] [octatrack.md:452](../hardware/devices/octatrack.md#L452) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x4000f450` | [emu] [octatrack.md:150](../hardware/devices/octatrack.md#L150) octabam findings (2026-11-11)<br>[doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4000fa98` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4000faf0` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4000fd8c` | [emu] [hw] [octatrack.md:388](../hardware/devices/octatrack.md#L388) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x4000fe20` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40012254` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x400128a8` | [hw] [octatrack.md:149](../hardware/devices/octatrack.md#L149) octabam findings (2026-11-11) |
+| `0x400131a0` | [hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x400131c8` | [hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40013904` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x40013a08` | [hw] [octatrack.md:109](../hardware/devices/octatrack.md#L109) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40013ad8` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40013cae` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40013f94` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4001660c` | [doc] [hw] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400166b8` | [hw] [octatrack.md:109](../hardware/devices/octatrack.md#L109) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
+| `0x4001677c` | [hw] [octatrack.md:109](../hardware/devices/octatrack.md#L109) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
+| `0x40016864` | [hw] [octatrack.md:109](../hardware/devices/octatrack.md#L109) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
+| `0x40018e40` | [doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4001cc2c` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001cc32` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001cea4` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001cf4c` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001d030` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001d4b2` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001d630` | [doc] [hw] [octatrack.md:535](../hardware/devices/octatrack.md#L535) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27)<br>[doc] [hw] [octatrack.md:571](../hardware/devices/octatrack.md#L571) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
+| `0x4001d6b8` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001d70a` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001d824` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001d936` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001d960` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4001dd04` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001de64` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001dfbc` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4001e030` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4001e042` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4001e116` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001e2aa` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001e30c` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001e36e` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001e606` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001e91c` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001e952` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4001eb44` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4001ee30` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4001f322` | [hw] [octatrack.md:642](../hardware/devices/octatrack.md#L642) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4001f4dc` | [doc] [octatrack.md:508](../hardware/devices/octatrack.md#L508) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4001fa76` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x4001fb58` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4001fb96` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4001fbd0` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4001fc96` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4001fc9c` | [hw] [octatrack.md:231](../hardware/devices/octatrack.md#L231) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4001ff2c` | [emu] [hw] [octatrack.md:235](../hardware/devices/octatrack.md#L235) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4001ffe4` | [emu] [hw] [octatrack.md:235](../hardware/devices/octatrack.md#L235) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
 | `0x40020628` | [doc] [hw] [octatrack.md:40](../hardware/devices/octatrack.md#L40) OS format, update and recovery |
 | `0x400206f4` | [doc] [hw] [octatrack.md:40](../hardware/devices/octatrack.md#L40) OS format, update and recovery |
-| `0x40020898` | [doc] [octatrack.md:292](../hardware/devices/octatrack.md#L292) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400208ae` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x40022850` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40022dc4` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40022e80` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400232bc` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400253d4` | [hw] [octatrack.md:627](../hardware/devices/octatrack.md#L627) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400254f8` | [hw] [octatrack.md:627](../hardware/devices/octatrack.md#L627) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400255ec` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40025770` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x40025a90` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40025aa2` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40025aaa` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x40025ac2` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40026314` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40027d64` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40027e00` | [emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x40027e4c` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40028f40` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40028fc4` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40029754` | [hw] [octatrack.md:663](../hardware/devices/octatrack.md#L663) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[doc] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4002b654` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4002b910` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4002b988` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4002bf38` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4002cb52` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4002d640` | [emu] [octatrack.md:353](../hardware/devices/octatrack.md#L353) Modwerk findings: frame guard budget, claim refusals, field records (OS 1.40C, 2026-11-18/19) |
-| `0x4002dc4c` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dc68` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dc74` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dc90` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dc9c` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dcc4` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4002dcd0` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4002dd0c` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4002dd50` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4003125c` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400312e2` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40031406` | [emu] [octatrack.md:155](../hardware/devices/octatrack.md#L155) Modwerk and octabam findings (2026-11-12) |
-| `0x4003146c` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40031494` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40031734` | [hw] [octatrack.md:564](../hardware/devices/octatrack.md#L564) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24)<br>[doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29)<br>[?] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40031944` | [emu] [octatrack.md:155](../hardware/devices/octatrack.md#L155) Modwerk and octabam findings (2026-11-12) |
-| `0x4003197a` | [emu] [hw] [octatrack.md:599](../hardware/devices/octatrack.md#L599) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
-| `0x40031abc` | [emu] [hw] [octatrack.md:599](../hardware/devices/octatrack.md#L599) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
-| `0x40031d18` | [emu] [octatrack.md:381](../hardware/devices/octatrack.md#L381) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x400328e4` | [doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x400336bc` | [hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x400339d8` | [hw] [octatrack.md:564](../hardware/devices/octatrack.md#L564) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x40033ca0` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40034bd4` | [emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x400353d4` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4003577c` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x40038668` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x400387b8` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40038874` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40038a5c` | [emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40038e04` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4003923c` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40039df4` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4003aa20` | [hw] [octatrack.md:643](../hardware/devices/octatrack.md#L643) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4003ab1c` | [doc] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4003ac28` | [hw] [octatrack.md:643](../hardware/devices/octatrack.md#L643) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4003bf64` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x4003c718` | [doc] [hw] [octatrack.md:651](../hardware/devices/octatrack.md#L651) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x4003fc44` | [emu] [octatrack.md:474](../hardware/devices/octatrack.md#L474) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4003fd34` | [emu] [octatrack.md:474](../hardware/devices/octatrack.md#L474) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4003fe14` | [emu] [octatrack.md:474](../hardware/devices/octatrack.md#L474) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4003fed8` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:499](../hardware/devices/octatrack.md#L499) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
-| `0x40040250` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4004098e` | [emu] [hw] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40040e14` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40040f90` | [emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40041336` | [emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40043418` | [doc] [octatrack.md:306](../hardware/devices/octatrack.md#L306) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40044804` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40048890` | [emu] [hw] [octatrack.md:654](../hardware/devices/octatrack.md#L654) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x4004a908` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x4004a9c4` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x4004a9d0` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x4004aab4` | [hw] [octatrack.md:469](../hardware/devices/octatrack.md#L469) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4004aca4` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4004bd48` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:499](../hardware/devices/octatrack.md#L499) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
-| `0x4004d5a0` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4004d640` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x4004d948` | [doc] [hw] [octatrack.md:404](../hardware/devices/octatrack.md#L404) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x4004fc58` | [hw] [octatrack.md:451](../hardware/devices/octatrack.md#L451) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
-| `0x4004ffc4` | [hw] [octatrack.md:564](../hardware/devices/octatrack.md#L564) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:654](../hardware/devices/octatrack.md#L654) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x4005040c` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40052238` | [doc] [octatrack.md:499](../hardware/devices/octatrack.md#L499) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
-| `0x40052e98` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x40053498` | [emu] [octatrack.md:155](../hardware/devices/octatrack.md#L155) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x40054c5c` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x40054c80` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x40055008` | [doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40055548` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x40055670` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x40055676` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x40055678` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40055958` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x4005595c` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40056b2c` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40056b60` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40056c28` | [emu] [octatrack.md:166](../hardware/devices/octatrack.md#L166) Modwerk and octabam findings (2026-11-12) |
-| `0x40056c30` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x40056c40` | [hw] [octatrack.md:512](../hardware/devices/octatrack.md#L512) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40056c72` | [emu] [octatrack.md:549](../hardware/devices/octatrack.md#L549) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x4005829c` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400587d4` | [emu] [hw] [octatrack.md:371](../hardware/devices/octatrack.md#L371) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x40058a64` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x40059ef0` | [emu] [octatrack.md:549](../hardware/devices/octatrack.md#L549) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x4005a088` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4005a2b8` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x4005a382` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4005df40` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4005e038` | [?] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4005eb50` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4005fb44` | [emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4006036e` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400603a8` | [emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40060ce0` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x40060eb4` | [?] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40061010` | [doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x40061648` | [doc] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40061734` | [emu] [octatrack.md:259](../hardware/devices/octatrack.md#L259) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40061778` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4006188a` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x40061ce2` | [hw] [octatrack.md:512](../hardware/devices/octatrack.md#L512) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40061dc8` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40061e00` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40061e2e` | [doc] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x40061e40` | [hw] [octatrack.md:135](../hardware/devices/octatrack.md#L135) octabam and octamax findings (2026-11-10) |
-| `0x40061e94` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x40062142` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x400621da` | [hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x400621e2` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x40062216` | [hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40062454` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400626a8` | [doc] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x400626ba` | [hw] [octatrack.md:135](../hardware/devices/octatrack.md#L135) octabam and octamax findings (2026-11-10) |
-| `0x40062d1c` | [hw] [octatrack.md:512](../hardware/devices/octatrack.md#L512) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x40063618` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40063660` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400636bc` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4006370c` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40063890` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40063c54` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40065a96` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4006a598` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4006a7de` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4006a89e` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4006d4a8` | [doc] [octatrack.md:571](../hardware/devices/octatrack.md#L571) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
-| `0x4006d57c` | [?] [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4006d94c` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4006dae4` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x4006de34` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x4006e160` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x4006e2cc` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x4006f87c` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40070c28` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40071668` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40071712` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40071b38` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40071bb2` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40072c10` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40074110` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40074216` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40077138` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x4007981c` | [emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x4007af80` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x4007afc0` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4007b2fc` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4007b30c` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4007b318` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4007b36e` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4007b37c` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4007b7f2` | [hw] [octatrack.md:695](../hardware/devices/octatrack.md#L695) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
-| `0x4007c07a` | [hw] [octatrack.md:695](../hardware/devices/octatrack.md#L695) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
-| `0x4007c0d0` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4007e760` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4007e81c` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4007e998` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x4007eb18` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4007eb34` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40080640` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40083450` | [doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4008445c` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40084854` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40084870` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40084d60` | [emu] [hw] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x40084dc8` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40084eee` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40084f40` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40085012` | [emu] [octatrack.md:462](../hardware/devices/octatrack.md#L462) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x40085078` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x400850fc` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40085276` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40085336` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40085342` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x40085418` | [doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x40085736` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40085ab6` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40087ea6` | [hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x40089644` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4008b4d4` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4008cea0` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4008ed5e` | [doc] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4008ee74` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x4008f180` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x40090504` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x400905d4` | [doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x400909d8` | [emu] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk)<br>[doc] [octatrack.md:660](../hardware/devices/octatrack.md#L660) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x400909dc` | [emu] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x400909e2` | [emu] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x400914de` | [doc] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400915ac` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x400917c8` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:224](../hardware/devices/octatrack.md#L224) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x400919e4` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x40091d18` | [?] [octatrack.md:536](../hardware/devices/octatrack.md#L536) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
-| `0x40092bbc` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x40092bf4` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x4009499c` | [emu] [octatrack.md:326](../hardware/devices/octatrack.md#L326) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40097014` | [doc] [octatrack.md:243](../hardware/devices/octatrack.md#L243) Modwerk findings (2026-11-16/17) |
-| `0x400972fc` | [emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x400973b4` | [emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400973da` | [emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x40098300` | [hw] [octatrack.md:230](../hardware/devices/octatrack.md#L230) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x40098a5c` | [doc] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x40098bff` | [hw] [octatrack.md:230](../hardware/devices/octatrack.md#L230) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4009a464` | [hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4009b168` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4009b708` | [hw] [octatrack.md:466](../hardware/devices/octatrack.md#L466) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x4009bcb6` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x4009bde6` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x4009c3d4` | [hw] [octatrack.md:232](../hardware/devices/octatrack.md#L232) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4009c4d4` | [hw] [octatrack.md:232](../hardware/devices/octatrack.md#L232) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x4009d1de` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x4009d1e8` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x4009d3ae` | [doc] [emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x4009d9a4` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x4009e4c8` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:488](../hardware/devices/octatrack.md#L488) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4009e5e4` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4009e704` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4009e790` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x4009eec8` | [emu] [octatrack.md:156](../hardware/devices/octatrack.md#L156) Modwerk and octabam findings (2026-11-12) |
-| `0x4009f5bc` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400a05a0` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x400a1030` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x400a10c8` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400a10fc` | [doc] [octatrack.md:646](../hardware/devices/octatrack.md#L646) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x400a12b8` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x400a1eea` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a1f72` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:306](../hardware/devices/octatrack.md#L306) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400a221c` | [doc] [octatrack.md:306](../hardware/devices/octatrack.md#L306) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400a2d6a` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x400a2d7c` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x400a2d7e` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a2d82` | [emu] [hw] [octatrack.md:150](../hardware/devices/octatrack.md#L150) octabam findings (2026-11-11) |
-| `0x400a39c6` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a3ca4` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a3d72` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400a3d90` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400a3e8c` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400a3eb0` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400a3f94` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a42fa` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a43a0` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a4850` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:306](../hardware/devices/octatrack.md#L306) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400a536c` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400a539c` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x400a53e6` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x40020898` | [doc] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400208ae` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x40022850` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40022dc4` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40022e80` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400232bc` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400253d4` | [hw] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400254f8` | [hw] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400255ec` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40025770` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x40025a90` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40025aa2` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40025aaa` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x40025ac2` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40026314` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40027d64` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40027e00` | [emu] [octatrack.md:462](../hardware/devices/octatrack.md#L462) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x40027e4c` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40028f40` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40028fc4` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40029754` | [hw] [octatrack.md:664](../hardware/devices/octatrack.md#L664) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[doc] [octatrack.md:291](../hardware/devices/octatrack.md#L291) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4002b654` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4002b910` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4002b988` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4002bf38` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4002cb52` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4002d640` | [emu] [octatrack.md:354](../hardware/devices/octatrack.md#L354) Modwerk findings: frame guard budget, claim refusals, field records (OS 1.40C, 2026-11-18/19) |
+| `0x4002dc4c` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dc68` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dc74` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dc90` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dc9c` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dcc4` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4002dcd0` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4002dd0c` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4002dd50` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4003125c` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400312e2` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40031406` | [emu] [octatrack.md:156](../hardware/devices/octatrack.md#L156) Modwerk and octabam findings (2026-11-12) |
+| `0x4003146c` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40031494` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40031734` | [hw] [octatrack.md:565](../hardware/devices/octatrack.md#L565) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24)<br>[doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29)<br>[?] [octatrack.md:507](../hardware/devices/octatrack.md#L507) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40031944` | [emu] [octatrack.md:156](../hardware/devices/octatrack.md#L156) Modwerk and octabam findings (2026-11-12) |
+| `0x4003197a` | [emu] [hw] [octatrack.md:600](../hardware/devices/octatrack.md#L600) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
+| `0x40031abc` | [emu] [hw] [octatrack.md:600](../hardware/devices/octatrack.md#L600) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
+| `0x40031d18` | [emu] [octatrack.md:382](../hardware/devices/octatrack.md#L382) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x400328e4` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x400336bc` | [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x400339d8` | [hw] [octatrack.md:565](../hardware/devices/octatrack.md#L565) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x40033ca0` | [hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40034bd4` | [emu] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x400353d4` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4003577c` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x40038668` | [emu] [hw] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x400387b8` | [emu] [hw] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40038874` | [emu] [hw] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40038a5c` | [emu] [hw] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40038e04` | [emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4003923c` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40039df4` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4003aa20` | [hw] [octatrack.md:644](../hardware/devices/octatrack.md#L644) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4003ab1c` | [doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4003ac28` | [hw] [octatrack.md:644](../hardware/devices/octatrack.md#L644) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4003bf64` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x4003c718` | [doc] [hw] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x4003fc44` | [emu] [octatrack.md:475](../hardware/devices/octatrack.md#L475) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4003fd34` | [emu] [octatrack.md:475](../hardware/devices/octatrack.md#L475) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4003fe14` | [emu] [octatrack.md:475](../hardware/devices/octatrack.md#L475) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4003fed8` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:500](../hardware/devices/octatrack.md#L500) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
+| `0x40040250` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4004098e` | [emu] [hw] [octatrack.md:388](../hardware/devices/octatrack.md#L388) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40040e14` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40040f90` | [emu] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40041336` | [emu] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40043418` | [doc] [octatrack.md:307](../hardware/devices/octatrack.md#L307) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40044804` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40048890` | [emu] [hw] [octatrack.md:655](../hardware/devices/octatrack.md#L655) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x4004a908` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x4004a9c4` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x4004a9d0` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x4004aab4` | [hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4004aca4` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4004bd48` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:500](../hardware/devices/octatrack.md#L500) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
+| `0x4004d5a0` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4004d640` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x4004d948` | [doc] [hw] [octatrack.md:405](../hardware/devices/octatrack.md#L405) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x4004fc58` | [hw] [octatrack.md:452](../hardware/devices/octatrack.md#L452) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x4004ffc4` | [hw] [octatrack.md:565](../hardware/devices/octatrack.md#L565) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:655](../hardware/devices/octatrack.md#L655) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x4005040c` | [doc] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40052238` | [doc] [octatrack.md:500](../hardware/devices/octatrack.md#L500) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
+| `0x40052e98` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x40053498` | [emu] [octatrack.md:156](../hardware/devices/octatrack.md#L156) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x40054c5c` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x40054c80` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x40055008` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40055548` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x40055670` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x40055676` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x40055678` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40055958` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x4005595c` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40056b2c` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x40056b60` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x40056c28` | [emu] [octatrack.md:167](../hardware/devices/octatrack.md#L167) Modwerk and octabam findings (2026-11-12) |
+| `0x40056c30` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x40056c40` | [hw] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x40056c72` | [emu] [octatrack.md:550](../hardware/devices/octatrack.md#L550) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x4005829c` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400587d4` | [emu] [hw] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x40058a64` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x40059ef0` | [emu] [octatrack.md:550](../hardware/devices/octatrack.md#L550) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x4005a088` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4005a2b8` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x4005a382` | [doc] [octatrack.md:516](../hardware/devices/octatrack.md#L516) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4005df40` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4005e038` | [?] [octatrack.md:507](../hardware/devices/octatrack.md#L507) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4005eb50` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4005fb44` | [emu] [octatrack.md:305](../hardware/devices/octatrack.md#L305) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4006036e` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400603a8` | [emu] [octatrack.md:305](../hardware/devices/octatrack.md#L305) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40060ce0` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x40060eb4` | [?] [octatrack.md:507](../hardware/devices/octatrack.md#L507) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40061010` | [doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x40061648` | [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40061734` | [emu] [octatrack.md:260](../hardware/devices/octatrack.md#L260) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x40061778` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4006188a` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x40061ce2` | [hw] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x40061dc8` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40061e00` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40061e2e` | [doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x40061e40` | [hw] [octatrack.md:136](../hardware/devices/octatrack.md#L136) octabam and octamax findings (2026-11-10) |
+| `0x40061e94` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x40062142` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x400621da` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x400621e2` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x40062216` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40062454` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400626a8` | [doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x400626ba` | [hw] [octatrack.md:136](../hardware/devices/octatrack.md#L136) octabam and octamax findings (2026-11-10) |
+| `0x40062d1c` | [hw] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40063618` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40063660` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400636bc` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4006370c` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40063890` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40063c54` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40065a96` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4006a598` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4006a7de` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4006a89e` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4006d4a8` | [doc] [octatrack.md:572](../hardware/devices/octatrack.md#L572) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
+| `0x4006d57c` | [?] [doc] [octatrack.md:265](../hardware/devices/octatrack.md#L265) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4006d94c` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4006dae4` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x4006de34` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x4006e160` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x4006e2cc` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x4006f87c` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40070c28` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40071668` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40071712` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40071b38` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40071bb2` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40072c10` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40074110` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40074216` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40077138` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x4007981c` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x4007af80` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x4007afc0` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b2fc` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4007b30c` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b318` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b36e` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b37c` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x4007b7f2` | [hw] [octatrack.md:696](../hardware/devices/octatrack.md#L696) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
+| `0x4007c07a` | [hw] [octatrack.md:696](../hardware/devices/octatrack.md#L696) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
+| `0x4007c0d0` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4007e760` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4007e81c` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4007e998` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x4007eb18` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4007eb34` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40080640` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40083450` | [doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4008445c` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40084854` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40084870` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40084d60` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x40084dc8` | [emu] [octatrack.md:239](../hardware/devices/octatrack.md#L239) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40084eee` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40084f40` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40085012` | [emu] [octatrack.md:463](../hardware/devices/octatrack.md#L463) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x40085078` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x400850fc` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40085276` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40085336` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40085342` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x40085418` | [doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40085736` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40085ab6` | [emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40087ea6` | [hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x40089644` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4008b4d4` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4008cea0` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4008ed5e` | [doc] [hw] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4008ee74` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x4008f180` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x40090504` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x400905d4` | [doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x400909d8` | [emu] [octatrack.md:662](../hardware/devices/octatrack.md#L662) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk)<br>[doc] [octatrack.md:661](../hardware/devices/octatrack.md#L661) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x400909dc` | [emu] [octatrack.md:662](../hardware/devices/octatrack.md#L662) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x400909e2` | [emu] [octatrack.md:662](../hardware/devices/octatrack.md#L662) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x400914de` | [doc] [hw] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400915ac` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x400917c8` | [emu] [octatrack.md:239](../hardware/devices/octatrack.md#L239) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:225](../hardware/devices/octatrack.md#L225) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x400919e4` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x40091d18` | [?] [octatrack.md:537](../hardware/devices/octatrack.md#L537) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
+| `0x40092bbc` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x40092bf4` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x4009499c` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40097014` | [doc] [octatrack.md:244](../hardware/devices/octatrack.md#L244) Modwerk findings (2026-11-16/17) |
+| `0x400972fc` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x400973b4` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400973da` | [emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40098300` | [hw] [octatrack.md:231](../hardware/devices/octatrack.md#L231) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40098a5c` | [doc] [octatrack.md:653](../hardware/devices/octatrack.md#L653) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x40098bff` | [hw] [octatrack.md:231](../hardware/devices/octatrack.md#L231) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4009a464` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4009b168` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4009b708` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x4009bcb6` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x4009bde6` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x4009c3d4` | [hw] [octatrack.md:233](../hardware/devices/octatrack.md#L233) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4009c4d4` | [hw] [octatrack.md:233](../hardware/devices/octatrack.md#L233) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x4009d1de` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x4009d1e8` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x4009d3ae` | [doc] [emu] [octatrack.md:361](../hardware/devices/octatrack.md#L361) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4009d9a4` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x4009e4c8` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:489](../hardware/devices/octatrack.md#L489) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4009e5e4` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4009e704` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4009e790` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x4009eec8` | [emu] [octatrack.md:157](../hardware/devices/octatrack.md#L157) Modwerk and octabam findings (2026-11-12) |
+| `0x4009f5bc` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400a05a0` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x400a1030` | [doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x400a10c8` | [emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400a10fc` | [doc] [octatrack.md:647](../hardware/devices/octatrack.md#L647) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x400a12b8` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x400a1eea` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a1f72` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:307](../hardware/devices/octatrack.md#L307) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400a221c` | [doc] [octatrack.md:307](../hardware/devices/octatrack.md#L307) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400a2d6a` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x400a2d7c` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x400a2d7e` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a2d82` | [emu] [hw] [octatrack.md:151](../hardware/devices/octatrack.md#L151) octabam findings (2026-11-11) |
+| `0x400a39c6` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a3ca4` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a3d72` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400a3d90` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400a3e8c` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400a3eb0` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400a3f94` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a42fa` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a43a0` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a4850` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:307](../hardware/devices/octatrack.md#L307) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400a536c` | [emu] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400a539c` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x400a53e6` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
 | `0x400a95c0` | [doc] [hw] [octatrack.md:40](../hardware/devices/octatrack.md#L40) OS format, update and recovery |
-| `0x400abf28` | [emu] [hw] [octatrack.md:234](../hardware/devices/octatrack.md#L234) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400b2588` | [doc] [emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x400b9000` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x400b970c` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400b986a` | [doc] [hw] [octatrack.md:570](../hardware/devices/octatrack.md#L570) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
-| `0x400b986e` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x400b9b04` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400b9b14` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400b9b24` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400ba862` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400ba876` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400bab6e` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bb2a2` | [emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x400bb2b6` | [emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x400bb4ec` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bb7b4` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bb960` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bbd22` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bc246` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bc470` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bcd7c` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x400bcd90` | [hw] [octatrack.md:135](../hardware/devices/octatrack.md#L135) octabam and octamax findings (2026-11-10) |
-| `0x400bec0a` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x400bee74` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x400beef4` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400bf2b4` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400bf4a4` | [hw] [octatrack.md:564](../hardware/devices/octatrack.md#L564) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x400bf628` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400bfa1e` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400bfa32` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400bfa36` | [emu] [octatrack.md:236](../hardware/devices/octatrack.md#L236) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x400bfc10` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400bfc12` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400bfd96` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400abf28` | [emu] [hw] [octatrack.md:235](../hardware/devices/octatrack.md#L235) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400b2588` | [doc] [emu] [octatrack.md:361](../hardware/devices/octatrack.md#L361) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x400b9000` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x400b970c` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400b986a` | [doc] [hw] [octatrack.md:571](../hardware/devices/octatrack.md#L571) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
+| `0x400b986e` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x400b9b04` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400b9b14` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400b9b24` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400ba862` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400ba876` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400bab6e` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bb2a2` | [emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x400bb2b6` | [emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x400bb4ec` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bb7b4` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bb960` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bbd22` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bc246` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bc470` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bcd7c` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x400bcd90` | [hw] [octatrack.md:136](../hardware/devices/octatrack.md#L136) octabam and octamax findings (2026-11-10) |
+| `0x400bec0a` | [doc] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x400bee74` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x400beef4` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400bf2b4` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400bf4a4` | [hw] [octatrack.md:565](../hardware/devices/octatrack.md#L565) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x400bf628` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400bfa1e` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400bfa32` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400bfa36` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x400bfc10` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400bfc12` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400bfd96` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
 | `0x400c0000` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
-| `0x400c00a4` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400c0158` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x400c01f4` | [emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x400c01f6` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400c0688` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x400c090a` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[emu] [octatrack.md:460](../hardware/devices/octatrack.md#L460) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
-| `0x400c091e` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400c0936` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x400c0b74` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x400c0c50` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400c0c94` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400c205c` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400c246a` | [emu] [hw] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400c00a4` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400c0158` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400c01f4` | [emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x400c01f6` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400c0688` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x400c090a` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[emu] [octatrack.md:461](../hardware/devices/octatrack.md#L461) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
+| `0x400c091e` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400c0936` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400c0b74` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x400c0c50` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400c0c94` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400c205c` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400c246a` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400c45b0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
 | `0x400c4702` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
-| `0x400cbf2c` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400cdff8` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400ce0c4` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400ce724` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x400ceb14` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x400cef60` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x400d0384` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400d071c` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400d0bc4` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x400d1594` | [doc] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x400d164a` | [doc] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x400d164e` | [doc] [octatrack.md:662](../hardware/devices/octatrack.md#L662) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x400d1ce0` | [doc] [octatrack.md:163](../hardware/devices/octatrack.md#L163) Modwerk and octabam findings (2026-11-12) |
+| `0x400cbf2c` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400cdff8` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400ce0c4` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400ce724` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400ceb14` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400cef60` | [emu] [octatrack.md:330](../hardware/devices/octatrack.md#L330) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400d0384` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400d071c` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400d0bc4` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x400d1594` | [doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x400d164a` | [doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x400d164e` | [doc] [octatrack.md:663](../hardware/devices/octatrack.md#L663) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x400d1ce0` | [doc] [octatrack.md:164](../hardware/devices/octatrack.md#L164) Modwerk and octabam findings (2026-11-12) |
 | `0x400d24e0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
-| `0x400d2cdf` | [doc] [octatrack.md:163](../hardware/devices/octatrack.md#L163) Modwerk and octabam findings (2026-11-12) |
+| `0x400d2cdf` | [doc] [octatrack.md:164](../hardware/devices/octatrack.md#L164) Modwerk and octabam findings (2026-11-12) |
 | `0x400d2ce0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
-| `0x400d2d54` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400d2d98` | [emu] [octatrack.md:479](../hardware/devices/octatrack.md#L479) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400d2e52` | [hw] [octatrack.md:119](../hardware/devices/octatrack.md#L119) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
-| `0x400d38a8` | [doc] [octatrack.md:606](../hardware/devices/octatrack.md#L606) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x400d5f00` | [hw] [octatrack.md:119](../hardware/devices/octatrack.md#L119) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
-| `0x400d5f38` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400d5fdc` | [hw] [octatrack.md:564](../hardware/devices/octatrack.md#L564) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[hw] [octatrack.md:643](../hardware/devices/octatrack.md#L643) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x400d6434` | [doc] [octatrack.md:457](../hardware/devices/octatrack.md#L457) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23)<br>[doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400d6438` | [doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x400d6458` | [doc] [octatrack.md:457](../hardware/devices/octatrack.md#L457) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x400d2d54` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400d2d98` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400d2e52` | [hw] [octatrack.md:120](../hardware/devices/octatrack.md#L120) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
+| `0x400d38a8` | [doc] [octatrack.md:607](../hardware/devices/octatrack.md#L607) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x400d5f00` | [hw] [octatrack.md:120](../hardware/devices/octatrack.md#L120) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
+| `0x400d5f38` | [doc] [octatrack.md:488](../hardware/devices/octatrack.md#L488) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400d5fdc` | [hw] [octatrack.md:565](../hardware/devices/octatrack.md#L565) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[hw] [octatrack.md:644](../hardware/devices/octatrack.md#L644) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x400d6434` | [doc] [octatrack.md:458](../hardware/devices/octatrack.md#L458) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23)<br>[doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400d6438` | [doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x400d6458` | [doc] [octatrack.md:458](../hardware/devices/octatrack.md#L458) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
 | `0x400d64e0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
 | `0x400d7c3c` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
 | `0x400d8000` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
-| `0x400d80dc` | [doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400d80dc` | [doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400de1e0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
-| `0x400e2000` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x400e2000` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x400e201e` | [hw] [octatrack.md:45](../hardware/devices/octatrack.md#L45) OS format, update and recovery |
 | `0x400e2108` | [hw] [octatrack.md:45](../hardware/devices/octatrack.md#L45) OS format, update and recovery |
-| `0x400e21e0` | [hw] [octatrack.md:627](../hardware/devices/octatrack.md#L627) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x400e2324` | [emu] [octatrack.md:261](../hardware/devices/octatrack.md#L261) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x400f59ef` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x401086f4` | [doc] [octatrack.md:103](../hardware/devices/octatrack.md#L103) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C) |
+| `0x400e21e0` | [hw] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400e2324` | [emu] [octatrack.md:262](../hardware/devices/octatrack.md#L262) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[emu] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x400f59ef` | [emu] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x401086f4` | [doc] [octatrack.md:104](../hardware/devices/octatrack.md#L104) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C) |
 | `0x401087e4` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
 | `0x4010fdf0` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
-| `0x4017d516` | [emu] [octatrack.md:335](../hardware/devices/octatrack.md#L335) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40a955e0` | [hw] [octatrack.md:113](../hardware/devices/octatrack.md#L113) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[hw] [octatrack.md:627](../hardware/devices/octatrack.md#L627) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[doc] [octatrack.md:292](../hardware/devices/octatrack.md#L292) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40a999ae` | [doc] [octatrack.md:499](../hardware/devices/octatrack.md#L499) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
-| `0x40af0000` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x40af0600` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x40d00000` | [emu] [octatrack.md:701](../hardware/devices/octatrack.md#L701) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
-| `0x460ba98c` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x460bb3c0` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x460bb422` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x460bdec1` | [doc] [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x460bf218` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:618](../hardware/devices/octatrack.md#L618) octabam (unreleased) and Modwerk base 0.8.5: DRAM unit bss, the undo buffer, Part effects at a switch (OS 1.40C, 2026-11-29/12-01) |
-| `0x460c80f0` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x460c80f4` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x460c8122` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x460d0ffa` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x460d101c` | [hw] [octatrack.md:338](../hardware/devices/octatrack.md#L338) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x460d10c8` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x460d165c` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x460d1660` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x460d1664` | [hw] [octatrack.md:512](../hardware/devices/octatrack.md#L512) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x460d1684` | [doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460d168c` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x460d1694` | [emu] [octatrack.md:172](../hardware/devices/octatrack.md#L172) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
-| `0x460d16e4` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x460d1750` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460d17ae` | [hw] [octatrack.md:512](../hardware/devices/octatrack.md#L512) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[doc] [hw] [octatrack.md:570](../hardware/devices/octatrack.md#L570) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[emu] [octatrack.md:299](../hardware/devices/octatrack.md#L299) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x460d1a32` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x460d1a50` | [hw] [octatrack.md:568](../hardware/devices/octatrack.md#L568) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
-| `0x460d1a54` | [hw] [octatrack.md:568](../hardware/devices/octatrack.md#L568) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
-| `0x460d1a94` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x460d1a98` | [hw] [octatrack.md:467](../hardware/devices/octatrack.md#L467) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x460d1a9e` | [emu] [hw] [octatrack.md:371](../hardware/devices/octatrack.md#L371) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x460d1c64` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x460d1e08` | [emu] [hw] [octatrack.md:599](../hardware/devices/octatrack.md#L599) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
-| `0x460d1e6c` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x460d1e70` | [doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x460d5a28` | [emu] [hw] [octatrack.md:599](../hardware/devices/octatrack.md#L599) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
-| `0x460d5de0` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x460e48f0` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460e49f4` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460e49f8` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460e4afc` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460e4c00` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x460e5e40` | [doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x460e5e4c` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x460e5e5c` | [emu] [hw] [octatrack.md:374](../hardware/devices/octatrack.md#L374) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x460e738e` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x460e7628` | [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x460e76a0` | [emu] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x46100b18` | [doc] [hw] [octatrack.md:404](../hardware/devices/octatrack.md#L404) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21)<br>[emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x46100b5c` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46100b70` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46100b74` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46104d08` | [doc] [octatrack.md:613](../hardware/devices/octatrack.md#L613) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
-| `0x46104d0c` | [emu] [hw] [octatrack.md:367](../hardware/devices/octatrack.md#L367) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x46104d15` | [emu] [hw] [octatrack.md:367](../hardware/devices/octatrack.md#L367) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x46104d3e` | [doc] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x46104d4e` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x46107564` | [emu] [hw] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x4610757c` | [emu] [hw] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x461078e8` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x461078ec` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x46107902` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x46107918` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x46107959` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x46107969` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x46107979` | [emu] [octatrack.md:220](../hardware/devices/octatrack.md#L220) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
-| `0x46c76dc0` | [hw] [octatrack.md:246](../hardware/devices/octatrack.md#L246) Modwerk findings (2026-11-16/17) |
-| `0x46c7ae84` | [doc] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x46c7c72c` | [emu] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x46c7d8ee` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[?] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46c7dd26` | [emu] [octatrack.md:286](../hardware/devices/octatrack.md#L286) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46c7dede` | [emu] [octatrack.md:155](../hardware/devices/octatrack.md#L155) Modwerk and octabam findings (2026-11-12) |
-| `0x46c7e974` | [emu] [octatrack.md:502](../hardware/devices/octatrack.md#L502) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x46c7e9fa` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x46c7fe24` | [emu] [hw] [octatrack.md:665](../hardware/devices/octatrack.md#L665) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x46c7fe44` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x46c80354` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x46c8240e` | [?] [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x46c8243e` | [doc] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x46c8244e` | [?] [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x46c82456` | [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[doc] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
-| `0x46c8ce08` | [doc] [octatrack.md:402](../hardware/devices/octatrack.md#L402) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
-| `0x46c8d18c` | [doc] [octatrack.md:104](../hardware/devices/octatrack.md#L104) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C)<br>[doc] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x46c901b8` | [doc] [octatrack.md:571](../hardware/devices/octatrack.md#L571) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[?] [octatrack.md:536](../hardware/devices/octatrack.md#L536) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
-| `0x46c938c4` | [emu] [hw] [octatrack.md:539](../hardware/devices/octatrack.md#L539) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x46c95000` | [hw] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x48000000` | [doc] [octatrack.md:631](../hardware/devices/octatrack.md#L631) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x4ec95000` | [emu] [hw] [octatrack.md:658](../hardware/devices/octatrack.md#L658) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x4ec98000` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4eca8000` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4ecb8000` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4ecc8000` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x4ecc9000` | [doc] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x80000000` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10)<br>[hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:103](../hardware/devices/octatrack.md#L103) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C)<br>[doc] [octatrack.md:112](../hardware/devices/octatrack.md#L112) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x80000002` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:586](../hardware/devices/octatrack.md#L586) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x80000003` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:553](../hardware/devices/octatrack.md#L553) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:586](../hardware/devices/octatrack.md#L586) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[emu] [octatrack.md:434](../hardware/devices/octatrack.md#L434) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
-| `0x80000008` | [doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x80000011` | [emu] [octatrack.md:296](../hardware/devices/octatrack.md#L296) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
-| `0x80000012` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [hw] [octatrack.md:385](../hardware/devices/octatrack.md#L385) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
-| `0x80000028` | [?] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x80000029` | [?] [octatrack.md:480](../hardware/devices/octatrack.md#L480) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x80000034` | [doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x80000048` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x8000004e` | [doc] [octatrack.md:276](../hardware/devices/octatrack.md#L276) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x8000004f` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x80000050` | [emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x80000070` | [doc] [octatrack.md:208](../hardware/devices/octatrack.md#L208) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
-| `0x800000a0` | [doc] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
-| `0x800000a4` | [doc] [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
-| `0x800000dc` | [hw] [octatrack.md:641](../hardware/devices/octatrack.md#L641) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x800000e0` | [emu] [octatrack.md:266](../hardware/devices/octatrack.md#L266) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:112](../hardware/devices/octatrack.md#L112) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
-| `0x80000810` | [emu] [hw] [octatrack.md:361](../hardware/devices/octatrack.md#L361) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x80000a50` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x80000ec4` | [hw] [octatrack.md:619](../hardware/devices/octatrack.md#L619) octabam (unreleased) and Modwerk base 0.8.5: DRAM unit bss, the undo buffer, Part effects at a switch (OS 1.40C, 2026-11-29/12-01)<br>[emu] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x80000ecc` | [emu] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
-| `0x80001558` | [emu] [hw] [octatrack.md:639](../hardware/devices/octatrack.md#L639) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
-| `0x80001828` | [emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x8000182a` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [hw] [octatrack.md:586](../hardware/devices/octatrack.md#L586) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[emu] [hw] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x80001832` | [emu] [hw] [octatrack.md:358](../hardware/devices/octatrack.md#L358) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:383](../hardware/devices/octatrack.md#L383) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [hw] [octatrack.md:586](../hardware/devices/octatrack.md#L586) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28) |
-| `0x8000184b` | [doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x8000184c` | [emu] [octatrack.md:279](../hardware/devices/octatrack.md#L279) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x800018be` | [?] [hw] [octatrack.md:162](../hardware/devices/octatrack.md#L162) Modwerk and octabam findings (2026-11-12) |
-| `0x800018de` | [?] [hw] [octatrack.md:162](../hardware/devices/octatrack.md#L162) Modwerk and octabam findings (2026-11-12) |
-| `0x80001902` | [emu] [hw] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
-| `0x80003c60` | [hw] [octatrack.md:135](../hardware/devices/octatrack.md#L135) octabam and octamax findings (2026-11-10)<br>[doc] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x80004000` | [doc] [octatrack.md:103](../hardware/devices/octatrack.md#L103) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C) |
-| `0x80004898` | [hw] [octatrack.md:340](../hardware/devices/octatrack.md#L340) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
-| `0x8000489c` | [emu] [octatrack.md:483](../hardware/devices/octatrack.md#L483) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x800049d8` | [emu] [octatrack.md:327](../hardware/devices/octatrack.md#L327) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x80004f18` | [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x80004f1e` | [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
-| `0x800064d0` | [emu] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
-| `0x80006500` | [hw] [octatrack.md:450](../hardware/devices/octatrack.md#L450) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
-| `0x800065b2` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:494](../hardware/devices/octatrack.md#L494) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x800065b6` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:494](../hardware/devices/octatrack.md#L494) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
-| `0x800065b8` | [hw] [octatrack.md:232](../hardware/devices/octatrack.md#L232) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[hw] [octatrack.md:450](../hardware/devices/octatrack.md#L450) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
-| `0x800065bb` | [hw] [octatrack.md:232](../hardware/devices/octatrack.md#L232) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
-| `0x800065bd` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
-| `0x800065bf` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
-| `0x800065d3` | [emu] [hw] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x80006624` | [emu] [hw] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x8000663d` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x80006698` | [emu] [hw] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x800066a0` | [hw] [octatrack.md:470](../hardware/devices/octatrack.md#L470) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
-| `0x800068fc` | [doc] [octatrack.md:263](../hardware/devices/octatrack.md#L263) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x80006920` | [hw] [octatrack.md:244](../hardware/devices/octatrack.md#L244) Modwerk findings (2026-11-16/17) |
-| `0x80006924` | [doc] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x80006964` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x80006974` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x80006a40` | [hw] [octatrack.md:126](../hardware/devices/octatrack.md#L126) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
-| `0x80006a60` | [hw] [octatrack.md:126](../hardware/devices/octatrack.md#L126) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`)<br>[hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x80006c66` | [doc] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x80007574` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
-| `0x80007873` | [doc] [octatrack.md:652](../hardware/devices/octatrack.md#L652) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
-| `0x80008000` | [hw] [octatrack.md:141](../hardware/devices/octatrack.md#L141) octabam and octamax findings (2026-11-10) |
+| `0x4017d516` | [emu] [octatrack.md:336](../hardware/devices/octatrack.md#L336) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:515](../hardware/devices/octatrack.md#L515) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x40a955e0` | [hw] [octatrack.md:114](../hardware/devices/octatrack.md#L114) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[hw] [octatrack.md:628](../hardware/devices/octatrack.md#L628) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[doc] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40a999ae` | [doc] [octatrack.md:500](../hardware/devices/octatrack.md#L500) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
+| `0x40af0000` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x40af0600` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x40d00000` | [emu] [octatrack.md:702](../hardware/devices/octatrack.md#L702) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
+| `0x460ba98c` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[doc] [emu] [hw] [octatrack.md:667](../hardware/devices/octatrack.md#L667) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x460bb3c0` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x460bb422` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x460bdec1` | [doc] [hw] [octatrack.md:472](../hardware/devices/octatrack.md#L472) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x460bf218` | [emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:619](../hardware/devices/octatrack.md#L619) octabam (unreleased) and Modwerk base 0.8.5: DRAM unit bss, the undo buffer, Part effects at a switch (OS 1.40C, 2026-11-29/12-01) |
+| `0x460c80f0` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x460c80f4` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x460c8122` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x460d0ffa` | [emu] [hw] [octatrack.md:363](../hardware/devices/octatrack.md#L363) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x460d101c` | [hw] [octatrack.md:339](../hardware/devices/octatrack.md#L339) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d10c8` | [emu] [octatrack.md:303](../hardware/devices/octatrack.md#L303) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x460d165c` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x460d1660` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x460d1664` | [hw] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x460d1684` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460d168c` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d1694` | [emu] [octatrack.md:173](../hardware/devices/octatrack.md#L173) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
+| `0x460d16e4` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d1750` | [doc] [octatrack.md:506](../hardware/devices/octatrack.md#L506) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460d17ae` | [hw] [octatrack.md:513](../hardware/devices/octatrack.md#L513) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[doc] [hw] [octatrack.md:571](../hardware/devices/octatrack.md#L571) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[emu] [octatrack.md:300](../hardware/devices/octatrack.md#L300) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x460d1a32` | [emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x460d1a50` | [hw] [octatrack.md:569](../hardware/devices/octatrack.md#L569) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
+| `0x460d1a54` | [hw] [octatrack.md:569](../hardware/devices/octatrack.md#L569) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28) |
+| `0x460d1a94` | [hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x460d1a98` | [hw] [octatrack.md:468](../hardware/devices/octatrack.md#L468) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x460d1a9e` | [emu] [hw] [octatrack.md:372](../hardware/devices/octatrack.md#L372) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x460d1c64` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d1e08` | [emu] [hw] [octatrack.md:600](../hardware/devices/octatrack.md#L600) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
+| `0x460d1e6c` | [doc] [octatrack.md:516](../hardware/devices/octatrack.md#L516) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x460d1e70` | [doc] [octatrack.md:516](../hardware/devices/octatrack.md#L516) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x460d5a28` | [emu] [hw] [octatrack.md:600](../hardware/devices/octatrack.md#L600) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
+| `0x460d5de0` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x460e48f0` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460e49f4` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460e49f8` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460e4afc` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460e4c00` | [emu] [octatrack.md:504](../hardware/devices/octatrack.md#L504) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x460e5e40` | [doc] [emu] [hw] [octatrack.md:667](../hardware/devices/octatrack.md#L667) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x460e5e4c` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x460e5e5c` | [emu] [hw] [octatrack.md:375](../hardware/devices/octatrack.md#L375) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x460e738e` | [doc] [octatrack.md:488](../hardware/devices/octatrack.md#L488) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x460e7628` | [hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x460e76a0` | [emu] [octatrack.md:238](../hardware/devices/octatrack.md#L238) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x46100b18` | [doc] [hw] [octatrack.md:405](../hardware/devices/octatrack.md#L405) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21)<br>[emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x46100b5c` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46100b70` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46100b74` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46104d08` | [doc] [octatrack.md:614](../hardware/devices/octatrack.md#L614) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
+| `0x46104d0c` | [emu] [hw] [octatrack.md:368](../hardware/devices/octatrack.md#L368) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x46104d15` | [emu] [hw] [octatrack.md:368](../hardware/devices/octatrack.md#L368) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x46104d3e` | [doc] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x46104d4e` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x46107564` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x4610757c` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x461078e8` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x461078ec` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x46107902` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x46107918` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x46107959` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x46107969` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x46107979` | [emu] [octatrack.md:221](../hardware/devices/octatrack.md#L221) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
+| `0x46c76dc0` | [hw] [octatrack.md:247](../hardware/devices/octatrack.md#L247) Modwerk findings (2026-11-16/17) |
+| `0x46c7ae84` | [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x46c7c72c` | [emu] [octatrack.md:365](../hardware/devices/octatrack.md#L365) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x46c7d8ee` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[?] [octatrack.md:507](../hardware/devices/octatrack.md#L507) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46c7dd26` | [emu] [octatrack.md:287](../hardware/devices/octatrack.md#L287) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46c7dede` | [emu] [octatrack.md:156](../hardware/devices/octatrack.md#L156) Modwerk and octabam findings (2026-11-12) |
+| `0x46c7e974` | [emu] [octatrack.md:503](../hardware/devices/octatrack.md#L503) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x46c7e9fa` | [emu] [octatrack.md:329](../hardware/devices/octatrack.md#L329) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x46c7fe24` | [emu] [hw] [octatrack.md:666](../hardware/devices/octatrack.md#L666) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x46c7fe44` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x46c80354` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x46c8240e` | [?] [doc] [octatrack.md:265](../hardware/devices/octatrack.md#L265) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x46c8243e` | [doc] [hw] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x46c8244e` | [?] [doc] [octatrack.md:265](../hardware/devices/octatrack.md#L265) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x46c82456` | [hw] [octatrack.md:641](../hardware/devices/octatrack.md#L641) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[doc] [octatrack.md:555](../hardware/devices/octatrack.md#L555) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
+| `0x46c8ce08` | [doc] [octatrack.md:403](../hardware/devices/octatrack.md#L403) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
+| `0x46c8d18c` | [doc] [octatrack.md:105](../hardware/devices/octatrack.md#L105) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C)<br>[doc] [octatrack.md:629](../hardware/devices/octatrack.md#L629) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x46c901b8` | [doc] [octatrack.md:572](../hardware/devices/octatrack.md#L572) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[?] [octatrack.md:537](../hardware/devices/octatrack.md#L537) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
+| `0x46c938c4` | [emu] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x46c95000` | [hw] [octatrack.md:556](../hardware/devices/octatrack.md#L556) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x48000000` | [doc] [octatrack.md:632](../hardware/devices/octatrack.md#L632) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x4ec95000` | [emu] [hw] [octatrack.md:659](../hardware/devices/octatrack.md#L659) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x4ec98000` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4eca8000` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4ecb8000` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4ecc8000` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4ecc9000` | [doc] [octatrack.md:482](../hardware/devices/octatrack.md#L482) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x80000000` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10)<br>[hw] [octatrack.md:289](../hardware/devices/octatrack.md#L289) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:104](../hardware/devices/octatrack.md#L104) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C)<br>[doc] [octatrack.md:113](../hardware/devices/octatrack.md#L113) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x80000002` | [hw] [octatrack.md:143](../hardware/devices/octatrack.md#L143) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:587](../hardware/devices/octatrack.md#L587) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[doc] [octatrack.md:514](../hardware/devices/octatrack.md#L514) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x80000003` | [hw] [octatrack.md:143](../hardware/devices/octatrack.md#L143) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:554](../hardware/devices/octatrack.md#L554) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:587](../hardware/devices/octatrack.md#L587) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[hw] [octatrack.md:641](../hardware/devices/octatrack.md#L641) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[emu] [octatrack.md:435](../hardware/devices/octatrack.md#L435) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
+| `0x80000008` | [doc] [emu] [hw] [octatrack.md:667](../hardware/devices/octatrack.md#L667) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x80000011` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x80000012` | [hw] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [hw] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x80000028` | [?] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x80000029` | [?] [octatrack.md:481](../hardware/devices/octatrack.md#L481) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x80000034` | [doc] [emu] [hw] [octatrack.md:667](../hardware/devices/octatrack.md#L667) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x80000048` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x8000004e` | [doc] [octatrack.md:277](../hardware/devices/octatrack.md#L277) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x8000004f` | [emu] [hw] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x80000050` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x80000070` | [doc] [octatrack.md:209](../hardware/devices/octatrack.md#L209) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x800000a0` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
+| `0x800000a4` | [doc] [emu] [hw] [octatrack.md:667](../hardware/devices/octatrack.md#L667) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x800000dc` | [hw] [octatrack.md:642](../hardware/devices/octatrack.md#L642) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x800000e0` | [emu] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:113](../hardware/devices/octatrack.md#L113) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
+| `0x80000810` | [emu] [hw] [octatrack.md:362](../hardware/devices/octatrack.md#L362) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x80000a50` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x80000ec4` | [hw] [octatrack.md:620](../hardware/devices/octatrack.md#L620) octabam (unreleased) and Modwerk base 0.8.5: DRAM unit bss, the undo buffer, Part effects at a switch (OS 1.40C, 2026-11-29/12-01)<br>[emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x80000ecc` | [emu] [octatrack.md:360](../hardware/devices/octatrack.md#L360) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x80001558` | [emu] [hw] [octatrack.md:640](../hardware/devices/octatrack.md#L640) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
+| `0x80001828` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x8000182a` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [hw] [octatrack.md:587](../hardware/devices/octatrack.md#L587) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[emu] [hw] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x80001832` | [emu] [hw] [octatrack.md:359](../hardware/devices/octatrack.md#L359) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:384](../hardware/devices/octatrack.md#L384) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [hw] [octatrack.md:587](../hardware/devices/octatrack.md#L587) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28) |
+| `0x8000184b` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x8000184c` | [emu] [octatrack.md:280](../hardware/devices/octatrack.md#L280) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x800018be` | [?] [hw] [octatrack.md:163](../hardware/devices/octatrack.md#L163) Modwerk and octabam findings (2026-11-12) |
+| `0x800018de` | [?] [hw] [octatrack.md:163](../hardware/devices/octatrack.md#L163) Modwerk and octabam findings (2026-11-12) |
+| `0x80001902` | [emu] [hw] [octatrack.md:630](../hardware/devices/octatrack.md#L630) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x80003c60` | [hw] [octatrack.md:136](../hardware/devices/octatrack.md#L136) octabam and octamax findings (2026-11-10)<br>[doc] [octatrack.md:496](../hardware/devices/octatrack.md#L496) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x80004000` | [doc] [octatrack.md:104](../hardware/devices/octatrack.md#L104) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C) |
+| `0x80004898` | [hw] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x8000489c` | [emu] [octatrack.md:484](../hardware/devices/octatrack.md#L484) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x800049d8` | [emu] [octatrack.md:328](../hardware/devices/octatrack.md#L328) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x80004f18` | [hw] [octatrack.md:541](../hardware/devices/octatrack.md#L541) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x80004f1e` | [hw] [octatrack.md:541](../hardware/devices/octatrack.md#L541) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
+| `0x800064d0` | [emu] [octatrack.md:373](../hardware/devices/octatrack.md#L373) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
+| `0x80006500` | [hw] [octatrack.md:451](../hardware/devices/octatrack.md#L451) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x800065b2` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x800065b6` | [emu] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:495](../hardware/devices/octatrack.md#L495) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x800065b8` | [hw] [octatrack.md:233](../hardware/devices/octatrack.md#L233) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[hw] [octatrack.md:451](../hardware/devices/octatrack.md#L451) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
+| `0x800065bb` | [hw] [octatrack.md:233](../hardware/devices/octatrack.md#L233) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x800065bd` | [hw] [octatrack.md:143](../hardware/devices/octatrack.md#L143) octabam and octamax findings (2026-11-10) |
+| `0x800065bf` | [hw] [octatrack.md:143](../hardware/devices/octatrack.md#L143) octabam and octamax findings (2026-11-10) |
+| `0x800065d3` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x80006624` | [emu] [hw] [octatrack.md:283](../hardware/devices/octatrack.md#L283) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x8000663d` | [emu] [octatrack.md:282](../hardware/devices/octatrack.md#L282) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x80006698` | [emu] [hw] [octatrack.md:337](../hardware/devices/octatrack.md#L337) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x800066a0` | [hw] [octatrack.md:471](../hardware/devices/octatrack.md#L471) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
+| `0x800068fc` | [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x80006920` | [hw] [octatrack.md:245](../hardware/devices/octatrack.md#L245) Modwerk findings (2026-11-16/17) |
+| `0x80006924` | [doc] [octatrack.md:653](../hardware/devices/octatrack.md#L653) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x80006964` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x80006974` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x80006a40` | [hw] [octatrack.md:127](../hardware/devices/octatrack.md#L127) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`) |
+| `0x80006a60` | [hw] [octatrack.md:127](../hardware/devices/octatrack.md#L127) Where code and data may go: KYOTI's cave ledger (OS 1.40C, `reference/kb/caves.md`)<br>[hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x80006c66` | [doc] [octatrack.md:653](../hardware/devices/octatrack.md#L653) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x80007574` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
+| `0x80007873` | [doc] [octatrack.md:653](../hardware/devices/octatrack.md#L653) DELAY PINGPONG, the timestretch task's SRAM, Defrost and Quick Fill (OS 1.40C, 2026-12-02..04) |
+| `0x80008000` | [hw] [octatrack.md:142](../hardware/devices/octatrack.md#L142) octabam and octamax findings (2026-11-10) |
 | `0x90000000` | [hw] [octatrack.md:13](../hardware/devices/octatrack.md#L13) Silicon |
-| `0xfc07c00c` | [emu] [octatrack.md:297](../hardware/devices/octatrack.md#L297) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:437](../hardware/devices/octatrack.md#L437) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
-| `0xfc0a0000` | [?] [doc] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0xfc0b0140` | [doc] [hw] [octatrack.md:534](../hardware/devices/octatrack.md#L534) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
-| `0xfff80000` | [hw] [octatrack.md:148](../hardware/devices/octatrack.md#L148) octabam findings (2026-11-11) |
+| `0xfc07c00c` | [emu] [octatrack.md:298](../hardware/devices/octatrack.md#L298) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:438](../hardware/devices/octatrack.md#L438) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
+| `0xfc0a0000` | [?] [doc] [octatrack.md:265](../hardware/devices/octatrack.md#L265) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0xfc0b0140` | [doc] [hw] [octatrack.md:535](../hardware/devices/octatrack.md#L535) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
+| `0xfff80000` | [hw] [octatrack.md:149](../hardware/devices/octatrack.md#L149) octabam findings (2026-11-11) |
 
 ## Analog Rytm (MKI, MKII) (407 addresses)
 
@@ -3930,14 +3953,21 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Octatrack (MKI, MKII) | RAM | 1.40C | two users | octabam PLOCKS P2 `0x100f8600-0x100fbdc0` | Modwerk Songbook (draft) `0x100f8f10-0x100f8f20` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` | stock `0x4584f2c5-0x4759b3c5` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x444e48c0-0x454e48c0` | digikit `0x444e48c0-0x454e48c0` |
+| Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c0-0x4784f2c0` | Modwerk (Syntakt OS 1.42 development base) `0x46000000-0x46010000` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c0-0x4784f2c0` | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` |
+| Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c0-0x4784f2c0` | Synfact core-st 2.13.0+ `0x46010000-0x46020000` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c0-0x4784f2c0` | Synfact core-st `0x46000000-0x46010000` |
+| Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c5-0x4759b3c5` | Modwerk (Syntakt OS 1.42 development base) `0x46000000-0x46010000` |
+| Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c5-0x4759b3c5` | Synfact core-st 2.13.0+ `0x46010000-0x46020000` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c5-0x4759b3c5` | Synfact core-st `0x46000000-0x46010000` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4784f2c1-0x478af2cb` | (none) `0x478af2ca-0x47c00000` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x47c00000-0x48000000` | Modwerk `0x47fe0000-0x48000000` |
 | Syntakt | DDR | 1.42 | two users | (none) `0x478af2ca-0x47c00000` | trig-seedr `0x478b0000-0x47c00000` |
 | Syntakt | DDR | 1.42 | two users | (none) `0x478af2ca-0x47c00000` | trig-seedr `0x47a00000-0x47b00000` |
+| Syntakt | DDR | 1.42 | two users | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` | Modwerk (Syntakt OS 1.42 development base) `0x46000000-0x46010000` |
+| Syntakt | DDR | 1.42 | two users | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` | Synfact core-st 2.13.0+ `0x46010000-0x46020000` |
 | Syntakt | DDR | 1.42 | two users | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` | Synfact core-st `0x46000000-0x46010000` |
+| Syntakt | DDR | 1.42 | two users | Synfact core-st `0x46000000-0x46010000` | Modwerk (Syntakt OS 1.42 development base) `0x46000000-0x46010000` |
 | Syntakt | DDR | 1.42 | two users | digikit `0x478c0000-0x47bf0000` | (none) `0x478af2ca-0x47c00000` |
 | Syntakt | DDR | 1.42 | two users | digikit `0x478c0000-0x47bf0000` | trig-seedr `0x478b0000-0x47c00000` |
 | Syntakt | DDR | 1.42 | two users | digikit `0x478c0000-0x47bf0000` | trig-seedr `0x47a00000-0x47b00000` |

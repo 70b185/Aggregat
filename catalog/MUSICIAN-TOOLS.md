@@ -4,7 +4,7 @@
 
 Software for using and managing the devices - editors, sample and project managers, Overbridge audio, screen mirrors, control from a computer or an AI agent. **None of these change the firmware.**
 
-Data last verified: 2026-12-07. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-08. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [DEV-TOOLS.md](DEV-TOOLS.md) (development tools). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -12,6 +12,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Kind | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|---|
+| **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | Digitakt II | A monome norns script that sits between external MIDI controllers and a stock Digitakt II: soft-takeover (pickup) and other per-target modes, multi-destination macros, … | - | initial release (2026-12-07), untagged | [repo](https://github.com/sasha-ilatovskii/greipr) |
 | **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | Organises a sample library (through Fourier Samples), exports it per device profile and syncs it to a sampler without breaking the projects on it: backs up projects, … | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **OctaSlice** (slevental) | tool | Octatrack (MKI, MKII) | Browser app (no backend) that takes full WAV tracks, finds the tempo and the 4/4 bar grid, cuts the whole track into sections with start, loop and end points, and … | - | - | [repo](https://github.com/slevental/octaslice) |
 | **OpenBridge - Digitone II** (Donmanouche) | tool | Digitone II | A Linux (x86_64) implementation of Overbridge for the Digitone II, as a VST3 plugin (JUCE; the standalone app was dropped on 2026-11-12): 42 channels of USB audio out … | - | 0.1.9 (tag v0.1.9, 2026-12-05): new .deb and archive; the … | [repo](https://github.com/Donmanouche/OpenBridge-Digitone-2) |

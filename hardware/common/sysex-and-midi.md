@@ -57,6 +57,8 @@ Compared: libanalogrytm (Analog Rytm, 2014) against digi-roll's protocol notes (
 
 - **Identifying a unit on a DIN port (elkbench, 2026-11-14):** the stock OS answers neither the RPC Ping nor a MIDI Identity Request over DIN, so elkbench sends the working-kit dump request on each DIN interface and reads the device byte in the reply; a Digitone's DIN SysEx reply arrives later than over USB, so allow about 8 s. `[doc]` {elkbench-readme}
 
+- **Digitakt II dump requests (greipr, 2026-12-07):** a read-only norns tool uses request/response pairs `0x60`/`0x50` (pattern and kit), `0x62`/`0x52` (kit), `0x64`/`0x54` (project settings), `0x68`/`0x58` (active pattern and kit), `0x6A`/`0x5A` (active kit) and `0x6B`/`0x5B` (one track's sound), with device byte `0x14` and product id 42; it names a 89,088-byte pattern, kits of 10,240 or 22,528 bytes by kit version (3 or 4) and the magic words `0xBEEFBACE` / `0xBACEF00C` around a sound. Its project-settings offsets cover the MIDI CONFIG fields (input/output port, PARAM OUTPUT, ENCODER/TRIG KEY/MUTE DEST, OUTPUT CH). Writes (`0x5n` sent to the unit) are not used. Not stated whether every request was checked on a unit. `[doc]` {greipr-1208}
+
 ## Digitone II pattern dump: hardware-confirmed offsets (syxgrid's map v1.13.0, CC BY 4.0, facts restated) {syxgrid-map}
 syxgrid grades 45 mappings A (hardware-confirmed) to D (unknown). Only the 23 level-A facts are listed here; read the source for B/C/D and the evidence. `[hw]`
 - **Message:** product byte `0x15`, message type `0x50` (pattern). A pattern dump is 114,118 bytes. The body from raw byte 10 to 114113 is 7-bit packed (one control byte per 7 payload bytes); "decoded" offsets below are into the unpacked payload.

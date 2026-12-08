@@ -29,8 +29,8 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 50 |
-| 8-30 days | 103 |
+| up to 7 days | 51 |
+| 8-30 days | 102 |
 | 31-60 days | 107 |
 | more than 60 days | 40 |
 | no GitHub data | 32 |
@@ -151,7 +151,7 @@ Rules confirmed by the most incidents:
 
 ## Licences
 
-72 of 320 entries with a repository (22 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (12); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
+71 of 320 entries with a repository (22 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (12); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
 | entry | relation | upstream without a licence |
 |---|---|---|
@@ -170,4 +170,4 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 4962; the ten most starred hold 49 %, 109 entries have none. 190 GitHub owners; the five with the most entries: irpina (20), claidarremer (14), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 4965; the ten most starred hold 49 %, 108 entries have none. 190 GitHub owners; the five with the most entries: irpina (20), claidarremer (14), digialchemydsp (13), gdeo607 (8), ceredmeat (8).

@@ -336,3 +336,5 @@ ignore:
   - nerazin/mono-super-clap   # a desktop CLAP instrument for Bitwig: six Monomachine tracks ported from OS 1.32B; no device, firmware or mod (2026-12-05)
   - nerazin/mono-extra-clap   # a desktop CLAP instrument for Bitwig: the Monomachine SFX-60 with panel and sequencer on Mono Super's engine; no device, firmware or mod (2026-12-06)
   - alfina2503/Elektronik_Modul_Gelombang_Bunyi_SMA-   # a school physics e-module on sound waves; "Elektronik" in the name only, no Elektron device (2026-12-07)
+  - elekloader/elekloader.github.io   # one index.html that redirects elekloader.github.io to the shop; no project of its own (2026-12-09)
+  - BartBral/ToonWerkKamer   # empty repo (no commit yet), described as a Tonverk .elmulti editor; Tonverk is not in scope yet (no mods), revisit if it gets one (2026-12-09)

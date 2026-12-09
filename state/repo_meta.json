@@ -1255,8 +1255,8 @@
   "full_name": "elekloader/digiemu",
   "created": "2026-09-24",
   "pushed": "2026-11-06",
-  "stars": 96,
-  "forks": 22,
+  "stars": 97,
+  "forks": 23,
   "language": "Python",
   "fork": false,
   "license": "GPL-2.0",
@@ -1647,7 +1647,7 @@
   "full_name": "GSM1980/synfact-dev",
   "created": "2026-10-29",
   "pushed": "2026-12-07",
-  "stars": 28,
+  "stars": 29,
   "forks": 4,
   "language": "C",
   "fork": false,
@@ -2556,7 +2556,7 @@
  "marky1389/mnm-fx-and-routing-fork": {
   "full_name": "marky1389/mnm-fx-and-routing-fork",
   "created": "2026-11-29",
-  "pushed": "2026-12-06",
+  "pushed": "2026-12-09",
   "stars": 0,
   "forks": 0,
   "language": "Python",
@@ -2956,6 +2956,19 @@
   "archived": false,
   "seen": "2026-12-09"
  },
+ "ondrysak/rouletrro": {
+  "full_name": "Ondrysak/rouletrro",
+  "created": "2025-09-04",
+  "pushed": "2026-10-01",
+  "stars": 2,
+  "forks": 0,
+  "language": "Rust",
+  "fork": false,
+  "license": null,
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-09"
+ },
  "pgstath/trackpatterns": {
   "full_name": "pgstath/TrackPatterns",
   "created": "2026-10-21",
@@ -3194,7 +3207,7 @@
   "full_name": "shnolk/monomodule",
   "created": "2026-09-24",
   "pushed": "2026-10-10",
-  "stars": 184,
+  "stars": 185,
   "forks": 14,
   "language": "C++",
   "fork": false,
@@ -3424,10 +3437,10 @@
   "archived": false,
   "seen": "2026-12-09"
  },
- "sumuglitch/digitakt_mk1_mods": {
-  "full_name": "sumuglitch/digitakt_mk1_mods",
+ "sumuglitch/digitakt-mk1-qol": {
+  "full_name": "sumuglitch/digitakt-mk1-qol",
   "created": "2026-12-06",
-  "pushed": "2026-12-06",
+  "pushed": "2026-12-08",
   "stars": 0,
   "forks": 0,
   "language": "C",
@@ -3435,8 +3448,20 @@
   "license": null,
   "owner_type": "User",
   "archived": false,
-  "seen": "2026-12-08",
-  "missing": true
+  "seen": "2026-12-09"
+ },
+ "sumuglitch/playplus-ultra": {
+  "full_name": "sumuglitch/playplus-ultra",
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "stars": 0,
+  "forks": 0,
+  "language": "C",
+  "fork": false,
+  "license": null,
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-09"
  },
  "talachan12/elektron-model-machinedrum": {
   "full_name": "Talachan12/Elektron-Model-Machinedrum",
@@ -3655,6 +3680,19 @@
   "language": "Assembly",
   "fork": false,
   "license": "GPL-2.0",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-09"
+ },
+ "vkorf/trigwire": {
+  "full_name": "vkorf/trigwire",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "fork": false,
+  "license": "MIT",
   "owner_type": "User",
   "archived": false,
   "seen": "2026-12-09"

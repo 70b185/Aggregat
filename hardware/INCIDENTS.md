@@ -3128,6 +3128,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** function
 - **Evidence:** `[hw]` (symptom, fix runs) / `[?]` (cause) {kyoti-1206}
 - **Rule:** A140
+- **Later (2026-12-08):** octabam found a second path past the same limit, reported by KYOTI's author: copy and paste (and undo) of a whole track, a Part or a FLEX SRC page wrote the machine byte and signature without asking OCTA303 or WAVE CF, so a paste could put a third machine into a Part. octabam's HOOKS module now takes the five stock stores (paste_guard) and asks each machine's admit routine; a refused paste writes nothing and keeps the clipboard. Not stated on a unit. `[doc]` {octabam-1209}
 
 ### I313. A note from an external keyboard hung, and the first key after STOP was silent (MULTI-SAMPLER main 2026-12-05, Octatrack)
 - **Unit:** Octatrack, OS 1.40C, MULTI-SAMPLER main of 2026-12-05 (README known issues)
@@ -3177,22 +3178,22 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Digitone II, OS 1.11, dn2mk2 test build v0.84-t7 STEREO; a tester's report, named in the v0.84-t8 notes (2026-12-07)
 - **Seen:** in a new project, loading samples with LOAD TO PROJECT was refused with POOL FULL although the project's own pool was empty. Deleting old projects did not free the room.
 - **Cause (from the project's notes):** the shared sample pool's room was still held by the samples of the user's other projects, deleted projects included; the same kind of fault as the recorder's area (I316).
-- **Fix:** none yet; planned: the sample pool belongs to the open project, and a project's samples come back from the +Drive when it opens. Workaround: load samples straight into the project's slots.
-- **Status:** open
-- **Fix checked:** open
+- **Fix:** v0.92 POOL (2026-12-09): only when the pool is otherwise full, a load may take the room of another project's samples, and only of samples the +Drive library still holds a copy of (recordings, samples without a library copy and slice tables keep their room). When that project opens again, each changed slot stays silent and is reloaded from the library (SAMPLES COMING BACK); a sample deleted from the library since cannot come back. Before that, the workaround was to load samples straight into the project's slots.
+- **Status:** fixed in v0.92 (gated in the emulators; not yet on a unit)
+- **Fix checked:** emulator
 - **Severity:** function
-- **Evidence:** `[hw]` (a tester's unit, as reported) / `[doc]` (cause) {dn2mk2-1208}
+- **Evidence:** `[hw]` (a tester's unit, as reported) / `[doc]` (cause) {dn2mk2-1208} / `[emu]` (fix) {dn2mk2-1209}
 - **Rule:** A142
 
 ### I318. BLACKPYRAMIDS 303 with eight DJ EQs stopped the sequencer on both cores (KYOTI V1.8BC, Octatrack)
 - **Unit:** Octatrack, OS 1.40C, KYOTI final V1.8BC, the author's unit, 2026-12-07 (core 0 track) and 2026-12-08 (core 1 track)
 - **Seen:** BLKPYRAMD on one track ran with up to seven DJ EQs in the FX slots; the eighth stopped the sequencer while the UI kept running, and only a restart recovered. On the standalone BP image the same scene had only crackled on core 0 and been clean on core 1 (author, 2026-11-17).
 - **Cause (emulator cost model):** the sidechain compressor's always-on per-core work added about 45 modelled cycles a sample in V1.8BC; BP plus eight DJ EQs already sat at the edge, and those 45 cycles pushed both cores over (core 1 stops between 3,896 and 3,941, core 0 between 3,572 and 3,617 in KYOTI's model). The ColdFire frame was the same with 0, 7 or 8 DJ EQs. Why it now stops instead of crackling is not explained.
-- **Fix:** none yet. Levers named: skip the sidechain work while no compressor is keyed, cut BP's own DSP cycles, or a DSP load guard.
-- **Status:** open
+- **Fix:** partial. Test image BC_SCIDLE3 (2026-12-08) skips the sidechain's per-core work while no compressor is keyed (the gated form renders bit for bit like the final in the emulator) and trims BP's voice by bit-exact changes. On the author's unit BP on core 1 then ran beside eight DJ EQs; on core 0 seven work and the eighth (or DARK in its place) still stops the sequencer. Once, after a core 0 stop that recovered without a power cycle, turning a compressor's KEY stopped it again; KYOTI reads this as the unit's state after the first overload (no DSP reset on recovery), not the gate, and asked for a repeat from a power cycle. Re-measured with BP's voice always rendering, core 0's edge sits near 3,780 modelled cycles, so a reliable fit needs a lighter voice (a "lite" voice with a 2x ladder is built, emulator only). The image is set aside as a candidate, not promoted.
+- **Status:** open (core 1 fixed in a test image; core 0 still stops)
 - **Fix checked:** open
 - **Severity:** crash
-- **Evidence:** `[hw]` (symptom) / `[emu]` (cause, KYOTI's cost model) {kyoti-1208}
+- **Evidence:** `[hw]` (symptom, BC_SCIDLE3 result) / `[emu]` (cause, KYOTI's cost model) {kyoti-1208} {kyoti-1209}
 - **Rule:** A65
 
 ### I320. A beat-repeat effect changed its pattern after STOP and PLAY, and its gate clicked (Modwerk Scat Johnson 0.1.1-0.1.2, Octatrack MKII)
@@ -3205,6 +3206,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** audio
 - **Evidence:** `[hw]` {modwerk-1208}
 - **Rule:** A139
+
+### I321. KITS' unsaved edits were lost at the next project load or power-up (octabam KITS, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam with KITS; reported by Modwerk's author (#1366), fixed 2026-12-08; whether the report came from a unit is not stated
+- **Seen:** when all four Part slots of a bank held unsaved edits and a fifth Kit was played, KITS moved the edits into its edit pool; after the next project load or power-up that Kit came back as saved and the edits were gone.
+- **Cause:** the edit pool lived only in RAM; it was cleared at a project load and never written to the card, while the slots' own unsaved edits survive a load as stock's do.
+- **Fix:** the pool is written to `kitsedit.work` beside `kits.work` (16-byte header `KTED` with version, record size and CRC-32, then only the entries in use) when it changes and on SAVE PROJECT, with a `kitsedit.strd` copy for RELOAD; it is read back after an accepted `kits.work`. A file with another record size (a remix with MIDI SCENES and one without) is refused and only the pooled edits are lost. Emulator checks poolsave, poolboot and poolpower.
+- **Status:** fixed in source (not yet released; not stated on a unit)
+- **Fix checked:** emulator
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {octabam-1209}
+- **Rule:** A95
+
+### I322. Loud clicks on every track at a pattern change to another Part with module machines (Modwerk Octatrack base 0.8.5, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, Modwerk base 0.8.5 (FM Synth with RESONATOR and a keyed COMPRESSOR on one Part, Amiga on another), a tester's unit (#998), reported before 2026-12-03
+- **Seen:** random loud clicks on every track when a pattern change moved to the other Part while notes sat on the new pattern's first step. Moving those notes 1/192 of a step later stopped it.
+- **Cause (from the tester's shared diagnostics and the code):** two busy moments came right after each other; a frame that entered late after a heavy one still passed the frame ceiling, which was measured from the frame's own stamp, so the next entry was held and one DSP frame was skipped (16 samples at full scale on both main outputs).
+- **Fix:** base 0.8.6 judges the ceiling against the frame's own lateness and drops a module render in a frame that entered late; a later base change sees the second busy moment coming and leaves a module machine's track silent for about a third of a millisecond. Host tests only; "not yet heard on a unit".
+- **Status:** fixed in source
+- **Fix checked:** source
+- **Severity:** audio
+- **Evidence:** `[hw]` (symptom, tester) / `[doc]` (cause, fix) {modwerk-1209}
+- **Rule:** A65
 
 ## E. Emulator or toolchain disagreed with the unit
 

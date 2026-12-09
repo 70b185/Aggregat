@@ -2,15 +2,15 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-08
+Data last verified: 2026-12-09
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI; Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-08 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
+| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-08), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-08 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
 | **WTB-03 Packer** (minimal3734) | tool | - | untagged (3ee5849, 2026-12-04); Machinedrum running MDX X.20 with the MDS user machine WTB-03 | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
-| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-02), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-02 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.5.0 (tag, 2026-11-27) | v1.5.0 | 2026-11-27 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.10 | 2026-11-27 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
 | **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 (2026-11-25) | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
@@ -136,11 +136,11 @@ _Sources: altstrument (2026-11-01), README (2026-11-11), RAM MACHINES README (20
 
 **User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.**
 
-USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular machine from murdenihcam-usr-machines (credited, original kept). Value texts with spaces make the Machinedrum reject a machine at the end of the transfer. One commit, first seen 2026-12-03. 2026-12-04 (altstrument): an English manual page exists. Install: erase a USR slot in GLOBAL > FILE > MACHINE MGR, then send the .syx with usr_send.py or any SysEx librarian; NAK 9 means the unit is still in a menu, on NAK 12 power-cycle the unit.
+USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular machine from murdenihcam-usr-machines (credited, original kept). Value texts with spaces make the Machinedrum reject a machine at the end of the transfer. One commit, first seen 2026-12-03. 2026-12-04 (altstrument): an English manual page exists. Install: erase a USR slot in GLOBAL > FILE > MACHINE MGR, then send the .syx with usr_send.py or any SysEx librarian; NAK 9 means the unit is still in a menu, on NAK 12 power-cycle the unit. 2026-12-08 (README): the machines also have a page on the author's Drelva Audio website.
 
 _Related: builds on `mds` (README: packages are MDS 1.1, certified with mds-tools); builds on `murdenihcam-usr-machines` (README: usr/third_party/SMP-G2_mod is a modified SMP-G2 0.6 by murdenihcam) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: README, usr/README.md (2026-12-03), altstrument drelva-usr-machines.yaml (2026-12-04)_
+_Sources: README, usr/README.md (2026-12-03), README (2026-12-09), altstrument drelva-usr-machines.yaml (2026-12-04)_
 
 ### MoDule (MD Drums)
 

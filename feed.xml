@@ -4,9 +4,33 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: trigwire (remote control over USB MIDI) (Tool, Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm, Analog Four / Analog Keys, Model:Cycles, Model:Samples, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=trigwire"/>
+    <id>https://70b185.github.io/Aggregat/#project-trigwire</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: rouletrro (Digitakt MK1 emulator in Rust) (Emulator, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=rouletrro"/>
+    <id>https://70b185.github.io/Aggregat/#project-rouletrro</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Rust emulator that boots the Digitakt mk1's own OS unmodified, with screen, keys, encoders and live audio.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: PLAY+ ULTRA (Digitakt mk1) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=playplus-ultra"/>
+    <id>https://70b185.github.io/Aggregat/#project-playplus-ultra</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Greipr (Digitakt II MIDI mediator for norns) (Tool, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=greipr"/>
@@ -33,6 +57,13 @@
     <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>
     <link href="https://github.com/70b185/Aggregat/commit/c928d0aaacd3111680e23f63f045128890070527"/>
     <id>https://70b185.github.io/Aggregat/#commit-c928d0aaacd3</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>A summary sentence for every entry; weekly draft "This week in Elektron mods"</title>
+    <link href="https://github.com/70b185/Aggregat/commit/bad56993564cef4fd630954d44a221590d6d9428"/>
+    <id>https://70b185.github.io/Aggregat/#commit-bad56993564c</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -426,37 +457,5 @@
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="project"/>
     <summary>A local sound library and audition app for the Analog Four MKI and Keys and the Digitone mk1.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Sidecar community machine registry (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=sidecar-machines"/>
-    <id>https://70b185.github.io/Aggregat/#project-sidecar-machines</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>The registry of community machines and effects for the Sidecar expander.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: octalab (Research, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octalab"/>
-    <id>https://70b185.github.io/Aggregat/#project-octalab</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An Octatrack firmware workshop built on octabam: randomisation, grooves, pattern generators and more.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Monomodule for MPC OS (Emulator, Monomachine)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=monomodule-mpc"/>
-    <id>https://70b185.github.io/Aggregat/#project-monomodule-mpc</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>The Monomodule Monomachine engine as plug-ins for Akai MPC and Force standalone devices.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MCL (MegaCommand Live) (Tool, Machinedrum, Monomachine, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=mcl"/>
-    <id>https://70b185.github.io/Aggregat/#project-mcl</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Firmware for the MegaCommand MIDI controller: a sequencer and live performance system built around the Machinedrum.</summary>
   </entry>
 </feed>

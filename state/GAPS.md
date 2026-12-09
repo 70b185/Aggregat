@@ -2,28 +2,23 @@
 
 # Gaps in the mods list
 
-As of 2026-12-08: 195 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1024 of 1170 are filled (88 %); 96 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-09: 196 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1037 of 1176 are filled (88 %); 102 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 54 |
 | tested | 0 |
-| install | 60 |
+| install | 55 |
 | features | 0 |
-| licence | 26 |
+| licence | 24 |
 
 ## Entries with gaps, most starred first
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [Model-TG](../p/model-tg/) (`model-tg`) | 153 | install, licence |
-| [elekloader](../p/elekloader/) (`elekloader`) | 145 | install |
-| [Modded Cycles](../p/modded-cycles/) (`modded-cycles`) | 143 | install |
-| [OCTAMAX](../p/octamax/) (`octamax`) | 81 | install, licence |
-| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 75 | install |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 49 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 50 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
@@ -31,7 +26,7 @@ As of 2026-12-08: 195 entries in the mods list (without unreachable repos, unver
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 32 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 32 | install, licence |
 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 30 | install |
-| [Synfact](../p/synfact/) (`synfact`) | 28 | install |
+| [Synfact](../p/synfact/) (`synfact`) | 29 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 25 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 20 | licence |

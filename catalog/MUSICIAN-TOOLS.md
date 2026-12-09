@@ -4,7 +4,7 @@
 
 Software for using and managing the devices - editors, sample and project managers, Overbridge audio, screen mirrors, control from a computer or an AI agent. **None of these change the firmware.**
 
-Data last verified: 2026-12-08. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-09. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [DEV-TOOLS.md](DEV-TOOLS.md) (development tools). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -12,6 +12,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Kind | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|---|
+| **trigwire (remote control over USB MIDI)** (vkorf) | tool | Syntakt, Digitakt (MKI), Digitakt II, Digitone (MKI) / Digitone Keys, Digitone II, Analog Rytm (MKI, MKII), Analog Four / Analog Keys, Model:Cycles, Model:Samples, Octatrack (MKI, MKII) | A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI. | - | v0.2.0 (tag, 2026-12-08) | [repo](https://github.com/vkorf/trigwire) |
 | **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | Digitakt II | A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing. | - | initial release (2026-12-07), untagged | [repo](https://github.com/sasha-ilatovskii/greipr) |
 | **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | Organises a sample library and syncs it to a sampler without breaking the projects that use the samples. | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **OctaSlice** (slevental) | tool | Octatrack (MKI, MKII) | A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files. | - | - | [repo](https://github.com/slevental/octaslice) |

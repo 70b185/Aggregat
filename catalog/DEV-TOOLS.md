@@ -4,7 +4,7 @@
 
 For people (and agents) who build mods: toolchains, emulators, firmware unpackers, protocol libraries and research write-ups. Pair this with [hardware/](../hardware/README.md), which collects the rules and device facts.
 
-Data last verified: 2026-12-08. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-09. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -52,6 +52,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 | **Elektron Emu (joshklomp)** (joshklomp) <br>_copy of elektron-emu_ | Digitakt II, Digitone II, Syntakt | A copy of the Elektron Emu plug-ins, which run the real OS of several Elektron machines in an emulated CPU. | - | user-supplied OS files | [repo](https://github.com/joshklomp/emu-elektron) |
 | **MachineModule (desktop)** (AcidReff) <br>_port of machinemodule-mpc; cites monomodule_ | Machinedrum (incl. UW) | A Windows and macOS standalone and VST3 port of the Machinemodule Machinedrum engine. | - | 0.4.6 (native Apple Silicon JIT) | [repo](https://github.com/AcidReff/MachineModule) |
 | **digiemu** (pina (irpina)) <br>_cites elektron-firmware-tool; builds on digikit; cites dt2-firmware-research_ | Digitakt (MKI), Digitone (MKI) / Digitone Keys | An emulator for testing Digitakt mk1 and Digitone mk1 mods without hardware. | - | v0.4.1 (2026-10-09) | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
+| **rouletrro (Digitakt MK1 emulator in Rust)** (Ondrysak) <br>_cites digiemu_ | Digitakt (MKI) | A Rust emulator that boots the Digitakt mk1's own OS unmodified, with screen, keys, encoders and live audio. | - | main (2026-10-01), untagged, one commit | [repo](https://github.com/Ondrysak/rouletrro) |
 | **octa-panel** (Tim Hastie) <br>_copy of octabam; uses elektron-firmware-tool; bundles ems-octakit; bundles midisc; bundles octa-bt-pt; cites octamax_ | Octatrack (MKI, MKII) | A real-time Octatrack emulator in the browser with sound and a virtual panel, for testing mods. | - | octatrick-2.9 (2026-09-29) | [repo](https://github.com/timhastie/octa-panel) |
 | **Monomodule for Schwung** (legsmechanical) <br>_port of monomodule_ | Monomachine | A port of the Monomodule Monomachine engine to Ableton Move. | - | - | [repo](https://github.com/legsmechanical/schwung-monomodule) |
 | **Maschine MD-MM** (sid366) <br>_fork of gearmulator-md-mm_ | Machinedrum (incl. UW), Monomachine | A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration. | - | - | [repo](https://github.com/sid366/maschine-md-mm-combined) |

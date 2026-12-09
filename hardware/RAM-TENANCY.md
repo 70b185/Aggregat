@@ -130,6 +130,8 @@ as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Since 2026-12-04 digikit 
 | `0x200b4000` | ? | RIFT (v0.44) | `wr_rz` routing code (data words at `0x200b4700`) | 1.11 | `[doc]` {dn2-rift-1204} |
 | `0x200b4000` | `0x200b46c0` | RIFT (v0.48) | `wr_rz` routing code room (1,728 B; the build keeps the code plus 128 B under it) | 1.11 | `[doc]` {dn2-rift-1206} |
 | `0x200b46c0` | `0x200b4800` | RIFT (v0.48) | routing data words, UP and CS among them (79 of 80 words used), moved from `0x200b4700`; perc.asm's words follow at `0x200b4800` | 1.11 | `[doc]` {dn2-rift-1206} |
+| `0x200ab000` | ? | dn2mk2 (v0.91) | master plate reverb `wr_plt` code (3.7 KB, after the DT2 reader's coefficients); its 29 saved registers at `0x200aff00` | 1.11 | `[doc]` {dn2mk2-1209} |
+| `0x20098400` | `0x2009c400` | dn2mk2 (v0.91) | plate reverb's five short lines (input diffusers and one modulated allpass, 16 KB) | 1.11 | `[doc]` {dn2mk2-1209} |
 | `0x200a9c90` | `0x200aa000` | Wishes | `ampsw.asm` (AMP OFF bypass for drum machines, 346 B), in L2's gap after PI-RS's table; its data in L1 `0x2e1b40-0x2e1c00` | 1.12 | `[doc]` {dn2-wishes-1206} |
 
 ## Digitone II SHARC L1 (`digitone-2`)
@@ -145,6 +147,8 @@ Digiwerk's stereo-filter slot (6.4 KB) sits at L1 `0x300000`, in the DWK1 build 
 
 RIFT v0.48 keeps the guard's last samples (`LASTS`, 16 words) at L1 `0x2E4F00-0x2E4F40`, with `AT` and `RUN` beside them, below JUNCTION's metal words; this overlaps the end of Digiwerk's `0x2e2900-0x2e4f46` (separate firmwares). The kittito fork's test build 0.648-t3 (1.11) puts the sample decimator's four coefficients in L1 scratch `0x2e00a0-0x2e00b0`. Wishes (1.12) keeps `ampsw.asm`'s data at `0x2e1b40-0x2e1c00` and its machine lookup `LOOKUP16_DM` at `0x2dee04` (63 words, types 0..62) before the sample voices' state at `0x2def00`. `[doc]` {dn2-rift-1206} {mnm-fx-routing-1206} {dn2-wishes-1206}
 
+dn2mk2 v0.91's plate reverb keeps 48 words at L1 `0x2e6c00-0x2e6cc0` (the tail of its REGION area). `[doc]` {dn2mk2-1209}
+
 RIFT v0.50's frame guard keeps its hard deadline word `guard.HARD` at L1 `0x2DE15C` and `guard.KILLS` (deadline kills plus dropped trigs) at `0x2DE160`, with spare guard words up to `0x2DE180` (OS 1.11). `[doc]` {dn2-rift-1207}
 
 ## Digitone II SHARC DDR (`digitone-2`)
@@ -155,6 +159,7 @@ RIFT v0.50's frame guard keeps its hard deadline word `guard.HARD` at L1 `0x2DE1
 | `0x82200000` | `0x82220000` | dn2mk2 / RIFT | Machinedrum P-I delay lines (128 KB) | 1.11 | `[doc]` {dn2-rift-1118} |
 | `0x82400000` | `0x824c0000` | RIFT | SILT waveguide and filament delay lines, 48 KB per track slot x 16 (v0.6) | 1.11 | `[doc]` {dn2-rift-1118} |
 | `0x84000000` | ? | dn2mk2 / RIFT | sample pool (directory magic `SMP1`, then frames) | 1.11 | `[doc]` {dn2-rift-1118} |
+| `0x82690000` | `0x826ce100` | dn2mk2 (v0.91) | plate reverb state and long lines (254 KB; the first 256 bytes load as zeros, so each power-on starts fresh) | 1.11 | `[doc]` {dn2mk2-1209} |
 | `0x82700000` | ? | RIFT (v0.16) | SMEAR's state, ring and computed tables; PLATEAU (v0.17) reuses THOLET's former DDR ring | 1.11 | `[doc]` {dn2-rift-1122} |
 
 ## Digitone II +Drive sectors (`digitone-2`)
@@ -295,6 +300,8 @@ the elekloader core's own use. Not checked on a unit by Modwerk.
 | `0x47300000` | `0x47700000` | DigiTide 0.2.0 | effect bulk buffer, 4 MB | 1.43/1.44 | `[doc]` {modwerk-1128} |
 | `0x47700000` | `0x47900000` | DigiReel 0.2.0 | effect bulk buffer, 2 MB | 1.43/1.44 | `[doc]` {modwerk-1128} |
 | `0x47b00000` | `0x47be0000` | DigiTriad 0.2.0 | effect bulk buffer, 0.9 MB | 1.43/1.44 | `[doc]` {modwerk-1128} |
+| `0x47bc0000` | `0x47be0000` | elekloader (Digitakt mk1 build for Taktone, core 4.0+) | the linker's mods' area, 128 KB, kept below Taktone's payload | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
+| `0x47be0000` | ? | Taktone | converter payload, about 1.2 KB (placed past the build's RAM instead when that ends higher) | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
 
 ## Octatrack DSP X memory (`octatrack`)
 

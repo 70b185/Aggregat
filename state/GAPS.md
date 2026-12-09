@@ -21,9 +21,9 @@ As of 2026-12-08: 195 entries in the mods list (without unreachable repos, unver
 | [elekloader](../p/elekloader/) (`elekloader`) | 145 | install |
 | [Modded Cycles](../p/modded-cycles/) (`modded-cycles`) | 143 | install |
 | [OCTAMAX](../p/octamax/) (`octamax`) | 81 | install, licence |
-| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 75 | install |
+| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 76 | install |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 49 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 50 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |

@@ -30,6 +30,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Weekly audit with a first sample, gaps report for mods, watchdog for the daily run</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8e8eaacb84222504fabbb93eed17ef0cc7a6ff48"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8e8eaacb8422</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Severity for every incident; brief packs capped at about 12,000 tokens</title>
     <link href="https://github.com/70b185/Aggregat/commit/6164ae013af5c99db2f7310cbf2ee20bfc418074"/>
     <id>https://70b185.github.io/Aggregat/#commit-6164ae013af5</id>
@@ -343,6 +350,20 @@
     <summary>A Digitone II firmware mod in which a track holds a chord and its voices glide into the next chord along shaped paths; a port of the author's Brickglide engine (from his brickchord project) to FM TONE, WAVETONE, FM DRUM and SWARMER tracks, as four extra pages after the …</summary>
   </entry>
   <entry>
+    <title>Update 2026-11-22: 17 change reports folded, 1 repo added, 1 ignored, I186-I188, O48, A90</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ba5ace156d90f980e1f038ff59d23a40b90f4777"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ba5ace156d90</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Update 2026-11-21: 14 change reports folded, 1 repo moved, 6 set unreachable, 1 ignored, I172-I185, SB35, O46-O47, H66-H67, A84-A89</title>
+    <link href="https://github.com/70b185/Aggregat/commit/b3782b9407ed644b80666a0e04dc07198fe82913"/>
+    <id>https://70b185.github.io/Aggregat/#commit-b3782b9407ed</id>
+    <updated>2026-11-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=transpose-dt"/>
     <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
@@ -375,6 +396,13 @@
     <summary>MIDI tracks 9-16 set to an audio track's channel, the FX control channel or the auto channel control that track or the master FX inside the unit (CCs, locks, notes, MIDI LFO as a third LFO); other channels still go out as usual. Switched in SETTINGS &gt; MIDI LOOPBACK. Also shows …</summary>
   </entry>
   <entry>
+    <title>Update 2026-11-20: 26 change reports folded, 4 repos added, 1 moved from candidates, 1 moved, 6 ignored, I158-I171, O39-O45, H54-H65, A80-A83</title>
+    <link href="https://github.com/70b185/Aggregat/commit/77ae8f501ee77c54f6dd443d99a83e940a7203ef"/>
+    <id>https://70b185.github.io/Aggregat/#commit-77ae8f501ee7</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitone2-mods-vitel2"/>
     <id>https://70b185.github.io/Aggregat/#project-digitone2-mods-vitel2</id>
@@ -389,6 +417,13 @@
     <updated>2026-11-19T00:00:00Z</updated>
     <category term="project"/>
     <summary>An elekloader mod with 21 games on one master page (FUNC + LFO, then the ARC page). Many play along with the pattern: notes fall on the steps, enemies march to the tempo, and games play the user's own track sounds (knob D picks the track). While a game is open the trig keys …</summary>
+  </entry>
+  <entry>
+    <title>Update 2026-11-19: 14 change reports folded, 2 repos added, 1 revived, 2 candidates, 4 ignored, I153-I157, SB31-SB34, O37-O38, S24, H53, A79</title>
+    <link href="https://github.com/70b185/Aggregat/commit/3d2faf16090159e0297b1e3dedfb0f22be56a834"/>
+    <id>https://70b185.github.io/Aggregat/#commit-3d2faf160901</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <category term="update"/>
   </entry>
   <entry>
     <title>Watch forum-only projects; find Analog Heat repos by their real names</title>
@@ -420,45 +455,5 @@
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="project"/>
     <summary>The registry of community user machines and effects for the Sidecar expander (.rmp packages built for the Pi 4, Pi 5 or Teensy), from which Sidecar's web catalogue installs them. Each package comes with a manifest (id, version, board, plugin API, SHA-256, licence) and a README; …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: octalab (Research, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octalab"/>
-    <id>https://70b185.github.io/Aggregat/#project-octalab</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An Octatrack firmware workshop built on octabam, tested on an MKI. The README documents what was tried in September 2026: one-gesture randomisation, GROOVE and a groove pool, generators (Euclidean, Grids), CAPTURE (an instant sampler on the trig keys) and TAPE / Direct to CF …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Monomodule for MPC OS (Emulator, Monomachine)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=monomodule-mpc"/>
-    <id>https://70b185.github.io/Aggregat/#project-monomodule-mpc</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>shnolk's Monomodule engine as VST2 plug-ins for Akai MPC and Force standalone devices: Monomodule One (15 synth machines) and Monomodule FX (7 effect machines). A static recompiler turns the DSP56300 code into ARM code so it runs in real time. Needs MPC OS 3.x for the …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MCL (MegaCommand Live) (Tool, Machinedrum, Monomachine, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=mcl"/>
-    <id>https://70b185.github.io/Aggregat/#project-mcl</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: LEDrum (Sidecar drum voice) (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ledrum"/>
-    <id>https://70b185.github.io/Aggregat/#project-ledrum</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A drum voice for the Sidecar expander (a Raspberry Pi beside the Analog Rytm MKII) as a Pi user machine (.rmp): a modified port of the open-source Erica Synths LXR-02 drum voice, rewritten for float processing at 48 kHz with new envelopes and filter; the LXR wavetables and …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: flexmods (Digitakt elekloader mods) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=flexmods"/>
-    <id>https://70b185.github.io/Aggregat/#project-flexmods</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A collection of 22 elekloader mods for the Digitakt MKI, each its own .elemod in the releases; every mod works alone and with the others, and with all 22 in one build the OS is close to its memory limit (VISUALS, about 11 KB, and FREQSEQ are the largest). Key combinations are …</summary>
   </entry>
 </feed>

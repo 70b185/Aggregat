@@ -32,6 +32,13 @@
     <summary>An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping.</summary>
   </entry>
   <entry>
+    <title>Update 2026-12-09: 12 change reports folded, 3 added, 1 moved, 2 ignored, I321-I322</title>
+    <link href="https://github.com/70b185/Aggregat/commit/9625a403c900b40bfb95e2f9a68bad49cdfda124"/>
+    <id>https://70b185.github.io/Aggregat/#commit-9625a403c900</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Greipr (Digitakt II MIDI mediator for norns) (Tool, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=greipr"/>
     <id>https://70b185.github.io/Aggregat/#project-greipr</id>
@@ -388,6 +395,20 @@
     <summary>A Digitone II mod in which a track holds a chord and its voices glide into the next chord.</summary>
   </entry>
   <entry>
+    <title>Update 2026-11-22: 17 change reports folded, 1 repo added, 1 ignored, I186-I188, O48, A90</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ba5ace156d90f980e1f038ff59d23a40b90f4777"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ba5ace156d90</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Update 2026-11-21: 14 change reports folded, 1 repo moved, 6 set unreachable, 1 ignored, I172-I185, SB35, O46-O47, H66-H67, A84-A89</title>
+    <link href="https://github.com/70b185/Aggregat/commit/b3782b9407ed644b80666a0e04dc07198fe82913"/>
+    <id>https://70b185.github.io/Aggregat/#commit-b3782b9407ed</id>
+    <updated>2026-11-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=transpose-dt"/>
     <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
@@ -420,42 +441,18 @@
     <summary>An internal MIDI loopback for the Digitakt mk1: MIDI tracks control the audio tracks and the master effects.</summary>
   </entry>
   <entry>
+    <title>Update 2026-11-20: 26 change reports folded, 4 repos added, 1 moved from candidates, 1 moved, 6 ignored, I158-I171, O39-O45, H54-H65, A80-A83</title>
+    <link href="https://github.com/70b185/Aggregat/commit/77ae8f501ee77c54f6dd443d99a83e940a7203ef"/>
+    <id>https://70b185.github.io/Aggregat/#commit-77ae8f501ee7</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitone2-mods-vitel2"/>
     <id>https://70b185.github.io/Aggregat/#project-digitone2-mods-vitel2</id>
     <updated>2026-11-19T00:00:00Z</updated>
     <category term="project"/>
     <summary>Four small mods for the Digitone II, each its own file, installed from the elekloader shop.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DigiARCADE (games) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digiarcade"/>
-    <id>https://70b185.github.io/Aggregat/#project-digiarcade</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>21 games on the Digitakt mk1, many of which play along with the pattern.</summary>
-  </entry>
-  <entry>
-    <title>Watch forum-only projects; find Analog Heat repos by their real names</title>
-    <link href="https://github.com/70b185/Aggregat/commit/02dba9061fb220f2f0737c9a91233f591d6ab4bd"/>
-    <id>https://70b185.github.io/Aggregat/#commit-02dba9061fb2</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Supermodel REDUX (Mod, Model:Cycles)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=supermodel-redux"/>
-    <id>https://70b185.github.io/Aggregat/#project-supermodel-redux</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A modular Model:Cycles firmware built by a desktop Workbench: pick from about 30 added engines, effects and add-ons.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Elektron SoundLab (Analog Four and Digitone) (Tool, Analog Four / Analog Keys, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=soundlab-a4-dg"/>
-    <id>https://70b185.github.io/Aggregat/#project-soundlab-a4-dg</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A local sound library and audition app for the Analog Four MKI and Keys and the Digitone mk1.</summary>
   </entry>
 </feed>

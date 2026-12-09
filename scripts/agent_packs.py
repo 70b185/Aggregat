@@ -352,8 +352,9 @@ def main():
     llms += [f"- [{d['name']}]({raw}export/context/{d['slug']}-brief.md): brief; full: {raw}export/context/{d['slug']}.md"
              for d in devices]
     llms += ["", "## Data",
-             f"- [SQLite database]({raw}export/aggregat.sqlite): all tables with full-text search over facts",
-             f"- [JSON export]({raw}export/aggregat.json): the same tables as JSON",
+             f"- [JSON export]({raw}export/aggregat.json): every table as JSON",
+             "- SQLite database with full-text search over facts: not kept in git; in a clone run `python3 mcp/make_db.py` "
+             "(standard library only), which writes `export/aggregat.sqlite` from the JSON",
              f"- [Export schema and example queries]({raw}export/README.md)",
              f"- [MCP server]({raw}mcp/README.md): query tools for agents",
              f"- [Stock OS files]({raw}hardware/STOCK-OS.md): SHA-256 of every stock OS file and which version each project needs",

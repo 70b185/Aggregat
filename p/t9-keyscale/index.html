@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>T9-KeyScale (Digitakt mk1) - Mod for Digitakt - Aggregat</title>
-<meta name="description" content="tests not stated · needs Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events. Track 9 (the first MIDI track) becomes a key track: its note trigs transpose chosen audio and MIDI tracks by their distance from C5 until its next note, and a free 12-note …">
+<meta name="description" content="tests not stated · needs Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events. Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.">
 <link rel="canonical" href="https://70b185.github.io/Aggregat/p/t9-keyscale/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="T9-KeyScale (Digitakt mk1) - Mod for Digitakt">
-<meta property="og:description" content="tests not stated · needs Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events. Track 9 (the first MIDI track) becomes a key track: its note trigs transpose chosen audio and MIDI tracks by their distance from C5 until its next note, and a free 12-note …">
+<meta property="og:description" content="tests not stated · needs Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events. Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.">
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/t9-keyscale/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,9 +26,9 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>T9-KeyScale (Digitakt mk1)</h1>
 <p class="m">Mod for Digitakt</p>
-<p>Track 9 (the first MIDI track) becomes a key track: its note trigs transpose chosen audio and MIDI tracks by their distance from C5 until its next note, and a free 12-note remap table bends notes into a scale. Both are switched per track. FUNC + TRIG opens it and alternates with stock Quantize. Only sequenced trigs are changed, not live playing or MIDI in; the key resets to 0 on stop. Stores its slots in an eMMC …</p>
+<p>Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.</p>
 <p><a class="go" href="../../?p=t9-keyscale">Open in the catalogue</a><a class="go" href="https://github.com/zambari/t9-keyscale" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>zambari</dd><dt>Devices</dt><dd><a href="../../d/digitakt/">Digitakt</a></dd><dt>Status</dt><dd>beta <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tests not stated: the README shows the scale editor on a unit; no test report (README, read 2026-11-20) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events</dd><dt>Version</dt><dd>0.14 (tag, 2026-11-20): the eMMC addresses set per OS in mod.json; 0.13 (2026-11-20) moved its screens ahead of stock Quantize on FUNC + TRIG</dd><dt>Licence</dt><dd>GPL-2.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-20</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/zambari/t9-keyscale" rel="nofollow">github.com/zambari/t9-keyscale</a></dd></dl>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>zambari</dd><dt>Devices</dt><dd><a href="../../d/digitakt/">Digitakt</a></dd><dt>Status</dt><dd>beta <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tests not stated: the README shows the scale editor on a unit; no test report (README, read 2026-11-20) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events</dd><dt>Version</dt><dd>0.14 (tag, 2026-11-20): the eMMC addresses set per OS in mod.json; 0.13 (2026-11-20) moved its screens ahead of stock Quantize on FUNC + TRIG</dd><dt>Licence</dt><dd>GPL-2.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-20</dd><dt>Last push</dt><dd>2026-11-20</dd><dt>Installs with</dt><dd><a href="../elekloader/">elekloader</a></dd><dt>Source</dt><dd><a href="https://github.com/zambari/t9-keyscale" rel="nofollow">github.com/zambari/t9-keyscale</a></dd></dl>
 <h2>What it does</h2>
 <ul><li>key track: T9&#x27;s note trigs transpose chosen tracks relative to C5</li><li>free 12-note scale remap (any note to any note) with presets, edited on T9&#x27;s own screen</li><li>SCALE and TRANSPOSE switched per track and per pattern (audio T1-T8 and MIDI T10-T16), saved with the project</li><li>opens on FUNC + TRIG ahead of stock Quantize</li><li>four user slots and two presets (CMAJ, GMIN)</li><li>a bypass knob; muting T9 holds the key</li></ul>
 <p class="m">Sources: GitHub search 2026-11-20; README (2026-11-20); mod.json; README, devs.md, mod.json 0.14 (2026-11-21)</p>

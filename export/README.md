@@ -6,8 +6,8 @@ The output is deterministic: an unchanged repo gives byte-identical files.
 
 | file | what |
 |---|---|
-| `aggregat.sqlite` | one SQLite file, queryable with `sqlite3` or any SQLite library |
-| `aggregat.json` | the same tables as JSON arrays, for tools without SQLite |
+| `aggregat.json` | every table as JSON arrays; the committed form of the database |
+| `aggregat.sqlite` | the same tables as one SQLite file with full-text search, queryable with `sqlite3` or any SQLite library. **Not kept in git** since 2026-12-09 (a binary that changed with every update): build it with `python3 mcp/make_db.py` (standard library only, a second or two). The MCP server and the scripts build it themselves when it is missing |
 | `context/<device>.md`, `context/<device>-brief.md` | one file per device for agents: rules, recovery, stock bugs, incidents, open questions, and (full version) every fact; [index with token counts](context/README.md). From `scripts/agent_packs.py` |
 | `web/core.json`, `web/facts.json`, `web/news.json` | what the website loads: everything but the facts at start, the facts and the news only when a tab needs them |
 
@@ -19,7 +19,7 @@ Query tools over the same database for agents: the MCP server in [`../mcp/`](../
 |---|---|---|
 | `meta` | - | `checked` (date of the last update check), `counts`, `research_snapshot` (id of the current research state, as in research/AGGREGAT_RESEARCH.md) |
 | `devices` | `data/devices.yml` | slug, name, family, phase, recovery (proven / reported / documented / unknown: has stock recovery been used on a unit), recovery_note |
-| `projects` | `data/projects.yml`, `state/repo_meta.json` | id, name, author, kind, list, own_mods (JSON list, see the next table), devices, repo, license, status, base_os, version, last_activity, tested, tested_note (mods: unit / partly / emulator / not-stated, as the authors claim), notes, links, sources; from GitHub (`scripts/repo_meta.py`, refreshed daily): owner, created, pushed, stars, forks, language, gh_fork, gh_license (GitHub's licence detection, used only when `license` is empty) |
+| `projects` | `data/projects.yml`, `state/repo_meta.json` | id, name, summary (one sentence that says what the project is), author, kind, list, own_mods (JSON list, see the next table), devices, repo, license, status, base_os, version, last_activity, tested, tested_note (mods: unit / partly / emulator / not-stated, as the authors claim), notes, links, sources; from GitHub (`scripts/repo_meta.py`, refreshed daily): owner, created, pushed, stars, forks, language, gh_fork, gh_license (GitHub's licence detection, used only when `license` is empty) |
 | `relations` | `relations:` in projects.yml | project, type, target, evidence |
 | `own_mods` | `own_mods:` in projects.yml | platform (project id), name, author, devices, version, path, tested, note, origin, what: mods a loader or platform ships itself, without an entry of their own |
 | `rules` | `hardware/AGENT-RULES.md` | id (A1, B7...), section, title, text, evidence, sources, devices |

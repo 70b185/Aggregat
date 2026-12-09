@@ -23,7 +23,12 @@ import hashlib
 import json
 import re
 import sqlite3
+import sys
+
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "mcp"))
+import make_db  # noqa: E402  (standard library only; the MCP server uses the same builder)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "export"
@@ -245,7 +250,7 @@ def gh_meta(url):
 for p in plist:
     owner, gm = gh_meta(p.get("repo"))
     prow.append({
-        "id": p["id"], "name": p["name"], "author": p.get("author"), "kind": p["kind"],
+        "id": p["id"], "name": p["name"], "summary": p.get("summary"), "author": p.get("author"), "kind": p["kind"],
         "list": ",".join(dict.fromkeys([p.get("list") or KIND_LIST.get(p["kind"]) or ""] + list(p.get("also_lists") or []))).strip(","), "own_mods": json.dumps(p.get("own_mods") or []), "devices": ",".join(p.get("devices") or []),
         "repo": p.get("repo"), "license": p.get("license"), "status": p.get("status"), "base_os": p.get("base_os"),
         "version": p.get("version"), "last_activity": str(p.get("last_activity") or ""),
@@ -398,102 +403,21 @@ meta = {"checked": checked, "generator": "scripts/export_db.py",
                    "stock_os": len(stock_os), "os_support": len(os_support)},
         "research_snapshot": snapshot}
 
-# ---------------------------------------------------------------- write SQLite and JSON
-db = OUT / "aggregat.sqlite"
-if db.exists():
-    db.unlink()
-con = sqlite3.connect(db)
-SCHEMA = {
-    "meta": "key TEXT PRIMARY KEY, value TEXT",
-    "devices": "slug TEXT PRIMARY KEY, name TEXT, family TEXT, phase INTEGER, recovery TEXT, recovery_note TEXT",
-    "projects": "id TEXT PRIMARY KEY, name TEXT, author TEXT, kind TEXT, list TEXT, own_mods TEXT, devices TEXT, repo TEXT, "
-                "license TEXT, status TEXT, base_os TEXT, version TEXT, last_activity TEXT, tested TEXT, tested_note TEXT, install TEXT, contains TEXT, features TEXT, first_seen TEXT, notes TEXT, links TEXT, "
-                "sources TEXT, owner TEXT, created TEXT, pushed TEXT, stars INTEGER, forks INTEGER, language TEXT, gh_fork INTEGER, gh_license TEXT",
-    "relations": "project TEXT, type TEXT, target TEXT, evidence TEXT",
-    "rules": "id TEXT PRIMARY KEY, section TEXT, title TEXT, text TEXT, evidence TEXT, sources TEXT, devices TEXT",
-    "sources": "key TEXT PRIMARY KEY, what TEXT, url TEXT",
-    "conflicts": "id TEXT PRIMARY KEY, status TEXT, topic TEXT, a TEXT, b TEXT, details TEXT, devices TEXT",
-    "facts": "id INTEGER PRIMARY KEY, fid TEXT UNIQUE, file TEXT, line INTEGER, section TEXT, text TEXT, evidence TEXT, "
-             "sources TEXT, devices TEXT, addresses TEXT",
-    "ram_tenancy": "device TEXT, space TEXT, start INTEGER, \"end\" INTEGER, user TEXT, use TEXT, os TEXT, evidence TEXT, sources TEXT",
-    "addresses": "address TEXT, value INTEGER, fid TEXT, file TEXT, line INTEGER, section TEXT, devices TEXT, evidence TEXT",
-    "goals": "id TEXT PRIMARY KEY, goal TEXT, status TEXT, moved_by TEXT",
-    "tasks": "id TEXT PRIMARY KEY, task TEXT, devices TEXT, needs TEXT, effort TEXT, value TEXT, status TEXT",
-    "hypotheses": "id TEXT PRIMARY KEY, goals TEXT, inference TEXT, derived_from TEXT, devices TEXT, test TEXT, "
-                  "kind TEXT, status TEXT",
-    "research_links": "item TEXT, goal TEXT, via TEXT",
-    "participants": "project TEXT, repo TEXT",
-    "incidents": "id TEXT PRIMARY KEY, \"group\" TEXT, title TEXT, unit TEXT, seen TEXT, cause TEXT, cause_found_by TEXT, "
-                 "fix TEXT, status TEXT, fix_checked TEXT, severity TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT",
-    "incident_rules": "incident TEXT, rule TEXT",
-    "own_mods": "platform TEXT, name TEXT, author TEXT, devices TEXT, version TEXT, path TEXT, tested TEXT, note TEXT, origin TEXT, what TEXT",
-    "stock_os": "device TEXT, model TEXT, os TEXT, file TEXT, sha256 TEXT, released TEXT, sources TEXT, pinned_by TEXT, "
-                "pinned_count INTEGER, other_sha256 TEXT",
-    "os_support": "device TEXT, project TEXT, use TEXT, os TEXT, ported TEXT, evidence TEXT, note TEXT",
-    "stock_bugs": "id TEXT PRIMARY KEY, title TEXT, device_os TEXT, area TEXT, symptom TEXT, \"trigger\" TEXT, cause TEXT, "
-                  "workaround TEXT, test_tip TEXT, found_by TEXT, status TEXT, evidence TEXT, sources TEXT, incidents TEXT, devices TEXT",
-}
-for t, cols in SCHEMA.items():
-    con.execute(f"CREATE TABLE {t} ({cols})")
-
-
-def ins(table, rows):
-    if not rows:
-        return
-    cols = list(rows[0].keys())
-    con.executemany(f"INSERT INTO {table} ({','.join(cols)}) VALUES ({','.join('?' * len(cols))})",
-                    [[r.get(c) for c in cols] for r in rows])
-
-
-ins("meta", [{"key": k, "value": json.dumps(v) if not isinstance(v, str) else v} for k, v in meta.items()])
-ins("devices", [{"slug": d["slug"], "name": d["name"], "family": d.get("family"), "phase": d.get("phase"),
-                 "recovery": d["recovery"], "recovery_note": d["recovery_note"]} for d in devices])
-ins("projects", prow)
-ins("relations", rrow)
-# mods a loader or platform ships itself (projects.yml own_mods); the JSON keeps them inside projects[].own_mods
-ins("own_mods", [{"platform": p["id"], "name": m["name"], "author": m.get("author") or p.get("author"),
-                  "devices": ",".join(m.get("devices") or p.get("devices") or []), "version": m.get("version"),
-                  "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"),
-                  "what": m.get("what")} for p in plist for m in p.get("own_mods") or []])
-ins("rules", rules)
-ins("sources", sources)
-ins("conflicts", conflicts)
-ins("goals", goals)
-ins("tasks", tasks)
-ins("hypotheses", hyps)
-ins("research_links", links)
-ins("participants", participants)
-con.executemany('INSERT INTO incidents VALUES (' + ','.join('?' * 16) + ')',
-                [[i[k] for k in ("id", "group", "title", "unit", "seen", "cause", "cause_found_by", "fix", "status", "fix_checked", "severity", "evidence",
-                                 "sources", "rules", "fact_file", "devices")] for i in incidents])
-ins("incident_rules", incident_rules)
-SB_COLS = ("id", "title", "device_os", "area", "symptom", "trigger", "cause", "workaround", "test_tip", "found_by", "status",
-           "evidence", "sources", "incidents", "devices")
-con.executemany('INSERT INTO stock_bugs VALUES (' + ','.join('?' * len(SB_COLS)) + ')', [[b[k] for k in SB_COLS] for b in stock_bugs])
-ins("facts", [{k: f[k] for k in ("id", "fid", "file", "line", "section", "text", "evidence", "sources", "devices", "addresses")} for f in facts])
-ins("addresses", addresses)
-ins("ram_tenancy", ram_tenancy)
-ins("stock_os", stock_os)
-ins("os_support", os_support)
-con.execute("CREATE INDEX stock_os_sha ON stock_os(sha256)")
-con.execute("CREATE INDEX addresses_value ON addresses(value)")
-# full-text search over facts and rules, if this SQLite has FTS5
-try:
-    con.execute("CREATE VIRTUAL TABLE facts_fts USING fts5(text, section, devices, content='facts', content_rowid='id')")
-    con.execute("INSERT INTO facts_fts(rowid, text, section, devices) SELECT id, text, section, devices FROM facts")
-except sqlite3.OperationalError:
-    pass
-con.commit()
-con.execute("VACUUM")
-con.close()
-
-(OUT / "aggregat.json").write_text(json.dumps({
-    "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "rules": rules,
-    "sources": sources, "conflicts": conflicts, "facts": facts,
+# ---------------------------------------------------------------- write JSON, then SQLite from the same tables
+# mods a loader or platform ships itself (projects.yml own_mods); projects[].own_mods keeps them per entry too
+own_mods = [{"platform": p["id"], "name": m["name"], "author": m.get("author") or p.get("author"),
+             "devices": ",".join(m.get("devices") or p.get("devices") or []), "version": m.get("version"),
+             "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"),
+             "what": m.get("what")} for p in plist for m in p.get("own_mods") or []]
+TABLES = {
+    "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "own_mods": own_mods, "rules": rules,
+    "sources": sources, "conflicts": conflicts, "facts": facts, "addresses": addresses,
     "goals": goals, "tasks": tasks, "hypotheses": hyps, "research_links": links, "participants": participants,
     "incidents": incidents, "incident_rules": incident_rules, "stock_bugs": stock_bugs, "ram_tenancy": ram_tenancy,
-    "stock_os": stock_os, "os_support": os_support},
-    ensure_ascii=False, indent=1), encoding="utf-8")
+    "stock_os": stock_os, "os_support": os_support}
+(OUT / "aggregat.json").write_text(json.dumps(TABLES, ensure_ascii=False, indent=1), encoding="utf-8")
+# export/aggregat.sqlite is built from those tables and is not kept in git (mcp/make_db.py rebuilds it from the JSON)
+make_db.build(TABLES, OUT / "aggregat.sqlite")
 # the website loads these instead of aggregat.json: core.json (everything but the facts) at start, facts.json only when a
 # tab needs it. Compact separators; aggregat.json above stays the complete file for agents and scripts.
 WEB = OUT / "web"

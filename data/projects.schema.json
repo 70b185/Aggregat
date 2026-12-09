@@ -17,11 +17,12 @@
     "url": {"type": "string", "pattern": "^https?://\\S+$"},
     "project": {
       "type": "object",
-      "required": ["id", "name", "author", "kind", "devices", "status", "notes", "sources"],
+      "required": ["id", "name", "summary", "author", "kind", "devices", "status", "notes", "sources"],
       "additionalProperties": false,
       "properties": {
         "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
         "name": {"type": "string", "minLength": 1},
+        "summary": {"type": "string", "minLength": 20, "maxLength": 160, "pattern": "^[^\\n]*\\.$"},
         "author": {"type": "string", "minLength": 1},
         "kind": {"enum": ["mod", "loader", "emulator", "editor", "tool", "research", "library",
                           "agent-skill", "resource", "request"]},

@@ -30,7 +30,9 @@ NOT_FOR_NEWCOMERS = {
 
 
 def candidates():
-    con = sqlite3.connect(ROOT / "export" / "aggregat.sqlite")
+    sys.path.insert(0, str(ROOT / "mcp"))
+    import make_db
+    con = sqlite3.connect(make_db.ensure())
     con.row_factory = sqlite3.Row
     hyps = con.execute("SELECT * FROM hypotheses WHERE status='open' AND kind='stock' ORDER BY CAST(SUBSTR(id,2) AS INT)").fetchall()
     tasks = con.execute("SELECT * FROM tasks WHERE status='open' AND effort='S' ORDER BY CAST(SUBSTR(id,2) AS INT)").fetchall()

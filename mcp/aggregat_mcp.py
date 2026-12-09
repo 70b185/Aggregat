@@ -2,7 +2,8 @@
 """Aggregat MCP server: the Aggregat database as query tools for coding agents.
 
 Standard library only (no `pip install`): speaks the Model Context Protocol over stdio (newline-delimited JSON-RPC 2.0)
-and reads export/aggregat.sqlite. Read-only; it never writes to the database or the repository.
+and reads export/aggregat.sqlite, which it builds from export/aggregat.json on first use (the SQLite file is not
+kept in git). Read-only otherwise: it never changes the data.
 
 Run:   python3 mcp/aggregat_mcp.py                  (from a clone of the repo)
 Env:   AGGREGAT_DB=/path/to/aggregat.sqlite         (default: ../export/aggregat.sqlite next to this file)
@@ -25,10 +26,17 @@ EV_RANK = "CASE WHEN {c} LIKE '%hw%' THEN 0 WHEN {c} LIKE '%emu%' THEN 1 WHEN {c
 HEX = re.compile(r"^(0x)?[0-9a-fA-F]{5,8}$")
 
 
+_db_path = None
+
+
 def db():
-    if not DB.exists():
-        raise RuntimeError(f"database not found at {DB}; run python3 scripts/export_db.py or set AGGREGAT_DB")
-    con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+    """Open the database read-only. export/aggregat.sqlite is not kept in git: on first use it is built from
+    export/aggregat.json next to it (make_db.py, a second or two), and again whenever the JSON is newer."""
+    global _db_path
+    if _db_path is None or not Path(_db_path).exists():
+        import make_db
+        _db_path = make_db.ensure(DB, DB.with_name("aggregat.json"))
+    con = sqlite3.connect(f"file:{_db_path}?mode=ro", uri=True)
     con.row_factory = sqlite3.Row
     return con
 
@@ -271,13 +279,13 @@ def find_projects(query: str = None, device: str = None, kind: str = None, teste
     """Catalogued projects. kind: mod|firmware|loader|emulator|editor|tool|research|library; tested: unit|partly|emulator|not-stated."""
     slug = dev_slug(device)
     dc, da = dev_clause("devices", slug)
-    sql, args = f"SELECT id, name, author, kind, status, tested, base_os, version, devices, repo, notes FROM projects WHERE 1=1{dc}", list(da)
+    sql, args = f"SELECT id, name, summary, author, kind, status, tested, base_os, version, devices, repo, notes FROM projects WHERE 1=1{dc}", list(da)
     if kind:
         sql += " AND kind = ?"; args.append(kind)
     if tested:
         sql += " AND COALESCE(tested,'not-stated') = ?"; args.append(tested)
     for w in (query or "").split():
-        sql += " AND (name || ' ' || COALESCE(notes,'') || ' ' || COALESCE(author,'') || ' ' || id) LIKE ?"; args.append(f"%{w}%")
+        sql += " AND (name || ' ' || COALESCE(summary,'') || ' ' || COALESCE(notes,'') || ' ' || COALESCE(author,'') || ' ' || id) LIKE ?"; args.append(f"%{w}%")
     sql += " ORDER BY COALESCE(pushed, last_activity) DESC LIMIT ?"; args.append(max(1, min(int(limit or 30), 200)))
     found = rows(sql, *args)
     return {"count": len(found), "projects": found}

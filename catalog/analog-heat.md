@@ -19,17 +19,23 @@ Data last verified: 2026-12-09
 
 ### elektron-firmware-tool
 
+**A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.**
+
 C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
 
 _Sources: forum mod list (mods.php?id=7), forum thread 8_
 
 ### Elektron Firmware Download List
 
+**A forum thread that lists where to find Elektron's stock firmware files.**
+
 Forum thread listing stock firmware. Not fetched in detail yet. Remember: this aggregator links to stock firmware sources but never hosts them.
 
 _Sources: forum overview_
 
 ### Elek View (screen viewer in the browser)
+
+**Shows an Elektron device's screen in the browser over Web MIDI.**
 
 Shows a device's screen in the browser over Web MIDI, using the stock RPC screen request (an HTML port of screendump). Tested on a Digitakt II and a Model:Cycles; the author reports an Analog Heat MKII working. Nothing else may hold the MIDI port. GPL-3.0. Found on elektronmods.com 2026-11-03.
 
@@ -39,6 +45,8 @@ _Sources: elektronmods.com thread 93, README, index.html_
 
 ### Elektroid
 
+**A sample and SysEx manager for many Elektron devices.**
+
 Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and +FX, Digitakt I and II, Digitone I/II/Keys, Syntakt (also Analog Four/Rytm/Keys, Model:Cycles/Samples, Monomachine MKII). GPL-3.0, 2,506 commits, 425 stars. No version/date visible.
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
@@ -46,6 +54,8 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22)
 _Sources: GitHub README, lapin-list_
 
 ### Overwitch
+
+**Multitrack Overbridge audio on Linux for all Overbridge 2 devices, as JACK clients.**
 
 Multitrack Overbridge audio on Linux. Supports Overbridge 2 devices incl. Analog Heat, Heat MKII and Heat +FX, Digitakt I/II, Digitone I/II/Keys, Syntakt. GPL-3.0, 671 commits. 2026-11-18 (README, docs/adding.md on main, no release yet): Overbridge 1 devices (Analog Four MKI, Analog Keys, Analog Rytm MKI) are supported with recent OS versions that speak the Overbridge 2 protocol (e.g. A4 MKI OS 1.56); only the Analog Four MKI is tested. Their track layout is set per device and can be written to the device from the GUI; their blocks hold 1 ms of audio (1-5 blocks, default 3).
 
@@ -56,6 +66,8 @@ _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engine
 _Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
 
 ### Analog Heat FX+ MultiMode (beta 0.1)
+
+**An announced custom firmware for the Analog Heat +FX; screenshots only so far.**
 
 The first public custom firmware announcement for the Heat +FX (2026-11-02): screenshots only; features, OS version, licence and a unit test are not stated, a GitHub link is promised. Origin: elektronmods.com, read 2026-11-03. Re-read 2026-11-05: still no GitHub link, no description and no replies. Re-read 2026-11-19: one reply (2026-11-14, a user looking forward to it); still no GitHub link, no feature list and no OS version. The thread is watched by scripts/check_updates.py since 2026-11-29, so a reply or a GitHub link shows in state/CHANGES.md.
 

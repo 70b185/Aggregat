@@ -11,7 +11,7 @@ already have a row in hardware/AUDIT.md are left out. Only items whose source ke
 (a reader can clone those; forum threads and PDFs are checked by hand when somebody has them open).
 
 Usage: python3 scripts/audit_sample.py [--facts 10] [--incidents 5] [--seed 2026-W50]
-Reads export/aggregat.sqlite (run scripts/rebuild.py first). Prints Markdown; writes nothing.
+Reads export/aggregat.sqlite (built from export/aggregat.json when missing). Prints Markdown.
 """
 from pathlib import Path
 import argparse
@@ -19,6 +19,7 @@ import datetime as dt
 import random
 import re
 import sqlite3
+import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "export" / "aggregat.sqlite"
@@ -50,7 +51,9 @@ def main():
     ap.add_argument("--incidents", type=int, default=5)
     ap.add_argument("--seed", default=week, help="default: the ISO week, so one week gives one sample")
     a = ap.parse_args()
-    con = sqlite3.connect(DB)
+    sys.path.insert(0, str(ROOT / "mcp"))
+    import make_db
+    con = sqlite3.connect(make_db.ensure(DB))
     facts, incs, urls, nf, ni = draw(con, a.seed, a.facts, a.incidents, audited())
     cut = lambda t, n: t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + " …"
     print(f"# Audit sample {a.seed}\n\n{len(facts)} of {nf} facts and {len(incs)} of {ni} incidents that cite a GitHub source "

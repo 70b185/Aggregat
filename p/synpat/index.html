@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SynPat (Syntakt pattern manager) - Tool for Syntakt - Aggregat</title>
-<meta name="description" content="tested on a unit. Unofficial tool that copies patterns (with their kits) between Syntakt projects, including across project format versions, and backs up and loads projects over USB MIDI. A Python codec for the .stprj project file (container, LZ4 blocks, …">
+<meta name="description" content="tested on a unit. Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.">
 <link rel="canonical" href="https://70b185.github.io/Aggregat/p/synpat/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="SynPat (Syntakt pattern manager) - Tool for Syntakt">
-<meta property="og:description" content="tested on a unit. Unofficial tool that copies patterns (with their kits) between Syntakt projects, including across project format versions, and backs up and loads projects over USB MIDI. A Python codec for the .stprj project file (container, LZ4 blocks, …">
+<meta property="og:description" content="tested on a unit. Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.">
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/synpat/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,9 +26,9 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>SynPat (Syntakt pattern manager)</h1>
 <p class="m">Tool for Syntakt</p>
-<p>Unofficial tool that copies patterns (with their kits) between Syntakt projects, including across project format versions, and backs up and loads projects over USB MIDI. A Python codec for the .stprj project file (container, LZ4 blocks, layout) with a command line (info, verify round trip, copy) and a local web GUI that talks to the unit through WebMIDI and Elektron&#x27;s RPC; runs in Docker. No README and no licence …</p>
+<p>Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.</p>
 <p><a class="go" href="../../?p=synpat">Open in the catalogue</a><a class="go" href="https://github.com/nrdsrfr/synpat" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Tool</dd><dt>By</dt><dd>nrdsrfr</dd><dt>Devices</dt><dd><a href="../../d/syntakt/">Syntakt</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit: README: tested against one Syntakt on OS 1.42: slot list and project reads (byte-identical to Transfer&#x27;s backup), writes into an empty slot incl. a multi-chunk write with verified read-back, the queue end to end with the written project playing on the unit; 0x0C to 0x0A conversion not checked on a device (read 2026-11-24); a blank project (version 0x0D) written to empty slot 125 read back identical and loads empty on the unit (README 2026-11-25) <span class="m">(a claim we read, not our own test)</span></dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-25</dd><dt>Source</dt><dd><a href="https://github.com/nrdsrfr/synpat" rel="nofollow">github.com/nrdsrfr/synpat</a></dd></dl>
+<dl><dt>Kind</dt><dd>Tool</dd><dt>By</dt><dd>nrdsrfr</dd><dt>Devices</dt><dd><a href="../../d/syntakt/">Syntakt</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit: README: tested against one Syntakt on OS 1.42: slot list and project reads (byte-identical to Transfer&#x27;s backup), writes into an empty slot incl. a multi-chunk write with verified read-back, the queue end to end with the written project playing on the unit; 0x0C to 0x0A conversion not checked on a device (read 2026-11-24); a blank project (version 0x0D) written to empty slot 125 read back identical and loads empty on the unit (README 2026-11-25) <span class="m">(a claim we read, not our own test)</span></dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-25</dd><dt>Last push</dt><dd>2026-11-25</dd><dt>Source</dt><dd><a href="https://github.com/nrdsrfr/synpat" rel="nofollow">github.com/nrdsrfr/synpat</a></dd></dl>
 <h2>What it does</h2>
 <ul><li>copy a pattern and its kit from one Syntakt project into another, also across project versions</li><li>queue copies from several projects into one destination</li><li>back up and load projects over USB MIDI from a local web page</li><li>new blank project for an empty slot; writes only to empty slots, verified by read-back</li></ul>
 <p class="m">Sources: state/NEW.md 2026-11-23; stprj/cli.py, web/static/index.html, commit log (2026-11-23); README, LICENSE (2026-11-24); README, PRODUCT.md, DESIGN.md (2026-11-25)</p>

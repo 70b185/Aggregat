@@ -229,7 +229,7 @@
   /* project page */
   .pj { max-width:860px; } .pj-h { font-size:24px; margin:6px 0 0; letter-spacing:-.01em; } .pj h3 { font-size:15.5px; margin:18px 0 6px; }
   .pj-act { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:12px 0; } .pj-act .md-x { text-decoration:none; padding:3px 10px; font-family:var(--font); }
-  .pj-notes { font-size:15px; line-height:1.6; } .pj-kv { display:grid; grid-template-columns:150px 1fr; gap:4px 12px; margin:16px 0; }
+  .pj-sum { font-size:17px; line-height:1.5; margin:12px 0 4px; } .pj-notes { font-size:15px; line-height:1.6; } .pj-kv { display:grid; grid-template-columns:150px 1fr; gap:4px 12px; margin:16px 0; }
   .pj-kv dt { color:var(--mute); font-family:var(--font); font-size:var(--fs-s); } .pj-kv dd { margin:0; overflow-wrap:anywhere; }
   .md-perma { margin-left:auto; text-decoration:none; color:var(--mute); font-family:var(--font); font-size:var(--fs-s); } .md-perma + .md-date { margin-left:8px; }
   footer .love { color:var(--accent); }
@@ -404,7 +404,7 @@ const VIEWS = {
   },
   projects: {
     rows: () => D.projects,
-    hay: p => [p.id, p.name, p.author, p.kind, p.list, p.notes, p.base_os, p.version, p.repo].join(" "),
+    hay: p => [p.id, p.name, p.author, p.kind, p.list, p.summary, p.notes, p.base_os, p.version, p.repo].join(" "),
     dev: p => p.devices,
     html: (p, w) => {
       const rel = D.relations.filter(r => r.project === p.id || r.target === p.id)
@@ -414,6 +414,7 @@ const VIEWS = {
         <span class="meta">${esc(p.author)}</span> <span class="chip">${esc(p.kind)}</span> <span class="chip">${esc(p.list)}</span>
         ${({unreachable: "repo unreachable", archived: "repo archived", unverified: "unverified", request: "request"})[p.status] ? `<span class="chip">${({unreachable: "repo unreachable", archived: "repo archived", unverified: "unverified", request: "request"})[p.status]}</span>` : ""} ${devChips(p.devices)}</div>
         <div class="meta">${[p.version && "version " + esc(p.version), p.last_activity && "last activity " + esc(p.last_activity), p.base_os && "base OS " + esc(p.base_os)].filter(Boolean).join(" · ")}</div>
+        ${p.summary ? `<div class="text"><b>${hl(esc(p.summary), w)}</b></div>` : ""}
         ${p.notes ? `<div class="text">${hl(md(p.notes, "data/projects.yml"), w)}</div>` : ""}
         ${rel ? `<div class="meta">Related: ${rel}</div>` : ""}`;
     }

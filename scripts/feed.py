@@ -43,7 +43,7 @@ def project_entries():
         out.append({"date": d, "type": "project", "id": f"project-{p['id']}",
                     "title": f"New in the catalogue: {p['name']} ({'Mod' if IN_MODS(p) and p['kind'] != 'loader' else KIND.get(p['kind'], p['kind'])}{', ' + names if names else ''})",
                     "link": f"{SITE}?p={p['id']}", "project": p["id"], "kind": p["kind"],
-                    "devices": p.get("devices") or [], "tested": p.get("tested") or "", "text": short(p.get("notes"))})
+                    "devices": p.get("devices") or [], "tested": p.get("tested") or "", "text": p.get("summary") or short(p.get("notes"))})
     return out
 
 

@@ -13,7 +13,7 @@
     <id>https://70b185.github.io/Aggregat/#project-trigwire</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for …</summary>
+    <summary>A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: rouletrro (Digitakt MK1 emulator in Rust) (Emulator, Digitakt)</title>
@@ -21,7 +21,7 @@
     <id>https://70b185.github.io/Aggregat/#project-rouletrro</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Rust emulator that boots the Digitakt mk1's own OS 1.53 unmodified on an emulated ColdFire V4e with EMAC, the peripherals, the eMMC card with its +Drive and the panel microcontroller: OLED, key LEDs, keys and encoders in a window, live audio, snapshots and a card image. A …</summary>
+    <summary>A Rust emulator that boots the Digitakt mk1's own OS unmodified, with screen, keys, encoders and live audio.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: PLAY+ ULTRA (Digitakt mk1) (Mod, Digitakt)</title>
@@ -29,7 +29,7 @@
     <id>https://70b185.github.io/Aggregat/#project-playplus-ultra</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
-    <summary>An expanded PLAY+: 30 values for the ONESHOT machine's PLAY knob (the stock four and 26 of its own), among them granular, slicing, tape and micro-loop modes and twelve waveshaping modes (mosaic, wavefold, bit depth, slew, rectify, pulse and others), each with its own LOOP …</summary>
+    <summary>An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Greipr (Digitakt II MIDI mediator for norns) (Tool, Digitakt II)</title>
@@ -37,7 +37,7 @@
     <id>https://70b185.github.io/Aggregat/#project-greipr</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A monome norns script that sits between external MIDI controllers and a stock Digitakt II: soft-takeover (pickup) and other per-target modes, multi-destination macros, scene snapshots with morphing, LED feedback to controllers, and two-way MIDI learn. It keeps its view of the …</summary>
+    <summary>A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-08: 16 change reports folded, 1 revived, 1 added, I318-I320</title>
@@ -50,6 +50,20 @@
     <title>Static pages per entry and device; quieter change report and code search</title>
     <link href="https://github.com/70b185/Aggregat/commit/e5c7a1888a7d780481a97e894701d8662bccd628"/>
     <id>https://70b185.github.io/Aggregat/#commit-e5c7a1888a7d</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>
+    <link href="https://github.com/70b185/Aggregat/commit/c928d0aaacd3111680e23f63f045128890070527"/>
+    <id>https://70b185.github.io/Aggregat/#commit-c928d0aaacd3</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>A summary sentence for every entry; weekly draft "This week in Elektron mods"</title>
+    <link href="https://github.com/70b185/Aggregat/commit/bad56993564cef4fd630954d44a221590d6d9428"/>
+    <id>https://70b185.github.io/Aggregat/#commit-bad56993564c</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -73,7 +87,7 @@
     <id>https://70b185.github.io/Aggregat/#project-octaslice</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Browser app (no backend) that takes full WAV tracks, finds the tempo and the 4/4 bar grid, cuts the whole track into sections with start, loop and end points, and exports 44.1 kHz WAVs with matching 832-byte Octatrack .ot slice files, one by one, as a zip or straight to the CF …</summary>
+    <summary>A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Digitakt MK1 QoL (Mod, Digitakt)</title>
@@ -81,7 +95,7 @@
     <id>https://70b185.github.io/Aggregat/#project-digitakt-mk1-qol</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A small TELOS mod (an external .elemod, not a firmware image) that colours the Digitakt mk1's sequencer trig LEDs by what each trig carries: stock red for plain trigs, a purple for parameter locks, blue for micro timing and yellow for trig conditions or probability. …</summary>
+    <summary>Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-07: 12 change reports folded, 2 added, 1 moved, 1 ignored, 1 candidate, I315-I317, A141-A142</title>
@@ -103,7 +117,7 @@
     <id>https://70b185.github.io/Aggregat/#project-wtb-03-packer</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Static web page (German UI, Chrome or Edge) that converts Serum wavetables into WTB-03 packages (up to eight wavetables per sample slot) for the WTB-03 user machine on a Machinedrum running MDX X.20, previews the sweep as the machine plays it, and sends a package by Sample Dump …</summary>
+    <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-05: 15 change reports folded, 1 repo added, 3 ignored, I295-I306, SB56, A133-A136</title>
@@ -118,7 +132,7 @@
     <id>https://70b185.github.io/Aggregat/#project-mnm-fx-routing-dn2</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Unofficial fork of De-Pattern's DN2 mk2 mod (dn2mk2) that shares its history up to v0.63 and then adds its own work: six Monomachine effects in a track's filter slot, track routing to up to five destinations, and Digitakt sample machines with stereo pool playback. RIFT v0.33 …</summary>
+    <summary>A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.</summary>
   </entry>
   <entry>
     <title>Ecosystem numbers page; recovery status for Digitakt II and Syntakt</title>
@@ -147,7 +161,7 @@
     <id>https://70b185.github.io/Aggregat/#project-machinedrum-usr-drelva</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="project"/>
-    <summary>USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular …</summary>
+    <summary>User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-03: 16 change reports folded, 1 repo added, 2 ignored, I280-I284, SB50-SB51, A126-A128</title>
@@ -162,7 +176,7 @@
     <id>https://70b185.github.io/Aggregat/#project-digitone-multitrack-sequencer</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A sibling of Drum Mode by the same author, found by GitHub search 2026-12-02 (repo created 2026-12-01). It turns a MIDI track into 8 lanes in the spirit of the OXI One's Multitrack mode; each lane stores its pitch in one of the 8 note slots the stock uses for a chord, so the …</summary>
+    <summary>Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-02: 15 change reports folded, 1 repo added, 2 ignored, I273-I279, SB49, O55, A124-A125</title>
@@ -177,7 +191,7 @@
     <id>https://70b185.github.io/Aggregat/#project-std-showcase</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A small utility mod written once against elekloader's standard events (std1) that builds unchanged for every device whose core maps them: SETTINGS &gt; MIDI MON opens a page listing the last MIDI messages received and the unit's own pattern, mode and mute changes. About 4 KB of …</summary>
+    <summary>A MIDI monitor page written once against elekloader's standard events, so it builds for every device that maps them.</summary>
   </entry>
   <entry>
     <title>Update 2026-12-01: 11 change reports folded, 1 repo added, 1 ignored, I272, SB48, O54, A123</title>
@@ -255,7 +269,7 @@
     <id>https://70b185.github.io/Aggregat/#project-multi-sampler</id>
     <updated>2026-11-26T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Two octabam modules built into the user's own copy of the OS (no Elektron code in the repo). MULTI is a sixth machine beside STATIC, FLEX, THRU, NEIGHBOR and PICKUP: up to eight voices on one audio track, each with its own sample, pitch, envelope and filter, from a folder of …</summary>
+    <summary>MULTI, a multisampler machine for the Octatrack with up to eight voices on one audio track.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: MD Drum Engine (Max for Live) (Emulator, Machinedrum)</title>
@@ -263,7 +277,7 @@
     <id>https://70b185.github.io/Aggregat/#project-md-drum-engine</id>
     <updated>2026-11-26T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A Max for Live instrument (Ableton Live 12 Suite, Max 9; macOS and 64-bit Windows) built on ModuleDrum's sound core: 16 tracks, 49 machines of the GND, TRX, EFM, E12 and P-I families, per-track effects, LFOs and master processing, played from MIDI clips or a controller; it has …</summary>
+    <summary>A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.</summary>
   </entry>
   <entry>
     <title>Update 2026-11-26: 13 change reports folded, 2 repos added, 4 candidates, I215-I226, SB42, A95-A99</title>
@@ -278,7 +292,7 @@
     <id>https://70b185.github.io/Aggregat/#project-ms-mods-yanhugman</id>
     <updated>2026-11-25T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Six .elemod files picked in the Elekloader shop for the Model:Samples; the build is sent as an OS update. Only the main OS is changed; recovery is the stock OS 1.13 .syx over 5-pin MIDI from the startup menu (FUNC at power-on, TRIG 4). LOCKS counter brings its own layout of the …</summary>
+    <summary>Small mods for the Model:Samples, such as the project name on the main screen, longer sample names and a song mode.</summary>
   </entry>
   <entry>
     <title>Update 2026-11-25: 23 change reports folded, 1 repo added, 2 candidates, 1 ignored, I203-I214, SB38-SB41</title>
@@ -293,7 +307,7 @@
     <id>https://70b185.github.io/Aggregat/#project-vilnis</id>
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Elekloader machine mod (machine 36), picked with FUNC + SRC; the Digitakt's filter, amp, LFO and FX follow it as on a sample. Inspired by Buchla-style west coast synthesis (the README names Majella Audio's Implexus and Compax and the Music Easel). Page 2 uses sound slots 46-52, …</summary>
+    <summary>VILNIS, a west coast machine for the Digitakt mk1: a complex oscillator with FM, AM and a wavefolder.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: UNDERTONE (subharmonic machine) (Mod, Digitakt)</title>
@@ -301,7 +315,7 @@
     <id>https://70b185.github.io/Aggregat/#project-undertone</id>
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Elekloader machine mod (machine 35), picked with FUNC + SRC; the Digitakt's filter, amp, LFO and FX follow it. Inspired by how the Moog Subharmonicon builds its sound and by the Labyrinth's wavefolder. Its sequencers (polyrhythm and corrupt modes) moved into FREQSEQ in …</summary>
+    <summary>UNDERTONE, a subharmonic machine for the Digitakt mk1: two oscillators with two subharmonics each.</summary>
   </entry>
   <entry>
     <title>Update 2026-11-24: 20 change reports folded, 3 repos added (1 from candidates), 3 ignored, I198-I202, SB37</title>
@@ -316,7 +330,7 @@
     <id>https://70b185.github.io/Aggregat/#project-syntakt-project-bengleg</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Unofficial Syntakt OS 1.41 mods built on SyntHack OS: DelayCtrl turns MOD B into an Octatrack-style freeze and beat repeat that takes over the delay while it is selected; a DJ filter replaces LP-Notch in the FX filter's TYPE list; a rectifier is mixed into the FX Drive above 5 …</summary>
+    <summary>Syntakt mods built on SyntHack OS: a freeze and beat repeat on the delay, a DJ filter and a drive rectifier.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: SynPat (Syntakt pattern manager) (Tool, Syntakt)</title>
@@ -324,7 +338,7 @@
     <id>https://70b185.github.io/Aggregat/#project-synpat</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Unofficial tool that copies patterns (with their kits) between Syntakt projects, including across project format versions, and backs up and loads projects over USB MIDI. A Python codec for the .stprj project file (container, LZ4 blocks, layout) with a command line (info, verify …</summary>
+    <summary>Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: PLAY+ (Digitakt mk1) (Mod, Digitakt)</title>
@@ -332,7 +346,7 @@
     <id>https://70b185.github.io/Aggregat/#project-play-dt</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Nine new values for the ONESHOT machine's PLAY knob after the stock four; in each, LOOP becomes that mode's control and is renamed on the SRC and LFO pages. Raises the ONESHOT descriptor's PLAY maximum (0x401ab6cc) from 3 to 12; stock plays values above 3 as FWD, and the mod …</summary>
+    <summary>PLAY+, nine new play modes for the ONESHOT machine of the Digitakt mk1.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Multitone (shared multi-boot kernel design for Digitone II firmwares) (Research, Digitone II)</title>
@@ -340,7 +354,7 @@
     <id>https://70b185.github.io/Aggregat/#project-multitone</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A design, not built: a small boot kernel that could start a Digitone II firmware kept on the +Drive instead of the one in flash and fall back to a safe one when that fails, plus one shared rule for the extra data each custom firmware keeps (+Drive sector ranges, RAM ranges, …</summary>
+    <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: DN2 WISHES (Mod, Digitone II)</title>
@@ -348,7 +362,7 @@
     <id>https://70b185.github.io/Aggregat/#project-dn2-wishes</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A Digitone II OS 1.12 firmware built on the dn2mk2 mod (a GitHub fork of De-Pattern's dn2mk2-firmware with about 300 commits of its own since it branched; the history also carries upstream's and dn2-firmware-explore's). Its own machines are types 51-57 in MACHINE SEL (50 …</summary>
+    <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: AMP+ (Digitakt mk1) (Mod, Digitakt)</title>
@@ -356,7 +370,7 @@
     <id>https://70b185.github.io/Aggregat/#project-amp-dt</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1, after Modwerk's Improved AMP for the Analog Rytm. FUNC + A picks the curve (STK, LIN, EXP, LOG, PNCH), FUNC + B the hold (FREE or SYNC, 16 note values); times match the stock's, shaped decays end …</summary>
+    <summary>AMP+, five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1.</summary>
   </entry>
   <entry>
     <title>Update 2026-11-23: 21 change reports folded, 6 repos added, 2 ignored, I189-I197, SB36</title>
@@ -371,7 +385,7 @@
     <id>https://70b185.github.io/Aggregat/#project-digiglide</id>
     <updated>2026-11-22T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A Digitone II firmware mod in which a track holds a chord and its voices glide into the next chord along shaped paths; a port of the author's Brickglide engine (from his brickchord project) to FM TONE, WAVETONE, FM DRUM and SWARMER tracks, as four extra pages after the …</summary>
+    <summary>A Digitone II mod in which a track holds a chord and its voices glide into the next chord.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
@@ -379,7 +393,7 @@
     <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Holding TRK + NO opens an overlay that transposes the active track live (RANGE in octaves, OFFSET -48..+48 semitones, picked with the trig keys or knob H); YES writes the offset into the main note lock of every trig step. Only COMMIT survives power-off. Stock tracks only. …</summary>
+    <summary>Live transpose of a Digitakt mk1 track from an overlay, picked with the trig keys.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: T9-KeyScale (Digitakt mk1) (Mod, Digitakt)</title>
@@ -387,7 +401,7 @@
     <id>https://70b185.github.io/Aggregat/#project-t9-keyscale</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Track 9 (the first MIDI track) becomes a key track: its note trigs transpose chosen audio and MIDI tracks by their distance from C5 until its next note, and a free 12-note remap table bends notes into a scale. Both are switched per track. FUNC + TRIG opens it and alternates …</summary>
+    <summary>Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: NO INPUT (Digitakt mk1) (Mod, Digitakt)</title>
@@ -395,7 +409,7 @@
     <id>https://70b185.github.io/Aggregat/#project-noinput-dt</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
-    <summary>An SRC machine that makes each track a no-input mixer channel: a feedback loop of a short delay (up to about 21 ms), a tone control, a clipper and a noise seed, fed from another track, all tracks or the audio inputs; the trig opens the AMP envelope. The loop output is limited …</summary>
+    <summary>NO INPUT, a Digitakt mk1 machine that makes each track a self-feedback loop, like a no-input mixer.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: MIDI Loopback (Digitakt mk1) (Mod, Digitakt)</title>
@@ -403,7 +417,7 @@
     <id>https://70b185.github.io/Aggregat/#project-midi-loopback-dt</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
-    <summary>MIDI tracks 9-16 set to an audio track's channel, the FX control channel or the auto channel control that track or the master FX inside the unit (CCs, locks, notes, MIDI LFO as a third LFO); other channels still go out as usual. Switched in SETTINGS &gt; MIDI LOOPBACK. Also shows …</summary>
+    <summary>An internal MIDI loopback for the Digitakt mk1: MIDI tracks control the audio tracks and the master effects.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>
@@ -411,7 +425,7 @@
     <id>https://70b185.github.io/Aggregat/#project-digitone2-mods-vitel2</id>
     <updated>2026-11-19T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Four elekloader mods for the Digitone II, each its own .elemod, installed from the elekloader Mod Shop, which patches the user's own stock OS in the browser; all four can be combined and none needs another. MIDI LFO run fixes a stock 1.12 bug (SB31): after a new project, …</summary>
+    <summary>Four small mods for the Digitone II, each its own file, installed from the elekloader shop.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: DigiARCADE (games) (Mod, Digitakt)</title>
@@ -419,7 +433,7 @@
     <id>https://70b185.github.io/Aggregat/#project-digiarcade</id>
     <updated>2026-11-19T00:00:00Z</updated>
     <category term="project"/>
-    <summary>An elekloader mod with 21 games on one master page (FUNC + LFO, then the ARC page). Many play along with the pattern: notes fall on the steps, enemies march to the tempo, and games play the user's own track sounds (knob D picks the track). While a game is open the trig keys …</summary>
+    <summary>21 games on the Digitakt mk1, many of which play along with the pattern.</summary>
   </entry>
   <entry>
     <title>Watch forum-only projects; find Analog Heat repos by their real names</title>
@@ -434,7 +448,7 @@
     <id>https://70b185.github.io/Aggregat/#project-supermodel-redux</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A modular Model:Cycles firmware built locally by a Windows or macOS Workbench (in the releases) from the user's own OS 1.13 file: pick machines, shared effects and add-ons, build, then flash from the Workbench or Transfer; the unit checks the image before installing. The repo …</summary>
+    <summary>A modular Model:Cycles firmware built by a desktop Workbench: pick from about 30 added engines, effects and add-ons.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Elektron SoundLab (Analog Four and Digitone) (Tool, Analog Four / Analog Keys, Digitone)</title>
@@ -442,22 +456,6 @@
     <id>https://70b185.github.io/Aggregat/#project-soundlab-a4-dg</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A local sound library and audition app in one HTML page for the Analog Four MKI / Analog Keys and the Digitone MK1 (Web Audio and Web MIDI in Chrome or Edge; a Windows script starts a local server for MIDI and audio input). It lists .afsnd, .dnsnd and .syx files, audio and ZIP …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Sidecar community machine registry (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=sidecar-machines"/>
-    <id>https://70b185.github.io/Aggregat/#project-sidecar-machines</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>The registry of community user machines and effects for the Sidecar expander (.rmp packages built for the Pi 4, Pi 5 or Teensy), from which Sidecar's web catalogue installs them. Each package comes with a manifest (id, version, board, plugin API, SHA-256, licence) and a README; …</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: octalab (Research, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octalab"/>
-    <id>https://70b185.github.io/Aggregat/#project-octalab</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An Octatrack firmware workshop built on octabam, tested on an MKI. The README documents what was tried in September 2026: one-gesture randomisation, GROOVE and a groove pool, generators (Euclidean, Grids), CAPTURE (an instant sampler on the trig keys) and TAPE / Direct to CF …</summary>
+    <summary>A local sound library and audition app for the Analog Four MKI and Keys and the Digitone mk1.</summary>
   </entry>
 </feed>

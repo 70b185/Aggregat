@@ -26,8 +26,8 @@ Everything is second-hand; re-check addresses against the cited source. Evidence
 - [Monomachine](https://raw.githubusercontent.com/70b185/Aggregat/master/export/context/monomachine-brief.md): brief; full: https://raw.githubusercontent.com/70b185/Aggregat/master/export/context/monomachine.md
 
 ## Data
-- [SQLite database](https://raw.githubusercontent.com/70b185/Aggregat/master/export/aggregat.sqlite): all tables with full-text search over facts
-- [JSON export](https://raw.githubusercontent.com/70b185/Aggregat/master/export/aggregat.json): the same tables as JSON
+- [JSON export](https://raw.githubusercontent.com/70b185/Aggregat/master/export/aggregat.json): every table as JSON
+- SQLite database with full-text search over facts: not kept in git; in a clone run `python3 mcp/make_db.py` (standard library only), which writes `export/aggregat.sqlite` from the JSON
 - [Export schema and example queries](https://raw.githubusercontent.com/70b185/Aggregat/master/export/README.md)
 - [MCP server](https://raw.githubusercontent.com/70b185/Aggregat/master/mcp/README.md): query tools for agents
 - [Stock OS files](https://raw.githubusercontent.com/70b185/Aggregat/master/hardware/STOCK-OS.md): SHA-256 of every stock OS file and which version each project needs

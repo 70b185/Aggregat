@@ -33,6 +33,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import hashlib
 import urllib.request
@@ -53,11 +54,14 @@ GH_NOT_REPO = {"orgs", "users", "settings", "login", "about", "features", "topic
 
 def fixes_waiting():
     """{project id: [(incident, fix_checked)]} for incidents whose fix has not run on a unit yet (from the database)."""
-    db = ROOT / "export" / "aggregat.sqlite"
-    if not db.exists():
-        return {}
     import sqlite3
+    sys.path.insert(0, str(ROOT / "mcp"))
+    import make_db
     from ecosystem_stats import WAITING, incidents_by_project
+    try:
+        db = make_db.ensure()       # the SQLite file is not in git; built from export/aggregat.json when missing
+    except Exception:
+        return {}
     con = sqlite3.connect(db)
     try:
         return {pid: [x for x in v if x[1] in WAITING] for pid, v in incidents_by_project(con).items()}

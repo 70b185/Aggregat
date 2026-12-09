@@ -74,7 +74,7 @@
   function filtered(D, words) {
     const hosts = hostsOf(D), via = viaOf(D);
     let rows = catalogue(D, S.all);
-    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
+    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.summary, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
       .join(" ").toLowerCase().includes(w)));
     if (S.via) rows = rows.filter(p => (hosts[p.id] || []).includes(S.via));
     return rows;
@@ -126,7 +126,7 @@
           <a class="md-perma" href="?p=${esc(p.platform || p.id)}" title="Page of this entry, with a link you can share">details</a><span class="md-date" title="${dateTitle}">${esc(shownDate(p) || "")}</span></div>
         <h3>${p.repo ? `<a href="${esc(p.repo)}">${esc(p.name)}</a>` : esc(p.name)}</h3>
         <div class="md-by">${esc(short(p.author, 60))}</div>
-        <p>${esc(short(p.notes, feats(p).length ? 130 : 190))}</p>
+        <p>${esc(p.summary || short(p.notes, feats(p).length ? 130 : 190))}</p>
         ${feats(p).length ? `<ul class="md-feat">${feats(p).slice(0, 4).map(f => `<li>${esc(f)}</li>`).join("")}${feats(p).length > 4
           ? `<li class="md-more"><a href="?p=${esc(p.id)}">${feats(p).length - 4} more</a></li>` : ""}</ul>` : ""}
         ${p.contains ? `<details><summary>What is inside</summary><div>${esc(p.contains)}</div></details>` : ""}
@@ -147,7 +147,7 @@
       </div>
       <h2 class="md-h">Loaders and platforms <span>pick one to see its mods</span></h2>
       <div class="md-loaders">
-        ${ls.map(l => `<button class="md-ld${S.via === l.id ? " on" : ""}" data-v="${esc(l.id)}" title="${esc(short(l.notes, 220))}">
+        ${ls.map(l => `<button class="md-ld${S.via === l.id ? " on" : ""}" data-v="${esc(l.id)}" title="${esc(l.summary || short(l.notes, 220))}">
           <b>${esc(short(l.name, 48))}</b><span>${loaderCount(l.id)} ${loaderCount(l.id) === 1 ? "mod" : "mods"} · ${esc(devSummary(l))}</span></button>`).join("")}
       </div>
       ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}

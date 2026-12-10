@@ -451,3 +451,7 @@ RAM boots on the author's MKII (never flashed).
 - **Audio load:** with a pattern playing, the base's audio load was 39.6 % mean with no track picked and 44.9 % with two picked. `[hw]`
 - **Shared mod area:** 3,688,332 bytes are free with the base alone; Sidechain Shaper takes 11,028 of them (no absolute address published). `[hw]` / `[doc]`
 - **Kit storage per mod is 64 bits a kit:** the send-bus base uses 62 and Improved FX Routing 31, so CHORUS and Improved FX Routing cannot be linked together (93 bits). `[doc]` (Modwerk's linker)
+
+## Sample Layer STRETCH and DR909 on the Sidecar (MKII OS 1.74, 2026-12-06..09) {modwerk-1210} {dr909-1210}
+- **Sample Layer 0.2.0 works before the sample DAC:** STRETCH (up to 128 times longer at the sample's pitch, in 5-120 ms grains) and ELASTIC (a loop at the project tempo) leave the analog voice, filter and AMP stock. Builds SX01-SX04 on Modwerk base `73a7737e` were reported working on the author's unit; SX02 broke up while the sequencer played until SX03 stopped skipping grains under load. Kit save, power cycle and use beside other modules are not tested. `[hw]` (user report)
+- **A Sidecar user voice peaks at -12 dBFS** (DR909's README; the same ceiling as the Rytm's soft limit above), and a WAV uploaded to the pool may be at most 3.8 MB, so DR909 ships about 10 MB of tables as three 16-bit WAVs in pool rows A001-A003. `[doc]` It measured about 10 microseconds per 12-sample block against the Sidecar's 125 microsecond budget, with 0 underruns on hardware. `[hw]` (author)

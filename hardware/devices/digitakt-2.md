@@ -423,5 +423,10 @@ Read once, not checked by a second reader.
 - **Microtiming colour:** stock draws early and late microtimed trigs in one colour. `[doc]`
 
 
+## digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) {digikit-1210}
+- **The stock UI framework is shared across the three devices:** each window class pairs by RTTI vtable and function hash (strict-equal on most slots; key handlers often differ only in key ids). DT2 1.17 examples: ConfirmWindow (`0x7c` bytes) ctor `0x4011139a(this, title, text2, callback, flag)`, Syntakt ctor `0x400f6156`; Multichoice ctor `0x40116b1e`; Message ctor `0x401163b6`; Progress ctor `0x401196c4`; NameView ctor `0x40117ac2` with a 7-argument wrapper `0x40117c70`; the header toast `0x4005b23a(ui, fmt, ...)` (Syntakt `0x400c347c`). The DT2 Brain global is `0x44f37098` (DN2 `0x44648900`). `[doc]` (second-agent byte check on the marked rows)
+- **One call draws the knob, and only the knob:** the cell paint for the machine, FX, Amp, Filter, LFO and Master pages (view slot 45: DT2 `0x40069b8e`, DN2 `0x4006448a`, Syntakt `0x4003842c`) calls `ParameterSet` slot 24 (+0x60) once, at DT2 `0x40069ca4`, DN2 `0x400645a0` (and `0x40016b9e` in the DN2's own MultiSource paint), Syntakt `0x400384b2`. That call draws only the knob graphic; the value text, its box and the XOR highlight come after it, so a glyph drawn by a hook there is inverted correctly. Slot 24 is DT2 `0x4003a768`, DN2 `0x40036560`, Syntakt `0x40011e74`; it tail-jumps to a per-code painter that blits a sprite frame. `[doc]` (static, verified against the image bytes)
+- **Do not hook the common blit** (DT2 `0x40114168(bitmap, sprite, x, y, 0)`): it has 261 callers on DT2, including the cell paint's empty and off bitmaps. Hook the slot-24 call site instead. `[doc]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

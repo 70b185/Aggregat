@@ -3229,6 +3229,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` (symptom, tester) / `[doc]` (cause, fix) {modwerk-1209}
 - **Rule:** A65
 
+### I323. A bank stopped loading Kits, and an old Kit reached the engine unclamped (octabam KITS, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam with KITS (octabam, octabam-verbs, octabam-bus); reported by a user, fixed 2026-12-09; whether the report came from a unit is not stated
+- **Seen:** (1) in a bank whose four Part slots KITS had lost track of, a pattern change loaded no Kit and played whatever the slots held, on every switch; clearing a Kit or reloading a bank from its file could bring a bank there. (2) A Kit saved on an older image (VERBERATION's knobs moved on 2026-11-29) could reach the engine with a page byte outside its parameter's range.
+- **Cause:** (1) KITS never overwrites a slot it cannot match to a Kit, so with all four slots unknown there was nowhere to load. (2) Stock's Part validator (`0x40002318`) clamps every page byte of a Part it loads, but KITS copied a Kit from its library into a slot without it; the clamped resident slot then no longer equalled the Kit, so it never counted as free either.
+- **Fix:** when no slot is free, KITS first recognises a slot that still holds a Kit byte for byte; failing that it saves one slot as a new Kit named `RESCUED` and loads the Kit asked for. Every Kit runs through stock's validator after the project load, and each Kit or edit-pool entry again before it is copied into a slot. Gates `verify_kits` adopt, rescue, clearfree and clamp.
+- **Status:** fixed in source (not yet released; not stated on a unit)
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[doc]` {octabam-1210}
+- **Rule:** A60
+
+### I324. Holding a track for solo silenced MAIN with MASTER TRACK on (Modwerk Track Solo 0.2.5, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C, Modwerk base with Track Solo 0.2.5; a user's report (#2534), fixed in 0.2.6 on 2026-12-07
+- **Seen:** with PROJECT > CONTROL > AUDIO > TRACK 8 = MASTER, holding a track for solo made MAIN go silent while the track stems still played.
+- **Cause:** stock's own solo keeps T8 soloed beside the group, because T8 carries MAIN (a MIDI solo of T2 writes `0x82` to the live mute/solo word). Track Solo wrote only the group's bits, so T8 was cut. The developer's MKII did not show it because Mute Modes' OT+FX mode silences through the voices, and T8 as master has no voice.
+- **Fix:** 0.2.6 also sets T8's solo bit while MASTER TRACK (`0x80000034`) is set, only while an audition is active; host tests for both settings and an emulator reproduction (MAIN RMS 0 on 0.2.5, as stock's MIDI solo on 0.2.6).
+- **Status:** fixed
+- **Fix checked:** emulator
+- **Severity:** audio
+- **Evidence:** `[hw]` (symptom, reporter's MKI) / `[emu]` (cause, fix) {modwerk-1210}
+- **Rule:** A59
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

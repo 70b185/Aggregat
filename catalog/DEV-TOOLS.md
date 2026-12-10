@@ -4,7 +4,7 @@
 
 For people (and agents) who build mods: toolchains, emulators, firmware unpackers, protocol libraries and research write-ups. Pair this with [hardware/](../hardware/README.md), which collects the rules and device facts.
 
-Data last verified: 2026-12-09. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-10. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -36,6 +36,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|
+| **digiemu-vst3** (Tuth) <br>_port of digiemu_ | Digitakt (MKI), Digitone (MKI) / Digitone Keys | A VST3 instrument for Windows that runs your own Digitakt mk1 or Digitone mk1 firmware inside a DAW. | - | first commit (2026-12-10), no release | [repo](https://github.com/Tuth/digiemu-vst3) |
 | **digikit** (Em D (GitHub m-dwyer); develops in the ElekLabs organisation repo) <br>_cites elektron-firmware-tool; cites dt2-firmware-research_ | Digitakt II, Digitone II, Syntakt | A Rust emulator that runs the main and DSP firmware of the Digitakt II, Digitone II and Syntakt together, with a patch toolchain. | - | Digitakt II target 1.17 (emulator also runs 1.16 as … | [repo](https://github.com/ElekLabs/digikit) · [earlier repo](https://github.com/m-dwyer/digikit) |
 | **Gearmulator MD/MM** (Joe Landers) | Machinedrum (incl. UW), Monomachine | A plug-in and standalone emulation of the Machinedrum and Monomachine that boots your own OS file. | - | mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard … | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
 | **ModuleDrum** (K-X420) <br>_fork of monomodule; cites elektron-firmware-tool_ | Machinedrum (incl. UW) | A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library. | - | v1.5.0 (tag, 2026-11-27) | [repo](https://github.com/K-X420/ModuleDrum) |

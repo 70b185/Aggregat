@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-09: 196 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1037 of 1176 are filled (88 %); 102 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-10: 198 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1049 of 1188 are filled (88 %); 104 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -41,9 +41,9 @@ As of 2026-12-09: 196 entries in the mods list (without unreachable repos, unver
 | [rytm-fw-re](../p/rytm-fw-re/) (`rytm-fw-re`) | 9 | licence |
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 8 | version, install |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 8 | install |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 7 | install |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
 | [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
 | [model27](../p/model27/) (`model27`) | 7 | install |

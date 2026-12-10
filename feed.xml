@@ -4,9 +4,33 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: Digitakt II advanced-sequencer patcher (EN9T) (Mod, Digitakt II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dt2-advanced-sequencer-patcher"/>
+    <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer-patcher</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A standalone Python patcher that applies an advanced-sequencer mod to your own Digitakt II OS 1.17 file.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DR909 (Sidecar TR-909 voices) (Mod, Analog Rytm)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dr909-sidecar"/>
+    <id>https://70b185.github.io/Aggregat/#project-dr909-sidecar</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Sidecar user machine that adds ten TR-909-style drum voices to the Analog Rytm MKII.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: digiemu-vst3 (Emulator, Digitakt, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digiemu-vst3"/>
+    <id>https://70b185.github.io/Aggregat/#project-digiemu-vst3</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A VST3 instrument for Windows that runs your own Digitakt mk1 or Digitone mk1 firmware inside a DAW.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: trigwire (remote control over USB MIDI) (Tool, Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm, Analog Four / Analog Keys, Model:Cycles, Model:Samples, Octatrack)</title>
     <link href="https://70b185.github.io/Aggregat/?p=trigwire"/>
@@ -395,20 +419,6 @@
     <summary>A Digitone II mod in which a track holds a chord and its voices glide into the next chord.</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-22: 17 change reports folded, 1 repo added, 1 ignored, I186-I188, O48, A90</title>
-    <link href="https://github.com/70b185/Aggregat/commit/ba5ace156d90f980e1f038ff59d23a40b90f4777"/>
-    <id>https://70b185.github.io/Aggregat/#commit-ba5ace156d90</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-21: 14 change reports folded, 1 repo moved, 6 set unreachable, 1 ignored, I172-I185, SB35, O46-O47, H66-H67, A84-A89</title>
-    <link href="https://github.com/70b185/Aggregat/commit/b3782b9407ed644b80666a0e04dc07198fe82913"/>
-    <id>https://70b185.github.io/Aggregat/#commit-b3782b9407ed</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=transpose-dt"/>
     <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
@@ -439,13 +449,6 @@
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
     <summary>An internal MIDI loopback for the Digitakt mk1: MIDI tracks control the audio tracks and the master effects.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-20: 26 change reports folded, 4 repos added, 1 moved from candidates, 1 moved, 6 ignored, I158-I171, O39-O45, H54-H65, A80-A83</title>
-    <link href="https://github.com/70b185/Aggregat/commit/77ae8f501ee77c54f6dd443d99a83e940a7203ef"/>
-    <id>https://70b185.github.io/Aggregat/#commit-77ae8f501ee7</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
   <entry>
     <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>

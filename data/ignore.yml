@@ -338,3 +338,5 @@ ignore:
   - alfina2503/Elektronik_Modul_Gelombang_Bunyi_SMA-   # a school physics e-module on sound waves; "Elektronik" in the name only, no Elektron device (2026-12-07)
   - elekloader/elekloader.github.io   # one index.html that redirects elekloader.github.io to the shop; no project of its own (2026-12-09)
   - BartBral/ToonWerkKamer   # empty repo (no commit yet), described as a Tonverk .elmulti editor; Tonverk is not in scope yet (no mods), revisit if it gets one (2026-12-09)
+  - Zedehzedeh/AmperBeats   # a Digitakt-inspired sample groovebox firmware for the M-VAVE FM-1, not an Elektron device (2026-12-10)
+  - Hawknq/VOID-Premium---Hawking-Limited-Edition   # a video clip and VOD downloader; "VOID" matched the keyword, no Elektron device (2026-12-10)

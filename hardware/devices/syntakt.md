@@ -447,6 +447,10 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Silent mix buses:** in a project, some MAIN bus calls mix a bus that nothing feeds (all gains zero), e.g. 4 of 14 calls a block in Synfact's reference project; writing those 32 frames as zero saves about 0.5 points in the cache model and about 1 point on the owner's unit, with the stock output. `[hw]` {synfact-1208}
 - **Modwerk's 1.42 development base uses the same 64 KiB at `0x46000000`:** it replaces the stock sample loader so MAIN never builds the 30,720,256-byte sample copy (uncached `0x4d84f2c5`, cached `0x4584f2c5..0x4759b3c5` with all 64 five-second slots full) and sends the audio CPU 2 KiB pages from the +Drive; a unit played all 64 full slots, and a readback of the 64 KiB window through both views matched. The earlier idea of moving the initial stack pointer to `0x47fe0000` failed retention on the unit. `[hw]` {modwerk-1208}
 
+## Synfact core 2.14: pool samples keyed by content (OS 1.42, 2026-12-09) {synfact-1210}
+- **A file id from a counter that only grows is not a stable sample name:** synfact's POOL record held `0x8000 | id` per position, the id from the HZFS catalogue's file counter. A deleted and re-uploaded sample got a new id, so the project showed MISSING for good; after a factory erase the counter restarts at 1, so an old project played whichever new sample got its old id, with no message. Core 2.14.0 stores positions 65-128 as the body CRC32 the catalogue already keeps (record version 2, the same 272 bytes; stock 1..64 are not stored) and binds each key to a file when the library is open. Costs 1,664 bytes of MAIN reserve (63,656 free); an older core reads a version 2 record as empty and writes that at its next save. `[doc]` (host tests)
+- **ARP 1.11.2 on a unit:** a heavy pattern with many arps went from 95 % to 93 % MAIN. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

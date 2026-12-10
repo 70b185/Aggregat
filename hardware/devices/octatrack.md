@@ -710,5 +710,12 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Trig Count in the track record:** stored in the trig word at TRAC `+0x89a + (s-1)*2`, bits 15-13 = count - 1; the file copy is one byte earlier (`+0x899`). `[doc]` {kyoti-1207}
 - **CLYPS needs about 10.6 MB:** its bss is 10,592,648 bytes (1,725 pages of 6,144 bytes), of which 9,766,016 bytes are the 16 banks' originals (refines the "about 1,736 pages" above). A Modwerk port of CLYPS has started; Modwerk's per-module limits are far smaller, so the port asks for the full size. `[doc]` {kyoti-1207}
 
+## octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) {octabam-1210} {modwerk-1210}
+- **Run anything a mod copies into a Part slot through stock's Part validator (`0x40002318`):** stock clamps every page byte of a Part it loads, so a Kit library that bypasses it can hand the engine out-of-range bytes after a parameter layout changes ([I323](../INCIDENTS.md#i323-a-bank-stopped-loading-kits-and-an-old-kit-reached-the-engine-unclamped-octabam-kits-octatrack)). `[doc]`
+- **A machine track is stored as FLEX:** stock draws F as its tab letter and opens the FLEX slot list on a [TRACK] double-tap. octabam's HOOKS machine_ui hooks the side-column letter at `0x4004012c` and the machine window's focus at `0x400788c4` to show O, W or C. `[doc]`
+- **MASTER TRACK keeps T8 in every solo:** stock's own solo sets T8's solo bit beside the group while MASTER TRACK (`0x80000034`) is set (a MIDI solo of T2 writes `0x82` to the live mute/solo word); a solo that leaves T8 out silences MAIN ([I324](../INCIDENTS.md#i324-holding-a-track-for-solo-silenced-main-with-master-track-on-modwerk-track-solo-025-octatrack)). `[hw]` (symptom) / `[emu]`
+- **Shared engine hooks on Modwerk base 0.8.6:** the base owns FM Synth's 22 engine sites as hooks 69-90, so FM Synth 0.1.5, which patched them itself, is refused there; 0.1.6 subscribes to them. It ran the test procedure on the owner's MKII from RAM on 2026-12-09. `[hw]`
+- **The stock COMB FILTER goes flat as LP closes** (by a semitone and more in settings that still ring) and FB moves the pitch too; Tuned Comb solves its loop length so the note stays within half a cent. `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

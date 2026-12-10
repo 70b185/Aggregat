@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-10, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (165 addresses)
 
@@ -175,7 +175,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (655 addresses)
+## Digitakt II (674 addresses)
 
 | Address | Facts |
 |---|---|
@@ -359,8 +359,10 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40006e4c` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40006e9a` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40007104` | [doc] [digitakt-2.md:210](../hardware/devices/digitakt-2.md#L210) USB take-over failures and card speed (digikit, 2026-11-13) |
+| `0x40011e74` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4001266a` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x4001282e` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
+| `0x40016b9e` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40020960` | [doc] [digitakt-2.md:189](../hardware/devices/digitakt-2.md#L189) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x4002540c` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x40025e8a` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
@@ -401,8 +403,12 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40033d06` | [doc] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40033d94` | [doc] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40035cca` | [doc] [digitakt-2.md:167](../hardware/devices/digitakt-2.md#L167) DN2 1.12, 2026-11-10) |
+| `0x40036560` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40036798` | [doc] [emu] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x4003696e` | [doc] [emu] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x4003842c` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x400384b2` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x4003a768` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4003e40e` | [doc] [digitakt-2.md:167](../hardware/devices/digitakt-2.md#L167) DN2 1.12, 2026-11-10) |
 | `0x40041c96` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40041d18` | [doc] [digitakt-2.md:167](../hardware/devices/digitakt-2.md#L167) DN2 1.12, 2026-11-10) |
@@ -430,6 +436,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40051886` | [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40052a08` | [doc] [digitakt-2.md:333](../hardware/devices/digitakt-2.md#L333) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:416](../hardware/devices/digitakt-2.md#L416) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x40052c98` | [doc] [digitakt-2.md:333](../hardware/devices/digitakt-2.md#L333) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
+| `0x4005b23a` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4005c936` | [doc] [digitakt-2.md:262](../hardware/devices/digitakt-2.md#L262) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4005c950` | [doc] [digitakt-2.md:262](../hardware/devices/digitakt-2.md#L262) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4005da60` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
@@ -441,7 +448,11 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40061268` | [doc] [emu] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x4006128e` | [doc] [emu] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x400637a0` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x4006448a` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x400645a0` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40068b96` | [emu] [digitakt-2.md:279](../hardware/devices/digitakt-2.md#L279) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
+| `0x40069b8e` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40069ca4` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4006cc62` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4006de70` | [emu] [digitakt-2.md:279](../hardware/devices/digitakt-2.md#L279) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x4007e020` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
@@ -456,6 +467,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x400a5b04` | [doc] [digitakt-2.md:400](../hardware/devices/digitakt-2.md#L400) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
 | `0x400c0d90` | [doc] [digitakt-2.md:294](../hardware/devices/digitakt-2.md#L294) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400c11ca` | [doc] [digitakt-2.md:294](../hardware/devices/digitakt-2.md#L294) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [digitakt-2.md:289](../hardware/devices/digitakt-2.md#L289) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18) |
+| `0x400c347c` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x400c8932` | [doc] [digitakt-2.md:334](../hardware/devices/digitakt-2.md#L334) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x400c8952` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x400c898a` | [doc] [digitakt-2.md:417](../hardware/devices/digitakt-2.md#L417) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
@@ -510,11 +522,14 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x400f539e` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400f548e` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400f55aa` | [doc] [emu] [digitakt-2.md:325](../hardware/devices/digitakt-2.md#L325) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x400f6156` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4010331a` | [doc] [digitakt-2.md:198](../hardware/devices/digitakt-2.md#L198) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40104dc2` | [doc] [digitakt-2.md:198](../hardware/devices/digitakt-2.md#L198) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
+| `0x4011139a` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40111cda` | [doc] [digitakt-2.md:194](../hardware/devices/digitakt-2.md#L194) UI surfaces for mods (digikit finding 122, DT2 1.17) |
 | `0x40113700` | [emu] [digitakt-2.md:132](../hardware/devices/digitakt-2.md#L132) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x40113dc8` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x40114168` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4011467a` | [doc] [digitakt-2.md:322](../hardware/devices/digitakt-2.md#L322) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40114a9c` | [doc] [digitakt-2.md:399](../hardware/devices/digitakt-2.md#L399) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
 | `0x40114bf6` | [doc] [digitakt-2.md:399](../hardware/devices/digitakt-2.md#L399) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
@@ -523,9 +538,12 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40115074` | [emu] [digitakt-2.md:132](../hardware/devices/digitakt-2.md#L132) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x40115a44` | [doc] [digitakt-2.md:400](../hardware/devices/digitakt-2.md#L400) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
 | `0x40115b90` | [doc] [digitakt-2.md:400](../hardware/devices/digitakt-2.md#L400) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
-| `0x40117ac2` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x40117c70` | [doc] [digitakt-2.md:194](../hardware/devices/digitakt-2.md#L194) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x401163b6` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40116b1e` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40117ac2` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40117c70` | [doc] [digitakt-2.md:194](../hardware/devices/digitakt-2.md#L194) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40118260` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x401196c4` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4011a022` | [doc] [digitakt-2.md:265](../hardware/devices/digitakt-2.md#L265) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4011b06e` | [doc] [digitakt-2.md:320](../hardware/devices/digitakt-2.md#L320) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x4011b126` | [doc] [digitakt-2.md:320](../hardware/devices/digitakt-2.md#L320) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -717,6 +735,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x43f54ca4` | [doc] [emu] [digitakt-2.md:389](../hardware/devices/digitakt-2.md#L389) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x44000000` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59) |
 | `0x445a2e30` | [hw] [digitakt-2.md:136](../hardware/devices/digitakt-2.md#L136) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
+| `0x44648900` | [doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x44d2e8c0` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x44dc8644` | [hw] [digitakt-2.md:136](../hardware/devices/digitakt-2.md#L136) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12)<br>[doc] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x44dc8654` | [doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -726,7 +745,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x44e3fec8` | [doc] [digitakt-2.md:246](../hardware/devices/digitakt-2.md#L246) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44e4ae98` | [doc] [digitakt-2.md:246](../hardware/devices/digitakt-2.md#L246) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44f2bc68` | [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x44f37098` | [doc] [digitakt-2.md:288](../hardware/devices/digitakt-2.md#L288) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:320](../hardware/devices/digitakt-2.md#L320) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x44f37098` | [doc] [digitakt-2.md:288](../hardware/devices/digitakt-2.md#L288) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:320](../hardware/devices/digitakt-2.md#L320) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:427](../hardware/devices/digitakt-2.md#L427) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x44f370a0` | [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x44f37100` | [emu] [digitakt-2.md:391](../hardware/devices/digitakt-2.md#L391) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x44f39c40` | [emu] [digitakt-2.md:64](../hardware/devices/digitakt-2.md#L64) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:141](../hardware/devices/digitakt-2.md#L141) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -2271,7 +2290,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
-## Octatrack (MKI, MKII) (737 addresses)
+## Octatrack (MKI, MKII) (739 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2353,7 +2372,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40000c3c` | [emu] [octatrack.md:242](../hardware/devices/octatrack.md#L242) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
 | `0x40001e50` | [emu] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x40001f18` | [emu] [hw] [octatrack.md:389](../hardware/devices/octatrack.md#L389) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
-| `0x40002318` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x40002318` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[doc] [octatrack.md:714](../hardware/devices/octatrack.md#L714) octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) |
 | `0x40002cb2` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x40002cd2` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x40002d24` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
@@ -2555,6 +2574,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x4003fd34` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
 | `0x4003fe14` | [emu] [octatrack.md:480](../hardware/devices/octatrack.md#L480) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
 | `0x4003fed8` | [hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
+| `0x4004012c` | [doc] [octatrack.md:715](../hardware/devices/octatrack.md#L715) octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) |
 | `0x40040250` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x4004098e` | [emu] [hw] [octatrack.md:393](../hardware/devices/octatrack.md#L393) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
 | `0x40040e14` | [emu] [octatrack.md:242](../hardware/devices/octatrack.md#L242) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
@@ -2656,6 +2676,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x40074216` | [doc] [emu] [hw] [octatrack.md:334](../hardware/devices/octatrack.md#L334) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
 | `0x40077138` | [doc] [emu] [hw] [octatrack.md:334](../hardware/devices/octatrack.md#L334) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
 | `0x400771b2` | [doc] [emu] [hw] [octatrack.md:334](../hardware/devices/octatrack.md#L334) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x400788c4` | [doc] [octatrack.md:715](../hardware/devices/octatrack.md#L715) octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) |
 | `0x4007981c` | [emu] [hw] [octatrack.md:389](../hardware/devices/octatrack.md#L389) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
 | `0x4007af80` | [emu] [hw] [octatrack.md:380](../hardware/devices/octatrack.md#L380) octabam sequencer and editor modules, MKII tooling (OS 1.40C, 2026-11-17/20) |
 | `0x4007afc0` | [doc] [octatrack.md:520](../hardware/devices/octatrack.md#L520) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
@@ -2953,7 +2974,7 @@ Data checked 2026-12-09, research snapshot `f5ead08ffe21`.
 | `0x80000012` | [hw] [octatrack.md:294](../hardware/devices/octatrack.md#L294) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [hw] [octatrack.md:391](../hardware/devices/octatrack.md#L391) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
 | `0x80000028` | [?] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x80000029` | [?] [octatrack.md:486](../hardware/devices/octatrack.md#L486) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
-| `0x80000034` | [doc] [emu] [hw] [octatrack.md:672](../hardware/devices/octatrack.md#L672) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x80000034` | [doc] [emu] [hw] [octatrack.md:672](../hardware/devices/octatrack.md#L672) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[emu] [hw] [octatrack.md:716](../hardware/devices/octatrack.md#L716) octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) |
 | `0x80000048` | [emu] [hw] [octatrack.md:645](../hardware/devices/octatrack.md#L645) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
 | `0x8000004e` | [doc] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x8000004f` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |

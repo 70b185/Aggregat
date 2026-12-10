@@ -188,8 +188,9 @@ projects:
       Planned generator of drum breaks written as complete Octatrack projects from the user's own one-shot samples
       (classification, p-locks and micro-timing, pattern rating). README (2026-11-24): research notes only (groove
       resources, an Octatrack file-format note, a sample-library survey), no code yet; MIT. Found by GitHub search
-      2026-11-25; list it once a tool exists.
-    sources: [state/NEW.md 2026-11-25, "README (2026-11-25)"]
+      2026-11-25; list it once a tool exists. 2026-12-09 (README): a decisions list names the target (Octatrack MKII, OS 1.40C)
+      and a first milestone (one generated four-bar break that loads and plays from the card); still no code.
+    sources: [state/NEW.md 2026-11-25, "README (2026-11-25)", "README (2026-12-09; read 2026-12-10)"]
 
   # ------------------------------------------------------------- Analog Heat
   - id: heatfx-multimode

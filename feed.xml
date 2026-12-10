@@ -32,6 +32,13 @@
     <summary>A VST3 instrument for Windows that runs your own Digitakt mk1 or Digitone mk1 firmware inside a DAW.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-10: fold 15 changed repos, add 3, ignore 2</title>
+    <link href="https://github.com/70b185/Aggregat/commit/f36b5bd03ce6e85492a462b0dbf604384def5023"/>
+    <id>https://70b185.github.io/Aggregat/#commit-f36b5bd03ce6</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: trigwire (remote control over USB MIDI) (Tool, Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm, Analog Four / Analog Keys, Model:Cycles, Model:Samples, Octatrack)</title>
     <link href="https://70b185.github.io/Aggregat/?p=trigwire"/>
     <id>https://70b185.github.io/Aggregat/#project-trigwire</id>
@@ -419,6 +426,20 @@
     <summary>A Digitone II mod in which a track holds a chord and its voices glide into the next chord.</summary>
   </entry>
   <entry>
+    <title>Update 2026-11-22: 17 change reports folded, 1 repo added, 1 ignored, I186-I188, O48, A90</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ba5ace156d90f980e1f038ff59d23a40b90f4777"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ba5ace156d90</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Update 2026-11-21: 14 change reports folded, 1 repo moved, 6 set unreachable, 1 ignored, I172-I185, SB35, O46-O47, H66-H67, A84-A89</title>
+    <link href="https://github.com/70b185/Aggregat/commit/b3782b9407ed644b80666a0e04dc07198fe82913"/>
+    <id>https://70b185.github.io/Aggregat/#commit-b3782b9407ed</id>
+    <updated>2026-11-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=transpose-dt"/>
     <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
@@ -433,29 +454,5 @@
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="project"/>
     <summary>Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: NO INPUT (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=noinput-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-noinput-dt</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>NO INPUT, a Digitakt mk1 machine that makes each track a self-feedback loop, like a no-input mixer.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MIDI Loopback (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=midi-loopback-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-midi-loopback-dt</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An internal MIDI loopback for the Digitakt mk1: MIDI tracks control the audio tracks and the master effects.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Digitone II mods (vitel2) (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitone2-mods-vitel2"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitone2-mods-vitel2</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Four small mods for the Digitone II, each its own file, installed from the elekloader shop.</summary>
   </entry>
 </feed>

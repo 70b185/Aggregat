@@ -176,21 +176,33 @@ projects:
       catalogued author 2026-11-26.
     sources: [state/NEW.md 2026-11-26, "README, file list (2026-11-26)"]
 
-  - id: ghostbreak
-    name: Ghostbreak
-    summary: "A planned generator of drum breaks written as Octatrack projects; research notes only so far."
-    author: pmsorhaindo
-    kind: tool
-    devices: [octatrack]
-    repo: https://github.com/pmsorhaindo/ghostbreak
+  - id: a4mk1-flanger
+    name: A4 MK1 flanger (ClaidArremer)
+    summary: "An announced flanger for the Analog Four MK1; the repo has no commits yet."
+    author: ClaidArremer
+    kind: mod
+    devices: [analog-four-keys]
+    repo: https://github.com/ClaidArremer/a4mk1-flanger
     status: unverified
     notes: >
-      Planned generator of drum breaks written as complete Octatrack projects from the user's own one-shot samples
-      (classification, p-locks and micro-timing, pattern rating). README (2026-11-24): research notes only (groove
-      resources, an Octatrack file-format note, a sample-library survey), no code yet; MIT. Found by GitHub search
-      2026-11-25; list it once a tool exists. 2026-12-09 (README): a decisions list names the target (Octatrack MKII, OS 1.40C)
-      and a first milestone (one generated four-bar break that loads and plays from the card); still no code.
-    sources: [state/NEW.md 2026-11-25, "README (2026-11-25)", "README (2026-12-09; read 2026-12-10)"]
+      Created 2026-12-10 by a catalogued author; empty so far. Its description: a second CHORUS page with a CHR/FLG switch
+      that swaps the stock chorus for a flanger, for the Analog Four MK1 on OS 1.56. Found by GitHub search 2026-12-11; add
+      it once code or a README is published.
+    sources: [state/NEW.md 2026-12-11]
+
+  - id: carrier-digitone
+    name: CARRIER (Digitone MK1 sound lab)
+    summary: "A browser sound lab for the Digitone MK1 that generates FM patches and sends them over Web MIDI."
+    author: mingincat
+    kind: editor
+    devices: [digitone]
+    repo: https://github.com/mingincat/Digitone-Generator
+    status: unverified
+    notes: >
+      2026-12-10 (README, file list): one commit; FM menus, SysEx patch generation and a step sequencer with Web MIDI,
+      run from a dev server; ships a third-party sound bank file. No licence, no stated test on a unit, and the README
+      is three lines, so it stays a candidate until it says more. Found by GitHub search 2026-12-11.
+    sources: [state/NEW.md 2026-12-11, "README, file list (2026-12-10; read 2026-12-11)"]
 
   # ------------------------------------------------------------- Analog Heat
   - id: heatfx-multimode

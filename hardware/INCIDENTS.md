@@ -2886,7 +2886,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 ### I286. Loading one old stock-made project stopped the DSP with a fault tone (Digiwerk SF1M, Digitone II)
 - **Unit:** Digitone II, OS 1.12, Digiwerk test build SF1M (EEEM plus stereo filter), author's unit, 2026-12-03
 - **Seen:** While one old, very busy project made on stock loaded, the DSP stopped with a very high fault tone; a restart recovered the unit. Projects made on Digiwerk loaded fine; SF1E passed all tests.
-- **Cause:** Open. Suspects (inferred): old sounds with a nonzero value in the hidden per-voice row that the SPRD knob reuses, or a load-time transient. To be narrowed by loading the project on a build without the stereo filter.
+- **Cause:** Open. Suspects (inferred): old sounds with a nonzero value in the hidden per-voice row that the SPRD knob reuses, or a load-time transient. To be narrowed by loading the project on a build without the stereo filter. 2026-12-10: a later project-load crash on the same project line was traced to the branch predictor in the reverb code ([I326](#i326-loading-a-project-or-turning-several-reverb-knobs-at-once-stopped-the-dsp-digiwerk-t002-t007-digitone-ii)); whether SF1M had the same cause is not stated.
 - **Fix:** None yet.
 - **Status:** open
 - **Fix checked:** open
@@ -2898,7 +2898,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Digitone II, OS 1.12, Digiwerk build VTEM, author's unit, 2026-12-03
 - **Seen:** OS UPGRADE was entered from SETTINGS with the USB cable unplugged and the cable plugged in afterwards: Transfer never listed the unit, nothing was received, the keys were dead. A restart fixed it and the next flash through the same menu worked.
 - **Cause:** Open. Suspect (inferred): the mod's USB attach code runs in upgrade mode while the audio side is stopped. The upgrade receive buffer `0x4038bec0-0x4058bec0` is far from the mod's RAM.
-- **Fix:** Workaround: plug the cable in before entering OS UPGRADE.
+- **Fix:** Workaround: plug the cable in before entering OS UPGRADE. 2026-12-10 (HANDOFF): no OS UPGRADE freeze seen since the single build.
 - **Status:** open
 - **Fix checked:** open
 - **Severity:** crash
@@ -3250,6 +3250,50 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** audio
 - **Evidence:** `[hw]` (symptom, reporter's MKI) / `[emu]` (cause, fix) {modwerk-1210}
 - **Rule:** A59
+
+### I325. A daily build crashed at boot with a loud fault tone (Digiwerk DW04, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Digiwerk daily build DW04 (compressor build plus the SPRD stereo filter), the author's unit, 2026-12-08
+- **Seen:** a loud fault tone at start-up; the build was withdrawn. T001 (DW04 without the stereo filter) booted, so the stereo filter was the cause.
+- **Cause (inferred from the A/B builds):** the stereo filter kept its per-voice state (SfSlot) in DDR, where the stock filter, coefficient and amp-envelope routines touch it every sample for 16 voices; no stock routine had worked on DDR state before. The instruction-counting emulator could not see DDR waits, and strict alignment ran clean there.
+- **Fix:** SF4C puts every piece of the filter's state in L1, in 332-byte chunks per voice spread over the free gaps of the compressor build (layout checked: 19 blocks, no overlap). T002 on it booted, played in stereo and was stable on the unit.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {dn2-cfw-1211}
+- **Rule:** A144
+
+### I326. Loading a project or turning several reverb knobs at once stopped the DSP (Digiwerk T002-T007, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Digiwerk test builds T002 to T007 with the MRB reverb, the author's unit, 2026-12-08/09
+- **Seen:** a single fault tone when a project was loaded while running (starting on a project worked), and with T005 also when knobs C, D and B were turned together. Three candidate fixes (a guard on the filter's plane-B writes, no C on the voice set-up path) did not help.
+- **Cause:** fault-report builds (T005-T007, the fault code and frame drawn on screen) showed EMUI fault `0507` with the active frame in `mrb_set` (the reverb's knob routine) and no interrupt or breakpoint pending: the code jumped to interrupt vector slot 0 inside a compare chain that runs rarely and changes direction. The author attributes it to the SHARC+ branch predictor (BTB) at some code addresses; code that runs every block was fine anywhere.
+- **Fix:** T008 calls the reverb glue through a wrapper that sets SHBTB_CFG.DIS, runs 12 non-branch 48-bit instructions, the glue, then clears DIS; it held on the unit with the exact pattern and project loads. Released as Digiwerk 0.5.0 (DW01). Cost: MRB about 0.5 % of a block.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {dn2-cfw-1211}
+- **Rule:** A143
+
+### I327. A setlist wrote its song's tempo into a pattern (Modwerk Songbook 0.2.0-0.2.1, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C, Modwerk base with Songbook 0.2.0/0.2.1, the developer's unit, reported 2026-12-09
+- **Seen:** with per-pattern tempo on, pattern D02 stored at 70 BPM came back at 140 after a setlist rehearsal; the change was saved with the bank. Separately, book 1 twice showed book 2's arrangements after an update (the card files were intact; RELOAD brought book 1 back).
+- **Cause:** a setlist left for pattern mode, or CUE + YES there, restarted the setlist with the arranger off, and stock's `select_arr` still applied the song's first row, tempo included, to the pattern in front. The book mix-up was not reproduced.
+- **Fix:** 0.2.2: CUE + YES is the module's only in arranger mode; pattern mode only pauses a setlist; FUNC + PATTERN while one plays is refused (STOP TO LEAVE SETLIST); after every start the module compares the slots' names with book 1's files. Host gate 311 checks; the release package ran on the developer's MKI on 2026-12-09.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {modwerk-1211}
+- **Rule:** A95
+
+### I328. A buzz on everything with the LONGHAND master drive on, even at knob 0 (RIFT v0.53-v0.55, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.54, the owner's unit, heard 2026-12-10
+- **Seen:** with MSTR DRIVE on LONGHAND, a buzz on every sound, even with the master overdrive knob at 0.
+- **Cause:** v0.53 to v0.55 kept the drive's glide words past the end of the sample scratch, on the recorder's staged block; with audio on the inputs the glide started from that audio every block.
+- **Fix:** v0.56 gives the words their own place (`SM.MDRV`); the runner checks that a block with the stage full of audio equals one with it empty. LONGHAND itself is replaced by TAPE in v0.56.
+- **Status:** fixed in a release (v0.56, emulator-gated)
+- **Fix checked:** emulator
+- **Severity:** audio
+- **Evidence:** `[hw]` (symptom) / `[doc]` (cause) {dn2-rift-1211}
+- **Rule:** A142
 
 ## E. Emulator or toolchain disagreed with the unit
 

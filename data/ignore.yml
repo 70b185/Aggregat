@@ -340,3 +340,4 @@ ignore:
   - BartBral/ToonWerkKamer   # empty repo (no commit yet), described as a Tonverk .elmulti editor; Tonverk is not in scope yet (no mods), revisit if it gets one (2026-12-09)
   - Zedehzedeh/AmperBeats   # a Digitakt-inspired sample groovebox firmware for the M-VAVE FM-1, not an Elektron device (2026-12-10)
   - Hawknq/VOID-Premium---Hawking-Limited-Edition   # a video clip and VOD downloader; "VOID" matched the keyword, no Elektron device (2026-12-10)
+  - krisnadippa/digitone   # a boarding-house management web app ("kostmedan"); "digitone" in the name only, no Elektron device (2026-12-11)

@@ -2,7 +2,7 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-10
+Data last verified: 2026-12-11
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
@@ -36,6 +36,7 @@ Data last verified: 2026-12-10
 | **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | main @ c446179 (2026-10-09); MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
 | **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B (2026-10-09) | - | 2026-10-09 | [homepage](https://github.com/jmamma/MDX) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
+| **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1 (pre-release, 2026-09-25); your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
 | **Say A! (MCL chromatic A tool)** (BartBral) | tool | - | main @ c241980 (2026-05-21) per altstrument | - | 2026-05-21 | [repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html) |
 | **MDDT (Machinedrum Data Tool)** (waftlord) | editor | - | V2.0 | v1.0.0 | 2026-01-04 | [repo](https://github.com/waftlord/mddt) · [web](https://wftlrd.uk/mddt/) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
@@ -234,13 +235,23 @@ Custom USR machines, each a single SysEx file sent to MDX's machine manager. MIT
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+### Maschine MD-MM (mo0kid)
+
+**A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.**
+
+2026-12-11 (README, git history; found through altstrument): an independent fork of joelanders/gearmulator-md-mm that runs the Machinedrum and Monomachine emulations together in one window, with the Maschine MK3's screens, pads and knobs driving whichever has focus; the README says it does not change the MK3's firmware. sid366/maschine-md-mm-combined, catalogued earlier, is this repo plus 8 commits.
+
+_Related: fork of `gearmulator-md-mm` (README: an independent fork of joelanders/gearmulator-md-mm) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschine-md-mm entry (2026-12-10)_
+
 ### Maschine MD-MM
 
 **A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration.**
 
 Fork of gearmulator-md-mm with Native Instruments Maschine MK3 integration. GPL-3.0.
 
-_Related: fork of `gearmulator-md-mm` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: fork of `maschine-md-mm-upstream` (git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: GitHub search 2026-11-02, README_
 

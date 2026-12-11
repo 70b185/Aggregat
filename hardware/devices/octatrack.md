@@ -717,5 +717,11 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Shared engine hooks on Modwerk base 0.8.6:** the base owns FM Synth's 22 engine sites as hooks 69-90, so FM Synth 0.1.5, which patched them itself, is refused there; 0.1.6 subscribes to them. It ran the test procedure on the owner's MKII from RAM on 2026-12-09. `[hw]`
 - **The stock COMB FILTER goes flat as LP closes** (by a semitone and more in settings that still ring) and FB moves the pitch too; Tuned Comb solves its loop length so the note stays within half a cent. `[doc]`
 
+## octabam's recorder re-trig, Songbook's tempo write, per-track trig modes, Tempo LFO (OS 1.40C, 2026-12-06..10) {octabam-1211} {modwerk-1211} {ot-mods-hteah-1211}
+- **A recorder buffer recorded once must start again on each re-trig:** octabam's seek-bind caves continued the running voice on every re-trig of the same buffer, so a voice that had reached END stayed silent (at random under external MIDI clock, every time on a steady one). They now continue the voice only when the recorder has re-armed since its last bind (last arm sample read from `0x46c7fa84[slot-128]`, kept at voice `+0x58`); the counter hook is at `0x4000f834`. `[doc]`
+- **Stock's `select_arr` applies an arrangement's first row, tempo included, even with the arranger off:** a mod that restarts a song in pattern mode writes that tempo into the pattern in front, and it is saved with the bank ([I327](../INCIDENTS.md#i327-a-setlist-wrote-its-songs-tempo-into-a-pattern-modwerk-songbook-020-021-octatrack)). `[hw]`
+- **Per-track trig modes in a comment line:** Hteah's TRACK TRIG MODE stores all six modes as `#TRIG_MODES=12300456` in the project file (T1-T8; 0 none, 1 CHROMATIC, 2 SLOTS, 3 SLICES, 4 TRACKS, 5 QUICK MUTE, 6 DELAY CONTROL). Stock ignores comment lines, so the project still opens on a stock unit. FUNC + UP / DOWN are at `0x40051f18` / `0x40051f88`, track select at `0x40083c3a`. `[hw]` (MKI)
+- **The tempo is not an LFO destination on stock;** Modwerk's Tempo LFO adds TMPO (the tempo setting) and TSND (the running tempo) to LFO SETUP's PMTR list through the base's destination table; it ran on an MKII on 2026-12-06/07. `[hw]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

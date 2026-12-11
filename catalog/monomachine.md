@@ -2,7 +2,7 @@
 
 # Monomachine
 
-Data last verified: 2026-12-10
+Data last verified: 2026-12-11
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
@@ -20,6 +20,7 @@ Data last verified: 2026-12-10
 | **Monomachine Lab** (Jick238) | emulator | - | Monomachine OS 1.32B (user-supplied) | v0.1.4 | 2026-10-21 | [repo](https://github.com/Jick238/monomachine-lab) |
 | **Monomodule for Schwung** (legsmechanical) | emulator | - | - | v0.1.0-test.5 | 2026-09-28 | [repo](https://github.com/legsmechanical/schwung-monomodule) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
+| **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1 (pre-release, 2026-09-25); your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
 | **Monomodule** (shnolk) | emulator | - | 1.0.0 (2026-09-24); Monomachine OS 1.32B (supplied by you) | release | 2026-09-24 | [repo](https://github.com/shnolk/monomodule) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
 
@@ -117,13 +118,23 @@ _Related: cites `monomodule` (README: Monomodule informed it / related project) 
 
 _Sources: GitHub search 2026-11-02, README_
 
+### Maschine MD-MM (mo0kid)
+
+**A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.**
+
+2026-12-11 (README, git history; found through altstrument): an independent fork of joelanders/gearmulator-md-mm that runs the Machinedrum and Monomachine emulations together in one window, with the Maschine MK3's screens, pads and knobs driving whichever has focus; the README says it does not change the MK3's firmware. sid366/maschine-md-mm-combined, catalogued earlier, is this repo plus 8 commits.
+
+_Related: fork of `gearmulator-md-mm` (README: an independent fork of joelanders/gearmulator-md-mm) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschine-md-mm entry (2026-12-10)_
+
 ### Maschine MD-MM
 
 **A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration.**
 
 Fork of gearmulator-md-mm with Native Instruments Maschine MK3 integration. GPL-3.0.
 
-_Related: fork of `gearmulator-md-mm` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: fork of `maschine-md-mm-upstream` (git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: GitHub search 2026-11-02, README_
 

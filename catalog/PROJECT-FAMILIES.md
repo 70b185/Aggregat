@@ -2,7 +2,7 @@
 
 # Project families
 
-Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-10. Edit the `relations:` field in `data/projects.yml`.
+Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-11. Edit the `relations:` field in `data/projects.yml`.
 
 | Relation | Meaning |
 |---|---|
@@ -60,6 +60,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **Monomachine FX and routing for Digitone II (DN2mod fork)** (marky1389 (kittito)) - fork of **DN2 mk2 Mod (dn2mk2-firmware)** (README: unofficial fork of the DN2mod, shares the upstream history through v0.63). [repo](https://github.com/marky1389/mnm-fx-and-routing-fork)
 - **Motor:Cycles (rhythmic-noise firmware)** (nzimas) - bundles **Modded Cycles** (README: mods included from Modded-Cycles are part of Motor:Cycles). [repo](https://github.com/nzimas/motorcycles)
 - **ms-multi-output** (Scott Metoyer) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/scottmetoyer/ms-multi-output)
+- **OCTASEQ** (ClaidArremer) - port of **DIGISEQ (Digitakt)** (README: brings DIGISEQ sequencer types to the Octatrack). [repo](https://github.com/ClaidArremer/octatrack-octaseq)
 - **plaits-on-models** (DMDaudio) - builds on **digi1_mods** (README: the base is MACRO from gdeo607/digi1_mods); builds on **Modded Cycles** (README: clone the Modded-Cycles fork with the PLAITS files). [repo](https://github.com/DMDaudio/plaits-on-models)
 - **RIFT (second Digitone II firmware)** (De-Pattern) - builds on **DN2 mk2 Mod (dn2mk2-firmware)** (docs/rift.md: the infrastructure from dn2mk2-firmware e06993e (v0.51)). [repo](https://github.com/De-Pattern/DN2-Rift)
 - **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/DigiAlchemydsp/RingTone)
@@ -100,7 +101,8 @@ Devices: Machinedrum (incl. UW), Monomachine. [repo](https://github.com/joelande
 
 - **MachineModule (desktop)** (AcidReff) - port of **Machinemodule for MPC OS** (README). [repo](https://github.com/AcidReff/MachineModule)
 - **Machinemodule for MPC OS** (sd88me) - linked to **Gearmulator MD/MM** through another member of this family. [repo](https://github.com/sd88me/mpc-vst-machinedrum)
-- **Maschine MD-MM** (sid366) - fork of **Gearmulator MD/MM** (README). [repo](https://github.com/sid366/maschine-md-mm-combined)
+- **Maschine MD-MM** (sid366) - fork of **Maschine MD-MM (mo0kid)** (git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)). [repo](https://github.com/sid366/maschine-md-mm-combined)
+- **Maschine MD-MM (mo0kid)** (mo0kid) - fork of **Gearmulator MD/MM** (README: an independent fork of joelanders/gearmulator-md-mm). [repo](https://github.com/mo0kid/maschine-md-mm)
 - **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) - builds on **Gearmulator MD/MM** (README: grew out of joelanders' Machinedrum and Monomachine emulation). [repo](https://github.com/radekdymacz/mdmm)
 - **MoDule (MD Drums)** (c0remusic) - builds on **Gearmulator MD/MM** (README: MD Drums came from gearmulator-md-mm); builds on **Machinemodule for MPC OS** (README: Machinemodule by sd88me, the Machinedrum engine without its OS). [repo](https://github.com/c0remusic/MModule)
 
@@ -168,6 +170,13 @@ Devices: Digitakt II. [repo](https://github.com/heavylight-industries/keyframer-
 
 - **dt2-capicola (Capicola time stretch for STRETCH/REPITCH/SLICE/GRID)** (hy3na-k1ng) - builds on **Frame Lab (keyframer-lab)** (same Capicola keyframe engine by Heavylight Industries). [repo](https://github.com/hy3na-k1ng/dt2-capicola)
 - **dt2-machine-lab** (lalzart) - bundles **dt2-capicola (Capicola time stretch for STRETCH/REPITCH/SLICE/GRID)** (machines/capicola-reddit/upstream keeps its 66 files byte-exact). [repo](https://github.com/lalzart/dt2-machine-lab)
+
+## MASHUP (Digitakt) (ClaidArremer)
+
+Devices: Digitakt (MKI). [repo](https://github.com/ClaidArremer/digitakt-mashup)
+
+- **MASHUP (Octatrack)** (ClaidArremer) - variant of **MASHUP (Digitakt)** (README: MASHUP for Digitakt on the Octatrack); builds on **MOCKTRON (Octatrack)** (README: needs MOCKTRON in the same build; its DSP code mixes MASHUP in). [repo](https://github.com/ClaidArremer/octatrack-mashup)
+- **MOCKTRON (Octatrack)** (ClaidArremer) - linked to **MASHUP (Digitakt)** through another member of this family. [repo](https://github.com/ClaidArremer/octatrack-mocktron)
 
 ## screendump (jakobbak)
 
@@ -248,7 +257,7 @@ Drawn by GitHub from the lineage relations (fork, copy, port, variant, builds on
 
 <!-- relation-graph:start - generated by scripts/build.py from data/projects.yml, do not edit by hand -->
 
-147 entries with 166 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
+152 entries with 170 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
 
 ```mermaid
 flowchart LR
@@ -282,6 +291,7 @@ flowchart LR
     n_keyframer_lab["Frame Lab (keyframer-lab)<br/>AGPL"]:::copyleft
     n_gestalt_digitakt["GESTALT (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_glide_digitakt["GLIDE (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
+    n_mashup_digitakt["MASHUP (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_mezclando["Mezclando<br/>GPL-3.0-or-later"]:::copyleft
     n_play_dt["PLAY+ (Digitakt mk1)<br/>GPL-2.0-or-later"]:::copyleft
     n_playplus_ultra["PLAY+ ULTRA (Digitakt mk1)<br/>GPL-2.0-or-later"]:::copyleft
@@ -324,14 +334,17 @@ flowchart LR
   subgraph n_group_Octatrack["Octatrack"]
     n_acidtrack_modules["aCiDtRacK modules<br/>MIT"]:::permissive
     n_ems_octakit["ems-octakit<br/>not recorded"]:::none
+    n_octatrack_mashup["MASHUP (Octatrack)<br/>GPL-3.0"]:::copyleft
     n_midisc["midisc<br/>MIT"]:::permissive
     n_midisc_patcher["midisc-patcher<br/>not stated"]:::none
+    n_octatrack_mocktron["MOCKTRON (Octatrack)<br/>GPL-3.0"]:::copyleft
     n_octa_bt_pt["octa-bt-pt<br/>MIT"]:::permissive
     n_octa_panel["octa-panel<br/>MIT"]:::permissive
     n_octabam["octabam<br/>MIT"]:::permissive
     n_octabam2elemod["octabam2elemod<br/>not recorded"]:::none
     n_octalab["octalab<br/>CC BY-NC-SA 4.0 (text, docs, images; versions before 2026-09-27 MIT)"]:::permissive
     n_octamax["OCTAMAX<br/>not stated"]:::none
+    n_octatrack_octaseq["OCTASEQ<br/>GPL-3.0"]:::copyleft
     n_octatrack_manager["Octatrack Manager<br/>GPL-3.0"]:::copyleft
     n_octatrack_modules_radiohagen["Octatrack modules<br/>not recorded"]:::none
     n_octatrick["Octatrick<br/>MIT"]:::permissive
@@ -407,6 +420,7 @@ flowchart LR
     n_filter_plus["Filter+ (13 filter types)<br/>GPL-2.0-or-later"]:::copyleft
     n_gearmulator_md_mm["Gearmulator MD/MM<br/>GPL-3.0-only"]:::copyleft
     n_maschine_md_mm["Maschine MD-MM<br/>GPL-3.0"]:::copyleft
+    n_maschine_md_mm_upstream["Maschine MD-MM (mo0kid)<br/>GPL-3.0"]:::copyleft
     n_mdmm["MDMM<br/>not recorded"]:::none
     n_modwerk["Modwerk (formerly Octamod)<br/>GPL-3.0-or-later by default; backend (since 2026-10-09) and owner workflows and tools (since 2026-10-25) Elastic-2.0; SDK modules keep their own licences (MIT, GPL-2.0-or-later, GPL-2.0-only and others); GitHub shows NOASSERTION"]:::copyleft
     n_overwitch["Overwitch<br/>GPL-3.0-or-later"]:::copyleft
@@ -675,10 +689,18 @@ flowchart LR
   %% evidence: README: builds on octabam
   n_acidtrack_modules -- "builds on" --> n_octabam
   %% evidence: README
-  n_maschine_md_mm -- "fork of" --> n_gearmulator_md_mm
-  %% evidence: README
+  n_maschine_md_mm_upstream -- "fork of" --> n_gearmulator_md_mm
+  %% evidence: README: an independent fork of joelanders/gearmulator-md-mm
+  n_maschine_md_mm -- "fork of" --> n_maschine_md_mm_upstream
+  %% evidence: git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)
   n_rytm_rs -- "builds on" --> n_libanalogrytm
   %% evidence: README
+  n_octatrack_mashup -- "variant of" --> n_mashup_digitakt
+  %% evidence: README: MASHUP for Digitakt on the Octatrack
+  n_octatrack_mashup -- "builds on" --> n_octatrack_mocktron
+  %% evidence: README: needs MOCKTRON in the same build; its DSP code mixes MASHUP in
+  n_octatrack_octaseq -- "port of" --> n_digiseq_digitakt
+  %% evidence: README: brings DIGISEQ sequencer types to the Octatrack
   n_digitakt_pattern_editor_juce -- "port of" --> n_elk_herd
   %% evidence: README: format layer ported to C++ from elk-herd
   n_digitakt_reorder -- "builds on" --> n_elk_herd

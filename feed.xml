@@ -4,9 +4,57 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: SHAMPLE (Octatrack) (Mod, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octatrack-shample"/>
+    <id>https://70b185.github.io/Aggregat/#project-octatrack-shample</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An octabam module that records the Octatrack's main outputs to the card from bar to bar with FUNC + REC3.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: OCTASEQ (Mod, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octatrack-octaseq"/>
+    <id>https://70b185.github.io/Aggregat/#project-octatrack-octaseq</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An octabam module that brings DIGISEQ's sequencer types, an arp and a scale keyboard to the Octatrack's audio tracks.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: MOCKTRON (Octatrack) (Mod, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octatrack-mocktron"/>
+    <id>https://70b185.github.io/Aggregat/#project-octatrack-mocktron</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An octabam module that adds a master stage with EQ, drive and a soft-clip ceiling on the Octatrack's main outputs.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: MASHUP (Octatrack) (Mod, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octatrack-mashup"/>
+    <id>https://70b185.github.io/Aggregat/#project-octatrack-mashup</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An octabam module that plays beat-repeats, scrambles, rolls and backspins on the Octatrack's main outs from the trig keys.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DIGISLICE (Octatrack) (Mod, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octatrack-digislice"/>
+    <id>https://70b185.github.io/Aggregat/#project-octatrack-digislice</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An octabam module with a FLEX machine that plays sample chains the way the Digitakt's slice machine does.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Maschine MD-MM (mo0kid) (Emulator, Machinedrum, Monomachine)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=maschine-md-mm-upstream"/>
+    <id>https://70b185.github.io/Aggregat/#project-maschine-md-mm-upstream</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Digitakt II advanced-sequencer patcher (EN9T) (Mod, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=dt2-advanced-sequencer-patcher"/>
@@ -333,6 +381,14 @@
     <summary>Small mods for the Model:Samples, such as the project name on the main screen, longer sample names and a song mode.</summary>
   </entry>
   <entry>
+    <title>New in the catalogue: Ghostbreak (Tool, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=ghostbreak"/>
+    <id>https://70b185.github.io/Aggregat/#project-ghostbreak</id>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples.</summary>
+  </entry>
+  <entry>
     <title>Update 2026-11-25: 23 change reports folded, 1 repo added, 2 candidates, 1 ignored, I203-I214, SB38-SB41</title>
     <link href="https://github.com/70b185/Aggregat/commit/4cb9bb5420c90bb3c0b14a691e064eba1b1acb96"/>
     <id>https://70b185.github.io/Aggregat/#commit-4cb9bb5420c9</id>
@@ -401,58 +457,5 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: AMP+ (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=amp-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-amp-dt</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>AMP+, five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-23: 21 change reports folded, 6 repos added, 2 ignored, I189-I197, SB36</title>
-    <link href="https://github.com/70b185/Aggregat/commit/2e9444b49d18c54a00d6a6805240289da9f3b4e2"/>
-    <id>https://70b185.github.io/Aggregat/#commit-2e9444b49d18</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DigiGlide (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digiglide"/>
-    <id>https://70b185.github.io/Aggregat/#project-digiglide</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Digitone II mod in which a track holds a chord and its voices glide into the next chord.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-22: 17 change reports folded, 1 repo added, 1 ignored, I186-I188, O48, A90</title>
-    <link href="https://github.com/70b185/Aggregat/commit/ba5ace156d90f980e1f038ff59d23a40b90f4777"/>
-    <id>https://70b185.github.io/Aggregat/#commit-ba5ace156d90</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-21: 14 change reports folded, 1 repo moved, 6 set unreachable, 1 ignored, I172-I185, SB35, O46-O47, H66-H67, A84-A89</title>
-    <link href="https://github.com/70b185/Aggregat/commit/b3782b9407ed644b80666a0e04dc07198fe82913"/>
-    <id>https://70b185.github.io/Aggregat/#commit-b3782b9407ed</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: TRANSPOSE (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=transpose-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-transpose-dt</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Live transpose of a Digitakt mk1 track from an overlay, picked with the trig keys.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: T9-KeyScale (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=t9-keyscale"/>
-    <id>https://70b185.github.io/Aggregat/#project-t9-keyscale</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Makes track 9 of the Digitakt mk1 a key track that transposes other tracks, with a free scale remap.</summary>
   </entry>
 </feed>

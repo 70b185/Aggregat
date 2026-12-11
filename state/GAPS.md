@@ -18,7 +18,7 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | Entry | Stars | Missing |
 |---|---|---|
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 50 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 51 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |

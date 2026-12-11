@@ -56,6 +56,13 @@
     <summary>A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-11: fold 24 changed repos, add 6, promote ghostbreak</title>
+    <link href="https://github.com/70b185/Aggregat/commit/3458f1b788449308d703389354996b7521a25e66"/>
+    <id>https://70b185.github.io/Aggregat/#commit-3458f1b78844</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Digitakt II advanced-sequencer patcher (EN9T) (Mod, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=dt2-advanced-sequencer-patcher"/>
     <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer-patcher</id>
@@ -449,13 +456,5 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DN2 WISHES (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dn2-wishes"/>
-    <id>https://70b185.github.io/Aggregat/#project-dn2-wishes</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
   </entry>
 </feed>

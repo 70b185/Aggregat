@@ -953,7 +953,7 @@
  "de-pattern/dn2mk2": {
   "full_name": "De-Pattern/dn2mk2",
   "created": "2026-10-27",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "stars": 18,
   "forks": 3,
   "language": "HTML",
@@ -966,7 +966,7 @@
  "de-pattern/dn2mk2-firmware": {
   "full_name": "De-Pattern/dn2mk2-firmware",
   "created": "2026-10-28",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "stars": 32,
   "forks": 7,
   "language": "Python",
@@ -3127,7 +3127,7 @@
  "repeat98/modwerk": {
   "full_name": "repeat98/modwerk",
   "created": "2026-10-01",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "stars": 76,
   "forks": 213,
   "language": "Python",
@@ -4016,7 +4016,7 @@
  "zac-kyoti/octatrack-kyoti-fw": {
   "full_name": "Zac-Kyoti/octatrack-kyoti-fw",
   "created": "2026-09-01",
-  "pushed": "2026-12-09",
+  "pushed": "2026-12-11",
   "stars": 20,
   "forks": 5,
   "language": "Python",

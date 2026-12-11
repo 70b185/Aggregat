@@ -191,6 +191,7 @@ def own_rows(p):
     ms = p.get("own_mods") or []
     if not ms:
         return []
+    lib = p.get("library")
     pdev = p.get("devices") or []
     mdev = lambda m: m.get("devices") or pdev
     devs = [d for d in dev_order if any(d in mdev(m) for m in ms)] or pdev
@@ -205,7 +206,7 @@ def own_rows(p):
                                           "emulator" if ts["emulator"] else "not-stated")
     return [{"id": f"{p['id']}--own", "name": re.sub(r"\s*\(.*\)$", "", p["name"]) + " mods",
              "author": p.get("author"), "kind": "mod", "devices": devs, "status": p["status"],
-             "notes": f"{len(ms)} mods of its own: {body}", "tested": agg,
+             "notes": f"{len(ms)} {'of its ' + str(lib['modules']) + ' modules listed here' if lib else 'mods of its own'}: {body}", "tested": agg,
              "tested_note": None if len(used) == 1 else "; ".join(f"{TESTED[t]}: {', '.join(ts[t])}" for t in used),
              "contains": "; ".join(f"{m['name']}{' ' + m['version'] if m.get('version') else ''}: {m['what']} "
                                    f"[{TESTED.get(m.get('tested'), 'not stated')}]" for m in ms),
@@ -269,6 +270,14 @@ cut_new = max(str(_dt.date.fromisoformat(str(checked)) - _dt.timedelta(days=7)),
 new = [p for p in real if p["status"] != "unverified" and found(p) > cut_new]
 cnt = {p["id"]: sum(1 for q in real if any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or []))
        for p in inst}
+def loader_count(p):
+    """Catalogued mods that install through p; a platform with a counted library of its own shows that count first."""
+    lib = p.get("library")
+    if lib:
+        return f"{lib['modules']} in its library ({lib['counted']}); {cnt[p['id']]} catalogued here"
+    return cnt[p["id"]] or "-"
+
+
 mods = [GEN, "# Mods\n",
         "What you can put on an Elektron device today: mods, custom OS builds, and the loaders and patchers that build "
         "them from **your own** stock OS file. Nothing here is hosted by Aggregat; every link goes to the author.\n",
@@ -302,7 +311,7 @@ mods.append("\n## Loaders and platforms\n\nThese do not change the sound themsel
             "and the mods you pick and build the custom OS on your computer or in the browser.\n")
 mods.append("| Loader / platform | Devices | How it works | Mods listed here | Note | Tested | Updated | Links |\n"
             "|---|---|---|---|---|---|---|---|")
-mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)} | {devs(p)} | {short(p, 150)} | {cnt[p['id']] or '-'} | "
+mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)} | {devs(p)} | {short(p, 150)} | {loader_count(p)} | "
          f"{shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
          for p in sorted(inst, key=lambda q: (-cnt[q["id"]], q["name"].lower()))]
 mods.append("\n## What is inside the collections\n\nSome entries bundle many mods or modules. These are the "

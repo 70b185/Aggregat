@@ -151,6 +151,10 @@ def entry_page(p, devs, by_id):
             "<dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"]
     if p.get("features"):
         body += ["<h2>What it does</h2>", "<ul>" + "".join(f"<li>{escape(f)}</li>" for f in p["features"]) + "</ul>"]
+    if p.get("library"):
+        lib = p["library"]
+        body += [f"<p>Its own library holds <b>{lib['modules']} modules</b> (counted {escape(str(lib['counted']))}: "
+                 f"{escape(str(lib['how']))}).</p>"]
     if p.get("own_mods"):
         body += ["<h2>Mods it ships</h2>", "<ul>" + "".join(
             f"<li><b>{escape(str(m['name']))}</b>: {escape(str(m['what']))}"

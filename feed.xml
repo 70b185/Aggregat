@@ -4,9 +4,16 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>Daily update 2026-12-12: fold 16 changed repos, I329-I330, A145</title>
+    <link href="https://github.com/70b185/Aggregat/commit/370a6ccf601bf4c777e27997e42de75d8a81995d"/>
+    <id>https://70b185.github.io/Aggregat/#commit-370a6ccf601b</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: SHAMPLE (Octatrack) (Mod, Octatrack)</title>
     <link href="https://70b185.github.io/Aggregat/?p=octatrack-shample"/>
@@ -448,13 +455,5 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>PLAY+, nine new play modes for the ONESHOT machine of the Digitakt mk1.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Multitone (shared multi-boot kernel design for Digitone II firmwares) (Research, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=multitone"/>
-    <id>https://70b185.github.io/Aggregat/#project-multitone</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
   </entry>
 </feed>

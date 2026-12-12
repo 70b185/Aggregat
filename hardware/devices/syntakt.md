@@ -451,6 +451,10 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **A file id from a counter that only grows is not a stable sample name:** synfact's POOL record held `0x8000 | id` per position, the id from the HZFS catalogue's file counter. A deleted and re-uploaded sample got a new id, so the project showed MISSING for good; after a factory erase the counter restarts at 1, so an old project played whichever new sample got its old id, with no message. Core 2.14.0 stores positions 65-128 as the body CRC32 the catalogue already keeps (record version 2, the same 272 bytes; stock 1..64 are not stored) and binds each key to a file when the library is open. Costs 1,664 bytes of MAIN reserve (63,656 free); an older core reads a version 2 record as empty and writes that at its next save. `[doc]` (host tests)
 - **ARP 1.11.2 on a unit:** a heavy pattern with many arps went from 95 % to 93 % MAIN. `[hw]`
 
+## USB descriptor seen from WebUSB; mute offsets over SysEx (OS 1.42, 2026-12-11) {digikit-1212} {digi-roll-1212}
+- **The Syntakt's USB device is VID 0x1935, PID 0x104a**, one configuration: interfaces 0-3 audio, 4 MIDI streaming (bulk OUT 1 and IN 1, 512 bytes), 5 vendor class with one bulk OUT endpoint 2 and no IN endpoint, so replies come over SysEx. Chrome on macOS can claim interface 5 while the OS holds audio and MIDI. digikit's fast link moved 315 WAVs at about 1.5 MB/s against 199 KB/s over SysEx (the page's own rates). `[hw]`
+- **Global mute (CC94) is a big-endian 16-bit mask at project settings (0x64) +12..+13; pattern mute (CC110) is at working pattern 0x69 (27,136 bytes) +23199..+23200** (digi-roll-studio's protocol helpers; no live acceptance on a Syntakt yet). `[doc]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

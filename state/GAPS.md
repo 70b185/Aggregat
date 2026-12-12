@@ -18,7 +18,7 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | Entry | Stars | Missing |
 |---|---|---|
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 50 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 51 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
@@ -62,12 +62,12 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | [telos (elekloader OS)](../p/telos/) (`telos`) | 4 | install |
 | [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 4 | version, install |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
+| [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
 | [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
 | [model909](../p/model909/) (`model909`) | 3 | install |
 | [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (`octabam2elemod`) | 3 | licence |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
-| [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 2 | version |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
 | [DigiHalo](../p/digihalo/) (`digihalo`) | 2 | version |
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |

@@ -3295,6 +3295,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` (symptom) / `[doc]` (cause) {dn2-rift-1211}
 - **Rule:** A142
 
+### I329. A switch to another image stopped on the boot screen, and the next power-on refused it with HASH (octabam REMIX SWITCH, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam remixes with REMIX SWITCH, the developers' units, reported before 2026-12-11
+- **Seen:** after a switch to another image the unit stayed on the boot screen and needed a power cycle; switches between different images stopped far more often than a switch to the running image's own file. After the power cycle the flashed image's automatic switch was refused with STATUS `HASH`.
+- **Cause:** probable, not confirmed: a card read that returned wrong bytes without an error. The hash was taken over what was read, so a bad read was hashed and booted. Leftover DRAM from the previous image and random DRAM did not hang the target in the port.
+- **Fix:** v0.6.4 reads the file a second time and compares it with the stage (up to three tries, then `LAST SWITCH: CARD READ`), and arms the ColdFire watchdog for a target that disarms it in its boot, so a hung boot resets to the flashed image and shows `LAST SWITCH: HUNG`.
+- **Status:** fixed in a release (v0.6.4)
+- **Fix checked:** emulator
+- **Severity:** crash
+- **Evidence:** `[hw]` (symptom) / `[?]` (cause) {octabam-1212}
+- **Rule:** A6
+
+### I330. A stock-saved master COMPRESSOR turned MON on by itself and silenced MAIN (Modwerk SIDECHAIN_COMPRESSOR copy, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, a Modwerk build with the sidechain compressor module, a user's unit, reported 2026-12-09
+- **Seen:** a master COMPRESSOR switched its MON (key audition) on without a touch, and MAIN went silent.
+- **Cause:** the project held stock's page-2 defaults, with KEY 127 clamped to 8 at load; the module's page and DSP code tested only bit 0 of the MON byte, so stock's value 1 read as ON. The normaliser that turns stock values into the module's own ran only for KEY above 8, so it never fired. Every stock-saved COMPRESSOR also came up keyed from T8 and compressed far less than on stock.
+- **Fix:** KYOTI's module (FINAL 2026-12-10): only the module's own value 3 means ON, and KEY 8 with the other key fields at 0 is reset like KEY above 8 (KEY OFF). Confirmed on an MKI with the factory demo project. Modwerk's copy was not yet updated when read.
+- **Status:** fixed (KYOTI; Modwerk's copy open)
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {kyoti-1212}
+- **Rule:** A145
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

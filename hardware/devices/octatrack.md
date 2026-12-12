@@ -723,5 +723,11 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Per-track trig modes in a comment line:** Hteah's TRACK TRIG MODE stores all six modes as `#TRIG_MODES=12300456` in the project file (T1-T8; 0 none, 1 CHROMATIC, 2 SLOTS, 3 SLICES, 4 TRACKS, 5 QUICK MUTE, 6 DELAY CONTROL). Stock ignores comment lines, so the project still opens on a stock unit. FUNC + UP / DOWN are at `0x40051f18` / `0x40051f88`, track select at `0x40083c3a`. `[hw]` (MKI)
 - **The tempo is not an LFO destination on stock;** Modwerk's Tempo LFO adds TMPO (the tempo setting) and TSND (the running tempo) to LFO SETUP's PMTR list through the base's destination table; it ran on an MKII on 2026-12-06/07. `[hw]`
 
+## octabam v0.6.4: Part reads, the DELAY's cost, remix switch reads; Modwerk Keep (OS 1.40C, 2026-12-11) {octabam-1212} {modwerk-1212}
+- **The per-track dispatcher reads the playing Part from slow memory:** `0x4000d2a0` calls `0x400068e4` sixteen times a frame, which reads the Part at CS1 `0x100b14cf` (about 0.5 µs a read on a MKII); stock already keeps a copy in SRAM at `0x80000003`, which PART SRAM reads instead. `[doc]`
+- **Stock's DELAY routine runs every frame whatever the tracks' FX2** (level-6 eDMA chain, `jsr 0x400031a0` at `0x40004b12`) and costs about 45 µs a frame on a MKII, mostly tap reads, ring writes and their waits. `[hw]`
+- **A switch between images can stop on the boot screen,** probably after a card read that returned wrong bytes without an error; read a file twice and compare before booting it (I329). `[hw]` (symptom) / `[?]` (cause)
+- **A Modwerk Keep reaches the card only after STOP;** a power cycle before that loses it. `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

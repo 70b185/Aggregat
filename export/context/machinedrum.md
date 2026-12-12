@@ -127,6 +127,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A142** When a mod changes who owns a shared storage area, keep every entry older builds wrote until its data is safe, and test the switch from an old layout. [?] [emu] [hw]
 - **A143** On the SHARC+ (DT2/DN2), turn the branch predictor off around rarely run code that changes direction, or prove it safe on a unit. [hw]
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
+- **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 
 ## 3. Recovery and flashing
 

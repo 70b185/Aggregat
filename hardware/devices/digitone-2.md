@@ -346,5 +346,10 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Keep a master effect's state out of other areas' scratch** (RIFT v0.56): the drive's glide words sat past the sample scratch on the recorder's staged block, so input audio fed into it ([I328](../INCIDENTS.md#i328-a-buzz-on-everything-with-the-longhand-master-drive-on-even-at-knob-0-rift-v053-v055-digitone-ii)). RIFT's DSP image is 1 MiB, so TAPE (airwindows Tape into ClipSoftly) replaces LONGHAND rather than sitting beside it. `[hw]` / `[doc]`
 - **The frame guard's cushion measured** (dn2mk2, 2026-12-09, SHARC runner on a moving clock calibrated on the unit's silent frame): lowering the cushion from P/8 to 3P/32, as the MNMFX fork did, left 12-17 % fewer voices out on four busy passages and raised the mean load from about 0.75-0.78 P to 0.77-0.81 P, with no block over 0.95 P after the first. `[emu]`
 
+## dn2mk2 v0.96: MASTER TUNE word and the live-record step clear; mute offsets over SysEx (OS 1.11/1.12, 2026-12-11) {dn2mk2-1212} {digi-roll-1212}
+- **MASTER TUNE reaches the DSP as one word in tenths of a Hz** (440.0 = 4400). The ColdFire does not fold it into the note, so a machine that computes its own pitch must apply it: dn2mk2's Monomachine machines add 12·log2(word/4400) semitones (432.0 plays 31.8 cents low). `[emu]`
+- **Live recording clears each recorded step with stock's group clear** `0x40054850(obj, step, flag)`, which calls the setter `0x40054690(obj, step, mask, value)` five times; one call with the combined mask (0x7801, or (1, 1) then (0x7800, 0)) leaves the same pattern bytes. Callers return to `0x4005588a` and `0x4004523a`. OS 1.11. `[emu]`
+- **Global mute (CC94) is a big-endian 16-bit mask at project settings (dump type 0x64) +12..+13; pattern mute (CC110) is at working pattern (dump type 0x69, 89,088 bytes) +88804..+88805.** Read over SysEx by digi-roll-studio on a unit with OS 1.12. `[hw]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

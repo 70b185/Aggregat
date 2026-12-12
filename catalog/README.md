@@ -10,7 +10,7 @@ Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
 | [Digitakt II](digitakt-2.md) | 48 | 2 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 69 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 41 | 5 | 2 |
-| [Syntakt](syntakt.md) | 22 | 1 | 1 |
+| [Syntakt](syntakt.md) | 23 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 42 | 3 | 0 |
 | [Analog Rytm (MKI, MKII)](analog-rytm.md) | 35 | 2 | 0 |

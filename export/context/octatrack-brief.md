@@ -127,6 +127,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A142** When a mod changes who owns a shared storage area, keep every entry older builds wrote until its data is safe, and test the switch from an old layout. [?] [emu] [hw]
 - **A143** On the SHARC+ (DT2/DN2), turn the branch predictor off around rarely run code that changes direction, or prove it safe on a unit. [hw]
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
+- **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 
 ## 2. Rules that name the Octatrack (MKI, MKII)
 
@@ -183,7 +184,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 
 ## 5. What went wrong on real units
 
-143 incidents. The 49 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
+145 incidents. The 50 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
 
 - **I34** [no-boot] A startup change stalled at the logo after a long power-off. Fix: qualify startup changes after a long power-off. Fix checked: not-stated. Rules: A40.
 - **I272** [no-boot] A flag in .bss was zero in the port and not on the unit: BRAIN halted at every power-on (octabam, Octatrack). Fix: the flag, the length and the counters moved to `.data`; image B0 boots and loads that project on the same unit and card. octabam's C-unit builder now refuses `.bss` and common symbols, and BRAIN's … Fix checked: unit. Rules: A123.
@@ -234,7 +235,8 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **I297** [crash] A first bounce build called a stock routine that did nothing, and the unit restarted after UNDO (Modwerk Bounce In Place 0.1.0, Octatrack MKII). Fix: 0.1.1 writes the pattern record itself, to the working and the battery-backed copy, runs the machine change only when the machine byte changes, and waits for PLAY. In 0.4.0, 6 UNDOs over about 9 … Fix checked: unit. Rules: A134,A126.
 - **I315** [crash] A DSP effect build that matched the host model bit for bit stopped the DSP until a power cycle (Modwerk Grainbox cost-pass build, Octatrack MKII). Fix: a conservative rebuild (`808a2cdb`) with only the original register roles and instruction forms already shipped; it passed steps 1-11 on the unit and the author kept it on the flashed base. Fix checked: unit. Rules: A141.
 - **I318** [crash] BLACKPYRAMIDS 303 with eight DJ EQs stopped the sequencer on both cores (KYOTI V1.8BC, Octatrack). Fix: partial. Test image BC_SCIDLE3 (2026-12-08) skips the sidechain's per-core work while no compressor is keyed (the gated form renders bit for bit like the final in the emulator) and trims BP's voice … Fix checked: open. Rules: A65.
-- [audio] 34 more: I31, I33, I58, I60, I69, I72, I85, I86, I119, I158, I159, I164, I172, I174, I178, I204, I209, I238, I244, I256, I258, I278, I281, I282, I283, I296, I298, I300, I310, I311, I313, I320, I322, I324
+- **I329** [crash] A switch to another image stopped on the boot screen, and the next power-on refused it with HASH (octabam REMIX SWITCH, Octatrack). Fix: v0.6.4 reads the file a second time and compares it with the stage (up to three tries, then `LAST SWITCH: CARD READ`), and arms the ColdFire watchdog for a target that disarms it in its boot, so a … Fix checked: emulator. Rules: A6.
+- [audio] 35 more: I31, I33, I58, I60, I69, I72, I85, I86, I119, I158, I159, I164, I172, I174, I178, I204, I209, I238, I244, I256, I258, I278, I281, I282, I283, I296, I298, I300, I310, I311, I313, I320, I322, I324, I330
 - [function] 58 more: I6, I7, I32, I35, I75, I76, I78, I96, I100, I107, I120, I121, I122, I123, I124, I129, I130, I146, I148, I149, I154, I155, I165, I166, I167, I173, I175, I177, I179, I189, I192, I205, I207, I219, I220, I222, I223, I233, I234, I235, I236, I242, I243, I245, I249, I250, I264, I267, I268, I269, I301, I302, I305, I306, I309, I312, I314, I323
 - [none] 2 more: I117, I246
 

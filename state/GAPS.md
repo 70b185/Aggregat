@@ -21,27 +21,27 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | [Overtone](../p/overtone/) (`overtone`) | 51 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
+| [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 35 | install |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
-| [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 34 | install |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 33 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 32 | install |
 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 30 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 30 | install |
-| [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 25 | install |
+| [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 26 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 20 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 15 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
-| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 12 | install |
+| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 12 | version, install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 10 | base OS, install, licence |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |
 | [rytm-fw-re](../p/rytm-fw-re/) (`rytm-fw-re`) | 9 | licence |
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 8 | version, install |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 8 | install |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |

@@ -153,6 +153,10 @@ trace and an emulator watch of every SD command.
 - **Take the USB device off the bus before a software restart:** without it the controller stops with the device still attached, the host's hub sees a device that goes silent for the 3-4 s until the new boot starts USB, and behind a hub this has stalled the hub. core-a4mk2 0.13's `core_restart` clears USBINTR and USBCMD's Run/Stop bit (in device mode that drops the D+ pull-up, so the host sees a detach) and waits 100 ms on DMA timer 0 before the reset. `core_restart_now` and the OS upgrade's restart are unchanged. `[hw]` (hub stall as stated) / `[doc]` (fix) {elekloader-1206}
 - **CPUSHL by line address, not set and way:** drive-loader-a4mk2 up to 0.3 pushed the data cache with set-and-way operands, which push nothing to DDR on the MCF5441x (probed on a Rytm unit); 0.4 pushes every line of the used layout range and every site line by address. 0.4 not stated as run on an A4. `[hw]` (Rytm probe) / `[doc]` {elekloader-1206}
 
+## Mixer bytes over SysEx (MKII OS 1.56, 2026-12-11) {digi-roll-1212}
+- **Working dumps:** pattern request `0x6a`, kit `0x68`, project settings `0x6c`. A kit is 2,410 bytes (version 11) with four sounds of 350 bytes (version 6). Synth track levels are the coarse bytes at kit +20/+22/+24/+26 (CC95 on the track channel); pan is sound +124, 0-127, centre 64 (CC10). `[hw]`
+- **Track mutes are bits 0-5 (synth 1-4, FX, CV) of decoded project settings +13** (366 bytes, version 6); CC94 1 mutes, 0 unmutes, and a FUNC+track toggle on the unit flips the same bit. Checked on a unit by digi-roll-studio. `[hw]`
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

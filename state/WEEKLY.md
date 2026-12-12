@@ -84,7 +84,7 @@ News from catalogued projects
   https://70b185.github.io/Aggregat/p/modwerk/
 - DN2 mk2 Mod (dn2mk2-firmware) (mod, Digitone II), 2026-12-09: v0.93 frees page-code room by moving the slide memory and adds a heap trap to every gate run, after the USB MULTI test build crashed at power-on.
   https://70b185.github.io/Aggregat/p/dn2mk2/
-- digi-roll-studio (editor, Digitakt II, Digitone II, Analog Four / Analog Keys), 2026-12-09: a working mixer reads level, pan and pattern mute from a Digitone II or Syntakt.
+- digi-roll-studio (editor, Digitakt II, Digitone II, Analog Four / Analog Keys and 1 more), 2026-12-09: a working mixer reads level, pan and pattern mute from a Digitone II or Syntakt.
   https://70b185.github.io/Aggregat/p/digi-roll-studio/
 - OT Kyoti FW (mod, Octatrack), 2026-12-08: on the author's unit, BLKPYRAMD in V1.8BC stops the sequencer on either core once an eighth DJ EQ is added (seven are fine).
   https://70b185.github.io/Aggregat/p/octatrack-kyoti-fw/

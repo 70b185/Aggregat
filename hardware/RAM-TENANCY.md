@@ -443,6 +443,14 @@ MEMORY page does not show the loss.
 | `0x80007c44` | ? | stock | delay return, written each block, read by the return mixer in the next block | 1.74 | `[emu]` {modwerk-1203} |
 | `0x8000fb98` | ? | stock | live FX words (2 B per word, locks applied) | 1.74 | `[hw]` {modwerk-1203} |
 
+## Analog Rytm MKII eMMC (`analog-rytm`)
+
+Not RAM: byte offsets on the Rytm MKII's eMMC, OS 1.74, from elekloader's documentation.
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x0a23e000` | `0x0f400000` | elekloader (core-ar2 0.29) | cold blobs: 130 areas of 1,288 sectors (128 project slots, then one beside each working-state slot), above the Drive Loader's mods store and below the working states | 1.74 | `[doc]` {elekloader-1212} |
+
 ## Syntakt MAIN DDR (`syntakt`)
 
 OS 1.42, from digikit's static reading (2026-11-18). The reset clears `0x4033a000-0x45566490`; nothing above it.

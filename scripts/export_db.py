@@ -251,7 +251,7 @@ for p in plist:
     owner, gm = gh_meta(p.get("repo"))
     prow.append({
         "id": p["id"], "name": p["name"], "summary": p.get("summary"), "author": p.get("author"), "kind": p["kind"],
-        "list": ",".join(dict.fromkeys([p.get("list") or KIND_LIST.get(p["kind"]) or ""] + list(p.get("also_lists") or []))).strip(","), "own_mods": json.dumps(p.get("own_mods") or []), "devices": ",".join(p.get("devices") or []),
+        "list": ",".join(dict.fromkeys([p.get("list") or KIND_LIST.get(p["kind"]) or ""] + list(p.get("also_lists") or []))).strip(","), "own_mods": json.dumps(p.get("own_mods") or []), "library": json.dumps(p.get("library") or {}), "devices": ",".join(p.get("devices") or []),
         "repo": p.get("repo"), "license": p.get("license"), "status": p.get("status"), "base_os": p.get("base_os"),
         "version": p.get("version"), "last_activity": str(p.get("last_activity") or ""),
         "tested": p.get("tested"), "tested_note": p.get("tested_note"), "install": p.get("install"),

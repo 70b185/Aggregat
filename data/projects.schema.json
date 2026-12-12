@@ -57,6 +57,11 @@
             }
           }
         },
+        "library": {
+          "description": "How many modules the platform's own library holds, counted from its repo (own_mods may list only some)",
+          "type": "object", "required": ["modules", "counted", "how"], "additionalProperties": false,
+          "properties": {"modules": {"type": "integer", "minimum": 1}, "counted": {"type": "string"}, "how": {"type": "string"}}
+        },
         "own_mods": {
           "type": "array",
           "items": {

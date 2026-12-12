@@ -4,16 +4,9 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
-  <entry>
-    <title>Daily update 2026-12-12: fold 16 changed repos, I329-I330, A145</title>
-    <link href="https://github.com/70b185/Aggregat/commit/370a6ccf601bf4c777e27997e42de75d8a81995d"/>
-    <id>https://70b185.github.io/Aggregat/#commit-370a6ccf601b</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
   <entry>
     <title>New in the catalogue: SHAMPLE (Octatrack) (Mod, Octatrack)</title>
     <link href="https://70b185.github.io/Aggregat/?p=octatrack-shample"/>
@@ -66,6 +59,13 @@
     <title>Daily update 2026-12-11: fold 24 changed repos, add 6, promote ghostbreak</title>
     <link href="https://github.com/70b185/Aggregat/commit/3458f1b788449308d703389354996b7521a25e66"/>
     <id>https://70b185.github.io/Aggregat/#commit-3458f1b78844</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Modwerk: show its library count (150 modules) beside the catalogued mods</title>
+    <link href="https://github.com/70b185/Aggregat/commit/0a9ae2c472f19a745c59f3f2455c37177d294456"/>
+    <id>https://70b185.github.io/Aggregat/#commit-0a9ae2c472f1</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -380,13 +380,6 @@
     <summary>A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-26: 13 change reports folded, 2 repos added, 4 candidates, I215-I226, SB42, A95-A99</title>
-    <link href="https://github.com/70b185/Aggregat/commit/dbebc7b600366d0a8c4dcb8513161b22471684b9"/>
-    <id>https://70b185.github.io/Aggregat/#commit-dbebc7b60036</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: Elektron Model:Samples mods (Yan Hugman) (Mod, Model:Samples)</title>
     <link href="https://70b185.github.io/Aggregat/?p=ms-mods-yanhugman"/>
     <id>https://70b185.github.io/Aggregat/#project-ms-mods-yanhugman</id>
@@ -403,13 +396,6 @@
     <summary>A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples.</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-25: 23 change reports folded, 1 repo added, 2 candidates, 1 ignored, I203-I214, SB38-SB41</title>
-    <link href="https://github.com/70b185/Aggregat/commit/4cb9bb5420c90bb3c0b14a691e064eba1b1acb96"/>
-    <id>https://70b185.github.io/Aggregat/#commit-4cb9bb5420c9</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: VILNIS (west coast machine) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=vilnis"/>
     <id>https://70b185.github.io/Aggregat/#project-vilnis</id>
@@ -424,13 +410,6 @@
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="project"/>
     <summary>UNDERTONE, a subharmonic machine for the Digitakt mk1: two oscillators with two subharmonics each.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-24: 20 change reports folded, 3 repos added (1 from candidates), 3 ignored, I198-I202, SB37</title>
-    <link href="https://github.com/70b185/Aggregat/commit/259e2f8de7e400911c4508d3db5adfac88b88f42"/>
-    <id>https://70b185.github.io/Aggregat/#commit-259e2f8de7e4</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
   <entry>
     <title>New in the catalogue: Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier) (Mod, Syntakt)</title>
@@ -455,5 +434,29 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>PLAY+, nine new play modes for the ONESHOT machine of the Digitakt mk1.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Multitone (shared multi-boot kernel design for Digitone II firmwares) (Research, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=multitone"/>
+    <id>https://70b185.github.io/Aggregat/#project-multitone</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DN2 WISHES (Mod, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dn2-wishes"/>
+    <id>https://70b185.github.io/Aggregat/#project-dn2-wishes</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: AMP+ (Digitakt mk1) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=amp-dt"/>
+    <id>https://70b185.github.io/Aggregat/#project-amp-dt</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>AMP+, five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1.</summary>
   </entry>
 </feed>

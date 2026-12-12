@@ -20,6 +20,8 @@
   const isLoader = p => p.kind === "loader" || (isMod(p) && p.kind === "tool");
   // mods a loader or platform ships itself (projects.yml own_mods), stored as a JSON list
   const own = p => { try { return JSON.parse(p.own_mods || "[]"); } catch (e) { return []; } };
+  // how many modules a platform's own library holds, counted from its repo (projects.yml library); null if not counted
+  const lib = p => { try { const l = JSON.parse(p.library || "{}"); return l.modules ? l : null; } catch (e) { return null; } };
   // what the mod does, in a few points read from its README (projects.yml features), stored as a JSON list
   const feats = p => { try { return JSON.parse(p.features || "[]"); } catch (e) { return []; } };
   const TESTED = {"unit": "yes, on a unit", "partly": "partly", "emulator": "emulator only", "not-stated": "not stated"};
@@ -39,7 +41,7 @@
       const used = T_ORDER.filter(t => ts[t].length);
       const tested = used.length === 1 ? used[0] : ts.unit.length || ts.partly.length ? "partly" : ts.emulator.length ? "emulator" : "not-stated";
       return {id: `${p.id}--own`, name: p.name.replace(/\s*\(.*\)$/, "") + " mods", author: p.author, kind: "mod", list: "mods",
-        devices: devs.join(","), status: p.status, notes: `${ms.length} mods of its own: ${body}`, tested,
+        devices: devs.join(","), status: p.status, notes: `${ms.length} ${lib(p) ? `of its ${lib(p).modules} modules listed here` : "mods of its own"}: ${body}`, tested,
         tested_note: used.length === 1 ? "" : used.map(t => `${TESTED[t]}: ${ts[t].join(", ")}`).join("; "),
         contains: ms.map(m => `${m.name}${m.version ? " " + m.version : ""}: ${m.what} [${TESTED[m.tested] || "not stated"}]`).join("; "),
         base_os: "", last_activity: p.last_activity, pushed: p.pushed, first_seen: p.first_seen, links: "{}",
@@ -148,7 +150,7 @@
       <h2 class="md-h">Loaders and platforms <span>pick one to see its mods</span></h2>
       <div class="md-loaders">
         ${ls.map(l => `<button class="md-ld${S.via === l.id ? " on" : ""}" data-v="${esc(l.id)}" title="${esc(l.summary || short(l.notes, 220))}">
-          <b>${esc(short(l.name, 48))}</b><span>${loaderCount(l.id)} ${loaderCount(l.id) === 1 ? "mod" : "mods"} · ${esc(devSummary(l))}</span></button>`).join("")}
+          <b>${esc(short(l.name, 48))}</b><span>${lib(l) ? `${lib(l).modules} in its library, ${loaderCount(l.id)} listed here` : `${loaderCount(l.id)} ${loaderCount(l.id) === 1 ? "mod" : "mods"}`} · ${esc(devSummary(l))}</span></button>`).join("")}
       </div>
       ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}
         (their mods are not catalogued one by one; see each page)</p>` : ""}

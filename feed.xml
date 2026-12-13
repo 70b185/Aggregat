@@ -24,6 +24,13 @@
     <summary>Python scripts that turn drum-kit WAVs into named, tagged Digitakt Sounds (.dtsnd) and print a kit map.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-13: fold 10 changed repos, add 2, I331</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2fef85ba9b6821c4d755b77eedbbb57ab15cce00"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2fef85ba9b68</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-12: fold 16 changed repos, I329-I330, A145</title>
     <link href="https://github.com/70b185/Aggregat/commit/370a6ccf601bf4c777e27997e42de75d8a81995d"/>
     <id>https://70b185.github.io/Aggregat/#commit-370a6ccf601b</id>
@@ -447,12 +454,5 @@
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="project"/>
     <summary>UNDERTONE, a subharmonic machine for the Digitakt mk1: two oscillators with two subharmonics each.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-11-24: 20 change reports folded, 3 repos added (1 from candidates), 3 ignored, I198-I202, SB37</title>
-    <link href="https://github.com/70b185/Aggregat/commit/259e2f8de7e400911c4508d3db5adfac88b88f42"/>
-    <id>https://70b185.github.io/Aggregat/#commit-259e2f8de7e4</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

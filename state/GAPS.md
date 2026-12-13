@@ -25,7 +25,7 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 33 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
-| [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 30 | install |
+| [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 31 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 30 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 26 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
@@ -51,8 +51,8 @@ As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unver
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
 | [digigrain](../p/digigrain/) (`digigrain`) | 6 | version, licence |
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |
+| [DigiRust](../p/digirust/) (`digirust`) | 6 | install |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
-| [DigiRust](../p/digirust/) (`digirust`) | 5 | install |
 | [OType](../p/otype/) (`otype`) | 5 | version, install |
 | [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install, licence |
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) (`rytm-mk1-mods-hugz202`) | 5 | version, install |

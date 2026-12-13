@@ -24,6 +24,13 @@
     <summary>Python scripts that turn drum-kit WAVs into named, tagged Digitakt Sounds (.dtsnd) and print a kit map.</summary>
   </entry>
   <entry>
+    <title>Modwerk: Digitakt II closed beta, 14 effects as own_mods, access field</title>
+    <link href="https://github.com/70b185/Aggregat/commit/639999d538a44752a0022a9005700b14d6d820c2"/>
+    <id>https://70b185.github.io/Aggregat/#commit-639999d538a4</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-13: fold 10 changed repos, add 2, I331</title>
     <link href="https://github.com/70b185/Aggregat/commit/2fef85ba9b6821c4d755b77eedbbb57ab15cce00"/>
     <id>https://70b185.github.io/Aggregat/#commit-2fef85ba9b68</id>
@@ -338,13 +345,6 @@
     <category term="update"/>
   </entry>
   <entry>
-    <title>Update 2026-11-29: 13 change reports folded, 1 repo revived and moved, 1 ignored, 1 candidate, I255-I262, H71, A113-A116</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f761dcd86f6ea0ad85d79c631255b029853f79a5"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f761dcd86f6e</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>Forum watch: it starts with the merge on 2026-11-29</title>
     <link href="https://github.com/70b185/Aggregat/commit/534d41fa384fbe904687b64a1f9a977ea177cc7d"/>
     <id>https://70b185.github.io/Aggregat/#commit-534d41fa384f</id>
@@ -359,23 +359,9 @@
     <category term="update"/>
   </entry>
   <entry>
-    <title>Update 2026-11-28: 14 change reports folded, 1 repo ignored, 2 set unreachable, I241-I254, SB45-SB46, O51-O53, H68-H70, A105-A112</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f2bfd78d71616ed76355f73ec3c60b41522487dd"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f2bfd78d7161</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>Catalog: fill 70 empty licence fields from each repo's licence file (2026-11-27)</title>
     <link href="https://github.com/70b185/Aggregat/commit/7e9d88851f9b544e6ee4a91d5c06576304b9b954"/>
     <id>https://70b185.github.io/Aggregat/#commit-7e9d88851f9b</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-27: 14 change reports folded, no new repos, I227-I240, SB43-SB44, A100-A104</title>
-    <link href="https://github.com/70b185/Aggregat/commit/7dac9c20bd089ef434acf3a03669391efc6d23e3"/>
-    <id>https://70b185.github.io/Aggregat/#commit-7dac9c20bd08</id>
     <updated>2026-11-27T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -410,13 +396,6 @@
     <summary>A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-26: 13 change reports folded, 2 repos added, 4 candidates, I215-I226, SB42, A95-A99</title>
-    <link href="https://github.com/70b185/Aggregat/commit/dbebc7b600366d0a8c4dcb8513161b22471684b9"/>
-    <id>https://70b185.github.io/Aggregat/#commit-dbebc7b60036</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: Elektron Model:Samples mods (Yan Hugman) (Mod, Model:Samples)</title>
     <link href="https://70b185.github.io/Aggregat/?p=ms-mods-yanhugman"/>
     <id>https://70b185.github.io/Aggregat/#project-ms-mods-yanhugman</id>
@@ -433,13 +412,6 @@
     <summary>A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples.</summary>
   </entry>
   <entry>
-    <title>Update 2026-11-25: 23 change reports folded, 1 repo added, 2 candidates, 1 ignored, I203-I214, SB38-SB41</title>
-    <link href="https://github.com/70b185/Aggregat/commit/4cb9bb5420c90bb3c0b14a691e064eba1b1acb96"/>
-    <id>https://70b185.github.io/Aggregat/#commit-4cb9bb5420c9</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: VILNIS (west coast machine) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=vilnis"/>
     <id>https://70b185.github.io/Aggregat/#project-vilnis</id>
@@ -454,5 +426,37 @@
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="project"/>
     <summary>UNDERTONE, a subharmonic machine for the Digitakt mk1: two oscillators with two subharmonics each.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier) (Mod, Syntakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=syntakt-project-bengleg"/>
+    <id>https://70b185.github.io/Aggregat/#project-syntakt-project-bengleg</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Syntakt mods built on SyntHack OS: a freeze and beat repeat on the delay, a DJ filter and a drive rectifier.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: SynPat (Syntakt pattern manager) (Tool, Syntakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=synpat"/>
+    <id>https://70b185.github.io/Aggregat/#project-synpat</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Copies patterns and their kits between Syntakt projects and backs up projects over USB MIDI.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: PLAY+ (Digitakt mk1) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=play-dt"/>
+    <id>https://70b185.github.io/Aggregat/#project-play-dt</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>PLAY+, nine new play modes for the ONESHOT machine of the Digitakt mk1.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Multitone (shared multi-boot kernel design for Digitone II firmwares) (Research, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=multitone"/>
+    <id>https://70b185.github.io/Aggregat/#project-multitone</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
   </entry>
 </feed>

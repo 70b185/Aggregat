@@ -407,7 +407,7 @@ meta = {"checked": checked, "generator": "scripts/export_db.py",
 # mods a loader or platform ships itself (projects.yml own_mods); projects[].own_mods keeps them per entry too
 own_mods = [{"platform": p["id"], "name": m["name"], "author": m.get("author") or p.get("author"),
              "devices": ",".join(m.get("devices") or p.get("devices") or []), "version": m.get("version"),
-             "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"),
+             "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"), "access": m.get("access"),
              "what": m.get("what")} for p in plist for m in p.get("own_mods") or []]
 TABLES = {
     "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "own_mods": own_mods, "rules": rules,

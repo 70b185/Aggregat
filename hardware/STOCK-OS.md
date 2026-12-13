@@ -16,7 +16,7 @@ Elektron released Digitakt II 1.17, Digitone II 1.12 and Syntakt 1.42 on the sam
 | OS needed | Project | Use | Also accepts | Since | Note |
 |---|---|---|---|---|---|
 | 1.17 | [elekloader](../p/elekloader/) | patch | - | 2026-10-04 (3 days after the release) |  |
-| 1.17 | [Modwerk (formerly Octamod)](../p/modwerk/) | patch | - | 2026-10-10 (9 days after the release) | preview; downloads off |
+| 1.17 | [Modwerk (formerly Octamod)](../p/modwerk/) | patch | - | 2026-10-10 (9 days after the release) | closed beta since 2026-12-11 (sign-up needed); before that a preview with downloads off |
 | 1.17 | [digikit](../p/digikit/) | analysis | 1.16, 1.15C | 2026-10-13 (12 days after the release) | emulator and toolkit |
 | 1.17 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) | patch | 1.16 | 2026-10-17 (16 days after the release) | started on 1.16 on 2026-10-14 |
 | 1.17 | [macro-mode (digi_macro)](../p/digi-macro/) | patch | - | started on it (2026-10-28) |  |

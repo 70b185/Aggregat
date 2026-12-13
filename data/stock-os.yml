@@ -36,7 +36,7 @@ devices:
         other_note: "digikit's tools/firmware/authcode.py lists this other value for the same file name, in a note about reproducing the signed trailer; its own firmware README gives the value above. Not resolved."
     support:
       - {id: elekloader, use: patch, os: ["1.17"], ported: 2026-10-04, evidence: "commit 827bc68 \"The Digitakt II (OS 1.17): sealed builds, core-dt2 and an example mod\""}
-      - {id: modwerk, use: patch, os: ["1.17"], ported: 2026-10-10, evidence: "commit d6395f87 \"Wire Digitakt II 1.17 build preview\" (merged in #402)", note: "preview; downloads off"}
+      - {id: modwerk, use: patch, os: ["1.17"], ported: 2026-10-10, evidence: "commit d6395f87 \"Wire Digitakt II 1.17 build preview\" (merged in #402)", note: "closed beta since 2026-12-11 (sign-up needed); before that a preview with downloads off"}
       - {id: digikit, use: analysis, os: ["1.17", "1.16", "1.15C"], ported: 2026-10-13, evidence: "commit f75da50b \"Onboard DT2 1.17 and DN2 1.12\"", note: "emulator and toolkit"}
       - {id: digitakt-ii-research, use: patch, os: ["1.17", "1.16"], ported: 2026-10-17, evidence: "commit 141a7df \"Add Digitakt II OS 1.17 builder support\"", note: "started on 1.16 on 2026-10-14"}
       - {id: digitakt2-perform, use: patch, os: ["1.17"], evidence: "first commit 2026-10-05"}

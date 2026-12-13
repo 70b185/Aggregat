@@ -41,7 +41,7 @@
       const used = T_ORDER.filter(t => ts[t].length);
       const tested = used.length === 1 ? used[0] : ts.unit.length || ts.partly.length ? "partly" : ts.emulator.length ? "emulator" : "not-stated";
       return {id: `${p.id}--own`, name: p.name.replace(/\s*\(.*\)$/, "") + " mods", author: p.author, kind: "mod", list: "mods",
-        devices: devs.join(","), status: p.status, notes: `${ms.length} ${lib(p) ? `of its ${lib(p).modules} modules listed here` : "mods of its own"}: ${body}`, tested,
+        devices: devs.join(","), status: p.status, notes: `${ms.length} ${lib(p) ? `listed here (${lib(p).modules} in its library; drafts count extra)` : "mods of its own"}: ${body}`, tested,
         tested_note: used.length === 1 ? "" : used.map(t => `${TESTED[t]}: ${ts[t].join(", ")}`).join("; "),
         contains: ms.map(m => `${m.name}${m.version ? " " + m.version : ""}: ${m.what} [${TESTED[m.tested] || "not stated"}${m.access === "beta" ? "; closed beta" : ""}]`).join("; "),
         base_os: "", last_activity: p.last_activity, pushed: p.pushed, first_seen: p.first_seen, links: "{}",

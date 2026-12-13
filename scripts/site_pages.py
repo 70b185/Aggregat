@@ -159,7 +159,8 @@ def entry_page(p, devs, by_id):
         body += ["<h2>Mods it ships</h2>", "<ul>" + "".join(
             f"<li><b>{escape(str(m['name']))}</b>: {escape(str(m['what']))}"
             + (f' <span class="m">({escape(TESTED[m["tested"]])})</span>' if m.get("tested") else "")
-            + (' <span class="m">(closed beta, sign-up needed)</span>' if m.get("access") == "beta" else "") + "</li>"
+            + (' <span class="m">(closed beta, sign-up needed)</span>' if m.get("access") == "beta" else "")
+            + (f' <span class="m">(from <a href="../{escape(m["origin"])}/">{escape(m["origin"])}</a>)</span>' if m.get("origin") else "") + "</li>"
             for m in p["own_mods"]) + "</ul>"]
     if p.get("contains"):
         body += ["<h2>Contains</h2>", f"<p>{escape(short(p['contains'], 900))}</p>"]

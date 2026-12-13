@@ -24,6 +24,13 @@
     <summary>Python scripts that turn drum-kit WAVs into named, tagged Digitakt Sounds (.dtsnd) and print a kit map.</summary>
   </entry>
   <entry>
+    <title>Modwerk: Digitakt II closed beta, 14 effects as own_mods, access field</title>
+    <link href="https://github.com/70b185/Aggregat/commit/639999d538a44752a0022a9005700b14d6d820c2"/>
+    <id>https://70b185.github.io/Aggregat/#commit-639999d538a4</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-13: fold 10 changed repos, add 2, I331</title>
     <link href="https://github.com/70b185/Aggregat/commit/2fef85ba9b6821c4d755b77eedbbb57ab15cce00"/>
     <id>https://70b185.github.io/Aggregat/#commit-2fef85ba9b68</id>
@@ -451,13 +458,5 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DN2 WISHES (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dn2-wishes"/>
-    <id>https://70b185.github.io/Aggregat/#project-dn2-wishes</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
   </entry>
 </feed>

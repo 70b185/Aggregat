@@ -179,7 +179,7 @@
       ${p.summary ? `<p class="pj-sum">${esc(p.summary)}</p>` : ""}
       <div class="text pj-notes">${md(p.notes, "data/projects.yml")}</div>
       ${p.contains ? `<h3>What is inside</h3><p class="text">${esc(p.contains)}</p>` : ""}
-      ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}</span></li>`).join("")}</ul>` : ""}
+      ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}${m.origin ? "; from " + esc(m.origin) : ""}</span></li>`).join("")}</ul>` : ""}
       <dl class="pj-kv">${kv.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
       ${rel.length ? `<h3>Related entries</h3><ul>${rel.join("")}</ul>` : ""}
       ${inMods || p.kind === "loader" ? `<div class="cm-card"><h3>Before you flash</h3>

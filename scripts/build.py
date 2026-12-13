@@ -206,7 +206,7 @@ def own_rows(p):
                                           "emulator" if ts["emulator"] else "not-stated")
     return [{"id": f"{p['id']}--own", "name": re.sub(r"\s*\(.*\)$", "", p["name"]) + " mods",
              "author": p.get("author"), "kind": "mod", "devices": devs, "status": p["status"],
-             "notes": f"{len(ms)} {'of its ' + str(lib['modules']) + ' modules listed here' if lib else 'mods of its own'}: {body}", "tested": agg,
+             "notes": f"{len(ms)} {'listed here (' + str(lib['modules']) + ' in its library; drafts count extra)' if lib else 'mods of its own'}: {body}", "tested": agg,
              "tested_note": None if len(used) == 1 else "; ".join(f"{TESTED[t]}: {', '.join(ts[t])}" for t in used),
              "contains": "; ".join(f"{m['name']}{' ' + m['version'] if m.get('version') else ''}: {m['what']} "
                                    f"[{TESTED.get(m.get('tested'), 'not stated')}{'; closed beta' if m.get('access') == 'beta' else ''}]" for m in ms),

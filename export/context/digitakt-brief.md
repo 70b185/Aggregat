@@ -177,7 +177,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
 - **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
 - **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
-- **AMP+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+) https://github.com/JohanStache/amp-dt
+- **AMP+ (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+) https://github.com/JohanStache/amp-dt
 - **Digi CMI** (mod, tested: partly, base OS Digitakt mk1 OS 1.54 (1.53 untested); elekloader core 4.3 …) https://github.com/neutronrabbit/digicmi
 - **digi1_mods** (mod, tested: partly, base OS Digitakt mk1 OS 1.53) https://github.com/gdeo607/digi1_mods
 - **DigiARCADE (games)** (mod, tested: not-stated, base OS Digitakt MKI OS 1.54 only; elekloader core 4.4 and …) https://github.com/ceredmeat/DigiArcade

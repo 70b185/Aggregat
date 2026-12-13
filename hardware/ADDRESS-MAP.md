@@ -1702,7 +1702,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc0cc024` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitone-2-internals.md:119](../hardware/devices/digitone-2-internals.md#L119) More from dnfw's notes (read 2026-11-02)<br>[hw] [digitone-2-os111-reference.md:33](../hardware/devices/digitone-2-os111-reference.md#L33) Free memory |
 
-## Syntakt (586 addresses)
+## Syntakt (594 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1759,28 +1759,35 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400004e8` | [doc] [syntakt.md:73](../hardware/devices/syntakt.md#L73) Memory map of CPU #1 (OS 1.41)<br>[?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]` |
 | `0x4000053e` | [?] [doc] [syntakt.md:239](../hardware/devices/syntakt.md#L239) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4000055a` | [doc] [syntakt.md:273](../hardware/devices/syntakt.md#L273) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
-| `0x40000934` | [emu] [syntakt.md:221](../hardware/devices/syntakt.md#L221) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[emu] [syntakt.md:394](../hardware/devices/syntakt.md#L394) digikit: native machines on the voice CPU (OS 1.42, emulator, 2026-11-26/30)<br>[doc] [syntakt.md:76](../hardware/devices/syntakt.md#L76) Audio path |
-| `0x40000978` | [doc] [hw] [syntakt.md:421](../hardware/devices/syntakt.md#L421) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) |
-| `0x400009e8` | [doc] [hw] [syntakt.md:421](../hardware/devices/syntakt.md#L421) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) |
+| `0x40000934` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12)<br>[emu] [syntakt.md:221](../hardware/devices/syntakt.md#L221) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[emu] [syntakt.md:394](../hardware/devices/syntakt.md#L394) digikit: native machines on the voice CPU (OS 1.42, emulator, 2026-11-26/30)<br>[doc] [syntakt.md:76](../hardware/devices/syntakt.md#L76) Audio path |
+| `0x40000978` | [doc] [hw] [syntakt.md:421](../hardware/devices/syntakt.md#L421) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04)<br>[emu] [syntakt.md:460](../hardware/devices/syntakt.md#L460) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
+| `0x400009e8` | [doc] [hw] [syntakt.md:421](../hardware/devices/syntakt.md#L421) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04)<br>[emu] [syntakt.md:460](../hardware/devices/syntakt.md#L460) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
+| `0x40000a34` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
+| `0x40000a36` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x40000a72` | [doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
+| `0x40000a94` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
+| `0x40000abc` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x40000d06` | [emu] [syntakt.md:196](../hardware/devices/syntakt.md#L196) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40000fba` | [emu] [syntakt.md:196](../hardware/devices/syntakt.md#L196) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4000106e` | [emu] [syntakt.md:394](../hardware/devices/syntakt.md#L394) digikit: native machines on the voice CPU (OS 1.42, emulator, 2026-11-26/30) |
 | `0x40001070` | [doc] [syntakt.md:89](../hardware/devices/syntakt.md#L89) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]`<br>[doc] [syntakt.md:268](../hardware/devices/syntakt.md#L268) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[untagged] [syntakt.md:39](../hardware/devices/syntakt.md#L39) Platform: two ColdFires, an FPGA, an analog mixer (SyntHack OS docs, OS 1.41) |
 | `0x400010d0` | [doc] [syntakt.md:402](../hardware/devices/syntakt.md#L402) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
 | `0x400010da` | [doc] [syntakt.md:402](../hardware/devices/syntakt.md#L402) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
+| `0x4000112c` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12)<br>[emu] [syntakt.md:460](../hardware/devices/syntakt.md#L460) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x40001476` | [doc] [hw] [syntakt.md:422](../hardware/devices/syntakt.md#L422) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) |
 | `0x40001640` | [?] [doc] [syntakt.md:239](../hardware/devices/syntakt.md#L239) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x4000168e` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x40001792` | [?] [doc] [syntakt.md:239](../hardware/devices/syntakt.md#L239) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x400019d6` | [doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
+| `0x400019d6` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12)<br>[doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
 | `0x40001d28` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40001d5e` | [emu] [hw] [syntakt.md:259](../hardware/devices/syntakt.md#L259) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
 | `0x40001d88` | [emu] [hw] [syntakt.md:259](../hardware/devices/syntakt.md#L259) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
 | `0x40001ea3` | [doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
 | `0x40001ea4` | [doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
+| `0x40002320` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x4000290e` | [emu] [syntakt.md:223](../hardware/devices/syntakt.md#L223) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x40003eb4` | [doc] [syntakt.md:175](../hardware/devices/syntakt.md#L175) SY SWARM read from the audio program (model27 notes/84, OS 1.42 section 7, same in 1.41, 2026-11-16) |
-| `0x40004324` | [doc] [syntakt.md:76](../hardware/devices/syntakt.md#L76) Audio path |
+| `0x40004324` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12)<br>[doc] [syntakt.md:76](../hardware/devices/syntakt.md#L76) Audio path |
 | `0x400058f4` | [doc] [syntakt.md:229](../hardware/devices/syntakt.md#L229) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x40006074` | [doc] [syntakt.md:175](../hardware/devices/syntakt.md#L175) SY SWARM read from the audio program (model27 notes/84, OS 1.42 section 7, same in 1.41, 2026-11-16) |
 | `0x4000621c` | [?] [syntakt.md:300](../hardware/devices/syntakt.md#L300) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
@@ -2244,6 +2251,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x80003048` | [emu] [syntakt.md:423](../hardware/devices/syntakt.md#L423) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) |
 | `0x8000304c` | [emu] [syntakt.md:423](../hardware/devices/syntakt.md#L423) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04) |
 | `0x800030bc` | [doc] [syntakt.md:119](../hardware/devices/syntakt.md#L119) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
+| `0x80003840` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x80003950` | [doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path |
 | `0x80003b50` | [doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x80003bd0` | [doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |

@@ -191,7 +191,7 @@ Titles only. Full text in the full pack [digitone-2.md](digitone-2.md), or ask `
 
 ## 5. What went wrong on real units
 
-69 incidents. The 20 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitone-2.md](digitone-2.md); or ask `list_incidents`.
+70 incidents. The 20 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitone-2.md](digitone-2.md); or ask `list_incidents`.
 
 - **I215** [no-boot] A dn2mk2 build ported to OS 1.12 crashed at start-up (Digitone II, v0.73-t1). Fix: build pulled the same day; releases stay on 1.11 until the start-up crash is found. Recovery: FUNC held at power-on, OS UPGRADE, stock 1.12. Fix checked: open. Rules: C7,D11.
 - **I325** [no-boot] A daily build crashed at boot with a loud fault tone (Digiwerk DW04, Digitone II). Fix: SF4C puts every piece of the filter's state in L1, in 332-byte chunks per voice spread over the free gaps of the compressor build (layout checked: 19 blocks, no overlap). T002 on it booted, played … Fix checked: unit. Rules: A144.
@@ -213,7 +213,7 @@ Titles only. Full text in the full pack [digitone-2.md](digitone-2.md), or ask `
 - **I292** [crash] Guests froze after a reset cut the panel link mid-command (Multitone and Wishes, Digitone II). Fix: A panel-quiet step before every reset; SAFE MODE stands down inside a guest; after a reset the panel's full state is polled. 13 plus 50 restarts were clean on the unit. Fix checked: unit. Rules: A129.
 - **I293** [crash] Retargeting stock's per-voice stage calls hung the DSP; the runner passed it (Wishes FX 1/3 swap, Digitone II). Fix: The swap is off. Fix checked: open. Rules: C4,G9.
 - **I326** [crash] Loading a project or turning several reverb knobs at once stopped the DSP (Digiwerk T002-T007, Digitone II). Fix: T008 calls the reverb glue through a wrapper that sets SHBTB_CFG.DIS, runs 12 non-branch 48-bit instructions, the glue, then clears DIS; it held on the unit with the exact pattern and project loads. … Fix checked: unit. Rules: A143.
-- [audio] 31 more: I8, I13, I21, I25, I26, I68, I71, I73, I74, I133, I135, I161, I185, I190, I216, I227, I228, I229, I230, I252, I253, I259, I260, I261, I263, I266, I294, I303, I307, I308, I328
+- [audio] 32 more: I8, I13, I21, I25, I26, I68, I71, I73, I74, I133, I135, I161, I185, I190, I216, I227, I228, I229, I230, I252, I253, I259, I260, I261, I263, I266, I294, I303, I307, I308, I328, I331
 - [function] 16 more: I1, I4, I9, I10, I12, I22, I43, I51, I66, I70, I87, I157, I257, I304, I316, I319
 - [none] 2 more: I37, I39
 
@@ -290,7 +290,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **FRACTURE-OS** (mod, tested: not stated) https://github.com/Humgic/FRACTURE-OS
 - **macro-mode (digi_macro)** (mod, tested: partly, base OS Digitakt II OS 1.17 or Digitone II OS 1.12, exactly (the …) https://github.com/toonst/digi_macro
 - **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
-- **Monomachine FX and routing for Digitone II (DN2mod fork)** (mod, tested: emulator, base OS Digitone II OS 1.11 only (the patcher also needs Digitakt …) https://github.com/marky1389/mnm-fx-and-routing-fork
+- **Monomachine FX and routing for Digitone II (DN2mod fork)** (mod, tested: partly, base OS Digitone II OS 1.11 only (the patcher also needs Digitakt …) https://github.com/marky1389/mnm-fx-and-routing-fork
 - **Overtone** (mod, tested: unit, base OS Digitone II OS 1.12 only (patcher refuses any other file); …) https://github.com/complex-ping/overtone
 - **RIFT (second Digitone II firmware)** (mod, tested: emulator, base OS Digitone II OS 1.11 only (infrastructure from …) https://github.com/De-Pattern/DN2-Rift
 - **TERRAIN for Digitone II** (mod, tested: not-stated, base OS Digitone II OS 1.12 only (the builder refuses any other …) https://github.com/ycmdynp9vw-coder/terrain-dn2

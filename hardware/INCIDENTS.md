@@ -3317,6 +3317,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {kyoti-1212}
 - **Rule:** A145
 
+### I331. A single FASCIA track started no notes on a busy unit with the voice guard on (RIFT v0.56-v0.57, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.56/v0.57, some testers' units, reported by 2026-12-12
+- **Seen:** on some units one FASCIA track played no notes with GUARD SAFE or LOOSE; with GUARD OFF it played. Earlier reports of fades at "light load" on FASCIA, SILT and SPALL look related.
+- **Cause:** reproduced: on those projects the stock voices leave RIFT very little of the DSP frame (the owner's unit read ENTRY 222K cycles against a guard limit near 272K), and one FASCIA voice costs more than the room left, so the guard never starts it. The emulator's load model had not shown this.
+- **Fix:** none yet; use GUARD OFF for FASCIA. A voice budget fed by the frame as measured on the unit is planned.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** audio
+- **Evidence:** `[hw]` {dn2-rift-1213}
+- **Rule:** A65
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

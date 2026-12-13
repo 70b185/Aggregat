@@ -455,6 +455,11 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **The Syntakt's USB device is VID 0x1935, PID 0x104a**, one configuration: interfaces 0-3 audio, 4 MIDI streaming (bulk OUT 1 and IN 1, 512 bytes), 5 vendor class with one bulk OUT endpoint 2 and no IN endpoint, so replies come over SysEx. Chrome on macOS can claim interface 5 while the OS holds audio and MIDI. digikit's fast link moved 315 WAVs at about 1.5 MB/s against 199 KB/s over SysEx (the page's own rates). `[hw]`
 - **Global mute (CC94) is a big-endian 16-bit mask at project settings (0x64) +12..+13; pattern mute (CC110) is at working pattern 0x69 (27,136 bytes) +23199..+23200** (digi-roll-studio's protocol helpers; no live acceptance on a Syntakt yet). `[doc]`
 
+## digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) {digikit-1213}
+- **The peer audio interrupt `0x40000934` calls the machine stage `0x40004324(buf, rec, start, release)` at `0x40000a34`** (operand word `0x40000a36`), then `0x4000112c`, `0x40002320`, the filter loop (`0x400019d6`, called at `0x40000a94`) and the amp (`0x4000168e`, called at `0x40000abc`), all in place on lanes `0x80003840 + 0x80·v` (32 Q31 samples). A wrapper at the machine-stage operand lets the stock FILTER and AMP pages shape a mod's voice, as on DT2 and DN2. `[hw]` (one unit, device tests)
+- **`0x4000112c` is a level-dependent gain and soft saturator,** not a fixed gain: it maps the halfword at track record +0x50 (level knob) to 0.153..1.0 and clips softly with a ceiling near 0.3 of full scale (odd harmonics). The interrupt rewrites that halfword for all 8 tracks every block (loop `0x40000978..0x400009e8`), so a mod must write its level each block. `[emu]`
+- **Poking AMP or FILTER words into the sound object does not reach the frame;** the encoder's setter does, at the next trig. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

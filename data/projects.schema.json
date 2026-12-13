@@ -70,7 +70,8 @@
               "name": {"type": "string"}, "what": {"type": "string"}, "tested": {"$ref": "#/$defs/tested"},
               "author": {"type": "string"}, "devices": {"type": "array", "items": {"$ref": "#/$defs/slug"}},
               "version": {"type": ["string", "number"]}, "path": {"type": "string"}, "note": {"type": "string"},
-              "origin": {"type": "string"}
+              "origin": {"type": "string"},
+              "access": {"enum": ["beta"]}
             }
           }
         }

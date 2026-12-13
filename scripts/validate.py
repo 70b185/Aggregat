@@ -180,6 +180,8 @@ def main(sync=False):
             for d in m.get("devices") or []:
                 if d not in devices:
                     err(f"{rel} [{p['id']}] own_mods {m['name']}: unknown device {d!r}")
+            if m.get("access") not in (None, "beta"):
+                err(f"{rel} [{p['id']}] own_mods {m['name']}: access {m['access']!r} is not 'beta' (leave it out for open mods)")
             if m.get("origin") and m["origin"] not in ids:
                 err(f"{rel} [{p['id']}] own_mods {m['name']}: origin {m['origin']!r} is not a catalogue id")
         for r in p.get("relations") or []:

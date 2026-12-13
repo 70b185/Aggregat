@@ -209,7 +209,7 @@ def own_rows(p):
              "notes": f"{len(ms)} {'of its ' + str(lib['modules']) + ' modules listed here' if lib else 'mods of its own'}: {body}", "tested": agg,
              "tested_note": None if len(used) == 1 else "; ".join(f"{TESTED[t]}: {', '.join(ts[t])}" for t in used),
              "contains": "; ".join(f"{m['name']}{' ' + m['version'] if m.get('version') else ''}: {m['what']} "
-                                   f"[{TESTED.get(m.get('tested'), 'not stated')}]" for m in ms),
+                                   f"[{TESTED.get(m.get('tested'), 'not stated')}{'; closed beta' if m.get('access') == 'beta' else ''}]" for m in ms),
              "base_os": None, "last_activity": p.get("last_activity"), "repo": p.get("repo"),
              "relations": [{"type": "mod_for", "id": p["id"]}], "_found": _first.get(p["id"], str(checked)), "_owner": p["id"]}]
 

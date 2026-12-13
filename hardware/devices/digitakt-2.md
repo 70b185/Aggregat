@@ -33,6 +33,7 @@ Coverage: **medium**. Projects: [../../catalog/digitakt-2.md](../../catalog/digi
   - **A generic "USB2.0-MIDI" cable adapter (VID 1a86, PID 752d) showed no reception at all.** Use a known-good MIDI interface and test it before you need it.
 
   `[hw]` {dt2-lab-coldfire-fix}
+- **Modwerk's Digitakt II beta (OS 1.17, from 2026-12-11) installs over USB but names MIDI DIN as the only way back** for a unit that does not start: FUNC at power-on, TRIG 4 (OS UPGRADE), then Elektron's stock 1.17 `.syx` over DIN. Its install guide asks for a backup with Transfer, the stock file kept at hand and a MIDI interface with DIN ports before anything is sent. SETTINGS held at power-on starts the base without modules; that is not a return to stock. No recovery of a tester's unit is reported yet. `[doc]` {modwerk-1213}
 
 ## Hardware test evidence for the mods
 - Déjà Vu LFOs (digitakt-ii-research): LFO waveforms DV-F (WAVE 7, free-running random loop) and DV-T (WAVE 8, loop resets on track trigger) on all three LFOs; WAVE 0-6 stay on stock paths. Hardware testing "initial only": normal boot, DV-F/DV-T modulation, DV-T retrigger. Save/reload/power-cycle persistence unverified. `[hw]` {digitakt-ii-research}

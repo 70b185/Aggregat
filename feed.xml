@@ -16,6 +16,13 @@
     <summary>VERB+ gives the Digitakt mk1's stock reverb a second page: size, diffusion, tail, width, pump, lo-fi and freeze.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-14: fold 14 changed repos, add 1, ignore 2, I332-I334</title>
+    <link href="https://github.com/70b185/Aggregat/commit/025be97aa343698786ae9e45c49c3cba583d0adf"/>
+    <id>https://70b185.github.io/Aggregat/#commit-025be97aa343</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: digitakt-to-syntakt (Tool, Digitakt, Syntakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-to-syntakt"/>
     <id>https://70b185.github.io/Aggregat/#project-digitakt-to-syntakt</id>
@@ -445,13 +452,5 @@
     <updated>2026-11-25T00:00:00Z</updated>
     <category term="project"/>
     <summary>Small mods for the Model:Samples, such as the project name on the main screen, longer sample names and a song mode.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Ghostbreak (Tool, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=ghostbreak"/>
-    <id>https://70b185.github.io/Aggregat/#project-ghostbreak</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples.</summary>
   </entry>
 </feed>

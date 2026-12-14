@@ -49,7 +49,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 71 | 8 | 22 | 4 | 9 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 10 | 8 | 4 | 3 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 145 | 50 | 8 | 19 | 30 | 30 |
+| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 145 | 53 | 8 | 19 | 27 | 30 |
 | Analog Rytm (MKI, MKII) | proven | 14 | 5 (36 %) | 4 | 2 | 2 | 32 | 8 | 3 | 4 | 8 | 5 |
 | Analog Four / Analog Keys | proven | 9 | 4 (44 %) | 1 | 2 | 1 | 3 | 0 | 0 | 0 | 2 | 1 |
 | Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 4 | 2 | 0 | 4 | 0 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 334 incidents: 91 unit, 54 emulator, 34 source, 64 not-stated, 56 open, 35 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 334 incidents: 94 unit, 54 emulator, 34 source, 61 not-stated, 56 open, 35 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -173,4 +173,4 @@ GitHub stars over all entries: 5105; the ten most starred hold 48 %, 119 entries
 
 ## Audit
 
-Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 15 so far, the last on 2026-12-08. Confirmed 13, differs 1, source gone 0, could not be checked 1. Of the 14 that could be compared, 93 % matched their source. 10 were facts, 5 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.
+Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 30 so far, the last on 2026-12-14. Confirmed 25, differs 4, source gone 0, could not be checked 1. Of the 29 that could be compared, 86 % matched their source. 20 were facts, 10 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.

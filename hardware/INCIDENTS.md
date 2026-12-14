@@ -888,8 +888,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** loading TAPE or BBD on core 1 into a slot that had just held PT2399 silenced the output for good while the DSP still answered; step tests had checked only that the DSP answered.
 - **Cause (not found):** moving PT2399 to another block of core 1's X memory (`X:$2000`) stopped it.
 - **Fix:** a build that survived 12 rounds of the trigger and 30 random swaps; PT2399 shares memory with BBD, HAIL and AURORA, so those pairs are refused; BBD removed in v0.9.3.
-- **Status:** worked around; cause `[?]`.
-- **Fix checked:** not-stated
+- **Status:** worked around; cause `[?]`. The fixed build was checked on the unit on 2026-11-13: 12 rounds of the trigger, 4 of the first crash sequence and 30 random swaps {aeria-changelog} (audit 2026-12-14).
+- **Fix checked:** unit
 - **Severity:** audio
 - **Evidence:** `[hw]` {aeria-log} {aeria-changelog}
 - **Rule:** A58
@@ -1104,8 +1104,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a program change to a demand effect that was not loaded (SPECTRUM, SIDECHAIN_COMPRESSOR) stopped the audio in about two runs of three; panel and USB still answered, and a power cycle cleared it.
 - **Cause (partly found on the unit):** DSP core B reached P:`$268` in its first track and stopped, and core A waited at P:`$a3` for good. Frame overrun, the copy alone, its destination, the stack and a stale X word were ruled out; the mechanism is unknown (the emulator port runs one core and cannot show it).
 - **Fix:** the loader's copy (DLCOPY) moved from the frame head (P:`0x76`) to the frame end (P:`0x342`); 12 of 12 runs with 251 loads were clean on 2026-11-15.
-- **Status:** fixed for this case; one stall without loader activity (a 564 Âµs program-change frame, the next entry 205 Âµs late) and one whole-unit freeze stay open. May explain part of I57.
-- **Fix checked:** not-stated
+- **Status:** fixed for this case; one stall without loader activity (a 564 Âµs program-change frame, the next entry 205 Âµs late) and one whole-unit freeze stay open. May explain part of I57. The fix ran on the unit: the same test image with only the moved copy, 12 runs of 12 {octabam-1115} (audit 2026-12-14).
+- **Fix checked:** unit
 - **Severity:** crash
 - **Evidence:** `[hw]` {octabam-1115}
 - **Rule:** A66, A56
@@ -2106,8 +2106,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** Smart Reload wrote a row's scene and the screen showed it, but it was not heard; an Arr Rows block move left the arrangement editor unable to scroll.
 - **Cause:** writing the scene bytes only changes what is shown (stock's `0x40002df4` makes it heard); the editor cursor was set directly instead of through stock's `0x400336bc`.
 - **Fix:** both modules now call the stock routines.
-- **Status:** fixed
-- **Fix checked:** not-stated
+- **Status:** fixed; both fixes passed on the developer's MKI, as the modules' `TESTING.md` files report (Smart Reload build `ec80422b2`: the row's scenes are heard at once; Arr Rows: a move past the screen scrolls along) {modwerk-1125} (audit 2026-12-14).
+- **Fix checked:** unit
 - **Severity:** function
 - **Evidence:** `[hw]` {modwerk-1125}
 - **Rule:** A50

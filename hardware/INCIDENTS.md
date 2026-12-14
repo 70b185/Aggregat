@@ -3310,7 +3310,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Octatrack, OS 1.40C, a Modwerk build with the sidechain compressor module, a user's unit, reported 2026-12-09
 - **Seen:** a master COMPRESSOR switched its MON (key audition) on without a touch, and MAIN went silent.
 - **Cause:** the project held stock's page-2 defaults, with KEY 127 clamped to 8 at load; the module's page and DSP code tested only bit 0 of the MON byte, so stock's value 1 read as ON. The normaliser that turns stock values into the module's own ran only for KEY above 8, so it never fired. Every stock-saved COMPRESSOR also came up keyed from T8 and compressed far less than on stock.
-- **Fix:** KYOTI's module (FINAL 2026-12-10): only the module's own value 3 means ON, and KEY 8 with the other key fields at 0 is reset like KEY above 8 (KEY OFF). Confirmed on an MKI with the factory demo project. Modwerk's copy was not yet updated when read.
+- **Fix:** KYOTI's module (FINAL 2026-12-10): only the module's own value 3 means ON, and KEY 8 with the other key fields at 0 is reset like KEY above 8 (KEY OFF). Confirmed on an MKI with the factory demo project. Modwerk's copy was not yet updated when read. 2026-12-13: the KEY 8 rule gave a false alarm on the author's MKI (a user's KEY T8 with KGN -64 and KWID 0.5 on screen is the same bytes and snapped to OFF every frame), so the reset moved to the place stock clamps KEY 127 to 8, the Part validator's two stores at load; the every-frame KEY 8 rule is gone. {kyoti-1214}
 - **Status:** fixed (KYOTI; Modwerk's copy open)
 - **Fix checked:** unit
 - **Severity:** audio
@@ -3321,12 +3321,45 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Unit:** Digitone II, OS 1.11, RIFT v0.56/v0.57, some testers' units, reported by 2026-12-12
 - **Seen:** on some units one FASCIA track played no notes with GUARD SAFE or LOOSE; with GUARD OFF it played. Earlier reports of fades at "light load" on FASCIA, SILT and SPALL look related.
 - **Cause:** reproduced: on those projects the stock voices leave RIFT very little of the DSP frame (the owner's unit read ENTRY 222K cycles against a guard limit near 272K), and one FASCIA voice costs more than the room left, so the guard never starts it. The emulator's load model had not shown this.
-- **Fix:** none yet; use GUARD OFF for FASCIA. A voice budget fed by the frame as measured on the unit is planned.
+- **Fix:** partly, v0.58 (2026-12-13): repeated FASCIA notes no longer stop after the first on SAFE, and heavy patches check their time as they go; a first note can still be refused on a very busy unit, so GUARD OFF stays the workaround. A tester's one-track project read ENTRY 183-207K and a stock tail near 345K of the 667K frame, which leaves RIFT about 140K; the emulator reproduced 0 of 3 notes starting. A voice budget fed by the frame as measured on the unit is planned. {dn2-rift-1214}
 - **Status:** open
 - **Fix checked:** none
 - **Severity:** audio
 - **Evidence:** `[hw]` {dn2-rift-1213}
 - **Rule:** A65
+
+### I332. PERFORM macro setup crashed with an EXCEPTION screen (dn2mk2 v0.96, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.96, a tester's unit, reported by 2026-12-13
+- **Seen:** setting up a PERFORM macro crashed the unit with an EXCEPTION screen.
+- **Cause:** unknown; not reproduced in the emulator with any machine.
+- **Fix:** none; the project asks for a photo of the EXCEPTION screen before a reboot.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** crash
+- **Evidence:** `[hw]` {dn2mk2-1214}
+- **Rule:** C11
+
+### I333. Two effect trials stalled the DSP and Undo did not bring it back (Modwerk Digitakt II development base)
+- **Unit:** Digitakt II, OS 1.17, a Modwerk development base with the first USB effect receiver, the owner's unit, 2026-12-12
+- **Seen:** trials of two unassigned effects (Midiverb and VCA160) each stopped the DSP block meter with failure bits set. The controller took Undo but the DSP did not acknowledge the reset. After a power cycle the meter moved again and the stored set was intact.
+- **Cause:** not stated; the base was retired after the two failures and a revised receiver passed thirteen separate trials and Undo.
+- **Fix:** revised receiver in the development base; all 14 effects later restored twice on the unit.
+- **Status:** fixed in source
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {modwerk-1214}
+- **Rule:** A54
+
+### I334. NO on an empty MODULES page raised a controller exception (Modwerk Digitakt II development base)
+- **Unit:** Digitakt II, OS 1.17, a Modwerk development base with no modules kept, the owner's unit, 2026-12-12
+- **Seen:** NO could not leave the empty MODULES page, and the unit showed a controller exception; after a restart the stored set was intact.
+- **Cause:** the controller simulator reproduced a fault on NO from the empty MODULES and STATUS pages; with a row in SETTINGS, NO returned to the parent.
+- **Fix:** a later base lets NO leave an empty Modwerk menu.
+- **Status:** fixed in source
+- **Fix checked:** emulator
+- **Severity:** crash
+- **Evidence:** `[hw]` {modwerk-1214}
+- **Rule:** A83
 
 ## E. Emulator or toolchain disagreed with the unit
 

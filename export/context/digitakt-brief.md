@@ -232,6 +232,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **TRIG pages** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53) https://github.com/digitaktplus/trig-pages
 - **UNDERTONE (subharmonic machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and …) https://github.com/ceredmeat/UNDERTONE
 - **Vampire Manga OS** (mod, tested: not-stated) https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG
+- **VERB+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.4 with seq-events …) https://github.com/JohanStache/verbplus-dt
 - **VILNIS (west coast machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and …) https://github.com/ceredmeat/VILNIS
 - **x0x (808/909 kick machines)** (mod, tested: not-stated, base OS Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 …) https://github.com/simonjohansson/x0x
 - **ZIBENS (drum-synth machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages) https://github.com/ceredmeat/ZIBENS

@@ -394,6 +394,14 @@ MEMORY page does not show the loss.
 | `0x45650000` | `0x47c00000` | elekloader (core-a4mk2 0.6+) | mods' area: flashed mods' code and `.bss`, then the +Drive area from the build's RAM end (4 KB aligned) to the top; no `resources.regions` for +Drive mods | 1.56 | `[doc]` {elekloader-core-a4} {elekloader-1118} |
 | `0x47be0000` | `0x47c00000` | elekloader (core-a4 0.5 and older) | the old 128 KB mods' area | 1.56 | `[doc]` {elekloader-core-a4} |
 
+## Analog Four MKII eMMC (`analog-four-keys`)
+
+Not RAM: byte offsets on the Analog Four MKII's eMMC, OS 1.56, from elekloader's documentation.
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x30000000` | `0x351c2000` | elekloader (core-a4mk2 0.15) | cold blobs: 130 areas of the Rytm's layout, above the project slots' extension records | 1.56 | `[doc]` {elekloader-1214} |
+
 ## Analog Rytm MKI DDR (`analog-rytm`)
 
 | start | end | user | use | OS | evidence |
@@ -450,6 +458,7 @@ Not RAM: byte offsets on the Rytm MKII's eMMC, OS 1.74, from elekloader's docume
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
 | `0x0a23e000` | `0x0f400000` | elekloader (core-ar2 0.29) | cold blobs: 130 areas of 1,288 sectors (128 project slots, then one beside each working-state slot), above the Drive Loader's mods store and below the working states | 1.74 | `[doc]` {elekloader-1212} |
+| `0x0fc00000` | `0x10000000` | elekloader (core-ar2 0.30) | a record per +Drive sound library slot (4,096 slots, one sector each, two copies), outside every project | 1.74 | `[doc]` {elekloader-1214} |
 
 ## Syntakt MAIN DDR (`syntakt`)
 

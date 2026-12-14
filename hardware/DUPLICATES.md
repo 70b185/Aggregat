@@ -4,12 +4,13 @@
 
 Pairs of facts from different files under `hardware/` that overlap strongly in wording or cite the same addresses. Each is a candidate for keeping the fact in one file and linking to it from the other. Some pairs are intentional (a summary file pointing at a device file); some are two independent sources agreeing, which is worth keeping as a second confirmation. Pairs where one fact links to the other file count as consolidated and are left out. Score = shared content words / words of the shorter fact.
 
-110 candidate pairs at score >= 0.45 or with two shared addresses.
+111 candidate pairs at score >= 0.45 or with two shared addresses.
 
 | Score | Fact A | Fact B | Shared addresses |
 |---|---|---|---|
 | 0.80 | `devices/digitakt-2.md:214` A bulk OUT endpoint fits beside live USB audio: digikit hooks the USB init entry `0x40006c52` (6-byte prologue, same on DT2 1.17 and DN2 1.12; it runs at boot … | `common/overbridge-usb.md:8` In USB AUDIO/MIDI mode on the DT2/DN2 EP2 OUT is unused; digikit adds a bulk OUT interface there at boot. `[hw]` {digikit-f123-bulk} | - |
 | 0.78 | `devices/digitakt-2-sharc-measured.md:80` Recovery used throughout: FUNC at power-on, TRIG 4, stock `.syx` over DIN. Bootstrap 0x0201 is the same on 1.16 and 1.17, so the 1.16 <-> 1.17 update is … | `devices/digitakt-2.md:273` Recovery floor: FUNC + TRIG 4 at power-on, then the stock `.syx` over MIDI DIN. `[doc]` | - |
+| 0.75 | `devices/digitakt-2.md:438` The FX page is page descriptor 12 (`0x4293bca4`, 44 bytes, eight parameter codes from +0x08, filled by start-up code at `0x401c4156..0x401c4204`). Codes: A … | `common/sysex-and-midi.md:191` Digitakt II B.7 FX: Bit Reduction CC 54; Overdrive CC 57; Sample Rate Reduction CC 55; SRR Routing CC 56; Delay Send CC 84, NRPN 1:36; Reverb Send CC 85, NRPN … | - |
 | 0.71 | `devices/digitone-2-internals.md:334` SHARC: render entry `0xb8251b` (called at `0x1c9459`); setup table `0x8052db90` with 5 entries (FM TONE, WAVETONE, FM DRUM, SWARMER, MIDI), guarded at … | `common/sysex-and-midi.md:74` Machine per track at `89160 + 359*(track-1) + 232`: 0 FM TONE, 1 WAVETONE, 2 FM DRUM, 3 SWARMER, 4 MIDI. | - |
 | 0.71 | `devices/digitone-2.md:87` Rules for a new row: use a free k in the set's table, one row per k (the last row written wins and can silently replace a stock knob); value 0 must keep … | `common/sysex-and-midi.md:74` Machine per track at `89160 + 359*(track-1) + 232`: 0 FM TONE, 1 WAVETONE, 2 FM DRUM, 3 SWARMER, 4 MIDI. | - |
 | 0.67 | `devices/digitakt-2.md:213` USB AUDIO/MIDI port entry 5: the port table has 0x28-byte entries; entry 5 is at table + 0xC8 (DT2 `0x4029f048`): +0 connect `0x400040a6`, +4 disconnect … | `common/overbridge-usb.md:8` In USB AUDIO/MIDI mode on the DT2/DN2 EP2 OUT is unused; digikit adds a bulk OUT interface there at boot. `[hw]` {digikit-f123-bulk} | - |

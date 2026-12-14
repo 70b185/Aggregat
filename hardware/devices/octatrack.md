@@ -729,5 +729,9 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **A switch between images can stop on the boot screen,** probably after a card read that returned wrong bytes without an error; read a file twice and compare before booting it (I329). `[hw]` (symptom) / `[?]` (cause)
 - **A Modwerk Keep reaches the card only after STOP;** a power cycle before that loses it. `[doc]`
 
+## The Part validator clamps page bytes at every load (OS 1.40C, 2026-12-13) {kyoti-1214}
+- **Stock's Part validator `0x40002318` runs at every Part load and clamps each page slot to [min, min + count).** The COMPRESSOR's page-2 KEY slot has count 9, so stock's stored 127 becomes 8 before any module code sees it; the "too high" stores are at `0x400028ea` (FX1) and `0x4000295a` (FX2), and COMPRESSOR's page-2 descriptor is `0x400d5a8a`. A module that must tell a stock default from a user's value has to catch it at these stores, not from the loaded bytes (I330). `[emu]` (the reset confirmed on an MKI)
+- **BLACKPYRAMIDS_303's lighter voice cost more ColdFire time than the 4x voice until its parameter words were cached per knob group:** on an MKI the guard read 38.8 % (old lite) against 39.1 % (4x) and 37.1 % (new lite) on a pattern, and 43.1 / 41.1 / 39.7 % with six knobs turning; readings differ by about 4 points between boots, so compare within one boot. `[hw]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

@@ -162,7 +162,7 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 
 ## 5. What went wrong on real units
 
-24 incidents. The 11 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt-2.md](digitakt-2.md); or ask `list_incidents`.
+26 incidents. The 12 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt-2.md](digitakt-2.md); or ask `list_incidents`.
 
 - **I15** [no-boot] A frequency shifter froze the unit at boot. Fix: `.NOCOMPRESS` around nested loops; cache write-back before running copied code. Ran on send and master 2026-10-30. Fix checked: unit. Rules: A45,A28,A41.
 - **I16** [no-boot] A decoded section 7 over 1 MiB crashed the unit. Fix: keep the decoded section 7 under `0xfffff` bytes. Fix checked: none. Rules: A46.
@@ -175,6 +175,8 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 - **I17** [crash] Per-sample stores to the DDR output buffer crashed the unit. Fix: render into L2 and copy once per block. Fix checked: not-stated. Rules: A52.
 - **I27** [crash] An encoding every decoder accepts raised ILOPI on the chip. Fix: stock encodings only; compressed forms for system registers; check the disassembly. Fix checked: none. Rules: A41,G9.
 - **I237** [crash] A conditional SHARC return froze a Digitakt II (Modwerk assembler, Morpha). Fix: the plain form, checked in the emulator; FOLD then passed on the unit with base 948be0c4. Fix checked: unit. Rules: A41.
+- **I334** [crash] NO on an empty MODULES page raised a controller exception (Modwerk Digitakt II development base). Fix: a later base lets NO leave an empty Modwerk menu. Fix checked: emulator. Rules: A83.
+- [audio] 1 more: I333
 - [function] 10 more: I23, I53, I70, I80, I93, I94, I106, I114, I150, I265
 - [none] 3 more: I36, I41, I54
 

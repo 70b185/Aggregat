@@ -6,7 +6,7 @@ Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 86 | 1 | 3 |
+| [Digitakt (MKI)](digitakt.md) | 87 | 1 | 3 |
 | [Digitakt II](digitakt-2.md) | 48 | 2 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 69 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 41 | 5 | 2 |

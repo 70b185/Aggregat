@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-11: 203 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1079 of 1218 are filled (89 %); 109 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-11: 204 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1085 of 1224 are filled (89 %); 110 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|

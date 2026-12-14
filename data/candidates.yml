@@ -37,7 +37,7 @@ projects:
     sources: [GitHub search 2026-11-14, "README, model-v0 README and docs/BEFUNDE.md (2026-11-20)"]
   - id: fracture-os
     name: FRACTURE-OS
-    summary: "An announced custom firmware for the Digitone II; the repo has no content yet."
+    summary: "An announced custom firmware for the Digitone II; the repo holds a preview page and no build yet."
     author: Humgic
     kind: mod
     devices: [digitone-2]
@@ -46,8 +46,9 @@ projects:
     notes: >
       Repo created 2026-11-28 with no commits yet (checked 2026-11-29). Repo description only: an unofficial custom
       firmware for the Digitone II with a larger sampling engine and more DSP. No README, so OS, method, licence and tests
-      are unknown. Found by GitHub search 2026-11-29.
-    sources: [state/NEW.md 2026-11-29]
+      are unknown. Found by GitHub search 2026-11-29. 2026-12-14: first commits on 2026-12-13, a README and a
+      synthesized listening example only; it says no firmware build or installer is public, so it stays a candidate.
+    sources: [state/NEW.md 2026-11-29, "README (2026-12-13; read 2026-12-14)"]
 
   - id: digitone-ii-haddersbadders
     name: Digitone-II (haddersbadders)

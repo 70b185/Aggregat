@@ -16,6 +16,13 @@
     <summary>VERB+ gives the Digitakt mk1's stock reverb a second page: size, diffusion, tail, width, pump, lo-fi and freeze.</summary>
   </entry>
   <entry>
+    <title>Audit 2026-W51: 12 confirmed, 3 differ, 0 not checked</title>
+    <link href="https://github.com/70b185/Aggregat/commit/7707e8880a07ddfe09705cd34c2db3717e677cce"/>
+    <id>https://70b185.github.io/Aggregat/#commit-7707e8880a07</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-14: fold 14 changed repos, add 1, ignore 2, I332-I334</title>
     <link href="https://github.com/70b185/Aggregat/commit/025be97aa343698786ae9e45c49c3cba583d0adf"/>
     <id>https://70b185.github.io/Aggregat/#commit-025be97aa343</id>
@@ -452,13 +459,5 @@
     <updated>2026-11-23T00:00:00Z</updated>
     <category term="project"/>
     <summary>A design, not built yet, for a boot kernel that could start one of several Digitone II firmwares from the +Drive.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DN2 WISHES (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dn2-wishes"/>
-    <id>https://70b185.github.io/Aggregat/#project-dn2-wishes</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Digitone II firmware built on the dn2mk2 mod, with seven machines of its own and a second filter.</summary>
   </entry>
 </feed>

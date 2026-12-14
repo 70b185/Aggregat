@@ -6,4 +6,6 @@ Found by `scripts/find_new.py --since 2026-11-14 --code --authors`. Only repos t
 
 ## Problems
 
-- code search stopped at query 1 of 15 (`Digitakt_II_OS1`): GitHub asks to wait 736 s; the queries after it were not run
+- code search failed: `Model_Cycles_OS`: HTTP 429: try again in 671.47224ms (https://api.github.com/search/code?page=1&per_page=60&q=Model_Cycles_OS)
+- code search failed: `Model_Samples_OS`: HTTP 429: try again in 190.738926ms (https://api.github.com/search/code?page=1&per_page=60&q=Model_Samples_OS)
+- code search stopped at query 8 of 15 (`Octatrack_OS`): GitHub asks to wait 736 s; the queries after it were not run

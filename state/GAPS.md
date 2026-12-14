@@ -53,13 +53,13 @@ As of 2026-12-11: 204 entries in the mods list (without unreachable repos, unver
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |
 | [DigiRust](../p/digirust/) (`digirust`) | 6 | install |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
+| [Octaplay](../p/octaplay/) (`octaplay`) | 5 | version |
 | [OType](../p/otype/) (`otype`) | 5 | version, install |
 | [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install, licence |
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) (`rytm-mk1-mods-hugz202`) | 5 | version, install |
+| [telos (elekloader OS)](../p/telos/) (`telos`) | 5 | install |
 | [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | version, install |
 | [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | version, licence |
-| [Octaplay](../p/octaplay/) (`octaplay`) | 4 | version |
-| [telos (elekloader OS)](../p/telos/) (`telos`) | 4 | install |
 | [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 4 | version, install |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |

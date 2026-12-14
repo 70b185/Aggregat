@@ -150,7 +150,7 @@ Titles only. Full text in the full pack [digitakt.md](digitakt.md), or ask `rule
 
 3 incidents. The 1 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt.md](digitakt.md); or ask `list_incidents`.
 
-- **I24** [crash] A granular engine froze the UI at low pitch. Fix: grain length independent of pitch; overlap capped. Fix checked: not-stated. Rules: A34,D12.
+- **I24** [crash] A granular engine froze the UI at low pitch. Fix: grain length independent of pitch; overlap capped. Fix checked: source. Rules: A34,D12.
 - [function] 2 more: I134, I137
 
 ## 6. Open conflicts (sources disagree)

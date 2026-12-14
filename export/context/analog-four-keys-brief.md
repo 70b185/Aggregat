@@ -147,7 +147,7 @@ Titles only. Full text in the full pack [analog-four-keys.md](analog-four-keys.m
 
 3 incidents. The 2 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [analog-four-keys.md](analog-four-keys.md); or ask `list_incidents`.
 
-- **I11** [crash] Uncached state in a chord oscillator slowed the UI and could crash the unit. Fix: copy state to the stack once per block, work there, write it back. Fix checked: not-stated. Rules: A48.
+- **I11** [crash] Uncached state in a chord oscillator slowed the UI and could crash the unit. Fix: copy state to the stack once per block, work there, write it back. Fix checked: unit. Rules: A48.
 - **I103** [crash] Stock Analog Four MKII 1.56 hung on its own restart after writing a new OS. Fix: power-cycle by hand; the new OS is already written and boots. elkflash 0.7 detects the stall from the USB node (exit code 5) and elkbench refuses further commands to that unit until a watched power … Fix checked: open. Rules: A23.
 - [function] 1 more: I201
 

@@ -43,21 +43,21 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 
 | device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Digitakt (MKI) | proven | 59 | 27 (46 %) | 7 | 9 | 16 | 3 | 1 | 0 | 0 | 2 | 0 |
-| Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 26 | 7 | 3 | 3 | 5 | 2 |
+| Digitakt (MKI) | proven | 59 | 27 (46 %) | 7 | 9 | 16 | 3 | 2 | 0 | 1 | 0 | 0 |
+| Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 26 | 9 | 3 | 3 | 3 | 2 |
 | Digitone (MKI) / Digitone Keys | reported | 52 | 28 (54 %) | 7 | 10 | 5 | 9 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 71 | 8 | 22 | 4 | 9 | 14 |
-| Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 10 | 8 | 4 | 3 | 1 |
+| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 71 | 12 | 25 | 4 | 2 | 14 |
+| Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 11 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 145 | 53 | 8 | 19 | 27 | 30 |
-| Analog Rytm (MKI, MKII) | proven | 14 | 5 (36 %) | 4 | 2 | 2 | 32 | 8 | 3 | 4 | 8 | 5 |
-| Analog Four / Analog Keys | proven | 9 | 4 (44 %) | 1 | 2 | 1 | 3 | 0 | 0 | 0 | 2 | 1 |
-| Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 4 | 2 | 0 | 4 | 0 |
+| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 145 | 71 | 9 | 19 | 8 | 30 |
+| Analog Rytm (MKI, MKII) | proven | 14 | 5 (36 %) | 4 | 2 | 2 | 32 | 12 | 5 | 4 | 2 | 5 |
+| Analog Four / Analog Keys | proven | 9 | 4 (44 %) | 1 | 2 | 1 | 3 | 1 | 0 | 0 | 1 | 1 |
+| Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 7 | 2 | 0 | 1 | 0 |
 | Model:Samples | documented | 8 | 5 (62 %) | 1 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 334 incidents: 94 unit, 54 emulator, 34 source, 61 not-stated, 56 open, 35 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 334 incidents: 129 unit, 60 emulator, 35 source, 19 not-stated, 56 open, 35 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -66,23 +66,24 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | project | emulator | source | open |
 |---|---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | I101 I151 I176 I324 I334 | I49 I79 I96 I149 I154 I203 I218 I219 I222 I243 I283 I322 | I75 I76 I99 I107 I109 I129 I131 I148 I152 I155 I163 I187 I191 I192 I214 I236 I248 I254 I255 I256 I306 I309 I314 |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | I1 I65 I87 I133 I230 I259 I303 I304 I316 I317 I319 | I71 I157 | I21 I66 I73 I138 I215 I263 I284 |
 | [octabam](../p/octabam/) | I146 I280 I321 I323 I329 | I58 I167 I188 I202 I203 I222 | I57 I110 I169 I170 I189 I231 I232 I249 |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | I87 I133 I230 I259 I303 I304 I316 I317 I319 | I71 I157 | I21 I66 I73 I138 I215 I263 I284 |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I307 I316 I328 | I190 | I135 I227 |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 | I190 | I135 I227 |
 | [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
-| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I174 I224 I280 | I124 | I166 I318 |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 |
 | [Digi CMI](../p/digicmi/) | I81 I89 I91 I92 | - | I90 |
 | [digikit](../p/digikit/) | I53 I181 | I114 I265 | - |
 | [dn2-cfw](../p/dn2-cfw/) | - | - | I68 I286 I287 |
+| [Sidecar / Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 I251 | - | - |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) | I52 | I51 | - |
 | [DN2 WISHES](../p/dn2-wishes/) | I294 | - | I293 |
 | [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I94 |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) | I162 I277 | - | - |
 | [MULTI-SAMPLER (Octatrack multisampler)](../p/multi-sampler/) | - | I262 | I313 |
-| [Sidecar / Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 | - | - |
 | [trig-seedr](../p/trig-seedr/) | - | I112 I126 | - |
 | [aCiDtRacK modules](../p/acidtrack-modules/) | - | I208 | - |
 | [AERIA OS](../p/aeria-os/) | - | - | I159 |
+| [digigrain](../p/digigrain/) | - | I24 | - |
 | [digitone-2-modding-skill](../p/digitone-2-modding-skill/) | I37 | - | - |
 | [Digitone Drum Mode](../p/digitone-drum-mode/) | I217 | - | - |
 | [dn2_firmware_explore](../p/dn2-firmware-explore/) | - | - | I2 |
@@ -90,6 +91,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [elkflash](../p/elkflash/) | - | - | I103 |
 | [Gearmulator MD/MM](../p/gearmulator-md-mm/) | I143 | - | - |
 | [model27](../p/model27/) | - | - | I156 |
+| [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) | I40 | - | - |
 | [rytm-mods-src](../p/rytm-mods-src/) | - | - | I271 |
 | [Sidecar / Expander](../p/sidecar-expander/) | - | I210 | - |
 | [telos (elekloader OS)](../p/telos/) | - | I117 | - |

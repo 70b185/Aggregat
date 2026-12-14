@@ -148,7 +148,7 @@ Titles only. Full text in the full pack [model-cycles.md](model-cycles.md), or a
 10 incidents. The 2 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [model-cycles.md](model-cycles.md); or ask `list_incidents`.
 
 - **I277** [crash] Switching Mod from PTN to TRK in the PAGE menu stopped the unit with an exception (Modded Cycles Techno Edition v1.16-v1.18, Model:Cycles). Fix: v1.19. Fix checked: emulator. Rules: A8.
-- **I291** [crash] Stock froze opening a project that held a mod's added machine (Modwerk base, Model:Cycles). Fix: From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that … Fix checked: not-stated. Rules: A130,A128.
+- **I291** [crash] Stock froze opening a project that held a mod's added machine (Modwerk base, Model:Cycles). Fix: From PP03 the base saves an added machine as CHORD where stock reads it, and a pattern file with no room left saves the lock as CHORD too; passed on the unit. This contradicts mcte's claim that … Fix checked: unit. Rules: A130,A128.
 - [audio] 4 more: I125, I144, I160, I162
 - [function] 4 more: I88, I113, I140, I221
 

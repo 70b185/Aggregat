@@ -22,8 +22,8 @@ As of 2026-12-11: 204 entries in the mods list (without unreachable repos, unver
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 35 | install |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 34 | install |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 33 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 31 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 30 | install |

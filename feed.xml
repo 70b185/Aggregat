@@ -4,9 +4,16 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>Daily update 2026-12-15: fold 16 changed repos, Modwerk hiatus, I335</title>
+    <link href="https://github.com/70b185/Aggregat/commit/47ffbee28fe0970243dfab8579c68c296b7a93b4"/>
+    <id>https://70b185.github.io/Aggregat/#commit-47ffbee28fe0</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: VERB+ (Digitakt mk1) (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=verbplus-dt"/>
@@ -443,13 +450,5 @@
     <updated>2026-11-26T00:00:00Z</updated>
     <category term="project"/>
     <summary>MULTI, a multisampler machine for the Octatrack with up to eight voices on one audio track.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MD Drum Engine (Max for Live) (Emulator, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=md-drum-engine"/>
-    <id>https://70b185.github.io/Aggregat/#project-md-drum-engine</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.</summary>
   </entry>
 </feed>

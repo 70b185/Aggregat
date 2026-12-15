@@ -460,6 +460,11 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **`0x4000112c` is a level-dependent gain and soft saturator,** not a fixed gain: it maps the halfword at track record +0x50 (level knob) to 0.153..1.0 and clips softly with a ceiling near 0.3 of full scale (odd harmonics). The interrupt rewrites that halfword for all 8 tracks every block (loop `0x40000978..0x400009e8`), so a mod must write its level each block. `[emu]`
 - **Poking AMP or FILTER words into the sound object does not reach the frame;** the encoder's setter does, at the next trig. `[hw]`
 
+## Voice CPU DDR map and the module row turn (OS 1.42, digikit findings 198 and 199, 2026-12-11..14) {digikit-1215}
+- **The voice CPU has its own 128 MiB of DDR at `0x40000000..0x48000000`** (stage 1 programs the DDR controller for 14 row bits, 10 column bits and 8 banks, the same values as the DT2 and DN2 bootstraps; whether every board carries that chip is unchecked). Stock's 64 MiB block is cleared at entry up to `0x4404f980`, its variables end at `0x4404f95c`, and the stack starts at `0x48000000` (`move.l #0x48000000,A7`, operand at `0x4000107c`). `[doc]`
+- **No stock instruction names an address between `0x4404f980` and the stack,** and in the emulator a pattern written to `0x44050000..0x47d10800` survived boot and a key and audio scenario; the measured stack depth stayed under 2 KiB. Stock does write by computed pointer inside its block with no bound in code (a `0x800`-byte copy indexed by a 16-bit field, and a 64-entry pointer table with data-driven lengths), so values beyond what MAIN sends could run past the block. `[emu]`
+- **One encoder detent does not step a module row on the Syntakt:** the page's step function accumulates counts and holds a lockout (stock rows take 4 counts a unit). Turn hook entries: DT2 1.17 `0x400184ea`, DN2 1.12 `0x4001704e`, Syntakt `0x40030070`. A parameter value word is a signed halfword in 1/256 units, so a declared range must fit -128..127. `[doc]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

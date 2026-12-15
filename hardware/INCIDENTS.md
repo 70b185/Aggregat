@@ -3329,11 +3329,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A65
 
 ### I332. PERFORM macro setup crashed with an EXCEPTION screen (dn2mk2 v0.96, Digitone II)
-- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.96, a tester's unit, reported by 2026-12-13
-- **Seen:** setting up a PERFORM macro crashed the unit with an EXCEPTION screen.
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.96, two testers' units, reported by 2026-12-14
+- **Seen:** setting up a PERFORM macro (MODULATION SETUP) crashed the unit with an EXCEPTION screen; two reports.
 - **Cause:** unknown; not reproduced in the emulator with any machine.
-- **Fix:** none; the project asks for a photo of the EXCEPTION screen before a reboot.
-- **Status:** open
+- **Fix:** none; v1.02 (2026-12-14) switches PERFORM off until the crash is found: its key combination does nothing of the mod's and macros change no sound, while saved macros are kept. {dn2mk2-1215}
+- **Status:** worked around
 - **Fix checked:** none
 - **Severity:** crash
 - **Evidence:** `[hw]` {dn2mk2-1214}
@@ -3360,6 +3360,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** crash
 - **Evidence:** `[hw]` {modwerk-1214}
 - **Rule:** A83
+
+### I335. Hiss after a sample preview, and tracks left distorted after heavy MIDI CC traffic (dn2mk2 v0.99, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v0.99 and later, testers' units, reported by 2026-12-14
+- **Seen:** one report of the sound turning to hiss after a sample preview on v0.99, and one of tracks staying distorted after heavy MIDI CC traffic.
+- **Cause:** unknown; under investigation. The project asks testers to save the project before rebooting and send it in.
+- **Fix:** none
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** audio
+- **Evidence:** `[hw]` {dn2mk2-1215}
+- **Rule:** C11
 
 ## E. Emulator or toolchain disagreed with the unit
 

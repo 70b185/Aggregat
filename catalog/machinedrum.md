@@ -8,6 +8,7 @@ Data last verified: 2026-12-11
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **murdenihcam USR machines** (murdenihcam) | mod | - | main (2026-12-14): two new machines, SMP-CO[PY] and RAM-B[EAT] R[EPEAT]; SMP-SL v0.7 (RAND, PLAY with ONCE, no decay knob) and SMP-ST v0.8 (LOOP knob); CPU now stated as a share of the DSP per track from the MDS 1.1 certification. Before: main (2026-11-15): RAM-GR 0.5; MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
 | **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-08), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI; Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-08 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
 | **WTB-03 Packer** (minimal3734) | tool | - | untagged (3ee5849, 2026-12-04); Machinedrum running MDX X.20 with the MDS user machine WTB-03 | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
@@ -17,7 +18,6 @@ Data last verified: 2026-12-11
 | **C7** (sata1000000) | editor | - | v1.0.0 (tag, 2026-11-24): out of beta | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | untagged (c0494d8, 2026-11-20); Machinedrum running MDX X.20 | - | 2026-11-20 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
 | **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder; Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you) | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
-| **murdenihcam USR machines** (murdenihcam) | mod | - | main (2026-11-15): RAM-GR 0.5; MDX X.20 B | - | 2026-11-15 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
 | **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 (tag, 2026-11-13): MD KIT builds into one firmware with Hexagon's Moth; v1.3.5: the synths play at one loudness, MD KIT raises its quieter machines by up to 6 dB | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **mds-harness (Machinedrum user machine harness)** (bento909) | tool | - | - | - | 2026-11-13 | [repo](https://github.com/bento909/mds-harness) |
 | **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.5 (tag, 2026-11-12) | v1.0.5 | 2026-11-12 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule) |
@@ -131,7 +131,7 @@ _Sources: altstrument (2026-11-01)_
 
 Four user-machine families for MDX X.20 B: slicer, time stretcher, granulator, modulation effect. Licence: unspecified; distribution: download. Listed by altstrument. 2026-11-16 (RAM MACHINES README): seven machines now, three of them RAM machines that work on live recorded audio; RAM-GR 0.5 freezes the whole slot (about 1.4 s) in HOLD and costs 5,258 cycles on an MKII, 5,918 on an MKI (9 and 8 tracks); only 4 RAM machines can play per pattern on an MKII, 2 on an MKI. The author says the machines were tested a lot; no unit log is published.
 
-_Sources: altstrument (2026-11-01), README (2026-11-11), RAM MACHINES README (2026-11-16)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), RAM MACHINES README (2026-11-16), README and machine READMEs (2026-12-14; read 2026-12-15)_
 
 ### Machinedrum USR machines by Drelva
 

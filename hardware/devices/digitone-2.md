@@ -355,5 +355,8 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **The wrap code sits in the per-tick handler after the per-track loop** (DN2 1.12 `0x400da2b4..0x400da2fc`; DT2 1.17 `0x400d8428..0x400d846e`). On DN2 1.12 the pattern length word is at pattern +0x1dd54, the mode byte at +0x1dd59, the track length word at track +0x48c and the step-list count byte at +0x5a4 (DT2 1.17: +0x1db74, +0x1db79, the same +0x48c and +0x5a4). `[doc]`
 - **Lengths are signed words, counters unsigned bytes, and the compare is signed:** a length word of 0 or of 0x8000 and above wraps at every tick, a pass of one step. The pattern pointer is `[0x42c5b9a0]` while the track's selector byte (`0x42c5ba2c + track`) is 0xff, else `[0x42c5b9a8]`. `[doc]`
 
+## The DSP upload buffer (OS 1.11, 2026-12-14) {mnm-fx-routing-1215}
+- **Stock sets aside 1 MiB to load the DSP program at start-up.** A mod whose unpacked DSP program is larger (the MnM FX fork's is 1,074,228 bytes) must enlarge that buffer; the fork uses 2 MiB, and its t28 and t29 builds booted and played on a unit. `[hw]` (one unit)
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

@@ -10,8 +10,8 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~6,984 | [digitakt.md](digitakt.md) | ~24,136 | 112 | 3 | 0 |
 | Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~8,011 | [digitakt-2.md](digitakt-2.md) | ~94,312 | 503 | 26 | 2 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~6,850 | [digitone.md](digitone.md) | ~24,929 | 107 | 9 | 1 |
-| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,444 | [digitone-2.md](digitone-2.md) | ~140,181 | 663 | 71 | 12 |
-| Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~6,234 | [syntakt.md](syntakt.md) | ~58,426 | 292 | 27 | 4 |
+| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,474 | [digitone-2.md](digitone-2.md) | ~140,402 | 664 | 72 | 12 |
+| Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~6,234 | [syntakt.md](syntakt.md) | ~58,935 | 295 | 27 | 4 |
 | Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,611 | [analog-heat.md](analog-heat.md) | ~17,647 | 89 | 0 | 0 |
 | Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~11,682 | [octatrack.md](octatrack.md) | ~117,642 | 545 | 145 | 25 |
 | Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~6,694 | [analog-rytm.md](analog-rytm.md) | ~63,611 | 331 | 32 | 10 |

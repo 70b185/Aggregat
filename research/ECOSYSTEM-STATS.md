@@ -46,7 +46,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Digitakt (MKI) | proven | 59 | 27 (46 %) | 7 | 9 | 16 | 3 | 2 | 0 | 1 | 0 | 0 |
 | Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 26 | 9 | 3 | 3 | 3 | 2 |
 | Digitone (MKI) / Digitone Keys | reported | 52 | 28 (54 %) | 7 | 10 | 5 | 9 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 71 | 12 | 25 | 4 | 2 | 14 |
+| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 72 | 12 | 25 | 4 | 2 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 27 | 11 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 145 | 71 | 9 | 19 | 8 | 30 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 334 incidents: 129 unit, 60 emulator, 35 source, 19 not-stated, 56 open, 35 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 335 incidents: 129 unit, 60 emulator, 35 source, 19 not-stated, 56 open, 36 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -100,14 +100,14 @@ Waiting, but citing no catalogued repository: I18, I136.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 334 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 335 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
-| [Modwerk (formerly Octamod)](../p/modwerk/) | 102 | 31 % |
+| [Modwerk (formerly Octamod)](../p/modwerk/) | 102 | 30 % |
 | [octabam](../p/octabam/) | 34 | 10 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 27 | 8 % |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 23 | 7 % |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 24 | 7 % |
 | [Synfact](../p/synfact/) | 19 | 6 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 18 | 5 % |
 | [digikit](../p/digikit/) | 11 | 3 % |
@@ -143,8 +143,8 @@ Rules confirmed by the most incidents:
 
 | rule | incidents | title |
 |---|---|---|
+| C11 | 14 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A65 | 13 | Judge a load budget by the playing load and include the new module's own cost. |
-| C11 | 13 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A34 | 11 | On ColdFire-audio devices (Syntakt, Digitakt mk1, Digitone mk1), the audio interrupt is the budget. |
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
 | C10 | 11 | Calibrate the emulator against stock and the unit before trusting its numbers. |
@@ -171,7 +171,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5118; the ten most starred hold 48 %, 118 entries have none. 200 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 5122; the ten most starred hold 48 %, 118 entries have none. 200 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
 
 ## Audit
 

@@ -29,8 +29,8 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 83 |
-| 8-30 days | 76 |
+| up to 7 days | 84 |
+| 8-30 days | 75 |
 | 31-60 days | 115 |
 | more than 60 days | 48 |
 | no GitHub data | 33 |
@@ -171,7 +171,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5128; the ten most starred hold 48 %, 120 entries have none. 203 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 5136; the ten most starred hold 48 %, 120 entries have none. 203 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
 
 ## Audit
 

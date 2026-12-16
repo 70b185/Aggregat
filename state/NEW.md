@@ -2,11 +2,21 @@
 
 Found by `scripts/find_new.py --since 2026-11-16 --code --authors`. Only repos that are in neither `data/projects.yml`, `data/candidates.yml` nor `data/ignore.yml`; an entry disappears once it is added or ignored. Triage: docs/UPDATING.md, "Finding new projects".
 
-0 from the keyword search, 0 new repos of catalogued authors, 0 from the code search.
+2 from the keyword search, 1 new repos of catalogued authors, 0 from the code search.
+
+## Keyword search
+
+| pushed | created | repo | description |
+|---|---|---|---|
+| 2026-12-16 | 2026-12-16 | [JohanStache/muteplus-dt](https://github.com/JohanStache/muteplus-dt) | MUTE+ for Digitakt MK1 (OS 1.54): how each track rings out when muted (FADE, CUT; RING, SHORT, LAST, KILL for  |
+| 2026-12-16 | 2026-12-16 | [JohanStache/delayplus-dt](https://github.com/JohanStache/delayplus-dt) | DELAY+ for Digitakt MK1 (OS 1.54): the stock delay opened up, with RESO, LOOP, PUMP, DIFF, LOFI, AGE, LIM, FRE |
+
+## New repos of catalogued authors
+
+| created | repo | fork | description |
+|---|---|---|---|
+| 2026-12-16 | [amnmkkr/tpfm](https://github.com/amnmkkr/tpfm) |  | TPFM: a two-oscillator percussion voice for the Sidecar (Rytm expander). MIT. |
 
 ## Problems
 
-- code search failed: `Digitakt_II_OS1`: HTTP 429: try again in 13.223392453s (https://api.github.com/search/code?page=1&per_page=60&q=Digitakt_II_OS1)
-- code search failed: `Digitone_II_OS1`: HTTP 429: try again in 15.131205772s (https://api.github.com/search/code?page=1&per_page=60&q=Digitone_II_OS1)
-- code search failed: `Syntakt_OS1`: HTTP 429: try again in 2.776166537s (https://api.github.com/search/code?page=1&per_page=60&q=Syntakt_OS1)
-- code search stopped at query 4 of 15 (`Digitakt_OS1`): GitHub asks to wait 736 s; the queries after it were not run
+- code search stopped at query 11 of 15 (`Analog-Heat_OS`): GitHub asks to wait 152 s; the queries after it were not run

@@ -29,9 +29,9 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 76 |
-| 8-30 days | 77 |
-| 31-60 days | 116 |
+| up to 7 days | 78 |
+| 8-30 days | 76 |
+| 31-60 days | 115 |
 | more than 60 days | 48 |
 | no GitHub data | 33 |
 

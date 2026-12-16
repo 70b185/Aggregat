@@ -3218,7 +3218,7 @@
  "repeat98/modwerk": {
   "full_name": "repeat98/modwerk",
   "created": "2026-10-01",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-16",
   "stars": 76,
   "forks": 215,
   "language": "Python",
@@ -3401,7 +3401,7 @@
   "full_name": "shnolk/monomodule",
   "created": "2026-09-24",
   "pushed": "2026-10-10",
-  "stars": 186,
+  "stars": 187,
   "forks": 14,
   "language": "C++",
   "fork": false,

@@ -48,6 +48,13 @@
     <summary>Elekloader mods for the Digitone mk1: Dulcarnon (Euclidean and Turing sequencer) and BACT Macros.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-16: fold 15 changed repos, add 5 entries, I336-I341</title>
+    <link href="https://github.com/70b185/Aggregat/commit/4dc0a28401ad4191d697710c271d1d497b6f4b1c"/>
+    <id>https://70b185.github.io/Aggregat/#commit-4dc0a28401ad</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-15: fold 16 changed repos, Modwerk hiatus, I335</title>
     <link href="https://github.com/70b185/Aggregat/commit/47ffbee28fe0970243dfab8579c68c296b7a93b4"/>
     <id>https://70b185.github.io/Aggregat/#commit-47ffbee28fe0</id>
@@ -446,13 +453,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/0bb1c77ebaff0d0d468837ee20d1b78017ddb886"/>
     <id>https://70b185.github.io/Aggregat/#commit-0bb1c77ebaff</id>
     <updated>2026-11-29T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-28: 14 change reports folded, 1 repo ignored, 2 set unreachable, I241-I254, SB45-SB46, O51-O53, H68-H70, A105-A112</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f2bfd78d71616ed76355f73ec3c60b41522487dd"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f2bfd78d7161</id>
-    <updated>2026-11-28T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

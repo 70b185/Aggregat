@@ -157,6 +157,9 @@ trace and an emulator watch of every SD command.
 - **Working dumps:** pattern request `0x6a`, kit `0x68`, project settings `0x6c`. A kit is 2,410 bytes (version 11) with four sounds of 350 bytes (version 6). Synth track levels are the coarse bytes at kit +20/+22/+24/+26 (CC95 on the track channel); pan is sound +124, 0-127, centre 64 (CC10). `[hw]`
 - **Track mutes are bits 0-5 (synth 1-4, FX, CV) of decoded project settings +13** (366 bytes, version 6); CC94 1 mutes, 0 unmutes, and a FUNC+track toggle on the unit flips the same bit. Checked on a unit by digi-roll-studio. `[hw]`
 
+## USB input gain (MKII OS 1.56, core-a4mk2 0.16, 2026-12-15) {elekloader-1216}
+- **The Analog Four MKII multiplies the USB input by the coefficient that AUDIO ROUTING's USB TO MAIN [dB] picks (0, +6, +12, +18) and adds it to its outputs after the point where the Overbridge MAIN stream is taken,** with a 24-bit clamp after the sum. `[doc]`
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

@@ -4,9 +4,49 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: LYRA (Digitakt mk1 and Digitone mk1) (Mod, Digitakt, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=lyra-dt"/>
+    <id>https://70b185.github.io/Aggregat/#project-lyra-dt</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>LYRA is a drone machine for the Digitakt mk1, with Digitone mk1 ports, after SOMA's LYRA-4 and LYRA-8.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Elektron Mods (Slide Trigs, Scenes) (Mod, Digitakt, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=elektron-mods-water-feature"/>
+    <id>https://70b185.github.io/Aggregat/#project-elektron-mods-water-feature</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Two elekloader mods by Taktone's author: Slide Trigs for the Digitakt mk1 and Taktone, and Scenes for Taktone.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DN2 Patch Breeder (Tool, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dn2-patch-breeder"/>
+    <id>https://70b185.github.io/Aggregat/#project-dn2-patch-breeder</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A browser tool that breeds Digitone II patches over Web MIDI: 16 variations of a parent, auditioned and mixed.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: digitakt-dtprj (Digitakt project reader) (Tool, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitakt-project-visualizer"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitakt-project-visualizer</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A read-only Python tool that shows how the songs in a Digitakt mk1 project file (.dtprj) are built.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: digipivi (Mod, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digipivi"/>
+    <id>https://70b185.github.io/Aggregat/#project-digipivi</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Elekloader mods for the Digitone mk1: Dulcarnon (Euclidean and Turing sequencer) and BACT Macros.</summary>
+  </entry>
   <entry>
     <title>Daily update 2026-12-15: fold 16 changed repos, Modwerk hiatus, I335</title>
     <link href="https://github.com/70b185/Aggregat/commit/47ffbee28fe0970243dfab8579c68c296b7a93b4"/>
@@ -414,41 +454,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-f2bfd78d7161</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>Catalog: fill 70 empty licence fields from each repo's licence file (2026-11-27)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/7e9d88851f9b544e6ee4a91d5c06576304b9b954"/>
-    <id>https://70b185.github.io/Aggregat/#commit-7e9d88851f9b</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-27: 14 change reports folded, no new repos, I227-I240, SB43-SB44, A100-A104</title>
-    <link href="https://github.com/70b185/Aggregat/commit/7dac9c20bd089ef434acf3a03669391efc6d23e3"/>
-    <id>https://70b185.github.io/Aggregat/#commit-7dac9c20bd08</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>MCP: check_ram for whole RAM plans, rules_for query, fix ram_users for rows with several OS versions</title>
-    <link href="https://github.com/70b185/Aggregat/commit/590d908dcba607023cb087839a2a28c9b4a709bb"/>
-    <id>https://70b185.github.io/Aggregat/#commit-590d908dcba6</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Developer docs: checks from newer incidents, OS port checklist, drop stale hand-written counts</title>
-    <link href="https://github.com/70b185/Aggregat/commit/1343aaf45460a3acc56580c090e86436f78721f3"/>
-    <id>https://70b185.github.io/Aggregat/#commit-1343aaf45460</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MULTI-SAMPLER (Octatrack multisampler) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=multi-sampler"/>
-    <id>https://70b185.github.io/Aggregat/#project-multi-sampler</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>MULTI, a multisampler machine for the Octatrack with up to eight voices on one audio track.</summary>
   </entry>
 </feed>

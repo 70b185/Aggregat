@@ -733,5 +733,12 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Stock's Part validator `0x40002318` runs at every Part load and clamps each page slot to [min, min + count).** The COMPRESSOR's page-2 KEY slot has count 9, so stock's stored 127 becomes 8 before any module code sees it; the "too high" stores are at `0x400028ea` (FX1) and `0x4000295a` (FX2), and COMPRESSOR's page-2 descriptor is `0x400d5a8a`. A module that must tell a stock default from a user's value has to catch it at these stores, not from the loaded bytes (I330). `[emu]` (the reset confirmed on an MKI)
 - **BLACKPYRAMIDS_303's lighter voice cost more ColdFire time than the 4x voice until its parameter words were cached per knob group:** on an MKI the guard read 38.8 % (old lite) against 39.1 % (4x) and 37.1 % (new lite) on a pattern, and 43.1 / 41.1 / 39.7 % with six knobs turning; readings differ by about 4 points between boots, so compare within one boot. `[hw]`
 
+## ColdFire memory classes priced on a unit; the cost of FLEX voices; BLACKPYRAMIDS_303's trig pairing (OS 1.40C, 2026-12-15) {octabam-1216} {kyoti-1216}
+- **Time per operation, measured by octabam's CF CALIB on a unit** (32 operations a kernel, timed on DMA timer 3 with the interrupt mask at 7): register add 5.2 ns, cache-hit load 5.4 ns, on-chip SRAM load 6.3 ns, a taken forward branch (cold) 17.9 ns, a load that fills a data-cache line 104 ns, a store that misses 88 ns, an uncached load 73 ns, an uncached store 46 ns. One core cycle is 3.8 ns. Sequential reads get no prefetch: every 16-byte line is a full fill. `[hw]`
+- **The frame interrupt runs at about one cycle per instruction:** near-stock idle is 23.5 % on a unit against 23.1 % estimated. `[hw]`
+- **A sounding FLEX voice costs about 10 µs a frame on the ColdFire** (near-stock CFIRE: 27 % stopped, 28 % with one voice, 35 % with four, 53 % with eight). Eight voices on one sample cost the same as on eight samples, and four to eight cost more than linear; the cause is unknown. `[hw]`
+- **The frame interrupt's calls that octabam times:** the FLEX renderer and the `jsr` to `0x4001c9b0`, `0x400208d4`, `0x40004db8` and `0x40004bd4` (the last from `0x4000d0e4`). `[doc]`
+- **The step stock is playing is the per-track byte at `0x800064e0 + t`; the word at `0x800065b8` reads 1 while the sequencer steps.** BLACKPYRAMIDS_303 pairs trigs with queued notes by that step (I338). `[hw]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

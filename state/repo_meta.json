@@ -262,7 +262,7 @@
  "aveycole/spokes": {
   "full_name": "AveyCole/SPOKES",
   "created": "2026-10-29",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-16",
   "stars": 3,
   "forks": 0,
   "language": "JavaScript",
@@ -953,7 +953,7 @@
  "de-pattern/dn2mk2": {
   "full_name": "De-Pattern/dn2mk2",
   "created": "2026-10-27",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-16",
   "stars": 20,
   "forks": 3,
   "language": "HTML",
@@ -1206,6 +1206,19 @@
   "language": "C++",
   "fork": false,
   "license": "GPL-3.0",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-16"
+ },
+ "dracyr/digipivi": {
+  "full_name": "Dracyr/digipivi",
+  "created": "2026-10-09",
+  "pushed": "2026-12-10",
+  "stars": 0,
+  "forks": 0,
+  "language": "C",
+  "fork": false,
+  "license": "GPL-2.0",
   "owner_type": "User",
   "archived": false,
   "seen": "2026-12-16"
@@ -2357,6 +2370,19 @@
   "archived": false,
   "seen": "2026-12-16"
  },
+ "johanstache/lyra-dt": {
+  "full_name": "JohanStache/lyra-dt",
+  "created": "2026-11-15",
+  "pushed": "2026-12-11",
+  "stars": 2,
+  "forks": 0,
+  "language": "C",
+  "fork": false,
+  "license": "GPL-2.0",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-16"
+ },
  "johanstache/play-dt": {
   "full_name": "JohanStache/play-dt",
   "created": "2026-11-22",
@@ -2708,6 +2734,19 @@
   "archived": false,
   "seen": "2026-12-16"
  },
+ "mctower2/dn2-patch-breeder": {
+  "full_name": "McTower2/DN2-Patch-Breeder",
+  "created": "2026-12-15",
+  "pushed": "2026-12-15",
+  "stars": 1,
+  "forks": 0,
+  "language": "JavaScript",
+  "fork": false,
+  "license": "MIT",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-16"
+ },
  "michaeltietjen/digiglide": {
   "full_name": "michaeltietjen/digiglide",
   "created": "2026-11-13",
@@ -2721,11 +2760,24 @@
   "archived": false,
   "seen": "2026-12-16"
  },
+ "miguelrivero/digitakt-project-visualizer": {
+  "full_name": "miguelRivero/digitakt-project-visualizer",
+  "created": "2026-12-15",
+  "pushed": "2026-12-15",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "fork": false,
+  "license": "MIT",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-16"
+ },
  "mikelar321/dr909-sidecar": {
   "full_name": "Mikelar321/dr909-sidecar",
   "created": "2026-12-09",
   "pushed": "2026-12-09",
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "language": "C",
   "fork": false,
@@ -3913,6 +3965,19 @@
   "language": "JavaScript",
   "fork": false,
   "license": "Apache-2.0",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-16"
+ },
+ "water-feature/elektron-mods": {
+  "full_name": "water-feature/elektron-mods",
+  "created": "2026-12-15",
+  "pushed": "2026-12-15",
+  "stars": 0,
+  "forks": 0,
+  "language": "Assembly",
+  "fork": false,
+  "license": null,
   "owner_type": "User",
   "archived": false,
   "seen": "2026-12-16"

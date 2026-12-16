@@ -129,6 +129,12 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
 - **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 
+## 2. Rules that name the Monomachine
+
+Titles only. Full text in the full pack [monomachine.md](monomachine.md), or ask `rules_for`.
+
+- **A118** Make a DSP output sanitizer cover every machine by construction, and mute a source with +0, never by multiplying it by 0.
+
 ## 3. Recovery and flashing
 
 - Nothing device-specific recorded; read [recovery.md](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md) and treat recovery as unproven.

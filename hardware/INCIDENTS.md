@@ -3364,12 +3364,78 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 ### I335. Hiss after a sample preview, and tracks left distorted after heavy MIDI CC traffic (dn2mk2 v0.99, Digitone II)
 - **Unit:** Digitone II, OS 1.11, dn2mk2 v0.99 and later, testers' units, reported by 2026-12-14
 - **Seen:** one report of the sound turning to hiss after a sample preview on v0.99, and one of tracks staying distorted after heavy MIDI CC traffic.
-- **Cause:** unknown; under investigation. The project asks testers to save the project before rebooting and send it in.
-- **Fix:** none
+- **Cause:** unknown; under investigation. The project asks testers to save the project before rebooting and send it in. Three candidate causes were fixed in v1.04 and v1.05 (I336), not confirmed on units. {dn2mk2-1216}
+- **Fix:** none confirmed
 - **Status:** open
 - **Fix checked:** none
 - **Severity:** audio
 - **Evidence:** `[hw]` {dn2mk2-1215}
+- **Rule:** C11
+
+### I336. A silent sample preview, then every track distorted until a reboot (dn2mk2 v1.03, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 up to v1.03, testers' units, reported by 2026-12-15
+- **Seen:** reports of a sample preview that stayed silent, after which every track, stock machines included, sounded distorted ("8-bit") until a power cycle. See also I335.
+- **Cause:** three faults found in the emulator and the source, none yet confirmed as the whole story. FUNC + YES on a sample in bank B, C or D previewed bank A's slot 127 and skipped the entry check that playback makes, so a stale entry could read sample memory at a random address. The sample machines had no output guard, so a non-finite or far too loud value reached the delay, reverb and master. And when the DSP fell a whole block behind, stock's audio task skipped the block without flipping its output page, so every later block was written into the page being played.
+- **Fix:** v1.04 previews the slot's own bank and runs the entry check; v1.05 flips the page on a skipped block, clamps every sample voice to +-8.0 and silences a block with a non-finite sample, and makes the load guard ignore a block length outside 600,000..733,000 cycles.
+- **Status:** fixed in v1.04 and v1.05, unconfirmed on units
+- **Fix checked:** emulator
+- **Severity:** audio
+- **Evidence:** `[hw]` for the reports, `[emu]` for the causes {dn2mk2-1216}
+- **Rule:** A118
+
+### I337. FASCIA notes after a cut heavy patch never started (RIFT v0.59, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.59, the project's emulator run, 2026-12-15
+- **Seen:** on a moderately busy project, after the deadline guard cut a heavy FASCIA patch (snare wires), a lighter patch on the same slot started 0 of 7 notes.
+- **Cause:** a strike was expected to cost what the cut voice before it on the slot had cost, grown, not what its own patch costs. A first fix then let a patch that can never fit tick for two blocks on every note and disturb a held neighbour, so the release was held back.
+- **Fix:** v0.60 expects a strike at its own cost record, and keeps a fingerprint of the patch last cut per slot so that patch stays silent.
+- **Status:** fixed in v0.60
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[emu]` {dn2-rift-1216}
+- **Rule:** C11
+
+### I338. The note after a pattern's first lost its ties and slide now and then (BLACKPYRAMIDS_303, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, BLACKPYRAMIDS_303 in octabam and KYOTI V1.9BC images, the author's unit, 2026-12-15
+- **Seen:** hands-off, now and then, the note after a pattern's first note lost its ties and its slide hold: the tied steps fell silent after the note's own gate. The emulator never did it in 218 bars.
+- **Cause:** at the pattern wrap a trig missed its queued note, or one note too many was queued, and the oldest-first pairing then gave each trig the note of the step before. Why the queue holds an extra note at the wrap on the unit is unknown (backlog item 39).
+- **Fix:** each trig takes the note queued for the step stock is playing (the per-track byte at `0x800064e0 + t`) and drops older ones; a trig that arrives while the stepping word `0x800065b8` is not 1 still takes a note queued for that step within two steps.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {kyoti-1216} {octabam-1216}
+- **Rule:** C11
+
+### I339. A chromatic key held past AMP HOLD never released its note (octabam CX OSC, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam with CX OSC, a user's report, by 2026-12-15
+- **Seen:** a CHROMATIC key or MIDI note held longer than the AMP page's HOLD kept sounding after the key was let go, until the next note or STOP. Sequencer trigs were not affected.
+- **Cause:** nothing started the release once the key came up after HOLD had run out.
+- **Fix:** the engine looks again every frame while the key is held and releases at REL once it is up.
+- **Status:** fixed in source
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[hw]` {octabam-1216}
+- **Rule:** A110
+
+### I340. A WAVE CF note after a silence held until the next trig (octabam, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam with WAVE CF since its silent-track saving, by 2026-12-15
+- **Seen:** a WAVE note that followed a silence held until the next trig whatever the AMP page said, and that trig's note ended at once: one trig on a 16-step pattern played for a whole pattern, then was silent for one.
+- **Cause:** on the trig's frame the silent path wrote the DSP's held AMP values (HOLD INF, REL INF) into the record before WAVE read the AMP page from it for the new note.
+- **Fix:** every call of a frame with a START takes the full path.
+- **Status:** fixed in source
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[?]` whether seen on a unit is not stated {octabam-1216}
+- **Rule:** C11
+
+### I341. EXCEPTION V04 at load or PLAY from code copied into USB SRAM (Synfact core 2.15.0 test builds, Syntakt)
+- **Unit:** Syntakt, OS 1.42, first test builds of Synfact core 2.15.0, the owner's unit, by 2026-12-15
+- **Seen:** a project whose mods turned the core's PUBLISH hook on raised EXCEPTION V04 at load or at PLAY.
+- **Cause:** the core copies pieces of stock audio code into MAIN SRAM and mirrors its own later writes into the copy. It mirrored a whole aligned long, which also held the low half of a neighbouring `jsr` that the copy had rewritten, so that call went to `0x8000942a`.
+- **Fix:** the core mirrors only the bytes that change; a change inside a rewritten field gives the window back and copies again.
+- **Status:** fixed in source
+- **Fix checked:** none
+- **Severity:** crash
+- **Evidence:** `[hw]` {synfact-1216}
 - **Rule:** C11
 
 ## E. Emulator or toolchain disagreed with the unit

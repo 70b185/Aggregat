@@ -185,6 +185,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DigiHalo** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihalo
 - **digihealth** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys …) https://github.com/elekloader/digihealth
 - **DigiHoard** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihoard
+- **digipivi** (mod, tested: emulator, base OS Digitone mk1 and Keys OS 1.44 (pinned by hash); elekloader …) https://github.com/Dracyr/digipivi
 - **DigiPrism** (mod, tested: unit, base OS Digitone mk1 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiprism
 - **DigiReel** (mod, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digireel
 - **DIGISEQ (Digitone)** (mod, tested: unit, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digiseq
@@ -202,12 +203,14 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DIRECT JUMP (Digitone)** (mod, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/ClaidArremer/digitone-directjump
 - **DN1-LAB 0.2.1 alpha** (mod, tested: not stated) https://github.com/Jickssa/DN1-LAB-0.2.1-alpha
 - **DRUM+ (FM drum machine for Digitone mk1)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and …) https://github.com/DigiAlchemydsp/DRUM-PLUS
+- **Elektron Mods (Slide Trigs, Scenes)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54 on elekloader core 4.1 or later …) https://github.com/water-feature/elektron-mods
 - **ESOTERIKA (four Digitone voices)** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/ESOTERIKA
 - **Filter+ (13 filter types)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
 - **Filter-FX (seven filter effects)** (mod, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
 - **Flex+ (FlexBus machine)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); …) https://github.com/DigiAlchemydsp/Flex-Plus
 - **GESTALT (Digitone)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (1.43 untested), elekloader …) https://github.com/ClaidArremer/digitone-gestalt
 - **LFOX** (mod, tested: unit, base OS Digitone mk1 / Keys OS 1.44 only; elekloader core-dn1 4.0) https://github.com/x2k77m1/lfox
+- **LYRA (Digitakt mk1 and Digitone mk1)** (mod, tested: partly, base OS Digitakt mk1 OS 1.53/1.54 (elekloader, machine-pages); …) https://github.com/JohanStache/lyra-dt
 - **MIDI LOOPBACK (Digitone mk1)** (mod, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 …) https://github.com/irpina/digiloop
 - **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
 - **MUTINY (modular sequencers for Digitone mk1)** (mod, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/mbaumannn/mutiny

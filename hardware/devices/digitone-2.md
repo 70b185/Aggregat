@@ -358,5 +358,11 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 ## The DSP upload buffer (OS 1.11, 2026-12-14) {mnm-fx-routing-1215}
 - **Stock sets aside 1 MiB to load the DSP program at start-up.** A mod whose unpacked DSP program is larger (the MnM FX fork's is 1,074,228 bytes) must enlarge that buffer; the fork uses 2 MiB, and its t28 and t29 builds booted and played on a unit. `[hw]` (one unit)
 
+## A skipped audio block leaves the output page unflipped; sample preview slots (OS 1.11, 2026-12-15) {dn2mk2-1216} {dn2-rift-1216}
+- **The audio engine plays from two alternating output pages. When the DSP falls a whole block behind, stock's audio task skips the block without flipping the page,** so every later block is written into the page being played: every track, stock machines included, sounds torn until a power cycle. Stock alone never runs that late. dn2mk2 v1.05 flips the page at the skip; its gate shows stock slipping under delays of 1.10 and 2.2 frames. `[emu]`
+- **dn2mk2's sample preview (FUNC + YES) took bank A's slot 127 for any sample in banks B to D and skipped the entry check that playback makes** (fixed in v1.04, I336). `[emu]`
+- **A normal block is 666,667 DSP cycles; dn2mk2's load guard now ignores a measured block length outside 600,000..733,000 cycles,** because the time after one late block reads as more room, not less. `[emu]`
+- **Where a heavy RIFT voice spends its time (emulator cost model):** a FASCIA voice costs about 60,000 to 160,000 cycles a block, memory waits on L2 are about 23 % of a heavy one, and one instruction that multiplies, adds and loads at once replaces three plain ones with bit-identical output (the driven body's loop: 29,318 to 22,726 cost units). The project multiplies emulator cost by about 1.3 for the unit. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

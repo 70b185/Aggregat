@@ -520,6 +520,7 @@ on hardware; samplers checks its code there every 60 UI ticks and falls back to 
 | `0x80007680` | `0x800077c0` | Synfact comp-st | 244 bytes of code (four-sample peak, SCF loop, curve, VCA), 68 bytes of state (SCF coefficient and L/R state added in 0.3), 8 bytes of guards; falls back to DDR when the window is not empty or a periodic check fails | 1.42 | `[doc]` {synfact-1121} {synfact-1123} |
 | `0x800077c0` | `0x80008000` | Synfact | Chorus window; when Chorus is absent and the window is zero, samplers' stereo code takes all 2,112 bytes | 1.41 | `[doc]` {synfact-main-opt} |
 | `0x8000fc20` | `0x8000ff94` | Synfact | Chorus window; without Chorus the samplers' stereo mix kernel uses 790 of its 884 bytes | 1.41 | `[doc]` {synfact-main-opt} |
+| `0x80008000` | `0x8000c100` | stock USB drivers; Synfact core-st 2.15.0+ | stock's buffers for USB AUDIO/MIDI (driver 5, up to `0x800096ff`) and OVERBRIDGE (driver 6, all of it); zero and unused in USB MIDI. Synfact lends the free part (all 16,640 bytes in USB MIDI, `0x80009700..0x8000c100` in USB AUDIO/MIDI, nothing in OVERBRIDGE) to copies of stock audio code and gives it back when the driver changes; an early build crashed (I341) | 1.42 | `[hw]` {synfact-1216} |
 
 ## Syntakt eMMC sectors (`syntakt`)
 

@@ -203,6 +203,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DIGIWAVE (PPG-style wavetable machine)** (mod, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core and machine-pages …) https://github.com/ceredmeat/DIGIWAVE
 - **DIRECT JUMP (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/ClaidArremer/digitakt-directjump
 - **DT-FM** (mod, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/mtalikka/DT-FM
+- **Elektron Mods (Slide Trigs, Scenes)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54 on elekloader core 4.1 or later …) https://github.com/water-feature/elektron-mods
 - **Filter+ (13 filter types)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
 - **Filter-FX (seven filter effects)** (mod, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
 - **Flex+ (FlexBus machine)** (mod, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); …) https://github.com/DigiAlchemydsp/Flex-Plus
@@ -210,6 +211,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **FX Locks (delay and reverb locks, Digitakt)** (mod, tested: not-stated, base OS Digitakt MKI OS 1.54; elekloader core and seq-events) https://github.com/ceredmeat/digitakt-fx-locks
 - **GESTALT (Digitakt)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-gestalt
 - **GLIDE (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/ClaidArremer/digitakt-glide
+- **LYRA (Digitakt mk1 and Digitone mk1)** (mod, tested: partly, base OS Digitakt mk1 OS 1.53/1.54 (elekloader, machine-pages); …) https://github.com/JohanStache/lyra-dt
 - **MASHUP (Digitakt)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-mashup
 - **MIDI Expression for the Digitakt (Digi-Expression)** (mod, tested: emulator, base OS Digitakt MKI OS 1.54) https://github.com/tekomelu/Digi-Expression
 - **MIDI Loopback (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1) https://github.com/ntrrptr/midi-loopback-dt

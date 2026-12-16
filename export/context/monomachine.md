@@ -129,6 +129,10 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
 - **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 
+## 2. Rules that name the Monomachine
+
+- **A118** (B) Make a DSP output sanitizer cover every machine by construction, and mute a source with +0, never by multiplying it by 0. RIFT's sanitizer (zero a non-finite or runaway block and reset the voice) took a type range that ended before its newest FX machine, so that machine's NaN reached stock's filter, sends and master; it now ends at the highest type in the list. NaN times 0 is NaN: a source switched off must not be read at all. `[emu]` {dn2-rift-1130} See also [I8](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i8-power-on-ddr-holds-garbage-often-a-nan). The same holds for stock-derived voices beside your own: dn2mk2's PERC and Monomachine voices had an output guard, its sample machines had none until v1.05, and a path that plays a stored entry (the sample preview) must run the same entry check as normal playback ([I336](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i336-a-silent-sample-preview-then-every-track-distorted-until-a-reboot-dn2mk2-v103-digitone-ii)). `[emu]` {dn2mk2-1216}
+
 ## 3. Recovery and flashing
 
 - Nothing device-specific recorded; read [recovery.md](https://github.com/70b185/Aggregat/blob/master/hardware/common/recovery.md) and treat recovery as unproven.

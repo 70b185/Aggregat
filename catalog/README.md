@@ -6,10 +6,10 @@ Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 87 | 1 | 3 |
+| [Digitakt (MKI)](digitakt.md) | 90 | 1 | 3 |
 | [Digitakt II](digitakt-2.md) | 48 | 2 | 1 |
-| [Digitone (MKI) / Digitone Keys](digitone.md) | 69 | 2 | 2 |
-| [Digitone II](digitone-2.md) | 41 | 5 | 2 |
+| [Digitone (MKI) / Digitone Keys](digitone.md) | 72 | 2 | 2 |
+| [Digitone II](digitone-2.md) | 42 | 5 | 2 |
 | [Syntakt](syntakt.md) | 24 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 42 | 3 | 0 |

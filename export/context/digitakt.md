@@ -200,6 +200,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DIGIWAVE (PPG-style wavetable machine)** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core and machine-pages 1.5 or newer) https://github.com/ceredmeat/DIGIWAVE
 - **DIRECT JUMP (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/ClaidArremer/digitakt-directjump
 - **DT-FM** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53) https://github.com/mtalikka/DT-FM
+- **Elektron Mods (Slide Trigs, Scenes)** (mod, released, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54 on elekloader core 4.1 or later (Slide Trigs), core 4.5 for Scenes; on a Digitone mk1 through Taktone with a Digitone 1.43 donor file) https://github.com/water-feature/elektron-mods
 - **Filter+ (13 filter types)** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/FILTER-PLUS
 - **Filter-FX (seven filter effects)** (mod, active, tested: unit, base OS Digitakt mk1; Digitone mk1 / Keys) https://github.com/DigiAlchemydsp/Filter-FX
 - **Flex+ (FlexBus machine)** (mod, active, tested: partly, base OS Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); Digitakt mk1 OS 1.54 (core 4.0 + machine-pages 1.1)) https://github.com/DigiAlchemydsp/Flex-Plus
@@ -207,6 +208,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **FX Locks (delay and reverb locks, Digitakt)** (mod, wip, tested: not-stated, base OS Digitakt MKI OS 1.54; elekloader core and seq-events) https://github.com/ceredmeat/digitakt-fx-locks
 - **GESTALT (Digitakt)** (mod, wip, tested: not-stated, base OS Digitakt mk1 OS 1.53/1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-gestalt
 - **GLIDE (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/ClaidArremer/digitakt-glide
+- **LYRA (Digitakt mk1 and Digitone mk1)** (mod, beta, tested: partly, base OS Digitakt mk1 OS 1.53/1.54 (elekloader, machine-pages); Digitone mk1 and Keys OS 1.44 (elekloader core-dn1 5.3, machines 0.6)) https://github.com/JohanStache/lyra-dt
 - **MASHUP (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54, elekloader core 4.1) https://github.com/ClaidArremer/digitakt-mashup
 - **MIDI Expression for the Digitakt (Digi-Expression)** (mod, wip, tested: emulator, base OS Digitakt MKI OS 1.54) https://github.com/tekomelu/Digi-Expression
 - **MIDI Loopback (Digitakt mk1)** (mod, beta, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1) https://github.com/ntrrptr/midi-loopback-dt

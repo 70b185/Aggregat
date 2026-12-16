@@ -151,7 +151,7 @@ Titles only. Full text in the full pack [syntakt.md](syntakt.md), or ask `rules_
 
 ## 5. What went wrong on real units
 
-27 incidents. The 6 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [syntakt.md](syntakt.md); or ask `list_incidents`.
+28 incidents. The 7 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [syntakt.md](syntakt.md); or ask `list_incidents`.
 
 - **I62** [no-boot] A safe-boot trial crashed every boot. Fix: core 1.7.1 adds the write function, storage fails closed on a table without one, and an end-to-end test through the production loader reproduces the crash. Fix checked: source. Rules: C8.
 - **I104** [no-boot] A development core put its module binder in boot storage that startup wipes. Fix: core 1.8.1.1 puts the binder and dispatcher back in resident memory; the builder now refuses startup entries that are not resident, and a new emulator test clears the appended storage and reproduces … Fix checked: unit. Rules: A42,C8.
@@ -159,6 +159,7 @@ Titles only. Full text in the full pack [syntakt.md](syntakt.md), or ask `rules_
 - **I20** [crash] Mod code at a "free" address crashed projects with certain samples. Fix: v0.8.1 unpacks the mod code into a 64 KB block that a hook at the end of heap init (`0x4010358E`) reserves first. Fix checked: not-stated. Rules: D11.
 - **I145** [crash] Many stock samples overwrote Synfact's resident core and crashed it at boot (Synfact). Fix: core 2.0.1 no longer calls the stock builder; it streams each sender page from eMMC with 5 KiB of scratch, and draws waveforms on demand. Fix checked: source. Rules: A34,D11.
 - **I181** [crash] The digikit MODULES page froze a Syntakt: it used the Digitakt II key ids. Fix: key ids and flag bits per device in the device file (Syntakt YES 12, NO 13, RIGHT 17, LEVEL push 48); an empty list now swallows only YES and RIGHT and passes every other key to the stock handler; … Fix checked: emulator. Rules: A86.
+- **I341** [crash] EXCEPTION V04 at load or PLAY from code copied into USB SRAM (Synfact core 2.15.0 test builds, Syntakt). Fix: the core mirrors only the bytes that change; a change inside a rewritten field gives the window back and copies again. Fix checked: none. Rules: C11.
 - [audio] 5 more: I63, I64, I139, I240, I288
 - [function] 13 more: I50, I115, I116, I171, I182, I196, I197, I200, I212, I213, I225, I226, I275
 - [none] 3 more: I46, I184, I255

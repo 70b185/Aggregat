@@ -44,6 +44,7 @@ As of 2026-12-11: 210 entries in the mods list (without unreachable repos, unver
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 8 | version, install |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
+| [DigiRust](../p/digirust/) (`digirust`) | 7 | install |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
 | [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
 | [model27](../p/model27/) (`model27`) | 7 | install |
@@ -51,7 +52,6 @@ As of 2026-12-11: 210 entries in the mods list (without unreachable repos, unver
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
 | [digigrain](../p/digigrain/) (`digigrain`) | 6 | version, licence |
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |
-| [DigiRust](../p/digirust/) (`digirust`) | 6 | install |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
 | [Octaplay](../p/octaplay/) (`octaplay`) | 5 | version |
 | [OType](../p/otype/) (`otype`) | 5 | version, install |

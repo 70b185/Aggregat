@@ -46,6 +46,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Rebuild after pull request 45 (digitakt-ii-research and synthack-os listings)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/9b73cb6577c09c12055773b8a109492035351b27"/>
+    <id>https://70b185.github.io/Aggregat/#commit-9b73cb6577c0</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: LYRA (Digitakt mk1 and Digitone mk1) (Mod, Digitakt, Digitone)</title>
     <link href="https://70b185.github.io/Aggregat/?p=lyra-dt"/>
     <id>https://70b185.github.io/Aggregat/#project-lyra-dt</id>
@@ -449,13 +456,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-2748b3ce6fdb</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MIDI MONITOR (elekloader std-showcase) (Mod, Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=std-showcase"/>
-    <id>https://70b185.github.io/Aggregat/#project-std-showcase</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A MIDI monitor page written once against elekloader's standard events, so it builds for every device that maps them.</summary>
   </entry>
 </feed>

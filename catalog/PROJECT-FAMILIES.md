@@ -41,7 +41,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **Digisophie / Sophie for Digitakt** (Soejrd) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/soejrd/digisophie)
 - **Digisophie-DN (SOPHIE for the Digitone)** (x2k77m1 (port); soejrd (Digisophie)) - port of **Digisophie / Sophie for Digitakt** (README: a port of the Digitakt 1 mod Digisophie to the Digitone 1); fork of **Digisophie / Sophie for Digitakt** (GitHub fork flag; 3 own commits). [repo](https://github.com/x2k77m1/digisophie-dn)
 - **digistring** (Alez22) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/Alez22/digistring)
-- **digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)** (kariGardarsson) - builds on **digikit** (all-in-one/README.md: modified firmware derived from digikit; uses its patchkit). [repo](https://github.com/karigardarsson/digitakt-ii-research)
+- **Digitakt II Sample Editing Pack, QoL and All-in-One** (kariGardarsson) - builds on **digikit** (all-in-one/README.md: modified firmware derived from digikit; uses its patchkit). [repo](https://github.com/karigardarsson/digitakt-ii-research)
 - **DN2 DT2 firmware research** (armio) - builds on **dn2_firmware_explore** (catalogue notes: builds on dnfw (pinned commit)); builds on **digikit** (catalogue notes: builds on digikit (pinned commit)); builds on **elektron-firmware-tool** (catalogue notes: builds on elektron-firmware-tool (pinned commit)). [repo](https://github.com/armio/dn2-dt2-firmware-research)
 - **DN2 mk2 Mod (dn2mk2-firmware)** (De-Pattern (builds on dn2_firmware_explore: the history holds 1,149 commits by its author Ángel Linares García and 11 commits identical to dnfw's; git log 2026-11-18)) - builds on **dn2_firmware_explore** (docs/CHANGES-FROM-UPSTREAM: forked dnfw at 8c40698). [repo](https://github.com/De-Pattern/dn2mk2-firmware)
 - **DN2 Tools (dn2mk2 browser tools)** (De-Pattern) - same project as **DN2 mk2 Mod (dn2mk2-firmware)** (README: browser tools for the Digitone II mod; same author). [repo](https://github.com/De-Pattern/dn2mk2)
@@ -154,8 +154,8 @@ Devices: Analog Rytm (MKI, MKII), Digitakt (MKI), Analog Four / Analog Keys. [re
 Devices: Syntakt. [repo](https://github.com/Angelo-politek/Synthack-OS)
 
 - **Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier)** (bengleg) - builds on **SyntHack OS (upstream)** (README and PROJECT_STATUS: built on SyntHack-OS by Angelo-politek; upstream SyntHack mods in mods/). [repo](https://github.com/bengleg/syntakt-project)
-- **Syntakt Performance Mods (JOG page, PERFORM DJ filter)** (GHNMrec) - builds on **Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)** (THIRD_PARTY_NOTICES: core mods from SyntHack as integrated in Syntakt MAX; the add-on merges into a MAX manifest). [repo](https://github.com/GHNMrec/SyntaktPerformanceMods)
-- **Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)** (kariGardarsson) - fork of **SyntHack OS (upstream)** (GitHub fork flag). [repo](https://github.com/karigardarsson/Synthack-OS)
+- **Syntakt MAX (Synthack-OS fork)** (kariGardarsson) - fork of **SyntHack OS (upstream)** (GitHub fork flag). [repo](https://github.com/karigardarsson/Synthack-OS)
+- **Syntakt Performance Mods (JOG page, PERFORM DJ filter)** (GHNMrec) - builds on **Syntakt MAX (Synthack-OS fork)** (THIRD_PARTY_NOTICES: core mods from SyntHack as integrated in Syntakt MAX; the add-on merges into a MAX manifest). [repo](https://github.com/GHNMrec/SyntaktPerformanceMods)
 
 ## elk-herd (mzero)
 
@@ -277,9 +277,9 @@ flowchart LR
     n_digisophie["Digisophie / Sophie for Digitakt<br/>MIT"]:::permissive
     n_digistring["digistring<br/>MIT"]:::permissive
     n_dt2_advanced_sequencer_patcher["Digitakt II advanced-sequencer patcher<br/>GPL-2.0-or-later"]:::copyleft
+    n_digitakt_ii_research["Digitakt II Sample Editing Pack, QoL an…<br/>MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit); qol/ (QoL runtime and builder) AGPL-3.0-or-later with digikit's NOTICE"]:::copyleft
     n_digitakt_sidecar_pi["Digitakt integrated sidecar<br/>not stated"]:::none
     n_digitakt_pattern_editor_juce["Digitakt Pattern Editor (JUCE)<br/>BSD-2-Clause"]:::permissive
-    n_digitakt_ii_research["digitakt-ii-research<br/>MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit); qol/ (QoL runtime and builder) AGPL-3.0-or-later with digikit's NOTICE"]:::copyleft
     n_digitakt_midi_mcp["digitakt-midi-mcp<br/>not recorded"]:::none
     n_digitakt_reorder["digitakt-reorder<br/>MIT"]:::permissive
     n_directjump_digitakt["DIRECT JUMP (Digitakt)<br/>GPL"]:::copyleft
@@ -326,10 +326,10 @@ flowchart LR
   subgraph n_group_Syntakt["Syntakt"]
     n_synfact["Synfact<br/>GPL-2.0-or-later (old release repo MIT)"]:::copyleft
     n_syntakt_project_bengleg["Syntakt custom firmware<br/>MIT"]:::permissive
+    n_synthack_os["Syntakt MAX (Synthack-OS fork)<br/>MIT"]:::permissive
     n_syntakt_performance_mods["Syntakt Performance Mods<br/>MIT"]:::permissive
     n_syntakt_firmware_workbench["syntakt-firmware-workbench<br/>MIT"]:::permissive
     n_synthack_os_upstream["SyntHack OS (upstream)<br/>MIT"]:::permissive
-    n_synthack_os["Synthack-OS<br/>MIT"]:::permissive
   end
   subgraph n_group_Octatrack["Octatrack"]
     n_acidtrack_modules["aCiDtRacK modules<br/>MIT"]:::permissive

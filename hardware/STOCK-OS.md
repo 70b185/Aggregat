@@ -18,7 +18,7 @@ Elektron released Digitakt II 1.17, Digitone II 1.12 and Syntakt 1.42 on the sam
 | 1.17 | [elekloader](../p/elekloader/) | patch | - | 2026-10-04 (3 days after the release) |  |
 | 1.17 | [Modwerk (formerly Octamod)](../p/modwerk/) | patch | - | 2026-10-10 (9 days after the release) | closed beta since 2026-12-11 (sign-up needed); before that a preview with downloads off |
 | 1.17 | [digikit](../p/digikit/) | analysis | 1.16, 1.15C | 2026-10-13 (12 days after the release) | emulator and toolkit |
-| 1.17 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) | patch | 1.16 | 2026-10-17 (16 days after the release) | started on 1.16 on 2026-10-14 |
+| 1.17 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) | patch | 1.16 | 2026-10-17 (16 days after the release) | started on 1.16 on 2026-10-14 |
 | 1.17 | [macro-mode (digi_macro)](../p/digi-macro/) | patch | - | started on it (2026-10-28) |  |
 | 1.17 | [Digi2Core (machines-dt2 and sdk-dt2)](../p/digi2core/) | patch | - | started on it (2026-11-08) |  |
 | 1.17 | [Digi2Digiseq (DIGISEQ)](../p/digi2digiseq/) | patch | - | started on it (2026-11-01) |  |
@@ -76,7 +76,7 @@ Elektron released Digitakt II 1.17, Digitone II 1.12 and Syntakt 1.42 on the sam
 | 1.42 | [trig-seedr](../p/trig-seedr/) | patch | - | - |  |
 | 1.41 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) | patch | - | - |  |
 | 1.41 | [syntakt-machine45-research](../p/syntakt-machine45-research/) | analysis | - | - |  |
-| 1.41 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) | patch | - | - |  |
+| 1.41 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) | patch | - | - |  |
 | 1.41 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) | patch | - | - |  |
 | 1.40A | [SY FM4](../p/sy-fm4/) | patch | - | - |  |
 
@@ -90,7 +90,7 @@ Only projects that existed before the release and moved to it. The date is the f
 | Digitakt II | 1.17 | [Modwerk (formerly Octamod)](../p/modwerk/) | 9 | commit d6395f87 "Wire Digitakt II 1.17 build preview" (merged in #402) |
 | Digitakt II | 1.17 | [digikit](../p/digikit/) | 12 | commit f75da50b "Onboard DT2 1.17 and DN2 1.12" |
 | Digitone II | 1.12 | [digikit](../p/digikit/) | 12 | commit f75da50b "Onboard DT2 1.17 and DN2 1.12" |
-| Digitakt II | 1.17 | [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) | 16 | commit 141a7df "Add Digitakt II OS 1.17 builder support" |
+| Digitakt II | 1.17 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) | 16 | commit 141a7df "Add Digitakt II OS 1.17 builder support" |
 | Digitone II | 1.12 | [Modwerk (formerly Octamod)](../p/modwerk/) | 22 | commit a829d349 "Digitone II OS 1.12 research and a draft core in the emulator (#808)" |
 | Digitone II | 1.12 | [elekloader](../p/elekloader/) | 23 | commit b9006bf "Add experimental Digitone II OS 1.12 support (#166)" |
 | Syntakt | 1.42 | [Synfact](../p/synfact/) | 47 | commit 276667a "move to OS 1.42" |

@@ -217,10 +217,10 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **SynCrackd** (mod, wip, tested: unit, base OS Syntakt OS 1.42) https://github.com/Vuulgaris/syncrackd
 - **Synfact** (mod, active, tested: partly, base OS Syntakt OS 1.42 (source builds from core 2.0, 2026-11-17; the synfact.app builder asks for 1.42 since 2026-11-18); 1.41 for core 1.9.0 and older) https://github.com/GSM1980/synfact-dev
 - **Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier)** (mod, wip, tested: partly, base OS Syntakt OS 1.41 only (the build refuses any other stock file)) https://github.com/bengleg/syntakt-project
+- **Syntakt MAX (Synthack-OS fork)** (mod, beta, tested: unit, base OS Syntakt OS 1.41) https://github.com/karigardarsson/Synthack-OS
 - **Syntakt Performance Mods (JOG page, PERFORM DJ filter)** (mod, wip, tested: partly, base OS Syntakt OS 1.41 and 1.42) https://github.com/GHNMrec/SyntaktPerformanceMods
 - **syntakt-firmware-workbench** (mod, wip, tested: emulator, base OS Syntakt OS 1.41 only (other files refused, not changed)) https://github.com/Bezronczek/syntakt-firmware-workbench
 - **SyntHack OS (upstream)** (mod, beta, tested: unit, base OS Syntakt OS 1.41) https://github.com/Angelo-politek/Synthack-OS
-- **Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)** (mod, beta, tested: unit, base OS Syntakt OS 1.41) https://github.com/karigardarsson/Synthack-OS
 - **trig-seedr** (mod, beta, tested: unit, base OS Analog Rytm MKII OS 1.74, elekloader core-ar2 0.13; Syntakt OS 1.42 (from 0.8.0), on a minimal hook-bus core built from Synfact's sources) https://github.com/a1o1/trig-seedr
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)

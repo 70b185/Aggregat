@@ -21,7 +21,7 @@ Data last verified: 2026-12-11
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
-| **Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)** (kariGardarsson) | mod | - | Syntakt MAX modular builder RC2 (tag, 2026-10-20); RC1 (2026-10-19); MAX 1.0 (2026-10-17); Syntakt OS 1.41 | syntakt-max-v1.0 | 2026-10-21 | [repo](https://github.com/karigardarsson/Synthack-OS) · [release max](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0) · [release builder](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1) · [forum max](https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware) · [forum fm4](https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt) |
+| **Syntakt MAX (Synthack-OS fork)** (kariGardarsson) | mod | - | Syntakt MAX modular builder RC2 (tag, 2026-10-20); RC1 (2026-10-19); MAX 1.0 (2026-10-17); Syntakt OS 1.41 | syntakt-max-v1.0 | 2026-10-21 | [repo](https://github.com/karigardarsson/Synthack-OS) · [release max](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0) · [release builder](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1) · [forum max](https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware) · [forum fm4](https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt) · [max guide](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt.md) · [personal qol 1 42](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt-qol.md) · [personal modular plus](https://github.com/karigardarsson/karigardarsson/blob/main/modular-plus.md#syntakt) · [lumen studio](https://github.com/karigardarsson/karigardarsson/blob/main/lumen.md#syntakt) |
 | **SyntHack OS (upstream)** (Angelo-politek) | mod | - | v0.9.0 (2026-10-19) per altstrument; README text said v0.8.0; Syntakt OS 1.41 | v0.9.0 | 2026-10-19 | [repo](https://github.com/Angelo-politek/Synthack-OS) |
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine (named in each plug-in's README); not read by us | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
 | **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
@@ -43,17 +43,17 @@ C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. L
 
 _Sources: forum mod list (mods.php?id=7), forum thread 8_
 
-### Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)
+### Syntakt MAX (Synthack-OS fork)
 
-**Several Syntakt mods in one build from a Windows builder: master compressor, dual mono input, beat repeat, a third send effect and SY FM4.**
+**A Windows builder for Syntakt OS 1.41 with a 31-wave SY CHORD bank, a third send effect, beat repeat and a master compressor.**
 
-Several firmware mods in one build; SY FM4 included. Builder is a Windows app (a user asked for a web version). Needs the user's own OS 1.41.
+Several firmware mods in one build; SY FM4 included. Builder is a Windows app (a user asked for a web version). Needs the user's own OS 1.41. 2026-12-17: MAX 1.0 replaces 31 SY CHORD waves. Existing sounds using those waves will change. The author also documents a separate personal OS 1.42 setup with Modular+, LUMEN LED themes and Syntakt QoL (16 options including track and pattern colours and next-step pattern changes). He tried some QoL options on his Syntakt. The full set has not been checked together on hardware. These personal features are not in the OS 1.41 download.
 
 _Latest seen (2026-10-31, secondary directories): Upstream is Angelo-politek/Synthack-OS ("SyntHack OS", MIT, v0.9.0 on 2026-10-19: performance FX on all tracks replace beat repeat, quantized retrig, separate IN R page; v0.8.1 fixes boot crashes with sample projects; v0.8.0 adds the third send). This entry is the fork by karigardarsson, branded "Syntakt MAX": Modular Builder RC2 (2026-10-20) restores native MIDI parameter ownership for the third send, compressor and beat repeat; RC1 (2026-10-19) adds SY FM4 and per-feature selection; MAX 1.0 (2026-10-17) was a fixed seven-feature bundle. Brick-risk flag set on altstrument._
 
 _Related: fork of `synthack-os-upstream` (GitHub fork flag); uses tool `elektron-firmware-tool` (README: tools/unpack wraps elektron-firmware-tool) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum threads 81 and 85, README (2026-11-11)_
+_Sources: forum threads 81 and 85, README (2026-11-11), karigardarsson profile: syntakt.md, syntakt-qol.md, modular-plus.md and lumen.md (read 2026-12-17)_
 
 ### Syntakt Performance Mods (JOG page, PERFORM DJ filter)
 

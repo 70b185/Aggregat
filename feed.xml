@@ -32,6 +32,13 @@
     <summary>DELAY+ opens up the Digitakt mk1's stock delay with a second page and makes track 15 its automation track.</summary>
   </entry>
   <entry>
+    <title>Update the Digitakt II and Syntakt MAX listings</title>
+    <link href="https://github.com/70b185/Aggregat/commit/bbe9d5eb79113ed28af6f9e562010efa372d3cd8"/>
+    <id>https://70b185.github.io/Aggregat/#commit-bbe9d5eb7911</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-17: fold 16 changed repos, add 3 entries, I342-I345</title>
     <link href="https://github.com/70b185/Aggregat/commit/aa0aa0a32aa192b19de64f674451e34cb376f0c0"/>
     <id>https://70b185.github.io/Aggregat/#commit-aa0aa0a32aa1</id>
@@ -450,12 +457,5 @@
     <updated>2026-12-01T00:00:00Z</updated>
     <category term="project"/>
     <summary>A MIDI monitor page written once against elekloader's standard events, so it builds for every device that maps them.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-12-01: 11 change reports folded, 1 repo added, 1 ignored, I272, SB48, O54, A123</title>
-    <link href="https://github.com/70b185/Aggregat/commit/2754bc72c4c1c41e3a412f47cec60e91c400df35"/>
-    <id>https://70b185.github.io/Aggregat/#commit-2754bc72c4c1</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

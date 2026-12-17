@@ -740,5 +740,9 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **The frame interrupt's calls that octabam times:** the FLEX renderer and the `jsr` to `0x4001c9b0`, `0x400208d4`, `0x40004db8` and `0x40004bd4` (the last from `0x4000d0e4`). `[doc]`
 - **The step stock is playing is the per-track byte at `0x800064e0 + t`; the word at `0x800065b8` reads 1 while the sequencer steps.** BLACKPYRAMIDS_303 pairs trigs with queued notes by that step (I338). `[hw]`
 
+## The held pattern page; FRAME RECOVERY (OS 1.40C, 2026-12-16) {octabam-1217}
+- **The pattern page of a held trig is a 32-bit long at `0x460d174c`; the edited pattern is read at `0x100b14d0`.** Reading the page as a word gave page 1 on pages 2 to 4 (I344). `[doc]`
+- **When a frame is skipped, stock unpacks the stale audio bank again, which gives a full-level burst;** octabam v0.7's FRAME RECOVERY repeats the bank's previous contents instead. `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

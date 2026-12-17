@@ -4,9 +4,33 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: TPFM (Sidecar percussion voice) (Mod, Analog Rytm)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=tpfm-sidecar"/>
+    <id>https://70b185.github.io/Aggregat/#project-tpfm-sidecar</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>TPFM, a two-oscillator percussion voice for the Sidecar expander beside the Analog Rytm MKII.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: MUTE+ (Digitakt mk1) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=muteplus-dt"/>
+    <id>https://70b185.github.io/Aggregat/#project-muteplus-dt</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>MUTE+ sets how each Digitakt mk1 track rings out when muted, on a second TRIG page.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DELAY+ (Digitakt mk1) (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=delayplus-dt"/>
+    <id>https://70b185.github.io/Aggregat/#project-delayplus-dt</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>DELAY+ opens up the Digitakt mk1's stock delay with a second page and makes track 15 its automation track.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: LYRA (Digitakt mk1 and Digitone mk1) (Mod, Digitakt, Digitone)</title>
     <link href="https://70b185.github.io/Aggregat/?p=lyra-dt"/>
@@ -432,27 +456,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/45107e29b04f343f0f1a7857169a1bc1ba33d967"/>
     <id>https://70b185.github.io/Aggregat/#commit-45107e29b04f</id>
     <updated>2026-11-30T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-11-29: 13 change reports folded, 1 repo revived and moved, 1 ignored, 1 candidate, I255-I262, H71, A113-A116</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f761dcd86f6ea0ad85d79c631255b029853f79a5"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f761dcd86f6e</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Forum watch: it starts with the merge on 2026-11-29</title>
-    <link href="https://github.com/70b185/Aggregat/commit/534d41fa384fbe904687b64a1f9a977ea177cc7d"/>
-    <id>https://70b185.github.io/Aggregat/#commit-534d41fa384f</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Incidents: move I185-I262 stock, mod and emulator failures out of the recovery group</title>
-    <link href="https://github.com/70b185/Aggregat/commit/0bb1c77ebaff0d0d468837ee20d1b78017ddb886"/>
-    <id>https://70b185.github.io/Aggregat/#commit-0bb1c77ebaff</id>
-    <updated>2026-11-29T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

@@ -344,3 +344,4 @@ ignore:
   - kevinsint/kitjutsu   # a desktop sample-library browser that exports WAV packs sized for the Digitakt; a sample tool that talks to no device and reads no Elektron format (2026-12-14)
   - Ekaterinayoung/elektron-transfer   # an "install" landing page that imitates Elektron's Transfer app; not the official tool and not a project for an Elektron device (2026-12-14)
   - ztaylor/pocket-tracks   # a lesson site for writing a song on seven grooveboxes, the Digitakt mk1 among them; a course, not a tool or mod, and it talks to no device (2026-12-16)
+  - karigardarsson/Aggregat   # a fork of this catalogue, made to send pull request 45; not a project of its own (2026-12-17)

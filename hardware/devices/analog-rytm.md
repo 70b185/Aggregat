@@ -477,3 +477,6 @@ RAM boots on the author's MKII (never flashed).
 - **Stock's per-step setters send about seven notices for each step,** and each queues a job and re-prepares the playing trigs, so a long write made that way stalls a playing pattern; CLEAR TRACK sends two notices in all. `[doc]`
 - **Stock smooths a parameter jump over about 170 ms** before the engine sees it. `[doc]`
 - **Project sample slots are 1..127;** a compaction or a load moves a slot's audio in sample RAM. Stock's waveform view draws 124 columns. `[doc]`
+
+## The USB return mix (MKII OS 1.74, core-ar2 0.35, 2026-12-16) {elekloader-1217}
+- **The Rytm mixes the first two channels of its USB input (the host's MAIN L/R in Overbridge mode) into its digital main with one fixed coefficient, on every USB mode's path.** In Overbridge mode no setting reaches it: USB TO MAIN [dB] acts only in USB AUDIO/MIDI mode, before this mix. Above unity the mix saturates. `[doc]`

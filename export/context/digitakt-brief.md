@@ -178,6 +178,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk
 - **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
 - **AMP+ (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+) https://github.com/JohanStache/amp-dt
+- **DELAY+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.3 or newer with …) https://github.com/JohanStache/delayplus-dt
 - **Digi CMI** (mod, tested: partly, base OS Digitakt mk1 OS 1.54 (1.53 untested); elekloader core 4.3 …) https://github.com/neutronrabbit/digicmi
 - **digi1_mods** (mod, tested: partly, base OS Digitakt mk1 OS 1.53) https://github.com/gdeo607/digi1_mods
 - **DigiARCADE (games)** (mod, tested: not-stated, base OS Digitakt MKI OS 1.54 only; elekloader core 4.4 and …) https://github.com/ceredmeat/DigiArcade
@@ -217,6 +218,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **MIDI Loopback (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1) https://github.com/ntrrptr/midi-loopback-dt
 - **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase
 - **ModelDigi (Model D oscillators)** (mod, tested: not-stated, base OS Digitakt mk1 OS 1.54 (FAST AUDIO on)) https://github.com/simonjohansson/ModelDigi
+- **MUTE+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.3 or newer) https://github.com/JohanStache/muteplus-dt
 - **NO INPUT (Digitakt mk1)** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and …) https://github.com/ntrrptr/noinput-dt
 - **OB-1 (elektrob-1)** (mod, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
 - **PLAY+ (Digitakt mk1)** (mod, tested: emulator, base OS Digitakt mk1 OS 1.54; elekloader core 4.1+ and …) https://github.com/JohanStache/play-dt

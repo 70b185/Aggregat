@@ -184,7 +184,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 
 ## 5. What went wrong on real units
 
-148 incidents. The 50 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
+150 incidents. The 51 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
 
 - **I34** [no-boot] A startup change stalled at the logo after a long power-off. Fix: qualify startup changes after a long power-off. Fix checked: not-stated. Rules: A40.
 - **I272** [no-boot] A flag in .bss was zero in the port and not on the unit: BRAIN halted at every power-on (octabam, Octatrack). Fix: the flag, the length and the counters moved to `.data`; image B0 boots and loads that project on the same unit and card. octabam's C-unit builder now refuses `.bss` and common symbols, and BRAIN's … Fix checked: unit. Rules: A123.
@@ -196,6 +196,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **I280** [data-loss] VARISPEED wrote 0x50 over other machines' signatures, and WAVE tracks became FLEX (octabam v0.6.2, Octatrack). Fix: Octabam v0.6.3 (2026-12-02) reverts VARISPEED to v0.6.1. KYOTI's fix recognises signatures by shape (two capital letters and 1) on any machine type and keeps off every machine listed in octabam's … Fix checked: emulator. Rules: A126,A77.
 - **I321** [data-loss] KITS' unsaved edits were lost at the next project load or power-up (octabam KITS, Octatrack). Fix: the pool is written to `kitsedit.work` beside `kits.work` (16-byte header `KTED` with version, record size and CRC-32, then only the entries in use) when it changes and on SAVE PROJECT, with a … Fix checked: emulator. Rules: A95.
 - **I327** [data-loss] A setlist wrote its song's tempo into a pattern (Modwerk Songbook 0.2.0-0.2.1, Octatrack). Fix: 0.2.2: CUE + YES is the module's only in arranger mode; pattern mode only pauses a setlist; FUNC + PATTERN while one plays is refused (STOP TO LEAVE SETLIST); after every start the module compares … Fix checked: unit. Rules: A95.
+- **I345** [data-loss] A card save that failed part way shortened the kept module set file (Modwerk Octatrack base). Fix: a failed save no longer shortens the file, and the unit's log names the step, stock's answer and the sector where the save stopped. The changelog says both wait for the next base build and are not … Fix checked: none. Rules: C11.
 - **I5** [crash] EP0 data stages of a multiple of 64 bytes stall or freeze (stock USB driver). Fix: size replies a byte short, or clear ZLT when priming. Fix checked: none. Rules: A39.
 - **I28** [crash] A select value outside its count stalled the sequencer. Fix: stamp old projects' stored values after a layout change. Fix checked: none. Rules: E3,C9.
 - **I29** [crash] DSP scratch at `$84` and up hung the unit. Fix: stay inside the per-instance block. Fix checked: none. Rules: D11.
@@ -237,7 +238,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **I318** [crash] BLACKPYRAMIDS 303 with eight DJ EQs stopped the sequencer on both cores (KYOTI V1.8BC, Octatrack). Fix: partial. Test image BC_SCIDLE3 (2026-12-08) skips the sidechain's per-core work while no compressor is keyed (the gated form renders bit for bit like the final in the emulator) and trims BP's voice … Fix checked: open. Rules: A65.
 - **I329** [crash] A switch to another image stopped on the boot screen, and the next power-on refused it with HASH (octabam REMIX SWITCH, Octatrack). Fix: v0.6.4 reads the file a second time and compares it with the stage (up to three tries, then `LAST SWITCH: CARD READ`), and arms the ColdFire watchdog for a target that disarms it in its boot, so a … Fix checked: emulator. Rules: A6.
 - [audio] 35 more: I31, I33, I58, I60, I69, I72, I85, I86, I119, I158, I159, I164, I172, I174, I178, I204, I209, I238, I244, I256, I258, I278, I281, I282, I283, I296, I298, I300, I310, I311, I313, I320, I322, I324, I330
-- [function] 61 more: I6, I7, I32, I35, I75, I76, I78, I96, I100, I107, I120, I121, I122, I123, I124, I129, I130, I146, I148, I149, I154, I155, I165, I166, I167, I173, I175, I177, I179, I189, I192, I205, I207, I219, I220, I222, I223, I233, I234, I235, I236, I242, I243, I245, I249, I250, I264, I267, I268, I269, I301, I302, I305, I306, I309, I312, I314, I323, I338, I339, I340
+- [function] 62 more: I6, I7, I32, I35, I75, I76, I78, I96, I100, I107, I120, I121, I122, I123, I124, I129, I130, I146, I148, I149, I154, I155, I165, I166, I167, I173, I175, I177, I179, I189, I192, I205, I207, I219, I220, I222, I223, I233, I234, I235, I236, I242, I243, I245, I249, I250, I264, I267, I268, I269, I301, I302, I305, I306, I309, I312, I314, I323, I338, I339, I340, I344
 - [none] 2 more: I117, I246
 
 ## 6. Open conflicts (sources disagree)

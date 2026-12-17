@@ -115,7 +115,7 @@ News from catalogued projects
 - DN2 WISHES (mod, Digitone II), 2026-12-05: v1.0 is the first release.
   https://70b185.github.io/Aggregat/p/dn2-wishes/
 
-The whole catalogue (321 projects, 202 of them mods) with filters by device and test state: https://70b185.github.io/Aggregat/
+The whole catalogue (324 projects, 205 of them mods) with filters by device and test state: https://70b185.github.io/Aggregat/
 
 You can help: if you ran one of these on a real unit, tell the project how it went, the failures too. And if a project is missing or a line here is wrong, please say so.
 

@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-11: 207 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1103 of 1242 are filled (89 %); 113 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-11: 210 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1121 of 1260 are filled (89 %); 116 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -18,14 +18,14 @@ As of 2026-12-11: 207 entries in the mods list (without unreachable repos, unver
 | Entry | Stars | Missing |
 |---|---|---|
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 51 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 52 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 34 | install |
 | [Synthack-OS (Syntakt MAX 1.0, SY FM4 modular builder)](../p/synthack-os/) (`synthack-os`) | 34 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
-| [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 31 | install |
+| [digitakt-ii-research (Deja Vu LFOs, ONESHOT zoom)](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 32 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 31 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 26 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
@@ -73,6 +73,7 @@ As of 2026-12-11: 207 entries in the mods list (without unreachable repos, unver
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
 | [DIRECT JUMP (Digitakt)](../p/directjump-digitakt/) (`directjump-digitakt`) | 2 | version |
+| [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 2 | version |
 | [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
 | [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
 | [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 1 | version |
@@ -83,7 +84,6 @@ As of 2026-12-11: 207 entries in the mods list (without unreachable repos, unver
 | [ems-octakit](../p/ems-octakit/) (`ems-octakit`) | 1 | version, install, licence |
 | [FERAL (nine noisy models)](../p/feral/) (`feral`) | 1 | version |
 | [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (`machinedrum-rasp`) | 1 | version, install |
-| [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 1 | version |
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
 | [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
 | [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install, licence |

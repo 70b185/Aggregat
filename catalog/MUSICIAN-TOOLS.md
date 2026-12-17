@@ -12,7 +12,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Kind | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|---|
-| **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | Digitakt II | A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing. | - | initial release (2026-12-07), untagged | [repo](https://github.com/sasha-ilatovskii/greipr) |
+| **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | Digitakt II | A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing. | - | v0.5.1 (tag, 2026-12-16): a web/PWA port beside the norns … | [repo](https://github.com/sasha-ilatovskii/greipr) |
 | **Octatrack Manager** (David Ferlay) <br>_builds on ot-tools-io_ | tool | Octatrack (MKI, MKII) | A desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on cards and backups. | - | v0.51.1 (tag, 2026-12-10): LFO designer Reverse, recorder … | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
 | **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | Organises a sample library and syncs it to a sampler without breaking the projects that use the samples. | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **DN2 Patch Breeder** (McTower2) | tool | Digitone II | A browser tool that breeds Digitone II patches over Web MIDI: 16 variations of a parent, auditioned and mixed. | - | 1.0.0 (CHANGELOG, initial public release, 2026-12-15) | [repo](https://github.com/McTower2/DN2-Patch-Breeder) |

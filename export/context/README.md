@@ -7,14 +7,14 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
-| Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~7,072 | [digitakt.md](digitakt.md) | ~24,270 | 112 | 3 | 0 |
-| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~8,011 | [digitakt-2.md](digitakt-2.md) | ~95,125 | 508 | 26 | 2 |
+| Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~7,151 | [digitakt.md](digitakt.md) | ~24,356 | 112 | 3 | 0 |
+| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~8,011 | [digitakt-2.md](digitakt-2.md) | ~95,868 | 513 | 26 | 2 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~6,974 | [digitone.md](digitone.md) | ~25,109 | 107 | 9 | 1 |
-| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,477 | [digitone-2.md](digitone-2.md) | ~141,391 | 668 | 74 | 12 |
+| Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,480 | [digitone-2.md](digitone-2.md) | ~142,197 | 673 | 76 | 12 |
 | Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~6,304 | [syntakt.md](syntakt.md) | ~59,855 | 300 | 28 | 4 |
 | Analog Heat (MKI, MKII, +FX) | [analog-heat-brief.md](analog-heat-brief.md) | ~4,611 | [analog-heat.md](analog-heat.md) | ~17,647 | 89 | 0 | 0 |
-| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~11,686 | [octatrack.md](octatrack.md) | ~118,690 | 550 | 148 | 25 |
-| Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~6,694 | [analog-rytm.md](analog-rytm.md) | ~64,258 | 336 | 32 | 10 |
+| Octatrack (MKI, MKII) | [octatrack-brief.md](octatrack-brief.md) | ~11,776 | [octatrack.md](octatrack.md) | ~119,110 | 552 | 150 | 25 |
+| Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~6,732 | [analog-rytm.md](analog-rytm.md) | ~64,450 | 337 | 32 | 10 |
 | Analog Four / Analog Keys | [analog-four-keys-brief.md](analog-four-keys-brief.md) | ~5,146 | [analog-four-keys.md](analog-four-keys.md) | ~19,068 | 91 | 3 | 1 |
 | Model:Cycles | [model-cycles-brief.md](model-cycles-brief.md) | ~5,358 | [model-cycles.md](model-cycles.md) | ~28,941 | 136 | 10 | 1 |
 | Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~4,385 | [model-samples.md](model-samples.md) | ~25,468 | 132 | 1 | 1 |

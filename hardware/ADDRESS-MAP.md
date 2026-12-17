@@ -175,7 +175,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (704 addresses)
+## Digitakt II (710 addresses)
 
 | Address | Facts |
 |---|---|
@@ -471,6 +471,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400a13e6` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x400a13f0` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400a5b04` | [doc] [digitakt-2.md:401](../hardware/devices/digitakt-2.md#L401) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
+| `0x400a5cc2` | [doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x400c0d90` | [doc] [digitakt-2.md:295](../hardware/devices/digitakt-2.md#L295) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400c11ca` | [doc] [digitakt-2.md:295](../hardware/devices/digitakt-2.md#L295) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [digitakt-2.md:290](../hardware/devices/digitakt-2.md#L290) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18) |
 | `0x400c347c` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
@@ -520,6 +521,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400db8be` | [doc] [digitakt-2.md:278](../hardware/devices/digitakt-2.md#L278) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x400db9e0` | [doc] [toolchain-and-emulators.md:84](../hardware/common/toolchain-and-emulators.md#L84) More emulators and directory snapshots (2026-10-31) |
 | `0x400dbdca` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
+| `0x400dbe28` | [doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x400dbee4` | [doc] [digitakt-2.md:278](../hardware/devices/digitakt-2.md#L278) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x400df66c` | [doc] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x400df932` | [doc] [digitakt-2.md:278](../hardware/devices/digitakt-2.md#L278) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
@@ -535,10 +537,12 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400f548e` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400f55aa` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x400f6156` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x400f6a96` | [doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x4010331a` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40104dc2` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x4011139a` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
-| `0x40111cda` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17) |
+| `0x40111cda` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
+| `0x4011364e` | [doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x40113700` | [emu] [digitakt-2.md:133](../hardware/devices/digitakt-2.md#L133) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x40113dc8` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x40114168` | [doc] [digitakt-2.md:430](../hardware/devices/digitakt-2.md#L430) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
@@ -678,7 +682,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x4020f0ce` | [doc] [digitakt-2.md:334](../hardware/devices/digitakt-2.md#L334) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:416](../hardware/devices/digitakt-2.md#L416) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4020f0e8` | [doc] [digitakt-2.md:416](../hardware/devices/digitakt-2.md#L416) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4020f0ea` | [doc] [digitakt-2.md:416](../hardware/devices/digitakt-2.md#L416) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
-| `0x4020f59c` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:438](../hardware/devices/digitakt-2.md#L438) Modwerk's insert and send effects: FX page, parameter rows, block budget (OS 1.17, 2026-12-10..12) |
+| `0x4020f59c` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:438](../hardware/devices/digitakt-2.md#L438) Modwerk's insert and send effects: FX page, parameter rows, block budget (OS 1.17, 2026-12-10..12)<br>[doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x40211a68` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x40217310` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4021cd50` | [emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -687,6 +691,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x4022231c` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x402227d4` | [doc] [digitakt-2.md:287](../hardware/devices/digitakt-2.md#L287) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:331](../hardware/devices/digitakt-2.md#L331) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x4025dea9` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x40294710` | [doc] [digitakt-2.md:454](../hardware/devices/digitakt-2.md#L454) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x4029f048` | [doc] [digitakt-2.md:213](../hardware/devices/digitakt-2.md#L213) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4029f554` | [doc] [memory-maps.md:23](../hardware/common/memory-maps.md#L23) Digitone II, digikit finding 08 and 59) |
 | `0x402a1b64` | [doc] [digitakt-2.md:131](../hardware/devices/digitakt-2.md#L131) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
@@ -695,7 +700,8 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x402a1b94` | [doc] [digitakt-2.md:131](../hardware/devices/digitakt-2.md#L131) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x402a1ba4` | [doc] [digitakt-2.md:131](../hardware/devices/digitakt-2.md#L131) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x402a764c` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x402a9be0` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x402a9be0` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:454](../hardware/devices/digitakt-2.md#L454) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
+| `0x402aa114` | [doc] [digitakt-2.md:454](../hardware/devices/digitakt-2.md#L454) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x402b406c` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x402b45ac` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x402b4a24` | [doc] [memory-maps.md:23](../hardware/common/memory-maps.md#L23) Digitone II, digikit finding 08 and 59) |
@@ -2366,7 +2372,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
-## Octatrack (MKI, MKII) (754 addresses)
+## Octatrack (MKI, MKII) (755 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2419,7 +2425,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x100b14cc` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x100b14ce` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:519](../hardware/devices/octatrack.md#L519) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x100b14cf` | [doc] [hw] [octatrack.md:206](../hardware/devices/octatrack.md#L206) Modwerk findings (2026-11-12/13)<br>[emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:559](../hardware/devices/octatrack.md#L559) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[doc] [octatrack.md:727](../hardware/devices/octatrack.md#L727) octabam v0.6.4: Part reads, the DELAY's cost, remix switch reads; Modwerk Keep (OS 1.40C, 2026-12-11) |
-| `0x100b14d0` | [doc] [octatrack.md:519](../hardware/devices/octatrack.md#L519) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x100b14d0` | [doc] [octatrack.md:519](../hardware/devices/octatrack.md#L519) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[doc] [octatrack.md:744](../hardware/devices/octatrack.md#L744) The held pattern page; FRAME RECOVERY (OS 1.40C, 2026-12-16) |
 | `0x100b14d1` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x100b14dc` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x100b14dd` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
@@ -2985,6 +2991,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x460d168c` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x460d1694` | [emu] [octatrack.md:175](../hardware/devices/octatrack.md#L175) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
 | `0x460d16e4` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d174c` | [doc] [octatrack.md:744](../hardware/devices/octatrack.md#L744) The held pattern page; FRAME RECOVERY (OS 1.40C, 2026-12-16) |
 | `0x460d1750` | [doc] [octatrack.md:511](../hardware/devices/octatrack.md#L511) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x460d17ae` | [hw] [octatrack.md:518](../hardware/devices/octatrack.md#L518) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[doc] [hw] [octatrack.md:576](../hardware/devices/octatrack.md#L576) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x460d1a32` | [emu] [octatrack.md:308](../hardware/devices/octatrack.md#L308) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |

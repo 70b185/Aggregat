@@ -447,5 +447,12 @@ Read once, not checked by a second reader.
 - **One shared LED write lights the step keys on every device:** 6 bytes with no PC-relative operand at DT2 `0x40070384`, DN2 `0x4006ad2a`, ST `0x4003f154`. The layer argument says why a key is lit (DT2: 2 and 3 a trig or lock, 1 past the track length, 4 an empty selected step). The playhead is written earlier in the frame and the setter keeps the first write to an LED. Read once from disassembly, not yet run. `[?]`
 - **Trig edits have no undo buffer.** DT2 sets a trig with `0x40059988(track, step, 1)` and clears with `0x40059ac0`; UNDO CLEAR and UNDO PASTE restore a one-slot clipboard of the whole track (track record 0x6a5 bytes, note pool 0x5d10, lock object 0x11400). The writes run in the UI task with no interrupt mask, while the tick interrupt reads the same arrays. What marks the project as changed was not found. `[?]`
 
+## Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) {digikit-1217}
+- **Locks, LFO destinations, sound and kit storage and the DSP frame all use the Sound-array index of a parameter, not its code.** The parameter table is at DT2 `0x4020f59c` (stride 0x3c, codes below 0x113), DN2 `0x400dbe28` (stride 0x3c, below 0x141), ST `0x400a5cc2` (stride 0x34, below 0x1f9). The live array has 71 words on the DT2, 101 on the DN2 and 71 per track on 13 tracks on the Syntakt. Static study. `[doc]`
+- **One stock encoder filter runs on all three devices** (159 instructions that differ only in call targets): `filter(blk, enc, delta, cfg, pushed)` at DT2 `0x40111cda`, DN2 `0x4011364e`, ST `0x400f6a96`. `[doc]`
+- **A key event's flags word (+0x10) is the same on all three:** bit 0 down, bit 1 FUNC held, bit 2 double (same key within 32 ticks), bit 3 repeat, bit 4 tap. `[doc]`
+- **All three screens are 128 x 64 and the firmware counts y up from the bottom** (screen row = 63 - y); text y is the baseline. The UI font is 6 rows high with bearing 1 (DT2 FontData `0x402a9be0`, DN2 `0x40294710`, ST `0x402aa114`); letters and digits are 3 pixels wide with 1 between characters, and the DT2 and DN2 width tables are byte-identical. `[doc]`
+- **Side panel geometry:** the left panel covers x 0..43, the right x 67..127, full height and opaque; the main list is covered, not shifted. `[doc]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

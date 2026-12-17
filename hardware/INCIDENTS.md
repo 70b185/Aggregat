@@ -3438,6 +3438,50 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {synfact-1216}
 - **Rule:** C11
 
+### I342. Loading or previewing a sample while a pattern played cut off ringing samples (dn2mk2 v1.05, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 up to v1.06, the project's emulator gate, 2026-12-16
+- **Seen:** with six long samples ringing, a sample load cut off all six (v1.05 in the gate's load scene). A sample voice was also stopped for good by its second skipped block, however far apart the two were, so a long loop could die after two busy moments.
+- **Cause:** the sample link's receiver and the check that runs on every loaded sample worked in large pieces that the load guard did not see (a link packet cost 12,790 instructions, the check walked 1,024 words a block).
+- **Fix:** v1.09 runs the receiver in registers (2,956 instructions a packet) and the check in 256-word pieces, and forgives a sample voice's skipped blocks every 64 blocks.
+- **Status:** fixed in v1.09
+- **Fix checked:** emulator
+- **Severity:** audio
+- **Evidence:** `[emu]` {dn2mk2-1217}
+- **Rule:** A25
+
+### I343. The DSP peek's answer was overwritten by every ColdFire packet (DN2 WISHES, Digitone II)
+- **Unit:** Digitone II, OS 1.12, DN2 WISHES 1.1.0 release candidate, the author's unit, by 2026-12-16
+- **Seen:** a diagnostic read of DSP memory returned wrong data on the unit.
+- **Cause:** the answer was placed inside the link's receive buffer, so every packet from the ColdFire overwrote it.
+- **Fix:** the answer moved out of the receive buffer (in v1.1.0).
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {dn2-wishes-1217}
+- **Rule:** C11
+
+### I344. TRIG + BANK on pattern pages 2 to 4 opened page 1's step (octabam LOCK EDIT, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam with LOCK EDIT, by 2026-12-16
+- **Seen:** holding a trig on pattern page 2, 3 or 4 and pressing BANK opened the slice or sample of the matching step on page 1.
+- **Cause:** the module read the held page `0x460d174c` as a 16-bit word; it is a 32-bit long. It also read the playing pattern where it needed the edited one.
+- **Fix:** read the long, and take the edited pattern from `0x100b14d0`.
+- **Status:** fixed in source
+- **Fix checked:** not-stated
+- **Severity:** function
+- **Evidence:** `[?]` whether seen on a unit is not stated {octabam-1217}
+- **Rule:** C11
+
+### I345. A card save that failed part way shortened the kept module set file (Modwerk Octatrack base)
+- **Unit:** Octatrack, Modwerk base before 0.8.7, reports #1830 and #2255, by 2026-12-09
+- **Seen:** a save of the kept module set that failed part way through writing shortened the file when it was closed. A full card that retried every ten seconds could leave the file's tail linked to freed clusters.
+- **Cause:** the close ran with the shorter length after a failed write.
+- **Fix:** a failed save no longer shortens the file, and the unit's log names the step, stock's answer and the sector where the save stopped. The changelog says both wait for the next base build and are not yet on a unit.
+- **Status:** fixed in source
+- **Fix checked:** none
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {modwerk-1217}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

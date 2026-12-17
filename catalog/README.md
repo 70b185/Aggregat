@@ -6,14 +6,14 @@ Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 90 | 1 | 3 |
+| [Digitakt (MKI)](digitakt.md) | 92 | 1 | 3 |
 | [Digitakt II](digitakt-2.md) | 48 | 2 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 72 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 42 | 5 | 2 |
 | [Syntakt](syntakt.md) | 24 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 42 | 3 | 0 |
-| [Analog Rytm (MKI, MKII)](analog-rytm.md) | 35 | 2 | 0 |
+| [Analog Rytm (MKI, MKII)](analog-rytm.md) | 36 | 2 | 0 |
 | [Analog Four / Analog Keys](analog-four-keys.md) | 22 | 1 | 0 |
 | [Model:Cycles](model-cycles.md) | 35 | 2 | 0 |
 | [Model:Samples](model-samples.md) | 16 | 1 | 0 |

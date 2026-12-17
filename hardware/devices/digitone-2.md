@@ -364,5 +364,12 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **A normal block is 666,667 DSP cycles; dn2mk2's load guard now ignores a measured block length outside 600,000..733,000 cycles,** because the time after one late block reads as more room, not less. `[emu]`
 - **Where a heavy RIFT voice spends its time (emulator cost model):** a FASCIA voice costs about 60,000 to 160,000 cycles a block, memory waits on L2 are about 23 % of a heavy one, and one instruction that multiplies, adds and loads at once replaces three plain ones with bit-identical output (the driven body's loop: 29,318 to 22,726 cost units). The project multiplies emulator cost by about 1.3 for the unit. `[emu]`
 
+## dn2mk2 v1.06-v1.09: costs of the sample link and the sample reader; the Kit's size (OS 1.11/1.12, 2026-12-16) {dn2mk2-1217} {modwerk-1217} {dn2-wishes-1217}
+- **Work the load guard cannot see cuts voices:** dn2mk2's sample link receiver cost 12,790 instructions a packet and its loaded-sample check walked 1,024 words a block; a load beside six ringing samples cut all six until both ran in small pieces (I342). `[emu]`
+- **A 48 kHz mono sample played forward at its own pitch, an octave up, or one or two octaves down costs about 8,900 cycles a block with dn2mk2's fast reader, against 16,000;** other pitches and 44.1 kHz samples cost the same as before. `[emu]`
+- **A machine's reset happens at the next note, not when TYPE changes;** only machines that keep delay lines need a full reset. `[emu]`
+- **A Kit holds 334 bytes for module settings** in Modwerk's builder, which blocks combinations that would leave settings out of a save. `[doc]`
+- **DN2 WISHES as a Multitone guest (v1.1.0):** guest image 3,854,852 of 4,194,304 bytes, DSP upload 1,044,500 of 1,048,575 bytes; the 2 MiB USB upgrade buffer does not limit a guest. `[doc]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

@@ -888,8 +888,8 @@
  "complex-ping/overtone": {
   "full_name": "complex-ping/overtone",
   "created": "2026-10-29",
-  "pushed": "2026-11-26",
-  "stars": 52,
+  "pushed": "2026-12-17",
+  "stars": 53,
   "forks": 4,
   "language": "Python",
   "fork": false,
@@ -940,7 +940,7 @@
  "davidferlay/octatrack-manager": {
   "full_name": "davidferlay/octatrack-manager",
   "created": "2025-11-04",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-17",
   "stars": 57,
   "forks": 9,
   "language": "TypeScript",
@@ -1397,7 +1397,7 @@
  "elekloader/telos": {
   "full_name": "elekloader/telos",
   "created": "2026-11-14",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-17",
   "stars": 5,
   "forks": 1,
   "language": "C",
@@ -1723,7 +1723,7 @@
  "gsm1980/synfact-dev": {
   "full_name": "GSM1980/synfact-dev",
   "created": "2026-10-29",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-17",
   "stars": 31,
   "forks": 6,
   "language": "C",
@@ -1939,7 +1939,8 @@
   "license": "NOASSERTION",
   "owner_type": "User",
   "archived": false,
-  "seen": "2026-12-17"
+  "seen": "2026-12-17",
+  "missing": true
  },
  "imaf6971/vladiktron-spoke": {
   "full_name": "imaf6971/vladiktron-spoke",
@@ -3257,7 +3258,7 @@
  "repeat98/modwerk": {
   "full_name": "repeat98/modwerk",
   "created": "2026-10-01",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-17",
   "stars": 77,
   "forks": 216,
   "language": "Python",
@@ -3361,7 +3362,7 @@
  "sasha-ilatovskii/greipr": {
   "full_name": "sasha-ilatovskii/greipr",
   "created": "2026-12-07",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-17",
   "stars": 4,
   "forks": 0,
   "language": "Lua",
@@ -3634,7 +3635,7 @@
  "stampman3000-jpg/mpc-tributary": {
   "full_name": "stampman3000-jpg/mpc-tributary",
   "created": "2026-10-09",
-  "pushed": "2026-12-09",
+  "pushed": "2026-12-17",
   "stars": 2,
   "forks": 1,
   "language": "C",
@@ -3647,7 +3648,7 @@
  "stampman3000-jpg/rytm-builder": {
   "full_name": "stampman3000-jpg/rytm-builder",
   "created": "2026-10-04",
-  "pushed": "2026-11-28",
+  "pushed": "2026-12-17",
   "stars": 3,
   "forks": 0,
   "language": "Rust",
@@ -3881,7 +3882,7 @@
  "trigcondition/sidecar-machines": {
   "full_name": "trigcondition/sidecar-machines",
   "created": "2026-11-17",
-  "pushed": "2026-11-22",
+  "pushed": "2026-12-17",
   "stars": 0,
   "forks": 1,
   "language": "Python",
@@ -3986,7 +3987,7 @@
   "full_name": "w0ts/multitone",
   "created": "2026-11-22",
   "pushed": "2026-12-16",
-  "stars": 8,
+  "stars": 9,
   "forks": 0,
   "language": "JavaScript",
   "fork": false,

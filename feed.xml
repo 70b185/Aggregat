@@ -16,6 +16,13 @@
     <summary>A Model:Cycles emulator and firmware development environment built on digiemu's ColdFire backend, for your own stock OS 1.13.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-18</title>
+    <link href="https://github.com/70b185/Aggregat/commit/f3b9f603ef3e28689f15cfcadc69d7f795039838"/>
+    <id>https://70b185.github.io/Aggregat/#commit-f3b9f603ef3e</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TPFM (Sidecar percussion voice) (Mod, Analog Rytm)</title>
     <link href="https://70b185.github.io/Aggregat/?p=tpfm-sidecar"/>
     <id>https://70b185.github.io/Aggregat/#project-tpfm-sidecar</id>
@@ -449,13 +456,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-5e5fd4d5dc9b</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Digitone Multitrack Sequencer (Mod, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitone-multitrack-sequencer"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitone-multitrack-sequencer</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.</summary>
   </entry>
 </feed>

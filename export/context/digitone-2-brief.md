@@ -191,7 +191,7 @@ Titles only. Full text in the full pack [digitone-2.md](digitone-2.md), or ask `
 
 ## 5. What went wrong on real units
 
-76 incidents. The 21 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitone-2.md](digitone-2.md); or ask `list_incidents`.
+77 incidents. The 21 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitone-2.md](digitone-2.md); or ask `list_incidents`.
 
 - **I215** [no-boot] A dn2mk2 build ported to OS 1.12 crashed at start-up (Digitone II, v0.73-t1). Fix: build pulled the same day; releases stay on 1.11 until the start-up crash is found. Recovery: FUNC held at power-on, OS UPGRADE, stock 1.12. Fix checked: open. Rules: C7,D11.
 - **I325** [no-boot] A daily build crashed at boot with a loud fault tone (Digiwerk DW04, Digitone II). Fix: SF4C puts every piece of the filter's state in L1, in 332-byte chunks per voice spread over the free gaps of the compressor build (layout checked: 19 blocks, no overlap). T002 on it booted, played … Fix checked: unit. Rules: A144.
@@ -214,7 +214,7 @@ Titles only. Full text in the full pack [digitone-2.md](digitone-2.md), or ask `
 - **I293** [crash] Retargeting stock's per-voice stage calls hung the DSP; the runner passed it (Wishes FX 1/3 swap, Digitone II). Fix: The swap is off. Fix checked: open. Rules: C4,G9.
 - **I326** [crash] Loading a project or turning several reverb knobs at once stopped the DSP (Digiwerk T002-T007, Digitone II). Fix: T008 calls the reverb glue through a wrapper that sets SHBTB_CFG.DIS, runs 12 non-branch 48-bit instructions, the glue, then clears DIS; it held on the unit with the exact pattern and project loads. … Fix checked: unit. Rules: A143.
 - **I332** [crash] PERFORM macro setup crashed with an EXCEPTION screen (dn2mk2 v0.96, Digitone II). Fix: none; v1.02 (2026-12-14) switches PERFORM off until the crash is found: its key combination does nothing of the mod's and macros change no sound, while saved macros are kept. {dn2mk2-1215} Fix checked: none. Rules: C11.
-- [audio] 35 more: I8, I13, I21, I25, I26, I68, I71, I73, I74, I133, I135, I161, I185, I190, I216, I227, I228, I229, I230, I252, I253, I259, I260, I261, I263, I266, I294, I303, I307, I308, I328, I331, I335, I336, I342
+- [audio] 36 more: I8, I13, I21, I25, I26, I68, I71, I73, I74, I133, I135, I161, I185, I190, I216, I227, I228, I229, I230, I252, I253, I259, I260, I261, I263, I266, I294, I303, I307, I308, I328, I331, I335, I336, I342, I346
 - [function] 18 more: I1, I4, I9, I10, I12, I22, I43, I51, I66, I70, I87, I157, I257, I304, I316, I319, I337, I343
 - [none] 2 more: I37, I39
 

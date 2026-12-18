@@ -457,6 +457,9 @@ Not RAM: byte offsets on the Rytm MKII's eMMC, OS 1.74, from elekloader's docume
 
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
+| `0x00600000` | `0x00608000` | elekloader (drive-loader-ar2 0.21) | kept clear: the docs say a refused sound upload overruns into it | 1.74 | `[doc]` {elekloader-1218} |
+| `0x00608000` | `0x00659000` | elekloader (drive-loader-ar2 0.21) | the mods store's two directory copies (A at `0x00608000`, B at `0x00630000`, 320 sectors each) and a scratch sector at `0x00658000` | 1.74 | `[doc]` {elekloader-1218} |
+| `0x00659000` | `0x0a23e000` | elekloader (drive-loader-ar2 0.21) | the mods store's files (about 156 MiB), each one run of sectors from a 4 KB boundary; also TELOS 0.6's store | 1.74 | `[doc]` {elekloader-1218} {telos-1218} |
 | `0x0a23e000` | `0x0f400000` | elekloader (core-ar2 0.29) | cold blobs: 130 areas of 1,288 sectors (128 project slots, then one beside each working-state slot), above the Drive Loader's mods store and below the working states | 1.74 | `[doc]` {elekloader-1212} |
 | `0x0fc00000` | `0x10000000` | elekloader (core-ar2 0.30) | a record per +Drive sound library slot (4,096 slots, one sector each, two copies), outside every project | 1.74 | `[doc]` {elekloader-1214} |
 

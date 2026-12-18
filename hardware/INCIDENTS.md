@@ -3482,6 +3482,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[doc]` {modwerk-1217}
 - **Rule:** C11
 
+### I346. A VOICES-1 FASCIA line fell silent at a retrigger on a busy project (RIFT v0.61, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.61, the project's stability auditor (findings F79 and F83), 2026-12-17
+- **Seen:** on a busy project, a FASCIA track set to VOICES 1 could go silent when a note retriggered while stock tracks were coming in. Listed as a known issue in v0.61's release notes.
+- **Cause:** not stated beyond the auditor's findings; the overlap block after a retrigger was paid once a note and read lower than it cost.
+- **Fix:** the v0.62-t1 LEAN test build, whose test list has "a VOICES-1 FASCIA line with stock tracks coming in: every note keeps playing"; it also halves FASCIA's DSP cost a voice.
+- **Status:** fixed in the v0.62-t1 test build
+- **Fix checked:** emulator
+- **Severity:** audio
+- **Evidence:** `[emu]` {dn2-rift-1218}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

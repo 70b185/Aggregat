@@ -454,5 +454,10 @@ Read once, not checked by a second reader.
 - **All three screens are 128 x 64 and the firmware counts y up from the bottom** (screen row = 63 - y); text y is the baseline. The UI font is 6 rows high with bearing 1 (DT2 FontData `0x402a9be0`, DN2 `0x40294710`, ST `0x402aa114`); letters and digits are 3 pixels wide with 1 between characters, and the DT2 and DN2 width tables are byte-identical. `[doc]`
 - **Side panel geometry:** the left panel covers x 0..43, the right x 67..127, full height and opaque; the main list is covered, not shifted. `[doc]`
 
+## Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) {digikit-1218}
+- **Only the selected row of the compact menus scrolls** (the managers of kits, projects, sounds and samples), by whole characters, one step every three menu ticks (about 100 ms at the 30 Hz tick measured in the emulator). Every other list, the settings lists and the title bars cut the text. The tick is `0x40110d44` on DT2 (`0x401126b8` DN2, `0x400f5b00` ST), with the same body on all three. `[emu]`
+- **The LOAD PRESET list (SoundBrowser paint `0x400ad850`) keeps the selected item in a fixed 20-row inverted block** and moves the list under it; the name in the large font is cut at 117 px, with no scroll and no ellipsis. `[emu]`
+- **The track toggle grid of CONTROL ALL CONFIG and COMPRESSOR ROUTING** (paint `0x4007a752`) draws 2 x 8 cells of 13 x 13 pixels; a MIDI track shows its own bitmap `0x44f35fa0` instead of a number. Static reading checked against emulator frames; a check against image bytes is open. `[doc]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

@@ -21,7 +21,7 @@ Catalogued repositories by the week GitHub says they were created (weeks start o
 | 2026-11-30 | 5 |
 | 2026-12-07 | 13 |
 
-Discovery lag for repositories created since 2026-10-31 (n = 118): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
+Discovery lag for repositories created since 2026-10-31 (n = 119): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
 
 ## Last push
 
@@ -29,7 +29,7 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 90 |
+| up to 7 days | 91 |
 | 8-30 days | 72 |
 | 31-60 days | 115 |
 | more than 60 days | 48 |
@@ -46,7 +46,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Digitakt (MKI) | proven | 63 | 27 (43 %) | 8 | 11 | 17 | 3 | 2 | 0 | 1 | 0 | 0 |
 | Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 26 | 9 | 3 | 3 | 3 | 2 |
 | Digitone (MKI) / Digitone Keys | reported | 55 | 28 (51 %) | 8 | 11 | 6 | 9 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 76 | 13 | 28 | 4 | 2 | 14 |
+| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 77 | 13 | 29 | 4 | 2 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 28 | 11 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 150 | 72 | 11 | 19 | 9 | 30 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 345 incidents: 131 unit, 65 emulator, 35 source, 20 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 346 incidents: 131 unit, 66 emulator, 35 source, 20 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -68,7 +68,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [Modwerk (formerly Octamod)](../p/modwerk/) | I101 I151 I176 I324 I334 | I49 I79 I96 I149 I154 I203 I218 I219 I222 I243 I283 I322 | I75 I76 I99 I107 I109 I129 I131 I148 I152 I155 I163 I187 I191 I192 I214 I236 I248 I254 I255 I256 I306 I309 I314 |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | I1 I65 I87 I133 I230 I259 I303 I304 I316 I317 I319 I336 I342 | I71 I157 | I21 I66 I73 I138 I215 I263 I284 |
 | [octabam](../p/octabam/) | I146 I280 I321 I323 I329 I339 I340 | I58 I167 I188 I202 I203 I222 | I57 I110 I169 I170 I189 I231 I232 I249 |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 I337 | I190 | I135 I227 |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 I337 I346 | I190 | I135 I227 |
 | [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 |
 | [Digi CMI](../p/digicmi/) | I81 I89 I91 I92 | - | I90 |
@@ -100,7 +100,7 @@ Waiting, but citing no catalogued repository: I18, I136.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 345 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 346 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
@@ -108,8 +108,8 @@ Projects whose sources are cited by the most of the 345 incidents (one incident 
 | [octabam](../p/octabam/) | 38 | 11 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 28 | 8 % |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 26 | 8 % |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 20 | 6 % |
 | [Synfact](../p/synfact/) | 20 | 6 % |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 19 | 6 % |
 | [digikit](../p/digikit/) | 11 | 3 % |
 | [dn2-cfw](../p/dn2-cfw/) | 7 | 2 % |
 
@@ -143,7 +143,7 @@ Rules confirmed by the most incidents:
 
 | rule | incidents | title |
 |---|---|---|
-| C11 | 21 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
+| C11 | 22 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A65 | 13 | Judge a load budget by the playing load and include the new module's own cost. |
 | A34 | 11 | On ColdFire-audio devices (Syntakt, Digitakt mk1, Digitone mk1), the audio interrupt is the budget. |
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
@@ -153,7 +153,7 @@ Rules confirmed by the most incidents:
 
 ## Licences
 
-72 of 346 entries with a repository (21 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
+72 of 347 entries with a repository (21 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
 | entry | relation | upstream without a licence |
 |---|---|---|
@@ -171,7 +171,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5156; the ten most starred hold 48 %, 123 entries have none. 203 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 5164; the ten most starred hold 48 %, 124 entries have none. 204 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
 
 ## Audit
 

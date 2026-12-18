@@ -4,9 +4,17 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
+    <id>https://70b185.github.io/Aggregat/#project-cycles-studio</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Model:Cycles emulator and firmware development environment built on digiemu's ColdFire backend, for your own stock OS 1.13.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: TPFM (Sidecar percussion voice) (Mod, Analog Rytm)</title>
     <link href="https://70b185.github.io/Aggregat/?p=tpfm-sidecar"/>
@@ -449,12 +457,5 @@
     <updated>2026-12-02T00:00:00Z</updated>
     <category term="project"/>
     <summary>Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-12-02: 15 change reports folded, 1 repo added, 2 ignored, I273-I279, SB49, O55, A124-A125</title>
-    <link href="https://github.com/70b185/Aggregat/commit/2748b3ce6fdbc3f43792e408c6ab1ce83933423b"/>
-    <id>https://70b185.github.io/Aggregat/#commit-2748b3ce6fdb</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

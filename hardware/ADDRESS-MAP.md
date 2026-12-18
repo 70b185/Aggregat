@@ -175,7 +175,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (710 addresses)
+## Digitakt II (716 addresses)
 
 | Address | Facts |
 |---|---|
@@ -461,6 +461,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x4006cc62` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4006de70` | [emu] [digitakt-2.md:280](../hardware/devices/digitakt-2.md#L280) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x40070384` | [?] [digitakt-2.md:447](../hardware/devices/digitakt-2.md#L447) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
+| `0x4007a752` | [doc] [digitakt-2.md:460](../hardware/devices/digitakt-2.md#L460) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x4007e020` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x4009e2a2` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x400a1246` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
@@ -472,6 +473,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400a13f0` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400a5b04` | [doc] [digitakt-2.md:401](../hardware/devices/digitakt-2.md#L401) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
 | `0x400a5cc2` | [doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
+| `0x400ad850` | [emu] [digitakt-2.md:459](../hardware/devices/digitakt-2.md#L459) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x400c0d90` | [doc] [digitakt-2.md:295](../hardware/devices/digitakt-2.md#L295) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400c11ca` | [doc] [digitakt-2.md:295](../hardware/devices/digitakt-2.md#L295) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [digitakt-2.md:290](../hardware/devices/digitakt-2.md#L290) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18) |
 | `0x400c347c` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
@@ -536,12 +538,15 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x400f539e` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400f548e` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400f55aa` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x400f5b00` | [emu] [digitakt-2.md:458](../hardware/devices/digitakt-2.md#L458) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x400f6156` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x400f6a96` | [doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x4010331a` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40104dc2` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
+| `0x40110d44` | [emu] [digitakt-2.md:458](../hardware/devices/digitakt-2.md#L458) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x4011139a` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40111cda` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
+| `0x401126b8` | [emu] [digitakt-2.md:458](../hardware/devices/digitakt-2.md#L458) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x4011364e` | [doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x40113700` | [emu] [digitakt-2.md:133](../hardware/devices/digitakt-2.md#L133) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x40113dc8` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
@@ -781,6 +786,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x44e3fec8` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44e4ae98` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44f2bc68` | [doc] [digitakt-2.md:249](../hardware/devices/digitakt-2.md#L249) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
+| `0x44f35fa0` | [doc] [digitakt-2.md:460](../hardware/devices/digitakt-2.md#L460) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x44f37098` | [doc] [digitakt-2.md:289](../hardware/devices/digitakt-2.md#L289) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x44f370a0` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x44f37100` | [emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -976,7 +982,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (752 addresses)
+## Digitone II (754 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1233,6 +1239,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x4001704e` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x40018118` | [doc] [digitone-2-internals.md:276](../hardware/devices/digitone-2-internals.md#L276) SYN page draw method (TERRAIN v63e, OS 1.12, 2026-11-16)<br>[doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x400187ea` | [doc] [digitone-2-internals.md:237](../hardware/devices/digitone-2-internals.md#L237) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
+| `0x4002549c` | [doc] [digitone-2.md:377](../hardware/devices/digitone-2.md#L377) Wide machine types, Overtone's PRISM, RIFT's calibration read and lean FASCIA (OS 1.11/1.12, 2026-12-17) |
 | `0x40025982` | [doc] [digitone-2-internals.md:69](../hardware/devices/digitone-2-internals.md#L69) The three ColdFire <-> SHARC layers (dnfw `audio-dma.md`, `dsp-control-block.md`, lalzart cross-check) |
 | `0x40025a58` | [emu] [digitone-2.md:305](../hardware/devices/digitone-2.md#L305) RIFT v0.47/v0.48, dn2mk2 v0.86, Wishes v1.0, the kittito fork's DSP speed-ups: left-out voices, slow memory, stale slots, the cue (OS 1.11/1.12, 2026-12-04/05) |
 | `0x40025e0a` | [doc] [digitone-2-internals.md:75](../hardware/devices/digitone-2-internals.md#L75) Image identity |
@@ -1662,6 +1669,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x8000357c` | [hw] [digitone-2-internals.md:92](../hardware/devices/digitone-2-internals.md#L92) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x80003a88` | [doc] [emu] [digitone-2.md:282](../hardware/devices/digitone-2.md#L282) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x80003ae0` | [doc] [emu] [digitone-2.md:282](../hardware/devices/digitone-2.md#L282) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
+| `0x8000487c` | [doc] [digitone-2.md:377](../hardware/devices/digitone-2.md#L377) Wide machine types, Overtone's PRISM, RIFT's calibration read and lean FASCIA (OS 1.11/1.12, 2026-12-17) |
 | `0x80005200` | [doc] [emu] [digitone-2.md:282](../hardware/devices/digitone-2.md#L282) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x80005308` | [emu] [hw] [digitone-2.md:184](../hardware/devices/digitone-2.md#L184) RIFT v0.18/v0.19 and DN2 mk2 v0.70: frame budget, filter type 6, in-key edits (OS 1.11, 2026-11-22) |
 | `0x80005366` | [doc] [digitone-2-internals.md:69](../hardware/devices/digitone-2-internals.md#L69) The three ColdFire <-> SHARC layers (dnfw `audio-dma.md`, `dsp-control-block.md`, lalzart cross-check) |
@@ -3132,7 +3140,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc0b0140` | [doc] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0xfff80000` | [hw] [octatrack.md:151](../hardware/devices/octatrack.md#L151) octabam findings (2026-11-11) |
 
-## Analog Rytm (MKI, MKII) (415 addresses)
+## Analog Rytm (MKI, MKII) (423 addresses)
 
 | Address | Facts |
 |---|---|
@@ -3160,10 +3168,15 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x00380000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
 | `0x003c8700` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x00400000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
+| `0x00600000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00608000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00630000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00658000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00659000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
 | `0x00780000` | [doc] [analog-rytm.md:263](../hardware/devices/analog-rytm.md#L263) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x07020000` | [doc] [analog-rytm.md:10](../hardware/devices/analog-rytm.md#L10) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:87](../hardware/devices/analog-rytm.md#L87) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
 | `0x07ffffff` | [doc] [analog-rytm.md:250](../hardware/devices/analog-rytm.md#L250) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x0a23e000` | [doc] [analog-rytm.md:466](../hardware/devices/analog-rytm.md#L466) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11) |
+| `0x0a23e000` | [doc] [analog-rytm.md:466](../hardware/devices/analog-rytm.md#L466) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11)<br>[doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
 | `0x0f400000` | [doc] [analog-rytm.md:466](../hardware/devices/analog-rytm.md#L466) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11) |
 | `0x0fc00000` | [doc] [analog-rytm.md:471](../hardware/devices/analog-rytm.md#L471) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
 | `0x10000000` | [doc] [analog-rytm.md:471](../hardware/devices/analog-rytm.md#L471) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
@@ -3202,6 +3215,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x40011d40` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x400122be` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x4002d0b4` | [doc] [analog-rytm.md:283](../hardware/devices/analog-rytm.md#L283) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x40032034` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
 | `0x4003355c` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x4003502c` | [doc] [analog-rytm.md:416](../hardware/devices/analog-rytm.md#L416) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
 | `0x40036270` | [emu] [analog-rytm.md:207](../hardware/devices/analog-rytm.md#L207) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
@@ -3240,6 +3254,8 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x40085a18` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x4008c1c6` | [untagged] [analog-rytm.md:126](../hardware/devices/analog-rytm.md#L126) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74) |
 | `0x400912ac` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40092436` | [doc] [analog-rytm.md:486](../hardware/devices/analog-rytm.md#L486) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x40092606` | [doc] [analog-rytm.md:486](../hardware/devices/analog-rytm.md#L486) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
 | `0x40095fc0` | [doc] [analog-rytm.md:443](../hardware/devices/analog-rytm.md#L443) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x40096a6c` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x40096ac2` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |

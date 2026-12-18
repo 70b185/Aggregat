@@ -480,3 +480,8 @@ RAM boots on the author's MKII (never flashed).
 
 ## The USB return mix (MKII OS 1.74, core-ar2 0.35, 2026-12-16) {elekloader-1217}
 - **The Rytm mixes the first two channels of its USB input (the host's MAIN L/R in Overbridge mode) into its digital main with one fixed coefficient, on every USB mode's path.** In Overbridge mode no setting reaches it: USB TO MAIN [dB] acts only in USB AUDIO/MIDI mode, before this mix. Above unity the mix saturates. `[doc]`
+
+## The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) {elekloader-1218} {telos-1218}
+- **From 0.21 the loader's files leave the +Drive's sample file system for a store of their own in raw eMMC** that stock never addresses: `0x00600000..0x00608000` kept clear (the docs say a refused sound upload overruns into it), directory copy A at `0x00608000` and copy B at `0x00630000` (320 sectors each), a scratch sector at `0x00658000`, then files from `0x00659000` to `0x0a23e000` (about 156 MiB), below core-ar2's cold blob areas. FORMAT +DRIVE and Transfer leave it alone. `[doc]`
+- **Sector I/O uses the block driver core-ar2's extension already uses:** read `0x40092436`, write `0x40092606`, one sector a call; the driver takes the card's mutex and waits on its interrupt, so the store runs from tasks only. `[doc]`
+- **Stock's kind-2 eMMC reader and writer (`0x40032034`) take the entry's `+0x0c` as an absolute byte address on the card and bound nothing,** so the loader only ever hands it the store's own sectors. The Rytm's +Drive writer has the same multi-chunk footer bug as the A4's. With no Data router `/mods` any more, TELOS's SysEx is the only way in from a computer. Not yet run on a unit as 0.21 or TELOS 0.6. `[doc]`

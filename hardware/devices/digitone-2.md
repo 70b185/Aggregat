@@ -371,5 +371,11 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **A Kit holds 334 bytes for module settings** in Modwerk's builder, which blocks combinations that would leave settings out of a save. `[doc]`
 - **DN2 WISHES as a Multitone guest (v1.1.0):** guest image 3,854,852 of 4,194,304 bytes, DSP upload 1,044,500 of 1,048,575 bytes; the 2 MiB USB upgrade buffer does not limit a guest. `[doc]`
 
+## Wide machine types, Overtone's PRISM, RIFT's calibration read and lean FASCIA (OS 1.11/1.12, 2026-12-17) {multitone-1218} {overtone-1218} {dn2-rift-1218}
+- **Multitone 1.2.0 widens the machine byte:** with its top bit set, a sound's machine names an owner (a firmware's or a lamp's registry number, 14 bits) and that owner's machine (9 bits), so more than 63 machines fit; a byte with the top bit clear means what it did. Lamps get registry numbers `0x2000..0x3F7F`. Multitone 1.2.0 moved machine type 49 from RIFT to Overtone for PRISM. A lamp ABI that would let other firmwares load lamps is a design only. `[doc]`
+- **Overtone v2.0's PRISM note is a stereo pair and takes two of the 16 voices, so 8 notes (unison 2 takes four).** PRISM, LOOP, SOPHIE, MACHINEDRUM and the PDLY and GRAN inserts cost more DSP than stock; the README tells users to watch DSP PEAK, not only DSP LOAD. OS 1.12. `[doc]`
+- **RIFT's calibration build reads stock RAM:** the TIMING reply (sample link 13, command 40) carries each voice slot's first byte of the 153-byte block that stock's delivery `0x4002549c` copies from the sound, read at `0x8000487C + 153 t` on every reply. The project notes that a stock address is now part of the reply. OS 1.11. `[doc]`
+- **v0.62-t1 LEAN halves FASCIA's cost a voice:** each mode's frequency every block, drift and decay for a quarter of the modes a block, and full blocks on a strike, retune, MORPH or driven exciter. The vibraphone ring drops from about 40,000 to 25,300 cycles and the strike from 72,100 to 55,200, within 0.8 to 1.6 dB log-spectral of v0.61. Emulator figures. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

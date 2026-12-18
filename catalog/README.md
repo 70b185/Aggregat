@@ -15,7 +15,7 @@ Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
 | [Octatrack (MKI, MKII)](octatrack.md) | 42 | 3 | 0 |
 | [Analog Rytm (MKI, MKII)](analog-rytm.md) | 36 | 2 | 0 |
 | [Analog Four / Analog Keys](analog-four-keys.md) | 22 | 1 | 0 |
-| [Model:Cycles](model-cycles.md) | 35 | 2 | 0 |
+| [Model:Cycles](model-cycles.md) | 36 | 2 | 0 |
 | [Model:Samples](model-samples.md) | 16 | 1 | 0 |
 | [Machinedrum (incl. UW)](machinedrum.md) | 34 | 0 | 0 |
 | [Monomachine](monomachine.md) | 15 | 0 | 0 |

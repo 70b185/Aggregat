@@ -172,6 +172,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
+- **Cycles Studio** (emulator, wip, tested: emulator, base OS Model:Cycles OS 1.13 only (your own ZIP or .syx from Elektron, not included)) https://github.com/barlasardic/cycles-studio
 - **Vladiktron Spoke** (emulator, active, tested: not stated, base OS 1.13) https://github.com/imaf6971/vladiktron-spoke
 - **Cycles Engines** (loader, wip, tested: not-stated, base OS Model:Cycles OS 1.13 only) https://github.com/100demons/cycles-engines
 - **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader

@@ -7,7 +7,7 @@
    "devices": 13,
    "relations": 542,
    "rules": 200,
-   "sources": 740,
+   "sources": 741,
    "conflicts": 79,
    "facts": 2904,
    "goals": 8,
@@ -15,7 +15,7 @@
    "hypotheses": 72,
    "research_links": 91,
    "participants": 0,
-   "incidents": 347,
+   "incidents": 349,
    "stock_bugs": 56,
    "addresses": 4442,
    "ram_tenancy": 323,
@@ -166,7 +166,7 @@
    "sources": "[\"forum thread 30\", \"GitHub release v0.4.0\", \"gearnews\", \"dubspot\", \"DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13)\", \"README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15)\", \"docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16)\", \"docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17)\", \"v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18)\", \"docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20)\", \"AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22)\", \"docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24)\", \"docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25)\", \"docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26)\", \"docs/ADAPTING.md (2026-11-27)\", \"README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02)\", \"CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03)\", \"v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04)\", \"AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05)\", \"docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06)\", \"tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07)\", \"docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08)\", \"README, install and licence (2026-12-09)\", \"docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11)\", \"docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12)\", \"docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13)\", \"mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46)\", \"docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14)\", \"docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15)\", \"docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16)\", \"docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17)\", \"mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18)\", \"docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19)\"]",
    "owner": "elekloader",
    "created": "2026-09-26",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "stars": 157,
    "forks": 25,
    "language": "C",
@@ -200,7 +200,7 @@
    "sources": "[\"gearnews\", \"dubspot\", \"forum thread 36\", \"changelog (2026-11-11)\", \"module READMEs (2026-11-12)\", \"changelog, verification 2026-11-12, sample-rate README (2026-11-13)\", \"changelog, docs/verification, MODULE_PERFORMANCE, OCTATRACK_* docs, Rytm module READMEs (2026-11-14)\", \"changelog, track-names README, OCTATRACK_TWO_SLOT_BASE (2026-11-14, second pass)\", \"changelog, verification filter-hz 1.2.1, OCTATRACK_TWO_SLOT_BASE, HOOKS, amiga TESTING (2026-11-15)\", \"changelog 2026-11-14/15, LINK.md, TEST_RUNNER.md, filter-hz 1.3.0 verification (2026-11-16)\", \"changelog 2026-11-16/17, docs/verification 2026-11-16, kits, midi-scenes, cc-remap READMEs, digitakt-ii and syntakt GOAL.md (2026-11-17)\", \"changelog 2026-11-07..17, docs/verification 2026-11-03/17, machine READMEs (Rytm MKI/MKII, DT2, OT), delay-harness, midi-engine, euclidean-scale, mute-latch, vibrato READMEs/TESTING (2026-11-18)\", \"changelog 0.7.8, OCTATRACK_PACKAGE_DSP_HOOKS (2026-11-18, later)\", \"changelog 2026-11-14..19, DESKTOP_APP, HOOKS, MODULE_PERFORMANCE, arr-rows RESEARCH, butter-fingers TESTING, verification 2026-11-18 (2026-11-19)\", \"changelog 2026-11-18/19, verification 2026-11-19, OCTATRACK_DRIVING, machines guide, micro-timing README/TESTING, digitone-ii GOAL (2026-11-20)\", \"changelog 2026-11-17..21, verification 2026-11-19..21, OCTATRACK_USB_AUDIO_MODULE, TEST_PROCEDURE, DIGITONE_II_OS_RESEARCH, kitbank and screen-off READMEs (2026-11-21)\", \"changelog 2026-11-21, verification 2026-11-21 (CPU guard meter cost, Rytm analog-bd 0.2.2, improved-performance, qperf 0.3.0), MODULE_PERFORMANCE, MODULE_RESOURCE_GAUGES, TEST_PROCEDURE, grain README/TESTING (2026-11-22)\", \"changelog 2026-11-22, verification 2026-11-22 (OT beta diagnostics, USB Audio trial reconnect), MODULE_PERFORMANCE, MODULE_AUTHOR_UPDATES, Rytm machine and Pad Pressure Fix READMEs, grain README/TESTING (2026-11-23)\", \"changelog 2026-11-19..24, verification 2026-11-19..23, MODULE_PERFORMANCE, OCTATRACK_DRIVING, HOOKS, stock-fixes, Improved FLTR, Grain, USB Audio docs (2026-11-24)\", \"changelog 2026-11-20..24, verification 2026-11-23, module docs (2026-11-25)\", \"changelog 2026-11-23..25, verification 2026-11-23/25, Model:Cycles SDK and LINK.md, mackity and midiverb READMEs/TESTING (2026-11-26)\", \"changelog 2026-11-02..27, verification 2026-11-14..25, DT2 MACHINES/VOICES, OT rec-harness, TRAPS, USB Audio, light-taps, scope, ungemach READMEs (2026-11-27)\", \"changelog 2026-11-24..28, verification 2026-11-26/27, DT2 LINK.md, OCTATRACK_DRIVING/API, new Digitakt, Digitone and Rytm module READMEs and TESTING files, drafts combo, seq, scope (2026-11-28)\", \"changelog 2026-11-27..29, verification 2026-11-27/28 (Syntakt sequencer, CPU2 staging, Octatrack UX findings, Rave Stab), SYNTAKT_OS_RESEARCH, HOSTED_BASES, OCTATRACK_CARD_WRITES, rave-stab, scope, seq READMEs and TESTING (2026-11-29)\", \"changelog 2026-11-26..29, verification Octatrack base 0.8.4 and Syntakt project lifecycle, OCTATRACK_LFO_PMTR_EXTENSION, SETTINGS_ACTIONS, Rytm core READMEs (2026-11-30)\", \"changelog 2026-11-27..12-01, verification A4 MKII base and Octatrack base 0.8.5, DT2 RELEASE_TESTS, base READMEs, ringbank, arr-rows, smart-reload (2026-12-01)\", \"changelog 2026-11-18..12-02, verification 2026-11-21..12-01, Rytm LINK.md, improved-comp (2026-12-02)\", \"changelog 2026-12-01..03, void/grain/seq/audio-in-fx/chord-arp READMEs and TESTING (2026-12-03)\", \"changelog 2026-11-24..12-03, docs/verification (MC base, hh-alloy, rave-stab, attack, MC stack), module READMEs and TESTING, Rytm and MC machine READMEs, LINK.md (2026-12-03; read 2026-12-04)\", \"changelog, verification, module READMEs and TESTING (2026-12-05)\", \"changelog 2026-12-04/05, docs, fuzzbox and glitchbox README and TESTING, Rytm README and TEST_RUNNER (2026-12-06)\", \"README (2026-12-06)\", \"changelog 2026-11-25..12-07, TEST_PROCEDURE, OCTATRACK_DRIVING, PLATFORM_LICENSING, sidechain, control-all-config, grainbox, loopbox, micro-timing, scat-johnson and shred README and TESTING, digitakt playhead research (2026-12-07)\", \"module READMEs and TESTING (maxsaw, cassettebox, scat-johnson, songbook), docs/SYNTAKT_OS_RESEARCH.md, OCTATRACK_DRIVING.md, verification 2026-12-07 (2026-12-07; read 2026-12-08)\", \"changelog 2026-11-28..12-08, new Octatrack module READMEs, docs/verification 2026-12-03 part-change click (read 2026-12-09)\", \"README, install and licence (2026-12-09)\", \"tuned-comb, synth, track-solo, bounce and sample-layer README and TESTING (2026-12-06..09; read 2026-12-10)\", \"changelog 2026-12-06..10, echohall, tempo-lfo, slice-mem and songbook README/TESTING, Rytm machine README, DT2 LINK.md (2026-12-10; read 2026-12-11)\", \"changelog 2026-12-11, sdk/octatrack/modules lfo-view, pickup-free-loop, mute-modes READMEs, SECURITY.md (read 2026-12-12)\", \"changelog 2026-12-12, docs/verification/2026-12-12-octatrack-diagnostics-pass.md, -usb-short-transfer.md, sdk/drafts/midi-cc-slots (read 2026-12-13)\", \"changelog 2026-12-11..13 (Digitakt II beta), sdk/digitakt-ii/modules manifests and TESTING.md, sdk/machines/digitakt-ii/README.md (read 2026-12-13)\", \"manifests and TESTING.md of every library module for the own_mods list (read 2026-12-13 at 0c11f95)\", \"changelog 2026-12-09..14, docs/verification 2026-12-10..12 (Digitakt II insert and send effects, USB effects, endurance, isolated USB), sdk/effects README (read 2026-12-14)\", \"changelog 2026-12-14 (hiatus, year-end, provenance, diagnostics), sdk/octatrack/modules/cx-osc README and TESTING, sdk/imports/ELEKLOADER.md (read 2026-12-15)\", \"changelog/2026-12-15-digikit-credits.md, sdk/imports/DIGIKIT.md, sdk/firmware_codec/README.md (read 2026-12-16)\", \"changelog/2026-11-21..2026-12-16 (46 entries), docs/verification 2026-12-08..16 file list (read 2026-12-17)\", \"changelog/2026-12-17-device-maintenance.md, docs/DEVICE_MAINTENANCE.md (read 2026-12-18)\", \"changelog/2026-12-17 and 2026-12-18 entries (read 2026-12-19)\"]",
    "owner": "repeat98",
    "created": "2026-10-01",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "stars": 78,
    "forks": 218,
    "language": "Python",
@@ -561,7 +561,7 @@
    "license": "AGPL-3.0-or-later",
    "status": "released",
    "base_os": "Digitone II OS 1.12 only (patcher refuses any other file); NOT compatible with dn2mk2 (OS 1.11)",
-   "version": "v2.1 (tag, by 2026-12-19; no README change). Before: v2.0 (tag, 2026-12-17): a fifth machine, PRISM (a stereo wavetable voice with 11 algorithms; a note takes two of the 16 voices, so 8 notes); two new inserts, PDLY (a delay with a pitch shifter) and GRAN (a grain shifter); a Euclidean page that can be locked and modulated; THRU now layers the two tracks. Before: v1.15 (tag, 2026-11-26): envelope followers saved with their source track, GROOVE keeps the count-in straight and plays with RESET INF. v1.14 (tag, 2026-11-26): arp speed NOTE (one step per trig or played note), undo and redo on [-]/[+] (50 steps of pattern and kit), THRU follows its source's arp, MACHINEDRUM fades the quietest voice instead of the oldest. v1.13 (tag, 2026-11-24): MACHINEDRUM voices managed (at most 8 ring, fewer when the DSP is busy; the oldest fades out in 2.7 ms) so polyphony, fast arps and unison stay inside the DSP budget. v1.12 (tag, 2026-11-24): stock clear, reload and copy key combinations also act on Overtone parameters. v1.11 (tag, 2026-11-24): polyphonic MACHINEDRUM with unison, LIVE KNOBS setting. v1.10 (tag, 2026-11-22): arp SHUF and RAND, ARP 2 RANGE and SLIDE",
+   "version": "v2.1 (tag, 2026-12-19): MIDI clock over USB and Overbridge no longer drifts ahead after a host pause (I348); MIDI and the panel no longer freeze near 100 % DSP load (I349); PDLY and GRAN cost about 16 % less DSP and the chorus a little less, with the same sound; projects from 2.0 load unchanged. Before: v2.0 (tag, 2026-12-17): a fifth machine, PRISM (a stereo wavetable voice with 11 algorithms; a note takes two of the 16 voices, so 8 notes); two new inserts, PDLY (a delay with a pitch shifter) and GRAN (a grain shifter); a Euclidean page that can be locked and modulated; THRU now layers the two tracks. Before: v1.15 (tag, 2026-11-26): envelope followers saved with their source track, GROOVE keeps the count-in straight and plays with RESET INF. v1.14 (tag, 2026-11-26): arp speed NOTE (one step per trig or played note), undo and redo on [-]/[+] (50 steps of pattern and kit), THRU follows its source's arp, MACHINEDRUM fades the quietest voice instead of the oldest. v1.13 (tag, 2026-11-24): MACHINEDRUM voices managed (at most 8 ring, fewer when the DSP is busy; the oldest fades out in 2.7 ms) so polyphony, fast arps and unison stay inside the DSP budget. v1.12 (tag, 2026-11-24): stock clear, reload and copy key combinations also act on Overtone parameters. v1.11 (tag, 2026-11-24): polyphonic MACHINEDRUM with unison, LIVE KNOBS setting. v1.10 (tag, 2026-11-22): arp SHUF and RAND, ARP 2 RANGE and SLIDE",
    "last_activity": "2026-12-19",
    "tested": "unit",
    "tested_note": null,
@@ -571,7 +571,7 @@
    "first_seen": "2026-10-31",
    "notes": "Python 3.11+ patcher (patcher/patch.py) that builds Overtone from the user's own OS 1.12 and only saves the result if it matches the tested build byte for byte; install via Elektron Transfer over USB. Adds machines SOPHIE, MACHINEDRUM, LOOP, THRU, per-track insert effects, envelope followers, two arpeggiators, parameter slides and GROOVE (replaces swing). 1.0.1 fixes installing an OS sent with Transfer while Overtone runs. About 160 checks per build in two emulators (digikit for the main OS, a SHARC emulator for the DSP program); author states 1.0.1 passes all of them, is played on a Digitone II and Transfer installs were checked on the unit. Opening Overtone projects on stock OS is untested. Recovery section is detailed (FUNC + TRIG 4, DIN MIDI, ~15 min). AGPL-3.0-or-later (includes dnfw), 5 commits. Related: dnfw, digikit, dn2-cfw, Schwung Sophie (MIT), and the author's digitone-2-modding-skill used with Claude Code. 2026-11-17 (README, v1.6): arps, LFOs and followers also work on MIDI tracks to play and modulate external gear; a follower can listen to the main mix or the audio inputs; a trig with only locks now slides too. 2026-11-20 (README, v1.7/v1.8): the README now says Overtone 1.8 is played on a Digitone II and passes about 190 emulator checks per build (160 before); the patcher also stores the packer's choices (no OS bytes), so it rebuilds the tested file in seconds instead of 1 to 3 minutes. 2026-11-22 (README, v1.9): GROOVE's presets are now listed with their step weights (the SW presets reproduce Elektron's SWING 54-71 %, and any swing value can be typed in as two weights); unlike Elektron's swing, GROOVE moves every step, the arpeggiators and micro timing. GROOVE now also works while the Digitone follows external MIDI clock; early steps play ahead of their clock from the measured tempo and can sit slightly off in the first beat after PLAY. The README says 1.9 passes every check (about 190) and installs and boots on a Digitone II, but its GROOVE changes are not yet played on a unit (1.8 was). 2026-11-23 (README rewrite, v1.10 commit message): v1.10 adds arp modes SHUF (held notes over RANGE in one random order, redrawn on each trig or chord) and RAND (a random note and octave each step) on both arps. ARP 2 runs while a track key is held with the sequencer stopped, gains RANGE (x1-x8) and SLIDE, and has no TRUE mode. Fixed: FREE mode and the 1/128 speeds were lost when a sound loaded. At the tag the README said 1.10 installs and boots on a unit and SHUF/RAND were played there; the shorter README now omits this. 2026-11-25: v1.11-v1.13. MACHINEDRUM is polyphonic (each voice its own engine) and takes unison; picking it switches the track unison off. SETTINGS > SYSTEM > LIVE KNOBS OFF makes knobs show stored values as on stock (kept over power cycles). v1.11 fixed crackles on MACHINEDRUM P-I models when many notes or unison voices started at once (altstrument notes). TRK + PLAY, PARAMETER + NO and FUNC + COPY/PASTE/CLEAR in the arp menus now cover Overtone parameters. 2026-11-27 (README, tags v1.14 and v1.15): undo and redo with [-] and [+] (not in KEYBOARD mode) over up to 50 steps of what a pattern save would store, pattern and kit, grouped by a pause of about two seconds; changing the pattern starts a new history. Arp speed NOTE moves the arp one step per trig or key (ARP 1) or per note played (ARP 2), restarting at PLAY/STOP. MACHINEDRUM voice management now fades out the quietest voice when a new note needs room, and while the DSP is busy it cuts only inaudible tails unless the load passes 90 %. The README makes no new statement about unit tests of these versions. 2026-12-18 (README at v2.0): PRISM, LOOP, SOPHIE, MACHINEDRUM, PDLY and GRAN cost more DSP than the stock ones; the README now points to DSP PEAK (the worst moment) beside DSP LOAD and asks to keep the peak under 100 %. PRISM, PDLY and GRAN are described as inspired by the Vhikk X, with Overtone's own code and wavetables. OS 1.12 only, as before.",
    "links": "{\"forum\": \"https://elektronmods.com/thread-90-overtone-custom-digitone-2-firmware\", \"releases\": \"https://github.com/complex-ping/overtone/releases\"}",
-   "sources": "[\"forum thread 90\", \"GitHub README\", \"README (2026-11-11)\", \"README (2026-11-16)\", \"README v1.6 (2026-11-17)\", \"README v1.8 (2026-11-20)\", \"README v1.9 (2026-11-22)\", \"README rewrite and v1.10 commit message (2026-11-23)\", \"README v1.11-v1.13 and tag messages (2026-11-25)\", \"README, tags v1.14 and v1.15 (2026-11-27)\", \"README.md at tag v2.0 (read 2026-12-18)\"]",
+   "sources": "[\"forum thread 90\", \"GitHub README\", \"README (2026-11-11)\", \"README (2026-11-16)\", \"README v1.6 (2026-11-17)\", \"README v1.8 (2026-11-20)\", \"README v1.9 (2026-11-22)\", \"README rewrite and v1.10 commit message (2026-11-23)\", \"README v1.11-v1.13 and tag messages (2026-11-25)\", \"README, tags v1.14 and v1.15 (2026-11-27)\", \"README.md at tag v2.0 (read 2026-12-18)\", \"commit and tag message of v2.1 (#27), patcher/packs/index.json (read 2026-12-19)\"]",
    "owner": "complex-ping",
    "created": "2026-10-29",
    "pushed": "2026-12-18",
@@ -24500,6 +24500,11 @@
    "key": "digikit-1219",
    "what": "ElekLabs/digikit `docs/findings/212-pattern-page.md` (DT2 1.17, DN2 1.12, ST 1.42, 2026-12-18; read 2026-12-19)",
    "url": "https://github.com/ElekLabs/digikit/blob/HEAD/docs/findings/212-pattern-page.md"
+  },
+  {
+   "key": "overtone-1219",
+   "what": "complex-ping/overtone tag v2.1: commit and tag message (#27), `patcher/packs/index.json` (Digitone II OS 1.12, 2026-12-19; read 2026-12-19)",
+   "url": "https://github.com/complex-ping/overtone/releases/tag/v2.1"
   }
  ],
  "conflicts": [
@@ -111157,6 +111162,42 @@
    "devices": "octatrack"
   },
   {
+   "id": "I348",
+   "group": "mod",
+   "title": "The sequencer ran ahead of a USB or Overbridge MIDI clock for good after a short host pause (Overtone 2.0, Digitone II)",
+   "unit": "Digitone II, OS 1.12, Overtone 2.0 and earlier, by 2026-12-19",
+   "seen": "when the host paused its MIDI clock briefly (about 130 ms or more), the late clock ticks pushed the sequencer ahead, and it stayed ahead.",
+   "cause": "not stated beyond the late ticks being counted as advance.",
+   "cause_found_by": "",
+   "fix": "Overtone 2.1 stays in sync after such a pause.",
+   "status": "fixed in 2.1",
+   "fix_checked": "not-stated",
+   "severity": "function",
+   "evidence": "doc",
+   "sources": "overtone-1219",
+   "rules": "C11",
+   "fact_file": "",
+   "devices": "digitone-2"
+  },
+  {
+   "id": "I349",
+   "group": "mod",
+   "title": "MIDI and the panel stopped responding near 100 % DSP load while audio played on (Overtone 2.0, Digitone II)",
+   "unit": "Digitone II, OS 1.12, Overtone 2.0 and earlier, by 2026-12-19",
+   "seen": "near 100 % DSP load, MIDI input and the panel could stop responding while the audio kept playing.",
+   "cause": "not stated; 2.1 also cuts audio-interrupt work (PDLY and GRAN about 16 % cheaper).",
+   "cause_found_by": "",
+   "fix": "in Overtone 2.1 MIDI and the panel catch up under heavy load.",
+   "status": "fixed in 2.1",
+   "fix_checked": "not-stated",
+   "severity": "function",
+   "evidence": "doc",
+   "sources": "overtone-1219",
+   "rules": "C11",
+   "fact_file": "",
+   "devices": "digitone-2"
+  },
+  {
    "id": "I36",
    "group": "emulator-or-tool",
    "title": "The emulator undercounted DSP time by 2x to 12x",
@@ -113562,6 +113603,14 @@
   },
   {
    "incident": "I347",
+   "rule": "C11"
+  },
+  {
+   "incident": "I348",
+   "rule": "C11"
+  },
+  {
+   "incident": "I349",
    "rule": "C11"
   },
   {

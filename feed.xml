@@ -31,6 +31,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Liveness check: let --update set `checked`, fix the false alarm</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8423bb77eaed338985b8e143cb3bf87f5ae1da3f"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8423bb77eaed</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
     <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
     <id>https://70b185.github.io/Aggregat/#project-cycles-studio</id>
@@ -452,13 +459,5 @@
     <updated>2026-12-02T00:00:00Z</updated>
     <category term="project"/>
     <summary>Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MIDI MONITOR (elekloader std-showcase) (Mod, Digitakt, Digitone, Model:Cycles, Model:Samples, Digitakt II, Digitone II, Analog Rytm, Analog Four / Analog Keys)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=std-showcase"/>
-    <id>https://70b185.github.io/Aggregat/#project-std-showcase</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A MIDI monitor page written once against elekloader's standard events, so it builds for every device that maps them.</summary>
   </entry>
 </feed>

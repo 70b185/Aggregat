@@ -3504,6 +3504,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {octabam-1219}
 - **Rule:** C11
 
+### I348. The sequencer ran ahead of a USB or Overbridge MIDI clock for good after a short host pause (Overtone 2.0, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Overtone 2.0 and earlier, by 2026-12-19
+- **Seen:** when the host paused its MIDI clock briefly (about 130 ms or more), the late clock ticks pushed the sequencer ahead, and it stayed ahead.
+- **Cause:** not stated beyond the late ticks being counted as advance.
+- **Fix:** Overtone 2.1 stays in sync after such a pause.
+- **Status:** fixed in 2.1
+- **Fix checked:** not-stated
+- **Severity:** function
+- **Evidence:** `[doc]` {overtone-1219}
+- **Rule:** C11
+
+### I349. MIDI and the panel stopped responding near 100 % DSP load while audio played on (Overtone 2.0, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Overtone 2.0 and earlier, by 2026-12-19
+- **Seen:** near 100 % DSP load, MIDI input and the panel could stop responding while the audio kept playing.
+- **Cause:** not stated; 2.1 also cuts audio-interrupt work (PDLY and GRAN about 16 % cheaper).
+- **Fix:** in Overtone 2.1 MIDI and the panel catch up under heavy load.
+- **Status:** fixed in 2.1
+- **Fix checked:** not-stated
+- **Severity:** function
+- **Evidence:** `[doc]` {overtone-1219}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

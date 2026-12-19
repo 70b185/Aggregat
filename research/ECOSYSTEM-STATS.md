@@ -46,7 +46,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Digitakt (MKI) | proven | 63 | 27 (43 %) | 8 | 11 | 17 | 3 | 2 | 0 | 1 | 0 | 0 |
 | Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 26 | 9 | 3 | 3 | 3 | 2 |
 | Digitone (MKI) / Digitone Keys | reported | 55 | 28 (51 %) | 8 | 11 | 6 | 9 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 77 | 13 | 29 | 4 | 2 | 14 |
+| Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 79 | 13 | 29 | 4 | 4 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 28 | 11 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 151 | 72 | 12 | 19 | 9 | 30 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 347 incidents: 131 unit, 67 emulator, 35 source, 20 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 349 incidents: 131 unit, 67 emulator, 35 source, 22 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -100,7 +100,7 @@ Waiting, but citing no catalogued repository: I18, I136.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 347 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 349 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
@@ -143,7 +143,7 @@ Rules confirmed by the most incidents:
 
 | rule | incidents | title |
 |---|---|---|
-| C11 | 23 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
+| C11 | 25 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A65 | 13 | Judge a load budget by the playing load and include the new module's own cost. |
 | A34 | 11 | On ColdFire-audio devices (Syntakt, Digitakt mk1, Digitone mk1), the audio interrupt is the budget. |
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |

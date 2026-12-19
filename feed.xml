@@ -31,6 +31,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Liveness check: let --update set `checked`, fix the false alarm</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8423bb77eaed338985b8e143cb3bf87f5ae1da3f"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8423bb77eaed</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
     <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
     <id>https://70b185.github.io/Aggregat/#project-cycles-studio</id>
@@ -430,13 +437,6 @@
     <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
   </entry>
   <entry>
-    <title>Update 2026-12-05: 15 change reports folded, 1 repo added, 3 ignored, I295-I306, SB56, A133-A136</title>
-    <link href="https://github.com/70b185/Aggregat/commit/15f9ec83d2a703178e5af4504c5cea7b3c344870"/>
-    <id>https://70b185.github.io/Aggregat/#commit-15f9ec83d2a7</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>New in the catalogue: Monomachine FX and routing for Digitone II (DN2mod fork) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=mnm-fx-routing-dn2"/>
     <id>https://70b185.github.io/Aggregat/#project-mnm-fx-routing-dn2</id>
@@ -445,17 +445,19 @@
     <summary>A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.</summary>
   </entry>
   <entry>
-    <title>Ecosystem numbers page; recovery status for Digitakt II and Syntakt</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f01b3fc4b5ac59609404700b3250b4f84e522ffa"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f01b3fc4b5ac</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: Machinedrum USR machines by Drelva (Mod, Machinedrum)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=machinedrum-usr-drelva"/>
+    <id>https://70b185.github.io/Aggregat/#project-machinedrum-usr-drelva</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.</summary>
   </entry>
   <entry>
-    <title>Update 2026-12-04: 18 change reports folded, 1 repo added, 1 ignored, I285-I294, SB52-SB55, O56-O59, A129-A132</title>
-    <link href="https://github.com/70b185/Aggregat/commit/b0ed1ce1ae891453849015fe5df1406419751359"/>
-    <id>https://70b185.github.io/Aggregat/#commit-b0ed1ce1ae89</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: Digitone Multitrack Sequencer (Mod, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitone-multitrack-sequencer"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitone-multitrack-sequencer</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Turns one MIDI track of the Digitone mk1 into eight mono lanes, each with its own pitch and MIDI channel.</summary>
   </entry>
 </feed>

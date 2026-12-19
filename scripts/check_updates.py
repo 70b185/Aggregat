@@ -237,6 +237,23 @@ def check(tid, t, prev, want_diff):
     return res
 
 
+PROJECTS = ROOT / "data" / "projects.yml"
+
+
+def stamp_checked(today: str | None = None) -> None:
+    """Set `checked:` at the top of data/projects.yml to today (UTC).
+
+    Only an update run stores baselines (--update), so storing them is the proof that one ran. Doing it here means the
+    run cannot forget the date: from 2026-12-12 to 12-18 it did, the site showed "last 2026-12-11" and the Action's
+    liveness check failed every run although the update run was alive.
+    """
+    today = today or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    text = PROJECTS.read_text()
+    new, n = re.subn(r'(?m)^checked:.*$', f'checked: "{today}"', text, count=1)
+    if n and new != text:
+        PROJECTS.write_text(new)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--update", action="store_true", help="store new fingerprints (and write state/CHANGES.md)")
@@ -302,6 +319,7 @@ def main():
                               "seen": now}
         STATE.parent.mkdir(exist_ok=True)
         STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
+        stamp_checked()
     if (a.update and not a.only) or a.report:
         REPORT.write_text(report)
 

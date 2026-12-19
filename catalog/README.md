@@ -2,7 +2,7 @@
 
 # Index by device
 
-Data last verified: 2026-12-11. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-19. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|

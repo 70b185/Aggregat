@@ -2,7 +2,7 @@
 
 # Digitone II
 
-Data last verified: 2026-12-11
+Data last verified: 2026-12-19
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|

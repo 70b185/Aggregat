@@ -744,5 +744,9 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **The pattern page of a held trig is a 32-bit long at `0x460d174c`; the edited pattern is read at `0x100b14d0`.** Reading the page as a word gave page 1 on pages 2 to 4 (I344). `[doc]`
 - **When a frame is skipped, stock unpacks the stale audio bank again, which gives a full-level burst;** octabam v0.7's FRAME RECOVERY repeats the bank's previous contents instead. `[doc]`
 
+## SAVE TO NEW and long names; DSP Y memory beside BLACKPYRAMIDS_303 (OS 1.40C, 2026-12-18) {octabam-1219} {kyoti-1219}
+- **A copy of a project folder can stop on a name over 32 characters or more than 256 files.** octabam's SAVE TO NEW stopped without a message and lost the Kits file (I347); stock COPY from the project list refuses such a folder with COPY FAILED. `[doc]`
+- **Free low DSP Y memory per core is only `$795..$fff` in octabam** (BLACKPYRAMIDS_303's section form leaves `$795..$7a4` and `$fec..$fff`), so SIDECHAIN_COMPRESSOR moved its key bus to `Y:$7e00` and its monitor to `Y:$be00`, the tails of the private FX2 slots; every declared FX2 buffer stops by `+$3DFD` and stock's by `+$3DA2`. Emulator checks only. `[emu]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

@@ -459,5 +459,8 @@ Read once, not checked by a second reader.
 - **The LOAD PRESET list (SoundBrowser paint `0x400ad850`) keeps the selected item in a fixed 20-row inverted block** and moves the list under it; the name in the large font is cut at 117 px, with no scroll and no ellipsis. `[emu]`
 - **The track toggle grid of CONTROL ALL CONFIG and COMPRESSOR ROUTING** (paint `0x4007a752`) draws 2 x 8 cells of 13 x 13 pixels; a MIDI track shows its own bitmap `0x44f35fa0` instead of a number. Static reading checked against emulator frames; a check against image bytes is open. `[doc]`
 
+## The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) {digikit-1219}
+- **The page the trig keys show is one value for all tracks in the project's settings,** read by `0x4004ad58` (DN2 `0x40046d9e`, ST `0x40020172`) and set only by `0x4004e2d8` (DN2 `0x40049a96`, ST `0x40022a10`), which resets a page at or past the selected track's last page to 0. PAGE steps it only in grid recording; it never follows the playhead, and a shorter track does not move it by itself. Seen on the emulator for all three. `[emu]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

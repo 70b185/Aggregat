@@ -21,7 +21,7 @@ Catalogued repositories by the week GitHub says they were created (weeks start o
 | 2026-11-30 | 5 |
 | 2026-12-07 | 13 |
 
-Discovery lag for repositories created since 2026-10-31 (n = 119): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
+Discovery lag for repositories created since 2026-10-31 (n = 121): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
 
 ## Last push
 
@@ -29,7 +29,7 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 91 |
+| up to 7 days | 93 |
 | 8-30 days | 72 |
 | 31-60 days | 115 |
 | more than 60 days | 48 |
@@ -49,15 +49,15 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Digitone II | proven | 16 | 1 (6 %) | 6 | 3 | 4 | 77 | 13 | 29 | 4 | 2 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 28 | 11 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 1 | 0 (0 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 150 | 72 | 11 | 19 | 9 | 30 |
-| Analog Rytm (MKI, MKII) | proven | 15 | 6 (40 %) | 4 | 2 | 2 | 32 | 12 | 5 | 4 | 2 | 5 |
+| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 151 | 72 | 12 | 19 | 9 | 30 |
+| Analog Rytm (MKI, MKII) | proven | 16 | 6 (38 %) | 4 | 2 | 3 | 32 | 12 | 5 | 4 | 2 | 5 |
 | Analog Four / Analog Keys | proven | 9 | 4 (44 %) | 1 | 2 | 1 | 3 | 1 | 0 | 0 | 1 | 1 |
 | Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 7 | 2 | 0 | 1 | 0 |
 | Model:Samples | documented | 8 | 5 (62 %) | 1 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 346 incidents: 131 unit, 66 emulator, 35 source, 20 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 347 incidents: 131 unit, 67 emulator, 35 source, 20 not-stated, 56 open, 38 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -67,7 +67,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 |---|---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | I101 I151 I176 I324 I334 | I49 I79 I96 I149 I154 I203 I218 I219 I222 I243 I283 I322 | I75 I76 I99 I107 I109 I129 I131 I148 I152 I155 I163 I187 I191 I192 I214 I236 I248 I254 I255 I256 I306 I309 I314 |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | I1 I65 I87 I133 I230 I259 I303 I304 I316 I317 I319 I336 I342 | I71 I157 | I21 I66 I73 I138 I215 I263 I284 |
-| [octabam](../p/octabam/) | I146 I280 I321 I323 I329 I339 I340 | I58 I167 I188 I202 I203 I222 | I57 I110 I169 I170 I189 I231 I232 I249 |
+| [octabam](../p/octabam/) | I146 I280 I321 I323 I329 I339 I340 I347 | I58 I167 I188 I202 I203 I222 | I57 I110 I169 I170 I189 I231 I232 I249 |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 I337 I346 | I190 | I135 I227 |
 | [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 |
@@ -100,14 +100,14 @@ Waiting, but citing no catalogued repository: I18, I136.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 346 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 347 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 103 | 30 % |
-| [octabam](../p/octabam/) | 38 | 11 % |
+| [octabam](../p/octabam/) | 39 | 11 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 28 | 8 % |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 26 | 8 % |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 26 | 7 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 20 | 6 % |
 | [Synfact](../p/synfact/) | 20 | 6 % |
 | [digikit](../p/digikit/) | 11 | 3 % |
@@ -117,8 +117,8 @@ Platforms that mods are built for (`mod_for` relations), with the incidents that
 
 | platform | mods for it | incidents citing it |
 |---|---|---|
-| [elekloader](../p/elekloader/) | 113 | 3 |
-| [octabam](../p/octabam/) | 12 | 38 |
+| [elekloader](../p/elekloader/) | 114 | 3 |
+| [octabam](../p/octabam/) | 12 | 39 |
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 11 | 103 |
 | [Cycles Engines](../p/cycles-engines/) | 4 | 0 |
 | [Sidecar / Expander](../p/sidecar-expander/) | 4 | 1 |
@@ -143,7 +143,7 @@ Rules confirmed by the most incidents:
 
 | rule | incidents | title |
 |---|---|---|
-| C11 | 22 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
+| C11 | 23 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A65 | 13 | Judge a load budget by the playing load and include the new module's own cost. |
 | A34 | 11 | On ColdFire-audio devices (Syntakt, Digitakt mk1, Digitone mk1), the audio interrupt is the budget. |
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
@@ -153,7 +153,7 @@ Rules confirmed by the most incidents:
 
 ## Licences
 
-72 of 347 entries with a repository (21 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
+73 of 349 entries with a repository (21 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
 | entry | relation | upstream without a licence |
 |---|---|---|
@@ -171,7 +171,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5179; the ten most starred hold 48 %, 124 entries have none. 204 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 5181; the ten most starred hold 48 %, 126 entries have none. 205 GitHub owners; the five with the most entries: irpina (20), claidarremer (20), digialchemydsp (13), gdeo607 (8), iced-cream (8).
 
 ## Audit
 

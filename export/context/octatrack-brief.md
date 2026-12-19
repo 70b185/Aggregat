@@ -184,7 +184,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 
 ## 5. What went wrong on real units
 
-150 incidents. The 51 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
+151 incidents. The 52 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [octatrack.md](octatrack.md); or ask `list_incidents`.
 
 - **I34** [no-boot] A startup change stalled at the logo after a long power-off. Fix: qualify startup changes after a long power-off. Fix checked: not-stated. Rules: A40.
 - **I272** [no-boot] A flag in .bss was zero in the port and not on the unit: BRAIN halted at every power-on (octabam, Octatrack). Fix: the flag, the length and the counters moved to `.data`; image B0 boots and loads that project on the same unit and card. octabam's C-unit builder now refuses `.bss` and common symbols, and BRAIN's … Fix checked: unit. Rules: A123.
@@ -197,6 +197,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **I321** [data-loss] KITS' unsaved edits were lost at the next project load or power-up (octabam KITS, Octatrack). Fix: the pool is written to `kitsedit.work` beside `kits.work` (16-byte header `KTED` with version, record size and CRC-32, then only the entries in use) when it changes and on SAVE PROJECT, with a … Fix checked: emulator. Rules: A95.
 - **I327** [data-loss] A setlist wrote its song's tempo into a pattern (Modwerk Songbook 0.2.0-0.2.1, Octatrack). Fix: 0.2.2: CUE + YES is the module's only in arranger mode; pattern mode only pauses a setlist; FUNC + PATTERN while one plays is refused (STOP TO LEAVE SETLIST); after every start the module compares … Fix checked: unit. Rules: A95.
 - **I345** [data-loss] A card save that failed part way shortened the kept module set file (Modwerk Octatrack base). Fix: a failed save no longer shortens the file, and the unit's log names the step, stock's answer and the sector where the save stopped. The changelog says both wait for the next base build and are not … Fix checked: none. Rules: C11.
+- **I347** [data-loss] SAVE TO NEW left the new project without its Kits file (octabam v0.7, Octatrack). Fix: v0.7.1 passes over what it cannot copy, copies the module files first and carries everything else; a gate step with a 40-character sample name covers it. Fix checked: emulator. Rules: C11.
 - **I5** [crash] EP0 data stages of a multiple of 64 bytes stall or freeze (stock USB driver). Fix: size replies a byte short, or clear ZLT when priming. Fix checked: none. Rules: A39.
 - **I28** [crash] A select value outside its count stalled the sequencer. Fix: stamp old projects' stored values after a layout change. Fix checked: none. Rules: E3,C9.
 - **I29** [crash] DSP scratch at `$84` and up hung the unit. Fix: stay inside the per-instance block. Fix checked: none. Rules: D11.

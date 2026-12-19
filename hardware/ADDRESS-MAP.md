@@ -175,7 +175,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (716 addresses)
+## Digitakt II (722 addresses)
 
 | Address | Facts |
 |---|---|
@@ -364,7 +364,9 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x4001266a` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x4001282e` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40016b9e` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40020172` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x40020960` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
+| `0x40022a10` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x4002540c` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x40025e8a` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
 | `0x400277ac` | [doc] [digitakt-2-sharc-measured.md:37](../hardware/devices/digitakt-2-sharc-measured.md#L37) 4. The ColdFire <-> SHARC reply record |
@@ -429,11 +431,15 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x40046c38` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x40046c8e` | [emu] [digitakt-2.md:188](../hardware/devices/digitakt-2.md#L188) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40046ca0` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x40046d9e` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x4004923e` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x40049266` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
+| `0x40049a96` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x4004a324` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4004a572` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x4004ad58` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x4004c6f8` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x4004e2d8` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x40051712` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40051886` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40052a08` | [doc] [digitakt-2.md:334](../hardware/devices/digitakt-2.md#L334) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:417](../hardware/devices/digitakt-2.md#L417) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
@@ -1741,7 +1747,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0xfc0cc024` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitone-2-internals.md:119](../hardware/devices/digitone-2-internals.md#L119) More from dnfw's notes (read 2026-11-02)<br>[hw] [digitone-2-os111-reference.md:33](../hardware/devices/digitone-2-os111-reference.md#L33) Free memory |
 
-## Syntakt (609 addresses)
+## Syntakt (614 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1966,21 +1972,26 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x40083026` | [emu] [hw] [syntakt.md:198](../hardware/devices/syntakt.md#L198) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40087e6a` | [doc] [syntakt.md:73](../hardware/devices/syntakt.md#L73) Memory map of CPU #1 (OS 1.41) |
 | `0x4008b734` | [hw] [syntakt.md:180](../hardware/devices/syntakt.md#L180) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
+| `0x4008b7be` | [doc] [syntakt.md:476](../hardware/devices/syntakt.md#L476) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
 | `0x4008b838` | [doc] [syntakt.md:243](../hardware/devices/syntakt.md#L243) Upgrade receiver, transport state, native bitmaps (OS 1.42, 2026-11-18) |
 | `0x4008b882` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16)<br>[doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4008b8fa` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4008c204` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
+| `0x4008c27c` | [doc] [syntakt.md:476](../hardware/devices/syntakt.md#L476) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
 | `0x4008c288` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008c924` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008c99c` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x4008cf00` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008cf14` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
+| `0x4008cf78` | [doc] [syntakt.md:476](../hardware/devices/syntakt.md#L476) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
+| `0x4008cf8c` | [doc] [syntakt.md:476](../hardware/devices/syntakt.md#L476) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
 | `0x4008d0ac` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x4008d0e4` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008d120` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008d15c` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x4008d1a8` | [doc] [emu] [syntakt.md:179](../hardware/devices/syntakt.md#L179) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x4008d1ca` | [doc] [syntakt.md:362](../hardware/devices/syntakt.md#L362) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
+| `0x4008d230` | [doc] [syntakt.md:476](../hardware/devices/syntakt.md#L476) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
 | `0x4008ec34` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
 | `0x4008ef8c` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4008f024` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
@@ -2006,7 +2017,7 @@ Data checked 2026-12-11, research snapshot `f5ead08ffe21`.
 | `0x40097b24` | [emu] [syntakt.md:272](../hardware/devices/syntakt.md#L272) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x40097b3e` | [emu] [syntakt.md:247](../hardware/devices/syntakt.md#L247) Upgrade receiver, transport state, native bitmaps (OS 1.42, 2026-11-18) |
 | `0x40097b74` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
-| `0x4009f1be` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06) |
+| `0x4009f1be` | [emu] [syntakt.md:436](../hardware/devices/syntakt.md#L436) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[emu] [syntakt.md:477](../hardware/devices/syntakt.md#L477) The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) |
 | `0x400a1792` | [doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
 | `0x400a2058` | [doc] [emu] [syntakt.md:222](../hardware/devices/syntakt.md#L222) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x400a290c` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |

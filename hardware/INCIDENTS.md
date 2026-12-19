@@ -3493,6 +3493,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[emu]` {dn2-rift-1218}
 - **Rule:** C11
 
+### I347. SAVE TO NEW left the new project without its Kits file (octabam v0.7, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, octabam, octabam-verbs and octabam-bus remixes up to v0.7, user report, by 2026-12-18
+- **Seen:** after SAVE TO NEW, the new project had no Kits file; at its next load each pattern's Kit was rebuilt from the Part slots and looked random.
+- **Cause:** SAVE TO NEW copies the module files (`kits.work`, `scenes.work`, `brain.work` and others) into the new folder. One name over 32 characters in the old folder (such as a long-named sample) or more than 256 files stopped the copy before it started, without a message.
+- **Fix:** v0.7.1 passes over what it cannot copy, copies the module files first and carries everything else; a gate step with a 40-character sample name covers it.
+- **Status:** fixed in v0.7.1
+- **Fix checked:** emulator
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {octabam-1219}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

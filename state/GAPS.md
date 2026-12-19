@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-11: 210 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1121 of 1260 are filled (89 %); 116 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-11: 211 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1127 of 1266 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -29,7 +29,7 @@ As of 2026-12-11: 210 entries in the mods list (without unreachable repos, unver
 | [Synfact](../p/synfact/) (`synfact`) | 33 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
-| [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 20 | licence |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 15 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |

@@ -231,6 +231,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **Sidecar MK1** (mod, unverified, tested: not stated) https://github.com/tmk009/Sidecar-MK1
 - **Sidecar | Expander** (mod, wip, tested: emulator, base OS Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)) https://github.com/trigcondition/sidecar-expander
 - **Sidecar | Expander: Rytm mods** (mod, active, tested: unit, base OS Analog Rytm MKII OS 1.74 (0.5.0 has no 1.73 build; the tree still builds 1.73); Analog Four MKII (a4/)) https://github.com/trigcondition/sidecar-mods
+- **TempoSlice (Analog Rytm MKII)** (mod, wip, tested: not-stated, base OS Analog Rytm MKII OS 1.74, core-ar2 0.34 or later and smpl-machines 0.6 or later) https://github.com/Iced-Cream/rytm2-temposlice
 - **TPFM (Sidecar percussion voice)** (mod, released, tested: unit, base OS Sidecar plugin API 2 on a Pi 4 or Pi 5; Sidecar runs beside an Analog Rytm MKII) https://github.com/amnmkkr/tpfm
 - **trig-seedr** (mod, beta, tested: unit, base OS Analog Rytm MKII OS 1.74, elekloader core-ar2 0.13; Syntakt OS 1.42 (from 0.8.0), on a minimal hook-bus core built from Synfact's sources) https://github.com/a1o1/trig-seedr
 

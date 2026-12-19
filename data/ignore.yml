@@ -347,3 +347,4 @@ ignore:
   - karigardarsson/Aggregat   # a fork of this catalogue, made to send pull request 45; not a project of its own (2026-12-17)
   - Casabonitaproductions/tonverk-multisampler   # converts sample packs into Tonverk multi-sampled instruments; Tonverk tools are not catalogued until a Tonverk mod exists (2026-12-18)
   - sticknobills/bluebox-tanzanite   # unofficial firmware for the 1010music bluebox; not an Elektron device (2026-12-18)
+  - w0ts/overtone   # a fork of complex-ping/overtone with no commits of its own (2026-12-19)

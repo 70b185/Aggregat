@@ -472,6 +472,10 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Boot sample transfer:** Synfact core 2.16.0 reads each sample from eMMC in windows of up to 64 KiB instead of one command per 2 KiB page (64 five-second samples: 576 commands instead of about 15,000). `[doc]`
 - **digikit on a Syntakt unit (handover 2026-12-15):** a 64 MiB heap on the voice CPU, a link to it with epoch, heartbeat and reconcile, and an interrupt-time pump that loads an 80 s sample in about 14 s are reported hardware-proven. An event record at window offset `0x5b0` is overwritten by the stock boot fill on hardware. Note 60 shows as C5 on the Syntakt. `[hw]`
 
+## The sequencer's step sites and the MAIN analog drum control (OS 1.42, Synfact seq128-st and core 2.16.3, 2026-12-18) {synfact-1219}
+- **Five OS 1.42 sequencer sites use a track's step:** `0x4008cf78` and `0x4008cf8c` (trig preparation at a step's tick 0), `0x4008c27c` (the trig of a pattern started mid-way), `0x4008d230` (each tick's copy of the step and the step before, for the UI) and `0x4008b7be` (the step the trig and page LEDs show). Synfact's seqstep-st service hooks these for Playhead and for 128-step tracks; the sequencer itself keeps counting forwards. `[doc]`
+- **The MAIN audio interrupt runs `0x4009f1be` for the native drum oscillators of tracks 9 to 11** (track 12 has a separate cymbal path): it writes the waveform switches, the oscillator calibration codes and a 32-value control ramp into the analog control frame. Synfact core 2.16.3 replaces three fragments with 616 bytes inside the old switch region, pinned to stock's SHA-256, and checks all 256 mode values, 1,024 calibration cases and 768 ramps against stock in the emulator. `[emu]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

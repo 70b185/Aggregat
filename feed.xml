@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: TempoSlice (Analog Rytm MKII) (Mod, Analog Rytm)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=rytm2-temposlice"/>
+    <id>https://70b185.github.io/Aggregat/#project-rytm2-temposlice</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An elekloader mod for the Analog Rytm MKII that adds TEMPO SLC, a sample machine that slices a sample on a tempo grid.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: digitone-harness (Tool, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitone-harness"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitone-harness</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Linux tool that plays songs written as text files on an original Digitone over MIDI and records the result.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
     <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
@@ -440,21 +456,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/ab705fe5dfed8b6438d2cb9dbe427f441c0d8e7d"/>
     <id>https://70b185.github.io/Aggregat/#commit-ab705fe5dfed</id>
     <updated>2026-12-04T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Machinedrum USR machines by Drelva (Mod, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=machinedrum-usr-drelva"/>
-    <id>https://70b185.github.io/Aggregat/#project-machinedrum-usr-drelva</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-12-03: 16 change reports folded, 1 repo added, 2 ignored, I280-I284, SB50-SB51, A126-A128</title>
-    <link href="https://github.com/70b185/Aggregat/commit/5e5fd4d5dc9bee8e8372fa0b11dccb1fa2ba87a8"/>
-    <id>https://70b185.github.io/Aggregat/#commit-5e5fd4d5dc9b</id>
-    <updated>2026-12-03T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

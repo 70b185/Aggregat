@@ -13,7 +13,7 @@ What you can put on an Elektron device today: mods, custom OS builds, and the lo
 - **Updated** - the later of the last release or post we saw and the repo's last push.
 - Each device section lists mods that ran on a unit first, then the rest; unreachable projects come last. Full notes per project: [INDEX.md](README.md) and the device pages.
 
-Data last verified 2026-12-11; generated from `data/projects.yml`.
+Data last verified 2026-12-19; generated from `data/projects.yml`.
 
 
 The other lists: [DEV-TOOLS.md](DEV-TOOLS.md) (development tools), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -26,7 +26,7 @@ The other lists: [DEV-TOOLS.md](DEV-TOOLS.md) (development tools), [MUSICIAN-TOO
 
 ## New in the last 7 days
 
-Added to the catalogue after 2026-12-04, newest first.
+Added to the catalogue after 2026-12-12, newest first.
 
 | Mod | Device | What it does | Install via | Tested |
 |---|---|---|---|---|
@@ -38,15 +38,6 @@ Added to the catalogue after 2026-12-04, newest first.
 | **digipivi** (Dracyr (pv)) | Digitone (MKI) / Digitone Keys | Elekloader mods for the Digitone mk1: Dulcarnon (Euclidean and Turing sequencer) and BACT Macros. | add core-dn1 5.4 and seq-events 0.1 to an elekloader build from your own Digitone OS 1.44 file, then the digipivi mods from the release or the Elekloader Shop | emulator only (docs/findings (read 2026-12-16): the sequencer work is checked in digiemu against a reference model; findings mark hardware runs as open. No unit result stated.) |
 | **Elektron Mods (Slide Trigs, Scenes)** (water-feature) | Digitakt (MKI), Digitone (MKI) / Digitone Keys | Two elekloader mods by Taktone's author: Slide Trigs for the Digitakt mk1 and Taktone, and Scenes for Taktone. | load the .elemod that matches your OS with the stock OS and core in elekloader; for Taktone, run the result through the Taktone converter with a Digitone 1.43 donor | not stated (README and RELEASE.md (read 2026-12-16): both 1.0.0 packages passed local build, link and Taktone conversion checks; hardware testing is pending.) |
 | **VERB+ (Digitakt mk1)** (JohanStache) | Digitakt (MKI) | VERB+ gives the Digitakt mk1's stock reverb a second page: size, diffusion, tail, width, pump, lo-fi and freeze. | add elemods/verbplus-dt-0.7.1.elemod with core 4.4 and seq-events 0.1 to an elekloader build from your own Digitakt_OS1.54.syx | emulator only (README (2026-12-14): emulator tests in digiemu with noise into the reverb input; not yet tested on hardware) |
-| **SHAMPLE (Octatrack)** (ClaidArremer) | Octatrack (MKI, MKII) | An octabam module that records the Octatrack's main outputs to the card from bar to bar with FUNC + REC3. | Copy the module into an octabam checkout and build an image from your own OS 1.40C file; flash it as octabam describes | yes, on a unit (README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)) |
-| **MASHUP (Octatrack)** (ClaidArremer) | Octatrack (MKI, MKII) | An octabam module that plays beat-repeats, scrambles, rolls and backspins on the Octatrack's main outs from the trig keys. | Copy the module into an octabam checkout and build an image from your own OS 1.40C file; flash it as octabam describes | yes, on a unit (README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)) |
-| **MOCKTRON (Octatrack)** (ClaidArremer) | Octatrack (MKI, MKII) | An octabam module that adds a master stage with EQ, drive and a soft-clip ceiling on the Octatrack's main outputs. | Copy the module into an octabam checkout and build an image from your own OS 1.40C file; flash it as octabam describes | yes, on a unit (README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)) |
-| **DIGISLICE (Octatrack)** (ClaidArremer) | Octatrack (MKI, MKII) | An octabam module with a FLEX machine that plays sample chains the way the Digitakt's slice machine does. | Copy the module into an octabam checkout and build an image from your own OS 1.40C file; flash it as octabam describes | yes, on a unit (README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)) |
-| **OCTASEQ** (ClaidArremer) | Octatrack (MKI, MKII) | An octabam module that brings DIGISEQ's sequencer types, an arp and a scale keyboard to the Octatrack's audio tracks. | Copy the module into an octabam checkout and build an image from your own OS 1.40C file; flash it as octabam describes | yes, on a unit (README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)) |
-| **Digitakt II advanced-sequencer patcher (EN9T)** (tnecul) | Digitakt II | A standalone Python patcher that applies an advanced-sequencer mod to your own Digitakt II OS 1.17 file. | Run patch_en9t.py with your own Digitakt II OS 1.17 .syx (Python 3.10+, standard library only), check the output hash, then send the image like an OS update | not stated (README states no result on a unit; the patcher verifies the stock, package and output hashes (read 2026-12-10)) |
-| **DR909 (Sidecar TR-909 voices)** (Mikelar321) | Analog Rytm (MKI, MKII) | A Sidecar user machine that adds ten TR-909-style drum voices to the Analog Rytm MKII. | Upload the .rmp to the Sidecar from its web page, put the three data WAVs into the Rytm project's SAMPLES pool rows A001-A003, then pick DR909 on a track | yes, on a unit (README: worst case about 10 microseconds per 12-sample block with 0 underruns measured on hardware; the changelog says 0.3.0 and 0.5.0 fix Sidecar hangs of 0.1-0.2 (read 2026-12-10)) |
-| **PLAY+ ULTRA (Digitakt mk1)** (sumuglitch (Sumusoid), from …) | Digitakt (MKI) | An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping. | download the .elemod from the releases and add it to an elekloader build from your own Digitakt OS 1.54 file | not stated (README (2026-12-08): host regression and sanitizer tests pass (outputs compared with the 1.0 source over millions of blocks); CPU cost and compatibility on a unit not yet checked; no emulator run named) |
-| **Digitakt MK1 QoL** (sumuglitch) | Digitakt (MKI) | Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions. | flash elekloader core 4.5 with TELOS once, then send the v1.5.0 .elemod through TELOS | not stated (The README and mod.json say nothing about a run on a unit or in an emulator (read 2026-12-07)) |
 
 ## Loaders and platforms
 

@@ -54,10 +54,10 @@
 #                  platform) | uses_tool (runs it, e.g. an emulator, without shipping it) | vendors (ships or ports
 #                  code from it) | cites (names it as a reference for methods or data)
 #
-# `checked` is the date of the last update run (docs/UPDATING.md, step 4). Status values are
+# `checked` is the date of the last update run (docs/UPDATING.md, step 4; `check_updates.py --update` sets it). Status values are
 # taken from the authors' own wording where available.
 
-checked: "2026-12-11"
+checked: "2026-12-19"
 
 projects:
   # ---------------------------------------------------------------- loaders / hubs

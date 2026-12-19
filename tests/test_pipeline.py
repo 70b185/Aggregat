@@ -516,3 +516,14 @@ def test_weekly_digest_takes_new_entries_and_dated_notes():
     assert "- New One (mod, Digitakt): A thing." in text and "- Old One (mod, Digitakt), 2026-12-05: v2 adds a filter." in text
     assert "Still One" not in text and "Gone One" not in text and "`" not in text.split("---")[1]
     assert text.rstrip().endswith("---") and "\n70b185\n" in text
+
+
+def test_update_run_stamps_checked(tmp_path, monkeypatch):
+    """`check_updates.py --update` sets `checked:` itself, so the daily run cannot forget it (2026-12-12 to 12-18)."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import check_updates
+    f = tmp_path / "projects.yml"
+    f.write_text('# `checked` is the date\nchecked: "2026-12-11"\n\nprojects:\n  - id: x\n    checked: keep\n')
+    monkeypatch.setattr(check_updates, "PROJECTS", f)
+    check_updates.stamp_checked("2026-12-19")
+    assert f.read_text() == '# `checked` is the date\nchecked: "2026-12-19"\n\nprojects:\n  - id: x\n    checked: keep\n'

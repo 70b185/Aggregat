@@ -479,6 +479,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Evidence:** `[hw]` {octabam-1205} {modwerk-1128}
 - **Incidents:** [I241](INCIDENTS.md#i241-a-stale-usb-disk-reply-froze-the-ui-and-usb-until-a-power-cycle-modwerk-octatrack-mkii), [I295](INCIDENTS.md#i295-a-mac-waking-from-sleep-hung-the-octatrack-stocks-usb-bus-reset-leaves-mass-storage-slot-15-active-octabam-usb-reset-fix)
 
+### SB57. A Part switch can publish its audio change before the new Part is set, so a pattern's audio trigs play the old Part (Octatrack)
+- **Device and OS:** Octatrack, OS 1.40C
+- **Area:** Part switch at a pattern change
+- **Symptom:** after a pattern change that selects another Part, the sequencer prepares audio trigs but no voice starts for a whole pattern, or a track plays the previous sample or misses its start.
+- **Trigger:** the frame handler runs while the switch is still computing its per-track mask.
+- **Cause:** per octabam, the frame handler can consume and clear the audio change flags at `0x46c7fa80` before the bank and Part bytes are both set, so the engine applies the previous Part and rejects trigs for the new one.
+- **Workaround:** octabam's PART SWITCH FIX (v0.7.2) publishes the mask in one write after the bank and Part.
+- **Found by:** octabam (gate `verify_part_switch_fix`, which models an interrupt after the track loop and requires stock to show the stale Part, 2026-12-19)
+- **Status:** open in stock; fixed in octabam v0.7.2. May explain the old-Part first hit seen on stock in [I296](INCIDENTS.md#i296-the-first-hit-after-a-part-switch-sounded-like-the-old-part-on-stock-too-a-timing-fix-from-theory-changed-nothing-kyoti-clyps-octatrack-mki) (not confirmed).
+- **Evidence:** `[emu]` {octabam-1220}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)

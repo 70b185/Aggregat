@@ -462,5 +462,10 @@ Read once, not checked by a second reader.
 ## The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) {digikit-1219}
 - **The page the trig keys show is one value for all tracks in the project's settings,** read by `0x4004ad58` (DN2 `0x40046d9e`, ST `0x40020172`) and set only by `0x4004e2d8` (DN2 `0x40049a96`, ST `0x40022a10`), which resets a page at or past the selected track's last page to 0. PAGE steps it only in grid recording; it never follows the playhead, and a shorter track does not move it by itself. Seen on the emulator for all three. `[emu]`
 
+## Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) {digikit-1220}
+- **Stock's heap never zeroes, and stock code relies on fresh blocks.** operator new (`0x4011e954`) is a buddy allocator that rounds up to a power of two and does not clear; the reset clears bss and the heap once (`0x40312000..0x47e28470`). The Project constructor `0x40044e28` leaves Project+0xd4 (recorder state) to that clear. Early in the boot `0x400cd0d8` decompresses into two 1 MiB blocks and frees them dirty, so a mod that claims heap at boot can move a stock object onto them (I351). Zero what you hand out, or claim after stock's objects. `[emu]`
+- **Stock's own decompressor writes about 837 KB into the free heap between about 27 M and 49 M instructions** (DN2 `0x40136820..0x40136984`, DT2 `0x40138470..0x40138582`) before freeing it, so a write watch armed from boot over a later heap claim reports false overlaps. `[emu]`
+- **Euclid FREEZE TRACK** (EUC knob turned down with FUNC held) writes the generated pattern into the track as ordinary trigs and clears every other step; it does not touch the clipboard UNDO CLEAR reads. SAVE PROJECT writes the live pattern regardless of the project's changed byte (DT2 `0x4099d5c6`, DN2 `0x405ce89a`, ST `0x40653442`), which only LOAD PROJECT's prompt reads. `[emu]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

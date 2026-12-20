@@ -143,3 +143,7 @@ From the setup notes WebLoader ships with three development machine packages (MD
 - **Pattern import:** from X.20 on, a pattern dump includes locks on steps without a trig; before, a lock came in only where its step had a trig. `[doc]` {mcl-1127}
 - **USR machines and step conditions:** X.20 offers a USR machine's parameter labels to an external controller (MCL shows them cut to three letters) and has a microtiming popup that shows step conditions. `[doc]` {mcl-1127}
 - **Turbo MIDI:** MCL's manual says to keep Turbo MIDI at 4x or lower on a Machinedrum MK1 (no reason given). `[doc]` {mcl-1127}
+
+## Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) {gearmulator-md-mm-1220}
+- **Machinedrum pattern n** keeps steps 1-32 in the record at `0x1272c0 + n * 0x896` and steps 33-64 in a second record at `0x180000 + n * 0x90c`; the pattern-wide accent, slide and swing masks are at record +0x80, +0x84 and +0x88 (second record +0x40, +0x44, +0x48), per-track masks at `0x16bdc0 + n * 0xcc`, the swing amount at record +0x8c ((percent - 50) x 16384 / 50) and the accent amount at +0x90 (panel level x 127 / 15). Step masks are big-endian, bit s for step s + 1. `[emu]`
+- **Monomachine pattern n** is one record at `0x116ae4 + n * 0x1978`, laid out as its decoded SysEx dump, with one 64-bit mask word per field. Found by diffing RAM around emulated panel presses and checked by making every change both on the panel and through the bridge. Emulator only. `[emu]`

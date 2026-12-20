@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-19: 211 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1127 of 1266 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1132 of 1272 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 54 |
 | tested | 0 |
-| install | 55 |
+| install | 56 |
 | features | 0 |
 | licence | 24 |
 
@@ -109,5 +109,6 @@ As of 2026-12-19: 211 entries in the mods list (without unreachable repos, unver
 | [OT MODS (Hteah)](../p/ot-mods-hteah/) (`ot-mods-hteah`) | 0 | version |
 | [PassOS](../p/passos/) (`passos`) | 0 | install |
 | [PUNCH (OPL2-style FM percussion)](../p/punch/) (`punch`) | 0 | version |
+| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 0 | install |
 | [SY FM4](../p/sy-fm4/) (`sy-fm4`) | 0 | install |
 | [TRIG pages](../p/trig-pages/) (`trig-pages`) | 0 | version |

@@ -3526,6 +3526,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[doc]` {overtone-1219}
 - **Rule:** C11
 
+### I350. PRISM notes cracked on knob turns and left one-sided tails when other tracks took their voices (Overtone 2.1, Digitone II)
+- **Unit:** Digitone II, OS 1.12, Overtone 2.0 and 2.1, by 2026-12-19
+- **Seen:** after a pattern had played, turning SPAN, MORPH, SEED or SCAN on a held PRISM note could crack loudly until ALGO was changed. When another track's note took one of a PRISM note's two voices, the other kept playing on one side, and what was left could replay a short piece over and over as a high buzz. Held notes dropped out for a moment while SCAN turned.
+- **Cause:** a PRISM note is a stereo pair of two voices that were taken apart one at a time; release tails of earlier notes kept running long after they were inaudible and used DSP time.
+- **Fix:** Overtone 2.2 fades the whole note when one voice is taken, stops cleanly, smooths knob changes and ends inaudible tails.
+- **Status:** fixed in 2.2
+- **Fix checked:** not-stated
+- **Severity:** audio
+- **Evidence:** `[doc]` {overtone-1220}
+- **Rule:** C11
+
+### I351. The Sampling page stayed black on a Digitakt II with digikit's runtime (digikit, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, digikit runtime with a system package on the card, issue 1300, by 2026-12-19
+- **Seen:** SAMPLING opened the stock Sampling page and the screen stayed black.
+- **Cause:** stock's Project constructor (`0x40044e28`) never writes Project+0xd4, the recorder state, and stock's buddy allocator never zeroes; stock only works because its boot gives the Project a block untouched since the power-on clear. The runtime's heap claims moved the Project onto a block stock's decompressor had freed dirty, so the state read `0x00520204` and the page draw (`0x40021de0`, states 0-4 only) drew nothing.
+- **Fix:** the runtime hooks operator new's exit (`0x4011e954`, offset `0x1ca`) and zeroes the requested size of every block once it claims memory.
+- **Status:** fixed in source
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[emu]` {digikit-1220}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

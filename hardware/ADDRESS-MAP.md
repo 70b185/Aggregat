@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-20, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (165 addresses)
 
@@ -175,7 +175,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (722 addresses)
+## Digitakt II (731 addresses)
 
 | Address | Facts |
 |---|---|
@@ -426,6 +426,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x40043b78` | [doc] [digitakt-2.md:296](../hardware/devices/digitakt-2.md#L296) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40043f74` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x400442f0` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x40044e28` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x400465e2` | [doc] [digitakt-2.md:296](../hardware/devices/digitakt-2.md#L296) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40046906` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40046c38` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
@@ -493,6 +494,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x400cc9c8` | [doc] [digitakt-2.md:310](../hardware/devices/digitakt-2.md#L310) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x400cccbe` | [doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x400ccd6c` | [doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
+| `0x400cd0d8` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x400cd20c` | [doc] [hw] [firmware-container.md:34](../hardware/common/firmware-container.md#L34) Sections |
 | `0x400cd5f2` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x400cec02` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -589,7 +591,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011e674` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e87a` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
-| `0x4011e954` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
+| `0x4011e954` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x4011eb5a` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x4011ebd0` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011f08e` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
@@ -629,6 +631,10 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x40133646` | [emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x401344dc` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18)<br>[doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40136388` | [doc] [digitakt-2.md:278](../hardware/devices/digitakt-2.md#L278) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17)<br>[doc] [digitakt-2.md:308](../hardware/devices/digitakt-2.md#L308) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
+| `0x40136820` | [emu] [digitakt-2.md:467](../hardware/devices/digitakt-2.md#L467) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
+| `0x40136984` | [emu] [digitakt-2.md:467](../hardware/devices/digitakt-2.md#L467) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
+| `0x40138470` | [emu] [digitakt-2.md:467](../hardware/devices/digitakt-2.md#L467) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
+| `0x40138582` | [emu] [digitakt-2.md:467](../hardware/devices/digitakt-2.md#L467) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x40139104` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x401392d4` | [doc] [digitakt-2.md:287](../hardware/devices/digitakt-2.md#L287) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18) |
 | `0x40139342` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
@@ -721,7 +727,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x402e609c` | [hw] [digitakt-2-sharc-measured.md:77](../hardware/devices/digitakt-2-sharc-measured.md#L77) 8. Measuring on the unit without a debugger |
 | `0x402fd000` | [doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x403117c4` | [emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
-| `0x40312000` | [hw] [memory-maps.md:36](../hardware/common/memory-maps.md#L36) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
+| `0x40312000` | [hw] [memory-maps.md:36](../hardware/common/memory-maps.md#L36) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
 | `0x4031be59` | [emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x4031ff60` | [emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x40386e48` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -737,6 +743,8 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x405c7a58` | [doc] [digitakt-2.md:445](../hardware/devices/digitakt-2.md#L445) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
 | `0x405c7adc` | [doc] [digitakt-2.md:445](../hardware/devices/digitakt-2.md#L445) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
 | `0x405ce898` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
+| `0x405ce89a` | [emu] [digitakt-2.md:468](../hardware/devices/digitakt-2.md#L468) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
+| `0x40653442` | [emu] [digitakt-2.md:468](../hardware/devices/digitakt-2.md#L468) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x406658c0` | [doc] [digitakt-2.md:249](../hardware/devices/digitakt-2.md#L249) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4066d8c0` | [doc] [digitakt-2.md:249](../hardware/devices/digitakt-2.md#L249) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4067d8c4` | [doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -754,6 +762,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x4099ccd4` | [doc] [digitakt-2.md:417](../hardware/devices/digitakt-2.md#L417) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4099d5c4` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x4099d5c5` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
+| `0x4099d5c6` | [emu] [digitakt-2.md:468](../hardware/devices/digitakt-2.md#L468) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x4099d698` | [doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x41776c9c` | [doc] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x41776cb8` | [doc] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
@@ -809,7 +818,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x47db4310` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x47db4560` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x47de3cac` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x47e28470` | [emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
+| `0x47e28470` | [emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
 | `0x47e80000` | [emu] [digitakt-2.md:411](../hardware/devices/digitakt-2.md#L411) digikit's boot check detail, TELOS 0.4 (DT2 1.17, emulator, 2026-12-01/02) |
 | `0x47e8b000` | [doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x47f00000` | [doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
@@ -3151,7 +3160,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0xfc0b0140` | [doc] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0xfff80000` | [hw] [octatrack.md:151](../hardware/devices/octatrack.md#L151) octabam findings (2026-11-11) |
 
-## Analog Rytm (MKI, MKII) (423 addresses)
+## Analog Rytm (MKI, MKII) (424 addresses)
 
 | Address | Facts |
 |---|---|
@@ -3247,6 +3256,7 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x4006ce72` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x4006f1fa` | [emu] [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4007154c` | [doc] [analog-rytm.md:75](../hardware/devices/analog-rytm.md#L75) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
+| `0x400727f2` | [doc] [analog-rytm.md:490](../hardware/devices/analog-rytm.md#L490) Stock menu rows and new core events (MKII OS 1.74, core-ar2 0.37, 2026-12-19) |
 | `0x400780e8` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x4007e020` | [doc] [hw] [analog-rytm.md:148](../hardware/devices/analog-rytm.md#L148) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
 | `0x40081944` | [hw] [analog-rytm.md:345](../hardware/devices/analog-rytm.md#L345) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
@@ -3957,13 +3967,17 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0xa50ce100` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0xfc07000c` | [doc] [model-cycles-samples.md:80](../hardware/devices/model-cycles-samples.md#L80) A load governor that works, and one that didn't (Supermodel notes 30 and 36, Model:Cycles OS 1.13) |
 
-## Machinedrum (incl. UW) (13 addresses)
+## Machinedrum (incl. UW) (17 addresses)
 
 | Address | Facts |
 |---|---|
 | `0x000fe000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x000fffff` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x00100000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
+| `0x00116ae4` | [emu] [machinedrum-monomachine.md:149](../hardware/devices/machinedrum-monomachine.md#L149) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x001272c0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x0016bdc0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x00180000` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001c0000` | [hw] [machinedrum-monomachine.md:35](../hardware/devices/machinedrum-monomachine.md#L35) Machinedrum budget facts (DSP2) |
 | `0x00200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x0028092c` | [emu] [machinedrum-monomachine.md:109](../hardware/devices/machinedrum-monomachine.md#L109) Monomachine (thin) |
@@ -3975,13 +3989,17 @@ Data checked 2026-12-19, research snapshot `f5ead08ffe21`.
 | `0x10000000` | [hw] [machinedrum-monomachine.md:44](../hardware/devices/machinedrum-monomachine.md#L44) Emulator vs unit (Gearmulator's Machinedrum board model)<br>[emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x10200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 
-## Monomachine (13 addresses)
+## Monomachine (17 addresses)
 
 | Address | Facts |
 |---|---|
 | `0x000fe000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x000fffff` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x00100000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
+| `0x00116ae4` | [emu] [machinedrum-monomachine.md:149](../hardware/devices/machinedrum-monomachine.md#L149) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x001272c0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x0016bdc0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x00180000` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001c0000` | [hw] [machinedrum-monomachine.md:35](../hardware/devices/machinedrum-monomachine.md#L35) Machinedrum budget facts (DSP2) |
 | `0x00200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x0028092c` | [emu] [machinedrum-monomachine.md:109](../hardware/devices/machinedrum-monomachine.md#L109) Monomachine (thin) |

@@ -69,6 +69,7 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (`octabam2elemod`) | 3 | licence |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
+| [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 2 | version |
 | [DigiHalo](../p/digihalo/) (`digihalo`) | 2 | version |
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
@@ -76,7 +77,6 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 2 | version |
 | [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
 | [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
-| [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 1 | version |
 | [DigiHoard](../p/digihoard/) (`digihoard`) | 1 | version |
 | [DigiSplash-II](../p/digisplash-ii/) (`digisplash-ii`) | 1 | version, install, licence |
 | [digitakt-mods](../p/digitakt-mods-hillzeealex/) (`digitakt-mods-hillzeealex`) | 1 | version |

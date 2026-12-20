@@ -16,6 +16,13 @@
     <summary>A Digitone II firmware mod forked from DN2MK2-MNMFX that keeps the Digitakt II sample machines and adds stereo samples and faster loading.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-20</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8a3fe71abc7f66789042fcdd2b2e04de4dcd5b6a"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8a3fe71abc7f</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TempoSlice (Analog Rytm MKII) (Mod, Analog Rytm)</title>
     <link href="https://70b185.github.io/Aggregat/?p=rytm2-temposlice"/>
     <id>https://70b185.github.io/Aggregat/#project-rytm2-temposlice</id>
@@ -450,12 +457,5 @@
     <updated>2026-12-05T00:00:00Z</updated>
     <category term="project"/>
     <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
-  </entry>
-  <entry>
-    <title>Update 2026-12-05: 15 change reports folded, 1 repo added, 3 ignored, I295-I306, SB56, A133-A136</title>
-    <link href="https://github.com/70b185/Aggregat/commit/15f9ec83d2a703178e5af4504c5cea7b3c344870"/>
-    <id>https://70b185.github.io/Aggregat/#commit-15f9ec83d2a7</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

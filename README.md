@@ -116,7 +116,3 @@ version and OS per project, and a hardware knowledge base for agents.
 
 Everything in this repository (texts, data and scripts) is dedicated to the public domain under
 [CC0 1.0 Universal](LICENSE). The linked projects keep their own licences.
-
----
-
-Vibecoded with love ♥

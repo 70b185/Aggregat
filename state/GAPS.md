@@ -35,7 +35,7 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 12 | version, install |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 10 | install |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 10 | base OS, install, licence |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
@@ -87,6 +87,7 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
 | [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
 | [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install, licence |
+| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 1 | install |
 | [reslicer](../p/reslicer-digitakt/) (`reslicer-digitakt`) | 1 | version |
 | [Sidecar (Digitakt mod)](../p/sidecar-digitakt/) (`sidecar-digitakt`) | 1 | install |
 | [Supermodel REDUX](../p/supermodel-redux/) (`supermodel-redux`) | 1 | install |
@@ -109,6 +110,5 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [OT MODS (Hteah)](../p/ot-mods-hteah/) (`ot-mods-hteah`) | 0 | version |
 | [PassOS](../p/passos/) (`passos`) | 0 | install |
 | [PUNCH (OPL2-style FM percussion)](../p/punch/) (`punch`) | 0 | version |
-| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 0 | install |
 | [SY FM4](../p/sy-fm4/) (`sy-fm4`) | 0 | install |
 | [TRIG pages](../p/trig-pages/) (`trig-pages`) | 0 | version |

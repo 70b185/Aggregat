@@ -20,7 +20,7 @@ SITE = "https://70b185.github.io/Aggregat/"
 GH = "https://github.com/70b185/Aggregat"
 # a project in the mods list is a mod, whatever its repo calls itself (research notebook, custom OS, ...)
 IN_MODS = lambda p: (p.get("list") or {"mod": "mods", "loader": "mods"}.get(p["kind"], "")) == "mods" or "mods" in (p.get("also_lists") or [])
-KIND = {"mod": "Mod", "loader": "Loader", "emulator": "Emulator", "editor": "Editor",
+KIND = {"mod": "Mod", "loader": "Loader / platform", "emulator": "Emulator", "editor": "Editor",
         "tool": "Tool", "research": "Research", "library": "Library", "agent-skill": "Agent skill", "resource": "Resource",
         "request": "Request"}
 

@@ -37,6 +37,13 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
      alone in plain words: the weekly draft (`state/WEEKLY.md`) quotes it
    - the project became something else (a new name, another device, a tool that turned into a loader) -> rewrite its
      `summary`; ordinary news leaves the summary alone
+   - the diff touches the root README's first screen (the title, the opening paragraphs, a feature list, the list of
+     devices) -> do not stop at the diff: read that part of the README as a new reader would and compare it with
+     `summary`, `kind`, `brings`, `features` and `own_mods`. Correct what differs and set `described` to today. A
+     project that grows a little every day never "becomes something else" on one day; digikit was filed as an emulator
+     for two months after its README had begun to describe a platform
+   - a platform's module folder changed (a module added, removed or renamed) -> bring `own_mods` in line with the
+     folders, one row per module, with `tested` from what the module's own README or the test notes say
    - changed README of a mod -> also check its `features` list (the main things it does, a few short points in our own words) and update it, with `README (YYYY-MM-DD)` in `sources`
    - a changed entry with a line "fixes waiting for a unit" -> standing task: look in the diff for a unit result for
      those incidents (release notes, test logs, TESTING.md). If one shows the fix ran on a unit, set its
@@ -63,6 +70,14 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   installing (base OS, version, tested, install, features, licence), most starred first. Close five from the top in
   each run by reading the project's README again. When the README does not say, write that down (`tested: not-stated`,
   `license: not stated`, or a sentence in `notes`); never guess a value.
+- **Descriptions, every update run:** the second table of [`state/GAPS.md`](../state/GAPS.md) lists entries with dated
+  notes from eight or more days since their description was last compared with the project's README (`described`).
+  Read the README of the top three from the top, compare it with `summary`, `kind`, `brings`, `features` and
+  `own_mods`, correct what differs and set `described` to the day, also when nothing differed.
+- **Loaders and platforms:** the table in `catalog/MODS.md` and the tiles on the website are in alphabetical order
+  and show two counts (own mods, projects by others) and `brings`. Do not rank platforms by a count, in the lists or
+  in a post: the counts follow how a project is organised, not what it can do. Fill `brings` only from what a source
+  states.
 - **Audit, once a week:** `python3 scripts/audit_sample.py` draws 10 facts and 5 incidents. Read each against the
   source it cites and add a row to [`hardware/AUDIT.md`](../hardware/AUDIT.md) (the file says how); correct what
   differs in the same change. The totals show in `research/ECOSYSTEM-STATS.md`.

@@ -16,6 +16,13 @@
     <summary>A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI.</summary>
   </entry>
   <entry>
+    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions</title>
+    <link href="https://github.com/70b185/Aggregat/commit/91808414793e576451b323fb13d972ddd2952c39"/>
+    <id>https://70b185.github.io/Aggregat/#commit-91808414793e</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-21</title>
     <link href="https://github.com/70b185/Aggregat/commit/85d68695b56b9337576fa83e0b7a0027435f3423"/>
     <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
@@ -394,20 +401,6 @@
     <summary>A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing.</summary>
   </entry>
   <entry>
-    <title>Update 2026-12-08: 16 change reports folded, 1 revived, 1 added, I318-I320</title>
-    <link href="https://github.com/70b185/Aggregat/commit/efce2a8f040a1e1f3376b464ec9a643c57babec2"/>
-    <id>https://70b185.github.io/Aggregat/#commit-efce2a8f040a</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Static pages per entry and device; quieter change report and code search</title>
-    <link href="https://github.com/70b185/Aggregat/commit/e5c7a1888a7d780481a97e894701d8662bccd628"/>
-    <id>https://70b185.github.io/Aggregat/#commit-e5c7a1888a7d</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>
     <link href="https://github.com/70b185/Aggregat/commit/c928d0aaacd3111680e23f63f045128890070527"/>
     <id>https://70b185.github.io/Aggregat/#commit-c928d0aaacd3</id>
@@ -452,10 +445,19 @@
     <summary>Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.</summary>
   </entry>
   <entry>
-    <title>Update 2026-12-07: 12 change reports folded, 2 added, 1 moved, 1 ignored, 1 candidate, I315-I317, A141-A142</title>
-    <link href="https://github.com/70b185/Aggregat/commit/18c32755555f759709f0b23b0c7db5f98b30ef91"/>
-    <id>https://70b185.github.io/Aggregat/#commit-18c32755555f</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="update"/>
+    <title>New in the catalogue: WTB-03 Packer (Tool, Machinedrum)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=wtb-03-packer"/>
+    <id>https://70b185.github.io/Aggregat/#project-wtb-03-packer</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Monomachine FX and routing for Digitone II (DN2mod fork) (Mod, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=mnm-fx-routing-dn2"/>
+    <id>https://70b185.github.io/Aggregat/#project-mnm-fx-routing-dn2</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.</summary>
   </entry>
 </feed>

@@ -268,14 +268,30 @@ by_upd = lambda rows: sorted(rows, key=updated, reverse=True)
 BULK_UNTIL = "2026-11-03"
 cut_new = max(str(_dt.date.fromisoformat(str(checked)) - _dt.timedelta(days=7)), BULK_UNTIL)
 new = [p for p in real if p["status"] != "unverified" and found(p) > cut_new]
-cnt = {p["id"]: sum(1 for q in real if any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or []))
+# projects by other authors that install through the platform (the platform's own "<platform> mods" row is not one)
+cnt = {p["id"]: sum(1 for q in real if not q.get("_owner") and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or []))
        for p in inst}
-def loader_count(p):
-    """Catalogued mods that install through p; a platform with a counted library of its own shows that count first."""
-    lib = p.get("library")
+BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot when a mod fails", "web-builder": "builds in the browser",
+          "desktop-app": "desktop app", "emulator": "own emulator", "sdk": "SDK for mod authors", "tests": "automated tests for mods",
+          "profiling": "profiling and logs"}   # the same labels are in assets/mods.js and scripts/site_pages.py
+
+
+def own_count(p):
+    """The platform's own mods or modules: the count of its library when we counted one, else the ones listed here."""
+    lib, n = p.get("library"), len(p.get("own_mods") or [])
     if lib:
-        return f"{lib['modules']} in its library ({lib['counted']}); {cnt[p['id']]} catalogued here"
-    return cnt[p["id"]] or "-"
+        return f"{n} listed here ({lib['modules']} counted in its library on {lib['counted']})"
+    return n or "-"
+
+
+# catalogued projects that build on the platform's code or ship code from it, without installing through it
+LINEAGE = ("builds_on", "vendors", "fork_of", "port_of", "variant_of")
+built_on = {p["id"]: len({q["id"] for q in projects if any(x["type"] in LINEAGE and x["id"] == p["id"] for x in q.get("relations") or [])})
+            for p in projects}
+
+
+def brings(p):
+    return ", ".join(BRINGS[b] for b in p.get("brings") or []) or "-"
 
 
 mods = [GEN, "# Mods\n",
@@ -308,12 +324,18 @@ if new:
 else:
     mods.append("Nothing new.")
 mods.append("\n## Loaders and platforms\n\nThese do not change the sound themselves: they take your stock OS file "
-            "and the mods you pick and build the custom OS on your computer or in the browser.\n")
-mods.append("| Loader / platform | Devices | How it works | Mods listed here | Note | Tested | Updated | Links |\n"
-            "|---|---|---|---|---|---|---|---|")
-mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)} | {devs(p)} | {short(p, 150)} | {loader_count(p)} | "
-         f"{shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
-         for p in sorted(inst, key=lambda q: (-cnt[q["id"]], q["name"].lower()))]
+            "and the mods you pick and build the custom OS on your computer or in the browser, or load mods on the unit "
+            "after one flash. In alphabetical order. The two counts are not a ranking: a platform is more than its number "
+            "of mods, and the counts follow how each project is organised. *Own mods* are the mods or modules in the "
+            "platform's own repo; *By others* are catalogued projects in repos of their own that install through it; "
+            "*Code reused by* counts catalogued projects that build on its code or ship parts of it. "
+            "*Brings* names what the platform gives beside mods, as far as our sources state it; \"-\" means we have "
+            "not read it, not that there is nothing.\n")
+mods.append("| Loader / platform | Devices | How it works | Brings | Own mods | By others | Code reused by | Note | Tested | Updated | Links |\n"
+            "|---|---|---|---|---|---|---|---|---|---|---|")
+mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)} | {devs(p)} | {short(p, 150)} | {brings(p)} | {own_count(p)} | "
+         f"{cnt[p['id']] or '-'} | {built_on[p['id']] or '-'} | {shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
+         for p in sorted(inst, key=lambda q: q["name"].lower())]
 mods.append("\n## What is inside the collections\n\nSome entries bundle many mods or modules. These are the "
             "names their repos list; each collection still appears once in its device sections.\n")
 mods.append("| Collection | Devices | Contents |\n|---|---|---|")
@@ -346,7 +368,8 @@ dev = [GEN, "# Development tools\n",
        "research write-ups. Pair this with [hardware/](hardware/README.md), which collects the rules and device facts.\n",
        HEAD.format(c=checked), other.format(o=", ".join(v for k, v in names.items() if k != "dev"))]
 for title, kinds in SECT:
-    rows = [p for p in bylist["dev"] if p["kind"] in kinds]
+    # a platform that brings its own emulator (brings: [emulator], also_lists: [dev]) is listed under Emulators too
+    rows = [p for p in bylist["dev"] if p["kind"] in kinds or "emulator" in kinds and "emulator" in (p.get("brings") or [])]
     if rows:
         dev.append(f"\n## {title}\n")
         dev.append("| Project | Devices | What it is | Note | Version / OS | Links |\n|---|---|---|---|---|---|")

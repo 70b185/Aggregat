@@ -467,5 +467,8 @@ Read once, not checked by a second reader.
 - **Stock's own decompressor writes about 837 KB into the free heap between about 27 M and 49 M instructions** (DN2 `0x40136820..0x40136984`, DT2 `0x40138470..0x40138582`) before freeing it, so a write watch armed from boot over a later heap claim reports false overlaps. `[emu]`
 - **Euclid FREEZE TRACK** (EUC knob turned down with FUNC held) writes the generated pattern into the track as ordinary trigs and clears every other step; it does not touch the clipboard UNDO CLEAR reads. SAVE PROJECT writes the live pattern regardless of the project's changed byte (DT2 `0x4099d5c6`, DN2 `0x405ce89a`, ST `0x40653442`), which only LOAD PROJECT's prompt reads. `[emu]`
 
+## Project RAM slot numbers over SysEx (DT2 OS 1.16, Digitakt OS 1.53; Digitakt Sample Manager, 2026-09/12) {dt-sample-manager-1221}
+- **The Digitakt II's RAM reply uses internal numbers 1 to 1023; multiples of 128 are reserved for OFF,** so the 1,016 usable slots map to A001..H127 (8 banks of 127). The original Digitakt has 127 slots. Folder names on the +Drive listing are Windows-1252. Checked on both units by the tool's author (2026-09-24/25). `[hw]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

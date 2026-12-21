@@ -2,20 +2,20 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-20
+Data last verified: 2026-12-21
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | main (2026-12-20): a RAM bridge that reads and writes the sequencer fields beyond trigs and locks (accent, slide, swing, scale, note length, tempo) on Machinedrum UW 1.63 and Monomachine 1.32b, documented in doc/md_mm_ram_fields.md. Before: main (2026-12-18): skins can set the Machinedrum and Monomachine LCD colours. Before: mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI; Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
+| **ModuleDrum** (K-X420) | emulator | - | v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27) | v1.6.1 | 2026-12-20 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 (tag, 2026-12-19): a Sounds mode tile and a Track Edit icon for MPC Plugin SDK 1.2. Before: v1.0.5 (tag, 2026-11-12) | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule) |
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20); Machinedrum running MDX X.20 | - | 2026-12-19 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20); Machinedrum running MDX X.20 | - | 2026-12-20 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
 | **murdenihcam USR machines** (murdenihcam) | mod | - | main (2026-12-14): two new machines, SMP-CO[PY] and RAM-B[EAT] R[EPEAT]; SMP-SL v0.7 (RAND, PLAY with ONCE, no decay knob) and SMP-ST v0.8 (LOOP knob); CPU now stated as a share of the DSP per track from the MDS 1.1 certification. Before: main (2026-11-15): RAM-GR 0.5; MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
 | **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-08), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
 | **WTB-03 Packer** (minimal3734) | tool | - | untagged (3ee5849, 2026-12-04); Machinedrum running MDX X.20 with the MDS user machine WTB-03 | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
-| **ModuleDrum** (K-X420) | emulator | - | v1.5.0 (tag, 2026-11-27) | v1.5.0 | 2026-11-27 | [repo](https://github.com/K-X420/ModuleDrum) |
-| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.10 | 2026-11-27 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
 | **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 (2026-11-25) | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
 | **C7** (sata1000000) | editor | - | v1.0.0 (tag, 2026-11-24): out of beta | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder; Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you) | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
@@ -169,7 +169,7 @@ Chip-level Machinedrum emulation as a DAW plug-in that runs the user's own OS an
 
 _Related: fork of `monomodule` (README); cites `elektron-firmware-tool` (README credits) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, tag v1.5.0, README (2026-11-28)_
+_Sources: GitHub search 2026-11-02, README, tag v1.5.0, README (2026-11-28), README (v1.6.1; read 2026-12-21)_
 
 ### Machinemodule for MPC OS
 
@@ -323,7 +323,7 @@ Mobile-first web page (German UI) that loads MDS user machines onto a Machinedru
 
 _Related: mod for `mdx` (README: loads user machines on MDX X.20); bundles `murdenihcam-usr-machines` (CREDITS: 13 murdenihcam machines in the library) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-17, README (2026-11-17), CREDITS.md, README, CREDITS.md, machines/jmamma/README.md (2026-11-20), README, CREDITS.md, machines/minimal/ (2026-11-21), README, CREDITS.md, machines/minimal/RVB-MR.md (2026-11-22), README.md, CREDITS.md, machines/*/NOTICE.md (read 2026-12-20)_
+_Sources: GitHub search 2026-11-17, README (2026-11-17), CREDITS.md, README, CREDITS.md, machines/jmamma/README.md (2026-11-20), README, CREDITS.md, machines/minimal/ (2026-11-21), README, CREDITS.md, machines/minimal/RVB-MR.md (2026-11-22), README.md, CREDITS.md, machines/*/NOTICE.md (read 2026-12-20), README.md, machines/minimal/README.md (read 2026-12-21)_
 
 ### WTB-03 Packer
 
@@ -349,4 +349,4 @@ _Sources: state/NEW.md 2026-11-14, README (2026-11-13)_
 
 Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower.
 
-_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27)_
+_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21)_

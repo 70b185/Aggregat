@@ -3548,6 +3548,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[emu]` {digikit-1220}
 - **Rule:** C11
 
+### I352. FASCIA was silent after flashing until the Digitone was powered off and on (RIFT v0.62 test builds, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.62-t4 and t6 test builds, reproduced on a unit, 2026-12-20
+- **Seen:** right after the update, FASCIA voices could stay silent; after one power cycle they played.
+- **Cause:** per the release notes, the update's own restart seems to leave the DSP running the firmware from before the update.
+- **Fix:** none yet; the notes tell users to power off and on once after flashing, and 0.62-t7 is to check for it.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** function
+- **Evidence:** `[hw]` {dn2-rift-1221}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

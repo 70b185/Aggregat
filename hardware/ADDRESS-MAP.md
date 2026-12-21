@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-20, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (165 addresses)
 
@@ -997,7 +997,7 @@ Data checked 2026-12-20, research snapshot `f5ead08ffe21`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (754 addresses)
+## Digitone II (756 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1338,6 +1338,7 @@ Data checked 2026-12-20, research snapshot `f5ead08ffe21`.
 | `0x400734b2` | [doc] [emu] [digitone-2.md:328](../hardware/devices/digitone-2.md#L328) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
 | `0x4007395a` | [doc] [emu] [digitone-2.md:328](../hardware/devices/digitone-2.md#L328) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
 | `0x4007e020` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture |
+| `0x4008cd5c` | [doc] [digitone-2.md:381](../hardware/devices/digitone-2.md#L381) OS 1.11 to 1.12: what moved (2026-12-20) |
 | `0x400987a2` | [doc] [memory-maps.md:97](../hardware/common/memory-maps.md#L97) Details per device |
 | `0x4009ac5c` | [doc] [digitone-2-internals.md:287](../hardware/devices/digitone-2-internals.md#L287) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
 | `0x4009b3bc` | [doc] [digitone-2-internals.md:286](../hardware/devices/digitone-2-internals.md#L286) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
@@ -1523,6 +1524,7 @@ Data checked 2026-12-20, research snapshot `f5ead08ffe21`.
 | `0x401f7c04` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x401f7d42` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x401f83a4` | [doc] [digitone-2-machines-sampler-sharc.md:16](../hardware/devices/digitone-2-machines-sampler-sharc.md#L16) A. Adding machines (elekloader machines-dn2, OS 1.12 only)<br>[doc] [digitone-2.md:81](../hardware/devices/digitone-2.md#L81) Parameter table details (OS 1.12; dn2-cfw `docs/parameter-table-growth.md`) |
+| `0x401f83d8` | [doc] [digitone-2.md:381](../hardware/devices/digitone-2.md#L381) OS 1.11 to 1.12: what moved (2026-12-20) |
 | `0x40200000` | [hw] [digitone-2-internals.md:92](../hardware/devices/digitone-2-internals.md#L92) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-internals.md:293](../hardware/devices/digitone-2-internals.md#L293) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x402004d8` | [emu] [digitone-2.md:270](../hardware/devices/digitone-2.md#L270) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x402008c4` | [emu] [digitone-2-internals.md:320](../hardware/devices/digitone-2-internals.md#L320) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |

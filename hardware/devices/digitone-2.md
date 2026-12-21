@@ -377,5 +377,10 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **RIFT's calibration build reads stock RAM:** the TIMING reply (sample link 13, command 40) carries each voice slot's first byte of the 153-byte block that stock's delivery `0x4002549c` copies from the sound, read at `0x8000487C + 153 t` on every reply. The project notes that a stock address is now part of the reply. OS 1.11. `[doc]`
 - **v0.62-t1 LEAN halves FASCIA's cost a voice:** each mode's frequency every block, drift and decay for a quarter of the modes a block, and full blocks on a strike, retune, MORPH or driven exciter. The vibraphone ring drops from about 40,000 to 25,300 cycles and the strike from 72,100 to 55,200, within 0.8 to 1.6 dB log-spectral of v0.61. Emulator figures. `[emu]`
 
+## OS 1.11 to 1.12: what moved (2026-12-20) {dn2-skill-1221} {dn2mk2-1221}
+- **OS 1.12 keeps sections 2, 4, 7 and 8 byte-identical to 1.11, so the DSP program and every SHARC address are unchanged.** Section 3 (the ColdFire OS) is a relink, 3,192,192 to 3,196,288 bytes, BSS +0x1000 and the DMA alias +0x8000: code below `0x4008cd5c` kept its addresses, later code, the data tables and RAM moved. The parameter table holds the same 320 records at a new address (`0x401f83d8`). The digitone-2-modding-skill publishes a translation table of the addresses it uses; port by aligned disassembly, and never copy patch bytes across releases. `[doc]`
+- **After an update, the DSP can keep running the previous firmware until a power cycle** (RIFT test builds, reproduced on a unit; I352). Power the unit off and on once after flashing before you judge a DSP change. `[hw]`
+- **Moving a heavy machine's working memory into the DSP's L1 halves its worst block** (dn2mk2 v1.13: TRX-CY 39,000 to 18,000 cycles, TRX-CP 37,000 to 12,000, bit-identical output). Gate figures, not measured on a unit. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

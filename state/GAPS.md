@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1132 of 1272 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1132 of 1272 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -44,13 +44,13 @@ As of 2026-12-20: 212 entries in the mods list (without unreachable repos, unver
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
+| [digigrain](../p/digigrain/) (`digigrain`) | 7 | version, licence |
 | [DigiRust](../p/digirust/) (`digirust`) | 7 | install |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
 | [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
 | [model27](../p/model27/) (`model27`) | 7 | install |
 | [murdenihcam USR machines](../p/murdenihcam-usr-machines/) (`murdenihcam-usr-machines`) | 7 | install |
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
-| [digigrain](../p/digigrain/) (`digigrain`) | 6 | version, licence |
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
 | [Octaplay](../p/octaplay/) (`octaplay`) | 5 | version |

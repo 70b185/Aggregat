@@ -24,7 +24,7 @@ OUT = ROOT / "p"
 DEV_OUT = ROOT / "d"
 # a project in the mods list is a mod, whatever its repo calls itself (research notebook, custom OS, ...)
 IN_MODS = lambda p: (p.get("list") or {"mod": "mods", "loader": "mods"}.get(p["kind"], "")) == "mods" or "mods" in (p.get("also_lists") or [])
-KIND = {"mod": "Mod", "loader": "Mod loader", "emulator": "Emulator", "editor": "Editor",
+KIND = {"mod": "Mod", "loader": "Loader / platform", "emulator": "Emulator", "editor": "Editor",
         "tool": "Tool", "research": "Research", "library": "Library", "agent-skill": "Agent skill", "resource": "Resource",
         "request": "Request"}
 TESTED = {"unit": "tested on a unit", "partly": "partly tested on a unit", "emulator": "emulator only",
@@ -111,6 +111,11 @@ def quiet(p):
     return f"no push since {d[:7]}" if d and days >= 90 and p["status"] in IN_PROGRESS else ""
 
 
+BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot when a mod fails", "web-builder": "builds in the browser",
+          "desktop-app": "desktop app", "emulator": "own emulator", "sdk": "SDK for mod authors", "tests": "automated tests for mods",
+          "profiling": "profiling and logs"}   # as in scripts/build.py
+
+
 def entry_page(p, devs, by_id):
     pid = p["id"]
     is_mod = IN_MODS(p) and p["kind"] != "loader"
@@ -149,6 +154,8 @@ def entry_page(p, devs, by_id):
             f'<p><a class="go" href="../../?p={escape(pid)}">Open in the catalogue</a>'
             + (f'<a class="go" href="{escape(p["repo"])}" rel="nofollow">Project page</a>' if p.get("repo") else "") + "</p>",
             "<dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"]
+    if p.get("brings"):
+        body += ["<p>Beside its mods it brings: " + escape(", ".join(BRINGS[b] for b in p["brings"])) + ".</p>"]
     if p.get("features"):
         body += ["<h2>What it does</h2>", "<ul>" + "".join(f"<li>{escape(f)}</li>" for f in p["features"]) + "</ul>"]
     if p.get("library"):

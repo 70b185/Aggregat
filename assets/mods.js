@@ -107,10 +107,17 @@
     const total = catalogue(D, S.all).length;
 
     const loaderCount = id => catalogue(D, S.all).filter(p => (hosts[p.id] || []).includes(id)).length;
+    // what a tile says: the platform's own mods and the catalogued projects by others, never one bare number
+    const othersCount = id => catalogue(D, S.all).filter(p => !p.platform && (hosts[p.id] || []).includes(id)).length;
+    const BRINGS = {"hot-load": "no new flash per mod", "safe-boot": "safe boot", "web-builder": "browser builder", "desktop-app": "desktop app",
+      "emulator": "emulator", "sdk": "SDK", "tests": "tests", "profiling": "profiling"};   // long labels: scripts/build.py
+    const tileCount = l => { const o = Math.max(lib(l) ? lib(l).modules : 0, own(l).length), x = othersCount(l.id);
+      return [o ? `${o} own` : "", x ? `${x} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
+    const tileBrings = l => list(l.brings).map(b => BRINGS[b] || b).join(" · ");
     // the picker lists platforms with catalogued mods for the chosen devices; the chosen one always stays visible,
     // so a device filter can never hide the way back. Platforms whose mods are not catalogued one by one get a line.
     const ls = loaders.filter(l => l.id === S.via || (loaderCount(l.id) && ctx.devOk(list(l.devices))))
-      .sort((a, b) => loaderCount(b.id) - loaderCount(a.id) || a.name.localeCompare(b.name));
+      .sort((a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"}));   // by name: the counts are no ranking
     const quiet = loaders.filter(l => !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)));
     const devSummary = l => { const ds = list(l.devices).map(d => (ctx.devName[d] || d).replace(/ \(.*\)$/, ""));
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
@@ -150,7 +157,7 @@
       <h2 class="md-h">Loaders and platforms <span>pick one to see its mods</span></h2>
       <div class="md-loaders">
         ${ls.map(l => `<button class="md-ld${S.via === l.id ? " on" : ""}" data-v="${esc(l.id)}" title="${esc(l.summary || short(l.notes, 220))}">
-          <b>${esc(short(l.name, 48))}</b><span>${lib(l) ? `${lib(l).modules} in its library, ${loaderCount(l.id)} listed here` : `${loaderCount(l.id)} ${loaderCount(l.id) === 1 ? "mod" : "mods"}`} · ${esc(devSummary(l))}</span></button>`).join("")}
+          <b>${esc(short(l.name, 48))}</b><span>${tileCount(l)} · ${esc(devSummary(l))}</span>${tileBrings(l) ? `<span>${esc(tileBrings(l))}</span>` : ""}</button>`).join("")}
       </div>
       ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}
         (their mods are not catalogued one by one; see each page)</p>` : ""}

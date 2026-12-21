@@ -223,9 +223,9 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **digikit** (emulator, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as …) https://github.com/ElekLabs/digikit
 - **Elektron Emu** (emulator, tested: not stated, base OS one OS version per machine (named in each plug-in's …) https://github.com/xerydian/elektron-emu
 - **Elektron Emu (joshklomp)** (emulator, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
+- **digikit** (loader, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as …) https://github.com/ElekLabs/digikit
 - **digimod (Digitakt II mod builder)** (loader, tested: partly, base OS Digitakt II OS 1.16) https://github.com/endlea/digimod
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
 - **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk

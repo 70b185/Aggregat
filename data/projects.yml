@@ -39,6 +39,14 @@
 #                  as ONE mod entry "<name> mods" (one entry per repo, like any collection), installed via it; picking
 #                  the loader on the website shows that entry, and its contents list each mod.
 #                  A mod that lives in a repo of its own gets an entry with `mod_for` instead.
+#   brings         loaders and platforms, optional: what the platform gives beside its mods, from a fixed list, only
+#                  what our sources state: hot-load (mods are added without a new flash) | safe-boot (the unit starts
+#                  without mods when one fails) | web-builder (builds or patches in the browser) | desktop-app |
+#                  emulator (its own emulator; with also_lists: [dev] it is listed under Emulators too) | sdk (headers
+#                  or a kit for mod authors) | tests (automated tests that mods must pass) | profiling (load, logs,
+#                  traces). An empty list is not a verdict: it means we have not read it.
+#   described      optional: YYYY-MM-DD when summary, kind and brings were last compared with the project's own README.
+#                  state/GAPS.md lists the entries with many dated notes since then (docs/UPDATING.md).
 #   install        optional: how a user installs it, when no mod_for relation says so
 #   features       mods: the main things the mod does, a few short points in our own words, read from its README
 #                  (with "README (YYYY-MM-DD)" in sources); when the README changes, the daily update rereads it
@@ -66,6 +74,7 @@ projects:
     summary: "A mod loader that builds a custom OS from your own stock file and the mods you pick in its shop, with a core for each supported device."
     author: pina (irpina)
     kind: loader
+    brings: [web-builder, sdk]
     devices: [digitakt, digitone, digitakt-2, digitone-2, octatrack, model-cycles, model-samples, analog-rytm, analog-four-keys]
     repo: https://github.com/elekloader/elekloader
     license: "GPL-2.0-or-later"
@@ -292,6 +301,7 @@ projects:
     summary: "A modular firmware builder (formerly Octamod) with a module library and bases for the Octatrack, Analog Rytm, Digitakt, Digitone and more."
     author: "not named in sources (SDK repo owner repeat98)"
     kind: loader
+    brings: [web-builder, sdk, tests]
     devices: [digitakt, digitone, digitakt-2, analog-rytm, octatrack, model-cycles, analog-four-keys]
     repo: https://github.com/repeat98/modwerk
     license: "GPL-3.0-or-later by default; backend (since 2026-10-09) and owner workflows and tools (since 2026-10-25) Elastic-2.0; SDK modules keep their own licences (MIT, GPL-2.0-or-later, GPL-2.0-only and others); GitHub shows NOASSERTION"
@@ -2145,39 +2155,72 @@ projects:
   # ---------------------------------------------------------------- Digitakt II / Digitone II
   - id: digikit
     name: digikit
-    summary: "A Rust emulator that runs the main and DSP firmware of the Digitakt II, Digitone II and Syntakt together, with a patch toolchain."
+    summary: "A mod platform for the Digitakt II, Digitone II and Syntakt: flash a small runtime once, then load modules from the card; with an emulator and an SDK."
     author: "Em D (GitHub m-dwyer); develops in the ElekLabs organisation repo"
-    kind: emulator
+    kind: loader
+    also_lists: [dev]
+    brings: [hot-load, safe-boot, web-builder, desktop-app, emulator, sdk, tests, profiling]
+    described: "2026-12-21"
     devices: [digitakt-2, digitone-2, syntakt]
     repo: https://github.com/ElekLabs/digikit
     license: "AGPL-3.0-or-later with extra terms"
     links:
       earlier_repo: https://github.com/m-dwyer/digikit
     status: wip
-    contains: "modules (README table, 2026-11-09): PLUCK (plucked-string machine), Frequency shifter (FX), bootscreen (loadable boot screens, .dkbs); 2026-11-10 also Overdrive curves (core adapter) and TB303 (run-time machine, DT2); plus the digikit runtime they load through"
+    install: "eleklabs.github.io/digikit (Chrome or Edge): patch your own stock .syx on the Firmware page and flash it over USB once; then install modules on the Transfer page or from the desktop workbench, with no new flash"
+    features:
+      - "a small runtime patched into your own stock OS once; machines, effects and tools then load from the card as modules, without a restart"
+      - "on the device: a DIGIKIT menu with module list, health and memory pages; up to 3 effects of your own as send or insert"
+      - "boot-loop protection (starts without modules after two failed boots) and a safe mode (hold RECORD at power-on)"
+      - "sample pools and sample playback for modules on all three devices"
+      - "a workbench (desktop app and web site) that patches and flashes firmware, transfers modules and samples and shows scope, spectrum and load"
+      - "an emulator that runs the real main and DSP firmware of all three devices, for testing before a flash (DSP slower than real time)"
+      - "a module SDK with templates, conformance tests for machines and effects, and A/B listening previews"
+      - "remote control and debugging over USB: keys, event log, memory, traces, span timings and instruction counts"
+      - "a large automated test suite in three levels (unit, integration, firmware on the emulator) with coverage reports"
     tested: partly
-    tested_note: "2026-12-17: findings 200 to 203, 207 and 208 are static studies (a second agent re-read the bytes for the items marked verified); no device or emulator run backs them. 2026-12-15/16 (Syntakt handover): the 64 MiB peer heap, the peer link and event channel, fast sample loading (an 80 s sample in about 14 s) and the machines service are hardware-proven on a Syntakt; a shot overlay page and wave page were checked on a real Syntakt on 2026-12-16 (not merged). 2026-12-04 (finding 183): the SMP click (sample picker) for SHOT on the Syntakt passed its device test once in the Syntakt 1.42 emulator only; no unit run. 2026-12-01: README says digikit has run on a real Digitakt II and Digitone II; all Syntakt voice-CPU (peer) audio is emulator or host only, hardware is a later step. README (2026-11-10): digikit has run on a real Digitakt II (OS 1.17: runtime, PLUCK, bootscreen per finding 117); the Digitone II only in the emulator; Frequency shifter, Overdrive curves and TB303 emulator only. 2026-11-11: Fast USB (a vendor bulk interface) ran on a Digitone II (OS 1.12) and a Digitakt II (OS 1.17) after a fix found on the DN2 (I70); 2026-11-11 also from USB AUDIO/MIDI mode by a take-over, with throughput ceilings measured on both units (findings 123-124). 2026-11-21: the first digikit images ran on a Syntakt (OS 1.42): the section 7 packer alone and the full set with runtime, menu and store, after fixes for a logo hang (I183), a frozen MODULES page (I181) and a store beyond the card (I182); a content module (digikit/remote) ran from the store on the unit; a SHARC calibration ran on a DN2 unit (finding 157). 2026-11-26: a development image with runtime 0.13.2 and the debug module ran a stock-Delay reference capture on a physical Digitakt II (OS 1.17) over USB audio, matching the emulator within 1.56 ms echo spacing. 2026-11-29: the USB target test of the Ascend send effect passed all 10 checks on a physical Digitone II (OS 1.12): it saved the owner's project, made a test project, captured dry and wet over USB audio and loaded the original back"
+    tested_note: "2026-12-21 (README): digikit has run on a real Syntakt, Digitakt II and Digitone II; how far each module went is in its own row. 2026-12-17: findings 200 to 203, 207 and 208 are static studies (a second agent re-read the bytes for the items marked verified); no device or emulator run backs them. 2026-12-15/16 (Syntakt handover): the 64 MiB peer heap, the peer link and event channel, fast sample loading (an 80 s sample in about 14 s) and the machines service are hardware-proven on a Syntakt; a shot overlay page and wave page were checked on a real Syntakt on 2026-12-16 (not merged). 2026-12-04 (finding 183): the SMP click (sample picker) for SHOT on the Syntakt passed its device test once in the Syntakt 1.42 emulator only; no unit run. 2026-12-01: README says digikit has run on a real Digitakt II and Digitone II; all Syntakt voice-CPU (peer) audio is emulator or host only, hardware is a later step. README (2026-11-10): digikit has run on a real Digitakt II (OS 1.17: runtime, PLUCK, bootscreen per finding 117); the Digitone II only in the emulator; Frequency shifter, Overdrive curves and TB303 emulator only. 2026-11-11: Fast USB (a vendor bulk interface) ran on a Digitone II (OS 1.12) and a Digitakt II (OS 1.17) after a fix found on the DN2 (I70); 2026-11-11 also from USB AUDIO/MIDI mode by a take-over, with throughput ceilings measured on both units (findings 123-124). 2026-11-21: the first digikit images ran on a Syntakt (OS 1.42): the section 7 packer alone and the full set with runtime, menu and store, after fixes for a logo hang (I183), a frozen MODULES page (I181) and a store beyond the card (I182); a content module (digikit/remote) ran from the store on the unit; a SHARC calibration ran on a DN2 unit (finding 157). 2026-11-26: a development image with runtime 0.13.2 and the debug module ran a stock-Delay reference capture on a physical Digitakt II (OS 1.17) over USB audio, matching the emulator within 1.56 ms echo spacing. 2026-11-29: the USB target test of the Ascend send effect passed all 10 checks on a physical Digitone II (OS 1.12): it saved the owner's project, made a test project, captured dry and wet over USB audio and loaded the original back"
     base_os: "Digitakt II target 1.17 (emulator also runs 1.16 as default file; 1.15C kept for old analysis); Digitone II target 1.12 (also runs 1.11 as default file; 1.10E kept for old analysis); Syntakt 1.42 (emulator since 2026-11-18, first unit flashes 2026-11-19/20)"
     version: null
     last_activity: "2026-12-21"
     own_mods:
-    - {name: "PLUCK", path: "modules/machine/digikit/pluck", tested: "unit", note: "Digitakt II, OS 1.17; Digitone II emulator only", what: "Plucked-string synth machine (decay, pick position, brightness, colour), loaded at run time"}
-    - {name: "Frequency shifter", path: "modules/fx/digikit/freqshift", tested: "emulator", note: "2026-11-26: SPREAD, DRIFT, RATE and FDBK added, rig and emulator only (no unit run); about 5,400-6,800 rig instructions per steady 32-sample block on a send; a kit saved with the one-knob prototype can open with a nonzero SPREAD (turn it to 0)", what: "Shifts every frequency by the same number of Hz, as a send effect or master insert; SPREAD splits the shift between left and right (up to 8 Hz), DRIFT and RATE move it slowly with a triangle, FDBK feeds the shifted signal back after 55 ms"}
-    - {name: "bootscreen", tested: "unit", note: "one Digitakt II 1.17 (finding 117); Digitone II emulator only", what: "Loadable boot screens (.dkbs files) in place of the stock intro"}
-    - {name: "Overdrive curves", path: "image-modules/fixes/overdrive", tested: "emulator", note: "deleted from the repo 2026-11-24 (the overdrive-tracks patch set is gone too); Digitakt II 1.17, patched into the image; SHARC emulator only", what: "OVR ROUTING becomes OVR TYPE: pre or post times eight curves (stock, TNH4, HARD, SOFT, TUBE, FOLD, FUZZ, SQR), and the top of the OVERDRIVE range drives harder"}
+    - {name: "PLUCK", path: "modules/machine/digikit/pluck", devices: [digitakt-2, digitone-2], tested: "unit", note: "Digitakt II, OS 1.17; Digitone II emulator only", what: "Plucked-string synth machine (decay, pick position, brightness, colour), loaded at run time"}
+    - {name: "Frequency shifter", path: "modules/fx/digikit/freqshift", devices: [digitakt-2, digitone-2], tested: "emulator", note: "2026-11-26: SPREAD, DRIFT, RATE and FDBK added, rig and emulator only (no unit run); about 5,400-6,800 rig instructions per steady 32-sample block on a send; a kit saved with the one-knob prototype can open with a nonzero SPREAD (turn it to 0)", what: "Shifts every frequency by the same number of Hz, as a send effect or master insert; SPREAD splits the shift between left and right (up to 8 Hz), DRIFT and RATE move it slowly with a triangle, FDBK feeds the shifted signal back after 55 ms"}
+    - {name: "bootscreen", path: "modules/tool/tools/bootscreen", devices: [digitakt-2, digitone-2], tested: "unit", note: "one Digitakt II 1.17 (finding 117); Digitone II emulator only", what: "Loadable boot screens (.dkbs files) in place of the stock intro"}
     - {name: "Fast USB", path: "modules/tool/digikit/usb-fast", tested: "unit", note: "2026-11-16: speed round on a DN2 and a DT2 (finding 134, every file hash-checked): sample packs 3.56 / 3.07 MB/s, a 9.8 MB file 4.37 / 4.13 MB/s; 2026-11-14: the take-over from USB AUDIO/MIDI was deleted after I80; in USB AUDIO/MIDI mode an added bulk OUT endpoint (core/usb-bulk-audio, interface 5 on EP2 OUT, replies over SysEx, optional patch set device-audio-bulk) ran on a DN2 and a DT2 on 2026-11-13; Windows stays on SysEx. Earlier: Digitone II 1.12 and Digitakt II 1.17, 2026-11-11; from USB AUDIO/MIDI mode through a take-over to USB MIDI and back (hardware handover); in the standard device patch set since 2026-11-11, on the DT2 with a fast +Drive close; the take-over from USB AUDIO/MIDI lost a Digitakt II from USB until a power cycle in cycle 5 of 20 and, with a hold and PHY fix, cycle 11 (I80), so since 2026-11-13 it is off by default: a unit in USB AUDIO/MIDI stays on SysEx, and USB MIDI mode was fully reliable; 2026-11-18: core/usb-bulk-audio is in the default device patch sets", what: "Sends samples to the unit over an added USB bulk interface instead of SysEx: an 8 MB file at 3.9 MB/s on a Digitone II against 0.68 MB/s over SysEx; falls back to SysEx when the link fails"}
     - {name: "TB303", path: "modules/machine/tom/tb303", devices: [digitakt-2], tested: "emulator", note: "checked against a Python model on the emulated SHARC; about 8,000 SHARC instructions per 32-sample block", what: "Run-time machine porting the Open303 bass-line synth (MIT)"}
-    - {name: "LFO shapes 1", path: "modules/lfo-shape/digikit/lfo_shapes_1", tested: "emulator", note: "runtime 0.9.0, DT2 1.17 and DN2 1.12; lfo:report OK in the emulator (2026-11-18)", what: "Seven extra LFO waves (STP4, PULS, HSIN, ABSN, SOFT, DUCK, WOBL), named and drawn on the MOD page"}
-    - {name: "Track manager", path: "modules/tool/digikit/track-manager", tested: "emulator", note: "2026-11-21: host tests only; the device test on DT2 and DN2 is pending; 2026-11-22: its device test runs in the emulator on DT2 and DN2 (name saved and kept over a restart; device-test ledger)", what: "Names the tracks in a SETTINGS screen and shows the active track's name while TRK + YES is held"}
+    - {name: "LFO shapes 1", path: "modules/lfo-shape/digikit/lfo_shapes_1", devices: [digitakt-2, digitone-2], tested: "emulator", note: "runtime 0.9.0, DT2 1.17 and DN2 1.12; lfo:report OK in the emulator (2026-11-18)", what: "Seven extra LFO waves (STP4, PULS, HSIN, ABSN, SOFT, DUCK, WOBL), named and drawn on the MOD page"}
+    - {name: "Track manager", path: "modules/tool/digikit/track-manager", devices: [digitakt-2, digitone-2], tested: "emulator", note: "2026-11-21: host tests only; the device test on DT2 and DN2 is pending; 2026-11-22: its device test runs in the emulator on DT2 and DN2 (name saved and kept over a restart; device-test ledger)", what: "Names the tracks in a SETTINGS screen and shows the active track's name while TRK + YES is held"}
     - {name: "Ascend", path: "modules/fx/digikit/ascend", devices: [digitakt-2, digitone-2], tested: "unit", note: "added 2026-11-28; 2026-11-29: the USB target test (dry and wet capture over USB audio, 10 checks) passed on one Digitone II, OS 1.12; Digitakt II emulator and rig only", what: "Barber-pole phaser send effect whose notches keep rising or falling: RATE, DIR (down or up), DENS, DEPTH and MIX"}
     - {name: "Project manager", path: "modules/tool/digikit/project-manager", devices: [digitakt-2, digitone-2], tested: "not-stated", note: "added 2026-11-28; host tests of the page and handler only, no unit run; installing it turns on per-project settings for every module", what: "Read-only project view: SETTINGS > PROJECT shows the slot, name and digikit save status; a Workbench page lists the projects with their modules and saved settings and can save .dkp files"}
+    - {name: "SHOT", path: "modules/machine/digikit/shot", tested: "partly", note: "module.toml (2026-12-21): DT2 1.17, DN2 1.12 and Syntakt 1.42, all experimental; 2026-12-15/16: fast sample loading and the machines service ran on a Syntakt unit, an overlay page and a wave page were checked on a Syntakt (not merged); on the Syntakt the SMP click passed in the emulator only (finding 183)", what: "Sample machine: plays a sample from the module's pool per note, with start, end, reverse, loop and pitch; stereo on the Digitakt II and Digitone II, mono on the Syntakt's voice CPU"}
+    - {name: "Phase Dist", path: "modules/machine/fadedlimes/pd", author: "fadedlimes", devices: [digitakt-2, digitone-2], tested: "emulator", note: "module README (2026-12-21): experimental, emulator only", what: "Phase-distortion machine: one control bends the phase a sine is read through, from saw to pulse to a resonant formant"}
+    - {name: "Bass Drum", path: "modules/machine/fadedlimes/bd", author: "fadedlimes", devices: [digitakt-2, digitone-2], tested: "emulator", note: "module README (2026-12-21): experimental, emulator only", what: "FM bass drum machine: a decaying modulator turns a clang into a sine while the carrier drops in pitch"}
+    - {name: "Analog", path: "modules/machine/fadedlimes/analog", author: "fadedlimes", devices: [digitakt-2, digitone-2], tested: "emulator", note: "module README (2026-12-21): experimental, emulator only", what: "Subtractive machine: two detuned saws, a wave morph, a sub and a wave folder into the track filter"}
+    - {name: "Mantra", path: "modules/tool/digikit/mantra", tested: "emulator", note: "docs/HARDWARE-CHECKS.md (2026-12-21): device tests pass on the Digitakt II and Digitone II emulations; the checks on units, and any sound on the Syntakt, are still open", what: "Generative rests: per track a generator (spiral, gravity) decides which programmed steps play in each pass"}
+    - {name: "Track solo", path: "modules/tool/digikit/track-solo", tested: "emulator", note: "docs/HARDWARE-CHECKS.md (2026-12-21) lists its unit checks for all three devices as still to run", what: "Solo tracks: hold NO and press a track key, and the other tracks play no trigs"}
+    - {name: "Remote control", path: "modules/tool/digikit/remote", tested: "unit", note: "ran from the store on a Syntakt unit, 2026-11-21 (finding 154); Digitakt II and Digitone II not stated", what: "Developer tool: presses keys and turns encoders from a computer over USB MIDI"}
+    - {name: "Debug log", path: "modules/tool/digikit/debug", tested: "unit", note: "2026-11-26: used for a reference capture on a physical Digitakt II (OS 1.17); other devices not stated", what: "Developer tool: keeps the runtime's event log and span timings for a computer to read, sets log levels and reads memory"}
+    - {name: "Probe collector", path: "modules/tool/digikit/probe", devices: [digitakt-2, digitone-2], tested: "not-stated", note: "module.toml (2026-12-21): experimental on DT2 1.17 and DN2 1.12; the sources read do not say where this module itself ran", what: "Developer tool: collects the words a DSP probe module sends each block and hands them to a computer over USB MIDI"}
     notes: >
-      Native Rust emulator that runs the ColdFire and SHARC+ firmware together, with front panel, display and audio,
-      plus a web panel (WASM core), a Tauri desktop app, the patch toolchain "patchkit" (applies modules to the user's
-      own .syx), a headless scenario runner with pinned PCM hashes, a control socket for patch injection and
-      DSP/ColdFire analysis databases with Ghidra tooling. README caveats: the DSP "does not run in real time yet", the
-      browser host is parked on branch wip/browser-host, "no patched firmware has been installed on a device", and
-      recovery via the bootstrap menu is "not tested on hardware". patchkit refuses to change sections 2, 4 and 8.
+      A platform for mods on the Digitakt II (OS 1.17), Digitone II (OS 1.12) and Syntakt (OS 1.42, digital side only).
+      patchkit patches a small runtime into the user's own stock .syx; after that one flash, machines, effects and tools
+      load from the card as modules (.dkm) and services (.dks), sent by the workbench (a Tauri desktop app, and a web
+      site that also patches and flashes). Around it: a native Rust emulator that runs the ColdFire and SHARC+ firmware
+      together with front panel, display and audio; a module SDK with templates, a SHARC-only test rig and conformance
+      tests; telemetry (event log, spans, instruction profiles); DSP and ColdFire analysis tooling. The README
+      (2026-12-21, a1e4911) calls digikit experimental until 1.0.0, says it has run on a real Syntakt, Digitakt II and
+      Digitone II, and says the emulator's DSP does not run in real time yet. Third-party modules live in the same
+      repo (machines by tom and fadedlimes). Of the 18 modules, 6 name all three devices in their manifest; the others
+      name the Digitakt II and Digitone II (TB303 the Digitakt II only). Tests, counted roughly on 2026-12-21: about
+      960 test files, some 6,000 Rust, 2,700 Python and 3,900 TypeScript test cases; coverage is measured (mise run
+      coverage), no percentage is published. Until 2026-12-21 this entry was filed as an emulator; it began as one
+      (first note below, kept as history). First note, 2026-10: native Rust emulator that runs the ColdFire and SHARC+
+      firmware together, with front panel, display and audio, plus a web panel (WASM core), a Tauri desktop app, the
+      patch toolchain "patchkit" (applies modules to the user's own .syx), a headless scenario runner with pinned PCM
+      hashes, a control socket for patch injection and DSP/ColdFire analysis databases with Ghidra tooling. README
+      caveats at that time, since withdrawn: "no patched firmware has been installed on a device", recovery via the
+      bootstrap menu "not tested on hardware". patchkit refuses to change sections 2, 4 and 8.
       2026-11-12 (b657f37, via altstrument): a USB take-over for fast sample transfer in the workbench with a read-back
       hash check per file, a diagnostic module that reads card information, a restructured SDK, fixes to the card image
       and the patch kit on Windows. 982 commits, AGPL-3.0-or-later with extra section-7 terms (attribution, origin,
@@ -2468,7 +2511,7 @@ projects:
       2026-11-21 (altstrument, main @ 4e09d74 of 2026-11-20): a calibration runner and a Calibration tab in the
       Profile pane, a DSP_SWEEP log event (runtime 0.10), a SETUP command in the debug module, MIDI output to a target
       or the emulator; a machine whose module is absent reads MISSING and plays silence.
-    sources: ["GitHub README ElekLabs/digikit", "GitHub README m-dwyer/digikit", "lapin-list", "finding 123 (rewrite), plan usb-fast-audio-bulk, MODULES.md (2026-11-14)", "ARCHITECTURE, MODULES, plans/profiling, handover 2026-11-14", "MODULE-AUTHORING, plans/runtime-and-services, sdk-runtime-roadmap, handover 2026-11-15", "findings 130/132, REGISTERS.md, handovers (2026-11-16)", "findings 133-135, plans usb-fast-batch and runtime-slimming, usb-fast README, handovers (2026-11-17)", "findings 136-141, devices/*.toml, plans syntakt.md (2026-11-18)", "PATCHING, MODULES, ports dn2-1.11/1.12/dt2-1.17, plans runtime-and-services and r12-8 (2026-11-18)", "findings 147-149, handover 2026-11-18, plans extension-model and port-file (2026-11-18)", "findings 150, 110 and 148, plans digikit-project and extension-model (2026-11-20)", "findings 151-157, plans card-write-guard, track-manager, usb-winusb and syntakt, PATCHING, module READMEs (2026-11-21)", "finding 158, FINDINGS, plans runtime-contract-and-lifecycle and ledgers/device-test-inventory, PATCHING, TESTING (2026-11-22)", "finding 159, plans, device files, ARCHITECTURE, TESTING (2026-11-23)", "README, PATCHING, CONTROL, FIRMWARE (new), abi.toml, plans runtime-contract-and-lifecycle and resident-core-and-system-package (2026-11-24)", "RC4-4 diffs, devices/*.toml, rows and ports READMEs, PATCHING, ARCHITECTURE (2026-11-25)", "plan dsp-development-workflow, INSTRUMENTATION, MODULE-AUTHORING, sdk/dsp, freqshift and debug READMEs, devices/digitakt-ii.toml (2026-11-26)", "finding 131, findings 07/19/71, sharc style, ports/fw, TESTING, MODULE-AUTHORING, glyph STYLE, dkglyph README (2026-11-27)", "lfo-table, ascend, project-manager READMEs, module-distribution plan, services/lfo, ports/fw, device files, design notes (2026-11-28)", "findings 160-162 and 168, handover 2026-11-28, MODULE-AUTHORING, PATCHING (2026-11-29)", "device files, design runtime and device-data, findings 162 and 168, HEAVY-LOAD, debug README, handovers 2026-11-13..21 (2026-11-30)", "findings 169-181, handovers, device files, peer-audio README (2026-12-01)", "LANES, PERF-MATRIX, INSTRUMENTATION, sharc-rig and sharc-rig-kit READMEs, finding 182 (2026-12-02)", "findings 184-186, plans/extensibility.md, device files (2026-12-03)", "findings 170, 183, 185, docs, device files, plans/sdk-versioning-by-service (2026-12-04; read 2026-12-04)", "finding 187, finding 162, ARCHITECTURE, MODULES, sdk/dsp README (2026-12-05)", "plans/test-selection-by-reads, TESTING, DEVELOPMENT, finding 18 (2026-12-05; read 2026-12-06)", "finding 188, FINDINGS, INSTRUMENTATION, TESTING (2026-12-06; read 2026-12-07)", "docs/findings/190, CONTROL, TESTING, INSTRUMENTATION, plans/target-layer, packages/signal README (2026-12-07/08; read 2026-12-08)", "docs/findings/189, 191, 192, FINDINGS, MODULE-AUTHORING, devices/*.toml (2026-12-08/09; read 2026-12-09)", "findings 188, 189, 193, FINDINGS.md, design-system, TESTING (2026-12-09; read 2026-12-10)", "findings 189 (per-class patch), 193, 194, design-system, PATCHING, ports/fw README (2026-12-10; read 2026-12-11)", "docs/findings/195-web-transfer-syntakt-webusb.md, 196-dt2-sequencer-step-path.md, docs/HARDWARE-CHECKS.md (2026-12-11; read 2026-12-12)", "docs/findings/197-syntakt-peer-voice-pre-amp.md (2026-12-12; read 2026-12-13)", "docs/findings/196-dt2-sequencer-step-path.md (track length and wrap rule), docs/plans/device-memory-dump.md (2026-12-13; read 2026-12-14)", "docs/findings/198-syntakt-peer-heap.md, 199-module-row-turn.md, devices/syntakt.toml (2026-12-11..14; read 2026-12-15)", "docs/findings/204-stock-side-panels-browsers-tags.md, 205-trig-leds-and-trig-writes.md, docs/handovers/HANDOVER-2026-12-15-syntakt.md (read 2026-12-16)", "docs/findings/200-203, 206, 207, 208 (read 2026-12-17)", "docs/findings/209-stock-scrolling-text.md, 210-stock-preset-browser.md, 211-stock-track-toggle-grid.md (read 2026-12-18)", "docs/findings/212-pattern-page.md (read 2026-12-19)", "docs/findings/209-syntakt-link-mode.md, 213-euclid-freeze-and-trig-setters.md, 218-stock-uninitialised-project-field.md, 219-system-package-size-above-512-kib.md (read 2026-12-20)", "docs/findings/226-parameter-declaration-probe.md, 227-parameter-store-probe.md (read 2026-12-21)"]
+    sources: ["README, module.toml of all 18 modules, module READMEs, docs/TESTING, docs/HARDWARE-CHECKS (2026-12-21, a1e4911)", "GitHub README ElekLabs/digikit", "GitHub README m-dwyer/digikit", "lapin-list", "finding 123 (rewrite), plan usb-fast-audio-bulk, MODULES.md (2026-11-14)", "ARCHITECTURE, MODULES, plans/profiling, handover 2026-11-14", "MODULE-AUTHORING, plans/runtime-and-services, sdk-runtime-roadmap, handover 2026-11-15", "findings 130/132, REGISTERS.md, handovers (2026-11-16)", "findings 133-135, plans usb-fast-batch and runtime-slimming, usb-fast README, handovers (2026-11-17)", "findings 136-141, devices/*.toml, plans syntakt.md (2026-11-18)", "PATCHING, MODULES, ports dn2-1.11/1.12/dt2-1.17, plans runtime-and-services and r12-8 (2026-11-18)", "findings 147-149, handover 2026-11-18, plans extension-model and port-file (2026-11-18)", "findings 150, 110 and 148, plans digikit-project and extension-model (2026-11-20)", "findings 151-157, plans card-write-guard, track-manager, usb-winusb and syntakt, PATCHING, module READMEs (2026-11-21)", "finding 158, FINDINGS, plans runtime-contract-and-lifecycle and ledgers/device-test-inventory, PATCHING, TESTING (2026-11-22)", "finding 159, plans, device files, ARCHITECTURE, TESTING (2026-11-23)", "README, PATCHING, CONTROL, FIRMWARE (new), abi.toml, plans runtime-contract-and-lifecycle and resident-core-and-system-package (2026-11-24)", "RC4-4 diffs, devices/*.toml, rows and ports READMEs, PATCHING, ARCHITECTURE (2026-11-25)", "plan dsp-development-workflow, INSTRUMENTATION, MODULE-AUTHORING, sdk/dsp, freqshift and debug READMEs, devices/digitakt-ii.toml (2026-11-26)", "finding 131, findings 07/19/71, sharc style, ports/fw, TESTING, MODULE-AUTHORING, glyph STYLE, dkglyph README (2026-11-27)", "lfo-table, ascend, project-manager READMEs, module-distribution plan, services/lfo, ports/fw, device files, design notes (2026-11-28)", "findings 160-162 and 168, handover 2026-11-28, MODULE-AUTHORING, PATCHING (2026-11-29)", "device files, design runtime and device-data, findings 162 and 168, HEAVY-LOAD, debug README, handovers 2026-11-13..21 (2026-11-30)", "findings 169-181, handovers, device files, peer-audio README (2026-12-01)", "LANES, PERF-MATRIX, INSTRUMENTATION, sharc-rig and sharc-rig-kit READMEs, finding 182 (2026-12-02)", "findings 184-186, plans/extensibility.md, device files (2026-12-03)", "findings 170, 183, 185, docs, device files, plans/sdk-versioning-by-service (2026-12-04; read 2026-12-04)", "finding 187, finding 162, ARCHITECTURE, MODULES, sdk/dsp README (2026-12-05)", "plans/test-selection-by-reads, TESTING, DEVELOPMENT, finding 18 (2026-12-05; read 2026-12-06)", "finding 188, FINDINGS, INSTRUMENTATION, TESTING (2026-12-06; read 2026-12-07)", "docs/findings/190, CONTROL, TESTING, INSTRUMENTATION, plans/target-layer, packages/signal README (2026-12-07/08; read 2026-12-08)", "docs/findings/189, 191, 192, FINDINGS, MODULE-AUTHORING, devices/*.toml (2026-12-08/09; read 2026-12-09)", "findings 188, 189, 193, FINDINGS.md, design-system, TESTING (2026-12-09; read 2026-12-10)", "findings 189 (per-class patch), 193, 194, design-system, PATCHING, ports/fw README (2026-12-10; read 2026-12-11)", "docs/findings/195-web-transfer-syntakt-webusb.md, 196-dt2-sequencer-step-path.md, docs/HARDWARE-CHECKS.md (2026-12-11; read 2026-12-12)", "docs/findings/197-syntakt-peer-voice-pre-amp.md (2026-12-12; read 2026-12-13)", "docs/findings/196-dt2-sequencer-step-path.md (track length and wrap rule), docs/plans/device-memory-dump.md (2026-12-13; read 2026-12-14)", "docs/findings/198-syntakt-peer-heap.md, 199-module-row-turn.md, devices/syntakt.toml (2026-12-11..14; read 2026-12-15)", "docs/findings/204-stock-side-panels-browsers-tags.md, 205-trig-leds-and-trig-writes.md, docs/handovers/HANDOVER-2026-12-15-syntakt.md (read 2026-12-16)", "docs/findings/200-203, 206, 207, 208 (read 2026-12-17)", "docs/findings/209-stock-scrolling-text.md, 210-stock-preset-browser.md, 211-stock-track-toggle-grid.md (read 2026-12-18)", "docs/findings/212-pattern-page.md (read 2026-12-19)", "docs/findings/209-syntakt-link-mode.md, 213-euclid-freeze-and-trig-setters.md, 218-stock-uninitialised-project-field.md, 219-system-package-size-above-512-kib.md (read 2026-12-20)", "docs/findings/226-parameter-declaration-probe.md, 227-parameter-store-probe.md (read 2026-12-21)"]
     relations:
     - {type: cites, id: elektron-firmware-tool, evidence: 'README: container-format knowledge comes from elektron-firmware-tool'}
     - {type: cites, id: dt2-firmware-research, evidence: 'README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public'}
@@ -4602,6 +4645,7 @@ projects:
     summary: "A browser hub that builds a chosen Model:Cycles community firmware from your own OS file and sends it over Web MIDI."
     author: A.V.
     kind: tool
+    brings: [web-builder]
     list: mods
     devices:
     - model-cycles
@@ -4824,6 +4868,7 @@ projects:
     summary: "A browser patcher that builds the Octatrack OS with MIDI scene locks from your own OS 1.40C file."
     author: bkkbrls-del
     kind: tool
+    brings: [web-builder]
     list: mods
     devices:
     - octatrack
@@ -5511,6 +5556,7 @@ projects:
     summary: "A mod system that brings Digitakt sample machines and a per-project sample pool to the Syntakt."
     author: GSM1980
     kind: mod
+    brings: [hot-load, safe-boot, web-builder, sdk]
     devices:
     - syntakt
     repo: "https://github.com/GSM1980/synfact-dev"
@@ -7300,6 +7346,7 @@ projects:
     summary: "A web flasher that combines any set of engine packages into your own Model:Cycles OS file and sends it over USB."
     author: 100demons
     kind: loader
+    brings: [web-builder]
     devices:
     - model-cycles
     repo: https://github.com/100demons/cycles-engines
@@ -8848,6 +8895,7 @@ projects:
     summary: "A local mod builder for the Digitakt II that packs an OS file from the mods you tick and checks it before download."
     author: endlea
     kind: loader
+    brings: [emulator]
     devices: [digitakt-2]
     repo: https://github.com/endlea/digimod
     status: active
@@ -10692,6 +10740,7 @@ projects:
     summary: "An elekloader build that is flashed once and then loads mods from a store on the unit at every boot."
     author: elekloader
     kind: loader
+    brings: [hot-load, safe-boot]
     devices: [digitone, digitakt, digitakt-2, digitone-2, model-cycles, model-samples, octatrack, analog-rytm, analog-four-keys]
     repo: https://github.com/elekloader/telos
     license: "GPL-2.0-or-later (mod.json files; LICENSE holds the GPL-2.0 text)"

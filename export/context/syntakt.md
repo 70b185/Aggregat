@@ -209,10 +209,10 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 ## 8. Mods, firmware, loaders and emulators for this device
 
 - **analog-emu (rytm-emu)** (emulator, wip, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
-- **digikit** (emulator, wip, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as default file; 1.15C kept for old analysis); Digitone II target 1.12 (also runs 1.11 as default file; 1.10E kept for old analysis); Syntakt 1.42 (emulator since 2026-11-18, first unit flashes 2026-11-19/20)) https://github.com/ElekLabs/digikit
 - **Elektron Emu** (emulator, wip, tested: not stated, base OS one OS version per machine (named in each plug-in's README); not read by us) https://github.com/xerydian/elektron-emu
 - **Elektron Emu (joshklomp)** (emulator, wip, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **SyntktEMU** (emulator, unverified, tested: not stated) https://github.com/sunskiefer/SyntktEMU
+- **digikit** (loader, wip, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as default file; 1.15C kept for old analysis); Digitone II target 1.12 (also runs 1.11 as default file; 1.10E kept for old analysis); Syntakt 1.42 (emulator since 2026-11-18, first unit flashes 2026-11-19/20)) https://github.com/ElekLabs/digikit
 - **SY FM4** (mod, wip, tested: partly, base OS Syntakt OS 1.40A only (the other Syntakt mods target 1.41)) https://github.com/Rxuting/sy-fm4
 - **SynCrackd** (mod, wip, tested: unit, base OS Syntakt OS 1.42) https://github.com/Vuulgaris/syncrackd
 - **Synfact** (mod, active, tested: partly, base OS Syntakt OS 1.42 (source builds from core 2.0, 2026-11-17; the synfact.app builder asks for 1.42 since 2026-11-18); 1.41 for core 1.9.0 and older) https://github.com/GSM1980/synfact-dev

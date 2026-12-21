@@ -16,6 +16,13 @@
     <summary>A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-21</title>
+    <link href="https://github.com/70b185/Aggregat/commit/85d68695b56b9337576fa83e0b7a0027435f3423"/>
+    <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: quasmod (Digitone II) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=quasmod"/>
     <id>https://70b185.github.io/Aggregat/#project-quasmod</id>
@@ -449,13 +456,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/18c32755555f759709f0b23b0c7db5f98b30ef91"/>
     <id>https://70b185.github.io/Aggregat/#commit-18c32755555f</id>
     <updated>2026-12-07T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Update 2026-12-06: 15 change reports folded, 1 ignored, I307-I314, H74, A137-A140, E6</title>
-    <link href="https://github.com/70b185/Aggregat/commit/e4ae4fffe3d451e39cf8866319acb4702998da50"/>
-    <id>https://70b185.github.io/Aggregat/#commit-e4ae4fffe3d4</id>
-    <updated>2026-12-06T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

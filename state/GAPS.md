@@ -17,7 +17,7 @@ As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unver
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
+| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
@@ -33,8 +33,8 @@ As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unver
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 15 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
+| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 13 | version, install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
-| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 12 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 10 | base OS, install, licence |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |

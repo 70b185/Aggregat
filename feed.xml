@@ -16,6 +16,13 @@
     <summary>A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI.</summary>
   </entry>
   <entry>
+    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions</title>
+    <link href="https://github.com/70b185/Aggregat/commit/91808414793e576451b323fb13d972ddd2952c39"/>
+    <id>https://70b185.github.io/Aggregat/#commit-91808414793e</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-21</title>
     <link href="https://github.com/70b185/Aggregat/commit/85d68695b56b9337576fa83e0b7a0027435f3423"/>
     <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
@@ -452,13 +459,5 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="project"/>
     <summary>A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Machinedrum USR machines by Drelva (Mod, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=machinedrum-usr-drelva"/>
-    <id>https://70b185.github.io/Aggregat/#project-machinedrum-usr-drelva</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.</summary>
   </entry>
 </feed>

@@ -31,13 +31,13 @@ As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unver
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
-| [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 15 | version |
+| [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 13 | version, install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |
-| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 10 | base OS, install, licence |
+| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |

@@ -36636,13 +36636,13 @@
    "file": "hardware/devices/digitone-2-internals.md",
    "line": 92,
    "section": "Digitone II - internals collected from the research repos (OS 1.10E / 1.11 / 1.12) / Hardware map and budgets (OS 1.12 unless noted)",
-   "text": "The in-place loader is the hidden size limit. Section 4's loader (`0x8000357c`, stage `0x40200000`) has a stock margin of +31,182 bytes; elektron-firmware-tool's default compression level (`-l 3`) gives -39,318 and corrupts the image. Every build needs a margin >= 0 at both loader stages; elekloader's default packer produced a container too large for the receive buffer, so the DN2 build uses a dense packer (`codec/dense.py`). Stock Digitakt II 1.17 also fails the in-place path (margin -31,912). `[hw]` {dn2-cfw-handoff} ([I39](../INCIDENTS.md#i39-the-default-compression-level-corrupted-a-dn2-image))",
-   "evidence": "hw",
+   "text": "The in-place loader is the hidden size limit. Section 4's loader (`0x8000357c`, stage `0x40200000`) has a stock margin of +31,182 bytes; elektron-firmware-tool's default compression level (`-l 3`) gives -39,318 and corrupts the image. Every build needs a margin >= 0 at both loader stages; elekloader's default packer produced a container too large for the receive buffer, so the DN2 build uses a dense packer (`codec/dense.py`). Stock Digitakt II 1.17 also fails the in-place path (margin -31,912). The margins and the corruption come from running the unit's own section-4 loader under Unicorn (digikit's harness), not from a unit; dense-packed builds have since booted on a unit, but the panel-timeout path itself was never taken there (checked 2026-12-21). `[emu]` {dn2-cfw-handoff} ([I39](../INCIDENTS.md#i39-the-default-compression-level-corrupted-a-dn2-image))",
+   "evidence": "emu",
    "sources": "dn2-cfw-handoff",
    "devices": "digitone-2",
    "addresses": "0x40200000,0x8000357c",
    "id": 941,
-   "fid": "digitone-2-internals#b00c31b9"
+   "fid": "digitone-2-internals#8a38117c"
   },
   {
    "file": "hardware/devices/digitone-2-internals.md",
@@ -58728,13 +58728,13 @@
    "file": "hardware/common/sysex-and-midi.md",
    "line": 64,
    "section": "SysEx and MIDI control (talking to a unit without flashing it) / Digitone II pattern dump: hardware-confirmed offsets (syxgrid's map v1.13.0, CC BY 4.0, facts restated)",
-   "text": "Message: product byte `0x15`, message type `0x50` (pattern). A pattern dump is 114,118 bytes. The body from raw byte 10 to 114113 is 7-bit packed (one control byte per 7 payload bytes); \"decoded\" offsets below are into the unpacked payload.",
-   "evidence": "hw",
+   "text": "Message: product byte `0x15`, message type `0x50` (pattern). A pattern dump is 114,118 bytes. The body from raw byte 10 to 114113 is 7-bit packed (one control byte per 7 payload bytes); \"decoded\" offsets below are into the unpacked payload. syxgrid grades the product byte, the message type and the packed range B: proven on its fixture dumps, not checked against the unit (checked 2026-12-21). `[doc]` {syxgrid-map}",
+   "evidence": "doc",
    "sources": "syxgrid-map",
    "devices": "digitone-2",
    "addresses": "",
    "id": 2782,
-   "fid": "sysex-and-midi#de007681"
+   "fid": "sysex-and-midi#e30cf68c"
   },
   {
    "file": "hardware/common/sysex-and-midi.md",
@@ -75987,22 +75987,22 @@
   {
    "address": "0x40200000",
    "value": 1075838976,
-   "fid": "digitone-2-internals#b00c31b9",
+   "fid": "digitone-2-internals#8a38117c",
    "file": "hardware/devices/digitone-2-internals.md",
    "line": 92,
    "section": "Digitone II - internals collected from the research repos (OS 1.10E / 1.11 / 1.12) / Hardware map and budgets (OS 1.12 unless noted)",
    "devices": "digitone-2",
-   "evidence": "hw"
+   "evidence": "emu"
   },
   {
    "address": "0x8000357c",
    "value": 2147497340,
-   "fid": "digitone-2-internals#b00c31b9",
+   "fid": "digitone-2-internals#8a38117c",
    "file": "hardware/devices/digitone-2-internals.md",
    "line": 92,
    "section": "Digitone II - internals collected from the research repos (OS 1.10E / 1.11 / 1.12) / Hardware map and budgets (OS 1.12 unless noted)",
    "devices": "digitone-2",
-   "evidence": "hw"
+   "evidence": "emu"
   },
   {
    "address": "0x402f7d40",

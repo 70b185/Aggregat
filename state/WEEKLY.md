@@ -50,7 +50,7 @@ News from catalogued projects
   https://70b185.github.io/Aggregat/p/modwerk/
 - digitone-2-modding-skill (agent skill, Digitone II), 2026-12-21: OS 1.12 keeps sections 2, 4, 7 and 8 byte-identical, so the DSP and every SHARC address are unchanged.
   https://70b185.github.io/Aggregat/p/digitone-2-modding-skill/
-- digikit (emulator, Digitakt II, Digitone II, Syntakt), 2026-12-21: probes for an extensible SDK architecture (parameters declared as const tables, a ParameterStore in the system package).
+- digikit (loader, Digitakt II, Digitone II, Syntakt), 2026-12-21: probes for an extensible SDK architecture (parameters declared as const tables, a ParameterStore in the system package).
   https://70b185.github.io/Aggregat/p/digikit/
 - sample-shepherd (tool, Digitakt II), 2026-12-20: work on running the organize build from the app.
   https://70b185.github.io/Aggregat/p/sample-shepherd/

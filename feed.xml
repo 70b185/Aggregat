@@ -23,6 +23,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1216894988d71eb42d820574d7ce6bf0a2387872"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1216894988d7</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: quasmod (Digitone II) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=quasmod"/>
     <id>https://70b185.github.io/Aggregat/#project-quasmod</id>
@@ -451,13 +458,5 @@
     <updated>2026-12-05T00:00:00Z</updated>
     <category term="project"/>
     <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Monomachine FX and routing for Digitone II (DN2mod fork) (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=mnm-fx-routing-dn2"/>
-    <id>https://70b185.github.io/Aggregat/#project-mnm-fx-routing-dn2</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A fork of the dn2mk2 mod for the Digitone II that adds six Monomachine effects and track routing.</summary>
   </entry>
 </feed>

@@ -2,12 +2,12 @@
 
 # Gaps in the mods list
 
-As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1132 of 1272 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1137 of 1278 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
-| version | 54 |
+| version | 55 |
 | tested | 0 |
 | install | 56 |
 | features | 0 |
@@ -17,7 +17,8 @@ As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unver
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 72 | install, licence |
+| [digikit](../p/digikit/) (`digikit`) | 76 | version |
+| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
@@ -30,13 +31,13 @@ As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unver
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
-| [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 15 | version |
+| [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
+| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 13 | version, install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
-| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 12 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |
-| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 10 | base OS, install, licence |
+| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |
@@ -112,3 +113,30 @@ As of 2026-12-21: 212 entries in the mods list (without unreachable repos, unver
 | [PUNCH (OPL2-style FM percussion)](../p/punch/) (`punch`) | 0 | version |
 | [SY FM4](../p/sy-fm4/) (`sy-fm4`) | 0 | install |
 | [TRIG pages](../p/trig-pages/) (`trig-pages`) | 0 | version |
+
+## Descriptions to read again
+
+Entries with dated notes from 8 or more different days since their description was last compared with the project's own README (`described`; "never" when the field is missing). Read the README of the top three in each update run, from the top and not as a diff, and compare it with `summary`, `kind`, `brings`, `features` and `own_mods`; correct what differs and set `described` to the day (docs/UPDATING.md).
+
+| Entry | Days with notes since | Described |
+|---|---|---|
+| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 45 | never |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 33 | never |
+| [octabam](../p/octabam/) (`octabam`) | 30 | never |
+| [elekloader](../p/elekloader/) (`elekloader`) | 28 | never |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 27 | never |
+| [Synfact](../p/synfact/) (`synfact`) | 26 | never |
+| [sample-shepherd](../p/sample-shepherd/) (`sample-shepherd`) | 25 | never |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 23 | never |
+| [Sidecar / Expander](../p/sidecar-expander/) (`sidecar-expander`) | 13 | never |
+| [Digitone Drum Mode](../p/digitone-drum-mode/) (`digitone-drum-mode`) | 11 | never |
+| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 11 | never |
+| [model27](../p/model27/) (`model27`) | 11 | never |
+| [Multitone (shared multi-boot kernel design for Digitone II firmwares)](../p/multitone/) (`multitone`) | 11 | never |
+| [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 10 | never |
+| [STEP VIEW (Octatrack step editor)](../p/octatrack-step-view/) (`octatrack-step-view`) | 9 | never |
+| [Overtone](../p/overtone/) (`overtone`) | 9 | never |
+| [dn2-cfw](../p/dn2-cfw/) (`dn2-cfw`) | 8 | never |
+| [dn2_firmware_explore](../p/dn2-firmware-explore/) (`dn2-firmware-explore`) | 8 | never |
+| [SPOKES](../p/spokes/) (`spokes`) | 8 | never |
+| [trig-seedr](../p/trig-seedr/) (`trig-seedr`) | 8 | never |

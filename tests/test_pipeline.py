@@ -527,3 +527,17 @@ def test_update_run_stamps_checked(tmp_path, monkeypatch):
     monkeypatch.setattr(check_updates, "PROJECTS", f)
     check_updates.stamp_checked("2026-12-19")
     assert f.read_text() == '# `checked` is the date\nchecked: "2026-12-19"\n\nprojects:\n  - id: x\n    checked: keep\n'
+
+
+def test_platform_table_is_no_ranking():
+    """Loaders and platforms: alphabetical, own mods counted one by one, and a platform with an emulator is under Emulators too."""
+    mods = (ROOT / "catalog" / "MODS.md").read_text(encoding="utf-8")
+    table = mods.split("## Loaders and platforms")[1].split("\n## ")[0]
+    rows = [[c.strip() for c in line.split("|")[1:-1]] for line in table.splitlines() if line.startswith("| **")]
+    names = [re.match(r"\*\*(.+?)\*\*", r[0]).group(1).lower() for r in rows]
+    assert names == sorted(names) and len(names) > 5
+    data = {p["id"]: p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]}
+    dk = next(r for r in rows if r[0].startswith("**digikit**"))
+    assert dk[4] == str(len(data["digikit"]["own_mods"])) and "own emulator" in dk[3]
+    emulators = (ROOT / "catalog" / "DEV-TOOLS.md").read_text(encoding="utf-8").split("## Emulators")[1].split("\n## ")[0]
+    assert "| **digikit**" in emulators

@@ -31,13 +31,17 @@ Data last verified: 2026-12-21
 | **Vladiktron Spoke** (imaf6971) | emulator | - | v0.1.0 (2026-10-30); 1.13 | v0.1.0 | 2026-10-30 | [repo](https://github.com/imaf6971/vladiktron-spoke) |
 | **Cycles Engines** (100demons) | loader | - | Model:Cycles OS 1.13 only | phase-5 | 2026-10-30 | [repo](https://github.com/100demons/cycles-engines) |
 | **model909** (DMDaudio) | mod | - | v1.0 (909 only, stable); main branch adds 808/606 voices (experimental); Model:Cycles OS 1.13 (also Model:Samples running the Cycles OS) | v1.0 | 2026-10-28 | [repo](https://github.com/DMDaudio/model909) |
-| **Cycles Mods** (100demons) | mod | - | Model:Cycles | v0.5.0 | 2026-10-22 | [repo](https://github.com/100demons/cycles-mods) |
+| **Cycles Mods** (100demons) | mod | - | Model:Cycles OS 1.13 | v0.5.0 | 2026-10-22 | [repo](https://github.com/100demons/cycles-mods) |
 | **1-Bit Editor** (durchgemacht) | tool | - | unreleased (CHANGELOG); latest commit 2026-10-21 | v0.1 | 2026-10-21 | [repo](https://github.com/durchgemacht/1-Bit-Editor) · [homepage](https://durchgemacht.github.io/1-Bit-Editor/) |
+| **digiscreen** (irpina) | tool | - | main @ 2faefb1 (2026-10-19), untagged | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **Modded Cycles** (18nelli18, Modded-Cycles contributors) | mod | - | Release 2.0 (2026-10-19); 1.13 | etude-optimisation-os-2026-10-18 | 2026-10-19 | [repo](https://github.com/18nelli18/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
+| **Elektron Emu** (xerydian) | emulator | - | one OS version per machine (named in each plug-in's README); not read by us | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
 | **Control All Config** (durchgemacht) | mod | repo unreachable | v1.0 (2026-10-17); 1.13 | v1.0 | 2026-10-17 | [repo](https://github.com/durchgemacht/cycles-control-all-config) |
-| **Elektron-Model-Machinedrum** (Talachan12) | mod | - | Model:Cycles | - | 2026-10-12 | [repo](https://github.com/Talachan12/Elektron-Model-Machinedrum) |
+| **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
+| **Elektron-Model-Machinedrum** (Talachan12) | mod | - | Model:Cycles OS 1.13, with voices from your own Machinedrum OS 1.63 | - | 2026-10-12 | [repo](https://github.com/Talachan12/Elektron-Model-Machinedrum) |
 | **elektron-model-tweaks** (drumkilla) | mod | - | v2.1.0 (2026-10-11); 1.13 | v2.1.0 | 2026-10-11 | [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/) |
 | **Chord Keys** (Nico Heuser) | mod | - | Second version (harmony pads, MIDI chords) (2026-10-07); 1.13 | - | 2026-10-07 | [repo](https://github.com/byNicoHeuser/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1 (2026-10-09); your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README) | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
 | **Model-TG** (TinyGregAudio) | mod | - | v1.1.0 (2026-10-02); 1.13 | v1.1.0 | 2026-10-02 | [repo](https://github.com/TinyGregAudio/Model-TG) |
 | **CyclesBridge** (robertfrombadlistener) | tool | - | main @ 29b2017 (2026-10-01) | - | 2026-10-01 | [repo](https://github.com/robertfrombadlistener/CyclesBridge) |
 | **Model:Cycles Web Editor** (tkawamu0622-cmd) | editor | - | main @ 351ea86 (2026-08-25) per altstrument | - | 2026-08-25 | [repo](https://github.com/tkawamu0622-cmd/model-cycles-web-editor) · [web app](https://tkawamu0622-cmd.github.io/model-cycles-web-editor/) |
@@ -71,6 +75,18 @@ _Related: cites `elekloader` (README mentions elekloader (porting from it / host
 
 _Sources: gearnews, dubspot, forum thread 36, changelog (2026-11-11), module READMEs (2026-11-12), changelog, verification 2026-11-12, sample-rate README (2026-11-13), changelog, docs/verification, MODULE_PERFORMANCE, OCTATRACK_* docs, Rytm module READMEs (2026-11-14), changelog, track-names README, OCTATRACK_TWO_SLOT_BASE (2026-11-14, second pass), changelog, verification filter-hz 1.2.1, OCTATRACK_TWO_SLOT_BASE, HOOKS, amiga TESTING (2026-11-15), changelog 2026-11-14/15, LINK.md, TEST_RUNNER.md, filter-hz 1.3.0 verification (2026-11-16), changelog 2026-11-16/17, docs/verification 2026-11-16, kits, midi-scenes, cc-remap READMEs, digitakt-ii and syntakt GOAL.md (2026-11-17), changelog 2026-11-07..17, docs/verification 2026-11-03/17, machine READMEs (Rytm MKI/MKII, DT2, OT), delay-harness, midi-engine, euclidean-scale, mute-latch, vibrato READMEs/TESTING (2026-11-18), changelog 0.7.8, OCTATRACK_PACKAGE_DSP_HOOKS (2026-11-18, later), changelog 2026-11-14..19, DESKTOP_APP, HOOKS, MODULE_PERFORMANCE, arr-rows RESEARCH, butter-fingers TESTING, verification 2026-11-18 (2026-11-19), changelog 2026-11-18/19, verification 2026-11-19, OCTATRACK_DRIVING, machines guide, micro-timing README/TESTING, digitone-ii GOAL (2026-11-20), changelog 2026-11-17..21, verification 2026-11-19..21, OCTATRACK_USB_AUDIO_MODULE, TEST_PROCEDURE, DIGITONE_II_OS_RESEARCH, kitbank and screen-off READMEs (2026-11-21), changelog 2026-11-21, verification 2026-11-21 (CPU guard meter cost, Rytm analog-bd 0.2.2, improved-performance, qperf 0.3.0), MODULE_PERFORMANCE, MODULE_RESOURCE_GAUGES, TEST_PROCEDURE, grain README/TESTING (2026-11-22), changelog 2026-11-22, verification 2026-11-22 (OT beta diagnostics, USB Audio trial reconnect), MODULE_PERFORMANCE, MODULE_AUTHOR_UPDATES, Rytm machine and Pad Pressure Fix READMEs, grain README/TESTING (2026-11-23), changelog 2026-11-19..24, verification 2026-11-19..23, MODULE_PERFORMANCE, OCTATRACK_DRIVING, HOOKS, stock-fixes, Improved FLTR, Grain, USB Audio docs (2026-11-24), changelog 2026-11-20..24, verification 2026-11-23, module docs (2026-11-25), changelog 2026-11-23..25, verification 2026-11-23/25, Model:Cycles SDK and LINK.md, mackity and midiverb READMEs/TESTING (2026-11-26), changelog 2026-11-02..27, verification 2026-11-14..25, DT2 MACHINES/VOICES, OT rec-harness, TRAPS, USB Audio, light-taps, scope, ungemach READMEs (2026-11-27), changelog 2026-11-24..28, verification 2026-11-26/27, DT2 LINK.md, OCTATRACK_DRIVING/API, new Digitakt, Digitone and Rytm module READMEs and TESTING files, drafts combo, seq, scope (2026-11-28), changelog 2026-11-27..29, verification 2026-11-27/28 (Syntakt sequencer, CPU2 staging, Octatrack UX findings, Rave Stab), SYNTAKT_OS_RESEARCH, HOSTED_BASES, OCTATRACK_CARD_WRITES, rave-stab, scope, seq READMEs and TESTING (2026-11-29), changelog 2026-11-26..29, verification Octatrack base 0.8.4 and Syntakt project lifecycle, OCTATRACK_LFO_PMTR_EXTENSION, SETTINGS_ACTIONS, Rytm core READMEs (2026-11-30), changelog 2026-11-27..12-01, verification A4 MKII base and Octatrack base 0.8.5, DT2 RELEASE_TESTS, base READMEs, ringbank, arr-rows, smart-reload (2026-12-01), changelog 2026-11-18..12-02, verification 2026-11-21..12-01, Rytm LINK.md, improved-comp (2026-12-02), changelog 2026-12-01..03, void/grain/seq/audio-in-fx/chord-arp READMEs and TESTING (2026-12-03), changelog 2026-11-24..12-03, docs/verification (MC base, hh-alloy, rave-stab, attack, MC stack), module READMEs and TESTING, Rytm and MC machine READMEs, LINK.md (2026-12-03; read 2026-12-04), changelog, verification, module READMEs and TESTING (2026-12-05), changelog 2026-12-04/05, docs, fuzzbox and glitchbox README and TESTING, Rytm README and TEST_RUNNER (2026-12-06), README (2026-12-06), changelog 2026-11-25..12-07, TEST_PROCEDURE, OCTATRACK_DRIVING, PLATFORM_LICENSING, sidechain, control-all-config, grainbox, loopbox, micro-timing, scat-johnson and shred README and TESTING, digitakt playhead research (2026-12-07), module READMEs and TESTING (maxsaw, cassettebox, scat-johnson, songbook), docs/SYNTAKT_OS_RESEARCH.md, OCTATRACK_DRIVING.md, verification 2026-12-07 (2026-12-07; read 2026-12-08), changelog 2026-11-28..12-08, new Octatrack module READMEs, docs/verification 2026-12-03 part-change click (read 2026-12-09), README, install and licence (2026-12-09), tuned-comb, synth, track-solo, bounce and sample-layer README and TESTING (2026-12-06..09; read 2026-12-10), changelog 2026-12-06..10, echohall, tempo-lfo, slice-mem and songbook README/TESTING, Rytm machine README, DT2 LINK.md (2026-12-10; read 2026-12-11), changelog 2026-12-11, sdk/octatrack/modules lfo-view, pickup-free-loop, mute-modes READMEs, SECURITY.md (read 2026-12-12), changelog 2026-12-12, docs/verification/2026-12-12-octatrack-diagnostics-pass.md, -usb-short-transfer.md, sdk/drafts/midi-cc-slots (read 2026-12-13), changelog 2026-12-11..13 (Digitakt II beta), sdk/digitakt-ii/modules manifests and TESTING.md, sdk/machines/digitakt-ii/README.md (read 2026-12-13), manifests and TESTING.md of every library module for the own_mods list (read 2026-12-13 at 0c11f95), changelog 2026-12-09..14, docs/verification 2026-12-10..12 (Digitakt II insert and send effects, USB effects, endurance, isolated USB), sdk/effects README (read 2026-12-14), changelog 2026-12-14 (hiatus, year-end, provenance, diagnostics), sdk/octatrack/modules/cx-osc README and TESTING, sdk/imports/ELEKLOADER.md (read 2026-12-15), changelog/2026-12-15-digikit-credits.md, sdk/imports/DIGIKIT.md, sdk/firmware_codec/README.md (read 2026-12-16), changelog/2026-11-21..2026-12-16 (46 entries), docs/verification 2026-12-08..16 file list (read 2026-12-17), changelog/2026-12-17-device-maintenance.md, docs/DEVICE_MAINTENANCE.md (read 2026-12-18), changelog/2026-12-17 and 2026-12-18 entries (read 2026-12-19), changelog/2026-12-14 to 2026-12-19 entries (read 2026-12-20), changelog/2026-12-11 to 2026-12-21 entries (read 2026-12-21)_
 
+### digiemu
+
+**An emulator for the Digitakt mk1, Digitone mk1, Model:Cycles and Model:Samples that runs their own OS on Windows and Apple silicon Macs.**
+
+2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
+
+_Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-09); elektronmods: Windows and Apple silicon; covers Digitakt, Digitone (mk1), Model:Cycles, Model:Samples._
+
+_Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: forum thread 20, README (2026-12-21)_
+
 ### Motor:Cycles (rhythmic-noise firmware)
 
 **A Model:Cycles firmware for rhythmic noise, with generators for patches, kits, phrases and patterns and its own sound engines.**
@@ -90,6 +106,22 @@ Shows a device's screen in the browser over Web MIDI, using the stock RPC screen
 _Related: port of `screendump` (README: a .html implementation of jakobbak/screendump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: elektronmods.com thread 93, README, index.html_
+
+### Elektron Emu
+
+**VST3 plug-ins that run the real OS of the Digitakt II, Syntakt, Rytm MKII, Digitone II and Model:Cycles in an emulated CPU.**
+
+Five VST3 plug-ins (Mac, Windows) that run each machine's real OS in an emulated CPU: Digitakt II, Syntakt, Analog Rytm MKII, Digitone II, Model:Cycles. Firmware not included; the user places the .syx from Elektron's site in a per-machine folder. +Drive emulated and persisted; WAV loading on DT2, Rytm and DN2. Digitone II's DSP is compiled locally on first open (needs a C compiler, else a slow interpreter that renders offline only). Caveats: Rytm analog voices/effects are a custom model that does not sound like the real machine; Syntakt analog tracks 9-12 missing; Mac builds unsigned. 2 commits, 19 stars, no licence stated. Personal project, not affiliated with Elektron (panel photos belong to Elektron).
+
+_Sources: GitHub README, altstrument tools page, README (2026-12-21)_
+
+### digiscreen
+
+**An Android web page that mirrors the screen of a Digitakt, Digitone, Model:Cycles or Model:Samples over USB MIDI.**
+
+Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
+
+_Sources: altstrument tools page, README (2026-12-21)_
 
 ### 1-Bit Editor
 
@@ -169,13 +201,13 @@ _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-11-12), RE
 
 ### plaits-on-models
 
-**A PLAITS machine for the Model:Cycles with eleven Plaits engines in fixed point.**
+**A PLAITS machine for the Model:Cycles, and a Model:Samples running the Cycles OS, with eleven Plaits engines in fixed point.**
 
 Plaits engines in fixed point as a Model:Cycles machine; emulator only so far. Licence: MIT; distribution: source-only. Listed by altstrument.
 
 _Related: builds on `digi1-mods` (README: the base is MACRO from gdeo607/digi1_mods); builds on `modded-cycles` (README: clone the Modded-Cycles fork with the PLAITS files) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
 ### SPOKES
 
@@ -227,13 +259,23 @@ _Related: uses tool `elektron-firmware-tool` (README: it unpacks and repacks the
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+### Elektron Emu (joshklomp)
+
+**A copy of the Elektron Emu plug-ins, which run the real OS of several Elektron machines in an emulated CPU.**
+
+VST3 plug-ins running the real OS of Digitakt II, Syntakt, Rytm MKII, Digitone II and Model:Cycles in an emulated CPU. A copy of xerydian/elektron-emu - both repos hold the same two commits (30ba7a5, 03961c6, author "simo", 2026-10-17; git log 2026-11-18). No licence file seen. Found by GitHub search 2026-11-02; README start read.
+
+_Related: copy of `elektron-emu` (identical commit hashes 30ba7a5 and 03961c6 in both repos (git log 2026-11-18)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
+
 ### Cycles Mods
 
 **Open-source Model:Cycles mods, one folder each, such as OPL2-style FM percussion and tonal FM machines.**
 
 Open-source Model:Cycles mods, one folder per mod with its own README and a download zip for use in any flasher. MIT. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### Elektron-Model-Machinedrum
 
@@ -241,7 +283,7 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
 Fork adding Machinedrum machines (TRX-B2, TRX-SD, TRX-CH, ported sample for sample) to the Model:Cycles, patched in the browser from official files. No licence file seen. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### Cycles Engines
 
@@ -265,13 +307,13 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-13)_
 
 ### model909
 
-**Replaces the six stock Model:Cycles machines with circuit-modelled TR-909 voices.**
+**Replaces the six stock Model:Cycles machines with circuit-modelled TR-909 voices, with 808 and 606 voices in the current version.**
 
-Replaces the six stock machines with circuit-modelled TR-909 voices (integer models fitted to recordings); the experimental branch adds 808 and 606 voices on SHAPE. Hats/cymbals need user-supplied WAVs. MIT.
+Replaces the six stock machines with circuit-modelled TR-909 voices (integer models fitted to recordings); the main branch adds 808 and 606 voices on SHAPE (v1.0 is 909 only). Hats/cymbals need user-supplied WAVs. MIT.
 
 _Related: builds on `modded-cycles` (README: built on Modded-Cycles and Model-TG); builds on `model-tg` (README: Model-TG is ticked with model909) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### Model:Cycles .mcpst format notes
 

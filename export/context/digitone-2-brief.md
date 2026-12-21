@@ -279,12 +279,15 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **Elektron Emu (joshklomp)** (emulator, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **digikit** (loader, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as …) https://github.com/ElekLabs/digikit
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
+- **Multitone (multi-boot kernel for Digitone II firmwares)** (loader, tested: partly) https://github.com/w0ts/multitone
 - **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
 - **DigiGlide** (mod, tested: partly, base OS Digitone II OS 1.12 only (the patcher checks the official …) https://github.com/michaeltietjen/digiglide
+- **digihealth** (mod, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 …) https://github.com/elekloader/digihealth
 - **DigiRust** (mod, tested: not-stated, base OS Digitone II OS 1.12 (internal version stays 1.12)) https://github.com/nzimas/digirust
 - **Digitone II mods (vitel2)** (mod, tested: not-stated, base OS Digitone II OS 1.12; elekloader core-dn2 (mod.json: core …) https://github.com/vitel2/digitone2-mods
-- **digitone-2-mod-hack** (mod, tested: partly, base OS Digitone II) https://github.com/simonjohansson/digitone-2-mod-hack
+- **digitone-2-mod-hack** (mod, tested: partly, base OS Digitone II OS 1.12) https://github.com/simonjohansson/digitone-2-mod-hack
 - **Digitone-II (haddersbadders)** (mod, tested: not stated) https://github.com/haddersbadders/Digitone-II
+- **Digiwerk (dn2-cfw)** (mod, tested: partly, base OS Digitone II OS 1.12 (built in the browser from your own OS …) https://github.com/naturarum/dn2-cfw
 - **DN2 DT2 firmware research** (mod, tested: partly, base OS Digitone II OS 1.11 (target) + Digitakt II OS 1.16 …) https://github.com/armio/dn2-dt2-firmware-research
 - **DN2 mk2 Mod (dn2mk2-firmware)** (mod, tested: emulator, base OS Digitone II stock OS 1.11 ONLY (1.10 must update to 1.11 …) https://github.com/De-Pattern/dn2mk2-firmware
 - **DN2 WISHES** (mod, tested: partly, base OS Digitone II OS 1.12; the builder also reads the user's …) https://github.com/w0ts/dn2-wishes

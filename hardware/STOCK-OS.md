@@ -51,7 +51,7 @@ Elektron released Digitakt II 1.17, Digitone II 1.12 and Syntakt 1.42 on the sam
 | 1.12 | [DigiGlide](../p/digiglide/) | patch | - | - |  |
 | 1.12 | [DigiRust](../p/digirust/) | patch | - | started on it (2026-10-12) |  |
 | 1.12 | [digitone-2-mod-hack](../p/digitone-2-mod-hack/) | patch | - | - |  |
-| 1.12 | [dn2-cfw](../p/dn2-cfw/) | patch | - | started on it (2026-10-12) |  |
+| 1.12 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | patch | - | started on it (2026-10-12) |  |
 | 1.12 | [OpenBridge - Digitone II](../p/openbridge-digitone-2/) | runs-on | - | - | the unit must run 1.12 or later; nothing is patched |
 | 1.12 | [Overtone](../p/overtone/) | patch | - | started on it (2026-10-29) |  |
 | 1.12 | [TERRAIN for Digitone II](../p/terrain-dn2/) | patch | - | started on it (2026-11-14) |  |

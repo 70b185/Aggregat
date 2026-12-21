@@ -173,6 +173,9 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 ## 8. Mods, firmware, loaders and emulators for this device
 
 - **Cycles Studio** (emulator, wip, tested: emulator, base OS Model:Cycles OS 1.13 only (your own ZIP or .syx from Elektron, not included)) https://github.com/barlasardic/cycles-studio
+- **digiemu** (emulator, stable, tested: not stated, base OS your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)) https://github.com/elekloader/digiemu
+- **Elektron Emu** (emulator, wip, tested: not stated, base OS one OS version per machine (named in each plug-in's README); not read by us) https://github.com/xerydian/elektron-emu
+- **Elektron Emu (joshklomp)** (emulator, wip, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **Vladiktron Spoke** (emulator, active, tested: not stated, base OS 1.13) https://github.com/imaf6971/vladiktron-spoke
 - **Cycles Engines** (loader, wip, tested: not-stated, base OS Model:Cycles OS 1.13 only) https://github.com/100demons/cycles-engines
 - **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
@@ -182,10 +185,10 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **BLAST (OPL2-style FM)** (mod, active, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/blast
 - **Chord Keys** (mod, active, tested: unit, base OS 1.13) https://github.com/byNicoHeuser/Modded-Cycles
 - **Control All Config** (mod, unreachable, tested: not-stated, base OS 1.13) https://github.com/durchgemacht/cycles-control-all-config
-- **Cycles Mods** (mod, active, tested: partly, base OS Model:Cycles) https://github.com/100demons/cycles-mods
+- **Cycles Mods** (mod, active, tested: partly, base OS Model:Cycles OS 1.13) https://github.com/100demons/cycles-mods
 - **Cycles One-Shot** (mod, unreachable, tested: unit, base OS 1.13) https://github.com/durchgemacht/cycles-one-shot
 - **elektron-model-cycles-dev** (mod, unverified, tested: not stated) https://github.com/janneruohomaki/elektron-model-cycles-dev
-- **Elektron-Model-Machinedrum** (mod, wip, tested: not-stated, base OS Model:Cycles) https://github.com/Talachan12/Elektron-Model-Machinedrum
+- **Elektron-Model-Machinedrum** (mod, wip, tested: not-stated, base OS Model:Cycles OS 1.13, with voices from your own Machinedrum OS 1.63) https://github.com/Talachan12/Elektron-Model-Machinedrum
 - **elektron-model-tweaks** (mod, active, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
 - **FERAL (nine noisy models)** (mod, active, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/feral
 - **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase

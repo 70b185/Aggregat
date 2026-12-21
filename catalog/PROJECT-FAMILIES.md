@@ -195,13 +195,13 @@ Devices: Digitone (MKI) / Digitone Keys. [repo](https://github.com/aleks-karache
 
 ## DigiFilter (DigiAlchemydsp)
 
-Devices: Digitakt (MKI). [repo](https://github.com/DigiAlchemydsp/DigiFilter)
+Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys. [repo](https://github.com/DigiAlchemydsp/DigiFilter)
 
 - **Filter+ (13 filter types)** (DigiAlchemydsp) - builds on **DigiFilter** (same author; BP/BP2/COMB/TRASH are DigiFilter modes; LICENSE names the DigiFilter authors). [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS)
 
 ## digihealth (pina (irpina))
 
-Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys. [repo](https://github.com/elekloader/digihealth)
+Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitone II. [repo](https://github.com/elekloader/digihealth)
 
 - **analoghealth** (Iced-Cream) - port of **digihealth** (README: irpina's digihealth for the Digitakt mk1, ported to the Rytm MKII and Analog Four MKII). [repo](https://github.com/Iced-Cream/analoghealth)
 
@@ -225,7 +225,7 @@ Devices: Digitakt (MKI). [repo](https://github.com/droelfdroelf/dtdump)
 
 ## Elektron Emu (xerydian)
 
-Devices: Digitakt II, Digitone II, Syntakt. [repo](https://github.com/xerydian/elektron-emu)
+Devices: Digitakt II, Digitone II, Syntakt, Analog Rytm (MKI, MKII), Model:Cycles. [repo](https://github.com/xerydian/elektron-emu)
 
 - **Elektron Emu (joshklomp)** (joshklomp) - copy of **Elektron Emu** (identical commit hashes 30ba7a5 and 03961c6 in both repos (git log 2026-11-18)). [repo](https://github.com/joshklomp/emu-elektron)
 
@@ -272,7 +272,6 @@ flowchart LR
     n_digi2macroosc["Digi2MacroOSC (MACRO)<br/>AGPL-3.0-or-later"]:::copyleft
     n_digi2sophie["Digi2Sophie (SOPHIE)<br/>MIT"]:::permissive
     n_digi2string["Digi2String (STRING)<br/>MIT"]:::permissive
-    n_digifilter["DigiFilter<br/>GPL-2.0-or-later"]:::copyleft
     n_digimod["digimod<br/>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later"]:::copyleft
     n_digiseq_digitakt["DIGISEQ (Digitakt)<br/>GPL-3.0-or-later from 0.11 (its own code GPL-2.0-or-later; the bundled Grids map is GPL-3.0-or-later); GPL-2.0-or-later before"]:::copyleft
     n_digisnake_digitakt["DIGISNAKE (Digitakt)<br/>GPL"]:::copyleft
@@ -309,12 +308,12 @@ flowchart LR
     n_digitone_drum_mode["Digitone Drum Mode<br/>GPL-2.0-or-later"]:::copyleft
     n_digitone2_mods_vitel2["Digitone II mods (vitel2)<br/>GPL-2.0-or-later"]:::copyleft
     n_elektron_mods_rumorismo["Digitone MK1 Modding Project<br/>not recorded"]:::none
+    n_dn2_cfw["Digiwerk (dn2-cfw)<br/>GPL-2.0-or-later"]:::copyleft
     n_directjump_digitone["DIRECT JUMP (Digitone)<br/>GPL"]:::copyleft
     n_dn2_dt2_firmware_research["DN2 DT2 firmware research<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2mk2["DN2 mk2 Mod (dn2mk2-firmware)<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2_tools_depattern["DN2 Tools (dn2mk2 browser tools)<br/>not stated"]:::none
     n_dn2_wishes["DN2 WISHES<br/>AGPL-3.0"]:::copyleft
-    n_dn2_cfw["dn2-cfw<br/>GPL-2.0-or-later"]:::copyleft
     n_dn2_firmware_explore["dn2_firmware_explore<br/>AGPL-3.0-or-later"]:::copyleft
     n_gestalt_digitone["GESTALT (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_mnm_fx_routing_dn2["Monomachine FX and routing for Digitone…<br/>AGPL-3.0"]:::copyleft
@@ -412,6 +411,7 @@ flowchart LR
     n_digi_roll_studio["digi-roll-studio<br/>GPL-3.0-or-later"]:::copyleft
     n_digiemu["digiemu<br/>GPL-2.0"]:::copyleft
     n_digiemu_vst3["digiemu-vst3<br/>GPL-2.0"]:::copyleft
+    n_digifilter["DigiFilter<br/>GPL-2.0-or-later"]:::copyleft
     n_digihealth["digihealth<br/>GPL-2.0"]:::copyleft
     n_digikit["digikit<br/>AGPL-3.0-or-later with extra terms"]:::copyleft
     n_digitakt_digitone_mcp["digitakt-digitone-mcp<br/>MIT"]:::permissive

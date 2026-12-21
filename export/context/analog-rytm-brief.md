@@ -194,6 +194,8 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 ## 8. Mods, firmware, loaders and emulators for this device
 
 - **analog-emu (rytm-emu)** (emulator, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
+- **Elektron Emu** (emulator, tested: not stated, base OS one OS version per machine (named in each plug-in's …) https://github.com/xerydian/elektron-emu
+- **Elektron Emu (joshklomp)** (emulator, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **sidecar-emu (Sidecar emulator)** (emulator, tested: not stated) https://github.com/Iced-Cream/sidecar-emu
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
 - **Modwerk (formerly Octamod)** (loader, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI …) https://github.com/repeat98/modwerk

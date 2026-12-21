@@ -1491,28 +1491,6 @@
    "COPYING*"
   ]
  },
- "digichroma": {
-  "checked": "2026-10-31 13:54 UTC",
-  "files": {
-   "LICENSE": "9efa6fbc9628",
-   "README.md": "41ce6c42b294"
-  },
-  "head": "09456179af986f93b06f5885bbeb16be173bce72",
-  "repo": "https://github.com/irpina/digichroma",
-  "seen": "2026-11-10 13:29 UTC",
-  "tags": [
-   "v0.1",
-   "v0.1.1",
-   "v0.2"
-  ],
-  "watch": [
-   "*.md",
-   "*/mod.json",
-   "*.toml",
-   "LICENSE*",
-   "COPYING*"
-  ]
- },
  "digicmi": {
   "checked": "2026-11-16 06:30 UTC",
   "files": {
@@ -1569,29 +1547,6 @@
    "v0.7",
    "v0.8",
    "v0.9"
-  ],
-  "watch": [
-   "*.md",
-   "*/mod.json",
-   "*.toml",
-   "LICENSE*",
-   "COPYING*"
-  ]
- },
- "digicosm": {
-  "checked": "2026-10-31 13:54 UTC",
-  "files": {
-   "LICENSE": "9efa6fbc9628",
-   "README.md": "d1b7ec985f35"
-  },
-  "head": "a5a2f5595aa5455ecd2d59a4558747b09903adbf",
-  "repo": "https://github.com/irpina/digicosm",
-  "seen": "2026-11-10 13:29 UTC",
-  "tags": [
-   "v0.1",
-   "v0.1.1",
-   "v0.1.2",
-   "v0.2"
   ],
   "watch": [
    "*.md",

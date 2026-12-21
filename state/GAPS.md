@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1137 of 1278 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-21: 211 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1124 of 1266 are filled (89 %); 114 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 55 |
 | tested | 0 |
-| install | 56 |
+| install | 57 |
 | features | 0 |
 | licence | 24 |
 
@@ -41,6 +41,7 @@ As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unver
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |
+| [Multitone (multi-boot kernel for Digitone II firmwares)](../p/multitone/) (`multitone`) | 9 | base OS, install |
 | [rytm-fw-re](../p/rytm-fw-re/) (`rytm-fw-re`) | 9 | licence |
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
@@ -98,7 +99,7 @@ As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unver
 | [BLAST (OPL2-style FM)](../p/blast/) (`blast`) | 0 | version |
 | [Cycles Engines](../p/cycles-engines/) (`cycles-engines`) | 0 | version, install, licence |
 | [DigiAlchemy GamePack Vol.1](../p/digialchemy-gamepack-1/) (`digialchemy-gamepack-1`) | 0 | version |
-| [digirequests (Digitakt request mods)](../p/digirequests/) (`digirequests`) | 0 | base OS, version |
+| [digirequests (Digitakt request mods)](../p/digirequests/) (`digirequests`) | 0 | version |
 | [SEND FX (Digitone mk1)](../p/digisendfx/) (`digisendfx`) | 0 | version |
 | [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (`digitakt-ii-splash-screens`) | 0 | version, install |
 | [Digitakt integrated sidecar](../p/digitakt-sidecar-pi/) (`digitakt-sidecar-pi`) | 0 | version |
@@ -118,25 +119,4 @@ As of 2026-12-21: 213 entries in the mods list (without unreachable repos, unver
 
 Entries with dated notes from 8 or more different days since their description was last compared with the project's own README (`described`; "never" when the field is missing). Read the README of the top three in each update run, from the top and not as a diff, and compare it with `summary`, `kind`, `brings`, `features` and `own_mods`; correct what differs and set `described` to the day (docs/UPDATING.md).
 
-| Entry | Days with notes since | Described |
-|---|---|---|
-| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 45 | never |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 33 | never |
-| [octabam](../p/octabam/) (`octabam`) | 30 | never |
-| [elekloader](../p/elekloader/) (`elekloader`) | 28 | never |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 27 | never |
-| [Synfact](../p/synfact/) (`synfact`) | 26 | never |
-| [sample-shepherd](../p/sample-shepherd/) (`sample-shepherd`) | 25 | never |
-| [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 23 | never |
-| [Sidecar / Expander](../p/sidecar-expander/) (`sidecar-expander`) | 13 | never |
-| [Digitone Drum Mode](../p/digitone-drum-mode/) (`digitone-drum-mode`) | 11 | never |
-| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 11 | never |
-| [model27](../p/model27/) (`model27`) | 11 | never |
-| [Multitone (shared multi-boot kernel design for Digitone II firmwares)](../p/multitone/) (`multitone`) | 11 | never |
-| [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 10 | never |
-| [STEP VIEW (Octatrack step editor)](../p/octatrack-step-view/) (`octatrack-step-view`) | 9 | never |
-| [Overtone](../p/overtone/) (`overtone`) | 9 | never |
-| [dn2-cfw](../p/dn2-cfw/) (`dn2-cfw`) | 8 | never |
-| [dn2_firmware_explore](../p/dn2-firmware-explore/) (`dn2-firmware-explore`) | 8 | never |
-| [SPOKES](../p/spokes/) (`spokes`) | 8 | never |
-| [trig-seedr](../p/trig-seedr/) (`trig-seedr`) | 8 | never |
+None.

@@ -32,12 +32,15 @@ Data last verified: 2026-12-21
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-11-14 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **Elektron Project Companion** (Claptom-music) | tool | - | - | - | 2026-11-07 | [repo](https://github.com/Claptom-music/elektron-project-companion) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
+| **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **Analog Rytm MK1 OS 1.74 mods** (hugz202) | mod | - | Analog Rytm MK1, OS 1.74 | - | 2026-10-28 | [repo](https://github.com/hugz202/AE-analog-rytm-mods) |
+| **Elektron Emu** (xerydian) | emulator | - | one OS version per machine (named in each plug-in's README); not read by us | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
+| **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
 | **rytm-fw-re** (ethernet) | research | - | master @ 2f7f0c4 (2026-10-13); 1.74 | - | 2026-10-13 | [repo](https://github.com/ethernet8023/rytm-fw-re) |
 | **rytm-mods boot report** (Iced-Cream) | research | - | Analog Rytm MKII OS 1.73 | - | 2026-10-13 | [repo](https://github.com/Iced-Cream/rytm-mods-boot-report) |
 | **RytmRandomizer** (buzzijose-hub) | tool | - | main @ 892aaff (2026-09-28); Analog Rytm MK2 and Analog Four MK2 | - | 2026-09-28 | [repo](https://github.com/buzzijose-hub/rytmrandomizer) |
 | **analog-rytm-mkii-research** (genosdk) | research | - | main @ 14570ea (2026-09-25); 1.72 | - | 2026-09-25 | [repo](https://github.com/genosdk/analog-rytm-mkii-research) |
-| **analog-rytm-agent-bridge** (algonormative) | tool | - | Rytm MKII | - | 2026-09-02 | [repo](https://github.com/algonormative/analog-rytm-agent-bridge) |
+| **analog-rytm-agent-bridge** (algonormative) | tool | - | Analog Rytm MKII OS 1.72 | - | 2026-09-02 | [repo](https://github.com/algonormative/analog-rytm-agent-bridge) |
 | **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | main @ 9f85fc8 (2026-02-27) | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
 | **rytm-rs / rytm-sys** (alisomay) | library | - | Analog Rytm firmware 1.70 | - | 2024-12-07 | [repo](https://github.com/alisomay/rytm-rs) · [sys crate](https://github.com/alisomay/rytm-sys) |
@@ -83,6 +86,14 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+
+### Elektron Emu
+
+**VST3 plug-ins that run the real OS of the Digitakt II, Syntakt, Rytm MKII, Digitone II and Model:Cycles in an emulated CPU.**
+
+Five VST3 plug-ins (Mac, Windows) that run each machine's real OS in an emulated CPU: Digitakt II, Syntakt, Analog Rytm MKII, Digitone II, Model:Cycles. Firmware not included; the user places the .syx from Elektron's site in a per-machine folder. +Drive emulated and persisted; WAV loading on DT2, Rytm and DN2. Digitone II's DSP is compiled locally on first open (needs a C compiler, else a slow interpreter that renders offline only). Caveats: Rytm analog voices/effects are a custom model that does not sound like the real machine; Syntakt analog tracks 9-12 missing; Mac builds unsigned. 2 commits, 19 stars, no licence stated. Personal project, not affiliated with Elektron (panel photos belong to Elektron).
+
+_Sources: GitHub README, altstrument tools page, README (2026-12-21)_
 
 ### analog-rytm-mkii-research
 
@@ -164,6 +175,26 @@ Emulator for Analog Rytm, Analog Four/Keys and the Syntakt that boots your own O
 
 _Sources: GitHub search 2026-11-02, README_
 
+### Elektron-Screen-Tool
+
+**Shows the instrument's screen live in a terminal or window at 30 fps, for screen capture.**
+
+The instrument's screen live in a terminal or window at 30 fps for OBS capture; fork of jakobbak/screendump. MIT. Found by GitHub search 2026-11-02; README start read.
+
+_Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
+
+### Elektron Emu (joshklomp)
+
+**A copy of the Elektron Emu plug-ins, which run the real OS of several Elektron machines in an emulated CPU.**
+
+VST3 plug-ins running the real OS of Digitakt II, Syntakt, Rytm MKII, Digitone II and Model:Cycles in an emulated CPU. A copy of xerydian/elektron-emu - both repos hold the same two commits (30ba7a5, 03961c6, author "simo", 2026-10-17; git log 2026-11-18). No licence file seen. Found by GitHub search 2026-11-02; README start read.
+
+_Related: copy of `elektron-emu` (identical commit hashes 30ba7a5 and 03961c6 in both repos (git log 2026-11-18)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
+
 ### analoghealth
 
 **digihealth's SYSTEM INFO and remote keys ported to the Analog Rytm and Analog Four.**
@@ -192,7 +223,7 @@ MCP control plane with 32 tools so a coding agent can operate a Rytm MKII (patte
 
 _Related: uses tool `elektroid` (README: a pinned Elektroid CLI fork for sample management) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
 
 ### Kitsmith
 

@@ -28,7 +28,7 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | digiemu | irpina/digiemu | https://github.com/irpina/digiemu |
 | digi-roll | zooloo303/digi-roll README | https://github.com/zooloo303/digi-roll |
 | digi-roll-protocol | zooloo303/digi-roll `docs/elektron-sysex-protocol.md` (RPC and dump framing for DT1/DT2/DN2, product ids, captured on units) | https://github.com/zooloo303/digi-roll/blob/main/docs/elektron-sysex-protocol.md |
-| digislicer, digifilter, digihealth, digisplash, digicandy, digitables, digicosm, digichroma, tone-fx, dt-fm, digitakt2-perform | READMEs of the like-named repos | see `../data/projects.yml` for each repo URL |
+| digislicer, digifilter, digihealth, digisplash, digicandy, digitables, tone-fx, dt-fm, digitakt2-perform | READMEs of the like-named repos | see `../data/projects.yml` for each repo URL |
 | modded-cycles-thread | elektronmods thread 7 (Modded-Cycles) | https://elektronmods.com/thread-7-modded-cycles-6-track-usb-multi-out-syntakt-engine-port-web |
 | elektroid, overwitch, screendump | READMEs of dagargo/elektroid, dagargo/overwitch, jakobbak/screendump | see `../data/projects.yml` |
 | elektron-heat-notes | Analog Heat MKII OS release notes (how to upgrade) | https://www.elektron.se/analog-heat-mkii-os-release-notes |
@@ -128,6 +128,8 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | tonefx-readme | DigiAlchemydsp/Tone-FX README | https://github.com/DigiAlchemydsp/Tone-FX |
 | digi1-readme | gdeo607/digi1_mods README | https://github.com/gdeo607/digi1_mods |
 | digisophie-readme | soejrd/digisophie README | https://github.com/soejrd/digisophie |
+| digichroma | irpina/digichroma README (the repo is now irpina/digiprism) | https://github.com/irpina/digiprism |
+| digicosm | irpina/digicosm README (the repo is now irpina/digiswarm) | https://github.com/irpina/digiswarm |
 | digiprism-readme | irpina/digiprism README (DigiChroma renamed) | https://github.com/irpina/digiprism |
 | digiswarm-readme | irpina/digiswarm README (DigiCosm renamed) | https://github.com/irpina/digiswarm |
 | syfm4-readme | Rxuting/sy-fm4 README | https://github.com/Rxuting/sy-fm4 |

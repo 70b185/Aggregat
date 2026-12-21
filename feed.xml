@@ -4,9 +4,16 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions (#49)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1b841f9a6efc245c4bc860a00ce8a1a5c5b1bcee"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1b841f9a6efc</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: Digitakt Sample Manager (Tool, Digitakt, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-sample-manager"/>
@@ -14,13 +21,6 @@
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="project"/>
     <summary>A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI.</summary>
-  </entry>
-  <entry>
-    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions</title>
-    <link href="https://github.com/70b185/Aggregat/commit/91808414793e576451b323fb13d972ddd2952c39"/>
-    <id>https://70b185.github.io/Aggregat/#commit-91808414793e</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
   <entry>
     <title>Daily update 2026-12-21</title>
@@ -398,7 +398,7 @@
     <id>https://70b185.github.io/Aggregat/#project-greipr</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing.</summary>
+    <summary>A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.</summary>
   </entry>
   <entry>
     <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>

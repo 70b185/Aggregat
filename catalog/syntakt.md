@@ -20,7 +20,6 @@ Data last verified: 2026-12-21
 | **SynCrackd** (Vuulgaris) | mod | - | v0.2 (tag, 2026-11-16): the sleep image; Syntakt OS 1.42 | v0.2 | 2026-11-16 | [repo](https://github.com/Vuulgaris/syncrackd) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
-| **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **Syntakt MAX (Synthack-OS fork)** (kariGardarsson) | mod | - | Syntakt MAX modular builder RC2 (tag, 2026-10-20); RC1 (2026-10-19); MAX 1.0 (2026-10-17); Syntakt OS 1.41 | syntakt-max-v1.0 | 2026-10-21 | [repo](https://github.com/karigardarsson/Synthack-OS) · [release max](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0) · [release builder](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1) · [forum max](https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware) · [forum fm4](https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt) · [max guide](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt.md) · [personal qol 1 42](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt-qol.md) · [personal modular plus](https://github.com/karigardarsson/karigardarsson/blob/main/modular-plus.md#syntakt) · [lumen studio](https://github.com/karigardarsson/karigardarsson/blob/main/lumen.md#syntakt) |
 | **SyntHack OS (upstream)** (Angelo-politek) | mod | - | v0.9.0 (2026-10-19) per altstrument; README text said v0.8.0; Syntakt OS 1.41 | v0.9.0 | 2026-10-19 | [repo](https://github.com/Angelo-politek/Synthack-OS) |
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine (named in each plug-in's README); not read by us | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
@@ -173,7 +172,7 @@ _Sources: GitHub README, altstrument Syntakt page, README (2026-12-13; rewritten
 
 Five VST3 plug-ins (Mac, Windows) that run each machine's real OS in an emulated CPU: Digitakt II, Syntakt, Analog Rytm MKII, Digitone II, Model:Cycles. Firmware not included; the user places the .syx from Elektron's site in a per-machine folder. +Drive emulated and persisted; WAV loading on DT2, Rytm and DN2. Digitone II's DSP is compiled locally on first open (needs a C compiler, else a slow interpreter that renders offline only). Caveats: Rytm analog voices/effects are a custom model that does not sound like the real machine; Syntakt analog tracks 9-12 missing; Mac builds unsigned. 2 commits, 19 stars, no licence stated. Personal project, not affiliated with Elektron (panel photos belong to Elektron).
 
-_Sources: GitHub README, altstrument tools page_
+_Sources: GitHub README, altstrument tools page, README (2026-12-21)_
 
 ### Synfact
 
@@ -203,16 +202,6 @@ Emulator for Analog Rytm, Analog Four/Keys and the Syntakt that boots your own O
 
 _Sources: GitHub search 2026-11-02, README_
 
-### Elektron-Screen-Tool
-
-**Shows the instrument's screen live in a terminal or window at 30 fps, for screen capture.**
-
-The instrument's screen live in a terminal or window at 30 fps for OBS capture; fork of jakobbak/screendump. MIT. Found by GitHub search 2026-11-02; README start read.
-
-_Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
-
-_Sources: GitHub search 2026-11-02, README_
-
 ### elkflash
 
 **A command-line flasher that sends an Elektron OS file to a unit over USB.**
@@ -231,7 +220,7 @@ VST3 plug-ins running the real OS of Digitakt II, Syntakt, Rytm MKII, Digitone I
 
 _Related: copy of `elektron-emu` (identical commit hashes 30ba7a5 and 03961c6 in both repos (git log 2026-11-18)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
 
 ### trig-seedr
 

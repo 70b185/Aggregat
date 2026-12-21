@@ -175,4 +175,4 @@ GitHub stars over all entries: 5217; the ten most starred hold 48 %, 119 entries
 
 ## Audit
 
-Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 30 so far, the last on 2026-12-14. Confirmed 25, differs 4, source gone 0, could not be checked 1. Of the 29 that could be compared, 86 % matched their source. 20 were facts, 10 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.
+Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 45 so far, the last on 2026-12-21. Confirmed 38, differs 6, source gone 0, could not be checked 1. Of the 44 that could be compared, 86 % matched their source. 30 were facts, 15 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.

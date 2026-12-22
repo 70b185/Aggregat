@@ -324,13 +324,13 @@ _Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-
 
 **An extensible platform for machines, effects and tools on the Digitakt II, Digitone II and Syntakt, with its own workbench app, emulator and SDK.**
 
-More than a set of mods: digikit wants to be a platform that others can build on, with stability first. You flash a small runtime once, then load machines, effects and tools while the box is running. The workbench feels like Elektron Transfer with a studio attached: move samples and modules, watch scope and spectrum, or try things in the emulator before your hardware ever sees them.
+You flash a small runtime once, then load machines, effects and tools from the card while the box is running. The workbench app moves samples and modules to the device, shows scope and spectrum, and can run the firmware in an emulator first. Others can write their own modules with the SDK.
 
 - modules hot load on the device; one module can be built for all three boxes
 - workbench app with file transfer for samples and modules, similar to Elektron Transfer
 - digikit's own emulator runs the real firmware of all three devices
 - sample pools and sample playback on all three devices
-- for makers: SDK, sound tests, telemetry, profiling and a large test suite
+- for makers: SDK, sound tests, telemetry, profiling and a test suite
 
 **Good to know:** The project calls itself experimental until version 1.0. On the Syntakt, only the digital side is covered.
 

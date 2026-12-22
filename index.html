@@ -119,6 +119,8 @@
   .md-chk { color:var(--mute); cursor:pointer; } .md-chk input { accent-color:var(--fg); vertical-align:-2px; }
   .md-h { font-size:var(--fs-s); font-weight:600; text-transform:uppercase; letter-spacing:.06em; margin:22px 0 10px; display:flex; gap:10px; align-items:baseline; }
   .md-h span { color:var(--mute); font-weight:400; text-transform:none; letter-spacing:0; }
+  .md-h { flex-wrap:wrap; } .md-h .md-sort { margin-left:auto; display:flex; gap:6px; align-items:center; color:var(--fg); white-space:nowrap; }
+  .md-sort select { font:inherit; padding:2px 6px; border:1px solid var(--line); border-radius:0; background:var(--bg); color:var(--fg); }
   .md-x { font:inherit; font-size:var(--fs-s); border:1px solid var(--line); background:transparent; color:var(--fg); border-radius:0; padding:1px 8px; cursor:pointer; text-transform:none; letter-spacing:0; }
   .md-loaders { display:grid; grid-template-columns:repeat(auto-fill, minmax(165px, 1fr)); gap:8px; }
   .md-ld { font:inherit; text-align:left; border:1px solid var(--line); background:transparent; color:var(--fg); border-radius:0; padding:8px 10px; cursor:pointer; display:flex; flex-direction:column; gap:2px; }
@@ -576,7 +578,7 @@ function init() {
   const want = ALIAS[p.get("t")] || p.get("t");
   if (VIEWS[want] && want !== "project") tab = want;
   if (p.get("p")) { tab = "project"; projId = p.get("p"); }
-  AggMods.setState({via: p.get("via"), sort: p.get("sort"), all: p.get("all")});
+  AggMods.setState({via: p.get("via"), sort: p.get("sort"), rev: p.get("rev"), all: p.get("all")});
   D.projects.forEach(x => projIds.add(x.id));
   $("q").value = p.get("q") || "";
   $("tabs").innerHTML = NAV.map(n => `<button data-s="${n.k}">${esc(n.l)}</button>`).join("");

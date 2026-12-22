@@ -6,10 +6,28 @@
   const list = s => String(s || "").split(",").filter(Boolean);
   const DAY = 864e5;
   // what the user picked, kept while the page is open
-  const S = {via: "", sort: "updated", all: false};
+  const S = {via: "", sort: "updated", rev: false, all: false};
 
   const updated = p => [p.last_activity || "", p.pushed || ""].sort().pop();
   const found = p => p.first_seen || "";
+  // the day a mod came out: the day its repo was created on GitHub, or for a platform's mod the day its folder first
+  // appeared in the platform's repo (state/own_mods.json). Empty when we do not know it.
+  const released = p => String(p.published || p.created || "").slice(0, 10);
+  // the orders the list offers: the date each one sorts by and shows on the card, and the word in front of it
+  const SORTS = {
+    updated: {label: "Last updated", date: updated, word: "updated", title: "last update (release, forum post or push)", turn: ["newest first", "oldest first"]},
+    released: {label: "Release date", date: released, word: "released", title: "first published: the day the repo was created, or the day the mod's folder appeared in its platform's repo", turn: ["newest first", "oldest first"]},
+    found: {label: "Added to Aggregat", date: found, word: "added", title: "added to Aggregat", turn: ["newest first", "oldest first"]},
+    name: {label: "Name", turn: ["A to Z", "Z to A"]}
+  };
+  const byName = (a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"});
+  // newest first, or oldest first when turned; a mod without the date always comes last, and equal days go by name
+  function sorter(key, rev) {
+    const date = SORTS[key].date;
+    if (!date) return (a, b) => rev ? byName(b, a) : byName(a, b);
+    return (a, b) => { const x = date(a), y = date(b);
+      return !x !== !y ? (x ? -1 : 1) : (rev ? x.localeCompare(y) : y.localeCompare(x)) || byName(a, b); };
+  }
   function short(s, n) {
     let t = String(s || "").replace(/\s+/g, " ").trim();
     const m = t.match(/^(.{40,}?[a-z0-9)\]])\. /);
@@ -41,6 +59,7 @@
       id: `${p.id}:${m.path || m.name}`, name: m.name, author: m.author || shortAuthor(p.author), kind: "mod", list: "mods",
       devices: (m.devices || list(p.devices)).join(","), status: p.status, summary: m.what, notes: "", version: m.version,
       tested: m.tested, access: m.access, origin: m.origin, last_activity: m.updated || "", first_seen: m.first_seen || "",
+      published: m.published || "",
       base_os: "", links: "{}", platform: p.id,
       repo: m.path && /^https:\/\/github\.com\//.test(p.repo || "") ? `${p.repo}/tree/HEAD/${m.path}` : p.repo})));
   }
@@ -95,12 +114,7 @@
     const words = ctx.words || [];
     if (S.via && !byId[S.via]) S.via = "";            // a link with a platform that is no longer listed
     let rows = filtered(D, words).filter(p => ctx.devOk(list(p.devices)));
-    const SORT = {
-      updated: (a, b) => updated(b).localeCompare(updated(a)),
-      found: (a, b) => found(b).localeCompare(found(a)),
-      name: (a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"})
-    };
-    rows = rows.slice().sort(SORT[S.sort]);
+    rows = rows.slice().sort(sorter(S.sort, S.rev));
     const nNew = catalogue(D, false).filter(p => found(p) > cutNew).length;
     const total = catalogue(D, S.all).length, nOwn = catalogue(D, S.all).filter(p => p.platform).length;
 
@@ -122,8 +136,10 @@
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
     const nHelp = S.via ? own(byId[S.via]).filter(isHelper).length : 0;
     const nPacks = S.via ? rows.filter(p => p.packs).length : 0;
-    const shownDate = p => S.sort === "found" ? found(p) : updated(p);
-    const dateTitle = S.sort === "found" ? "added to Aggregat" : "last update (release, forum post or push)";
+    // the card shows the date the list is sorted by, and says which one it is; sorted by name it shows the last update
+    const shown = SORTS[S.sort].date ? SORTS[S.sort] : SORTS.updated;
+    const shownDate = p => shown.date(p) ? `${shown.word} ${shown.date(p)}` : shown === SORTS.released ? "release date not known" : "";
+    const dateTitle = shown.title;
 
     const devs = p => list(p.devices).map(d => `<span class="md-tag" style="--dc:var(--c-${esc(d)})">${esc((ctx.devName[d] || d).replace(/ \(.*\)$/, ""))}</span>`).join("");
     const card = p => {
@@ -153,10 +169,6 @@
       <p class="md-lead">${total} mods: ${total - nOwn} projects of their own and ${nOwn} that ship with a platform. ${nNew} new in the last 7 days${S.all ? "" : nHidden ? ` (${nHidden} more are unreachable or not yet checked by us; tick the box below to see them)` : ""}.
         Mods are unofficial: <a href="https://github.com/70b185/aggregat/blob/master/hardware/common/recovery.md">read the recovery notes</a> before you flash anything.</p>
       <div class="md-ctl">
-        <select id="md-sort" aria-label="Sort">
-          ${[["updated", "Recently updated"], ["found", "Newest in Aggregat"], ["name", "Name"]]
-            .map(([k, l]) => `<option value="${k}"${S.sort === k ? " selected" : ""}>${l}</option>`).join("")}
-        </select>
         <label class="md-chk"><input type="checkbox" id="md-all"${S.all ? " checked" : ""}> unreachable and unverified too</label>
       </div>
       <h2 class="md-h">Loaders and platforms <span>pick one to see its mods</span></h2>
@@ -170,7 +182,10 @@
         ${quiet.map(l => `<a class="md-ld" href="?p=${esc(l.id)}">
           <b>${esc(l.name.replace(/\s*\(.*\)$/, ""))}</b><span>${esc(devSummary(l))}${tileBrings(l) ? ` · ${esc(tileBrings(l))}` : ""}</span><span>${esc(l.summary || short(l.notes, 140))}</span></a>`).join("")}
       </div>` : ""}
-      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length - nPacks} shown${nPacks ? ", plus ready packs of them" : ""}${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
+      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length - nPacks} shown${nPacks ? ", plus ready packs of them" : ""}${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span>
+        <span class="md-sort"><label for="md-sort">Sort by</label>
+          <select id="md-sort">${Object.entries(SORTS).map(([k, s]) => `<option value="${k}"${S.sort === k ? " selected" : ""}>${s.label}</option>`).join("")}</select>
+          <button class="md-x" id="md-rev" title="Turn the order round">${SORTS[S.sort].turn[S.rev ? 1 : 0]}</button></span></h2>
       ${S.via ? parts(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> is part of ${esc(byId[S.via].name)}: ${esc(q.summary)}</p>`).join("")
         + packsFor(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> by ${esc(q.author)}: ${esc(q.summary)}</p>`).join("") : ""}
       <div class="md-grid">${rows.map(card).join("") || `<div class="empty">${S.via && ctx.devs.length
@@ -179,15 +194,18 @@
 
     const c = document.getElementById("count"); if (c) c.textContent = rows.length === total ? `${total} mods` : `${rows.length} of ${total} mods`;
     const redraw = () => draw(root, D, ctx);
-    root.querySelector("#md-sort").onchange = e => { S.sort = e.target.value; (ctx.rerender || redraw)(); };
+    // the list is drawn anew: give the control its focus back, so the keyboard can go on choosing
+    const again = id => { (ctx.rerender || redraw)(); const el = document.getElementById(id); if (el) el.focus(); };
+    root.querySelector("#md-sort").onchange = e => { S.sort = e.target.value; S.rev = false; again("md-sort"); };
+    root.querySelector("#md-rev").onclick = () => { S.rev = !S.rev; again("md-rev"); };
     root.querySelector("#md-all").onchange = e => { S.all = e.target.checked; (ctx.rerender || redraw)(); };   // the device bar counts follow
     root.querySelector(".md-loaders").onclick = e => { const b = e.target.closest("button"); if (!b) return;
       S.via = S.via === b.dataset.v ? "" : b.dataset.v; (ctx.rerender || redraw)(); };
     const x = root.querySelector("#md-clear"); if (x) x.onclick = () => { S.via = ""; (ctx.rerender || redraw)(); };
     const x2 = root.querySelector("#md-clear2"); if (x2) x2.onclick = () => (ctx.clearDevices || redraw)();
   }
-  // state for the page address (?via=, ?sort=, ?all=1), so a filtered view can be shared
-  const getState = () => ({via: S.via, sort: S.sort === "updated" ? "" : S.sort, all: S.all ? "1" : ""});
-  const setState = st => { if (st.via) S.via = st.via; if (["found", "name"].includes(st.sort)) S.sort = st.sort; if (st.all === "1") S.all = true; };
-  window.AggMods = {draw, ownMods, catalogue, feats, showsHidden: () => S.all, filtered, getState, setState};
+  // state for the page address (?via=, ?sort=, ?rev=1, ?all=1), so a filtered view can be shared
+  const getState = () => ({via: S.via, sort: S.sort === "updated" ? "" : S.sort, rev: S.rev ? "1" : "", all: S.all ? "1" : ""});
+  const setState = st => { if (st.via) S.via = st.via; if (SORTS[st.sort]) S.sort = st.sort; if (st.rev === "1") S.rev = true; if (st.all === "1") S.all = true; };
+  window.AggMods = {draw, ownMods, catalogue, feats, showsHidden: () => S.all, filtered, getState, setState, sorter, released};
 })();

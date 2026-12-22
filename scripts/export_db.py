@@ -411,7 +411,8 @@ own_mods = [{"platform": p["id"], "name": m["name"], "author": m.get("author") o
              "devices": ",".join(m.get("devices") or p.get("devices") or []), "version": m.get("version"),
              "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"), "access": m.get("access"),
              "what": m.get("what"), "role": m.get("role"), "own_entry": 1 if m.get("own_entry") else None,
-             "updated": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("updated")} for p in plist for m in p.get("own_mods") or []]
+             "updated": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("updated"),
+             "published": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("published")} for p in plist for m in p.get("own_mods") or []]
 TABLES = {
     "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "own_mods": own_mods, "rules": rules,
     "sources": sources, "conflicts": conflicts, "facts": facts, "addresses": addresses,

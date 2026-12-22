@@ -577,3 +577,27 @@ def test_own_mod_dates_skip_sweeps():
     log = ("@2026-12-20\n\n" + "\n".join(f"{p}/LICENSE" for p in paths) + "\n@2026-12-10\n\nmods/m1/a.c\nREADME.md\n"
            "@2026-12-01\n\nmods/m1/b.c\nmods/m2/a.c\nmods/m10/a.c\n")
     assert own_mods.last_changes(log, paths) == {"mods/m1": "2026-12-10", "mods/m2": "2026-12-01"}
+
+
+def test_own_mod_release_day_survives_a_move():
+    """A mod's folder that is moved keeps its first day; one that leaves a drafts folder came out on that day."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import own_mods
+    log = ("@2026-10-01\nA\told/modules/echo/a.c\nA\tsdk/drafts/tape/a.c\n"
+           "@2026-11-12\nR100\told/modules/echo/a.c\tsdk/modules/echo/a.c\nM\tREADME.md\n"
+           "@2026-12-01\nR100\tsdk/drafts/tape/a.c\tsdk/modules/tape/a.c\nA\tsdk/modules/new/a.c\n")
+    paths = ["sdk/modules/echo", "sdk/modules/tape", "sdk/modules/new", "sdk/modules/absent"]
+    assert own_mods.first_days(log, paths) == {"sdk/modules/echo": "2026-10-01", "sdk/modules/tape": "2026-12-01",
+                                               "sdk/modules/new": "2026-12-01"}
+    state = own_mods.load()
+    assert all(e["published"] <= e.get("updated", "9") for e in state.values() if e.get("published"))
+
+
+def test_mods_can_be_sorted_by_release_date():
+    """The website gets a release day for the mods: the repo's creation day, or the day a platform's mod came out."""
+    core = json.loads((ROOT / "export" / "web" / "core.json").read_text(encoding="utf-8"))
+    own = [m for p in core["projects"] for m in json.loads(p["own_mods"] or "[]") if m.get("path")]
+    assert own and all(m.get("published") for m in own)
+    js = (ROOT / "assets" / "mods.js").read_text(encoding="utf-8")
+    for key in ("updated:", "released:", "found:", "name:"):
+        assert key in js.split("const SORTS = {")[1].split("};")[0]

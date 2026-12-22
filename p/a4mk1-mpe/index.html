@@ -20,17 +20,21 @@ main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h
 a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
 .m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
 ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+.lead{font-size:17px}.fig span{margin-right:24px}.fig b{font-size:20px}.know{border-left:3px solid var(--fg);padding-left:14px}summary{cursor:pointer;margin:12px 0}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
 <body><main>
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>a4mk1-mpe (MPE for the Analog Four MK1)</h1>
 <p class="m">Mod for Analog Four / Analog Keys</p>
-<p>MPE for the poly mode of the Analog Four MK1: per-note bend, slide and pressure on the four voices.</p>
-<p><a class="go" href="../../?p=a4mk1-mpe">Open in the catalogue</a><a class="go" href="https://github.com/ClaidArremer/a4mk1-mpe" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>ClaidArremer</dd><dt>Devices</dt><dd><a href="../../d/analog-four-keys/">Analog Four / Analog Keys</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit: README: hardware-verified on an Analog Four MK1, OS 1.56, with a ROLI Seaboard RISE (read 2026-11-16) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)</dd><dt>Version</dt><dd>mod 0013-mpe (main, 2026-11-16: optional kit switch)</dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-16</dd><dt>Last push</dt><dd>2026-11-16</dd><dt>Installs with</dt><dd><a href="../a4-mk1-mods/">Analog Four / Keys MK1 OS 1.56 mods</a></dd><dt>Source</dt><dd><a href="https://github.com/ClaidArremer/a4mk1-mpe" rel="nofollow">github.com/ClaidArremer/a4mk1-mpe</a></dd></dl>
-<h2>What it does</h2>
+<p class="lead">MPE for the poly mode of the Analog Four MK1: per-note bend, slide and pressure on the four voices.</p>
+<p>Expressive playing on a true analog synth. With this mod, the four voices of the Analog Four MK1 each follow their own finger: bend one note, press another and slide a third. The author tried it with a ROLI Seaboard.</p>
+<p class="fig"><span><b>4</b> Voices</span></p>
+<h2>Highlights</h2>
 <ul><li>MPE Lower Zone on the four poly voices (channels 2-5, manager on 1)</li><li>strike, per-note bend, slide (CC74) and pressure routed through the stock modulation menus</li><li>MPE configuration message sets the member count; 0 turns MPE off</li><li>optional per-kit MPE on/off switch (with a4mk1-arplocks)</li></ul>
+<p class="know"><b>Good to know</b><br>For the Analog Four MK1 only. MPE works in poly mode.</p>
+<p><a class="go" href="../../?p=a4mk1-mpe">Open in the catalogue</a><a class="go" href="https://github.com/ClaidArremer/a4mk1-mpe" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>ClaidArremer</dd><dt>Devices</dt><dd><a href="../../d/analog-four-keys/">Analog Four / Analog Keys</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>tested on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Analog Four MK1 OS 1.56 only (not MKII or Analog Keys)</dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-16</dd><dt>Last push</dt><dd>2026-11-16</dd><dt>Installs with</dt><dd><a href="../a4-mk1-mods/">Analog Four / Keys MK1 OS 1.56 mods</a></dd><dt>Source</dt><dd><a href="https://github.com/ClaidArremer/a4mk1-mpe" rel="nofollow">github.com/ClaidArremer/a4mk1-mpe</a></dd></dl>
 <p class="m">Sources: state/NEW.md 2026-11-16; README (2026-11-16); README and mod.toml (2026-11-17)</p>
 <footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
 may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>

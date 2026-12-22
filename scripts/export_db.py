@@ -28,6 +28,7 @@ import sys
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "mcp"))
+import entry_text  # noqa: E402
 import own_mods as own_mods_lib  # noqa: E402
 import make_db  # noqa: E402  (standard library only; the MCP server uses the same builder)
 
@@ -260,6 +261,9 @@ for p in plist:
         "contains": p.get("contains"), "features": json.dumps(p.get("features") or []), "brings": ",".join(p.get("brings") or []), "made_by": ",".join(p.get("made_by") or []), "part_of": p.get("part_of"), "packs": 1 if p.get("packs") else None, "first_seen": FIRST_SEEN.get(p["id"]),
         "notes": clean(str(p.get("notes") or "")), "links": json.dumps(p.get("links") or {}),
         "sources": json.dumps(p.get("sources") or []),
+        "story": p.get("story"), "highlights": json.dumps(entry_text.highlights(p), ensure_ascii=False),
+        "figures": json.dumps(p.get("figures") or {}, ensure_ascii=False), "good_to_know": p.get("good_to_know"),
+        "version_short": entry_text.short_version(p.get("version")), "os_short": entry_text.short_os(p.get("base_os")),
         "owner": owner, "created": gm.get("created"), "pushed": gm.get("pushed"), "stars": gm.get("stars"),
         "forks": gm.get("forks"), "language": gm.get("language"), "gh_fork": gm.get("fork"),
         "gh_license": None if gm.get("license") in (None, "NOASSERTION") else gm.get("license"),

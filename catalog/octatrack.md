@@ -8,42 +8,42 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **octabam** (Sam Banks, Contributors credited per module) | mod | - | main (2026-12-22, after v0.7.2): TIMER FIX (stock's screen timers stopped until a power cycle after a tap-tempo window closed with FUNC held, SB58), a new TREMOLO effect on FX1 or FX2, lighter LFO AUTO CHANGE reload, sample starts, CX OSC and USB AUDIO OUT copy, and VARISPEED no longer re-checks every track at each loop. Before: v0.7.2 (tag, 2026-12-19): PART SWITCH FIX keeps audio trigs playing when a pattern change selects another Part (a race in stock, SB57); DELAY REST scans silent delay buffers four words at a time; SIDECHAIN_COMPRESSOR's key bus moves so it can sit beside BLACKPYRAMIDS_303; CLYPS asks each machine for its own limits. Before: v0.7.1 (tag, 2026-12-18): the Octabam Bus (delay and reverb run off any track and return into MAIN, with per-track DEL and REV sends, a tap select and MIDI control on 37 CCs), lighter VARISPEED when a Part applies, and fixes in the three remixes, among them SAVE TO NEW losing the Kits file (I347). Before: v0.7 (tag, 2026-12-16): FRAME RECOVERY (after a skipped frame the DSP repeats the bank's previous contents instead of a full-level burst), lower ColdFire load, OCTA303, WAVE CF and CX OSC fixes, SCOPE in all three published remixes; the module library gains SAWWW, MU-SHRM, ATOMIZER, ONEHANDFILL and AUDIOMIDIOUT. Unreleased after it: APPLY SCENE (commit a scene or the crossfader blend into the Part) and a LOCK EDIT fix (I344). Before: Unreleased (2026-12-15/16): new SAWWW super saw machine by MaMarko (up to three notes of seven detuned saws, on the DSP at the track's source seam; test remixes only); BLACKPYRAMIDS_303 ties and slides no longer drop (I338); CX OSC and WAVE CF note-end fixes (I339, I340); DELAY REST, DLPUMP and CX OSC use less ColdFire time; new measurement modules CF CALIB, CF STOPWATCH and FRAME RECOVERY. Before: Unreleased (2026-12-14/15): AUDIO MIDI OUT (audio tracks send MIDI notes on DIN, channel per pattern and track) and ONEHANDFILL (PAGE alone plays FILL) on test remixes; OCTA303 SEAM sleeps a dead voice; acidtrack gains DELAY REST, PART SRAM and FRAME GUARD. Before: Unreleased (2026-12-13/14): MU-SHRM (envelope filter after the Mu-Tron III and Sherman Filterbank 2, keyed through KEYBUS) and ATOMIZER (granular delay for FX2 with freeze and four feedback kinds), both on test remixes. Before: v0.6.4 (tag, 2026-12-11): REMIX SWITCH hang watchdog and read-twice check (I329), 96 files in the remix list; PART SRAM and DELAY REST cut ColdFire frame time; FRAME GUARD second band (190-330 us); WAVE CF at about half the instructions; KITS rescue and clamp (I323) and OCTA303/WAVE CF/CX OSC limits counting CLYPS loads; community remix acidtrack. Before: Unreleased (2026-12-10): RECORDER LOOP FIX plays a recorder buffer recorded once on every trig (#1394); SEQ asks ARE YOU SURE? only about trigs it did not write. Before: Unreleased (2026-12-09/10): the machine limit of OCTA303, WAVE CF and CX OSC also counts CLYPS loads still waiting (#1364); KITS loads Kits again in a bank whose slots it had lost track of (saves one as a RESCUED Kit) and runs every Kit through stock's Part validator before it plays (I323); HOOKS machine_ui shows O, W or C as a machine track's letter and opens the machine list on a [TRACK] double-tap; PATTERN MUTE is a BRAIN setting, off by default. Before: Unreleased (2026-12-08/09): SCALES Part scale (one scale and tonic per bank and Part, followed by SCALE QUANTIZER, the CHROMATIC keys of WAVE, CX OSC and OCTA-303, MIDI tracks and CHORDS FACTORY; saved in KITS records); a paste or undo can no longer put more OCTA303 / WAVE CF / CX OSC machines into a Part than allowed (HOOKS paste_guard); KITS keeps its edit pool on the card (I321); FX1 and FX2 menus in one row order; TRIG MUTE toggles on FUNC release so FUNC + knob still removes locks; ZOOM KEEP keeps the zoom on sliced tracks too. Before, unreleased (2026-12-07): CLYPS as a module (needs DIRECT_JUMP_KYOTI and STORE; refuses RELOAD_FROM_PROJECT, KITS, FREE LOOP and two others); seven ColdFire modules (LAZY CHOP with LAZY CHOP TEMPO, LOCK EDIT, ZOOM KEEP, SRC3 KEY, TRACK TRIG MODE, XF CURVE) now in all three published remixes. Before, unreleased (2026-12-04/05): USB RESET FIX (contributed) in all three remixes; the USB configuration lists audio before MIDI so Linux before 6.12 accepts the streams; SAVE KIT opens on SAVE ALL KITS; VARISPEED pinned to KYOTI 3cec1cf. Not flashed as remixes. Before: Unreleased (2026-12-03/04): STEM REC and CX OSC back in all three published remixes, RND NAME in octabam and octabam-bus; new contributed module DELAY PINGPONG (test remix only); MUTE_MODES pinned to kyoti 0.2.5c. Not flashed as remixes. Before: v0.6.3 (tag 2026-12-02): VARISPEED back to its v0.6.1 version, because v0.6.2 turned WAVE, OCTA-303 and other machine tracks into FLEX at the end of the first pattern cycle (I280); MODULATION's COMB no longer self-oscillates with LOFI 16-48, and STOP STOP cuts its tail. v0.6.2 (tag 2026-12-02): KITS gets SAVE ALL KITS, 7 rows per LEVEL detent and repeated paste or clear; the CHORDS trig mode survives a power cycle; SEQ pitch per machine; VARISPEED keeps QUAN per Part; ColdFire speed-ups; octabam-verbs: VERBERATION's knobs follow the stock reverbs' layout, VIBRATO gets musical FUNC stops. v0.6.1 (tag 2026-11-30, the web builder's version): v0.6 plus one fix in all three remixes: MORPH's long-press timer no longer cancels itself inside its callback, which had emptied the stock soft-timer list (AED stopped following track changes, I264). Earlier: v0.6 (tag 2026-11-28, the web builder's version): the same three remixes; since v0.5 REMIX SWITCH resets USB before its soft reset, a USB attach watchdog, the USB/DIN running-status fix, USB MIDI paused in DISK MODE, FRAME GUARD back at 110 µs, ARR ROW CAP, BROWSE PATH GUARD, KIT templates, OCTA303 v10.0, MIDI LOOPBACK with MIDI SCENES, VERBERATION modes and TEMPO BUS copy, paste and scene locks; the release candidate OCTABAM R1 was flashed on the author's MKII. Earlier: v0.5 (tag 2026-11-22, the web builder's version): the builder and the site publish three remixes, octabam, octabam-verbs (VERBERATION in place of the three stock reverbs, plus VIBRATO, TRANSIENT and RESONATOR always loaded) and octabam-bus (delay and reverb bus with a SEND on every track, no demand loader); octabam gains over v0.4 SCOPE, SCALES, WAVE (ColdFire), CHORDS FACTORY with PAGES, SCREEN, SLOW LFO, BAR LED, REC CS1 SKIP, KEYBUS, FRAME GUARD and REMOTE; EUCLID FILL renamed SEQ; ships with the DARK REV + MODULATION stall as a known fault. Unreleased (2026-11-22/23): FET76 (1176-style limiter) and VCA160 (dbx 160-style compressor keyed through KEYBUS), KEYBUS publishes a mean-square word per track; 1.40C | v0.7.2 | 2026-12-22 | [repo](https://github.com/sambanks/octabam) · [homepage](https://modwerk.app/) |
-| **Ghostbreak** (pmsorhaindo) | tool | - | main 2026-12-22: an Electron studio app over a JSON-RPC sidecar (layout planner, slice playback, pattern rating, a sample recipe editor) and a kit layout planner that compares one slot per hit with slice chains. Before: main 2026-12-17: a kit-per-bank writer (`--kits N`), audition, kit swap and synth-kit docs, timbre descriptors in the sample index. Before: main 2026-12-13: bank generator (16 four-bar breaks per seed), sample index, bank and existing-project writers, MKII run sheets; playback on a unit still to be confirmed. Before: 0.0.1 (pyproject, 2026-12-10), untagged; Octatrack MKII OS 1.40C (target; OS_VERSION copied from a blank project made on the unit) | - | 2026-12-22 | [repo](https://github.com/pmsorhaindo/ghostbreak) |
-| **elekloader** (pina (irpina)) | loader | - | core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10; Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | 2026-12-16: firmware builds, downloads, new installs and USB sync are available again; Modwerk stays on hiatus with minimal support until after the holidays. Octatrack base 0.8.7 (sets of up to 48 modules, was 24), Digitakt II base 0.3.1 (the stock boot animation by default). Before: 2026-12-14: Modwerk is on hiatus: firmware builds, downloads and new installs are paused with no date set for a return; the site stays up for browsing, backups and the steps to restore factory firmware. Before: 2026-12-13: Digitakt II closed beta: the base (Modwerk core 1.1) takes 14 optional insert and send effects over USB, each updated on its own; the page is for signed-up testers (200 places for all machines), the library stays readable; Modwerk keeps these releases out of its public announcements. Before: 2026-12-12: Octatrack Sync checks the card write of a kept set before it says the set survives a restart; a refused short USB piece is resent (host tests only); Midi Mode 2 0.0.26 draft with a LEVEL CC per MIDI track. Before: 2026-12-11: Octatrack LFO View 0.1.0 (draft, not on a unit), Pickup Free-Loop 0.1.0 (TMPO GRAB/OFF on PICKUP, test passed on a MKII) and Mute Modes 0.2.5 (from Kyoti's module, NEIGHBOR chains); SECURITY.md. Before: 2026-12-10: Echo Hall 0.1.0 and Tempo LFO 0.1.0 added (Octatrack), Slice Mem as a draft, Songbook 0.2.2 (a setlist no longer writes its tempo into a pattern, I327); Digitakt II builds stop when the modules' Kit data passes 143 bytes; the audio stack check follows assembly. Before: 2026-12-09: Tuned Comb 0.1.0 added (Octatrack FX, a port from octabam); FM Synth 0.1.6 subscribes to base 0.8.6's shared engine hooks (0.1.5 is refused there); Track Solo 0.2.6 keeps T8 soloed with MASTER TRACK on (I324); Bounce In Place 0.5.0 (STATIC takes, UNDO, CLEAN BOUNCES; emulator only); Sample Layer 0.2.0 (Rytm) adds STRETCH and ELASTIC. Before: 2026-12-08: twelve Octatrack modules added as drafts, each run through test-procedure steps 6-11 on the owner's MKII but not yet listened to: Modwerk's own TZ Flanger, Phaser and Pattern Mute, and ports of octabam modules (FET76, VCA160, Transient, Verberation, RLEN PLEN, Shatter, Spectrum as a draft; Page Loop, Track Trig Mode and Trig Mute by Hteah); Modwerk's own Digitakt mk1 base 5.0 (OS 1.53/1.54) and Digitone mk1 base 3.0 (OS 1.43/1.44) used by beta builds; the Digitakt II base runs on Modwerk's own core; Octatrack base: 22 FM engine hooks, a pattern keeps its measured CPU answer, fewer clicks at a Part change (I322), a removed effect leaves a MISSING page, long-range knobs no longer freeze the unit. Before, 2026-12-07: new modules MAXSAW (Model:Cycles, supersaw machine) and Cassettebox (Octatrack tape effect); Scat Johnson 0.1.3 (follows PLAY through the base's stream channel); Songbook setlists. Before, 2026-12-07: Model:Cycles Control All Config listed (0.1.0-experimental, flashed on a unit). 2026-12-05/06: new modules Sidechain Shaper (Rytm MKII), Grainbox, Loopbox 0.1.1, Scat Johnson and Shred (Octatrack); Micro Timing 0.1.1 moved out of drafts; the Digitakt library dropped the seq-events dependency (no module used it). Before: 2026-12-05: new Octatrack module Glitchbox 0.1.0-experimental (FX2 glitch effect); Fuzzbox 0.2.0-experimental (OCTV voicing, SPUT, VOL follows the track's level); the Live badge now needs a price and a hardware test of the installed version plus regular use, and 31 Octatrack modules are Live by the owner's pick. Before: 2026-12-04: new Octatrack modules Bounce In Place 0.4.0-experimental and Fuzzbox 0.1.0-experimental; SEQ 0.1.2 (pitch locks follow each machine's own scale); VOID 0.1.1 (BAL clip fix); Rytm Improved AMP 0.1.3 (faster ENV RESET AMP fade) and BD ANALOG 0.2.3 (every hit starts from a voice at rest); a measurement of Octatrack machine wake costs. Before: 2026-12-03: Model:Cycles base 6ecdd4b9 released with its first module, Attack 0.1.0-experimental; Rytm MKII bases gain the ev_fx_sends hook in every variant; Improved FX Routing 0.4.1 (SIDE HPF, 24 dB/oct); new HH ALLOY and Sample Layer (Rytm), BoomKick (Digitakt), Defrost and Quick Fill Trig Condition (Octatrack), Scale Loom (A4 MKII); SY RAVE 0.2.0; LFO RND 1.2.1. Before: Rytm MKII base (2026-12-01): the FX track's lock words 38-41 are in every variant (plain, voices, send-bus), and scene and performance locks on them save as themselves (SB18); the lean engine zeroes an idle sample voice's stream every block. Octatrack: VOID 0.1.0 added, Grain 0.2.0, SEQ 0.1.1; Digitakt II: Chord Arp 0.1.1. Rytm MKII base 0.7.1 (2026-11-25..12-01): every set links into a 3.7 MiB mod area; release bases carry the link's identity, load and log but no runtime loader. Octatrack base 0.8.5 (built 2026-11-29; release image RAM-booted on the owner's MKII 2026-11-30): Part effects follow a playing Part change (SB48), picks judged on the new pattern only, IN USE names the track before a sync, paused-machine costs. Analog Four MKII beta build preview on a source-built base (downloads off). Octatrack base 0.8.4 (released 2026-11-29; its code was flashed on the owner's MKII); since 2026-11-28 the Octatrack core (Modwerk core 1.0.0, GPL-3.0-or-later) and the Rytm MKII/MKI core (GPL-2.0-or-later, keeps core-ar2 0.7's interface and saved-data format) are Modwerk's own, and the Digitakt II, Rytm MKII and Model:Cycles bases run on Modwerk's own hook bus (host builds only); since 2026-11-27 every build uses Modwerk's own firmware builder; Digitakt builds on elekloader core 4.4 (OS 1.53/1.54), Digitone on core-dn1 5.4 (OS 1.43/1.44); Digitakt II base on core-dt2 1.1 (downloads off); Model:Cycles base on core-mc 0.3 (beta downloads); Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (closed beta since 2026-12-11: sign-up needed, 200 places shared by all machines, install over USB); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module) | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
-| **Octatrack Manager** (David Ferlay) | tool | - | v0.52.1 (tag, 2026-12-21): the Audio Pool page shows the sample browser's compatibility faces and which projects of the Set use each file. Before: v0.52.0 (tag, 2026-12-19): Export / Import of banks as folder or zip packages, with slot reuse when the same file and trim already exist, a backup before the banks are replaced, and samples of the same name but other audio copied beside as name-2. Before: main (2026-12-18): multi-step selection and editing of pattern settings, per the user guide. Before: v0.51.1 (tag, 2026-12-10): LFO designer Reverse, recorder trigs shown per step, micro-timing and CHAIN AFTER named as the device writes them. Before: v0.50.0 (2026-11-11); Projects saved on OS 1.40 or later | v0.52.1 | 2026-12-21 | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
-| **OT Kyoti FW** (Zac Kyoti) | mod | - | 2026-12-15: BLACKPYRAMIDS_303 pairs each trig with the note queued for the playing step, which ends the occasional dropped tie or slide after a pattern's first note (I338); standalone image flashed and promoted FINAL, KYOTI V1.9BC rebuilt with the same runtime (not flashed as such). Before: 2026-12-13: KYOTI V1.9BC re-promoted FINAL after a flash (BLACKPYRAMIDS_303 with a lighter ColdFire runtime, MUTED SC KEY as ACTIVE/INACTIVE); SIDECHAIN_COMPRESSOR now resets a stock COMPRESSOR's KEY 127 at the Part load instead of guessing each frame (I330). Before: 2026-12-12: OBCLYPS13 (CLYPS machine limit counting waiting loads) and OCTABAM46 (BLACKPYRAMIDS_303's lite voice in octabam form) passed on the author's MKI. Before: KYOTI V1.9, V1.9C and V1.9BC FINAL 2026-12-11 (V1.9 and V1.9C are V1.8 and V1.8C renamed; V1.9BC carries BLACKPYRAMIDS_303's lighter 2x voice, now the main voice; the 4x voice stays a WIP build option for KYOTI only); SIDECHAIN_COMPRESSOR promoted FINAL 2026-12-10 in KYOTI V1.8 and V1.8C (idle gate, only MON = 3 auditions, stock-saved COMPRESSORs come up KEY OFF, MUTED SC KEY DUCKS option; I330). Before: CLYPS machine limits, refused loads and Multi re-entry promoted FINAL 2026-12-05 in CLYPS, KYOTI V1.8C and V1.8BC (a FULL load past a machine's limit is refused with that machine's message; a card reload's feedback comes after the card read; a waiting load that loses its room is cancelled with Tn LOAD CANCELLED; a Multi brought back keeps a member as the active track); V1.8 unchanged. Before: CLYPS C2-AG..AI promoted FINAL 2026-12-03 in CLYPS, KYOTI V1.8C and V1.8BC (a new project is a clean slate; temp saves are never filled for you; SAVE AS NEW retakes the originals; a save's retake redraws an open Clyps view; a lone NO hides a showing Multi first); V1.8 and RELOAD unchanged; CLYPS as an octabam module is a draft pull request there. Before: MUTE_MODES 0.2.5c promoted FINAL 2026-12-02 in MUTE_MODES and KYOTI V1.8 / V1.8C / V1.8BC (NEIGHBOR chains, THRU/PICKUP dry cut, a muted trig's locks, keyed chains); VARISPEED's signature fix (octabam#1337) and rp_bpm promoted FINAL the same day (emulator only). CLYPS 2 promoted FINAL 2026-12-01 in CLYPS, KYOTI V1.8C and V1.8BC (no opt-in needed); the PURGE SAMPLES fix promoted FINAL the same day in KYOTI V1.8/V1.8C/V1.8BC, CLYPS, RELOAD_FROM_PROJECT, VARISPEED_EMUS and BLACKPYRAMIDS_303 (I279). KYOTI V1.8 (with the new RELOAD_FROM_PROJECT) promoted FINAL 2026-11-28, BLACKPYRAMIDS_303 re-promoted FINAL 2026-11-28; CLYPS, KYOTI V1.8C and V1.8BC back to WIP until CLYPS 2 (2026-11-28; promoted FINAL 2026-11-25 before); VARISPEED (VRG3), VARISPEED_EMUS, ERASE_EMPTY_TRIGLESS_LOCKS (MIDI too), BATCH_BUGFIXES and the other feature images FINAL since 2026-11-20; V1.7 kept as tag ref/kyoti-v1.7-2026-11-09; 1.40C | ref/sp12-midside-vem7 | 2026-12-19 | [repo](https://github.com/Zac-Kyoti/octatrack-kyoti-fw) |
-| **telos (elekloader OS)** (elekloader) | loader | - | 0.7 (2026-12-18, untagged): vendors Drive Loader 0.10 (A4 MKII) and 0.23 (Rytm MKII); APPLY & RESTART keeps the working project, and a save shows CHECKING n MODS until it ends. Before: 0.6 (2026-12-17, untagged): vendors Drive Loader 0.9 (A4 MKII) and 0.21 (Rytm MKII); the store now sits in raw sectors (the A4's +Drive sectors 0x3000..0x7a000, the Rytm's raw eMMC beside the +Drive, moved off /mods at the first boot), with no Data router /mods, so TELOS's SysEx (READ now adds get and status) is the only way in. Before: 0.5 for the Analog Four MKII and Analog Rytm MKII (2026-12-16, untagged): vendors Drive Loader 0.8 and 0.20, so a mod sent to TELOS keeps its storage, cold blobs and pool ids as a flashed mod does; needs core-a4mk2 0.15 or core-ar2 0.29. Before: v0.4.2 (tag, 2026-12-06): Digitakt mk1 machine mods from the store need elekloader machine-pages 1.12 or newer, which TELOS asks to read the machine list again after its link (before, such a machine got SLICE's page and its knobs read 0; without machine-pages the mod stops with E15 ev_render_voices). Before: v0.4.1 (tag, 2026-12-04): TELOS 0.4 for the Analog Four MKII (a4mk2 0.4, Drive Loader 0.3 vendored, core-a4mk2 0.12+) and the Analog Rytm MKII (ar2 0.4, Drive Loader 0.15 vendored, core-ar2 0.24+); the telos tool now drives both. Before: 0.4 (tag, 2026-12-01); README 2026-12-03: Analog Rytm MKII and Analog Four MKII unit transfer announced for 0.5 (drives the Drive Loaders over SysEx; no card image). Before: 0.4 (pyproject, 2026-12-01) for Digitone mk1, Digitakt mk1, Digitakt II, Digitone II, Model:Cycles/Samples and Octatrack; Analog Four MKII 0.3 and Analog Rytm MKII 0.1 (built only). Before: Digitone 0.2 (2026-11-14); Octatrack 0.4 (2026-11-16); Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only) | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
-| **SHAMPLE (Octatrack)** (ClaidArremer) | mod | - | build 38 (2026-12-10), untagged; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-shample) |
-| **MASHUP (Octatrack)** (ClaidArremer) | mod | - | build 38 (2026-12-10), untagged; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-mashup) |
-| **MOCKTRON (Octatrack)** (ClaidArremer) | mod | - | build 38 (2026-12-10), untagged; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-mocktron) |
-| **DIGISLICE (Octatrack)** (ClaidArremer) | mod | - | build 38 (2026-12-10), untagged; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-digislice) |
-| **OCTASEQ** (ClaidArremer) | mod | - | build 38 (2026-12-10), untagged; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-octaseq) |
-| **OT MODS (Hteah)** (Hteah) | mod | - | Octatrack MKI, OS 1.40C, built with octabam at a pinned commit | - | 2026-12-10 | [repo](https://github.com/Hteah/ot-mods) |
-| **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0 (tag, 2026-12-08); stock OS; profiles from Elektron's published MIDI tables (no OS version named) | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
-| **MULTI-SAMPLER (Octatrack multisampler)** (Slingdinger) | mod | - | main (2026-12-07), untagged; Octatrack MKI/MKII OS 1.40C | - | 2026-12-07 | [repo](https://github.com/Slingdinger/MULTI-SAMPLER) |
+| **octabam** (Sam Banks, Contributors credited per module) | mod | - | 1.40C | v0.7.2 | 2026-12-22 | [repo](https://github.com/sambanks/octabam) · [homepage](https://modwerk.app/) |
+| **Ghostbreak** (pmsorhaindo) | tool | - | Octatrack MKII OS 1.40C | - | 2026-12-22 | [repo](https://github.com/pmsorhaindo/ghostbreak) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **Octatrack Manager** (David Ferlay) | tool | - | v0.52.1; Projects saved on OS 1.40 or later | v0.52.1 | 2026-12-21 | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
+| **OT Kyoti FW** (Zac Kyoti) | mod | - | 1.40C | ref/sp12-midside-vem7 | 2026-12-19 | [repo](https://github.com/Zac-Kyoti/octatrack-kyoti-fw) |
+| **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
+| **SHAMPLE (Octatrack)** (ClaidArremer) | mod | - | build 38; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-shample) |
+| **MASHUP (Octatrack)** (ClaidArremer) | mod | - | build 38; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-mashup) |
+| **MOCKTRON (Octatrack)** (ClaidArremer) | mod | - | build 38; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-mocktron) |
+| **DIGISLICE (Octatrack)** (ClaidArremer) | mod | - | build 38; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-digislice) |
+| **OCTASEQ** (ClaidArremer) | mod | - | build 38; Octatrack MKII OS 1.40C only | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/octatrack-octaseq) |
+| **OT MODS (Hteah)** (Hteah) | mod | - | Octatrack MKI … | - | 2026-12-10 | [repo](https://github.com/Hteah/ot-mods) |
+| **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
+| **MULTI-SAMPLER (Octatrack multisampler)** (Slingdinger) | mod | - | Octatrack MKI/MKII OS 1.40C | - | 2026-12-07 | [repo](https://github.com/Slingdinger/MULTI-SAMPLER) |
 | **OctaSlice** (slevental) | tool | - | - | - | 2026-12-06 | [repo](https://github.com/slevental/octaslice) |
-| **octabam2elemod (octabam modules as elekloader mods)** (irpina) | mod | - | modwerk-e202fa6 (tag, 2026-12-05): ten Octatrack modules from Modwerk commit e202fa6, converted onto core-ot 0.42 (elekloader v0.12.1). Before: v1.0 (octabam 363861e); Octatrack MKI/MKII OS 1.40C | v1.0 | 2026-12-05 | [repo](https://github.com/irpina/octabam2elemod) |
-| **STEP VIEW (Octatrack step editor)** (Slingdinger) | mod | - | main (2026-11-25), after v0.9.1 (2026-11-14; v0.9 'for testing'); Octatrack MKI/MKII OS 1.40C | v0.9.1 | 2026-11-25 | [repo](https://github.com/Slingdinger/octatrack-step-view) |
+| **octabam2elemod (octabam modules as elekloader mods)** (irpina) | mod | - | modwerk-e202fa6; Octatrack MKI/MKII OS 1.40C | v1.0 | 2026-12-05 | [repo](https://github.com/irpina/octabam2elemod) |
+| **STEP VIEW (Octatrack step editor)** (Slingdinger) | mod | - | Octatrack MKI/MKII OS 1.40C | v0.9.1 | 2026-11-25 | [repo](https://github.com/Slingdinger/octatrack-step-view) |
 | **aCiDtRacK modules** (braikomarko-hub) | mod | - | Octatrack MKI OS 1.40C via octabam | - | 2026-11-24 | [repo](https://github.com/braikomarko-hub/acidtrack-modules) |
-| **SuperSAW-OT** (jokobol) | mod | - | V0.32 source review archive (2026-11-22, REVIEW.md; not installable); V0.31 source snapshot (2026-11-16); Octatrack MKII; Modwerk runtime | - | 2026-11-22 | [repo](https://github.com/jokobol/SuperSAW-OT) |
-| **AERIA OS** (sadnoise (femifleming)) | mod | - | v0.9.5-beta (tag, 2026-11-19): a repair release, no new features (headphones from a cold start, MKII headphone L/R order, level lamps, NO backs out, sequencer lock and MIDI timing, kits A to Z); simulator-tested only. v0.9.4 (not released separately): eight MIDI tracks, crossfader modes, Dutch, 8 patterns and song mode. v0.9.3-beta (2026-11-13): BBD removed, engine in DSP core 0's private memory; Octatrack MKII only; replaces the OS (Elektron's bootloader and Startup Menu stay untouched); the install file is built from the user's own copy of the official OS file, OS 1.40C | v0.9.5-beta | 2026-11-19 | [repo](https://github.com/femifleming/AERIA-OS) |
-| **Octatrick** (Tim Hastie) | mod | - | 2.23 (2026-11-14; modules tag v2.23): SYNTH MACHINE and SY DRUM skip tracks that are not synths, so sample-only projects pay almost nothing for them (PROCESSOR LOAD on an MKI with eight FLEX tracks: 25/31/45/66 % with 0/1/4/8 playing, against 33/39/63/75 % on 2.22); FM SYNTH locks take less memory and 2.22 projects keep their locks. 2.22 (2026-11-01); 1.40C | - | 2026-11-14 | [repo](https://github.com/timhastie/octatrick) |
-| **OCTAMAX** (Maxolydian (mxldyn)) | mod | - | OCTAMAX_2i (2026-11-11; the audio editor follows pattern, bank and Part changes, SB17); 1.40C | dual256-v1 | 2026-11-11 | [repo](https://github.com/mxldyn/octamax) |
+| **SuperSAW-OT** (jokobol) | mod | - | V0.32 source review archive; Octatrack MKII; Modwerk runtime | - | 2026-11-22 | [repo](https://github.com/jokobol/SuperSAW-OT) |
+| **AERIA OS** (sadnoise (femifleming)) | mod | - | v0.9.5-beta; Octatrack MKII only … | v0.9.5-beta | 2026-11-19 | [repo](https://github.com/femifleming/AERIA-OS) |
+| **Octatrick** (Tim Hastie) | mod | - | 2.23; 1.40C | - | 2026-11-14 | [repo](https://github.com/timhastie/octatrick) |
+| **OCTAMAX** (Maxolydian (mxldyn)) | mod | - | OCTAMAX_2i; 1.40C | dual256-v1 | 2026-11-11 | [repo](https://github.com/mxldyn/octamax) |
 | **Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)** (radiohagen) | mod | - | Octatrack OS 1.40C via octabam | - | 2026-10-31 | [repo](https://github.com/radiohagen/octatrack-modules) |
 | **ReBirth to Octatrack** (alexandrubelc) | tool | - | Octatrack with octabam GARDEN36 or later | - | 2026-10-29 | [repo](https://github.com/alexandrubelc/rebirth2octatrack) |
-| **TrackPatterns** (pgstath) | mod | - | 0.1.0 experimental, tested on one MKII; Octatrack OS 1.40C (octabam / Modwerk module) | v0.1.0 | 2026-10-23 | [repo](https://github.com/pgstath/TrackPatterns) |
+| **TrackPatterns** (pgstath) | mod | - | 0.1.0 experimental; Octatrack OS 1.40C (octabam / Modwerk module) | v0.1.0 | 2026-10-23 | [repo](https://github.com/pgstath/TrackPatterns) |
 | **OType** (nordseele) | mod | - | Octatrack firmware (custom; see docs) | - | 2026-10-22 | [repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/) |
 | **OctaDraw** (nordseele) | tool | - | - | v0.13 | 2026-10-21 | [repo](https://github.com/nordseele/octadraw) |
-| **midisc** (bkkbrls-del) | mod | - | MIDISC2.2 (2026-10-15); 1.40C | 1.40MIDISC | 2026-10-15 | [repo](https://github.com/bkkbrls-del/midisc) |
+| **midisc** (bkkbrls-del) | mod | - | MIDISC2.2; 1.40C | 1.40MIDISC | 2026-10-15 | [repo](https://github.com/bkkbrls-del/midisc) |
 | **octalab** (nordseele) | research | - | 1.40C | - | 2026-10-08 | [repo](https://github.com/nordseele/octalab) |
-| **octa-panel** (Tim Hastie) | emulator | - | octatrick-2.9 (2026-09-29); 1.40C | octatrick-2.9 | 2026-09-29 | [repo](https://github.com/timhastie/octa-panel) |
-| **PassOS** (theremoteviewer) | mod | - | v1.0 (2026-09-28); 1.40C | v1.0 | 2026-09-28 | [repo](https://github.com/theremoteviewer/octa-passos) |
-| **midisc-patcher** (bkkbrls-del) | tool | - | main @ 1ce2245 (2026-09-18); 1.40C | - | 2026-09-18 | [repo](https://github.com/bkkbrls-del/midisc-patcher) |
+| **octa-panel** (Tim Hastie) | emulator | - | octatrick-2.9; 1.40C | octatrick-2.9 | 2026-09-29 | [repo](https://github.com/timhastie/octa-panel) |
+| **PassOS** (theremoteviewer) | mod | - | v1.0; 1.40C | v1.0 | 2026-09-28 | [repo](https://github.com/theremoteviewer/octa-passos) |
+| **midisc-patcher** (bkkbrls-del) | tool | - | 1.40C | - | 2026-09-18 | [repo](https://github.com/bkkbrls-del/midisc-patcher) |
 | **midisc (1.40MSC)** (sambanks) | mod | - | Octatrack MK1/MK2 OS 1.40C | octabam-gas-1.40MSC | 2026-09-12 | [repo](https://github.com/sambanks/midisc) |
 | **octa-bt-pt** (bryantysinger) | mod | - | Octatrack OS 1.40C only (hash-checked) | - | 2026-08-23 | [repo](https://github.com/bryantysinger/octa-bt-pt) |
-| **OctaChainer 2** (Kai Drange) | tool | - | v2.0.0 (2026-08-05) | v2.0.0 | 2026-08-05 | [repo](https://github.com/KaiDrange/OctaChainer2) · [homepage](https://ticticelectro.com/2017/08/26/octachainer-v1-3/) |
+| **OctaChainer 2** (Kai Drange) | tool | - | v2.0.0 | v2.0.0 | 2026-08-05 | [repo](https://github.com/KaiDrange/OctaChainer2) · [homepage](https://ticticelectro.com/2017/08/26/octachainer-v1-3/) |
 | **ot-tools-io** (jhw) | library | - | - | - | 2026-08-03 | [repo](https://github.com/jhw/ot-tools-io) · [python lib](https://github.com/jhw/octapy) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
 | **OctaLib** (snugsound) | tool | - | - | 0.1.1.0 | 2025-02-28 | [repo](https://github.com/snugsound/OctaLib) |
@@ -58,7 +58,26 @@ Data last verified: 2026-12-22
 
 ### elekloader
 
-**A mod loader that builds a custom OS from your own stock file and the mods you pick in its shop, with a core for each supported device.**
+**A mod loader that builds a custom OS from your own stock file and the mods you pick in its shop.**
+
+Think of it as a shop for your Elektron box. You pick the mods you like, hand over the stock OS file you already have, and the browser builds one custom firmware out of the two. Most community mods for the mk1 Digitakt and Digitone are made for it, and support reaches from the Octatrack to the Model:Cycles.
+
+- a mod shop with machines, effects, sequencer tools and boot screens
+- combines several mods in one build, as long as they do not claim the same spot
+- everything is built locally from your own OS file
+- installs like a normal OS update
+
+**Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
+
+[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+
+<details><summary>Details and change log</summary>
+
+Version: core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10
+
+Base OS: Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed
+
+Tests: machine-pages 1.2, fxkit and the cores ran on units (shop notes); a stock Rytm MKI 1.74 repacked by its ELE2 writer was flashed, booted, played and restored over USB and DIN (DEVICES.md, I102); core-a4mk2's std1 checks (std-check, std-midi-check, voice-check) passed on an Analog Four MKII on OS 1.56 on 2026-11-12/13; its lock service (0.5) ran on a unit 2026-11-05/06 and 0.8's track-key, voice and SOUND SETUP events on 2026-11-16
 
 Mod loader: user supplies the stock OS file, the tool builds the custom .syx locally. Device table in the README (3016dca, 2026-11-08): Digitakt mk1 and Digitone mk1/Keys supported; Digitakt II 1.17 and Digitone II 1.12 experimental; Octatrack 1.40C supported (linkable core boots on an MKII); Model:Cycles and Model:Samples 1.13 supported (builds work on both units); Analog Rytm MKII 1.74 supported; Analog Four MKII 1.56 experimental proof of concept (hook bus, mod storage, unused DDR and recovery checked on a unit). Canonical repo is unclear: the forum post also embeds github.com/elekloader/elekloader (web app at elekloader.github.io/elekloader); forks exist (AvroraPolnareff, naturarum, toonst, simonjohansson); none is listed, as none has changes of its own. Forum: builder issue reported 2026-10-19. Licence GPL-2.0-or-later. 2026-11-10 (8daa2ea): the shop's list, forms and bots moved to elekloader/shop (#338); mods are submitted there. machine-pages 1.8-1.10, machines-dn1 0.5/0.6 and machines-dn2 0.5 add mono machines and MIDI CCs (emulator-tested per TESTS.md). The linker now refuses odd jump targets into mod RAM after a Digitakt II froze at boot (I61). The README offers a Windows .exe; not every release carries the macOS .dmg. 2026-11-10 (main): core-ar2 0.13 opens the Rytm MKII's TEST slots 44-52 to mod machines, adds per-voice trig and velocity getters, screen calls through stock's routines and per-mod knob ids; machine-pages 1.7 tagged. 2026-11-12 (main): core-a4mk2 0.6 brings core-ar2 0.10-0.13's foundations to the Analog Four MKII (field defaults, the modified mark, the project-save event, payloads, knob looks, screen calls) and a 37.7 MB mods' area. Builds pick older core or helper versions by themselves when a mod patches a place a newer one took (Tone+FX's Digitakt files and Digi EQ 1.0c link with DT1 core 4.0 only; OB-1 0.6 with machine-pages 1.2), and released versions stay available while a listed mod needs them. 2026-11-13 (main): a third file family, ELE2, for the Analog Rytm MKI OS 1.74 (Modwerk's Rytm MKI research holds the measurements behind the profile); the README's table also names 1.73, the profile only 1.74. core-ot 0.9-0.40 opens about 40 more Octatrack events and tables to mods (mutes, sequencer moments, LFO waves, popup rows, PATTERN SETTINGS and PERSONALIZE rows, the playback increment, card file calls, the engine task's jobs, a block to DSP core 1). 2026-11-15 (FORMAT, SDK, CORES): std1 'standard events': a mod that sets events std1 subscribes to device- neutral event names, each core maps them to its own tables, and a subscription the core does not map is refused at link time; std1 and native mods link in one build. core-a4mk2 0.7 is the first core with it and adds native A4 events for knob turns, the analog voice frame and modulation edits. A frame-check build that copied one voice's analog frame words over another's silenced track 1 and was fixed in 0.3 (unit or emulator not stated). 2026-11-16 (docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README): on the Digitone mk1 the build descriptor now carries the stock bytes of each flashed range (ABI 1.2), and TELOS's linker refuses a +Drive mod site that is not stock on the unit, overlaps the flashed build or another mod, or a region outside a free area (link codes 21-28). core-dn1 5.4's core_stock_info copies the OS image to 0x44200000 before the OS runs. 2026-11-17 (ADAPTING, FORMAT, core-ot, settings-ot, dspload-ot, core-a4mk2 READMEs): core-ot 0.41/0.42 add 16 Octatrack events (tempo, scenes, card mount and USB DISK MODE, previews, recorder commands, pages, track select, windows, crossfader, pattern select and edits, arrangement); new dspload-ot 0.2 sends DSP code at run time (mod.json `dsp_load`), also for TELOS card mods; refusal code 23 `early` for a site the OS ran before the +Drive or card link. On the Analog Four MKII the lock service is now checked on a unit. 2026-11-18 (v0.11.0, docs/DRIVE.md, CORES.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs): v0.11.0 ships the newest core of every device, core-a4mk2 0.9 included. The Analog Four MKII gets its own +Drive mods loader (drive-loader-a4mk2 0.1, not yet run): stock 1.56 keeps the +Drive as raw sectors with no file system, so the loader keeps its own two-copy store in sectors stock never addresses. The Rytm loader (0.6) now reads each file into the +Drive area itself (a 64 KB floor replaces the 512 KB staging buffer), and +Drive mods may hold storage fields, sites over the OS, claims, tables of their own, knob ids and std1 subscriptions where the build's descriptor flags allow (descriptor ABI 1.3). drive-loader-ar2's README asks for core-ar2 0.14 while core-ar2's mod.json at the tag reads 0.13. New A4 MKII check mods for live recording, the sequencer and moments (read as expected in the emulator, 2026-11-14). 2026-11-20 (ADAPTING, CORES, DRIVE, FORMAT; core-ar2 README and SKIPS.md; core-dt2, core-dn2, core-a4mk2, drive-loader, smpl-machines READMEs; new AR2 and DT2 examples): core-dt2 1.1 keeps mods' project and kit data in bytes stock writes as zeros (191 bytes a kit), adds value rows, a per-frame parameter event and key LEDs; core-dt2 1.2 and core-dn2 0.5 add what TELOS needs on the unit (card ready, project save and load, crash, restart, task list), checked in digikit's emulator only, not yet on a unit. core-ar2 0.15: knob faces, mod folders in the +Drive sample browser, pad strikes before stock and LED colours, a held USB input gain step, note ends, track mutes, DIN MIDI out, machines given slots by count; 0.16: four optional CPU skips, off at boot (silent voices, idle sample layer, the UI's dynamic_cast, idle delay and reverb), two of which change the sound slightly, and GLOBAL submenus. The linker hands out machine slots, page ids and mod-declared id pools by count, kept in the lockfile. New smpl-machines (a SMPL page machine layer) and smpl-knob-c. Five new Rytm check examples and kit-memo-dt2. core-a4mk2 0.10's core_project_keep lets the A4 loader's APPLY & RESTART keep unsaved project changes. core-a4mk2's README now says core 0.2's pages drew identically on a unit (OS 1.56). 2026-11-22 (AGENTS, ADAPTING, CORES, DRIVE; core-ar2, drive-loader-ar2 and drive-loader-a4mk2 READMEs and PAGE.md; five new Rytm check examples): core-ar2 0.17 brings the std1 standard events to the Analog Rytm MKII and adds knob flags: a mod's own knob can open a destination list as LFO DEST does (only the list bit is honoured). core-ar2 0.18 adds restart calls. drive-loader-ar2 now needs core-ar2 0.18, marks mods with saved data with * and has APPLY & RESTART, as the A4 loader. The new Rytm check examples (std, std-midi, ui, voice, knob-flags) are built and linked only. The core-ar2 README restates its OS-upgrade restart check: analog-emu hung on 5 of 15 upgrades without core's restart routine and 0 of 15 with it (0 of 30 with the panel link paced as on a unit). 2026-11-24 (docs/DRIVE.md, drive-loader READMEs): drive-loader-ar2 0.12 and drive-loader-a4mk2 0.2 give mods a versioned +Drive payload API (drive_payload_abi, count, at, find, info with id, length and sha256, dl_payload_read; imported weakly by sidecar-core) and lock a loaded mod's file until the next boot: an upload over it is kept as <name>.new and swapped in at the next boot with the new CRC written first, so a power cut cannot leave the new file under the old CRC; the MODS page shows UPDATE or LOST and refuses DELETE (IN USE: RESTART FIRST). On the A4 reads that span a card sector go straight into the caller's buffer (a 4 KB read takes 7-10 card reads, not 64-80). 2026-11-25: core-ar2 0.20 adds `ev_store_adopt` (a sound or kit saved with another layout or before core storage is handed to its mod once as it loads; example adopt-check-ar2) and mod storage fields can be pinned to fixed bits with `offset`. core-ar2 0.21 moves the Rytm MKII mods area to 0x47B48000-0x47FFF000 (4.7 MB), above stock 1.74 USB audio feedback ring at 0x47B47440-0x47B47480, which stock rewrites while a host has the audio alternate setting selected; 0.11-0.20 started at 0x47B10000 and reached that ring once a build passed 221 KB. 2026-11-26 (docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2): core-ar2 0.22 lets +Drive mods add machines too: `core_machines` now spans all 19 hidden slots 34-52 (was 10, slots 34-43), and the Drive Loader's entries reach the machine table after `ev_boot_drive`, after which the project loads again (with 0.21 they never reached it). New example drive-machine-check-ar2 tests this without a +Drive. 2026-11-27 (docs/ADAPTING.md): the build profiles pin -std=gnu17, so a gcc that defaults to C23 (15 and later) builds the same code; a mod's own cflags may name another standard. 2026-11-29 (README, docs/CORES.md): a new section says how other projects may reuse the cores. elekloader counts three parts as its own work: the code (mods/core*, the SDK headers, the TypeScript kit), the interface (events, tables, exports, parameter slots, mod pages, project-data layout) and the site map (which firmware addresses each core hooks on each OS). A copy keeps the copyright, licence and author lines and marks changed files with a date (GPL-2.0-or-later; the kit GPL-3.0-or-later); a core written anew from the interface or site map should still name that source in its README or manifest. 2026-12-02 (README, new docs/TELOS.md, CORES, FORMAT, mod READMEs): the web page has a TELOS view that sends mods to a unit's store over Web MIDI (Chrome or Edge) after checking them against the build; shop cards say TELOS-ready or TELOS + flash. DT1 core 4.5, core-mc 0.4 and core-ms 0.4 add what TELOS needs (fs-ready, SysEx, crash, restart, project events, task list). core-dn1 5.5 hooks project save and new project at each call, not at the routines' entries, so KitBank links beside it, and the project-data list moves to +0x1c. core-ar2 0.23 adds a sample-intake event and per-slot sample mutes; smpl-machines uses it in place of its own site. Three new companions (sendbus-ar2, voices-ar2, amp-ar2) give Modwerk's Rytm base names on core-ar2, so Modwerk's Rytm mods link unchanged; .modwerk files load as format 2. Kits saved by a Modwerk build lose the send effect and its locks under sendbus-ar2 and the reverse, because the field layouts differ. mod.json 'exports' limits what a mod exports. The SDK adds -fno-fold-mem-offsets on GCC 14 and later. The recovery table now covers the Models (MIDI IN on a TRS jack). 2026-12-03 (CORES, DRIVE, FORMAT, WEB; core-ar2 README and mod.json; drive-loader-ar2 README, PAGE, new LIBRARY, PROJECTS, TELOS): core-ar2 0.24 adds per-project layouts. Drive Loader 0.15 stores each mod once in a hidden library (/mods/.lib) with 4-byte pointer files in the folders, lets TELOS manage /mods over SysEx, and gives each project slot its own mod list and +Drive layout (loading such a project offers LOAD PROJECT MODS AND RESTART). New refusal code 33: more than 64 living mods with payloads. Clients now check every +Drive read's container length and CRC-32 and read again (three tries, the last in 768-byte chunks). docs/DRIVE.md gives core_machines max 10 while core-ar2's mod.json says 19; we keep 19. 2026-12-04 (v0.12.0/v0.12.1, CORES, ADAPTING, RELEASING; drive-loader-a4mk2 LIBRARY, PROJECTS, TELOS): v0.12.1 rebuilds every released core with -fno-late-combine-instructions: on GCC 15 the late-combine pass folded an address into a post-incrementing move, so drive-loader-ar2 0.15 copied each route entry one byte off and stock's Data router spun after boot (I289). Release notes must now name the gcc and binutils used. core-a4mk2 0.12 brings per-project layouts to the A4; drive-loader-a4mk2 0.3 follows the Rytm loader (hidden library, TELOS over SysEx, per-project mod lists) and refuses more than 64 payload mods. 2026-12-05 (AGENTS, docs/TELOS.md, docs/WEB.md; 2026-12-04): the web page's separate +Drive mods view is gone; its TELOS view now also drives the Rytm MKII and A4 MKII over the Drive Loaders' SysEx. On those units sending formats nothing and removes nothing: a file of the same name is replaced in place, a file the build cannot load is saved but left off, and removing a file that is on, or formatting while mods run, is refused. On the A4 a same-name upload needs a free run of its own size, else the send stops and nothing is removed. Folders, moves and renames stay on the unit's MODS page. 2026-12-06 (docs/WEB.md, drive-loader-a4mk2 README and commits of 2026-12-04/05): the shop has opt-in groups (`optional.json` in the shop repository), shown only when their chip is ticked; the first is "Modwerk's mods" (octabam2elemod's modwerk-e202fa6 files). A card whose file the TELOS store takes has a Send button. When two files of one release replace the same card, the shop updater keeps the one without a suffix (it had crashed). drive-loader-a4mk2 0.4 pushes the data cache line by line by address: a set-and-way CPUSHL pushed nothing to DDR on the MCF5441x, so mod code reached DDR only by eviction. core-a4mk2 0.13 takes the USB device off the bus before a software restart, because a device that goes silent for 3-4 s has stalled a host's hub. 2026-12-07 (docs/WEB.md, AGENTS.md): the web page itself (app.js, style, splash, GIF decoder, TELOS view) moved to elekloader/shop's site/ folder; this repo keeps only the engine side (worker, Python bridge). The shop now opens on a front page with one tile per device and its mod count; devices without an elekloader profile (Syntakt, Analog Heat) link to Contribute. 2026-12-08 (docs/CONVERTERS.md, TELOS.md, ADAPTING.md, CORES.md): builds for converters. A device profile can name another product's converter; the Digitakt mk1 profile names Taktone, so the shop's "Build for" option makes a Digitakt mk1 build that the user then converts with Taktone for an original Digitone. Such a build keeps clear of Taktone's 29 rewritten byte runs (32-byte guard) and of its payload at 0x47BE0000, so the mods' RAM area shrinks (48 KB for +Drive mods beside TELOS 0.4.2, against 176 KB on a Digitakt). Digitone-only keys reach the Digitakt OS as key 0, so mods cannot tell them apart yet. TELOS for Taktone is the Digitakt mk1 file built for Taktone; a TELOS build made for a Digitakt would put Taktone's payload inside its +Drive area. core-ar2 0.27 adds ev_fx_sends (mods add audio to the Rytm MKII's delay and reverb send buses, same name as in Modwerk's Rytm base). 2026-12-16 (ADAPTING, CORES, core-ar2 README and SKIPS.md, smpl-machines README, four new check examples): core-ar2 0.33/0.34 and smpl-machines 0.5 as above; the new span calls are read from the trace and not yet proven on a unit, and stockplay-check is not yet run on a unit. smpl-machines drops its AUTO and STOCK choices for one DEFAULT (stock's sample layer) and now needs core-ar2 0.34. Taktone's website exports a compatibility snapshot that elekloader's shop can take by pull request. 2026-12-17 (ADAPTING, CORES, DRIVE, DRIVE-BYTES, new DRIVE-POOLS, FORMAT, both drive-loader READMEs, usb-mix-check-ar2): +Drive mods take pool ids from the top of a pool down while a flashed build's grow from the bottom up; the ids are kept in /mods/.store (header flags bit 0). New link error 34 `pool`. 2026-12-18 (new drive-loader-ar2/STORE.md, DRIVE, TELOS, both drive-loader READMEs): the Rytm store keeps two directory copies written alternately (header last), writes a file into free sectors before the directory names it, and is left alone by FORMAT +DRIVE and Transfer. The first boot of 0.21 copies the old ekFS /mods into the store, checks each copy by size and CRC-32 and deletes ekFS /mods only after the whole batch is in. The Rytm's +Drive writer has the same multi-chunk footer bug as the A4's.
 
@@ -68,9 +87,30 @@ _Related: vendors `modwerk` (mods/sendbus-ar2, voices-ar2 and amp-ar2 READMEs: M
 
 _Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22)_
 
+</details>
+
 ### Modwerk (formerly Octamod)
 
 **A modular firmware builder (formerly Octamod) with a module library and bases for the Octatrack, Analog Rytm, Digitakt, Digitone and more.**
+
+Once an Octatrack-only project called Octamod, now a workshop for half the Elektron range. You tick modules from a library, Modwerk builds your personal firmware, and on the Octatrack you can swap sets over USB. The catalogue runs from chorus and flanger on the Rytm to granular and looper machines on the Octatrack.
+
+- its own module library, widest on the Octatrack
+- tick what you want, get one firmware
+- effects, machines, sequencer and workflow fixes
+- USB sync for new sets on the Octatrack
+
+**Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
+
+[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+
+<details><summary>Details and change log</summary>
+
+Version: 2026-12-16: firmware builds, downloads, new installs and USB sync are available again; Modwerk stays on hiatus with minimal support until after the holidays. Octatrack base 0.8.7 (sets of up to 48 modules, was 24), Digitakt II base 0.3.1 (the stock boot animation by default). Before: 2026-12-14: Modwerk is on hiatus: firmware builds, downloads and new installs are paused with no date set for a return; the site stays up for browsing, backups and the steps to restore factory firmware. Before: 2026-12-13: Digitakt II closed beta: the base (Modwerk core 1.1) takes 14 optional insert and send effects over USB, each updated on its own; the page is for signed-up testers (200 places for all machines), the library stays readable; Modwerk keeps these releases out of its public announcements. Before: 2026-12-12: Octatrack Sync checks the card write of a kept set before it says the set survives a restart; a refused short USB piece is resent (host tests only); Midi Mode 2 0.0.26 draft with a LEVEL CC per MIDI track. Before: 2026-12-11: Octatrack LFO View 0.1.0 (draft, not on a unit), Pickup Free-Loop 0.1.0 (TMPO GRAB/OFF on PICKUP, test passed on a MKII) and Mute Modes 0.2.5 (from Kyoti's module, NEIGHBOR chains); SECURITY.md. Before: 2026-12-10: Echo Hall 0.1.0 and Tempo LFO 0.1.0 added (Octatrack), Slice Mem as a draft, Songbook 0.2.2 (a setlist no longer writes its tempo into a pattern, I327); Digitakt II builds stop when the modules' Kit data passes 143 bytes; the audio stack check follows assembly. Before: 2026-12-09: Tuned Comb 0.1.0 added (Octatrack FX, a port from octabam); FM Synth 0.1.6 subscribes to base 0.8.6's shared engine hooks (0.1.5 is refused there); Track Solo 0.2.6 keeps T8 soloed with MASTER TRACK on (I324); Bounce In Place 0.5.0 (STATIC takes, UNDO, CLEAN BOUNCES; emulator only); Sample Layer 0.2.0 (Rytm) adds STRETCH and ELASTIC. Before: 2026-12-08: twelve Octatrack modules added as drafts, each run through test-procedure steps 6-11 on the owner's MKII but not yet listened to: Modwerk's own TZ Flanger, Phaser and Pattern Mute, and ports of octabam modules (FET76, VCA160, Transient, Verberation, RLEN PLEN, Shatter, Spectrum as a draft; Page Loop, Track Trig Mode and Trig Mute by Hteah); Modwerk's own Digitakt mk1 base 5.0 (OS 1.53/1.54) and Digitone mk1 base 3.0 (OS 1.43/1.44) used by beta builds; the Digitakt II base runs on Modwerk's own core; Octatrack base: 22 FM engine hooks, a pattern keeps its measured CPU answer, fewer clicks at a Part change (I322), a removed effect leaves a MISSING page, long-range knobs no longer freeze the unit. Before, 2026-12-07: new modules MAXSAW (Model:Cycles, supersaw machine) and Cassettebox (Octatrack tape effect); Scat Johnson 0.1.3 (follows PLAY through the base's stream channel); Songbook setlists. Before, 2026-12-07: Model:Cycles Control All Config listed (0.1.0-experimental, flashed on a unit). 2026-12-05/06: new modules Sidechain Shaper (Rytm MKII), Grainbox, Loopbox 0.1.1, Scat Johnson and Shred (Octatrack); Micro Timing 0.1.1 moved out of drafts; the Digitakt library dropped the seq-events dependency (no module used it). Before: 2026-12-05: new Octatrack module Glitchbox 0.1.0-experimental (FX2 glitch effect); Fuzzbox 0.2.0-experimental (OCTV voicing, SPUT, VOL follows the track's level); the Live badge now needs a price and a hardware test of the installed version plus regular use, and 31 Octatrack modules are Live by the owner's pick. Before: 2026-12-04: new Octatrack modules Bounce In Place 0.4.0-experimental and Fuzzbox 0.1.0-experimental; SEQ 0.1.2 (pitch locks follow each machine's own scale); VOID 0.1.1 (BAL clip fix); Rytm Improved AMP 0.1.3 (faster ENV RESET AMP fade) and BD ANALOG 0.2.3 (every hit starts from a voice at rest); a measurement of Octatrack machine wake costs. Before: 2026-12-03: Model:Cycles base 6ecdd4b9 released with its first module, Attack 0.1.0-experimental; Rytm MKII bases gain the ev_fx_sends hook in every variant; Improved FX Routing 0.4.1 (SIDE HPF, 24 dB/oct); new HH ALLOY and Sample Layer (Rytm), BoomKick (Digitakt), Defrost and Quick Fill Trig Condition (Octatrack), Scale Loom (A4 MKII); SY RAVE 0.2.0; LFO RND 1.2.1. Before: Rytm MKII base (2026-12-01): the FX track's lock words 38-41 are in every variant (plain, voices, send-bus), and scene and performance locks on them save as themselves (SB18); the lean engine zeroes an idle sample voice's stream every block. Octatrack: VOID 0.1.0 added, Grain 0.2.0, SEQ 0.1.1; Digitakt II: Chord Arp 0.1.1. Rytm MKII base 0.7.1 (2026-11-25..12-01): every set links into a 3.7 MiB mod area; release bases carry the link's identity, load and log but no runtime loader. Octatrack base 0.8.5 (built 2026-11-29; release image RAM-booted on the owner's MKII 2026-11-30): Part effects follow a playing Part change (SB48), picks judged on the new pattern only, IN USE names the track before a sync, paused-machine costs. Analog Four MKII beta build preview on a source-built base (downloads off). Octatrack base 0.8.4 (released 2026-11-29; its code was flashed on the owner's MKII); since 2026-11-28 the Octatrack core (Modwerk core 1.0.0, GPL-3.0-or-later) and the Rytm MKII/MKI core (GPL-2.0-or-later, keeps core-ar2 0.7's interface and saved-data format) are Modwerk's own, and the Digitakt II, Rytm MKII and Model:Cycles bases run on Modwerk's own hook bus (host builds only); since 2026-11-27 every build uses Modwerk's own firmware builder; Digitakt builds on elekloader core 4.4 (OS 1.53/1.54), Digitone on core-dn1 5.4 (OS 1.43/1.44); Digitakt II base on core-dt2 1.1 (downloads off); Model:Cycles base on core-mc 0.3 (beta downloads)
+
+Base OS: Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (closed beta since 2026-12-11: sign-up needed, 200 places shared by all machines, install over USB); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)
+
+Tests: 2026-12-05/06: Grainbox (package 808a2cdb) and Loopbox passed the test procedure on MKII twins and were kept; Shred passed on an MKI; Micro Timing ran on an MKII twin (LEVEL, Keep, power cycle); Sidechain Shaper ran as RAM boots on a Rytm MKII; Scat Johnson emulator only (hardware run waived). A Grainbox build that matched the DSP model bit for bit stopped the DSP until a power cycle (I315). Model:Cycles Control All Config flashed as an OS update on a unit (2026-12-03). 2026-12-02..05: Glitchbox 0.1.0 passed test-procedure steps 6-11 on its author's MKII (RAM twin of base ddb56b72) on three packages, the last the shipped 1ae4be59, and the author kept it on the flashed base through a Part reload and a power cycle; two earlier trial problems stay unexplained (a pick refused without a message, a rollback refused as unsafe); Fuzzbox 0.2.0 passed steps 6-11 and the author's stage (a Part saved with 0.1.0 opened with SPUT 0, power cycle). Rytm: two AMP presses back to back landed on COMP (rytm-emu and a MKII). 2026-12-02..04: Bounce In Place ran test-procedure steps 1-10 on the owner's MKII (RAM twin) and save, reload and power cycle as the developer reports (I297, I298); Fuzzbox procedure steps 6-11 and Keep with a power cycle on its author's MKII; Rytm Improved AMP 0.1.3 and BD ANALOG 0.2.3 ran from RAM in the author's rig inside a 25-module private set, neither package alone (I299). 2026-11-28..12-03: six Model:Cycles bases flashed on the submitter's unit (machine table, switches, P1-P4 on CC 20-23, stock fallback, voice hooks, linked tables through a power cycle); not run: recovery over MIDI IN, a kept module through a power cycle, two machine modules. Rytm MKII (RAM-booted unless stated): SIDE HPF 0.4.1, the FX-send hook, HH ALLOY (7 rig cases, save and power cycle), SY RAVE 0.2.0 (six voices 14.5 %, save and power cycle), Sample Layer (author-reported), LFO RND 1.2.1 flashed and back to stock. Digitakt 1.54: BoomKick flashed by its author. Octatrack: Defrost on an MKI, Quick Fill on an MKII (test procedure steps 6-10). A4 MKII 1.56: Scale Loom author-reported. 2026-12-01/02: Improved FX Routing's LOW MONO (build LMC3) ran from RAM on its author's Rytm MKII. Chord Arp 0.1.1 passed on a Digitakt II (OS 1.17) beside Mute Latch, Euclidean Scale and Track Names. VOID 0.1.0 passed Stage 1 and Stage 2 on an Octatrack MKII, including Keep and a power cycle. SEQ 0.1.1's FX destinations passed on an MKII twin and with its author. 2026-11-25..12-01 (Rytm MKII, one unit, OS 1.74): every Rytm base answers the USB link's identity, load and log on the unit; the runtime loader ran trial, Keep and Undo from RAM, and a stock-code site module ran on trial (2026-11-28); a release base was flashed from the site's Send over USB; release checks 2026-11-28 passed: a voices base with 15 modules (151,968 B) was flashed, survived SAVE PROJECT AS, a power-off and an OS upgrade to stock 1.74 and back, and ran a 10-minute soak (load 73.6/76.8 %, peak block 94.9 %); the plain and send-bus variants passed too. Not run: a +Drive format, a run over 10 minutes, a second unit. 2026-12-01: base-next on Modwerk's own core RAM-booted in all three variants. 2026-11-28/29: Octatrack base 0.8.4 candidates on the owner's MKII (RAM boots and twins: the saved set across a base change, a pasted module machine judged as a pick, STOP PLAYBACK FIRST, no LATE record at start, VECTOR tracks not shed, USB DISK MODE with USB MIDI resting); then the release code was flashed, restored a synced Midiverb set after a power cycle and sounded right (I267). Not on a unit: the 30-min soak, the 2 MiB module pool with a large set, program areas and the stream channel; the new Rytm core and shared hook bus are host builds only; the Syntakt project LOAD record is emulator only. 2026-11-27/28: Rave Stab (SY RAVE) ran from RAM on its author's Rytm MKII in six development builds (one voice 6.8 % of an audio block); Scope 0.2.0 opened with a live trace on the flashed 0.8.1 release base; SEQ 0.1.0 passed procedure steps 6-10 on an MKII twin and kept its settings across a project save and power cycle; the Syntakt stack-gap retention test of pull request #1411 failed (I255). 2026-11-25/27: Octatrack base 0.8.3 development twins on the owner's MKII passed test procedure steps 1-4 and 7-10 (2,400-operation soak, 40 packages priced at rest); the SRAM Part read was A/B-tested on a contributor's MKII; 30 layout reconnects with the USB disk reset fix ran with no freeze (I241), 69 reconnects with the 10 s off-bus wait with no drop (I242); the 0.8.3 release image RAM-booted with a 20 s USB Audio 0.4.2 trial; Midiverb 0.2.0, USB Audio 0.4.2, Scope 0.2.0 and the Combo and SEQ drafts passed their procedures on MKIIs (I245, I246); Mono Synth ran from RAM on its author's Rytm MKII (I247). No Digitakt core 4.4 or Digitone core 5.4 build has run on a unit (link and build checks only); the imported Digitakt and Digitone modules are the authors' own released files, tested by their authors. 2026-11-22/27: the Digitakt II base with a test machine passed 8 cases on a tester's unit, and base 948be0c4 with linked voices passed chords, knob turns and FOLD on one unit (a conditional SHARC return had frozen it, I237); Octatrack 0.8.2 development twins on the owner's MKII: recorder busy fix (I233), Sidechain beside big effects (I235), menu and pick-box NO; the 0.8.2 release image was RAM-booted, then flashed to slot B (first start not run); USB Audio 0.4.1 ran on Windows 11 (four-channel input, 600 s duplex; one Undo left the unit off USB, I236); Light Taps ran about an hour on the author's Rytm MKII with save and power cycle; Scope draft trial, Keep and removal on a contributor's MKII. 2026-11-23/25: the Model:Cycles base (release 646706ff and development builds) ran flashed on a submitter's Model:Cycles: identity, audio load, log, module trials, Keep and Undo, refusal while playing, a RAM boot and Transfer beside the link; Mackity and Midiverb I/II passed the test procedure on the owner's Octatrack MKII (0.8.1 twin). 2026-11-21/23: base 0.8 frame admission and the late-entry wait ran on 0.8 development twins on the owner's MKII (I198, I199); the 0.8.1 release image was RAM-booted with 16- and 17-module sets; USB input (predecessor of USB Audio 0.4.0, which itself is unrun) ran 17 min of four-channel duplex audio on an MKII with macOS; Grain 0.1.3, FM Synth 0.1.5 and Tape Echo 0.1.9 had RAM trials; Improved FLTR was RAM-booted on a Rytm MKII; a Digitone II took OS 1.12 over USB MIDI from Modwerk's upgrade messages. 2026-11-13: VECTOR 0.3.2's bank-reset fix and Track Solo 0.2.5 ran on the owner's Octatrack MKII; the Windows USB revision was tested on a Windows 11 PC; on Rytm MKII OS 1.74 the base's digital voices with BD ANALOG 0.2.0 and Improved AMP 0.1.0 ran on the author's unit (RAM rig and flashed); Digi Perform 0.1.4 ran on a Digitakt (1.53/1.54); the Digitakt II pre-send render hook is emulator only; the FRACT draft has a functional unit report only; 2026-11-13/14: Track Names 0.1.3 ran about 2 h on the author's Digitakt II (OS 1.17, core 1.0); POLY8 0.3.3, FM Synth 0.1.3 and Amiga 0.2.0 had RAM trials on the owner's MKII; 2026-11-15: Filter Hz 1.3.0 passed 7 of 7 scripted cases three times on a Rytm MKII (OS 1.74), booted from RAM over the new development link; 2026-11-16: Kits and MIDI Scenes had short RAM trials on the owner's Octatrack MKII; Tuner's USB package ran a timed trial there (base 0.7.5); Filter Hz 1.3.1, Improved AMP 0.1.1, QPER Live Rec 0.2.1, Live Rec Retrig Fix 0.2.2 and Improved SMPL 0.6.0 ran from RAM on the author's Rytm MKII; CC Remap's fixed build checked by its author on a Digitakt I (2026-11-12); 2026-11-17: Octatrack base 0.7.7's delay skip ran about 90 min of send cycling, Part changes and FX2 picks on the owner's MKII with no stall; FM Synth 0.1.4 (7 tracks admitted, 8th refused), Vibrato 0.1.0 and Air Chorus 0.1.3 had RAM trials there; MIDI Engine's release package ran on the author's Rytm MKII (flashed, DIN, also on Modwerk's plain base); Improved AMP 0.1.2 and QPER Live Rec 0.2.2 ran from RAM on the author's Rytm MKII; the Digitakt II base 8650bb8a with Chord Arp, Euclidean Scale and Track Names kept its settings through save and power cycle on a tester's unit (one unit only); 2026-11-18/19: the Micro Timing draft's USB package was kept on an MKII and came back after a power cycle (its LEVEL row only in the emulator), and its CPU price was measured on a development twin; 2026-11-19/20: bases 0.7.10-0.7.12 on the owner's MKII from RAM (Analog BD back after a rolled-back trial, project-load gate, 36 packages priced at rest, USB Audio 0.3.0 in all layouts on macOS with Keep, power cycle and card restore); Improved SMPL 0.6.2/0.6.3 passed 30 rig checks each on the author's Rytm MKII; kitbank 0.2.0 flashed on the author's Digitone (OS 1.44), author-reported
 
 2026-12-06/07: the Rytm MKII/MKI and Model:Cycles bases check the interface they must keep against contract files; the frontend firmware builder is described as Modwerk's own GPL implementation of the elekloader formats; Model:Cycles images are still linked with the kit-pinned elekloader patcher. The Octatrack preflight refuses a soak on banks I-P (program changes reach only A-H). A CLYPS port to Modwerk has started on KYOTI's side (see octatrack-kyoti-fw). 2026-11-27/29: Modwerk now builds every machine's firmware with its own builder (linker, OS containers, module storage, package reader); it was checked byte for byte against the elekloader kit it replaces, and the vendored kit code is gone. The library dropped the Digitakt and Digitone modules that came as other projects' released packages and several of its own imports (see contains); DT-FM's guide had said to keep to one or two tracks without digihealth's FAST AUDIO. The module format's platform kind is now `modwerk` (was `elemod`); installed modules are unchanged. Modwerk now also hosts prebuilt Octatrack base images for verified members, built by the owner from his own OS file "for makers who agreed"; the own-file route stays (Digitakt II, Rytm MKII and Model:Cycles to follow). CI refuses an Octatrack module release that adds more than 2 points of the CPU meter while unused, and the module guide refuses ColdFire-heavy designs before any code. Octatrack effect ids are only preferred now: the base gives each installed effect its own id (128, 109 for modules; card images keep stock's 32, 13 for modules). A review of shared diagnostics (bases 0.8-0.8.2, 172 playing sessions on 59 units) counted 274 CPU FULL refusals, 7.2 million renders dropped by the frame guard with no warning to the player (I256), and 34 of 307 syncs refused. A design for a shared Digitakt II / Digitone II USB link and runtime is under review (design only). 2026-11-12: the Octatrack card firmware builder is retired: modules reach an Octatrack only through the Modwerk base, over USB or as one set file (MODWERK0.SET) on the card; Tuner, Stem Rec and Temp Save paused until they have base versions; Spectrum, Modulation, Character and MIDI Scenes removed for good; CPU-rendered machines get a budget (CPU FULL) after FM Synth froze an MKII (I79); POLY8 and FM Synth carry a Heavy CPU badge; checks refuse writes into the stock DELAY table and odd jump targets; the DT2 base hides the raw +Drive block write from modules; Octatrack modules moved to sdk/octatrack/modules; new experimental Crossfader and Live Looper for the Digitakt I (OS 1.54) and Amiga, a tracker-style sample machine, for the Octatrack. 2026-11-11/12: the Octatrack base and USB installs are open to everyone (first install still from the card, at most 20 modules per set, 24 since 2026-11-14; Tuner, Stem Rec and Temp Save card-only); USB Audio is off unless the set has the USB Audio module; skipping modules at boot moved from FUNC to holding PROJ at power-on (MKI keeps FUNC); the octabam pin is frozen (Modwerk follows only elekloader upstream); Analog BD 0.1.7 has a new 909 model; base-update and SYNTIZ incidents I75 and I76. 2026-11-09/10: Octatrack beta: the silence after USB DISK MODE (finding 72) was the base mistaking stock's DSP pause for a stall, fixed (I69); FM Synth with many FLEX tracks no longer loses the audio on PLAY; the Octatrack page asks for a power cycle when the DSP has stopped; Temp Save 0.1.0 withdrawn from USB installs (card build stays). Modwerk also loads effects onto Zoom MultiStomp pedals now (ZDL files over USB; not an Elektron device). Browser-based hub, builds locally from the user's own stock OS. Browse mods by device, forum with a section per device, shared SDK. Dubspot (13 Oct): several modules are still early prototypes. last_activity = date of the Dubspot article, not a forum post. 2026-11-02: three Analog Rytm MKII modules by npp1993 moved into the library (Pipo Loop 0.1.1, Sample RATE 0.1.0, Silent Pad+Trig Settings 0.6.0, all experimental, OS 1.74; linkable together with core-ar2 0.7, Filter Hz and Loop Sync; the packages themselves not yet run on a unit). `_submissions/` takes no new modules. The Octatrack USB beta also works on the MKI. 2026-11-03: the site now lets you download a built Analog Rytm MKII .syx (after confirming you know how to get back to stock); new Rytm module quick-velocity-aftertouch-assign with a verification note. Zoom pedals: an effect whose group+ID clashes with one already on the pedal is moved to a free local Delay ID 958-1023 (ID only in the ZDL header at 0x40-0x41, no checksum); two effects with the same group and ID froze an MS-70CDR at boot until its ROM was reprogrammed. 2026-11-04/05: Rytm MKII downloads on (records); npp1993's Control In Actions (footswitch or 0-5 V gate on EXP/CV IN as ACTION for MUTE and more) and Quick Velocity+Aftertouch Assign join the library, Silent Pad+Trig Settings 0.7.0; euclidean 1.1.6 for Digitakt I 1.53/1.54 reported working on a unit by sumedho (all cases, save/reload, power cycle). 2026-11-08 to 11-10 (74c9eb2): Rytm library gains comp-preview, kit-ab, lfo-rnd and voice-dac (from rytm2_mods, unit runs on the Modwerk base), ctrl-in-perf and scene-mutes (from rytm-mods-src 0017/0018, unit runs T208/T210/T221), Improved Machine Browser and MIDI Mute; the Octatrack key bus moved to the tail of the first FX2 slot (checked on an MKI and an MKII); a Digitakt II audio scheduler is proposed (emulator only); Zoom MS-70CDR pedal work (out of scope here). 2026-11-12/13: Octatrack base: a stall record now keeps the 128 frames before it; an installed Sidechain no longer causes NO ROOM on every pick after a restart (I96); a new USB device revision (bcdDevice 0x0101) repairs Windows hosts that could not open the unit (I100); a machine engine's DSP price moved into its package; the base refuses a module machine or effect pick while the CPU meter is at 85 % or more; VECTOR 0.3.2 fixes a whole-bank reset (I95); SYNTIZ and Tape Echo get a Heavy CPU badge. Rytm MKII: the send-bus base gains digital voices; new Improved AMP and BD ANALOG (I97-I99). module:doctor covers Digitakt II modules; a Digitakt II pre-send render hook is proposed (emulator only). FRACT, an Octatrack granular machine draft by ex1010, has a functional unit report (2026-11-10). 2026-11-14 (second pass): the Digitakt II moved from research to preview: the site builds core 1.0 with library modules in the browser, downloads stay off, OS 1.17 only; the first DT2 library module is Track Names; DT2 phrase modules can continue phrases across empty steps, follow microtimed trigs and save settings in a project archive. Octatrack: a two-step base update for units whose RAM stage is too small; the CPU guard counts the picked machine's price and judges a stopped unit by its last playing load (I105); POLY8 0.3.3 and FM Synth 0.1.3 cost far less while installed on no track (FM Synth 0.1.3 also fixes track 1's LFO 3); `device:price` measures a module's cost; a new Octatrack Diagnostics page on the site. 2026-11-14 (changelog, verification): an Octatrack module set may hold 24 modules (was 20, still temporary); the base may grow to 1.5 MiB, so units on a base older than 2026-11-13 take it as two USB updates, and a base update retries up to four times when a reply goes missing before the write starts. New project and bank events (load, save, reload, new project, Part save and clear) let a module keep its own file beside the project. Amiga 0.3.0 (experimental) adds a SYNC stretch mode that follows the project tempo; in a RAM trial on an MKII an earlier build of it restarted after about 90 s on a twin that also carried a base change under test (I109). Filter Hz 1.2.1 (Rytm MKII, from rytm2_mods' port of 0008-filter-hz) widens the box behind a locked FRQ so kHz values fit; a maintainer ran it on a Rytm MKII on OS 1.74 on 2026-11-14. 2026-11-16 (changelog 2026-11-14/15, LINK.md, TEST_RUNNER.md): Rytm MKII development bases carry a SysEx USB link (screen, memory, keys, encoders, remote flash, and a boot from RAM with no flash write), and a test runner plays scripted cases on rytm-emu or a unit over it. Filter Hz 1.3.0 shows the FX track's delay and reverb HPF, LPF and reverb FRQ in Hz. 2026-11-17 (changelog 2026-11-16/17, verification, module docs): Octatrack base versions start at 0.7 (shown as MODWERK BASE 0.7 on the unit; 0.7.1 to 0.7.5 the same day): PROJ > MODWERK > MODULES switches installed modules on and off; a project remembers which machine each track uses, so a missing machine is named instead of playing FLEX; one module may use 288 KiB (was 128) and may borrow sample memory while installed; windowed modules such as Tuner can come over USB (base 0.7.5); packages are no longer refused for sharing byte runs with stock; every Octatrack module must name its CPU price (`resources.cpuPrice`); `module:doctor` reports DSP register writes against each hook site's contract; stall records name each DSP core's last packet. New Octatrack modules Kits and MIDI Scenes 0.3.0 (experimental ports of octabam's modules, short RAM trials on the owner's MKII); the Octakit draft is removed. New Digitakt I module CC Remap. Rytm MKII: a third base variant, voices; Ping Pong Loop folded into Improved SMPL 0.6.x; size-only updates of several modules run on the author's unit; Analog Rytm MKI builds are refused when the update exceeds the upgrade buffer or touches the boot-flash writers. Goal pages for contributors on the Digitakt II and the Syntakt (no Syntakt module yet). Field diagnostics 12-16 Nov: 87 units. A dialog on the site says the project's future is uncertain and asks for maintainers. 2026-11-18 (changelog 2026-11-07..17, verification, machine guides): Octatrack base 0.7.7 skips stock's delay work for tracks whose delay is silent (CPU meter 41 to 34 % with DELAY on every track); a machine's CPU price is now its mean cost per playing track (FM Synth 0.1.4: 6 %, seven tracks a Part); DSP voices book only what the bank's Parts use (core 0 up to 3,120 cycles); a shared scale file for Octatrack modules. Rytm MKII: sets linked by Modwerk's own linker may use 704 KiB or 3.7 MiB of DDR above the 128 KiB mod area; the voices base drops the FX lock words (1,752 B more for modules). Rytm MKI SDK guide published (research). Digitakt II: the site builds Modwerk's base 8650bb8a on core-dt2 1.1 (elekloader#221 at 0df8409), downloads still off; new modules MIDI Engine (Rytm), Euclidean Scale and Mute Latch (DT2), Vibrato (Octatrack, from octabam). Machine maintainers may now merge a machine's first module releases; pull requests that change a built package stay drafts until that build ran on a unit. The dialog saying the project's future is uncertain was removed. 2026-11-18, later (changelog, OCTATRACK_PACKAGE_DSP_HOOKS): Octatrack base 0.7.8 makes the per-track sound-source hook (DSP site 5) a chain (#1098): the base offers each track to every installed DSP track machine in turn and the first that owns it plays it, so a second DSP machine (BlackPyramids) can install over USB beside Analog BD; Analog BD's package and sound are unchanged. The key bus (option B) is merged (#737). 2026-11-19 (changelog 2026-11-14..19, DESKTOP_APP, MACHINE_RECIPE, HOOKS, MODULE_PERFORMANCE, arr-rows, butter- fingers, Digitone II verification): every contribution, core work included, now comes to Modwerk as a pull request, and every machine is to get a Modwerk base (Digitone II and Analog Four MKII included). Octatrack base 0.7.8 lets modules rest when unused; 0.7.9 adds a shared Part Edit menu and fixes an effect lost after a project load (I154). A desktop app (Electron, WebUSB and Web MIDI) is in development, Windows only so far, never run against a unit. Digitone II: core-dn2 0.3 builds booted on a second unit from Transfer, and stock 1.12 came back with a normal update; no Modwerk module can be built for it yet. Two stock Octatrack arrangement bugs found by Arr Rows (SB33, SB34). 2026-11-20 (changelog 2026-11-18/19, verification 2026-11-19 beta diagnostics, OCTATRACK_DRIVING, MODULE_PERFORMANCE, machines guide, micro-timing README/TESTING, Digitone II GOAL): most of the day's changelog is web app, agent board and tooling. Octatrack: base 0.7.9 is the site's base since 2026-11-18 (about nine units by 2026-11-19); base 0.7.10 is to add a refusal code of its own when a module's DSP claims meet a delay buffer (code 12) and to log which check refused a module at start. The card holds two set slots (MODWERK0.SET, MODWERK1.SET); a set loaded from the card is made the one the next boot prefers while the other stays for recovery. A live CPU/DSP load card on the site (USB). The machine guide now explains the frame guard's budget and how to count skipped renders. New draft Micro Timing 0.1.1-experimental (own_mods); its remembered row moved out of battery RAM into the module's own memory. Zoom MS-70CDR: Sync repairs an effect missing from the pedal's list; the list is written back only while the pedal stays connected. Digitone II: Modwerk's own linker knows OS 1.12 and links core-dn2 0.3 and 0.4 byte for byte as elekloader does, but refuses mods with DSP code; the site builds no Digitone II firmware yet. Base changes now collect in one draft pull request per machine, shipped by the owner after long tests on a unit; device reviewers (assigned per machine) approve first module releases. 2026-11-21 (changelog 2026-11-17..21, verification 2026-11-19..21, OCTATRACK_USB_AUDIO_MODULE, TEST_PROCEDURE, DIGITONE_II_OS_RESEARCH): Octatrack base 0.7.10 gives a DSP claim that meets a delay buffer its own refusal (code 12, naming the FX2 slot to move), logs which check refused a module at start, brings Analog BD back after a rolled-back trial (I178), lets Undo finish once a module's page is closed, and cuts the UI-tick cost of large sets; 0.7.11 (served) waits for a project load to finish before it changes the DSP's effects (I180) and rests unused machine and effect modules; 0.7.12 (staged) installs USB Audio 0.3.0 as one module configured on the unit instead of seven base variants (reconnect failures fixed on the way, I176, I177). Installed but unused modules may cost at most 0.2 points of the frame interrupt from now on, or must rest. Every module or base change now goes through one test procedure that the submitter runs; reviewers only read its record. A fast MIDI soak and a queue for the shared unit are new tools. New modules: kitbank for the Digitone (OS 1.44) and Screen Off for the Octatrack; Improved SMPL 0.6.3 and Direct Jump Kyoti 0.2.0 (V7.3). Digitone II: the research page names the MCF5441x, the SHARC+ boot over DSPI2 and the ARM core; the site can read a development base and upload a module to its RAM, but no Digitone II module exists yet. Also 28 Zoom MS-70CDR effects (not an Elektron device). 2026-11-22 (changelog 2026-11-21, verification 2026-11-21, MODULE_PERFORMANCE, MODULE_RESOURCE_GAUGES, TEST_PROCEDURE, OCTATRACK_DRIVING, effects guide, Grain, analog-bd and qperf docs, Rytm README): Octatrack base 0.7.13 judges a module machine pick on a busy unit by the CPU-meter points the machine adds (measured on a unit against Flex) instead of its frame price, which had refused Grain on a Part that played at 43.5 % on the owner's MKII. Module pages show measured CPU, DSP and memory figures where they exist and estimated tiers elsewhere. New track machine Grain (granular, up to six grains), measured at length on the owner's MKII; it still misses the frame deadline with 20-channel USB capture, and a panel freeze after one Grain trial is unexplained (I187). Under ot_emu the CPU meter reads 100 % from boot, so the emulator refuses every module pick. The effects guide explains the DSP56300 div half quotient. Rytm MKII: QPER Live Rec 0.3.0 follows pattern-length changes, BD ANALOG 0.2.2 drops the 808/909 badge, and Improved Performance (audio load 85.4 to 72.1 % on the author's unit) entered the library and was retired the same day, to be folded into the Rytm base. Every machine now runs one test procedure; Rytm unit steps run over its link with a RAM boot. Base work now goes to one cumulative draft per machine. 2026-11-23 (changelog 2026-11-22, verification 2026-11-22, MODULE_PERFORMANCE, MODULE_AUTHOR_UPDATES, Grain README/TESTING, Rytm README, Pad Pressure Fix README): testers run released Octatrack base 0.7.13; one logged a UI stop during playback with six modules installed (I191), and a Windows tester saw failed USB staging and a USB Audio trial rolled back at the reconnect (I192); the installer now retries claiming the returning interface. Grain 0.1.2 treats the sample as a ring and plays each grain 3 dB lower. Rytm MKII: package builds refuse audio code that needs over 512 B of stack; Pad Pressure Fix moves into the base. An unpublished Elemod update can be rolled back. 2026-11-24 (changelog 2026-11-19..24, verification notes): base 0.8 admits modules by frame time instead of the mean meter (renders capped at 122 % of a frame) and holds late frame entries so the DSP skips a frame instead of stopping (I198, I199); a USB re-attach watchdog; LCD capture over USB at 5-30 fps; USB audio input; Part Edit rows can hide; sample-editor SNAP; restore outcomes named on the Status page; the site engine can upgrade a Digitone II's OS over USB MIDI (no UI yet). Base stock fixes: three are Zac-Kyoti's MIT code from octatrack-kyoti-fw, the USB input receiver is copied from octabam. Open: FM Synth 0.1.5 keeps costing about 11 frame points after its notes (#2030), RAM boots not seen by the host about 1 in 3 (#1985), a card-save failure after a Keep on 0.8, a 0.7.12 stall and UI freeze on a tester's MKI. 2026-11-25 (changelog 2026-11-20..24): new base table `ot_settings` (PROJ > MODWERK > SETTINGS) for whole- instrument settings; Kits 0.1.1 needs base 0.8; Mute Modes 0.2.3, Scale Quantizer 0.1.5 and SYNTIZ 0.1.1 updated; a release dated from 2026-11-24 needs curve and admission evidence (only the owner can waive it); Python 3.12+ required; a widened identity gate caught 10 of 10 planted faults (old gate 1 of 10); device tools also drive an MKI (FUNC + MIDI opens the Part window). Base 0.8 stock fixes (SB10, SB12) passed on the owner's MKII; USB Audio INPUTS fail on Windows 10 (I205). Digitakt II: OS 1.17 saves a kit when only module kit data changed (2026-11-25, Euclidean Scale 0.2.0). 2026-11-26 (changelog 2026-11-23..25, verification 2026-11-23 and 2026-11-25, Model:Cycles SDK and LINK.md): Model:Cycles (OS 1.13) gets a Modwerk base in development, built from elekloader's core-mc 0.3 plus a key-LED hook; it carries a USB MIDI SysEx link (identity, audio load, diagnostics log, the Octatrack's runtime loader for RAM trials; development bases add memory reads, keys, encoders and a RAM boot) and ran flashed on a submitter's unit; no module yet, the page is beta-only and downloads are off, so the Model:Cycles is not in this entry's devices yet. Octatrack: new FX modules Mackity (Airwindows port) and Midiverb I/II (Alesis programs); an oversized module set is now stopped before sending (787 kB of module memory on the unit); `device -- boot` refuses to RAM-boot over an unconfirmed two-slot update (each restart spends one of its two starts, I219); a test procedure with a preflight, an emulator rehearsal and a Part put-back; a shared DSP gate harness and an Airwindows port template. Midiverb's forced stock switch widget crashed the owner's MKII (I218). Rytm MKII: saved sets that name retired modules open again; all twelve pads once read as held in stock's key table. Modding guidelines gain "Respect the instrument" (build for the instrument's own panel, no one-to-one copies). 2026-11-27 (changelog 2026-11-02..27, verification notes, module and machine docs): Octatrack base 0.8.2 skips two recorder writes to battery RAM that almost never change anything, keeps the fixes stock's checks make at power-up (I234), reads the recorder bank stock selects (I233), places big DSP effects under the words Sidechain claims (I235), caches UI-tick bookkeeping and adds MODWERK menu levels; POLY8 paused; FM Synth and UNGEMACH repriced on a medium pattern (I238). Digitakt II: added track machines (types 7-10) with their own DSP players, mixer hooks, linked voices (SETTINGS > VOICES) and Modwerk's own SHARC assembler; effect-slot and filter-type designs approved, no code yet. Model:Cycles: a status page and beta downloads. Rytm MKII: new Light Taps module. The changelog also documents a patch SysEx protocol for two Zoom effect pedals (another brand, not catalogued). 2026-11-28 (changelog 2026-11-24..28, verification 2026-11-26/27 for OT base 0.8.3, DT2 bounded transmit and the newer Digitakt/Digitone cores, OCTATRACK_DRIVING, OCTATRACK_API, ELEMOD_SOURCE_BUILDS, TEST_PROCEDURE, MODULE_PERFORMANCE, machine READMEs, DT2 LINK.md, new module READMEs and TESTING files): Octatrack base 0.8.3 reads the current Part from SRAM instead of CS1 inside the frame interrupt (one frame point saved), marks unreadable saved-set files DAMAGED and overwrites them on the next Keep, names knobs after the drawn track, counts USB Audio streams in the CPU limit, keys its attach watchdog on SET_CONFIGURATION (I243), clears stock's mass-storage replies at a USB reset (I241), logs usb_gone and stays off the bus for 10 s before a forced reconnect (I242). Known issue: a rare USB drop through a hub on a Mac, about 1 in 30 installs or removals. Digitakt and Digitone sets are pinned to elekloader core 4.4 and core-dn1 5.4; the builder falls back to the older core when a set does not combine (Digi EQ 1.0.2 needs core 2.1, KitBank 0.2.0 core 2.x), and CC Names now builds beside DIGISLICER. Modwerk now imports FLEXMODS' Ctrl All, Kit A/B, Real Units and Track Solo, DT-FM 1.2.1 and MIDI Loopback 1.6 for the Digitakt, and DigiHoard, DigiPrism, DigiReel, DigiSwarm, DigiTide, DigiTriad and MUTINY for the Digitone, as the authors' released .elemod files, unchanged; none has run on a unit in Modwerk. Track Solo needs the seq-events dependency, so it cannot sit beside Euclidean (same step-fire sites). Set pages warn when modules have no CPU cost measured on a unit, after large Rytm sets froze a unit on a livestream (I248). Digitakt II: an offline USB binding preflight only, no responder yet. The compiler check now refuses GCC 16.2 objects where the late-combine pass folds a post-increment load and an indexed store (stores one byte late on the ColdFire); -fno-late-combine-instructions avoids it. 2026-11-28 (later changelog, FRONTEND_MCP): the site's Status page now says when an Octatrack drops sound to keep up (50 or more frame-guard skips in a minute, read from one log page every 16 s) and names the tracks. 2026-11-30 (changelog 2026-11-26..29, verification records): Octatrack base 0.8.4 gives modules 2 MiB of shared memory (was 768 KiB) taken from sample memory, so Flex and recorders have 1.5 MB less; lets a DSP effect switch its code between two frames (program areas) and stream long delay lines between main memory and the DSP every frame, for a coming Quadraverb module; restores modules saved by the last base after a base update, except six built for one exact base; prices a Part's CPU from measured machine prices (FM Synth 16.5 % a track, was 4); adds a base table for audio LFO destinations past stock's 30. The Octatrack base boots through Modwerk's own core, and the Rytm core and the hook bus of the DT2, Rytm and Model:Cycles bases were rewritten as Modwerk's own code with the old interfaces. A Syntakt OS 1.42 emulator record shows a project LOAD can report failure after the new project is already live (SB47). Altstrument's entry (2026-11-29) says the site serves members a prebuilt Octatrack base built from Elektron's OS 1.40C, which the repository says the maker agreed to. 2026-12-01 (changelog 2026-11-27..12-01, verification records): base 0.8.5 hands every track the new Part's effects at a playing Part or bank change (stock waits for each track's next trig, SB48) and leaves 1,788 bytes free in the container. Analog Four MKII: a beta build preview on a base built from elekloader core-a4 0.5 source; a user ran the site-built base image on an MKII (2026-11-28). The Model:Cycles base is now all Modwerk's own source (not yet on a unit). New Octatrack catalogue modules RINGBANK (four bandpass rings from octabam's resonator, MKII), Arr Rows 0.2.0-experimental (arrangement row editing, tested on an MKI) and Smart Reload; Euclidean Scale 0.2.1 for the DT2 passed a tester's unit trial. Device maintainers named for the Digitakt II, Syntakt, Digitone II, Rytm, Model:Cycles and Octatrack. Rule added: only a module's author publishes it or a port of it on Modwerk. A Digitakt II release-test page measures DSP headroom on a unit (not run yet). 2026-12-02 (changelog 2026-11-18..12-02, verification records 2026-11-21..12-01, Rytm LINK.md and README, improved-comp, Improved Modulation and sample-rate README/TESTING): the site builds every Rytm set on base 0.7.1 in a 3.7 MiB area (was 128 KiB), so every set now overlaps Sidecar's pool (O51). Every Rytm base answers the USB link's identity (set CRC and length), audio load and a diagnostics log in the Octatrack's layout. Development bases add the Octatrack's runtime loader (64 KiB pool, 16 modules). The machine page can send a build as a stock OS upgrade (beta). Every base redraws performance and scene edit at once, a stock lag (SB49). New module Improved Compressor (THR in dBFS, makeup in dB). Pad Pressure Fix moved into every Rytm base and QPER Live Rec into Improved Modulation 0.5.0, so both left the library. A voice built with a wrong inline-assembly operand hung the author's unit at the first note (I274). `npm run check` names every module missing its test record and reads the tracked Octatrack modules against the battery-RAM list. 2026-12-03 (changelog 2026-12-01..03, module READMEs and TESTING, MODULE_AUTHOR_UPDATES, UNIT_QUEUE): the owner can now mark a module author as trusted to approve and publish their own Octatrack module updates (sdk/approvals/trusted-authors.json); such updates skip the new-address tripwire, so a new hook or stock site can go live without the owner's review. npm run check now names two modules that export the same handler name (Chord Arp beside Mute Latch, #2487). A knob handler that points into the module's own code is not carried into a USB package (#2530). The unit queue has one line per instrument. Recording a Grain track into a Flex recorder dropped renders (I283); Mute Modes 0.2.4's DT-T tail followed later locks (I281). Octatrack DSP X: the base's FX dispatch tables (128 ids) sit at 0x7a92-0x7b91, and BLACKPYRAMIDS_303 in its Modwerk-base form uses 0x7c04-0x7cfb, which overlaps octabam's OCTA303 row (O50). 2026-12-04 (changelog 2026-11-24..12-03, docs/verification, module READMEs and TESTING): Modwerk opened the Model:Cycles to everyone; its base builds from the user's own OS 1.13 file and shared diagnostics include the MC's own log. Automatic author publication covers only Octatrack, Digitakt and Digitone modules; on the Digitakt II and Rytm a maintainer merges code releases. An added MC machine saved on the base froze stock 1.13 when the project was opened there (I291); the base now saves it as CHORD where stock reads it. Stock MC 1.13 ignores incoming NRPNs (O57). Zoom MS-70CDR pedal installs are out of scope. 2026-12-06 (changelog 2026-12-04/05, docs, fuzzbox and glitchbox README/TESTING, Rytm README and TEST_RUNNER): the Live badge now needs a CPU price and a hardware test of the installed version and the "in regular use" grade (100 downloads, two weeks out, two weeks without a newly confirmed bug); the owner picked 31 Octatrack modules as Live on top, and an open confirmed bug still takes Live away. The guides no longer describe the browser OS composer removed on 2026-11-12; the worker only checks the OS 1.40C file and builds the base. A kept `try --accept` or `set` replaces only an earlier package of the same module, not the whole set. The Octatrack preflight stops a unit left in arranger mode. `module:dev` trials last 120 s by default and the agent guard refuses longer ones; `--pick` fails a trial whose effect pick does not take (#2550). `module:list` refuses a draft without its qualification record. New Rytm notes: the views that sit above a page on OS 1.74 and the trig-key LED calls. 2026-12-07/08 (module READMEs and TESTING, docs/SYNTAKT_OS_RESEARCH.md, OCTATRACK_DRIVING, verification notes): new modules MAXSAW for the Model:Cycles (linked into the image with the elekloader patcher, as Modwerk's own writer does not seal the Model:Cycles OS yet) and Cassettebox for the Octatrack. The Octatrack base gained a stream channel: up to eight effects get the transport state, and Scat Johnson now starts its cycle on PLAY; a twin without that channel silently refused every stream module pick. Syntakt OS 1.42 development base: the resident core owns 64 KiB at 0x46000000, inside the area where stock builds its 30 MB sample copy at boot; a replacement loader feeds the audio CPU 2 KiB pages from the +Drive instead, and a unit played all 64 full slots with the window read back intact. The earlier plan to move the initial stack pointer to 0x47fe0000 failed retention on the unit. An owner diagnostics pass over 26,622 shared records (to 2026-12-07) counted on base 0.8.5 116 units, 518 hours, 2 DSP stalls, no crashes and 4 freezes; large module sets (11-23 modules) can time out at activation, which the next base records. 2026-12-09 (module READMEs and TESTING: tuned-comb, synth, track-solo, bounce, sample-layer): FM Synth 0.1.6 and Tuned Comb ran the test procedure on the owner's MKII from RAM; Sample Layer's STRETCH builds SX01-SX04 were reported working on the author's Rytm. 2026-12-12 (changelog 2026-12-11, module READMEs): an Octatrack Keep reaches the card only after STOP; a power cycle before it loses the Keep. The Octatrack emulator now runs in lockstep on macOS. 2026-12-13 (diagnostics pass 2026-12-12): on 0.8.6, one DSP stall in 196 starts and 257 logged hours; two startup UI freezes until restart on one unit and one in a stock USB disk reply wait; 20 of 22 activation timeouts met a busy loader. 2026-12-14 (changelog 2026-12-13/14, DT2 verification records 2026-12-10..12): Digitakt II base 0.3.0 for OS 1.17 can be downloaded prebuilt or built from the user's file; Play Start and Slice Mem moved from drafts into the Octatrack library; MIDI Velocity LFO for the Digitakt mk1. Development records name two failures on the owner's unit, both fixed (I333, I334). 2026-12-15 (changelog 2026-12-14): the hiatus was announced on 2026-12-14 with a note from the owner; restoring stock is optional. The same day brought CX OSC 0.1.0 for the Octatrack (octabam's complex oscillator, tried on an MKII over USB), credits for the original elekloader tools and cores, and shared live Digitakt II diagnostics. 2026-12-16 (changelog 2026-12-15, sdk/imports/DIGIKIT.md, firmware_codec README, research docs): credits only, no firmware or modules changed. Modwerk now credits digikit for the compression and SysEx code that reached it through elekloader, for emulator runs and for the Digitakt II cycle factors behind its effects budget (1.134 nominal, 1.407 high bound, rounded to 1.13 and 1.41). 2026-12-17 (46 changelog entries dated 2026-11-21 to 2026-12-16, new verification records): the runtime loader and upload controller are now GPL-2.0-or-later. Octatrack: a sync updates an effect a track is running; two effects that wanted the same handle no longer time a sync out; a failed card save no longer shortens the set file (I345, not yet on a unit); new hooks ev_knob_turned and ev_lfo_setup_store. Digitakt II: added machines sit after GRID in the SRC list; effects show their original authors. The builder checks the Digitone II's 334-byte Kit limit. The Rytm guide gains a page on the master compressor's control words. 2026-12-18 (changelog 2026-12-16/17, docs/DEVICE_MAINTENANCE.md): maintenance and account-diagnostics work and per-device agent skills; nothing changes on the units. Downloads stay available. 2026-12-19 (changelog 2026-12-17/18): Digitakt II beta 0.4.0 adds audio machines over USB (FUNC + SRC, after GRID); sync now installs modules in one step and checks they are saved to the Octatrack card or the Digitakt II +Drive; the Octatrack `saved` command warns when a set runs but its card write failed or is pending. 2026-12-20 (changelog 2026-12-14 to 2026-12-19): the FAQ now says that verified members get a prebuilt Octatrack base and that Digitakt, Digitone and Analog Rytm builds use Modwerk's copy of the OS; others build from their own OS 1.40C. Octatrack: effect ids 14, 15 and 29 are kept for Tape Echo, BBD Delay and Euclid (a sync was refused with 'no room' at 29 modules); undoing a removal now always brings back the module's DSP engine (it stayed off in two of nine tries on an MKI); USB Audio is listed before MIDI for older Linux hosts. An urgent Digitakt II module fix may now be released before its hardware test and is marked hardware untested. 2026-12-21 (changelog 2026-12-11 to 2026-12-21): Octatrack base: NATIVE_FLEX machines use stock's Flex slot list and can keep their own retrigs, AED opens on their tracks; CX OSC, Amiga and Grain tracks keep their settings at power-up and after USB DISK MODE (stock had reset values such as CX OSC's DEC before the modules came back); MISSING MODULES no longer names a module a project never used; USB descriptor order switches for Windows hosts. 2026-12-22 (changelog 2026-12-21): the set page flags High CPU and Heavy CPU Octatrack modules before a sync; a busy refusal suggests a restart only when no card save is pending.
 
@@ -78,17 +118,49 @@ _Related: cites `elekloader` (README mentions elekloader (porting from it / host
 
 _Sources: gearnews, dubspot, forum thread 36, changelog (2026-11-11), module READMEs (2026-11-12), changelog, verification 2026-11-12, sample-rate README (2026-11-13), changelog, docs/verification, MODULE_PERFORMANCE, OCTATRACK_* docs, Rytm module READMEs (2026-11-14), changelog, track-names README, OCTATRACK_TWO_SLOT_BASE (2026-11-14, second pass), changelog, verification filter-hz 1.2.1, OCTATRACK_TWO_SLOT_BASE, HOOKS, amiga TESTING (2026-11-15), changelog 2026-11-14/15, LINK.md, TEST_RUNNER.md, filter-hz 1.3.0 verification (2026-11-16), changelog 2026-11-16/17, docs/verification 2026-11-16, kits, midi-scenes, cc-remap READMEs, digitakt-ii and syntakt GOAL.md (2026-11-17), changelog 2026-11-07..17, docs/verification 2026-11-03/17, machine READMEs (Rytm MKI/MKII, DT2, OT), delay-harness, midi-engine, euclidean-scale, mute-latch, vibrato READMEs/TESTING (2026-11-18), changelog 0.7.8, OCTATRACK_PACKAGE_DSP_HOOKS (2026-11-18, later), changelog 2026-11-14..19, DESKTOP_APP, HOOKS, MODULE_PERFORMANCE, arr-rows RESEARCH, butter-fingers TESTING, verification 2026-11-18 (2026-11-19), changelog 2026-11-18/19, verification 2026-11-19, OCTATRACK_DRIVING, machines guide, micro-timing README/TESTING, digitone-ii GOAL (2026-11-20), changelog 2026-11-17..21, verification 2026-11-19..21, OCTATRACK_USB_AUDIO_MODULE, TEST_PROCEDURE, DIGITONE_II_OS_RESEARCH, kitbank and screen-off READMEs (2026-11-21), changelog 2026-11-21, verification 2026-11-21 (CPU guard meter cost, Rytm analog-bd 0.2.2, improved-performance, qperf 0.3.0), MODULE_PERFORMANCE, MODULE_RESOURCE_GAUGES, TEST_PROCEDURE, grain README/TESTING (2026-11-22), changelog 2026-11-22, verification 2026-11-22 (OT beta diagnostics, USB Audio trial reconnect), MODULE_PERFORMANCE, MODULE_AUTHOR_UPDATES, Rytm machine and Pad Pressure Fix READMEs, grain README/TESTING (2026-11-23), changelog 2026-11-19..24, verification 2026-11-19..23, MODULE_PERFORMANCE, OCTATRACK_DRIVING, HOOKS, stock-fixes, Improved FLTR, Grain, USB Audio docs (2026-11-24), changelog 2026-11-20..24, verification 2026-11-23, module docs (2026-11-25), changelog 2026-11-23..25, verification 2026-11-23/25, Model:Cycles SDK and LINK.md, mackity and midiverb READMEs/TESTING (2026-11-26), changelog 2026-11-02..27, verification 2026-11-14..25, DT2 MACHINES/VOICES, OT rec-harness, TRAPS, USB Audio, light-taps, scope, ungemach READMEs (2026-11-27), changelog 2026-11-24..28, verification 2026-11-26/27, DT2 LINK.md, OCTATRACK_DRIVING/API, new Digitakt, Digitone and Rytm module READMEs and TESTING files, drafts combo, seq, scope (2026-11-28), changelog 2026-11-27..29, verification 2026-11-27/28 (Syntakt sequencer, CPU2 staging, Octatrack UX findings, Rave Stab), SYNTAKT_OS_RESEARCH, HOSTED_BASES, OCTATRACK_CARD_WRITES, rave-stab, scope, seq READMEs and TESTING (2026-11-29), changelog 2026-11-26..29, verification Octatrack base 0.8.4 and Syntakt project lifecycle, OCTATRACK_LFO_PMTR_EXTENSION, SETTINGS_ACTIONS, Rytm core READMEs (2026-11-30), changelog 2026-11-27..12-01, verification A4 MKII base and Octatrack base 0.8.5, DT2 RELEASE_TESTS, base READMEs, ringbank, arr-rows, smart-reload (2026-12-01), changelog 2026-11-18..12-02, verification 2026-11-21..12-01, Rytm LINK.md, improved-comp (2026-12-02), changelog 2026-12-01..03, void/grain/seq/audio-in-fx/chord-arp READMEs and TESTING (2026-12-03), changelog 2026-11-24..12-03, docs/verification (MC base, hh-alloy, rave-stab, attack, MC stack), module READMEs and TESTING, Rytm and MC machine READMEs, LINK.md (2026-12-03; read 2026-12-04), changelog, verification, module READMEs and TESTING (2026-12-05), changelog 2026-12-04/05, docs, fuzzbox and glitchbox README and TESTING, Rytm README and TEST_RUNNER (2026-12-06), README (2026-12-06), changelog 2026-11-25..12-07, TEST_PROCEDURE, OCTATRACK_DRIVING, PLATFORM_LICENSING, sidechain, control-all-config, grainbox, loopbox, micro-timing, scat-johnson and shred README and TESTING, digitakt playhead research (2026-12-07), module READMEs and TESTING (maxsaw, cassettebox, scat-johnson, songbook), docs/SYNTAKT_OS_RESEARCH.md, OCTATRACK_DRIVING.md, verification 2026-12-07 (2026-12-07; read 2026-12-08), changelog 2026-11-28..12-08, new Octatrack module READMEs, docs/verification 2026-12-03 part-change click (read 2026-12-09), README, install and licence (2026-12-09), tuned-comb, synth, track-solo, bounce and sample-layer README and TESTING (2026-12-06..09; read 2026-12-10), changelog 2026-12-06..10, echohall, tempo-lfo, slice-mem and songbook README/TESTING, Rytm machine README, DT2 LINK.md (2026-12-10; read 2026-12-11), changelog 2026-12-11, sdk/octatrack/modules lfo-view, pickup-free-loop, mute-modes READMEs, SECURITY.md (read 2026-12-12), changelog 2026-12-12, docs/verification/2026-12-12-octatrack-diagnostics-pass.md, -usb-short-transfer.md, sdk/drafts/midi-cc-slots (read 2026-12-13), changelog 2026-12-11..13 (Digitakt II beta), sdk/digitakt-ii/modules manifests and TESTING.md, sdk/machines/digitakt-ii/README.md (read 2026-12-13), manifests and TESTING.md of every library module for the own_mods list (read 2026-12-13 at 0c11f95), changelog 2026-12-09..14, docs/verification 2026-12-10..12 (Digitakt II insert and send effects, USB effects, endurance, isolated USB), sdk/effects README (read 2026-12-14), changelog 2026-12-14 (hiatus, year-end, provenance, diagnostics), sdk/octatrack/modules/cx-osc README and TESTING, sdk/imports/ELEKLOADER.md (read 2026-12-15), changelog/2026-12-15-digikit-credits.md, sdk/imports/DIGIKIT.md, sdk/firmware_codec/README.md (read 2026-12-16), changelog/2026-11-21..2026-12-16 (46 entries), docs/verification 2026-12-08..16 file list (read 2026-12-17), changelog/2026-12-17-device-maintenance.md, docs/DEVICE_MAINTENANCE.md (read 2026-12-18), changelog/2026-12-17 and 2026-12-18 entries (read 2026-12-19), changelog/2026-12-14 to 2026-12-19 entries (read 2026-12-20), changelog/2026-12-11 to 2026-12-21 entries (read 2026-12-21)_
 
+</details>
+
 ### ems-octakit
 
 **Replaces the Octatrack's four parts per bank with 256 kits per project.**
+
+Octatrack parts have confused people since day one. Octakit replaces them with kits, plenty of them, so a pattern can have a sound of its own without the old four-parts puzzle. Your existing parts move into the first kits.
+
+- 256 kits per project instead of 4 parts per bank
+- old projects' parts move to the first kits
+
+**256** Kits per project
+
+[repo](https://github.com/emuyia/ems-octakit) · [earlier listed copy](https://github.com/LyingDalai/ems-octakit)
+
+<details><summary>Details and change log</summary>
+
+Base OS: 1.40C
 
 Replaces four Parts per bank with 256 kits per project (OS 1.40C). Licence: MIT; distribution: patch-your-own. Listed by altstrument.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+</details>
+
 ### midisc-patcher
 
 **A browser patcher for the midisc mod: it builds an older version of the Octatrack OS with MIDI scene locks from your own OS 1.40C file.**
+
+A web page that builds the Octatrack OS with MIDI scene locks for you, from your own file. It produces an older version of midisc; the newer one needs a Python script.
+
+- builds MIDI scene locks into your own OS file
+- runs entirely in the browser
+
+**Good to know:** When we last checked, the live page did not load, though a copy from the repository did. The author warns of crashes and possible data loss.
+
+[repo](https://github.com/bkkbrls-del/midisc-patcher)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ 1ce2245 (2026-09-18)
+
+Base OS: 1.40C
 
 2026-12-22: the live page that both READMEs link (bkkbrls-del.github.io/midisc-patcher) did not load. The page's files are in the repo, and a local copy opens in a browser; we did not build an OS with it. It holds one fixed build, 1.40MIDISC8.1; midisc itself went on to MIDISC2.2 (2026-10-15), which is built with that repo's Python script. The page warns of unfinished work, crashes and data loss. Listed by altstrument.
 
@@ -96,9 +168,21 @@ _Related: builds on `midisc` (README: patcher for the 1.40MIDISC build) - see [P
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README, index.html and patcher.js (2026-12-22, 1ce2245)_
 
+</details>
+
 ### midisc
 
 **MIDI scene locks for the Octatrack.**
+
+The crossfader is the Octatrack's best trick, and stock keeps it away from MIDI. midisc lets scenes hold values for MIDI tracks too, so one slide can morph your external synths.
+
+[repo](https://github.com/bkkbrls-del/midisc)
+
+<details><summary>Details and change log</summary>
+
+Version: MIDISC2.2 (2026-10-15)
+
+Base OS: 1.40C
 
 MIDI scene locks for Octatrack OS 1.40C. The repo ships no firmware: its script fetches the stock OS, checks it and writes the card file. The browser patcher midisc-patcher builds only the older 1.40MIDISC8.1. octabam and Modwerk carry MIDI scene locks after this mod as modules of their own. Listed by altstrument.
 
@@ -106,9 +190,23 @@ _Related: mod for `octabam` (README: built as octabam modules / with the octabam
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21), README and docs (2026-12-22, 09f0e67)_
 
+</details>
+
 ### octa-panel
 
 **A real-time Octatrack emulator in the browser with sound and a virtual panel, for testing mods.**
+
+An Octatrack in a browser tab, with sound and a panel you can click. It exists to test mods, and it does so in real time.
+
+**Good to know:** Built for mod authors; you set it up from source.
+
+[repo](https://github.com/timhastie/octa-panel)
+
+<details><summary>Details and change log</summary>
+
+Version: octatrick-2.9 (2026-09-29)
+
+Base OS: 1.40C
 
 Real-time Octatrack emulator with sound and virtual panel in the browser, for testing OS 1.40C mods; built on octabam. Licence: MIT; distribution: source-only. Listed by altstrument; repo not read by us yet.
 
@@ -116,9 +214,29 @@ _Related: copy of `octabam` (repo content is octabam (README, modules) as of 202
 
 _Sources: altstrument (2026-11-01)_
 
+</details>
+
 ### octabam
 
 **A modular builder for the Octatrack: pick effects, machines, USB audio and bug fixes and build your own OS in the browser.**
+
+A modular construction kit for the Octatrack. Tick the pieces you want in the browser: limiters modelled on studio classics, FM and 303 voices, a wavetable machine, 255 kits, USB audio, MIDI scenes. If you would rather not choose, take one of the ready remixes. It also repairs a few stock bugs.
+
+- compressors, reverbs and other track effects
+- synth, bass and drum machines
+- sequencer extras such as page loop and trig mute
+- USB audio and MIDI
+- fixes for stock bugs
+
+[repo](https://github.com/sambanks/octabam) · [homepage](https://modwerk.app/)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-22, after v0.7.2): TIMER FIX (stock's screen timers stopped until a power cycle after a tap-tempo window closed with FUNC held, SB58), a new TREMOLO effect on FX1 or FX2, lighter LFO AUTO CHANGE reload, sample starts, CX OSC and USB AUDIO OUT copy, and VARISPEED no longer re-checks every track at each loop. Before: v0.7.2 (tag, 2026-12-19): PART SWITCH FIX keeps audio trigs playing when a pattern change selects another Part (a race in stock, SB57); DELAY REST scans silent delay buffers four words at a time; SIDECHAIN_COMPRESSOR's key bus moves so it can sit beside BLACKPYRAMIDS_303; CLYPS asks each machine for its own limits. Before: v0.7.1 (tag, 2026-12-18): the Octabam Bus (delay and reverb run off any track and return into MAIN, with per-track DEL and REV sends, a tap select and MIDI control on 37 CCs), lighter VARISPEED when a Part applies, and fixes in the three remixes, among them SAVE TO NEW losing the Kits file (I347). Before: v0.7 (tag, 2026-12-16): FRAME RECOVERY (after a skipped frame the DSP repeats the bank's previous contents instead of a full-level burst), lower ColdFire load, OCTA303, WAVE CF and CX OSC fixes, SCOPE in all three published remixes; the module library gains SAWWW, MU-SHRM, ATOMIZER, ONEHANDFILL and AUDIOMIDIOUT. Unreleased after it: APPLY SCENE (commit a scene or the crossfader blend into the Part) and a LOCK EDIT fix (I344). Before: Unreleased (2026-12-15/16): new SAWWW super saw machine by MaMarko (up to three notes of seven detuned saws, on the DSP at the track's source seam; test remixes only); BLACKPYRAMIDS_303 ties and slides no longer drop (I338); CX OSC and WAVE CF note-end fixes (I339, I340); DELAY REST, DLPUMP and CX OSC use less ColdFire time; new measurement modules CF CALIB, CF STOPWATCH and FRAME RECOVERY. Before: Unreleased (2026-12-14/15): AUDIO MIDI OUT (audio tracks send MIDI notes on DIN, channel per pattern and track) and ONEHANDFILL (PAGE alone plays FILL) on test remixes; OCTA303 SEAM sleeps a dead voice; acidtrack gains DELAY REST, PART SRAM and FRAME GUARD. Before: Unreleased (2026-12-13/14): MU-SHRM (envelope filter after the Mu-Tron III and Sherman Filterbank 2, keyed through KEYBUS) and ATOMIZER (granular delay for FX2 with freeze and four feedback kinds), both on test remixes. Before: v0.6.4 (tag, 2026-12-11): REMIX SWITCH hang watchdog and read-twice check (I329), 96 files in the remix list; PART SRAM and DELAY REST cut ColdFire frame time; FRAME GUARD second band (190-330 us); WAVE CF at about half the instructions; KITS rescue and clamp (I323) and OCTA303/WAVE CF/CX OSC limits counting CLYPS loads; community remix acidtrack. Before: Unreleased (2026-12-10): RECORDER LOOP FIX plays a recorder buffer recorded once on every trig (#1394); SEQ asks ARE YOU SURE? only about trigs it did not write. Before: Unreleased (2026-12-09/10): the machine limit of OCTA303, WAVE CF and CX OSC also counts CLYPS loads still waiting (#1364); KITS loads Kits again in a bank whose slots it had lost track of (saves one as a RESCUED Kit) and runs every Kit through stock's Part validator before it plays (I323); HOOKS machine_ui shows O, W or C as a machine track's letter and opens the machine list on a [TRACK] double-tap; PATTERN MUTE is a BRAIN setting, off by default. Before: Unreleased (2026-12-08/09): SCALES Part scale (one scale and tonic per bank and Part, followed by SCALE QUANTIZER, the CHROMATIC keys of WAVE, CX OSC and OCTA-303, MIDI tracks and CHORDS FACTORY; saved in KITS records); a paste or undo can no longer put more OCTA303 / WAVE CF / CX OSC machines into a Part than allowed (HOOKS paste_guard); KITS keeps its edit pool on the card (I321); FX1 and FX2 menus in one row order; TRIG MUTE toggles on FUNC release so FUNC + knob still removes locks; ZOOM KEEP keeps the zoom on sliced tracks too. Before, unreleased (2026-12-07): CLYPS as a module (needs DIRECT_JUMP_KYOTI and STORE; refuses RELOAD_FROM_PROJECT, KITS, FREE LOOP and two others); seven ColdFire modules (LAZY CHOP with LAZY CHOP TEMPO, LOCK EDIT, ZOOM KEEP, SRC3 KEY, TRACK TRIG MODE, XF CURVE) now in all three published remixes. Before, unreleased (2026-12-04/05): USB RESET FIX (contributed) in all three remixes; the USB configuration lists audio before MIDI so Linux before 6.12 accepts the streams; SAVE KIT opens on SAVE ALL KITS; VARISPEED pinned to KYOTI 3cec1cf. Not flashed as remixes. Before: Unreleased (2026-12-03/04): STEM REC and CX OSC back in all three published remixes, RND NAME in octabam and octabam-bus; new contributed module DELAY PINGPONG (test remix only); MUTE_MODES pinned to kyoti 0.2.5c. Not flashed as remixes. Before: v0.6.3 (tag 2026-12-02): VARISPEED back to its v0.6.1 version, because v0.6.2 turned WAVE, OCTA-303 and other machine tracks into FLEX at the end of the first pattern cycle (I280); MODULATION's COMB no longer self-oscillates with LOFI 16-48, and STOP STOP cuts its tail. v0.6.2 (tag 2026-12-02): KITS gets SAVE ALL KITS, 7 rows per LEVEL detent and repeated paste or clear; the CHORDS trig mode survives a power cycle; SEQ pitch per machine; VARISPEED keeps QUAN per Part; ColdFire speed-ups; octabam-verbs: VERBERATION's knobs follow the stock reverbs' layout, VIBRATO gets musical FUNC stops. v0.6.1 (tag 2026-11-30, the web builder's version): v0.6 plus one fix in all three remixes: MORPH's long-press timer no longer cancels itself inside its callback, which had emptied the stock soft-timer list (AED stopped following track changes, I264). Earlier: v0.6 (tag 2026-11-28, the web builder's version): the same three remixes; since v0.5 REMIX SWITCH resets USB before its soft reset, a USB attach watchdog, the USB/DIN running-status fix, USB MIDI paused in DISK MODE, FRAME GUARD back at 110 µs, ARR ROW CAP, BROWSE PATH GUARD, KIT templates, OCTA303 v10.0, MIDI LOOPBACK with MIDI SCENES, VERBERATION modes and TEMPO BUS copy, paste and scene locks; the release candidate OCTABAM R1 was flashed on the author's MKII. Earlier: v0.5 (tag 2026-11-22, the web builder's version): the builder and the site publish three remixes, octabam, octabam-verbs (VERBERATION in place of the three stock reverbs, plus VIBRATO, TRANSIENT and RESONATOR always loaded) and octabam-bus (delay and reverb bus with a SEND on every track, no demand loader); octabam gains over v0.4 SCOPE, SCALES, WAVE (ColdFire), CHORDS FACTORY with PAGES, SCREEN, SLOW LFO, BAR LED, REC CS1 SKIP, KEYBUS, FRAME GUARD and REMOTE; EUCLID FILL renamed SEQ; ships with the DARK REV + MODULATION stall as a known fault. Unreleased (2026-11-22/23): FET76 (1176-style limiter) and VCA160 (dbx 160-style compressor keyed through KEYBUS), KEYBUS publishes a mean-square word per track
+
+Base OS: 1.40C
+
+Tests: ZOOM KEEP's SLICE fix ran on a unit 2026-12-07 (SLICE, TRIM and EDIT keep their zoom across sliced tracks); paste_guard and the KITS edit-pool file are emulator-checked only. USB RESET FIX: its author ran the fix on an MKI in his own remix (4 forced resets, 6 Mac sleeps, no hang; without it 3 hangs in 6 wakes, I295). New HARDWARE_V07 (2026-12-05) lists what has not yet run on a unit since v0.6 (soaks of CX OSC, STEM REC and RND NAME, the new USB order, USB RESET FIX in the shipped images, MORPH's long press, KITS, VERBERATION, COMB with LOFI, VARISPEED 3cec1cf, MUTE_MODES d72b49c); MORPH's timer fix ran on a unit (I264). DELAY PINGPONG ran on its author's MKII (by ear 2026-12-02; 2026-12-03 measured: 8 tracks at 16 X values, no crash, freeze, dropout or click). STEM REC reported stable on its author's MKII after his ColdFire changes (2026-12-02). The three remixes with STEM REC, CX OSC and RND NAME have not been flashed. v0.6.3: the WAVE-to-FLEX fault of v0.6.2 was seen on an MKII; the v0.6.3 images have not run on a unit. VOID on its own FX2 id, with AB/CD and EXT, ran on a contributor's MKII in test images (2026-12-01). v0.6.2: CHORDS power cycle, SEQ per-machine pitch and VIBRATO stops checked on an MKII; KITS changes, VERBERATION's layout, the speed-ups and the images as a whole not on a unit. The VOID test remix (OTFX mute through stock's post-FX cut) ran as intended on a contributor's MKII (2026-11-30, I278). 2026-11-30 (v0.6.1): an octabam image with the MORPH timer fix ran about 50 track changes in AED on the author's MKII with no freeze (v0.6 failed about half, I264); MORPH's long press and the other two remixes with the fix not run on a unit. TUNED COMB (test remixes only) measured on a unit: about 6.5 % of a frame per slot. 2026-11-27/28 (v0.6, HARDWARE_V06): release candidate OCTABAM R1 flashed on the author's MKII; 12 of 12 REMIX SWITCH boots between three R1 images came back; the octabam (7 layouts) and octabam-verbs (9 layouts) matrices ran with no crash, freeze or overload; the DISK MODE corruption fix measured against a pre-fix image (79 of 3,306 blocks wrong before, 0 after, I203); driving DISK MODE from the cable was refused after the unit sat idle (I249); not run on a unit: TEMPO BUS copy and scene locks, KIT templates, a switch on an MKI, octabam-bus this round. 2026-11-27: REMIX SWITCH's USB controller reset measured on the author's MKII: stops fell from 6 in 22 to 3 in 170 self-boots (I231); FRAME GUARD's 140 µs edge let an MKII stall at 135.6 µs and is back at 110 µs, which brings back the MKI's bar-start click (I232; the 110 µs edge not yet soaked on the image that stalled). 2026-11-16/22: USB MIDI TRACKS ran on the author's MKII via REMIX SWITCH (no flash): no stall, longest frame entry gap 367 µs; ARR ROW CAP, the DISK MODE fix, FRAME GUARD 140 µs and VERBERATION changes not flashed. 2026-11-24: the revised SHATTER FOLD was tested on an MKII by a contributor; COPY PROJECT's first SAVE TO NEW version ran on a unit (I202), the current one has not; TEMPO BUS and SCENES P2 changes emulator only. v0.4 as the web builder publishes it ran a 32-transition loader soak on a contributor's MKII (2026-11-08, 32/32 applied); DLCOPY at the end of the DSP frame ran 12 of 12 clean runs with 251 loads on an MKII (2026-11-15, I108); each module's proof is graded BUILD, EMULATOR, RENDER, UNIT or UNIT_MEASURED; REMOTE measured on an MKII (one of ten commanded REMIX SWITCH boots hung, I110); 2026-11-22: the three v0.5 images, booted by REMIX SWITCH on the author's MKII (none flashed), passed the meter, transport, USB and DSP-watch checks; the 32-program-change soak left 3 of 32 unapplied on octabam, 0 on octabam-verbs (with 32 bad DSP records) and 0 on octabam-bus; the long mixed soak did not complete on any (INEW1); module changes after the tested commit are in v0.5 without a unit run; FET76 and VCA160 ran by ear on a contributor's MKI in his own images (VCA160 as dB666 since 2026-10-11), not in their octabam form; 2026-11-25/26: OCTABAM 82/83 SEQ changes confirmed on a contributor's MKII, CX OSC's new renderer measured there with LOAD METER (four fully engaged tracks fit, five pass the frame); BROWSE PATH GUARD, MIDI LOOPBACK SCENES and the USB/DIN MIDI fix not flashed
 
 Modular Octatrack OS 1.40C "remixer": bus and track effects, FM synth machine, 255 kits, USB audio/MIDI, stock bug fixes. Base of Modwerk. Licence: MIT; distribution: patch-your-own. Listed by altstrument; README, CHANGELOG and contributing docs read 2026-11-10. 2026-11-03: new midi-follow module (docs/site/usage/midi-follow.md, a test remix); not read further. 2026-11-10: WAVE (wavecf) is a 4-voice wavetable machine on the ColdFire, reduced from CHOMPI WAVE, heard on an MKII in builds W1-W6 (I58); XF CURVE offers 13 crossfader curves, run on a contributor's MKII on 2026-11-06; KEYBUS publishes each track's block peak for side-chain keys (make check only); a demand-loader soak with STEM REC froze an MKII (I57, open). 2026-11-12/13: new FRAME GUARD module holds a late frame interrupt out of a window in which the DSP's frame exchange stalls at START or a program change (I82); with it 32 first STARTs and 192 program changes ran clean on an MKII with a 20-channel USB capture. MIDI SCENES: CLEAR, COPY and PASTE SCENE act on the MIDI and audio locks together in either track mode, and a scene held across the MIDI key shows its locks as a fresh press does. 2026-11-15 (FAILURE_MODES, TRAPS, CHIP, MODULES): a program change to a demand effect that was not loaded stopped the audio in about two runs of three on an MKII while panel and USB still answered (I108); moving the loader's copy from the head to the end of DSP core B's frame cured it in 12 of 12 runs. A new gate lets a DSP instruction form ship only with a stock site, a register row or a module proven on a unit; a tool lists modules changed since their unit proof. 2026-11-16 (unreleased, 2026-11-14/16): REMOTE, an event ring a host reads over USB with PEEK and four commands; SCOPE and TUNER share the TEMPO key in the octabam remix; DRUMMER's KIT BALANCE takes step and scene locks; a LIM stereo peak limiter after MIX on RESONATOR and SHATTER; MIDI SCENES sends the Part's value when no scene locks a CC; SCALES keeps one audio scale per bank and Part; a ColdFire instruction-form check reports forms but refuses none yet. 2026-11-17 (CONTRIBUTING, remixes, TESTING): contributors' own remixes now live in remixes/community/<name>/ and may not use the octabam name; cxosc-core moved there. One module per pull request. CI runs one unit per gate job and skips units whose gates already passed for the same image. 2026-11-18 (CHANGELOG, TRAPS, firmware docs, module READMEs): PATTERN MUTE's per-pattern layer had been stored in byte 40 of each audio track record, which is the low byte of the one-shot trig mask; on an MKI a one-shot on step 1 or 2 read as a mute and an unmute deleted it (I146). The layer now lives in its own pmute.work side file and a 48-byte battery copy, and the double-FUNC switch ignores FUNC chords. DIRECT_JUMP_KYOTI V7.3 is pinned. New stock reading: SAVE PROJECT's job path, the PART window and its edit menu, the key-layer list per window, and the stock WAV header's RIFF size 8 bytes over the specification. 2026-11-19 (README, modules lazy-chop, src3-key, zoom-keep, CYCLE_SCAN, COSTS, CHIP, TRAPS): three audio-editor modules by a contributor, all on main and unreleased: LAZY CHOP slices a playing sample by tapping TRIG 1-16 (four pages, up to 64 slices, STUDIO and LIVE CHOP, ZERO SNAP, undo), SRC3 KEY starts and stops an SRC3-only recording with [MIDI] in the audio editor (MKI only), ZOOM KEEP keeps the editor's zoom per page; all three ran on the contributor's MKI (2026-11-10..14) with no issues found, ZOOM KEEP's across-tracks part in the emulator only. A new tool prices every module and stock effect from the DSP56300 manual's cycle table; against the unit's LOAD METER it reads about 3 % high on average (38 settings, 22 effects). 2026-11-20 (README, five new module READMEs and usage pages, FAILURE_MODES, HARDWARE_TESTING, TRAPS, DSP module READMEs): five new contributed modules, unreleased. From Hteah's ot-mods (entry ot-mods-hteah), ported by a contributor: PAGE LOOP (GRID REC: PAGE + trig 1-4 loops that page of the current track, in time), TRIG MUTE (hold a step + FUNC; the mute is kept as the trig's condition + 65, so stock plays such a trig and shows ERR) and TRACK TRIG MODE (CHROMATIC / SLOTS / SLICES per audio track, saved as a comment line stock skips); the readmes report each on an MKI in the author's ACCLOOP images since 2026-10-25/28, the octabam table grades them emulator only. By the LAZY CHOP contributor: LOCK EDIT ([TRIG] + [BANK] in grid recording opens the audio editor on the step's sample and slice; on an MKI 2026-11-14) and LAZY CHOP TEMPO (a BPM popup from the chop spacing; a personal build on an MKI read a 73.5 BPM take within 1 %, 78 % of 27 known-tempo takes within about 1 BPM offline; the final build not yet on a unit). Ten DSP effects got bit-identical speed passes (modelled, not measured on a unit; STUTTR no longer writes an M register inside its sample loop). New unit reports on an MKII (BUILD 05): the remote-commanded REMIX SWITCH boot hang is now seen three times (I110); a project reload after a demand-loader phase left the DSP frame count stopped three times; DARK REV picked on all eight tracks while MODULATION was loaded stopped the DSP in 6 of 9 replays. A host tool now loads projects and switches images over USB. 2026-11-22 (README, DSP_AUDIT (new), CYCLE_SCAN, FAILURE_MODES, TRAPS, module READMEs, remixes): no new release. A DSP audit register lists 34 techniques that make effect code shorter or cheaper with bit-identical output, applied to most DSP effects (MINIVERB's modelled cost 13.4 to 11.2 % of a frame, VERBERATION's 10.1 to 8.7 %); modelled only, not measured on a unit. The DARK REV stall (I170) was narrowed on an MKII: it needs MODULATION loaded when DARK REV starts on many tracks; a stock-effects image without the demand loader did not stall in 60 starts. Two diagnostic builds had placed SIDECHAIN_COMPRESSOR's stubs inside the window DARK REV writes (I188), so their results were discarded and the build now refuses such placements. Commanded REMIX SWITCH boots (I110) failed mostly while the DSP was stalled. New author reports on units: BATCH_BUGFIXES lights [BANK] for banks with trigless locks and ERASE_EMPTY_TRIGLESS_LOCKS works on MIDI tracks (MKI, KYOTI release candidate), CX OSC's INDX changes the saw and triangle carriers, VOID's NBR follows the KEYBUS level (MKII). 2026-11-23 (CHANGELOG, tag v0.5, README, modules/README, fet76, vca160, keybus and morph READMEs, GLOSSARY, remix pages, FAILURE_MODES): v0.5 is the web builder's version, with three remixes. Its release check on the author's MKII left 3 of 32 program changes unapplied on octabam (INEW1); it ships with the DARK REV stall as a known fault, which octabam-verbs (no stock DARK REV) and octabam-bus (no demand loader) avoid by design but were not run against. A contributor's FET76 and VCA160 arrived after the tag; VCA160's KEY now reads a mean-square word that KEYBUS publishes for every track, so it no longer needs a hook of its own. MORPH v1.2 adds a way back (RET, CURV, END), simulator only. Most of the diff moves or shortens docs. 2026-11-24 (CHANGELOG, module READMEs, untagged): TEMPO BUS takes scene locks on the bus delay and reverb knobs; SCENES P2 also locks from scene B; COPY PROJECT makes stock SAVE TO NEW carry the sidecar files except .strd (I202); KITS now needs BATCH_BUGFIXES; WAVE ends every note on STOP; SHATTER gets DRV and FOLD gain compensation; THIRD_PARTY.md credits PAGE LOOP, TRACK TRIG MODE and TRIG MUTE as MIT code from Hteah/ot-mods. TRIG MUTE's docs now say stock turns a muted trig into an unmuted 8:8 trig on project load. 2026-11-25: unreleased since v0.5: ARR ROW CAP (works around SB38), USB MIDI TRACKS (audio-track trigs out as USB MIDI, CC 16-21 with the scene morph), USB MIDI paused while the host has the card (I203), FRAME GUARD lower edge 140 µs (I204), MACHINES (one machine-list holder for added machines, up to three clients such as DRUMMER and ANALOG BD), VERBERATION modes (80S replaces GATED). In octabam-verbs VERB PARTS rewrites a stock reverb id to VERBERATION; BRAIN's PART tab is now KIT; RESONATOR's page layout changed, so saved Parts read some slots differently. REMIX SWITCH now refuses with DSP STOPPED: REBOOT when no frame comes in 20 ms (I110). 2026-11-26 (CHANGELOG, TRAPS, module READMEs, unreleased): BROWSE PATH GUARD keeps the sample browser working on a file whose path passes the card's 259 characters (the stock browser locked up until a power cycle, SB42); USB MIDI no longer corrupts DIN running status in the one shared stock framer (I222); MIDI LOOPBACK is now in octabam and octabam-verbs, and a bridge sends MIDI SCENES' CCs to each track's loopback destination. CX OSC's renderer costs about half as much with its morphs in use, but the docs now say four tracks, not six, when every morph, PWM, FOLD and feedback is engaged (measured on an MKII). LOFI2 steps through useful values with FUNCTION held; PLOCKS P2 toggles a lock with a knob press; SEQ RAND starts at a random pitch and JUMP sets its largest move. 2026-11-27 (CHANGELOG, FAILURE_MODES, TRAPS, frame-guard and remix-switch READMEs; unreleased): FRAME GUARD's lower edge is back at 110 µs because an MKII stalled with an entry 135.6 µs late, under the 140 µs edge set for the MKI (I232); no single edge separates the two models on the data so far. REMIX SWITCH stops and resets the USB controller before its soft reset, which cut stops after a self-boot but did not end them (I231). Most of the rest of the diff is a wording pass over the README, guides and usage pages. 2026-11-28 (tag v0.6, release notes, CHANGELOG, HARDWARE_V06 (new), FAILURE_MODES, HARDWARE_SUITE, module READMEs octa303-seam (new), octa303, devilish, usb): v0.6 is tagged; OCTABAM R1 was flashed on an MKII and 3 stops in 170 REMIX SWITCH self-boots remain open (I231). Driving USB DISK MODE from the cable is refused after a few minutes idle until a panel key is pressed, cause unknown (I249). Leaving DISK MODE reloads every bank but the current one, so the loader now moves to bank H first (I250). OCTA303 v10.0 loses its 11 kHz whistle and VCA clipping, DRIV tops out at +10 dB (was +18) and WAVE gains R variants with Roland's factory cutoff trim; a FLEX track on a sample named TB303* now just plays the sample. The new OCTA303 SEAM module (from aCiDtRacK) takes ANALOG BD's DSP seam, so the two cannot share an image. The USB attach watchdog restarts USB when the session-valid edge was lost; it fired 0 times in 51 real boots. 2026-11-30 (tag v0.6.1, CHANGELOG, TRAPS, module READMEs): unreleased TUNED COMB, a contributed stereo comb with stock COMB FILTER's page that stays in tune at any LP and FB (stock pulls flat by up to a semitone as LP closes), in test remixes only; it needs the DSP space of PLATE REV and SPRING REV together. VERBERATION's knobs now sit where the stock reverbs put theirs; a Part saved with the old layout opens with its values on the wrong knobs until the effect is picked again. VARISPEED keeps VARI, PTCH and QUAN when a track goes to BLKPYRAMD and back (test remix). BLKPYRAMD now refuses a second voice on one DSP core at the machine list and on paste. 2026-12-01 (CHANGELOG Unreleased, TRAPS, FAILURE_MODES): KITS' repeated paste or clear of an inactive pattern now does it again instead of undoing from the shared stock undo buffer, which a stock copy in between could have refilled (#1315); a DRAM unit's .bss is not zeroed on the unit, which is why BRAIN once halted at every power-on (I272); the USB module's producer costs about half the instructions it did. 2026-12-02 (v0.6.2 release notes, CHANGELOG, TRAPS, CF_SCAN, module READMEs): unreleased, MODULATION's COMB with LOFI 16-48 self-oscillated at full scale and never decayed (LOFI's hold inside the ring overshot through the Hermite read); LOFI now applies after the line write; not flashed. VOID's SRC=TRCK picks any track's KEYBUS. New CF_SCAN tools give a ColdFire profile per module and interrupt level, a cycle price from the MCF54455 manual and an output-identity check of two images. The CHORDS flag lives in battery RAM (RAM-TENANCY). 2026-12-03 (v0.6.3, CHANGELOG Unreleased, docs/specs MACHINES and HOOKS, void and wavecf READMEs): VOID moves from COMB's id 0x13 to its own FX2 id 0x0f; its KEY knob and KEYBUS dependency are gone; SRC is now LFO, TRCK (the track's own level), AB or CD, and EXT blends an input pair into the clean side without a THRU track. Parts saved with the old VOID need it chosen again. MACHINES.md defines machine signatures (three bytes per track in the Part, two capital letters and 1) and HOOKS exports mc_all_sigs; main pins KYOTI's VARISPEED 56e5816, which matches signatures by shape, but has not released it. WAVE: STOP STOP ends a note played while the sequencer is stopped. 2026-12-04 (CHANGELOG, modules/delay-pingpong, FAILURE_MODES, MODULES): DELAY PINGPONG replaces stock DELAY (FX2 id 8) in place; setup knob X becomes signed (-64..63): 0 and 1 act as stock OFF/ON, 2..63 slide the input to one side so mono ping-pongs, below 0 the repeats blend across the sides; a stock OS reads any X other than 0 as ON and loses the value on save. CX OSC is back after its mono renderer cost was about halved; its 1 Nov USB-audio stall recipe has not been re-run. RND NAME pools grew to 128 words each. cycle_count.py now prices an FX1 module as four copies and fails the project's own remixes over budget. 2026-12-07 (CHANGELOG, modules/clyps, docs/site usage and how-to pages, TRAPS): CLYPS from KYOTI is now an octabam module (one 39,720-byte DRAM unit with 51 detours), with four test remixes; one BLKPYRAMD per DSP core holds for its loads too. Seven ColdFire modules joined the published remixes. New trap: the emulator's port task tag names the task a write interrupted, not the writer, so a gate that told sequencer trigs from key previews by that tag failed while the module worked. 2026-12-09 (CHANGELOG, kits and pattern-mute READMEs, HOOKS spec): two KITS faults reported by a user are fixed (I323): a bank could stop loading Kits, and a Kit saved under older parameter ranges reached the engine unclamped. 2026-12-12 (v0.6.4, CHANGELOG, FAILURE_MODES, COLDFIRE_DELAY, part-sram and delay-rest READMEs): switches between images sometimes stopped on the boot screen and the next power-on refused the saved choice with HASH; the probable cause is a card read with wrong bytes and no error (I329). Stock's DELAY routine costs about 45 us a frame on a MKII whatever the tracks' FX2; DELAY REST skips it on silent tracks and conflicts with TAPE ECHO. 2026-12-16 (CHANGELOG, CHIP.md, CF_SCAN.md, new module and test-remix READMEs): CF CALIB times ten kinds of ColdFire operation on a unit and the emulator's cost estimate now prices memory classes from that table (octatrack device page). SAWWW uses 336 P words and 471 table words in the stock curve bank, so an image with it has no DJ EQ, and it cannot share an image with OCTA303 SEAM or MACHINES. The emulator can now record per-frame profiles and test coverage. 2026-12-19 (release v0.7.1, changelog.d): new library modules FILLER, GRANULAR, LOCKS, NEIGHBOR LINK, MASTERLESS PICKUP, PICKUP WINDOW, PICKUP XFADE and MICROTUNING. With eight FLEX tracks on VARI triggering together, frames around a pattern wrap no longer reach FRAME GUARD's wait (peak frame time about 19 us lower). COPY from stock's project list still refuses a folder holding a name over 32 characters (COPY FAILED). 2026-12-20 (release v0.7.2, docs/contributing/TRAPS.md, FAILURE_MODES.md, docs/firmware/PARTS.md): the gate verify_part_switch_fix models an interrupt after the switch's track loop and requires stock to show the stale Part. HOOKS now exports the whole-Part admit check (mc_admit_part) and the per-track one (mc_admit_track).
 
@@ -126,17 +244,51 @@ _Related: cites `elektron-firmware-tool` (README credits); bundles `ems-octakit`
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-11-12), README, frame-guard README, TRAPS (2026-11-13), FAILURE_MODES, TRAPS, CHIP, MODULES (2026-11-15), remote README, FAILURE_MODES, HARDWARE_TESTING, COLDFIRE_FORMS, STORAGE, PANEL, PARTS, EVENTS (2026-11-16), CONTRIBUTING, remixes/community README, TESTING (2026-11-17), CHANGELOG, TRAPS, MAINMENU, PARAM_PAGES, PARTS, SAMPLE_SAVE, STEP_LOCKS, STORAGE, BRAIN, pattern-mute README (2026-11-18), README, modules lazy-chop, src3-key, zoom-keep, docs/contributing/CYCLE_SCAN.md, COSTS.md (2026-11-19), README, modules page-loop, trig-mute, track-trig-mode, lock-edit, chop-tempo, FAILURE_MODES, HARDWARE_TESTING, TRAPS (2026-11-20), README, DSP_AUDIT, CYCLE_SCAN, FAILURE_MODES, TRAPS, module READMEs, remixes (2026-11-22), CHANGELOG, tag v0.5, README, modules/README, fet76, vca160, keybus, morph READMEs, GLOSSARY, remix pages, FAILURE_MODES (2026-11-23), CHANGELOG, THIRD_PARTY, TRAPS, MAINMENU, module READMEs and usage pages (2026-11-24), CHANGELOG, TRAPS, STEM_REC, MACHINES spec, module READMEs (2026-11-25), CHANGELOG, TRAPS, STEP_LOCKS, EVENTS, module READMEs browse-path-guard, midi-loopback-scenes, cxosc, lofi2, usb, seq (2026-11-26), CHANGELOG, FAILURE_MODES, TRAPS, frame-guard and remix-switch READMEs (2026-11-27), tag v0.6, release notes, CHANGELOG, HARDWARE_V06, FAILURE_MODES, HARDWARE_SUITE, octa303-seam, octa303, devilish and usb READMEs (2026-11-28), tag v0.6.1, release notes, CHANGELOG, TRAPS, tuned-comb README (2026-11-30), CHANGELOG, TRAPS, FAILURE_MODES, kits and usb READMEs (2026-12-01), v0.6.2 release, CHANGELOG, TRAPS, CF_SCAN, chords/void READMEs (2026-12-02), release v0.6.3, CHANGELOG, docs/specs MACHINES and HOOKS, void README (2026-12-03), CHANGELOG, modules/delay-pingpong README, FAILURE_MODES, MODULES, mute-modes and rnd-name READMEs (2026-12-04; read 2026-12-04), CHANGELOG, HARDWARE_V07, usb-reset-fix README and manifest, usb, kits and varispeed READMEs (2026-12-05), CHANGELOG, THIRD_PARTY, modules/clyps README, docs/site usage/clyps and howto/midi-chords-scales, docs/contributing TRAPS (2026-12-07; read 2026-12-08), CHANGELOG, specs/HOOKS, modules hooks, kits, scales, trig-mute and zoom-keep READMEs, docs/site usage pages, contributing/TESTING (2026-12-08/09; read 2026-12-09), CHANGELOG, specs/HOOKS, modules kits, pattern-mute, octa303, wavecf and cxosc READMEs (2026-12-09/10; read 2026-12-10), CHANGELOG, modules recorder-loop-fix and seq READMEs, docs/site/usage/seq (2026-12-10; read 2026-12-11), v0.6.4: CHANGELOG.md, docs/contributing/FAILURE_MODES.md, docs/firmware/COLDFIRE_DELAY.md, modules part-sram, delay-rest, remix-switch READMEs (2026-12-11; read 2026-12-12), CHANGELOG.md, modules/mushrm and atomizer READMEs, docs/contributing/FAILURE_MODES.md (2026-12-13/14; read 2026-12-14), CHANGELOG.md, modules/audiomidiout and onehandfill READMEs, docs/specs/STORE.md (2026-12-14/15; read 2026-12-15), CHANGELOG.md, docs/firmware/CHIP.md, docs/contributing/CF_SCAN.md, modules/sawww, cf-calib, cf-stopwatch, frame-recovery READMEs (read 2026-12-16), .github/releases/v0.7.md, changelog.d/apply-scene.md, lock-edit-pages-2-4.md, modules/apply-scene README (read 2026-12-17), .github/releases/v0.7.1.md, changelog.d/*.md (read 2026-12-19), .github/releases/v0.7.2.md, docs/contributing/TRAPS.md, docs/firmware/PARTS.md (read 2026-12-20), changelog.d/timer-fix.md, modules/timer-fix/README.md, changelog.d/*.md (read 2026-12-22)_
 
+</details>
+
 ### OctaChainer 2
 
 **A desktop app and VST3 that chain audio files and write the matching Octatrack slice file.**
+
+Feed it a folder of hits and you get one long file with the slices already set. OctaChainer saves Octatrack sample slots and a lot of tedious cutting, as a desktop app or plugin.
+
+- chains many files into one
+- writes the matching slice file
+- app and VST3
+
+[repo](https://github.com/KaiDrange/OctaChainer2) · [homepage](https://ticticelectro.com/2017/08/26/octachainer-v1-3/)
+
+<details><summary>Details and change log</summary>
+
+Version: v2.0.0 (2026-08-05)
 
 Desktop app and VST3 that chain audio files and write the matching Octatrack slice file. Licence: GPL-3.0-only; distribution: download. Listed by altstrument; repo not read by us yet.
 
 _Sources: altstrument (2026-11-01)_
 
+</details>
+
 ### OCTAMAX
 
 **Opt-in behaviour patches for the Octatrack MKII, such as lazy part transitions and more arpeggiator scales.**
+
+Live sets are where this one earns its keep. Change the part while playing and the sounding tracks finish their phrase instead of cutting off. Patterns can start without the countdown, and slices show a moving playhead.
+
+- lazy part transitions
+- no countdown for banks and patterns
+- ten more arpeggiator scales
+- slice playhead
+- more static sample slots
+
+[repo](https://github.com/mxldyn/octamax)
+
+<details><summary>Details and change log</summary>
+
+Version: OCTAMAX_2i (2026-11-11; the audio editor follows pattern, bank and Part changes, SB17)
+
+Base OS: 1.40C
+
+Tests: 2f, 2g, 2h and 2i each flashed from CF and confirmed on an MKII, 2026-11-07 to 2026-11-11
 
 RE toolkit for Octatrack MKII OS 1.40C plus opt-in behaviour patches (lazy part transitions, arp scales, slice playhead, 256 static slots). Licence: unspecified; distribution: patch-your-own. Listed by altstrument. 2026-11-09 (README, NOTES): 2g adds PTN restart ([PTN] + the playing pattern's trig restarts it at the next CHAIN BEHAVIOR window); 2f fixes the AUDIO EDITOR key (SB17); 2h moves patch state into DDR after state in a stock task's buffer silenced tracks (I59); lazy transitions also cover Part changes within a bank.
 
@@ -144,9 +296,24 @@ _Related: uses tool `elektron-firmware-tool` (README: fetched and built into ven
 
 _Sources: altstrument (2026-11-01), README (2026-11-12), README, install and licence (2026-12-09)_
 
+</details>
+
 ### Octaplay
 
 **Playhead modes for the Octatrack: reverse, ping-pong, random and shuffle, per track or shared.**
+
+The Octatrack sequencer can walk backwards, bounce, jump around or shuffle its steps. Set one direction for everything or let each track wander on its own, MIDI tracks included.
+
+- playhead modes: normal, reversed, two ping-pong kinds, random, shuffle
+- one mode for all tracks or one per track, audio and MIDI
+
+[repo](https://github.com/devilfish707/Octaplay)
+
+<details><summary>Details and change log</summary>
+
+Base OS: 1.40C
+
+Tests: README: played on an MKII in test images; not stress-tested (read 2026-11-11)
 
 Octabam module with playhead modes (reverse, ping-pong, random, shuffle) per track or shared. Licence: MIT; distribution: patch-your-own. Listed by altstrument.
 
@@ -154,9 +321,29 @@ _Related: mod for `octabam` (README: built as octabam modules / with the octabam
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+</details>
+
 ### OT Kyoti FW
 
 **Octatrack builds that keep the stock feel and add mute modes, pattern jump, a sidechain compressor and varispeed.**
+
+Octatrack upgrades that still feel like an Octatrack. Mute with ringing tails, jump between patterns in time, fire any pattern's track like a clip or run a sidechain compressor that listens to a key. There is even a TB-303 voice.
+
+- several mute modes
+- direct pattern jump
+- CLYPS launches tracks from other patterns
+- sidechain compressor, varispeed and repitch
+- BLACKPYRAMIDS_303 bass voice
+
+[repo](https://github.com/Zac-Kyoti/octatrack-kyoti-fw)
+
+<details><summary>Details and change log</summary>
+
+Version: 2026-12-15: BLACKPYRAMIDS_303 pairs each trig with the note queued for the playing step, which ends the occasional dropped tie or slide after a pattern's first note (I338); standalone image flashed and promoted FINAL, KYOTI V1.9BC rebuilt with the same runtime (not flashed as such). Before: 2026-12-13: KYOTI V1.9BC re-promoted FINAL after a flash (BLACKPYRAMIDS_303 with a lighter ColdFire runtime, MUTED SC KEY as ACTIVE/INACTIVE); SIDECHAIN_COMPRESSOR now resets a stock COMPRESSOR's KEY 127 at the Part load instead of guessing each frame (I330). Before: 2026-12-12: OBCLYPS13 (CLYPS machine limit counting waiting loads) and OCTABAM46 (BLACKPYRAMIDS_303's lite voice in octabam form) passed on the author's MKI. Before: KYOTI V1.9, V1.9C and V1.9BC FINAL 2026-12-11 (V1.9 and V1.9C are V1.8 and V1.8C renamed; V1.9BC carries BLACKPYRAMIDS_303's lighter 2x voice, now the main voice; the 4x voice stays a WIP build option for KYOTI only); SIDECHAIN_COMPRESSOR promoted FINAL 2026-12-10 in KYOTI V1.8 and V1.8C (idle gate, only MON = 3 auditions, stock-saved COMPRESSORs come up KEY OFF, MUTED SC KEY DUCKS option; I330). Before: CLYPS machine limits, refused loads and Multi re-entry promoted FINAL 2026-12-05 in CLYPS, KYOTI V1.8C and V1.8BC (a FULL load past a machine's limit is refused with that machine's message; a card reload's feedback comes after the card read; a waiting load that loses its room is cancelled with Tn LOAD CANCELLED; a Multi brought back keeps a member as the active track); V1.8 unchanged. Before: CLYPS C2-AG..AI promoted FINAL 2026-12-03 in CLYPS, KYOTI V1.8C and V1.8BC (a new project is a clean slate; temp saves are never filled for you; SAVE AS NEW retakes the originals; a save's retake redraws an open Clyps view; a lone NO hides a showing Multi first); V1.8 and RELOAD unchanged; CLYPS as an octabam module is a draft pull request there. Before: MUTE_MODES 0.2.5c promoted FINAL 2026-12-02 in MUTE_MODES and KYOTI V1.8 / V1.8C / V1.8BC (NEIGHBOR chains, THRU/PICKUP dry cut, a muted trig's locks, keyed chains); VARISPEED's signature fix (octabam#1337) and rp_bpm promoted FINAL the same day (emulator only). CLYPS 2 promoted FINAL 2026-12-01 in CLYPS, KYOTI V1.8C and V1.8BC (no opt-in needed); the PURGE SAMPLES fix promoted FINAL the same day in KYOTI V1.8/V1.8C/V1.8BC, CLYPS, RELOAD_FROM_PROJECT, VARISPEED_EMUS and BLACKPYRAMIDS_303 (I279). KYOTI V1.8 (with the new RELOAD_FROM_PROJECT) promoted FINAL 2026-11-28, BLACKPYRAMIDS_303 re-promoted FINAL 2026-11-28; CLYPS, KYOTI V1.8C and V1.8BC back to WIP until CLYPS 2 (2026-11-28; promoted FINAL 2026-11-25 before); VARISPEED (VRG3), VARISPEED_EMUS, ERASE_EMPTY_TRIGLESS_LOCKS (MIDI too), BATCH_BUGFIXES and the other feature images FINAL since 2026-11-20; V1.7 kept as tag ref/kyoti-v1.7-2026-11-09
+
+Base OS: 1.40C
+
+Tests: 2026-12-15: the BLACKPYRAMIDS_303 standalone image with the trig-pairing fix flashed on the author's unit: ties and slides held through long hands-off runs. KYOTI V1.9BC with that runtime is not flashed as such. 2026-12-08: test image BC_SCIDLE3 (V1.8BC with the sidechain idle gate, set aside as a candidate, not promoted) flashed on the author's unit: all sound and behaviour checks pass; BLACKPYRAMIDS 303 on core 1 now runs beside eight DJ EQs, on core 0 the eighth still stops the sequencer (I318). 2026-12-04/05: octabam CLYPS test images 6, 9, 10 and 12 and the V1.8BC test image BC_MULTI2 flashed on the author's MKI: refused and allowed card reloads, cancelled waiting loads and Multi re-entry passed; the V1.8BC final equals BC_MULTI2 byte for byte; the CLYPS and V1.8C finals carry the same Clyps code but were not flashed as such (emulator checks only). 2026-12-03: CLYPS' octabam form (test image 5) flashed on the author's MKI, all tests passed (I301, I302); the V1.8BC final equals the emulator-checked image byte for byte; V1.8C and CLYPS emulator only. 2026-12-02: a timing fix for the first hit after a Part switch was flashed, made no difference and was reverted; factory 1.40C does the same (I296). 2026-12-02: MUTE_MODES 0.2.5 test images MM025 BC1-BC3 (V1.8BC) flashed on the author's MKI, all checks passed (I281, I282); the VARISPEED fixes were not flashed (I280). The Modwerk Mute Modes 0.2.4 form passed 12 checks on the MKI. 2026-12-01: the V1.8BC Clyps 2 final (byte for byte) flashed on the author's MKI, working as expected; V1.8BC with the PURGE fix ran PURGE SAMPLES on the MKI without a crash; V1.8C and CLYPS not flashed as such; MKII emulator only. KYOTI V1.8C flashed on the author's MKI (2026-11-15; with DIRECT JUMP V7.3 on 2026-11-16); KYOTI V1.8BC flashed on the same MKI 2026-11-18/19 (walk-through items 1-11 pass; its BLACKPYRAMIDS_303 Part-change fixes confirmed in octabam test images); VARISPEED_EMUS VEM11 flashed as 140C_VEMG2 (all 8 checks pass, 2026-11-19); release candidates KY18BC RC1 / KY18C RC1 / 140CVEMRC1 / KY18BC RC2 flashed on the MKI 2026-11-20 (every item passed except two bugs fixed in RC2); Clyps test images CLB1-CLB17 inside V1.8BC flashed on the MKI 2026-11-20..24, the last (KY18BCCLBH, byte for byte the V1.8BC final promoted 2026-11-25) passing every test; KYOTI V1.8 test image KY18 RLC2 flashed 2026-11-28 (all RELOAD tests pass; the final is its main OS byte for byte); octabam test images OCTABAM44 (2026-11-27: all but one item, I258) and OCTABAM45 (2026-11-28: every test passed) with BLACKPYRAMIDS_303 and VARISPEED flashed on the MKI; KYOTI V1.8, V1.8C, the CLYPS image, the standalone BLACKPYRAMIDS_303 image, BATCH_BUGFIXES alone and most standalone feature images not flashed as such; MKII untested (read 2026-11-26)
 
 Feature and fix builds keeping the stock feel: mute modes, pattern jump, sidechain compressor, varispeed, repitch. Tested on an MKI. Licence: MIT; distribution: patch-your-own. Listed by altstrument. 2026-11-02: MUTE_MODES KEYHOLD fixes octabam#934: with SIDECHAIN_COMPRESSOR a muted track that had been the KEY played again once KEY moved away; held tracks now keep the post-FX cut until unmuted. Confirmed on an Octatrack MKI. 2026-11-09: RELOAD_FROM_PROJECT reloads one track's slice of the Part from the card ([BANK] + [TRACK n]) or a whole pattern ([PTN] + [BANK] + trig), landing on the next step while playing; a click from a copy with interrupts masked was fixed on the unit (I60); the REC_TRIG_MUTE fix was confirmed on hardware. 2026-11-10: octabam's HOOKS chain lets RELOAD_FROM_PROJECT and FREE LOOP share their UI-tick site in one image (emulator-checked, not flashed). 2026-11-13 (NOTES.md): BLACKPYRAMIDS_303 is being rebuilt as one packaged DSP engine for the Modwerk base (not flashed); its host check is bit-exact against the emulator twin. 2026-11-14 (README, NOTES, module README): RELOAD_FROM_PROJECT takes over the landing rules of the author's Clyps work: a reloaded track lands one tick before the step boundary, so it is never a step late; a FULL reload's sound settings change only with the first trig that sounds, never on a ringing sample; trig conditions (1:2, PRE, FILL, also after STOP and PLAY) carry on as if the saved sequence had always played. A twelfth hook at the stock trig-condition reset does this. The standalone image passed every walk-through item on the author's MKI the same day; not yet run in an octabam-built image. 2026-11-17 (README, NOTES, FLASHING, Clyps manual and scope): new CLYPS, a clip launcher after Ableton's Session view: [PTN] + [BANK] shows the active track's sequence in all 16 patterns of a bank; a trig loads one onto the track (with its sound when [FUNC] is held) while the others play on; originals, per-track temp saves and card reloads put things back. It keeps ~10 MB of sample memory and always ships with DIRECT JUMP, never beside RELOAD_FROM_PROJECT. KYOTI V1.8 (RELOAD + DIRECT JUMP) and V1.8C (CLYPS) replace V1.7; every image now carries the three bug fixes. DIRECT JUMP V7.2.2 releases tracks that SILENCE TRACKS mutes just before a jump, curing a pop on the unit (an earlier fix inferred in the emulator did not); V7.3 counts a jump's position and trig conditions from the last normal pattern change, confirmed by ear in V1.8C on 2026-11-16. 2026-11-17 (Clyps manual): a card reload of another pattern ([PTN] + [BANK] + trig) is cued by stock's CHAIN AFTER setting, or lands legato when DIRECT JUMP is on; Clyps' "x" marks only an edited sequence, never an edited Part. 2026-11-20 (README, NOTES, FLASHING, START_HERE, BUILD_KYOTI, blackpyramids-303 module README, BC handoff): new combined image KYOTI V1.8BC = V1.8C + BLACKPYRAMIDS_303 (the TB-303 voice); it gives up PLATE REV as well as SPRING REV (a project saved with either loads that FX2 as NONE) and keeps about 10 MB of sample memory. BLACKPYRAMIDS_303 now allows one voice per DSP core on every path: the machine list, TRACK PASTE, an SRC page paste and (in V1.8BC) Clyps loads refuse a second one with ONE 303 PER CORE!, and a UI-task check repairs any other way (a project saved with two keeps the lower track). Its SRC page now copies and pastes as a BLKPYRAMD; a muted BLKPYRAMD track starts no note in MUTE MODE DT-T. On a pattern or Part change the voice now carries over until the track's own first trig, ties hold across a pattern boundary, and the first note after a load gets its full GATE; before, the last step was lost, a pop could sound and the first note was a blip (found on the author's MKI in octabam test images, fixed). VARISPEED_EMUS VEM11 prices a Part switch as the overlap of old and new sounds: over the DSP budget it drops held notes to OT, then steps the new Part's engines down, and a held VARI note keeps its speed until its own next trig (it changed about 145 ms early before). Open: once, after pasting a BLKPYRAMD track into another Part's pattern, the sequencer did not advance on PLAY (not reproduced); loading a project with two voices on a core not tried on the unit. 2026-11-21 (NOTES, FLASHING, README, START_HERE, BUILD_KYOTI, octabam module READMEs): release candidates RC1-RC3 bundle three changes. VARISPEED now enters VARI at QUAN 1/1 unless the track left VARI with another QUAN, remembers that across a save and keeps a held VARI note's speed through a Part switch; its state moved out of the NEIGHBOR bytes it had shared with BLACKPYRAMIDS_303 into four Part bytes stock never edits, and older projects migrate on load. EMPTY_PATTERN_LED_FIX also lights [BANK] for trigless locks that carry a locked value (318 B, +0.3-0.5 % CPU with [BANK] held). ERASE_EMPTY_TRIGLESS_LOCKS now covers MIDI tracks (I173). Two BLACKPYRAMIDS_303 bugs found on the MKI: a 303 chosen on a FLEX track was silent (I172, fixed in RC2) and a track leaving the 303 played a burst of its FLEX sample (I174, fixed in RC3, not flashed). On 2026-11-20 VARISPEED, VARISPEED_EMUS, ERASE, BATCH_BUGFIXES and the other feature images were promoted FINAL; KYOTI V1.8 / V1.8C / V1.8BC, BLACKPYRAMIDS_303 and CLYPS wait for RC3, and their builders refuse without the WIP opt-in until then. Pin pull requests for octabam's three modules are open (octabam#1200-1202). 2026-11-25: the Clyps manual follows CL47/CL47b/c (ORIG PTN+PRT renamed ORIG PTN; pattern view acts on the bank shown and opens on the playing bank; each pattern keeps its own box per track; a card reload of a pattern in another bank is cued like a bank change). Docs only, no new release. 2026-11-26 (NOTES, README, FLASHING, START_HERE, BUILD_KYOTI, CLYPS_SCOPE): CLYPS (CL47c), BLACKPYRAMIDS_303 and KYOTI V1.8 / V1.8C / V1.8BC were promoted FINAL on 2026-11-25 after a V1.8BC test image passed every test on the author's MKI; the V1.8BC final is that image byte for byte, the others carry the same code but were not flashed as such. Clyps changes since CL38: a cued pattern change blinks its slot until it lands, [PTN] and the card reload act on the bank shown, the view no longer jumps to a landing, and the aiming arrows hide once something lands on them. Test images found two faults: draws from the UI tick task left garbage on the screen (I223) and a failed card read blocked every later card reload until a reboot (I224, emulator); both fixed. The finals keep 12 sample-memory pages (V1.8), 1,711 (V1.8C), 1,710 (CLYPS) and 1,723 (V1.8BC). A BLKPYRAMD tie across a Part switch between two different tracks is cut at the change (not a regression; not scheduled). 2026-11-28 (NOTES, README, FLASHING, START_HERE, BUILD_KYOTI, OT303_OCTABAM_HANDOFF): the octabam test image OCTABAM44 (BLACKPYRAMIDS_303 with VARISPEED) passed every item on the author's MKI except one: cueing back and forth between two Parts with the 303 on two tracks of one core lost the outgoing last step from the second switch on (I258). Fixed in OCTABAM45, which passed every test on 2026-11-28; BLACKPYRAMIDS_303 was re-promoted FINAL with that runtime. RELOAD_FROM_PROJECT's toast now names the track asked last (T3 SEQ, M2 FULL); it and KYOTI V1.8 were promoted FINAL after a V1.8 test image passed the RELOAD tests on the unit. CLYPS, KYOTI V1.8C and V1.8BC are WIP again until CLYPS 2: their README entries are gone and their builders need an opt-in. Pin pull requests for VARISPEED and BLACKPYRAMIDS_303 on octabam were marked ready. 2026-12-01 (NOTES.md, docs/clyps/MANUAL.md): the Clyps manual now describes Clyps 2 as it stands (still WIP, builds C2-J to C2-AE, 2026-11-28/30): undo and redo with FUNC+NO (which first cancels cues still waiting), several tracks per PTN/BANK hold, a Multi that can be hidden and brought back with CUE, PTN+BANK to load the playing pattern from the card. The README link to the manual returns once Clyps 2 is promoted. 2026-12-02 (README, NOTES, FLASHING, BUILD_KYOTI, START_HERE, Clyps 2 handoff): Clyps 2 adds FUNC+PTN+trig to jump to a pattern as first loaded, undo and redo with FUNC+NO, and sequence names that follow stock copy, paste and clear. The images use 1,736 arena pages (V1.8C, CLYPS) and 1,749 (V1.8BC). PURGE SAMPLES froze seven DRAM finals, because the loader copied from octabam had moved a literal octabam and Modwerk had already fixed (I279). A glitch after a live Clyps load came from a stock re-apply armed ahead of the audio (fixed). A pop at a DIRECT JUMP between Parts stays open. 2026-12-03 (NOTES 2026-12-01/02, FLASHING, README, START_HERE, mute-modes and varispeed READMEs, a handoff note): Mute Modes now handles NEIGHBOR chains, THRU/PICKUP and side-chain keys; a gate on a muted track's locks moved from the step builder (one step early) to the trig (I281). VARISPEED recognises other machines' signatures by shape (I280). MUTE MODE is kept in a free PERSONALIZE word at 0x800000dc (battery-backed). BLACKPYRAMIDS_303 has a work-in-progress Modwerk-base form playing on an MKI over USB. 2026-12-04 (docs/clyps/MANUAL.md): in Clyps, [NO] over a Multi only hides it (a second [NO] closes Clyps); a track's temp save holds only what was saved with TRACK + [YES] (else SAVE FIRST!), is no longer refilled at an originals retake, and is cleared at power-on, project load/reload/new, SAVE PROJECT, SAVE AS NEW and SAVE/RELOAD of the current bank; SAVE AS NEW retakes the originals and keeps sequence names. No test status given. 2026-12-05 (NOTES 2026-12-01..04, FLASHING, START_HERE, octabam-modules/clyps README, BLACKPYRAMIDS_303 backlog, CLYPS octabam/Modwerk handoff): the octabam form of CLYPS is one DRAM unit (39,720 B) plus a buffer region of about 10.6 MB. It refuses RELOAD_FROM_PROJECT, the octatrick DIRECT JUMP, FREE LOOP, KITS and TRACK PATTERNS; KITS and TRACK PATTERNS were found by a behaviour audit that octabam's byte ledger cannot do (A136). A Clyps load with its sound can bypass octabam's two-machines-per-Part limit. The Modwerk port is parked: CLYPS needs about 1,736 DRAM pages, Modwerk gives a module at most 400. 2026-12-06 (NOTES 2026-12-04/05, FLASHING, START_HERE, docs/clyps/MANUAL.md, CLYPS octabam/Modwerk handoff): every Clyps load with its sound now keeps each machine's limit: OCTA303 / WAVE CF two per Part, CX OSC six, the 303 voice one per core. A load that waits for its cue is asked again after each UI message and before it lands. On the unit a Part once held more than two OCTA-303 / WAVE machines before this (not reproduced). A temporary build guard refuses CLYPS beside a machine module it has not been checked against, until octabam's MACHINES gets an admit hook (octabam#1364). The CLYPS octabam pull request (octabam#1353) is re-pinned and marked ready. 2026-12-06 (README, NOTES, Clyps manual, BLACKPYRAMIDS backlog): no new build. The README says the V1.8BC final was flashed on 2026-12-05 and passed all its tests. The Clyps manual was rewritten around two load kinds (track or pattern) and three versions (CURRENT, ORIGINAL, PROJECT), with sections on temp saves and undo. A Modwerk port of CLYPS has started (nothing built yet); it needs about 10.6 MB and carries Direct Jump Kyoti inside, so it conflicts with Modwerk's separate direct-jump-kyoti module and, for now, with Kits. New backlog item: a BLKPYRAMD trig ignores Trig Count. 2026-12-08 (NOTES, BLACKPYRAMIDS backlog item 31): on the author's unit, BLKPYRAMD in V1.8BC stops the sequencer on either core once an eighth DJ EQ is added (seven are fine); the standalone BP image had only crackled there. The emulator cost model traces it to the sidechain compressor's always-on cost (~45 modelled cycles a sample per core); fix not built yet (I318). The author now allows bit-exact speed-ups in every form, not only the Modwerk one. 2026-12-12 (NOTES 2026-12-09..11, FLASHING, BUILD_KYOTI, BLACKPYRAMIDS_303 roadmap): a stock-saved master COMPRESSOR silenced MAIN in Modwerk's copy of the sidechain module, because a stock default read as MON ON (I330); fixed here, the Modwerk copy not yet ported when read. V1.8BC builds from tag ref/kyoti-v1.8bc-2026-12-05. BLACKPYRAMIDS_303's range now ends at C6. 2026-12-19 (NOTES.md, module READMEs): SIDECHAIN_COMPRESSOR's octabam key bus moved to DSP Y:$7e00 and its monitor to Y:$be00, out of the Y range BLACKPYRAMIDS_303's octabam section form declares; emulator checks pass, the test images were not flashed. 2026-12-20 (NOTES.md, new reference/VARISPEED_BACKLOG.md): octabam's faster VARISPEED frame check after a Part apply merged (519-555 instructions down to 220-270 per track on that frame, emulator counts; KYOTI's own images unchanged). CLYPS in octabam form now asks each machine's admit routine; the author flashed the test build on an MKI and all its tests passed.
 
@@ -164,9 +351,25 @@ _Related: cites `octamax` (README: builds on or credits octamax's reverse engine
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README, NOTES, START_HERE, reload-from-project README (2026-11-15), README, BUILD_KYOTI, START_HERE, NOTES, FLASHING, docs/clyps/MANUAL, CLYPS_SCOPE (2026-11-17), docs/clyps/MANUAL.md (2026-11-18), README, NOTES, FLASHING, START_HERE, BUILD_KYOTI, blackpyramids-303 README, KYOTI_BC_HANDOFF (2026-11-20), README, NOTES, FLASHING, START_HERE, BUILD_KYOTI, octabam module READMEs (2026-11-21), NOTES.md, docs/clyps/MANUAL.md (2026-11-25), README, NOTES, FLASHING, START_HERE, BUILD_KYOTI, CLYPS_SCOPE (2026-11-26), README, NOTES, FLASHING, START_HERE, BUILD_KYOTI, reference/handoffs/OT303_OCTABAM_HANDOFF (2026-11-28), NOTES.md, docs/clyps/MANUAL.md (2026-12-01), README, NOTES, FLASHING, BUILD_KYOTI, reference/handoffs (2026-12-02), NOTES 2026-12-01/02, mute-modes and varispeed READMEs (2026-12-03), docs/clyps/MANUAL.md (2026-12-03; read 2026-12-04), NOTES, FLASHING, START_HERE, octabam-modules/clyps README, reference/BLACKPYRAMIDS_303_BACKLOG, CLYPS handoff (2026-12-05), NOTES, FLASHING, START_HERE, docs/clyps/MANUAL, CLYPS octabam/Modwerk handoff (2026-12-06), docs/clyps/MANUAL.md (2026-12-06), README, NOTES, Clyps MANUAL, BLACKPYRAMIDS_303 backlog (2026-12-06; read 2026-12-07), NOTES, BLACKPYRAMIDS_303 backlog (2026-12-08), NOTES.md 2026-12-09..11, FLASHING.md, BUILD_KYOTI.md, reference/BLACKPYRAMIDS_303_HEAVY_VOICE_ROADMAP.md, tags ref/kyoti-v1.8bc-2026-12-05, ref/blackpyramids-303-2026-12-05 (read 2026-12-12), NOTES.md 2026-12-10..12, README.md, FLASHING.md (read 2026-12-13), NOTES.md 2026-12-12/13, README.md, FLASHING.md, reference/BLACKPYRAMIDS_303.md (read 2026-12-14), reference/BLACKPYRAMIDS_303_BACKLOG.md item 38, reference/handoffs/OT303_OCTABAM_SECTION_HANDOFF.md (2026-12-14; read 2026-12-15): plan to rebuild the octabam form as an ordinary DSP section, NOTES.md 2026-12-15, README.md, reference/BLACKPYRAMIDS_303_BACKLOG.md items 36, 39 (read 2026-12-16), NOTES.md, octabam-modules/sidechain-compressor/README.md (read 2026-12-19), NOTES.md 2026-12-19 entries, reference/VARISPEED_BACKLOG.md (read 2026-12-20)_
 
+</details>
+
 ### Octatrack Manager
 
 **A desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on cards and backups.**
+
+See an entire Octatrack project at a glance. The desktop app opens projects from the card or a backup, lets you edit patterns, parts and scenes.
+
+- edits projects, patterns, parts and scenes
+- sample pool overview with compatibility check
+- custom LFO designer (in development)
+
+[repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/)
+
+<details><summary>Details and change log</summary>
+
+Version: v0.52.1 (tag, 2026-12-21): the Audio Pool page shows the sample browser's compatibility faces and which projects of the Set use each file. Before: v0.52.0 (tag, 2026-12-19): Export / Import of banks as folder or zip packages, with slot reuse when the same file and trim already exist, a backup before the banks are replaced, and samples of the same name but other audio copied beside as name-2. Before: main (2026-12-18): multi-step selection and editing of pattern settings, per the user guide. Before: v0.51.1 (tag, 2026-12-10): LFO designer Reverse, recorder trigs shown per step, micro-timing and CHAIN AFTER named as the device writes them. Before: v0.50.0 (2026-11-11)
+
+Base OS: Projects saved on OS 1.40 or later
 
 Desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on CF cards and backups. Licence: GPL-3.0-only; distribution: download. Listed by altstrument; repo not read by us yet. v0.50.0: the Parts and Scenes editors reload single values or whole groups from the saved Part, with pinned values and undo (user guide, 2026-11-11). 2026-11-17 (user guide, test cases): unreleased work on main reworks the custom LFO designer into a large window (key L) with smooth or stepped mode per step, Invert, Random and Clear as on the Octatrack, and copy, paste, export and import of a shape as JSON.
 
@@ -174,9 +377,29 @@ _Related: builds on `ot-tools-io` (README: built with ot-tools-io) - see [PROJEC
 
 _Sources: altstrument (2026-11-01), user guide and test cases (2026-11-17), tags v0.51.0/v0.51.1, user guide, test-case docs (2026-12-10; read 2026-12-11), docs/patterns-test-cases.md, user-guide patterns (read 2026-12-16): patterns without any trig are marked Empty, docs/patterns-test-cases.md, user-guide patterns and undo-redo (read 2026-12-17): pattern settings can be edited, user-guide/docs/features/patterns.md, keyboard-shortcuts.md (read 2026-12-18), user-guide/docs/features/export-import.md, docs/tools-tab-test-cases.md (v0.52.0; read 2026-12-20), user-guide/docs/features/audio-pool.md (v0.52.1; read 2026-12-22)_
 
+</details>
+
 ### Octatrick
 
 **Six additions for the Octatrack: an FM synth and a drum machine, a scale quantiser, direct pattern jump, a tuner and a processor load display.**
+
+Synth lines, drums and a tuner from an Octatrack with no samples loaded. Octatrick brings a simple FM synth, the SY DRUM machine and a quantiser that keeps wild melodies in key, and it can glide between the notes.
+
+- FM SYNTH and SY DRUM machines
+- scale quantiser with glide
+- direct pattern jump
+- tuner
+- USB MIDI and multichannel USB audio
+
+[repo](https://github.com/timhastie/octatrick)
+
+<details><summary>Details and change log</summary>
+
+Version: 2.23 (2026-11-14; modules tag v2.23): SYNTH MACHINE and SY DRUM skip tracks that are not synths, so sample-only projects pay almost nothing for them (PROCESSOR LOAD on an MKI with eight FLEX tracks: 25/31/45/66 % with 0/1/4/8 playing, against 33/39/63/75 % on 2.22); FM SYNTH locks take less memory and 2.22 projects keep their locks. 2.22 (2026-11-01)
+
+Base OS: 1.40C
+
+Tests: 2.22 and 2.23 ran on the author's MKI (2026-11-01 and 2026-11-14: load readings, FM SYNTH locks through SAVE and power-off, a STATIC track streaming while locks were edited); nothing tried on an MKII yet
 
 Four octabam additions for OS 1.40C (two-op FM machine, scale quantizer, pattern jump, tuner) plus USB MIDI and 20-ch USB audio; MKI hardware-tested builds. Licence: MIT; distribution: patch-your-own. Listed by altstrument. 2026-11-15 (README): on the unit the OS version reads OTRICK2.23; the build script points the module wrappers at the newest octatrick-modules tag (v2.23) before octabam re-pins them.
 
@@ -184,9 +407,22 @@ _Related: mod for `octabam` (README: built as octabam modules / with the octabam
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README 2.23 (2026-11-15), README (2026-12-21)_
 
+</details>
+
 ### octemu
 
 **An Octatrack emulator and development environment for firmware changes.**
+
+An Octatrack emulator with a full development setup, for people who write Octatrack firmware.
+
+- runs Octatrack OS 1.40C on the computer
+- built for testing firmware changes
+
+[repo](https://github.com/markandrus/octemu)
+
+<details><summary>Details and change log</summary>
+
+Base OS: 1.40C
 
 Octatrack emulator and development environment for firmware changes. Licence: MIT; distribution: source-only. Listed by altstrument; repo not read by us yet.
 
@@ -194,9 +430,29 @@ _Related: uses tool `elektron-firmware-tool` (README: fetched and built into ven
 
 _Sources: altstrument (2026-11-01)_
 
+</details>
+
 ### PassOS
 
 **An Octatrack MKI mod with the 36 Digitone II scales on MIDI tracks and a guard against stopping by accident.**
+
+Never stop the show by accident again. PassOS puts a guard on the STOP key of the Octatrack MKI and gives its MIDI tracks the scales of the Digitone II, with a lock that keeps you in key.
+
+- the 36 Digitone II scales on MIDI tracks
+- scale lock on the note page
+- STOP guard against stopping by accident
+
+**36** Scales
+
+[repo](https://github.com/theremoteviewer/octa-passos)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.0 (2026-09-28)
+
+Base OS: 1.40C
+
+Tests: README: PassOS 1.0 is running on hardware (read 2026-11-11)
 
 Octatrack MK1 mod: 36 Digitone II scales on MIDI tracks and a STOP guard; nothing on the DSP. Licence: MIT; distribution: patch-your-own. Listed by altstrument.
 
@@ -204,9 +460,23 @@ _Related: builds on `octabam` (README); cites `octamax` (README: builds on or cr
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+</details>
+
 ### Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)
 
 **The source of several octabam modules for the Octatrack: MIDI scales, loopback, follow, harmony, musical units and a Euclid LFO.**
+
+The Octatrack as a clever MIDI sequencer. These octabam modules keep MIDI tracks in scale, let one track follow or harmonise another and send notes back into the machine's own tracks.
+
+- MIDI scales, loopback, follow, harmony and musical units
+- Euclid LFO
+- percussion voice and CPU supersaw (experimental)
+
+[repo](https://github.com/radiohagen/octatrack-modules)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack OS 1.40C via octabam
 
 Source of several octabam modules (MIDI scales, loopback, follow, harmony, musical units, a Euclid LFO, an experimental percussion voice and a CPU supersaw). octabam supplies the builder and platform.
 
@@ -214,9 +484,24 @@ _Related: builds on `octabam` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMIL
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
+</details>
+
 ### midisc (1.40MSC)
 
 **MIDI scene locks for the Octatrack, with scene hold edits, crossfader morph and scene copy and paste.**
+
+Scenes for your MIDI gear. This Octatrack mod lets the crossfader morph values on MIDI tracks, with copy, paste and quick edits while you hold a scene. Its author later built octabam.
+
+- MIDI scene locks
+- scene hold edits and crossfader morph
+- part save and reload
+- scene clear, copy and paste
+
+[repo](https://github.com/sambanks/midisc)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack MK1/MK2 OS 1.40C
 
 MIDI scene locks for the Octatrack (scene hold edits, crossfader morph, part save/reload, scene copy/paste). Built with Python from the user's own OS file. Same author as octabam, which later carried MIDI SCENES. Same name as bkkbrls-del/midisc in this list; how the two relate is not stated in the README start.
 
@@ -224,9 +509,24 @@ _Related: unclear `midisc` (same name, both created 2026-09-09, neither a GitHub
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+</details>
+
 ### ReBirth to Octatrack
 
 **A browser tool that converts ReBirth RB-338 songs into Octatrack projects.**
+
+Dig out those old ReBirth songs. This web tool turns RB-338 files into Octatrack projects, ready for octabam's 303 and drum engines.
+
+- converts in the browser
+- writes a complete Octatrack project
+
+**Good to know:** Needs octabam with the GARDEN engines. The instructions are in Romanian.
+
+[repo](https://github.com/alexandrubelc/rebirth2octatrack)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack with octabam GARDEN36 or later
 
 Browser tool (Pyodide) that converts ReBirth RB-338 songs into Octatrack projects for the octabam GARDEN engines, from a template project. README in Romanian.
 
@@ -234,17 +534,47 @@ _Related: builds on `octabam` (README: targets the GARDEN engines) - see [PROJEC
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### OctaLib
 
 **A librarian for Octatrack projects that swaps banks and more by rewriting the project files.**
+
+Bank three should have been bank one? OctaLib shuffles the banks in your Octatrack projects by rewriting the files on the card.
+
+- swaps banks
+- edits project files on the computer
+
+**Good to know:** No longer actively developed.
+
+[repo](https://github.com/snugsound/OctaLib)
+
+<details><summary>Details and change log</summary>
 
 Librarian for Octatrack projects (bank swaps and more by rewriting the project files). Unlicense.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### TrackPatterns
 
 **Lets each of the Octatrack's 16 tracks play its own pattern of the bank, as in a clip-style workflow.**
+
+Clip launching on an Octatrack. Every track can play a different pattern from the bank and changes over when its own loop ends, so you can bring in the bass from one pattern and keep the drums from another.
+
+- each of the 16 tracks plays its own pattern of the playing bank
+- a track changes pattern at its own loop end (clip-style)
+
+**16** Independent tracks
+
+[repo](https://github.com/pgstath/TrackPatterns)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.1.0 experimental, tested on one MKII
+
+Base OS: Octatrack OS 1.40C (octabam / Modwerk module)
 
 Each of the 16 tracks can play its own pattern of the playing bank and switch at its own loop end (a clip-style workflow). Checked in the ColdFire emulator and on the contributor's MKII; also submitted to octabam (PR 846). MIT.
 
@@ -252,17 +582,52 @@ _Related: builds on `octabam` (README: also submitted as octabam PR 846); mod fo
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+</details>
+
 ### OType
 
 **A scripting language for the Octatrack: scripts on the card reach almost every editable parameter.**
+
+Program your Octatrack. OType runs little scripts from the card that can touch almost everything: trigs, locks, scenes, tempo, samples. A script can wait for a note or a trig and react while you play.
+
+- scripting language: scripts on the card run on the machine
+- reach trigs, locks, pages, parts, scenes, tempo, patterns and banks
+- load and free machines and sample slots
+- save the current take as a WAV and load audio files
+- live scripts on clock, note, CC and trig events
+
+[repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack firmware (custom; see docs)
+
+Tests: README: developed on an Octatrack MKI, OS 1.40C; not tested on the MKII (read 2026-11-11)
 
 A line-oriented scripting language for the Octatrack - scripts on the card reach (almost) every editable parameter and audio files and are called on the machine. Command reference in a separate docs repo. GPL-3.0.
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+</details>
+
 ### octalab
 
 **An Octatrack firmware workshop built on octabam: randomisation, grooves, pattern generators and more.**
+
+A sketchbook of wild Octatrack ideas: randomise a project with a single gesture, borrow grooves, sample straight from the trig keys, tape your set onto the card.
+
+- randomisation in one gesture (sample pool, LFOs, effects, scenes, locks)
+- GROOVE with a groove pool; Euclidean and Grids generators
+- CAPTURE: an instant sampler on the trig keys
+- TAPE: record the master straight to the CF card while playing
+
+**Good to know:** Nothing to download here. The ideas continue in OType.
+
+[repo](https://github.com/nordseele/octalab)
+
+<details><summary>Details and change log</summary>
+
+Base OS: 1.40C
 
 An Octatrack firmware workshop built on octabam, tested on an MKI. The README documents what was tried in September 2026: one-gesture randomisation, GROOVE and a groove pool, generators (Euclidean, Grids), CAPTURE (an instant sampler on the trig keys) and TAPE / Direct to CF (recording to the card while the machine plays). Publishes no firmware, builds or source code. The work continues in OType and ot1; some features may come as octabam modules.
 
@@ -270,17 +635,43 @@ _Related: builds on `octabam` (README: builds on octabam); cites `octamax` (READ
 
 _Sources: elektronmods list (2026-11-18), README (2026-11-18)_
 
+</details>
+
 ### OctaDraw
 
 **A browser pixel editor for the Octatrack's screen that exports the drawing as code for a firmware module.**
+
+Draw a screen for the Octatrack with your mouse. OctaDraw turns the pixels into code that a mod can show on the device. For mod makers.
+
+- pixel editor in the browser
+- exports code and preview images
+
+[repo](https://github.com/nordseele/octadraw)
+
+<details><summary>Details and change log</summary>
 
 Browser pixel editor for the Octatrack's 128x64 screen that exports ColdFire assembly drawing the same pixels, plus PNG previews and a JSON description for wiring into a firmware module. A developer tool for UI mods. GPL-3.0.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### octa-bt-pt
 
 **A web tool that writes parameter defaults, such as effect settings, into your own Octatrack OS file.**
+
+Set the Octatrack's defaults to your taste. If you always start with the same effect settings, this web tool writes them into your OS file, so every new project begins there.
+
+- change the default settings of effects
+- choose which effects FX1 and FX2 start with
+
+[repo](https://github.com/bryantysinger/octa-bt-pt)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack OS 1.40C only (hash-checked)
+
+Tests: README: nothing is exposed as a labelled control unless its behaviour was checked against a real unit (read 2026-11-11)
 
 Web UI that patches parameter values (effect defaults, FX1/FX2 default assignment, an AMF multiply fix) into the user's own 1.40C file - values, not code, listed in a registry. macOS build tooling. MIT.
 
@@ -288,9 +679,29 @@ _Related: uses tool `elektron-firmware-tool` (README: fetched and built into ven
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+</details>
+
 ### aCiDtRacK modules
 
 **octabam modules for the Octatrack: a circuit-modelled TB-303 voice, Devil Fish mods, pedals, compressors, a granular delay and a drone machine.**
+
+Acid for the Octatrack, with pedals. The heart is a TB-303 voice modelled on the circuit, complete with Devil Fish tricks. Around it sit a distortion, a studio-style compressor and limiter, a granular delay and a drone machine.
+
+- OCTA303, a modelled TB-303 voice
+- dEVILish adds Devil Fish mods
+- DISTORX, dB666 and FET76
+- AtoMizer granular delay
+- STROJ drone machine
+
+**Good to know:** Two 303 voices per part at most.
+
+[repo](https://github.com/braikomarko-hub/acidtrack-modules)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack MKI OS 1.40C via octabam
+
+Tests: README 2026-11-24: on the author's MKI (OS 1.40C) by the author's report: OCTA303, dEVILish, DISTORX, dB666, FET76, AtoMizer, MORPH v1.2, STROJ and OCTA303 SEAM; DISTORX v10, dB666 on its own id and the acidhyb remix not yet on a unit. OCTA303 load also measured on an MKII (2026-11-02). Earlier: hours of playing on one MKI (Oct 2026)
 
 octabam modules - a circuit-modelled TB-303 voice per track on the ColdFire (calibrated against recordings), Devil Fish mods, an SD-1/RAT-style distortion and a dbx-160-style compressor. The README marks what is proven. MIT. 2026-11-25: now the author's showcase: module, remix and tool folders to copy into an octabam checkout (no platform code of its own). octabam carries OCTA303, dEVILish, DISTORX, FET76, MORPH and dB666 (as VCA160) itself and is the copy to build; own here: AtoMizer, STROJ, OCTA303 SEAM and the acidhyb remix. OCTA303 allows 2 tracks per Part (MAX 2 OCTA-303). Code written with Claude per the README. Module ids clash in places (AtoMizer prefers 0x1e, octabam's RESONATOR id) and the remix README and module READMEs disagree on DISTORX and dB666 ids.
 
@@ -298,25 +709,74 @@ _Related: builds on `octabam` (README); cites `octatrack-kyoti-fw` (README credi
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README and module READMEs (2026-11-25), README (2026-12-21)_
 
+</details>
+
 ### TurboMIDI (C++)
 
 **A header-only C++ implementation of Elektron's TurboMIDI speed negotiation.**
+
+Elektron's faster MIDI, as a building block for programmers. The library lets home-made devices agree on Turbo speeds with the classic machines.
+
+**up to 20x MIDI** Speed
+
+**Good to know:** The repository is offline.
+
+[repo](https://github.com/DatanoiseTV/TurboMidi)
+
+<details><summary>Details and change log</summary>
 
 Header-only C++ implementation of Elektron's TurboMIDI speed negotiation (up to 20x DIN MIDI speed). Since 2026-11-04 the repo no longer answers anonymously (git asks for credentials, so private or removed); still gone on 2026-11-11, so it is no longer polled.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### Ghostbreak
 
 **A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples.**
+
+Your drum hits, somebody else's groove. Ghostbreak takes a folder of one-shots, writes a break and hands you an Octatrack project with everything in place.
+
+- turns one-shots into a finished break
+- writes a complete Octatrack project
+- leaves your original files alone
+
+**Good to know:** Early days: when we read it, no generated project had been loaded on a real Octatrack yet.
+
+[repo](https://github.com/pmsorhaindo/ghostbreak)
+
+<details><summary>Details and change log</summary>
+
+Version: main 2026-12-22: an Electron studio app over a JSON-RPC sidecar (layout planner, slice playback, pattern rating, a sample recipe editor) and a kit layout planner that compares one slot per hit with slice chains. Before: main 2026-12-17: a kit-per-bank writer (`--kits N`), audition, kit swap and synth-kit docs, timbre descriptors in the sample index. Before: main 2026-12-13: bank generator (16 four-bar breaks per seed), sample index, bank and existing-project writers, MKII run sheets; playback on a unit still to be confirmed. Before: 0.0.1 (pyproject, 2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C (target; OS_VERSION copied from a blank project made on the unit)
+
+Tests: README (2026-12-10): the first generated project has not yet been loaded on the target MKII; host tests only
 
 Moved from candidates on 2026-12-11: the README asked to list it once a tool exists. 2026-12-10 (README, docs/sample-import, docs/project-writer): a sample importer copies one-shots into a set's AUDIO pool as 44.1 kHz WAV (SciPy resampling, dither when the bit depth drops; sources untouched), and a milestone-1 writer creates a new set with one 4-bar break at 165 BPM on three Flex tracks (kick, snare, hat). It writes only into the card folder it is given and never over an existing set. Research notes cover the Octatrack file format and groove sources.
 
 _Sources: state/NEW.md 2026-11-25, README (2026-11-25), README (2026-12-09; read 2026-12-10), README, docs/sample-import.md, docs/project-writer.md, pyproject.toml (2026-12-10; read 2026-12-11), README, docs/break-generator.md, bank-writer.md, project-writer.md, run sheets (2026-12-13; read 2026-12-14), README.md, docs/kits.md, kit-banks-run-sheet.md, audition.md, synth-kit.md (read 2026-12-18), README.md, studio/README.md, docs/rpc.md, docs/kit-layout.md (read 2026-12-22)_
 
+</details>
+
 ### SHAMPLE (Octatrack)
 
 **An octabam module that records the Octatrack's main outputs to the card from bar to bar with FUNC + REC3.**
+
+Caught something great? Press FUNC and REC3 and SHAMPLE records the Octatrack's main output to the card, cut cleanly on the bar at both ends.
+
+- FUNC + REC3 records the main outputs to the card, starting and stopping on a bar
+- rides octabam's STEM REC recorder
+
+[repo](https://github.com/ClaidArremer/octatrack-shample)
+
+<details><summary>Details and change log</summary>
+
+Version: build 38 (2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C only
+
+Tests: README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)
 
 2026-12-10 (README): an octabam module by the author of the Digitakt and Digitone DIGISEQ, MASHUP and GESTALT mods, published with four sibling modules on the same day. Built images contain Elektron's OS, so only the source is shared. Found by GitHub search 2026-12-11.
 
@@ -324,9 +784,26 @@ _Related: mod for `octabam` (README: a module for octabam, built into an image f
 
 _Sources: state/NEW.md 2026-12-11, README (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### MASHUP (Octatrack)
 
 **An octabam module that plays beat-repeats, scrambles, rolls and backspins on the Octatrack's main outs from the trig keys.**
+
+Your Octatrack set, chopped live. Hold a trig key and the whole mix stutters, scrambles, drops to half time or spins back like a record. Let go and the beat is right where it should be.
+
+- beat-repeats, scrambles, half time, rolls, backspin and FLUX on the main outs
+- played from the trig keys as a trig mode while the sequencer runs
+
+[repo](https://github.com/ClaidArremer/octatrack-mashup)
+
+<details><summary>Details and change log</summary>
+
+Version: build 38 (2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C only
+
+Tests: README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)
 
 2026-12-10 (README): an octabam module by the author of the Digitakt and Digitone DIGISEQ, MASHUP and GESTALT mods, published with four sibling modules on the same day. Built images contain Elektron's OS, so only the source is shared. Found by GitHub search 2026-12-11.
 
@@ -334,29 +811,85 @@ _Related: mod for `octabam` (README: a module for octabam, built into an image f
 
 _Sources: state/NEW.md 2026-12-11, README (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### MOCKTRON (Octatrack)
 
 **An octabam module that adds a master stage with EQ, drive and a soft-clip ceiling on the Octatrack's main outputs.**
+
+A finishing touch for the Octatrack's main outs. Cut the rumble, lift the lows and highs, add drive and let a soft ceiling catch the peaks. Press MIX twice and it is there.
+
+- a master stage after the DOCtron IMC's master section, without its compressor
+- LO CUT, LOW, HIGH, DRIVE, GAIN and a soft-clipping ceiling on one page
+- opened by pressing MIX twice
+
+[repo](https://github.com/ClaidArremer/octatrack-mocktron)
+
+<details><summary>Details and change log</summary>
+
+Version: build 38 (2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C only
+
+Tests: README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)
 
 2026-12-10 (README): an octabam module by the author of the Digitakt and Digitone DIGISEQ, MASHUP and GESTALT mods, published with four sibling modules on the same day. Built images contain Elektron's OS, so only the source is shared. Found by GitHub search 2026-12-11.
 
 _Related: mod for `octabam` (README: a module for octabam, built into an image from OS 1.40C) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: state/NEW.md 2026-12-11, README (2026-12-10; read 2026-12-11)_
+
+</details>
 
 ### DIGISLICE (Octatrack)
 
 **An octabam module with a FLEX machine that plays sample chains the way the Digitakt's slice machine does.**
 
+Slicing the Digitakt way on an Octatrack. Choose the slice with a knob or let the notes pick it, so a sample chain plays like a keyboard full of sounds.
+
+- a FLEX machine for sample chains, shown as DIGISLICE in the machine list
+- SLCE picks the slice, or on NOTE the notes pick the slices
+- glide between slices
+
+[repo](https://github.com/ClaidArremer/octatrack-digislice)
+
+<details><summary>Details and change log</summary>
+
+Version: build 38 (2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C only
+
+Tests: README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)
+
 2026-12-10 (README): an octabam module by the author of the Digitakt and Digitone DIGISEQ, MASHUP and GESTALT mods, published with four sibling modules on the same day. Built images contain Elektron's OS, so only the source is shared. Found by GitHub search 2026-12-11.
 
 _Related: mod for `octabam` (README: a module for octabam, built into an image from OS 1.40C) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: state/NEW.md 2026-12-11, README (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### OCTASEQ
 
 **An octabam module that brings DIGISEQ's sequencer types, an arp and a scale keyboard to the Octatrack's audio tracks.**
+
+Sequencers that think for themselves, now on Octatrack audio tracks. Euclid, Turing, Grids and friends write the rhythm, and a scale keyboard keeps your own playing in tune.
+
+- SNAKE, 185, EUCLID, TURING, GRIDS, SHADE and MARBLES
+- arpeggiator and scale keyboard
+- trig probability on the AMP page
+
+**7** Sequencer types
+
+[repo](https://github.com/ClaidArremer/octatrack-octaseq)
+
+<details><summary>Details and change log</summary>
+
+Version: build 38 (2026-12-10), untagged
+
+Base OS: Octatrack MKII OS 1.40C only
+
+Tests: README: designed and tested on the author's Octatrack MKII; build 38 (2026-12-10) runs on it (read 2026-12-11)
 
 2026-12-10 (README): an octabam module by the author of the Digitakt and Digitone DIGISEQ, MASHUP and GESTALT mods, published with four sibling modules on the same day. Built images contain Elektron's OS, so only the source is shared. Found by GitHub search 2026-12-11.
 
@@ -364,17 +897,51 @@ _Related: mod for `octabam` (README: a module for octabam, built into an image f
 
 _Sources: state/NEW.md 2026-12-11, README (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### ot-tools-io
 
 **A Rust crate that reads and writes the Octatrack's project, bank and marker files.**
+
+The plumbing for Octatrack software in Rust: it reads and writes the machine's project files. Octatrack Manager builds on it.
+
+- reads and writes projects, banks and markers
+
+**Good to know:** Development happens on GitLab.
+
+[repo](https://github.com/jhw/ot-tools-io) · [python lib](https://github.com/jhw/octapy)
+
+<details><summary>Details and change log</summary>
 
 Rust crate for reading and writing the Octatrack's binary project/bank/marker files; the same author's octapy does it in Python. GPL-3.0. 2026-12-11: the README points to the upstream on GitLab (ot-tools/ot-tools-io, now the ot-tools workspace with a CLI, by dijksterhuis per altstrument); this GitHub repo carries the same crate's history.
 
 _Sources: GitHub search 2026-11-02, README, README, commit log; altstrument ot-tools entry (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### STEP VIEW (Octatrack step editor)
 
 **A step editor for the Octatrack's audio and MIDI tracks on its own screen, with a piano roll, a p-lock window and an arranger timeline.**
+
+All tracks, all steps, at one glance on the Octatrack's little screen. STEP VIEW shows and edits notes, locks and lengths, has a piano roll for MIDI tracks and even draws the arranger as a timeline. Undo included.
+
+- every track on one screen
+- piano roll for MIDI tracks
+- lock window for each step
+- copy, clear and paste
+- arranger timeline
+
+**Good to know:** The newest parts had only run in the emulator.
+
+[repo](https://github.com/Slingdinger/octatrack-step-view)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-11-25), after v0.9.1 (2026-11-14; v0.9 'for testing')
+
+Base OS: Octatrack MKI/MKII OS 1.40C
+
+Tests: tested in octabam's emulator and on an MKI, not yet on an MKII; the newest parts emulator-only (README v0.9.1, 2026-11-14)
 
 A step editor and piano-roll pitch view for the eight MIDI tracks (MIXER + MIDI): all tracks at 32 steps a row, one track's 64 steps, notes with VEL and LEN per step. Found by GitHub search 2026-11-08. 2026-11-11: the Split view also shows the audio tracks (each step's trig and its p-locks), and Pages with the audio tracks shows the cursor track's page values beside that page's SETUP. 2026-11-12 (README): works on both sides, the 8 audio tracks and the 8 MIDI tracks (MIDI switches); YES opens a lock window with every p-lock on a step (Pitch stays MIDI only). Later on 2026-11-12: each row of the Tracks view shows only that track's own steps, with its length at the row's end (briefly a separate lengths view). 2026-11-13 (README): every row follows its own track while playing; Pages shows the cursor step's parameters underneath in the lock window's five columns; a note window for MIDI steps; FX SETUP locks through a patch to octabam's PLOCKS P2; the newest parts (lock-window layout, FX SETUP locks) are emulator-only so far. 2026-11-14 (README): the Split view became STEPS in the arranger's ARR menu, so MIXER + MIDI cycles Tracks, Pages and Pitch; track lengths are set at each row's end (SCALE PER TRACK); copy, clear and paste work in full on the audio tracks; SETUP pages show in the lock window (locked only for FX with PLOCKS P2). v0.9/v0.9.1 (2026-11-14): MIXER + MIDI toggles Tracks and Pages only; Pitch opens with a double press of a MIDI track key; the MIDI track-names feature was dropped; undo and redo up to nine steps. 2026-11-15 (README): the track number flashes M for muted MIDI tracks too; a track's length flashes when picked, and YES opens the Octatrack's SCALE window for that track. 2026-11-16 (README): the STEPS view is now called Arranger Steps; no change in function. 2026-11-26 (README, commit of 2026-11-25): in Pages the p-lock panel opens only with a page key (the same key shuts it, the grid gets its rows back); a page key pressed twice in the lock window goes back to Pages' panel; the play mark is a thin bar; with MULTI (MULTI-SAMPLER, same author) in the build, STEP VIEW's page hook draws MULTI's pages.
 
@@ -382,9 +949,32 @@ _Related: mod for `octabam` (README: a module for octabam) - see [PROJECT-FAMILI
 
 _Sources: GitHub search 2026-11-08, README, README (2026-11-11), README (2026-11-12), README (2026-11-13), README (2026-11-14), README v0.9.1 (2026-11-14), README (2026-11-15), README (2026-11-16), README (2026-11-26), README (2026-12-21)_
 
+</details>
+
 ### MULTI-SAMPLER (Octatrack multisampler)
 
 **MULTI, a multisampler machine for the Octatrack with up to eight voices on one audio track.**
+
+Play a real multisampled piano on an Octatrack track. MULTI loads a folder of files named by note and turns it into one instrument with its own envelopes and filters. Velocity layers and round robins make it feel alive.
+
+- up to eight voices on one track
+- folder of note-named files becomes an instrument
+- velocity layers and round robins
+- MIDI routing to audio tracks
+
+**8** Voices
+
+**Good to know:** Playing fast over many ringing voices can stall the sound until you restart the unit.
+
+[repo](https://github.com/Slingdinger/MULTI-SAMPLER)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-07), untagged
+
+Base OS: Octatrack MKI/MKII OS 1.40C
+
+Tests: README (2026-12-05; read 2026-12-06): still plays on the author's MKI; newest changes tested only in octabam's emulator; known issues now: fast playing over eight ringing voices can stall the audio until a power cycle (I262; new guards and note pacing meant to prevent it), a note from an external keyboard can hang (rare), the first key after STOP can be silent. README (2026-11-29): known issues from the author's unit (a fast external arpeggio froze it, I262; the sound stopped once until a power cycle). README (2026-11-25): plays on the author's MKI, still being tuned for CPU load; the newest changes tested only in octabam's emulator
 
 Two octabam modules built into the user's own copy of the OS (no Elektron code in the repo). MULTI is a sixth machine beside STATIC, FLEX, THRU, NEIGHBOR and PICKUP: up to eight voices on one audio track, each with its own sample, pitch, envelope and filter, from a folder of files named by note (AUDIO/MULTI/<set>/); voices mix at -12 dB each and are rendered on the main processor, with a load guard that steals or fades voices when the load is high. MIDI ROUTING adds a map in a MIDI track's NOTE SETUP that sends MIDI tracks (and external MIDI on their channel) to audio tracks, saved with the project. MULTI is a fork of repeat98's POLY MACHINE module from the octamad repo (MIT); the MIDI sender hook follows octabam's MIDI LOOPBACK. MIT. Same author as STEP VIEW, which draws MULTI's pages when both are built in. First commit 2026-11-15, 20 commits by the author. Found through STEP VIEW's README 2026-11-26. 2026-11-29 (README, multi/README.md, voicelink/README.md): a third module, VOICE LINK, runs MULTIFILTER's filtering and mixing for tracks 1-4 on the DSP (one MULTI track at a time) and MULTI needs it in the build. Every voice is now resampled at its own pitch, notes more than 12 semitones from every file use whole-octave shifts so the whole MIDI range plays in tune (up to about four times a sample's rate), and the AMP page's F cell steps through a per-stage load reading. Known issues: an LFO on FILTER moves the stock filter's values, the track ARP at high SPD plays one note. 2026-12-02 (README): new MULTIWAV velocity layers: up to 8 layers per note in one file per note, the layers as slices in the file's .ot, softest first; MODE VELOCITY picks a layer by how hard a note is played, CYCLE plays round robins; each voice keeps its layer. MULTI PREFERENCES (pinned in MULTIWAVS folders and on PERF) sets layers, bounds, mode, velocity splits and the trig layer, saved as MULTIWAV.TXT. Set requirements: WAV or AIFF at 44.1 kHz, 16 or 24 bit, about 57 MB of sample RAM per project, at most 128 files per set, a note plays at most 12 semitones from its file. Under test: a LAYERS table with a level trim per layer. 2026-12-06 (README, multi/README.md, 2026-12-05): a PERF window (push C) sets velocity response (AMP VEL, FILT VEL, VEL CURVE, FIXED VEL), VOICES 1-8, KEYTRACK and DEC TRACK, with setups saved as files; it replaces MULTI PREFERENCES and holds the layer rows. The LAYERS table (VEL, LVL, SET per layer, AUDITION) can BUILD a new mix set from layers of several sets. New: loop points per layer, DEC as a steady fade in dB up to 40 s, the sustain pedal (CC 64) through MIDI ROUTING, and two computer tools (pack_multiwav.py, loop_layers.py). The AMP page's load reading is gone. MULTI now also clashes with DRUMMER (same hook). The PERF window and the SET row are due a redesign. 2026-12-07 (README, multi/README.md): KEY LEVEL (OFF or 0.5-12 dB an octave) plays keys above C3 quieter, saved with the set. The LAYERS table always shows eight columns; a layer can be muted (its notes play the nearest unmuted layer, MODE CYCLE skips it); BUILD keeps each layer's loop point, is offered only when something changed and shows its progress; a level changed under a sounding note glides without a click. The sets beside the loaded one are now read only when the cursor first reaches the SET row.
 
@@ -392,9 +982,30 @@ _Related: mod for `octabam` (README: built as two octabam modules) - see [PROJEC
 
 _Sources: README, multi/README.md, commit log (2026-11-26), README, multi/README.md, voicelink/README.md (2026-11-29), README (2026-12-02), README, multi/README.md (2026-12-06), README, multi/README.md (2026-12-07; read 2026-12-08)_
 
+</details>
+
 ### octabam2elemod (octabam modules as elekloader mods)
 
 **octabam's Octatrack modules repackaged as elekloader mods, so they can be picked in the elekloader shop.**
+
+The Octatrack's two mod worlds, connected. This project repackages octabam's modules for the elekloader shop, so you can pick a tuner, quantiser, MIDI scenes or USB audio there and combine them with other mods.
+
+- tuner, quantiser and direct jump
+- MIDI scenes and CC map
+- USB MIDI and USB audio
+- a set of Modwerk modules
+
+**Good to know:** Most features had not been tested on a unit when we read it.
+
+[repo](https://github.com/irpina/octabam2elemod)
+
+<details><summary>Details and change log</summary>
+
+Version: modwerk-e202fa6 (tag, 2026-12-05): ten Octatrack modules from Modwerk commit e202fa6, converted onto core-ot 0.42 (elekloader v0.12.1). Before: v1.0 (octabam 363861e)
+
+Base OS: Octatrack MKI/MKII OS 1.40C
+
+Tests: modwerk-e202fa6 files (2026-12-05): not run on a unit (README); they convert with the converter's byte check, link together with core-ot 0.42 and build. v1.0: each build boots on an Octatrack MKII (2026-10-03); most features not yet tested on a unit
 
 octabam's Octatrack modules repackaged as elekloader mods, so they can be picked in the elekloader mod shop. Found in the elekloader mod shop catalogue 2026-11-08. 2026-12-06 (README, LICENSE; tag modwerk-e202fa6, 2026-12-05): ten of Modwerk's Octatrack modules converted with the same converter, each under its authors' MIT licence (all notices added to LICENSE). In the elekloader shop they appear only when the opt-in group "Modwerk's mods" is ticked. Of Modwerk's 60 Octatrack modules the rest were left out: 19 carry DSP code (the converter takes ColdFire-only modules), 7 hook places core-ot 0.42 now owns as events, 10 need Modwerk's own base for keys, ticks, machines or project hooks, and 9 do not build or load. The README says no file holds a 16-byte run of the stock OS.
 
@@ -402,9 +1013,31 @@ _Related: mod for `elekloader` (elekloader web/catalog.json lists its .elemod fi
 
 _Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11), README, LICENSE, tag modwerk-e202fa6 (2026-12-06), README (2026-12-06)_
 
+</details>
+
 ### AERIA OS
 
 **An operating system of its own for the Octatrack MKII: a weather-driven multi-effect and a sequencer.**
+
+What if your Octatrack weren't an Octatrack? AERIA OS replaces Elektron's system on the MKII with something altogether different: a multi-effect whose settings drift with imaginary weather, and a sequencer where swarms and chaos do the modulation.
+
+- weather-driven chain of up to seven effects
+- sampler, synth and polyphonic MIDI tracks
+- cellular automata, ratchets and conditions
+- chaotic modulators
+- stems over USB
+
+**Good to know:** It replaces the original OS until you reinstall it. Back up your projects first: both systems use the same battery-backed memory.
+
+[repo](https://github.com/femifleming/AERIA-OS)
+
+<details><summary>Details and change log</summary>
+
+Version: v0.9.5-beta (tag, 2026-11-19): a repair release, no new features (headphones from a cold start, MKII headphone L/R order, level lamps, NO backs out, sequencer lock and MIDI timing, kits A to Z); simulator-tested only. v0.9.4 (not released separately): eight MIDI tracks, crossfader modes, Dutch, 8 patterns and song mode. v0.9.3-beta (2026-11-13): BBD removed, engine in DSP core 0's private memory
+
+Base OS: Octatrack MKII only; replaces the OS (Elektron's bootloader and Startup Menu stay untouched); the install file is built from the user's own copy of the official OS file, OS 1.40C
+
+Tests: docs/CHANGELOG.md: the builds of 2026-11-13, 15 and 16 were tested and flashed on the unit (key sweeps of both faces, captures of all four outputs over a cable loop, DIN MIDI loopback); v0.9.5-beta (2026-11-19) is tested only in the project's new simulator (10 suites on the real image), not yet on the unit; the effect ports are verified in a DSP56300 emulator against the author's plugin models (aeria-fx test_results)
 
 An operating system of its own for the Octatrack MKII, not a patch of Elektron's OS: a weather-driven multi-effect on inputs A-D (up to seven effects whose knobs the chosen weather moves) and an 8-track sequencer groovebox (sampler, sub, FM, noise, Karplus-Strong and polyphonic MIDI machines, p-locks, ratchets, per-track cellular automata), plus LFOs, a Lorenz attractor and boids as modulators. ColdFire part in C, effects in hand-written DSP56300 assembly. Installing it removes the stock OS until it is reinstalled from the card; both keep their saved data in the same battery-backed SRAM, so back up before switching. The build uses the Modwerk SDK's tools (not included); aeria-os/HARDWARE.md and AUDIO.md map the MKII for writing an OS from scratch, largely from octabam's and Modwerk's documents. Some effect folders (head, tap) are marked as someone else's work. Made with Claude Code (README). Found by GitHub search 2026-11-13. 2026-11-14: docs/CHANGELOG.md lists every release build and what was checked on the unit; docs/LOG.md is the request log of the 9-13 Nov build, with the hardware findings now on the Octatrack page and incidents I83-I86. 2026-11-20 (tag v0.9.5-beta, README, new docs/AERIA_PROJECT_SPECIFICATION.md, CHANGELOG, LOG, aeria-fx test_results): the weather is trimmed to CLEAR, RAIN, FOG and AURORA (with a WX OFF switch); DIST, WIND, HAIL, TWISTER, BBD and the master EQ are gone. Builds of 2026-11-15/16 added eight MIDI tracks beside the audio tracks, a sequencer reverb bus, per-track routing to main, cue and headphones, crossfader modes, Dutch, 8 patterns and song mode, and were flashed on the unit. On 2026-11-15 a mis-encoded DSP multiply put garbage on the headphones; the build now refuses that form. After flashing the headphones were still silent (2026-11-17); v0.9.5 blames the cold-start order of the DSP clock and the output ring (a RAM boot cannot show it) and is not yet tested on the unit. New: aeria-os/sim runs the real image and both DSP programs on octabam's emulators with ten test suites; the specification lists the MKII facts used (output slot order, level lamp ids, battery RAM layout) and what only the unit can show. Cheaper effects since 2026-11-13: SMEAR with a 512 hop (1,165 -> 641 instructions a sample), VERB and AURORA at half rate (1,145 -> 736, 216 -> 165).
 
@@ -412,9 +1045,29 @@ _Related: uses tool `modwerk` (README: the build uses tools from the Modwerk SDK
 
 _Sources: state/NEW.md 2026-11-13, README (2026-11-13), aeria-os/HARDWARE.md, aeria-fx/STATUS.md, README (2026-11-13, v0.9.3), docs/CHANGELOG.md, docs/LOG.md, README, docs/AERIA_PROJECT_SPECIFICATION.md, CHANGELOG, LOG (2026-11-20)_
 
+</details>
+
 ### OT MODS (Hteah)
 
 **Mods for the Octatrack MKI built on octabam, such as machines that let a track record itself and a 909-style accent.**
+
+Turn an Octatrack track into its own recorder. These machines sample themselves, so looping and resampling take far fewer steps than usual. On top there is a 909-style accent and a way to mute a trig without losing it.
+
+- SAMPLER, RESAMPLE, LOOPER and RELOOPER machines: a track records itself
+- ACCENT: TR-909-style soft and full steps on the trig keys
+- PAGE LOOP: loop the 16-step page you edit, in time
+- TRACK TRIG MODE: each track remembers CHROMATIC, SLOTS or SLICES
+- TRIG MUTE: mute one trig without deleting it
+
+**Good to know:** Projects with muted trigs belong in a build that has TRIG MUTE. Stock OS plays those trigs again and loses the mute when you save.
+
+[repo](https://github.com/Hteah/ot-mods)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Octatrack MKI, OS 1.40C, built with octabam at a pinned commit
+
+Tests: README (2026-11-13): every mod ran on the author's Octatrack MKI (ACCENT and PAGE LOOP since 2026-10-25, the samplers 2026-11-08..11 in the full build, rebuilt byte for byte); the samplers-only build not flashed; octabam's emulator gates pass; MKII not tested
 
 Firmware mods for the Octatrack MKI built on octabam, installed by building the OS from Elektron's 1.40C file on your own computer. Two builds: full (with REC THRESHOLD, MUTE MODES, TAPE ECHO, MINI VERB and ATA WRITE GUARD by other octabam authors) and samplers only. BUILDING.md describes the method for coding agents. MIT. Found by GitHub search 2026-11-14; README read. 2026-12-08 (README, trig-mute docs): open projects with muted trigs only in an image that has TRIG MUTE. Stock, or any image without it, loads each muted trig as an unmuted 8:8 trig, and a save there loses the mute and the trig's own condition for good (stock clamps the stored condition after a load). 2026-12-10 (README, track-trig-mode docs): TRACK TRIG MODE keeps all six trig modes per track (TRACKS, QUICK MUTE and DELAY CONTROL were global before); they are saved as one comment line in the project file, which stock ignores. Ran on the MKI in ACCLOOP36 (once track 1 came back as TRACKS, not explained); the full build with this change was not flashed yet.
 
@@ -422,9 +1075,30 @@ _Related: mod for `octabam` (README: built on octabam (OCTABAM_COMMIT)); mod for
 
 _Sources: state/NEW.md 2026-11-14, README (2026-11-13), README (2026-12-09), README, BUILDING, mods/track-trig-mode.md, overlay READMEs (2026-12-10; read 2026-12-11)_
 
+</details>
+
 ### telos (elekloader OS)
 
 **An elekloader build that is flashed once and then loads mods from a store on the unit at every boot.**
+
+Flash once, then collect mods like cartridges. TELOS puts a small store on your Elektron box; you send mods over USB or copy them to the card, tick them on a page and restart. If one of them crashes, the next start comes up without any.
+
+- add and remove mods without a new firmware
+- MODS page with clash check
+- safe start after a crash
+- projects remember their mods on several devices
+
+**Good to know:** Only mods made for this kind of loading work. The newest versions had not run on a unit under the TELOS name when we read them.
+
+[repo](https://github.com/elekloader/telos)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.7 (2026-12-18, untagged): vendors Drive Loader 0.10 (A4 MKII) and 0.23 (Rytm MKII); APPLY & RESTART keeps the working project, and a save shows CHECKING n MODS until it ends. Before: 0.6 (2026-12-17, untagged): vendors Drive Loader 0.9 (A4 MKII) and 0.21 (Rytm MKII); the store now sits in raw sectors (the A4's +Drive sectors 0x3000..0x7a000, the Rytm's raw eMMC beside the +Drive, moved off /mods at the first boot), with no Data router /mods, so TELOS's SysEx (READ now adds get and status) is the only way in. Before: 0.5 for the Analog Four MKII and Analog Rytm MKII (2026-12-16, untagged): vendors Drive Loader 0.8 and 0.20, so a mod sent to TELOS keeps its storage, cold blobs and pool ids as a flashed mod does; needs core-a4mk2 0.15 or core-ar2 0.29. Before: v0.4.2 (tag, 2026-12-06): Digitakt mk1 machine mods from the store need elekloader machine-pages 1.12 or newer, which TELOS asks to read the machine list again after its link (before, such a machine got SLICE's page and its knobs read 0; without machine-pages the mod stops with E15 ev_render_voices). Before: v0.4.1 (tag, 2026-12-04): TELOS 0.4 for the Analog Four MKII (a4mk2 0.4, Drive Loader 0.3 vendored, core-a4mk2 0.12+) and the Analog Rytm MKII (ar2 0.4, Drive Loader 0.15 vendored, core-ar2 0.24+); the telos tool now drives both. Before: 0.4 (tag, 2026-12-01); README 2026-12-03: Analog Rytm MKII and Analog Four MKII unit transfer announced for 0.5 (drives the Drive Loaders over SysEx; no card image). Before: 0.4 (pyproject, 2026-12-01) for Digitone mk1, Digitakt mk1, Digitakt II, Digitone II, Model:Cycles/Samples and Octatrack; Analog Four MKII 0.3 and Analog Rytm MKII 0.1 (built only). Before: Digitone 0.2 (2026-11-14); Octatrack 0.4 (2026-11-16)
+
+Base OS: Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)
+
+Tests: 0.7 (2026-12-18): not yet run on a unit under TELOS's name on either device; 0.4 ran on a unit. 0.6 (2026-12-17): not yet run on a unit under TELOS's name on either device; 0.4 ran on a unit. 0.5 (2026-12-16): not yet run on a unit under TELOS's name on either device; 0.4 ran on a unit. 0.4.1 (2026-12-04): the A4 MKII (OS 1.56) and Rytm MKII (OS 1.74) builds run on a unit, each after elkbench's emulator gate; the README does not say which functions were checked, and elekloader's TELOS.md still marks both beta with the hardware status open. 0.4 (2026-12-01): DT1 and the Models run in digiemu only; DT2 and DN2 in digikit's emulator only (store, page, crash guard and LOAD PROJECT MODS? checked); nothing new on a unit, Digitone mk1 stays the only unit run. 0.2 ran on a Digitone mk1 with OS 1.44 (three mods sent over USB, restarted into, switched off and on from the unit); OS 1.43 only in digiemu; 2026-11-15 the poc branch loaded each kind of shop mod from the store on a Digitone mk1 (OS 1.44; PRG/CHK/LOOP, GAIN, SINE, EUCLID, digihealth, DigiTide, Mutiny, Tone+FX), not yet all thirteen in one boot; the Octatrack 0.4 port (octatrack/) runs in octabam's emulator only (read 2026-11-17); the Rytm MKII 0.1 and A4 MKII 0.3 ports are built and linted only, not run (read 2026-11-22)
 
 An elekloader build that is flashed once and then links more mods at every boot from a store on the unit, so new mods need no new firmware: .elemod files go over USB (SysEx with the non-commercial id 0x7D, each file read back and checked by CRC-32), and a MODS (TELOS) page at the end of SETTINGS switches them on or off for the next boot. A boot that crashes within 10 s of linking makes the next boot link nothing (one safe boot). Only +Drive-style mods (code and .bss, no patch sites). On the Digitone mk1 the store is 2 MB of raw +Drive sectors outside every area stock uses, so it never shows in Transfer; up to 63 files. Planned for the other devices elekloader supports. Found by GitHub search 2026-11-15; README read 2026-11-15. 2026-11-17: the Octatrack port is in the repo (octatrack/, 0.4, emulator only): .elemod files on the CF card in /ELEKLOADER/MODS (copied by USB DISK MODE or a card reader) are linked at the card's first mount, before the project load; unlike the Digitone's, these mods may patch the OS (sites), checked against stock bytes, written with interrupts masked when no task is stopped inside a site, and refused when the OS already ran them before the mount (code 23). 14 of the shop's 15 non-USB octabam conversions link together (about 61 KB); USB mods stay flash-only. DSP code from the card goes through elekloader's dspload-ot. On both devices each saved project now keeps the list of mods that ran, and loading one whose mods differ offers to switch them (LOAD PROJECT MODS?). A poc branch adds site-writing and memory-region mods for the Digitone (POC.md). 2026-11-22 (README, ar2/ and a4mk2/ README and mod.json, vendor/drive-loader-*): ports for the Analog Rytm MKII (ar2/, 0.1, OS 1.74, core-ar2 0.18) and the Analog Four MKII (a4mk2/, 0.3, OS 1.56, core-a4mk2 0.10). Both are elekloader's Drive Loaders copied unchanged into vendor/ and shipped under TELOS's name; only the SETTINGS row is TELOS's own. The module id stays drive-loader, so a build holds TELOS or the Drive Loader, never both, and +Drive mods for the Drive Loader load unchanged. Mods go to /mods through the unit's own data transfer (Elektron Transfer, Elektroid). The A4 keeps them in raw +Drive sectors that FORMAT +DRIVE empties. Projects do not yet keep their mods on either device. Neither port has run in an emulator or on a unit. 2026-12-02 (README, digitakt2/digitone2/models READMEs, elekloader docs/TELOS.md): TELOS is an elekloader mod flashed once; after that .elemod files live in a store on the unit and are linked at every boot, with no new firmware. Version 0.4 adds the Digitakt mk1, Digitakt II, Digitone II and Model:Cycles/Samples. DT1, DT2 and the Models keep the store as a +Drive file (/telos/store, project lists in /telos/projects; a +Drive format erases both); the DN2 uses raw card sectors below 0x800000, against rule A24 (O55). Up to 63 files in a 2 MB store; mods run from the core's 256 KB area (DT1, DT2, DN2, Models) or 1.25 MB on the DN1. The telos command installs with pip. Every TELOS mod.json now exports nothing. 2026-12-04 (README): 0.5 will drive the Rytm Drive Loader 0.13+ (`--device analog-rytm-mk2`; refusal statuses 12-14) and the A4 MKII Drive Loader 0.3+ (`--device analog-four-mk2`, USB only; a replacement needs room for the new file next to the old one, and nothing is removed to make room). 2026-12-05 (v0.4.1; README, a4mk2/ and ar2/ README and mod.json, vendor READMEs): the A4 MKII and Rytm MKII ports are version 0.4 and part of TELOS 0.4; they vendor drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15 unchanged. Both answer TELOS's SysEx on /mods (USB only on the A4, USB or DIN on the Rytm). Each mod is stored once in a hidden library, and projects keep their own mods and +Drive layout. The telos tool now prefers a port whose name starts with Elektron over an emulator's port, and on main after the tag shortens names longer than the store's 31 bytes and takes .modwerk files as .elemod.
 
@@ -432,9 +1106,30 @@ _Related: builds on `elekloader` (README: part of elekloader; built as an eleklo
 
 _Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19)_
 
+</details>
+
 ### SuperSAW-OT
 
 **A SuperSAW machine for the Octatrack with one to seven detuned saws.**
+
+Trance chords deserve a proper supersaw, and the Octatrack may get one. The machine stacks detuned saws and spreads them wide. So far it is a promising work in progress with a demo video.
+
+- SuperSAW machine with one to seven detuned saws
+- stereo width and oscillator mix
+
+**up to 7** Saws
+
+**Good to know:** Not ready to install: only the source has been published. It plays one note at a time.
+
+[repo](https://github.com/jokobol/SuperSAW-OT)
+
+<details><summary>Details and change log</summary>
+
+Version: V0.32 source review archive (2026-11-22, REVIEW.md; not installable); V0.31 source snapshot (2026-11-16)
+
+Base OS: Octatrack MKII; Modwerk runtime
+
+Tests: 2026-11-22: private RAM trials on the author's Octatrack MKII with Modwerk base 0.7.13: sound on T1 with sequencing, p-locks on TUNE, DETN and WIDE, a filter in FX1 and a delay in FX2, beside short FLEX samples on T2-T4, no clicks or saturation reported; whole-unit CPU peaked at 57.1 % over 600 readings (not SuperSAW's own cost); a timed RAM-trial exit ended in needs-recovery once (the unit was then found in normal mode with no modules), two later exits with operator confirmation restored the previous identity; V0.31 earlier passed 18 emulator checks; saved projects, Keep and reboot persistence not yet qualified (README, JOURNAL, REVIEW, read 2026-11-23)
 
 A detuned-saw track machine for one Octatrack audio track, for the Modwerk runtime, with six controls (tune, detune, mix, one to seven oscillators, width, level). A public source snapshot and test evidence only: no module or firmware, not ready to install. Before a first unit trial the base must recognise a missing module. Credits Tim Hastie, octabam and Modwerk/elekloader contributors. The author names AI coding assistance. Found by GitHub search 2026-11-16. 2026-11-19 (README): a demo video was added; still no unit trial stated. 2026-11-23 (README, README.fr, JOURNAL, REVIEW): the machine is monophonic, one instance per Part; OSC sets the oscillator count (1-7), not the voices; sub oscillator and chord mode are put off. First hardware trials ran in RAM on the author's MKII with Modwerk base 0.7.13 (see tested_note). A V0.32 source archive is posted for a Modwerk technical review; the tested package itself is private and no installable module is published. Open: missing-machine protection (SW/1), saved projects, Keep, reboot persistence.
 
@@ -442,42 +1137,92 @@ _Related: mod for `modwerk` (README: developed for the Modwerk runtime; the snap
 
 _Sources: state/NEW.md 2026-11-16, README (2026-11-16), README, JOURNAL, REVIEW (2026-11-23)_
 
+</details>
+
 ### trigwire (remote control over USB MIDI)
 
 **A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI.**
+
+Script your Elektron. trigwire can set any parameter by name from Python or let an AI assistant do it, and it stores a whole state as a snapshot you can recall later.
+
+- set any parameter by name
+- save and recall snapshots
+- lets an AI assistant play the box and Ableton Live
+
+**Good to know:** Stock firmware is fine, but sending a dump back replaces data on the unit. Octatrack support is partial.
+
+[repo](https://github.com/vkorf/trigwire)
+
+<details><summary>Details and change log</summary>
+
+Version: v0.2.0 (tag, 2026-12-08)
+
+Base OS: stock OS; profiles from Elektron's published MIDI tables (no OS version named)
 
 Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
 
 _Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
 
+</details>
+
 ### OctaSlice
 
 **A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files.**
+
+Drop in a finished track and get it back in neat, bar-long pieces. OctaSlice finds the tempo and the grid, cuts the song into sections and writes the slice files the Octatrack expects.
+
+- tempo and bar detection
+- listen to slices in time before export
+- export as zip or straight to the card
+
+[repo](https://github.com/slevental/octaslice)
+
+<details><summary>Details and change log</summary>
 
 Browser app (no backend) that takes full WAV tracks, finds the tempo and the 4/4 bar grid, cuts the whole track into sections with start, loop and end points, and exports 44.1 kHz WAVs with matching 832-byte Octatrack .ot slice files, one by one, as a zip or straight to the CF card through the browser's file access. Slices can be auditioned bar-quantised before export. No licence file. Found by GitHub search 2026-12-07.
 
 _Sources: state/NEW.md 2026-12-07, README, file list (2026-12-07)_
 
+</details>
+
 ### ot-dpo-4ms-ensemble-folding-acid-style
 
 **An early attempt at a bass voice with a complex oscillator and an acid filter for the Octatrack; no firmware code yet.**
+
+[repo](https://github.com/seren-a/ot-dpo-4ms-ensemble-folding-acid-style)
+
+<details><summary>Details and change log</summary>
 
 Only a one-line README and a licence so far (checked 2026-11-14): an attempt to bring complex oscillators and acid filters to the Octatrack. No code, OS or loader named yet. Found by GitHub search 2026-11-14. 2026-11-20 (README on main, README and docs on branch model-v0): main is now only an index; each project lives on its own branch. Branch model-v0 (2026-11-17) is a Python reference model of a bass voice for the Octatrack MKII (OS 1.40C, aimed at octabam / Modwerk as a ColdFire machine): a sine oscillator with Twist and Warp after the 4ms Ensemble Oscillator, two sub-oscillators, into OCTA303's TB-303 filter, plus alias measurements (FOLD needs 2x oversampling above about 200 Hz; CHEB is limited by table precision, not by oversampling). No firmware code yet; nothing runs on a unit.
 
 _Sources: GitHub search 2026-11-14, README, model-v0 README and docs/BEFUNDE.md (2026-11-20)_
 
+</details>
+
 ### Octacloudz
 
 **An announced granular effect module for the Octatrack MKII; the repo has no content yet.**
+
+[repo](https://github.com/davidecaldarola1-ship-it/Octacloudz)
+
+<details><summary>Details and change log</summary>
 
 The repo exists but has no commits yet (checked 2026-11-14 and 2026-11-17; check_updates reports it as empty). Repo description only: a granular FX2 module for the Octatrack MKII in the spirit of Mutable Instruments Clouds. No README yet, so OS, loader, licence and tests are unknown. Found by GitHub search 2026-11-08.
 
 _Sources: GitHub search 2026-11-08_
 
+</details>
+
 ### SoundEdit (Audiofile Engineering)
 
 **A paid, closed-source macOS audio editor and sample manager with support for Elektron devices.**
 
+[homepage](https://audiofile.engineering/soundedit/)
+
+<details><summary>Details and change log</summary>
+
 Found in the altstrument data folder (2026-12-07). A paid, closed-source macOS audio editor and sample manager: records a Digitakt or Analog Rytm over Overbridge into one multichannel file, slices on transients, and with its Pro add-on writes copies of samples in the format of about 45 samplers, Elektron ones among them, for Elektron Transfer. Writes nothing to firmware. Kept as a candidate: a general audio editor with Elektron support as one feature, not a tool made for an Elektron device; the catalogue's closed tools so far are made for one.
 
 _Sources: altstrument soundedit.yaml (2026-12-07)_
+
+</details>

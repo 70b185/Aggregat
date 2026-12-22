@@ -21,7 +21,7 @@
     <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Elekloader format-2 mods for the Digitakt II sequencer, a Playhead module and its companion, built on the official core-dt2 1.2.</summary>
+    <summary>Sequencer mods for the Digitakt II, installed through elekloader: a Playhead module and the companion it needs.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: 4Plock (Analog Four MKII pattern viewer) (Tool, Analog Four / Analog Keys)</title>
@@ -409,7 +409,7 @@
     <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer-patcher</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A standalone Python patcher that applies an advanced-sequencer mod to your own Digitakt II OS 1.17 file.</summary>
+    <summary>A patcher that adds advanced sequencer features to your own copy of the Digitakt II OS.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: DR909 (Sidecar TR-909 voices) (Mod, Analog Rytm)</title>

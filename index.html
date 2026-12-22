@@ -344,7 +344,7 @@ let D = null, tab = "mods", srcUrl = {}, devName = {}, projId = "", projIds = ne
 const PARTS = {facts: "export/web/facts.json", news: "export/web/news.json"}, loading = {};
 function need(parts) {
   const miss = (parts || []).filter(k => !D[k]);
-  return Promise.all(miss.map(k => loading[k] = loading[k] || fetch(PARTS[k]).then(r => r.json()).then(j => { D[k] = j; }))).then(() => miss.length);
+  return Promise.all(miss.map(k => loading[k] = loading[k] || fetch(PARTS[k], {cache: "no-cache"}).then(r => r.json()).then(j => { D[k] = j; }))).then(() => miss.length);
 }
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -600,7 +600,8 @@ function init() {
   render();
 }
 
-fetch("export/web/core.json").then(r => r.json()).then(d => { D = d; init(); })
+// no-cache: ask the server whether the file changed, so a reload never shows data from before the last update
+fetch("export/web/core.json", {cache: "no-cache"}).then(r => r.json()).then(d => { D = d; init(); })
   .catch(e => { $("sub").textContent = "Could not load export/web/core.json: " + e; });
 </script>
 </body>

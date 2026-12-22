@@ -257,7 +257,7 @@ for p in plist:
         "repo": p.get("repo"), "license": p.get("license"), "status": p.get("status"), "base_os": p.get("base_os"),
         "version": p.get("version"), "last_activity": str(p.get("last_activity") or ""),
         "tested": p.get("tested"), "tested_note": p.get("tested_note"), "install": p.get("install"),
-        "contains": p.get("contains"), "features": json.dumps(p.get("features") or []), "brings": ",".join(p.get("brings") or []), "first_seen": FIRST_SEEN.get(p["id"]),
+        "contains": p.get("contains"), "features": json.dumps(p.get("features") or []), "brings": ",".join(p.get("brings") or []), "made_by": ",".join(p.get("made_by") or []), "part_of": p.get("part_of"), "first_seen": FIRST_SEEN.get(p["id"]),
         "notes": clean(str(p.get("notes") or "")), "links": json.dumps(p.get("links") or {}),
         "sources": json.dumps(p.get("sources") or []),
         "owner": owner, "created": gm.get("created"), "pushed": gm.get("pushed"), "stars": gm.get("stars"),

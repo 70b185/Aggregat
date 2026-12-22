@@ -169,7 +169,8 @@
     root.innerHTML = `<article class="pj">
       <p class="meta"><a href="?t=mods">← all mods</a></p>
       <h2 class="pj-h">${esc(p.name)}</h2>
-      <p class="md-by">${esc(p.author)}</p>
+      <p class="md-by">${esc(p.author)}${p.part_of && byId[p.part_of] ? ` · part of <a href="?p=${esc(p.part_of)}">${esc(byId[p.part_of].name)}</a>` : ""}</p>
+      ${all.filter(x => x.part_of === p.id).map(x => `<p class="meta">Includes <a href="?p=${esc(x.id)}">${esc(x.name)}</a>: ${esc(x.summary)}</p>`).join("")}
       <div class="md-foot">${devs.map(d => devTag(ctx, d.slug)).join("")}</div>
       <div class="pj-act">${p.repo ? `<a class="tu-btn" href="${esc(p.repo)}">Repository</a>` : ""}
         ${Object.entries(links).map(([k, v]) => [].concat(v).map(u => `<a class="md-x" href="${esc(u)}">${esc(k.replace(/_/g, " "))}</a>`).join(" ")).join(" ")}
@@ -179,7 +180,7 @@
       ${p.summary ? `<p class="pj-sum">${esc(p.summary)}</p>` : ""}
       <div class="text pj-notes">${md(p.notes, "data/projects.yml")}</div>
       ${p.contains ? `<h3>What is inside</h3><p class="text">${esc(p.contains)}</p>` : ""}
-      ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.role === "helper" ? "; helper module" : ""}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}${m.origin ? "; from " + esc(m.origin) : ""}</span></li>`).join("")}</ul>` : ""}
+      ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}${m.author ? ` by ${esc(m.author)}` : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.role === "helper" ? "; helper module" : ""}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}${m.origin ? "; from " + esc(m.origin) : ""}</span></li>`).join("")}</ul>` : ""}
       <dl class="pj-kv">${kv.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
       ${rel.length ? `<h3>Related entries</h3><ul>${rel.join("")}</ul>` : ""}
       ${inMods || p.kind === "loader" ? `<div class="cm-card"><h3>Before you flash</h3>

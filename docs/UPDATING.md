@@ -77,7 +77,8 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   Read the README of the top three from the top, compare it with `summary`, `kind`, `brings`, `features` and
   `own_mods`, correct what differs and set `described` to the day, also when nothing differed.
 - **Loaders and platforms:** the table in `catalog/MODS.md` and the tiles on the website are in alphabetical order
-  and show two counts (own mods, projects by others) and `brings`. Do not rank platforms by a count, in the lists or
+  and show the mods that install through a platform in two counts, by its own author and by others, and `brings`.
+  Give each row in `own_mods` the `author` its manifest names; a row without one counts as the platform author's. Do not rank platforms by a count, in the lists or
   in a post: the counts follow how a project is organised, not what it can do. Fill `brings` only from what a source
   states.
 - **Audit, once a week:** `python3 scripts/audit_sample.py` draws 10 facts and 5 incidents. Read each against the

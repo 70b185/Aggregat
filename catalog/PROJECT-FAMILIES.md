@@ -235,7 +235,7 @@ Devices: Analog Rytm (MKI, MKII). [repo](https://github.com/bsp2/libanalogrytm)
 
 - **rytm-rs / rytm-sys** (alisomay) - builds on **libanalogrytm** (README). [repo](https://github.com/alisomay/rytm-rs)
 
-## Modwerk (formerly Octamod) (not named in sources (SDK repo owner repeat98))
+## Modwerk (formerly Octamod) (repeat98 (owner of the SDK repo); modules by many contributors)
 
 Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitakt II, Analog Rytm (MKI, MKII), Octatrack (MKI, MKII), Model:Cycles, Analog Four / Analog Keys. [repo](https://github.com/repeat98/modwerk)
 

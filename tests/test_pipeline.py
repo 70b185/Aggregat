@@ -535,10 +535,16 @@ def test_platform_table_is_no_ranking():
     table = mods.split("## Loaders and platforms")[1].split("\n## ")[0]
     rows = [[c.strip() for c in line.split("|")[1:-1]] for line in table.splitlines() if line.startswith("| **")]
     names = [re.match(r"\*\*(.+?)\*\*", r[0]).group(1).lower() for r in rows]
-    assert names == sorted(names) and len(names) > 5
-    data = {p["id"]: p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]}
+    top = [n for n, r in zip(names, rows) if "_part of" not in r[0]]
+    assert top == sorted(top) and len(top) > 5
+    # a part of a platform stands right below it
+    assert next(n for n in names if n.startswith("telos")) == names[names.index("elekloader") + 1]
     dk = next(r for r in rows if r[0].startswith("**digikit**"))
-    assert dk[4] == str(len(data["digikit"]["own_mods"])) and "own emulator" in dk[3]
+    data = {p["id"]: p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]}
+    others = sum(1 for m in data["digikit"]["own_mods"] if m.get("author") and m["author"] != "Em D")
+    # mods by other authors are never counted as the platform author's
+    assert others and dk[4] == f"{len(data['digikit']['own_mods']) - others} by Em D" and dk[5] == str(others)
+    assert "own emulator" in dk[3]
     emulators = (ROOT / "catalog" / "DEV-TOOLS.md").read_text(encoding="utf-8").split("## Emulators")[1].split("\n## ")[0]
     assert "| **digikit**" in emulators
 

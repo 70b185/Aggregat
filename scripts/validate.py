@@ -165,7 +165,7 @@ def main(sync=False):
     proj = load_yaml("data/projects.yml")
     cand = load_yaml("data/candidates.yml")
     check_schema(proj, "data/projects.yml")
-    check_schema(cand, "data/candidates.yml", relaxed=("sources",))   # candidates are unverified by definition
+    check_schema(cand, "data/candidates.yml", relaxed=("sources", "story"))   # candidates are unverified by definition
     entries = [(p, "data/projects.yml") for p in proj["projects"] or []] + [(p, "data/candidates.yml") for p in cand["projects"] or []]
     ids = {}
     for p, rel in entries:
@@ -200,6 +200,9 @@ def main(sync=False):
             warn(f"{rel} [{p['id']}]: no devices; it will not show under any device filter")
         if rel == "data/projects.yml" and p["kind"] in ("mod", "loader") and not p.get("tested") and not p.get("own_mods"):
             err(f"{rel} [{p['id']}]: a {p['kind']} needs `tested` (unit | partly | emulator | not-stated)")
+        for f in ("story", "good_to_know"):
+            if re.search(r"\d{4}-\d{2}-\d{2}|0x[0-9a-fA-F]{4}|https?://", str(p.get(f) or "")):
+                err(f"{rel} [{p['id']}]: {f} holds a date, an address or a link; those belong in notes and links (docs/ENTRY-TEMPLATE.md)")
         if p.get("status") == "unverified" and rel == "data/projects.yml":
             err(f"{rel} [{p['id']}]: status unverified belongs in data/candidates.yml")
 

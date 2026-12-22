@@ -68,7 +68,8 @@ projects' code into this repository. Do not post firmware-mod links on Elektrona
 - **Check before you commit**: `python3 scripts/validate.py` (schema and cross-references) and
   `python3 -m pytest -q tests`. Pull requests run both.
 - **Metadata only**: names, links, status and short notes in our own words. Every entry needs a source and a date,
-  and a `summary`: one sentence of at most 160 characters that says what the project is.
+  a `summary` (one sentence of at most 160 characters that says what the project is) and a `story` (a few short
+  sentences for musicians). Copy the entry from [`docs/ENTRY-TEMPLATE.md`](docs/ENTRY-TEMPLATE.md) and follow its rules.
 - **Evidence**: every new fact gets an evidence tag and a `{source-key}`; add the key to `hardware/SOURCES.md`.
 - **Update procedure** (finding and folding changes from catalogued repos): [`docs/UPDATING.md`](docs/UPDATING.md).
 - **Style**: plain English, short sentences, facts before opinions, dates as YYYY-MM-DD.

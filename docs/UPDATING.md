@@ -39,9 +39,13 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
      `summary`; ordinary news leaves the summary alone
    - the diff touches the root README's first screen (the title, the opening paragraphs, a feature list, the list of
      devices) -> do not stop at the diff: read that part of the README as a new reader would and compare it with
-     `summary`, `kind`, `brings`, `features` and `own_mods`. Correct what differs and set `described` to today. A
+     `summary`, `story`, `highlights`, `figures`, `good_to_know`, `kind`, `brings`, `features` and `own_mods`. Correct
+     what differs ([`ENTRY-TEMPLATE.md`](ENTRY-TEMPLATE.md)) and set `described` to today. A
      project that grows a little every day never "becomes something else" on one day; digikit was filed as an emulator
      for two months after its README had begun to describe a platform
+   - the project gained or lost a main function, or a catch was fixed or a new one turned up -> read its `story`,
+     `highlights`, `figures` and `good_to_know` again. Ordinary news, versions and test results go into `notes` and
+     their own fields only, never into the story
    - a platform's module folder changed (a module added, removed or renamed) -> bring `own_mods` in line with the
      folders, one row per module, with `tested` from what the module's own README or the test notes say
      After the edits run `python3 scripts/own_mods.py --fetch`: it reads from each platform's git history the day each
@@ -64,6 +68,10 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   sentence of at most 160 characters, in our own words, that says what the project is to somebody who has never heard
   of it. No dates, versions or test state. `validate.py` refuses an entry without one. Cards, the static pages, link
   previews and the feed show it instead of the start of the notes.
+- **Story, every new entry in `data/projects.yml`:** copy the entry from [`ENTRY-TEMPLATE.md`](ENTRY-TEMPLATE.md) and
+  write `story` (and `highlights`, `figures`, `good_to_know` where they help) by its rules: short, for musicians, like
+  a blog post, no technical dump. Technical detail goes into `notes`. `validate.py` refuses an entry without a story;
+  entries in `data/candidates.yml` do not need one yet.
 - **Weekly draft:** [`state/WEEKLY.md`](../state/WEEKLY.md) is a draft of "This week in Elektron mods" for a forum
   post: the entries first seen in the last seven days and the first sentence of each dated note from that week.
   `rebuild.py` writes it again on every run. A person reads it, cuts it and posts it by hand; nothing is posted
@@ -74,8 +82,8 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   `license: not stated`, or a sentence in `notes`); never guess a value.
 - **Descriptions, every update run:** the second table of [`state/GAPS.md`](../state/GAPS.md) lists entries with dated
   notes from eight or more days since their description was last compared with the project's README (`described`).
-  Read the README of the top three from the top, compare it with `summary`, `kind`, `brings`, `features` and
-  `own_mods`, correct what differs and set `described` to the day, also when nothing differed.
+  Read the README of the top three from the top, compare it with `summary`, `story`, `highlights`,
+  `good_to_know`, `kind`, `brings`, `features` and `own_mods`, correct what differs and set `described` to the day, also when nothing differed.
 - **Loaders and platforms:** the table in `catalog/MODS.md` and the tiles on the website are in alphabetical order
   and show the mods that install through a platform in two counts, by its own author and by others, and `brings`.
   Give each row in `own_mods` the `author` its manifest names; a row without one counts as the platform author's. Do not rank platforms by a count, in the lists or
@@ -96,7 +104,7 @@ Forum threads of entries that have a GitHub repo, forums other than elektronmods
 notes), PDFs and non-git sites. Those stay on the manual list in `hardware/MINING.md`; check them occasionally, e.g. when a new OS appears in a repo's diff.
 
 ## Adding a repo
-Add the project to `data/projects.yml` with a `repo:` URL - it is watched automatically. For a narrower or wider watch list add an entry under `overrides` in `data/watch.yml`.
+Add the project to `data/projects.yml` (copy [`ENTRY-TEMPLATE.md`](ENTRY-TEMPLATE.md)) with a `repo:` URL - it is watched automatically. For a narrower or wider watch list add an entry under `overrides` in `data/watch.yml`.
 
 ## Finding new projects (daily, automatic)
 The daily update run (a scheduled agent session at 07:00 Vienna) runs the search itself and triages the result; the Action also runs `python3 scripts/find_new.py --since <30 days ago> --authors --code --report state/NEW.md`. The
@@ -110,7 +118,7 @@ three sources:
 
 Triage every entry of `state/NEW.md` in each update run: read the README start (a blobless
 `git clone --depth 1 --filter=blob:none --no-checkout` plus `git show HEAD:README.md` costs almost nothing), then
-- add an entry (own words, facts only) when it is firmware, a mod, a loader or a tool for an Elektron device in scope,
+- add an entry from the [template](ENTRY-TEMPLATE.md) (own words, facts only) when it is firmware, a mod, a loader or a tool for an Elektron device in scope,
   or a fork with changes of its own;
 - add it to `data/ignore.yml` with a one-line reason when it is out of scope, or a copy or fork without changes of its
   own (compare with the original: only notices, links or a mirror do not count);

@@ -8,11 +8,11 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **Overwitch** (dagargo) | tool | - | 2.2 (2025-12-21) | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
-| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | main @ 29fc485 (2026-11-02) | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi) |
+| **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
+| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **Elektroid** (dagargo) | tool | - | 3.4 (2026-08-22) | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
+| **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **Analog Heat FX+ MultiMode (beta 0.1)** (sapfir365karat (elektronmods.com)) | mod | unverified entry | - | - | - | [forum](https://elektronmods.com/thread-92-analog-heat-fx-multimode-beta-0-1) |
 
 ## Details
@@ -21,21 +21,55 @@ Data last verified: 2026-12-22
 
 **A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.**
 
+Before anybody can mod a firmware, somebody has to open the box. This small command-line tool does that: it takes an Elektron OS file apart and puts it back together so the device accepts it. You will rarely need it yourself, but many projects in this catalogue build on it.
+
+- unpacks and repacks OS files
+- covers the Digi boxes, Syntakt and all Analog Heat versions
+
+[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+
+<details><summary>Details and change log</summary>
+
+Base OS: any (generic .syx unpack/repack with checksum verification)
+
 C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
 
 _Sources: forum mod list (mods.php?id=7), forum thread 8_
+
+</details>
 
 ### Elektron Firmware Download List
 
 **A forum thread that lists where to find Elektron's stock firmware files.**
 
+Every mod here starts with a stock OS file, and going back to stock needs one too. This forum thread collects where to find Elektron's official downloads.
+
+[forum](https://elektronmods.com/thread-27-elektron-firmware-download-list)
+
+<details><summary>Details and change log</summary>
+
 Forum thread listing stock firmware. Not fetched in detail yet. Remember: this aggregator links to stock firmware sources but never hosts them.
 
 _Sources: forum overview_
 
+</details>
+
 ### Elek View (screen viewer in the browser)
 
 **Shows an Elektron device's screen in the browser over Web MIDI.**
+
+Your device's small screen, large in a browser tab. Useful for streams, tutorials and tired eyes. It works over Web MIDI with stock firmware, so there is nothing to flash.
+
+- nothing to install or flash
+- seen working on Digitakt II, Model:Cycles and Analog Heat MKII
+
+**Good to know:** No other program may use the device's MIDI port at the same time.
+
+[repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ 29fc485 (2026-11-02)
 
 Shows a device's screen in the browser over Web MIDI, using the stock RPC screen request (an HTML port of screendump). Tested on a Digitakt II and a Model:Cycles; the author reports an Analog Heat MKII working. Nothing else may hold the MIDI port. GPL-3.0. Found on elektronmods.com 2026-11-03.
 
@@ -43,9 +77,23 @@ _Related: port of `screendump` (README: a .html implementation of jakobbak/scree
 
 _Sources: elektronmods.com thread 93, README, index.html_
 
+</details>
+
 ### Elektroid
 
 **A sample and SysEx manager for many Elektron devices.**
+
+The free alternative to Elektron Transfer, and a favourite on Linux. Elektroid moves samples and presets between your computer and nearly every Elektron box, from the Monomachine to the Digitakt II.
+
+- manages samples and SysEx data
+- covers a very wide range of Elektron devices
+- works with stock firmware
+
+[repo](https://github.com/dagargo/elektroid)
+
+<details><summary>Details and change log</summary>
+
+Version: 3.4 (2026-08-22)
 
 Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and +FX, Digitakt I and II, Digitone I/II/Keys, Syntakt (also Analog Four/Rytm/Keys, Model:Cycles/Samples, Monomachine MKII). GPL-3.0, 2,506 commits, 425 stars. No version/date visible.
 
@@ -53,9 +101,25 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22)
 
 _Sources: GitHub README, lapin-list_
 
+</details>
+
 ### Overwitch
 
 **Multitrack Overbridge audio on Linux for all Overbridge 2 devices, as JACK clients.**
+
+Overbridge has no Linux version, so somebody wrote one. Overwitch brings the separate tracks of your Elektron device into JACK, ready to record in any Linux DAW. Even the first Analog Four works, with a recent OS.
+
+- separate tracks over USB into JACK
+- works with all Overbridge 2 devices
+- also for older devices with a recent OS
+
+**Good to know:** Among the older Overbridge 1 devices, only the Analog Four MKI has been tested.
+
+[repo](https://github.com/dagargo/overwitch)
+
+<details><summary>Details and change log</summary>
+
+Version: 2.2 (2025-12-21)
 
 Multitrack Overbridge audio on Linux. Supports Overbridge 2 devices incl. Analog Heat, Heat MKII and Heat +FX, Digitakt I/II, Digitone I/II/Keys, Syntakt. GPL-3.0, 671 commits. 2026-11-18 (README, docs/adding.md on main, no release yet): Overbridge 1 devices (Analog Four MKI, Analog Keys, Analog Rytm MKI) are supported with recent OS versions that speak the Overbridge 2 protocol (e.g. A4 MKI OS 1.56); only the Analog Four MKI is tested. Their track layout is set per device and can be written to the device from the GUI; their blocks hold 1 ms of audio (1-5 blocks, default 3).
 
@@ -65,10 +129,18 @@ _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engine
 
 _Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
 
+</details>
+
 ### Analog Heat FX+ MultiMode (beta 0.1)
 
 **An announced custom firmware for the Analog Heat +FX; screenshots only so far.**
 
+[forum](https://elektronmods.com/thread-92-analog-heat-fx-multimode-beta-0-1)
+
+<details><summary>Details and change log</summary>
+
 The first public custom firmware announcement for the Heat +FX (2026-11-02): screenshots only; features, OS version, licence and a unit test are not stated, a GitHub link is promised. Origin: elektronmods.com, read 2026-11-03. Re-read 2026-11-05: still no GitHub link, no description and no replies. Re-read 2026-11-19: one reply (2026-11-14, a user looking forward to it); still no GitHub link, no feature list and no OS version. The thread is watched by scripts/check_updates.py since 2026-11-29, so a reply or a GitHub link shows in state/CHANGES.md.
 
 _Sources: _
+
+</details>

@@ -17,12 +17,16 @@
     "url": {"type": "string", "pattern": "^https?://\\S+$"},
     "project": {
       "type": "object",
-      "required": ["id", "name", "summary", "author", "kind", "devices", "status", "notes", "sources"],
+      "required": ["id", "name", "summary", "story", "author", "kind", "devices", "status", "notes", "sources"],
       "additionalProperties": false,
       "properties": {
         "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
         "name": {"type": "string", "minLength": 1},
         "summary": {"type": "string", "minLength": 20, "maxLength": 160, "pattern": "^[^\\n]*\\.$"},
+        "story": {"type": "string", "minLength": 80, "maxLength": 480, "pattern": "^[^\\n]*[.!?]$"},
+        "highlights": {"type": "array", "minItems": 1, "maxItems": 5, "items": {"type": "string", "minLength": 3, "maxLength": 90}},
+        "figures": {"type": "object", "minProperties": 1, "maxProperties": 3, "additionalProperties": {"type": "string", "minLength": 1, "maxLength": 16}},
+        "good_to_know": {"type": "string", "minLength": 10, "maxLength": 240, "pattern": "^[^\\n]*[.!?]$"},
         "author": {"type": "string", "minLength": 1},
         "kind": {"enum": ["mod", "loader", "emulator", "editor", "tool", "research", "library",
                           "agent-skill", "resource", "request"]},

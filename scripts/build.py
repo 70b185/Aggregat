@@ -8,6 +8,7 @@ Needs PyYAML (pip install pyyaml).
 from pathlib import Path
 import yaml
 
+import entry_text
 import own_mods
 from mdlinks import relink
 
@@ -63,7 +64,7 @@ def shown_status(p):
 def table(rows):
     out = ["| Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |", "|---|---|---|---|---|---|---|"]
     for p in sorted(rows, key=lambda x: str(x.get("last_activity") or ""), reverse=True):
-        ver = "; ".join(x for x in (p.get("version"), p.get("base_os")) if x) or "-"
+        ver = "; ".join(x for x in (entry_text.short_version(p.get("version")), entry_text.short_os(p.get("base_os"))) if x) or "-"
         ver = str(ver).replace("|", "/")
         out.append(
             f"| **{p['name']}** ({p.get('author', '?')}) | {p['kind']} | {shown_status(p) or '-'} | {ver} | "
@@ -88,12 +89,27 @@ for d in devices:
             md.append(f"### {p['name']}\n")
             if p.get("summary"):
                 md.append(f"**{p['summary']}**\n")
+            if p.get("story"):
+                md.append(p["story"] + "\n")
+            if entry_text.highlights(p):
+                md.append("\n".join(f"- {h}" for h in entry_text.highlights(p)) + "\n")
+            if p.get("figures"):
+                md.append(" · ".join(f"**{v}** {k}" for k, v in p["figures"].items()) + "\n")
+            if p.get("good_to_know"):
+                md.append(f"**Good to know:** {p['good_to_know']}\n")
+            if row(p) != "-":
+                md.append(row(p) + "\n")
+            md.append("<details><summary>Details and change log</summary>\n")
+            for label, key in (("Version", "version"), ("Base OS", "base_os"), ("Tests", "tested_note")):
+                if p.get(key):
+                    md.append(f"{label}: " + " ".join(str(p[key]).split()) + "\n")
             md.append(" ".join(str(p.get("notes", "")).split()) + "\n")
             if p.get("latest_seen"):
                 md.append("_Latest seen (2026-10-31, secondary directories): " + " ".join(str(p["latest_seen"]).split()) + "_\n")
             if p.get("relations"):
                 md.append("_Related: " + "; ".join(f"{x['type'].replace('_', ' ')} `{x['id']}` ({x.get('evidence', '')})" for x in p["relations"]) + " - see [PROJECT-FAMILIES.md](../PROJECT-FAMILIES.md)_\n")
             md.append(f"_Sources: {', '.join(map(str, p.get('sources', [])))}_\n")
+            md.append("</details>\n")
     else:
         md.append("No projects collected yet.\n")
     page = f"catalog/{d['slug']}.md"

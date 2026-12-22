@@ -577,3 +577,38 @@ def test_own_mod_dates_skip_sweeps():
     log = ("@2026-12-20\n\n" + "\n".join(f"{p}/LICENSE" for p in paths) + "\n@2026-12-10\n\nmods/m1/a.c\nREADME.md\n"
            "@2026-12-01\n\nmods/m1/b.c\nmods/m2/a.c\nmods/m10/a.c\n")
     assert own_mods.last_changes(log, paths) == {"mods/m1": "2026-12-10", "mods/m2": "2026-12-01"}
+
+
+def test_every_entry_has_a_story():
+    """The part people read is short, is not the summary again, and holds no dates, addresses or links."""
+    for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]:
+        s = p.get("story") or ""
+        assert 80 <= len(s) <= 480 and s != p["summary"], p["id"]
+        assert not re.search(r"\d{4}-\d{2}-\d{2}|0x[0-9a-fA-F]{4}|https?://", s + (p.get("good_to_know") or "")), p["id"]
+
+
+def test_validate_wants_a_story(tmp_path):
+    dst = tmp_path / "Aggregat"
+    shutil.copytree(ROOT, dst, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache"))
+    f = dst / "data" / "projects.yml"
+    f.write_text(re.sub(r"^ +story: .*\n", "", f.read_text(encoding="utf-8"), count=1, flags=re.M), encoding="utf-8")
+    r = subprocess.run([PY, str(dst / "scripts" / "validate.py")], cwd=dst, capture_output=True, text=True)
+    assert r.returncode != 0 and "story" in r.stdout + r.stderr
+
+
+def test_short_forms():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import entry_text
+    assert entry_text.highlights({"highlights": ["a"], "features": ["b", "c"]}) == ["a"]
+    assert entry_text.highlights({"features": ["b", "c"]}) == ["b", "c"]
+    assert entry_text.highlights({"features": ["x" * 200, "c"]}) == []
+    projects = yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]
+    for p in projects:
+        assert not re.search(r"\d{4}-\d{2}-\d{2}", entry_text.short_version(p.get("version")) or ""), p["id"]
+
+
+def test_entry_page_leads_with_the_story():
+    page = (ROOT / "p" / "elekloader" / "index.html").read_text(encoding="utf-8")
+    p = next(p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"] if p["id"] == "elekloader")
+    import html
+    assert html.escape(p["story"]) in page and page.index(html.escape(p["story"])) < page.index("<dl>")

@@ -8,36 +8,36 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20); Machinedrum running MDX X.20 | - | 2026-12-21 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
-| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26) | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
-| **Gearmulator MD/MM** (Joe Landers) | emulator | - | main (2026-12-20): a RAM bridge that reads and writes the sequencer fields beyond trigs and locks (accent, slide, swing, scale, note length, tempo) on Machinedrum UW 1.63 and Monomachine 1.32b, documented in doc/md_mm_ram_fields.md. Before: main (2026-12-18): skins can set the Machinedrum and Monomachine LCD colours. Before: mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI; Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
-| **ModuleDrum** (K-X420) | emulator | - | v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27) | v1.6.1 | 2026-12-20 | [repo](https://github.com/K-X420/ModuleDrum) |
-| **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 (tag, 2026-12-19): a Sounds mode tile and a Track Edit icon for MPC Plugin SDK 1.2. Before: v1.0.5 (tag, 2026-11-12) | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule) |
-| **murdenihcam USR machines** (murdenihcam) | mod | - | main (2026-12-14): two new machines, SMP-CO[PY] and RAM-B[EAT] R[EPEAT]; SMP-SL v0.7 (RAND, PLAY with ONCE, no decay knob) and SMP-ST v0.8 (LOOP knob); CPU now stated as a share of the DSP per track from the MDS 1.1 certification. Before: main (2026-11-15): RAM-GR 0.5; MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
-| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | main (2026-12-08), untagged; MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
-| **WTB-03 Packer** (minimal3734) | tool | - | untagged (3ee5849, 2026-12-04); Machinedrum running MDX X.20 with the MDS user machine WTB-03 | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
-| **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 (2026-11-25) | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
-| **C7** (sata1000000) | editor | - | v1.0.0 (tag, 2026-11-24): out of beta | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
-| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder; Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you) | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
-| **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 (tag, 2026-11-13): MD KIT builds into one firmware with Hexagon's Moth; v1.3.5: the synths play at one loudness, MD KIT raises its quieter machines by up to 6 dB | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-21 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
+| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
+| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
+| **ModuleDrum** (K-X420) | emulator | - | v1.6.1 | v1.6.1 | 2026-12-20 | [repo](https://github.com/K-X420/ModuleDrum) |
+| **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule) |
+| **murdenihcam USR machines** (murdenihcam) | mod | - | MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
+| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
+| **WTB-03 Packer** (minimal3734) | tool | - | - | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
+| **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
+| **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
+| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
+| **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **mds-harness (Machinedrum user machine harness)** (bento909) | tool | - | - | - | 2026-11-13 | [repo](https://github.com/bento909/mds-harness) |
 | **DBX-DR (dark drone for MDX)** (MonCalamari) | mod | - | Machinedrum MKI/MKII running MDX X.20 (MDS 1.1) | drone-v0.5 | 2026-11-07 | [repo](https://github.com/MonCalamari/DBX-DR) |
-| **DBX-K2 (resonator kick for MDX)** (MonCalamari) | mod | - | kick2-v0.9 (2026-11-06): HOLD replaces colour, pitch 38-160 Hz, saturation always on; v0.7 first release the same day; Machinedrum MKI/MKII running MDX X.20 | kick2-v0.9 | 2026-11-06 | [repo](https://github.com/MonCalamari/DBX-K2) |
-| **mds-tools (MDS packer and certifier)** (Justin Mammarella) | tool | - | main @ 983600a (2026-11-03); MDX 2.0 USR machines (Machinedrum MKI and MKII) | - | 2026-11-03 | [repo](https://github.com/jmamma/mds-tools) |
+| **DBX-K2 (resonator kick for MDX)** (MonCalamari) | mod | - | kick2-v0.9; Machinedrum MKI/MKII running MDX X.20 | kick2-v0.9 | 2026-11-06 | [repo](https://github.com/MonCalamari/DBX-K2) |
+| **mds-tools (MDS packer and certifier)** (Justin Mammarella) | tool | - | MDX 2.0 USR machines (Machinedrum MKI and MKII) | - | 2026-11-03 | [repo](https://github.com/jmamma/mds-tools) |
 | **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
 | **MoDule (MD Drums)** (c0remusic) | emulator | - | - | module-v0.1.2 | 2026-10-29 | [repo](https://github.com/c0remusic/MModule) |
-| **fsdsp56k** (smoothdeveloper) | tool | - | main @ 2ac9d9b (2026-10-26); MDX X.20 for running packed machines on hardware | - | 2026-10-26 | [repo](https://github.com/smoothdeveloper/fsdsp56k) · [homepage](https://smoothdeveloper.github.io/fsdsp56k/) |
+| **fsdsp56k** (smoothdeveloper) | tool | - | MDX X.20 for running packed machines on hardware | - | 2026-10-26 | [repo](https://github.com/smoothdeveloper/fsdsp56k) · [homepage](https://smoothdeveloper.github.io/fsdsp56k/) |
 | **mdkit** (soejrd) | library | - | - | v1.0 | 2026-10-22 | [repo](https://github.com/soejrd/mdkit) |
-| **Kitbasher** (etcetc000) | mod | - | main @ d965da3 (2026-10-19); 1.63 / X.14 / 26A09 beta / MDX X.20 B | - | 2026-10-19 | [repo](https://github.com/etcetc000/kitbasher) · [homepage](https://kitbasher.xyz) |
-| **machinedrum-kit** (Janne Heikkarainen) | research | - | main @ 4ea4729 (2026-10-19); Machinedrum SPS-1UW OS 1.63 (supplied by you) | - | 2026-10-19 | [repo](https://github.com/janne808/machinedrum-kit) |
+| **Kitbasher** (etcetc000) | mod | - | 1.63 / X.14 / 26A09 beta / MDX X.20 B | - | 2026-10-19 | [repo](https://github.com/etcetc000/kitbasher) · [homepage](https://kitbasher.xyz) |
+| **machinedrum-kit** (Janne Heikkarainen) | research | - | Machinedrum SPS-1UW OS 1.63 (supplied by you) | - | 2026-10-19 | [repo](https://github.com/janne808/machinedrum-kit) |
 | **Machinedrum USR machines (RASP, KOOK, SMSH...)** (SamplesAndSnacks) | mod | - | Machinedrum with MDX X.20 | - | 2026-10-18 | [repo](https://github.com/SamplesAndSnacks/machinedrum-rasp) |
-| **MachineModule (desktop)** (AcidReff) | emulator | - | 0.4.6 (native Apple Silicon JIT) | v0.4.6 | 2026-10-16 | [repo](https://github.com/AcidReff/MachineModule) |
-| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26A09-beta (2026-10-09) | 26A09-beta | 2026-10-09 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
-| **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | MDS 1.1 (2026-10-23); MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
-| **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B (2026-10-09) | - | 2026-10-09 | [homepage](https://github.com/jmamma/MDX) |
+| **MachineModule (desktop)** (AcidReff) | emulator | - | 0.4.6 | v0.4.6 | 2026-10-16 | [repo](https://github.com/AcidReff/MachineModule) |
+| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26A09-beta | 26A09-beta | 2026-10-09 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
+| **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | MDS 1.1; MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
+| **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B | - | 2026-10-09 | [homepage](https://github.com/jmamma/MDX) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
-| **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1 (pre-release, 2026-09-25); your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
-| **Say A! (MCL chromatic A tool)** (BartBral) | tool | - | main @ c241980 (2026-05-21) per altstrument | - | 2026-05-21 | [repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html) |
+| **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1; your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
+| **Say A! (MCL chromatic A tool)** (BartBral) | tool | - | - | - | 2026-05-21 | [repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html) |
 | **MDDT (Machinedrum Data Tool)** (waftlord) | editor | - | V2.0 | v1.0.0 | 2026-01-04 | [repo](https://github.com/waftlord/mddt) · [web](https://wftlrd.uk/mddt/) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
 | **MachineDrandom** (Kerem Ergener (per altstrument)) | tool | - | - | - | - | [web app](https://machinedrandom.keremergener.com/) |
@@ -49,13 +49,46 @@ Data last verified: 2026-12-22
 
 **A custom Machinedrum OS with independent track lengths and speeds, trig conditions, microtiming and 128 kits.**
 
+The Machinedrum with the sequencer of a modern Elektron. Tracks run at their own length and speed, trigs get conditions and micro timing, and there is room for more kits. You patch your own OS file in the browser.
+
+- independent track lengths and speeds
+- trig conditions
+- microtiming
+- 128 kits
+- many fixes taken from MDX
+
+**128** Kits
+
+**Good to know:** The patcher is public, its source code is not.
+
+[repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher)
+
+<details><summary>Details and change log</summary>
+
+Version: 26A09-beta (2026-10-09)
+
 Custom Machinedrum OS (independent track lengths/speeds, trig conditions, microtiming, 128 kits, many MDX-derived fixes), patched in the browser from your OS file. Patcher only, no source. Licence: unspecified; distribution: patch-your-own. Listed by altstrument.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+</details>
+
 ### fsdsp56k
 
 **An F# toolchain for writing DSP56300 machines for the Machinedrum and packing them for MDX.**
+
+Write new Machinedrum machines in F# and hear them on an emulated chip before they touch the hardware. For developers who like their drum synthesis with types.
+
+- design and render machines on the computer
+- pack them for the MDX system
+
+[repo](https://github.com/smoothdeveloper/fsdsp56k) · [homepage](https://smoothdeveloper.github.io/fsdsp56k/)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ 2ac9d9b (2026-10-26)
+
+Base OS: MDX X.20 for running packed machines on hardware
 
 F# toolchain for DSP56300 machines: prototype and render on an emulated DSP, pack as MDS packages for MDX X.20. Licence: AGPL-3.0-or-later; distribution: source-only. Listed by altstrument; repo not read by us yet.
 
@@ -63,25 +96,82 @@ _Related: cites `kitbasher` (README credits: the TX6 kit in kitbasher); cites `m
 
 _Sources: altstrument (2026-11-01)_
 
+</details>
+
 ### Gearmulator MD/MM
 
 **A plug-in and standalone emulation of the Machinedrum and Monomachine that boots your own OS file.**
+
+The Machinedrum and the Monomachine, playable in your DAW. This emulation boots the original OS and behaves like the hardware, down to the front panel, which you can play from a MIDI controller or the computer keyboard. Patterns and kits can be exported as SysEx.
+
+- plugin or standalone app
+- Machinedrum +Drive, stored per DAW project
+- front panel on MIDI controller or keyboard
+- SysEx export of kits and patterns
+
+**Good to know:** You need your own OS files.
+
+[repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-20): a RAM bridge that reads and writes the sequencer fields beyond trigs and locks (accent, slide, swing, scale, note length, tempo) on Machinedrum UW 1.63 and Monomachine 1.32b, documented in doc/md_mm_ram_fields.md. Before: main (2026-12-18): skins can set the Machinedrum and Monomachine LCD colours. Before: mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI
+
+Base OS: Machinedrum and Monomachine OS files (supplied by you)
+
+Tests: an emulator of the units; nothing in the repo reports a comparison against a real unit in alpha.15 (read 2026-11-18)
 
 Plug-in and standalone emulation of Machinedrum and Monomachine (Gearmulator fork) booting your own OS file. Licence: GPL-3.0-only; distribution: download. Listed by altstrument. Repo read 2026-11-18 (alpha.15 commit messages, mdblocklink.h): carries the Machinedrum OS 1.63 inter-DSP link at the DMA registers instead of clocking ESSI0 word by word; fixed two DSP56300 JIT bugs (cmpm, X/Y halves) that affected every earlier pin (I143). 2026-11-20 (altstrument, alpha.16 of 2026-11-19): fixes silent UW samples after reloading a project with a +Drive, and a Machinedrum that stayed silent after Create Blank +Drive (it now reboots by itself after the format). Emulation CPU use drops from about 38 to 23 % of the real-time budget (Machinedrum) and 65 to 50 % (Monomachine) in the maintainer's check on Apple silicon. 2026-12-08 (README, doc/md_mm_computer_keyboard.md, alpha.17): the front panel can be played from the computer keyboard with keys the user learns in Settings (none bound at first, so any layout works); on in the standalone apps, off by default in plug-ins; keys are saved in a plain-text file per machine. The hold handling comes from nerazin/gearmulator-md-mm-test.
 
 _Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/elektron/md/mdLib/mdblocklink.h (2026-11-18), altstrument alpha.16 notes (2026-11-20), README, doc/md_mm_computer_keyboard.md (2026-12-08), doc/md_mm_ram_fields.md (read 2026-12-20)_
 
+</details>
+
 ### Kitbasher
 
 **A browser tool that adds new sound models next to the stock machines of a Machinedrum OS you load.**
+
+More drums for the Machinedrum, without losing the old ones. Kitbasher adds new sound models next to the stock machines and lets you arrange the machine menu to taste, all in the browser.
+
+- adds new sound models next to every stock Machinedrum machine
+- pick machines by category and arrange the machine menu
+- builds and sends the OS update from the browser
+
+**Good to know:** Patching is temporarily disabled.
+
+[repo](https://github.com/etcetc000/kitbasher) · [homepage](https://kitbasher.xyz)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ d965da3 (2026-10-19)
+
+Base OS: 1.63 / X.14 / 26A09 beta / MDX X.20 B
+
+Tests: README: X.14 and the beta firmware tested on hardware; stock OS 1.63 in the emulator only (read 2026-11-11)
 
 Browser tool adding extra sound models next to the stock machines of a Machinedrum OS you load (1.63, X.14, 26A09 beta, MDX X.20 B). Licence: GPL-3.0-or-later; distribution: browser-installer. Listed by altstrument; README read 2026-11-11. 2026-12-21 (README): patching is temporarily disabled, and MDX X.20 is not supported at the moment.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
+</details>
+
 ### machinedrum-kit
 
 **Documentation and a Python toolkit for building your own Machinedrum machines, with an emulator and examples.**
+
+Ever wanted to invent a drum machine for the Machinedrum? This kit has the documentation, the tools, working examples and an emulator to test your creation before it meets the hardware.
+
+- documentation and toolkit for building your own Machinedrum machines
+- example DSP machines
+- emulator to try them without a unit
+
+[repo](https://github.com/janne808/machinedrum-kit)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ 4ea4729 (2026-10-19)
+
+Base OS: Machinedrum SPS-1UW OS 1.63 (supplied by you)
 
 RE docs for Machinedrum OS 1.63 with a Python toolkit, headless emulator and example DSP machines to build into your own image. Licence: GPL-3.0-only; distribution: source-only. Listed by altstrument; repo not read by us yet.
 
@@ -89,9 +179,30 @@ _Related: uses tool `gearmulator-md-mm` (README: checks out joelanders/gearmulat
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
+</details>
+
 ### MDMM (Machinedrum and Monomachine Editors)
 
 **Desktop editors for the Machinedrum and Monomachine that run the unit's own OS in an emulator.**
+
+Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a single page: step grid, parameter lock lanes, kits, mutes and song chains side by side. Under the hood, the machine's own OS runs in an emulator, so it plays without hardware as an app or plugin.
+
+- step grid with parameter lock lanes
+- kit and pattern library
+- app, VST3 or AU
+- knobs as DAW parameters
+
+**Good to know:** You need your own OS files. Controlling a real unit over MIDI is still beta.
+
+[repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev)
+
+<details><summary>Details and change log</summary>
+
+Version: mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
+
+Base OS: Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you)
+
+Tests: runs the units' own OS 1.63 / 1.32B in the emulator; hardware MIDI mode with a real MD or MM is beta and tested only in part; the MM factory reset over hardware MIDI is not reported on a real unit; Windows and Linux builds community-tested only (read 2026-11-14)
 
 Desktop editors for Machinedrum and Monomachine that run the unit's own OS in an emulator (app or VST3/AU), optional hardware MIDI mode. Licence: GPL-3.0-only; macOS 12+ (installers unsigned); bring your own ROM, no firmware shipped. Listed by altstrument; repo read 2026-11-14 (0.9.1). Found a Machinedrum 1.63 stock bug: live recording records nothing after an SDS sample transfer until a restart (SB24).
 
@@ -99,17 +210,47 @@ _Related: builds on `gearmulator-md-mm` (README: grew out of joelanders' Machine
 
 _Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14)_
 
+</details>
+
 ### MDS (Machine Dump Standard)
 
 **The Machine Dump Standard: a format for installing new DSP machines into the user slots of the Machinedrum's MDX OS.**
+
+A common format for home-made Machinedrum machines. Thanks to MDS, a new drum or effect can be sent to a user slot of the MDX system like any other dump, and several authors here publish that way.
+
+- install new machines into the user slots of MDX
+- example machines and tools for authors
+
+[repo](https://github.com/jmamma/MDS)
+
+<details><summary>Details and change log</summary>
+
+Version: MDS 1.1 (2026-10-23)
+
+Base OS: MDX 2.0 (X.20 or later)
 
 Machine Dump Standard: spec, example DSP machines and Python packers for custom machines in the USR slots of MDX 2.0. Licence: unspecified; distribution: source-only. Listed by altstrument.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
+</details>
+
 ### mds-tools (MDS packer and certifier)
 
 **Tools that pack and certify Machinedrum user machines in the MDS format.**
+
+Will your new machine leave the Machinedrum enough breath for the other tracks? These tools pack a machine in the MDS format and measure what it costs on each hardware version. For machine authors.
+
+- packs machines for user slots
+- measures the load on MKI and MKII
+
+[repo](https://github.com/jmamma/mds-tools)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ 983600a (2026-11-03)
+
+Base OS: MDX 2.0 USR machines (Machinedrum MKI and MKII)
 
 Tools around the MDS specification: mds_pack.py builds an MDS file from a JSON definition and assembled DSP56300 code (CLD, LOD or raw binary), mds-certifier runs a machine and stamps its cycle costs for MKII, MKI with the program in DRAM and MKI in SRAM, and mds_to_syx.py converts an MDS file to SysEx for a USR slot. A --quick mode checks default, minimum and maximum parameters over four blocks on all sixteen tracks. Needs Motorola's asm56300 (or a compatible assembler). GPL. Found by GitHub search 2026-11-03; READMEs read.
 
@@ -117,25 +258,80 @@ _Related: builds on `mds` (README: tools for the MDS specification) - see [PROJE
 
 _Sources: GitHub search 2026-11-03, README and certifier/README.md_
 
+</details>
+
 ### MDX
 
 **An extended Machinedrum OS with a bigger sequencer, new machines and MIDI additions.**
+
+The Machinedrum operating system for people who never moved on. MDX extends the sequencer, adds machines and MIDI features and, best of all, opens user slots for new machines written by the community.
+
+- extended Machinedrum OS: bigger sequencer
+- new machines
+- MIDI additions
+
+**Good to know:** Comes as a ready-made file, without source code.
+
+[homepage](https://github.com/jmamma/MDX)
+
+<details><summary>Details and change log</summary>
+
+Version: X.20 B (2026-10-09)
 
 Extended Machinedrum OS (bigger sequencer, new machines, MIDI additions), shipped as ready-made SysEx. Binary only. Licence: unspecified; distribution: download. Listed by altstrument; repo not read by us yet.
 
 _Sources: altstrument (2026-11-01)_
 
+</details>
+
 ### murdenihcam USR machines
 
 **User machines for the Machinedrum's MDX OS: a slicer, a time stretcher, a granulator and a modulation effect.**
+
+Granular clouds on a drum machine from 2001. This collection for the MDX system slices, stretches and granulates samples, and its RAM machines do the same to live audio while you play.
+
+- transient slicer
+- time stretcher
+- granulator
+- RAM machines for live audio
+
+**Good to know:** Heavy on the processor: only a few RAM machines can play in one pattern.
+
+[repo](https://github.com/murdenihcam/murdenihcam-usr-machines)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-14): two new machines, SMP-CO[PY] and RAM-B[EAT] R[EPEAT]; SMP-SL v0.7 (RAND, PLAY with ONCE, no decay knob) and SMP-ST v0.8 (LOOP knob); CPU now stated as a share of the DSP per track from the MDS 1.1 certification. Before: main (2026-11-15): RAM-GR 0.5
+
+Base OS: MDX X.20 B
 
 Four user-machine families for MDX X.20 B: slicer, time stretcher, granulator, modulation effect. Licence: unspecified; distribution: download. Listed by altstrument. 2026-11-16 (RAM MACHINES README): seven machines now, three of them RAM machines that work on live recorded audio; RAM-GR 0.5 freezes the whole slot (about 1.4 s) in HOLD and costs 5,258 cycles on an MKII, 5,918 on an MKI (9 and 8 tracks); only 4 RAM machines can play per pattern on an MKII, 2 on an MKI. The author says the machines were tested a lot; no unit log is published.
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), RAM MACHINES README (2026-11-16), README and machine READMEs (2026-12-14; read 2026-12-15)_
 
+</details>
+
 ### Machinedrum USR machines by Drelva
 
-**User machines for the Machinedrum's MDX OS written in DSP assembly: 14 synth voices and 7 effects, with source and tools.**
+**User machines for the Machinedrum's MDX OS written in assembly: 14 synth voices and 7 effects, with source and tools.**
+
+Basses, risers and dub stabs from a Machinedrum. Drelva wrote new voices and effects for the user slots of MDX, and the effects can process the tracks before them, sidechain ducking included.
+
+- synth voices from rumble and Reese to risers
+- a player for the internal samples at original pitch
+- echo, reverb, ducking, crusher and resonator
+
+**14** Synth voices · **7** Effects
+
+[repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-08), untagged
+
+Base OS: MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed)
+
+Tests: The README and usr/README.md describe behaviour on the unit (SMP-PL v0.1 was silent on the unit until its pitch parameter was moved first and read in RENDER); every package carries cycles measured by the MDS 1.1 certifier. No test log is published.
 
 USR machines for MDX X.20 written in DSP56300 assembly: 14 synths and sample players and 7 effects, each with source, parameter file and a built MDS 1.1 package, plus a Python assembler, DSP simulator, packager and MIDI send tools. Includes a modified SMP-G2 0.6 granular machine from murdenihcam-usr-machines (credited, original kept). Value texts with spaces make the Machinedrum reject a machine at the end of the transfer. One commit, first seen 2026-12-03. 2026-12-04 (altstrument): an English manual page exists. Install: erase a USR slot in GLOBAL > FILE > MACHINE MGR, then send the .syx with usr_send.py or any SysEx librarian; NAK 9 means the unit is still in a menu, on NAK 12 power-cycle the unit. 2026-12-08 (README): the machines also have a page on the author's Drelva Audio website.
 
@@ -143,9 +339,20 @@ _Related: builds on `mds` (README: packages are MDS 1.1, certified with mds-tool
 
 _Sources: README, usr/README.md (2026-12-03), README (2026-12-09), altstrument drelva-usr-machines.yaml (2026-12-04)_
 
+</details>
+
 ### MoDule (MD Drums)
 
 **The Machinedrum's synthesis engines as a VST3 instrument.**
+
+Machinedrum sounds as a plugin, edited like a modern Overbridge instrument. MoDule takes the synthesis engines of the original and leaves the sequencing to your DAW.
+
+- Machinedrum engines as VST3
+- edit window in the style of Overbridge
+
+[repo](https://github.com/c0remusic/MModule)
+
+<details><summary>Details and change log</summary>
 
 The Machinedrum's synthesis engines as a VST3 instrument edited like Overbridge. GPL. Found by GitHub search 2026-11-02; README start read.
 
@@ -153,17 +360,49 @@ _Related: builds on `gearmulator-md-mm` (README: MD Drums came from gearmulator-
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### C7
 
 **A desktop app that controls the Machinedrum and Monomachine over SysEx and MIDI, with a DAW bridge plug-in.**
+
+A full editor for two machines from the time before Overbridge. C7 opens kits, sounds, patterns, songs and samples of the Machinedrum and Monomachine on the desktop, and its bridge plugin brings DAW automation.
+
+- edits kits, patterns, songs and samples
+- DAW automation through a bridge plugin
+
+[repo](https://github.com/sata1000000/C7)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.0.0 (tag, 2026-11-24): out of beta
 
 Desktop app controlling the Machinedrum and Monomachine over SysEx/MIDI (kits, sounds, patterns, songs, samples) with a DAW bridge plug-in for automation. GPL-3.0. 2026-11-25: v1.0.0 (2026-11-24) ends the beta; the warning that .c7 files made in the beta may not work afterwards is gone.
 
 _Sources: GitHub search 2026-11-02, README, README, tag v1.0.0 (2026-11-25)_
 
+</details>
+
 ### ModuleDrum
 
 **A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library.**
+
+The Machinedrum as a plugin, down to the chip. ModuleDrum runs the original engines from your own OS file and adds what the hardware never had: trig conditions, micro timing, scenes with a crossfader and sound locks.
+
+- the original engines in your DAW
+- trig conditions, micro timing and retrigs
+- scenes with crossfader
+- library for Machinedrum and Monomachine dumps
+
+**Good to know:** You need your own OS file. Not yet compared side by side with the hardware.
+
+[repo](https://github.com/K-X420/ModuleDrum)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27)
+
+Tests: README: not yet compared side by side with the hardware (2026-11-28)
 
 Chip-level Machinedrum emulation as a DAW plug-in that runs the user's own OS and DSP programs, with the sequencer and a library. Fork of Monomodule and still builds the Monomodule plug-ins. AGPL-3.0. 2026-11-28 (tag v1.5.0, README): the plug-in adds trig conditions, micro-timing, retrigs and trigless locks, Octatrack-style scenes and a crossfader, Rytm-style sound pool locks and a library for Machinedrum and Monomachine SysEx dumps; the globals now apply EXTENDED MODE, LOCAL and the input triggers. Scenes and the sound pool are not in .syx exports.
 
@@ -171,9 +410,26 @@ _Related: fork of `monomodule` (README); cites `elektron-firmware-tool` (README 
 
 _Sources: GitHub search 2026-11-02, README, tag v1.5.0, README (2026-11-28), README (v1.6.1; read 2026-12-21)_
 
+</details>
+
 ### Machinemodule for MPC OS
 
 **The Machinedrum's DSP engine as a plug-in for Akai MPC and Force standalone devices.**
+
+Sixteen tracks of Machinedrum inside an Akai MPC, no computer in sight. The plugin runs the machine's own sound code on MPC and Force standalone devices.
+
+- all tracks in one plugin
+- installs through the OpenMPC Plugin Manager
+
+**16** Tracks
+
+**Good to know:** You add your own Machinedrum OS file.
+
+[repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.0.6 (tag, 2026-12-19): a Sounds mode tile and a Track Edit icon for MPC Plugin SDK 1.2. Before: v1.0.5 (tag, 2026-11-12)
 
 The Machinedrum's own DSP code and machine/LFO/mixer maths as a VST2 for Akai MPC/Force standalone devices (all 16 tracks in one instance). The same author ports it to Ableton Move (Schwung) and ships Monomodule for MPC OS. User supplies the OS file. AGPL-3.0. 2026-11-18 (README): the installer is now the OpenMPC Plugin Manager; the Gen2 download needs the user's own Machinedrum OS 1.63 file added to the plugin folder after installing (the Gen 1 build-it-yourself zips put it in during the build).
 
@@ -181,9 +437,27 @@ _Related: uses tool `gearmulator-md-mm` (README: checked against gearmulator-md-
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-18)_
 
+</details>
+
 ### MD Drum Engine (Max for Live)
 
 **A Max for Live instrument with the Machinedrum's 16 tracks and 49 machines, built on ModuleDrum's sound core.**
+
+The Machinedrum meets Ableton Live. This Max for Live device plays the machine's drum synths from MIDI clips, with effects and LFOs for every track.
+
+- GND, TRX, EFM, E12 and P-I machines
+- effects and LFOs per track
+- played from MIDI clips
+
+**16** Tracks · **49** Machines
+
+**Good to know:** Needs Live 12 Suite and your own Machinedrum UW OS file. No sequencer of its own.
+
+[repo](https://github.com/kansuaudio/md-drum-engine)
+
+<details><summary>Details and change log</summary>
+
+Version: 1.0.5 (2026-11-25)
 
 A Max for Live instrument (Ableton Live 12 Suite, Max 9; macOS and 64-bit Windows) built on ModuleDrum's sound core: 16 tracks, 49 machines of the GND, TRX, EFM, E12 and P-I families, per-track effects, LFOs and master processing, played from MIDI clips or a controller; it has no sequencer of its own. The user points it at their own Machinedrum UW OS 1.63 file, from which it reads the machine catalogue and parameters; the firmware is not shipped or stored in a Set. Vendors ModuleDrum (pinned commit), dsp56300 and Musashi. No kit or pattern import from a hardware Machinedrum, no direct A/B against the hardware; used in Live on macOS, the Windows build passes its engine tests in CI only. AGPL-3.0. One commit. Found by GitHub search 2026-11-26.
 
@@ -191,9 +465,22 @@ _Related: vendors `moduledrum` (THIRD_PARTY_NOTICES: ModuleDrum mdcore/mnmcore l
 
 _Sources: README, THIRD_PARTY_NOTICES.md (2026-11-26)_
 
+</details>
+
 ### MachineModule (desktop)
 
 **A Windows and macOS standalone and VST3 port of the Machinemodule Machinedrum engine.**
+
+The same Machinedrum engine that runs on the MPC, now on your computer. Use it as a standalone app or a plugin on Windows and macOS.
+
+- standalone app and VST3
+- runs natively on Apple silicon
+
+[repo](https://github.com/AcidReff/MachineModule)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.4.6 (native Apple Silicon JIT)
 
 Windows/macOS standalone and VST3 port of sd88me's Machinedrum engine with a JUCE interface; 0.4.6 adds a native ARM JIT for voices and master effects. AGPL-3.0.
 
@@ -201,17 +488,45 @@ _Related: port of `machinemodule-mpc` (README); cites `monomodule` (README: Mono
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### mdkit
 
 **The Machinedrum's EFM, TRX and P-I voice families as standalone C code for porting, with a web demo.**
+
+The drum synths of the Machinedrum, rewritten as plain code that anyone may build into their own project. Several mods here speak with its voice. Non-programmers can play with the web demo.
+
+- EFM, TRX and P-I voices
+- free to reuse, no strings attached
+- web demo
+
+[repo](https://github.com/soejrd/mdkit)
+
+<details><summary>Details and change log</summary>
 
 The Machinedrum's EFM, TRX and P-I voice families as standalone C99 for porting, with a web demo. Whether it was derived from the OS or modelled from recordings is not said in the README start. CC0 (LICENSE and NOTICE read 2026-11-11; the NOTICE adds that CC0 covers what the contributors can dedicate, not third-party names or materials).
 
 _Sources: GitHub search 2026-11-02, README, LICENSE and NOTICE (2026-11-11)_
 
+</details>
+
 ### OP-XY MNMD
 
 **Machinedrum and Monomachine engines written from scratch for the Teenage Engineering OP-XY.**
+
+Elektron's silver classics visit Teenage Engineering. These synths and drums for the OP-XY are written from scratch in the spirit of the Machinedrum and Monomachine, and each drum key can have its own filter, level and effects.
+
+- Machinedrum and Monomachine style engines
+- drum kit with settings per key
+- step locks
+
+**Good to know:** The E12 kit stays silent until you add samples from your own Machinedrum.
+
+[repo](https://github.com/mmockett/OP-XY-MNMD)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.3.6 (tag, 2026-11-13): MD KIT builds into one firmware with Hexagon's Moth; v1.3.5: the synths play at one loudness, MD KIT raises its quieter machines by up to 6 dB
 
 Machinedrum and Monomachine engines written from scratch (not an emulation of the chips) for the Teenage Engineering OP-XY on the Open-XY SDK. MIT. v1.3.2 (README 2026-11-12) gives each MD KIT key its own pan, level, filter, sample-rate reduction and FX sends with step locks (needs OP-XY SDK 1.10). v1.3.3/v1.3.4 (README 2026-11-13) adds a second kit, MD E12, plays the Machinedrum's sixteen E12 machines from samples the user captures from their own ROM (silent without them); both kits target SDK 1.15 for their Shift mixer.
 
@@ -219,25 +534,69 @@ _Related: uses tool `gearmulator-md-mm` (README: checked against gearmulator-md-
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### BSP Machinedrum
 
 **Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum and Monomachine plug-ins.**
+
+Knobs for a virtual classic. This tool turns an Arturia BeatStep Pro into a front panel for the emulated Machinedrum and Monomachine.
+
+- pads, steps and knobs control the plugins
+- works with the Gearmulator versions
+
+[repo](https://github.com/ABarracu87/bsp-machinedrum)
+
+<details><summary>Details and change log</summary>
 
 Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum/Monomachine plug-ins, talking to the plug-ins through their MCP servers. MIT.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### Machinedrum USR machines (RASP, KOOK, SMSH...)
 
 **User machines for the Machinedrum's MDX OS, such as RASP, KOOK and SMSH.**
+
+A blown trill, a laughing kookaburra and a smashed piano walk into a Machinedrum. Three odd user machines for the MDX system, made purely of synthesis.
+
+- RASP: a blown trill
+- KOOK: a kookaburra
+- SMSH: a smashed piano
+- need no samples
+
+[repo](https://github.com/SamplesAndSnacks/machinedrum-rasp)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Machinedrum with MDX X.20
 
 Custom USR machines, each a single SysEx file sent to MDX's machine manager. MIT.
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
+</details>
+
 ### Maschine MD-MM (mo0kid)
 
 **A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.**
+
+Machinedrum and Monomachine side by side in one window, played from a Native Instruments Maschine MK3. The controller's screens show the emulated displays, and pads and knobs follow the machine you are working on.
+
+- both machines in one window
+- Maschine MK3 screens, pads and knobs
+- loads and saves SysEx
+
+**Good to know:** You need your own OS files.
+
+[repo](https://github.com/mo0kid/maschine-md-mm)
+
+<details><summary>Details and change log</summary>
+
+Version: v0.1.1 (pre-release, 2026-09-25)
+
+Base OS: your own Machinedrum and Monomachine OS images
 
 2026-12-11 (README, git history; found through altstrument): an independent fork of joelanders/gearmulator-md-mm that runs the Machinedrum and Monomachine emulations together in one window, with the Maschine MK3's screens, pads and knobs driving whichever has focus; the README says it does not change the MK3's firmware. sid366/maschine-md-mm-combined, catalogued earlier, is this repo plus 8 commits.
 
@@ -245,9 +604,20 @@ _Related: fork of `gearmulator-md-mm` (README: an independent fork of joelanders
 
 _Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschine-md-mm entry (2026-12-10)_
 
+</details>
+
 ### Maschine MD-MM
 
 **A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration.**
+
+A continuation of mo0kid's Maschine MD-MM with a few changes of its own. It pairs the emulated Machinedrum and Monomachine with a Maschine MK3 as the control surface.
+
+- Machinedrum and Monomachine emulation
+- Maschine MK3 as front panel
+
+[repo](https://github.com/sid366/maschine-md-mm-combined)
+
+<details><summary>Details and change log</summary>
 
 Fork of gearmulator-md-mm with Native Instruments Maschine MK3 integration. GPL-3.0.
 
@@ -255,49 +625,133 @@ _Related: fork of `maschine-md-mm-upstream` (git history: mo0kid/maschine-md-mm 
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### MDDT (Machinedrum Data Tool)
 
 **A browser tool for Machinedrum data over SysEx.**
+
+Look after your Machinedrum data in the browser. MDDT talks to all versions of the machine over MIDI, with nothing to install.
+
+- works with MK1, MK2 and UW
+- runs in the browser
+
+[repo](https://github.com/waftlord/mddt) · [web](https://wftlrd.uk/mddt/)
+
+<details><summary>Details and change log</summary>
+
+Version: V2.0
 
 Browser tool (WebMIDI) for Machinedrum MK1/MK2/UW data over SysEx. Apache-2.0.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### TurboMIDI (C++)
 
 **A header-only C++ implementation of Elektron's TurboMIDI speed negotiation.**
+
+Elektron's faster MIDI, as a building block for programmers. The library lets home-made devices agree on Turbo speeds with the classic machines.
+
+**up to 20x MIDI** Speed
+
+**Good to know:** The repository is offline.
+
+[repo](https://github.com/DatanoiseTV/TurboMidi)
+
+<details><summary>Details and change log</summary>
 
 Header-only C++ implementation of Elektron's TurboMIDI speed negotiation (up to 20x DIN MIDI speed). Since 2026-11-04 the repo no longer answers anonymously (git asks for credentials, so private or removed); still gone on 2026-11-11, so it is no longer polled.
 
 _Sources: GitHub search 2026-11-02, README_
 
+</details>
+
 ### MachineDrandom
 
 **A closed-source browser app that randomises the loaded Machinedrum kit live over Web MIDI.**
+
+Shake the Machinedrum and see what falls out. This web app randomises the loaded kit while it plays, one engine or one parameter at a time, and can throw in new rhythms. Nothing is kept until you save the kit.
+
+- randomise by engine or parameter
+- generates rhythms as MIDI notes
+
+**Good to know:** Closed source.
+
+[web app](https://machinedrandom.keremergener.com/)
+
+<details><summary>Details and change log</summary>
 
 Closed-source browser app that randomises the loaded Machinedrum kit live over Web MIDI, engine by engine and parameter by parameter, and can generate rhythm patterns played as MIDI notes. Nothing is stored until the kit is saved on the unit. Proprietary.
 
 _Sources: altstrument (2026-11-03)_
 
+</details>
+
 ### Say A! (MCL chromatic A tool)
 
 **A browser tool that prepares and transfers samples for the Machinedrum UW, tuned for MegaCommand's chromatic mode.**
+
+The MegaCommand can play Machinedrum samples chromatically, as long as they are tuned to A. Say A! does that tuning for you, prepares the loops and sends everything to the UW.
+
+- shifts each sample to an A
+- resamples and prepares loops
+- transfer over MIDI, or save as WAV
+
+[repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html)
+
+<details><summary>Details and change log</summary>
+
+Version: main @ c241980 (2026-05-21) per altstrument
 
 Browser sample prep and transfer tool for the Machinedrum UW: shifts each sample so its root lands on an A for MegaCommand's chromatic mode, resamples, processes loops, and sends over MIDI Sample Dump or saves WAV and .syx. Licence not stated. Repo clone timed out (large); details from altstrument.
 
 _Sources: altstrument (2026-11-03)_
 
+</details>
+
 ### SM (Machinedrum sample manager)
 
 **A closed-source browser sample manager for the Machinedrum UW.**
+
+See what is in your Machinedrum UW's sample slots. This web app shows the waveforms, lets you reverse, invert or loop a sample and moves files in both directions.
+
+- waveform view
+- WAV and SysEx import and export
+
+**48** Slots
+
+**Good to know:** Closed source.
+
+[web app](https://sm.fyris.me/)
+
+<details><summary>Details and change log</summary>
 
 Closed-source browser sample manager for the Machinedrum UW using MIDI Sample Dump Standard over Web MIDI: 48 slots with waveform view, WAV and .syx import/export, reverse, invert, loop and name controls. Proprietary.
 
 _Sources: altstrument (2026-11-03)_
 
+</details>
+
 ### DBX-K2 (resonator kick for MDX)
 
 **DBX-K2, a resonator kick user machine with a falling pitch sweep for the Machinedrum's MDX OS.**
+
+One sound, done thoroughly. DBX-K2 is a kick for the Machinedrum's MDX system that strikes a tuned resonator and lets the pitch fall. Eight knobs take it from a short thud to a long, saturated boom.
+
+- kick with a falling pitch sweep
+- knobs for decay, attack, hold, saturation and tone
+
+**Good to know:** It loads into user slot 01 and replaces what is there.
+
+[repo](https://github.com/MonCalamari/DBX-K2)
+
+<details><summary>Details and change log</summary>
+
+Version: kick2-v0.9 (2026-11-06): HOLD replaces colour, pitch 38-160 Hz, saturation always on; v0.7 first release the same day
+
+Base OS: Machinedrum MKI/MKII running MDX X.20
 
 A DSP56300 user machine sent as SysEx into a USR slot: each trigger strikes a tuned resonator whose pitch falls from a higher start; knobs for base pitch, sweep depth and time, decay, attack pulse, hold, saturation and a low-pass tone. The release page lists cycle counts for the MKII and for the MKI with DRAM or SRAM and says it was tested on a MKII with the +Drive. Send the slot-1 .syx with about 300 ms between messages; it replaces USR slot 01. The author credits Claude with the DSP code and tooling. Per altstrument 2026-11-06 (the repo was empty on 2026-11-05).
 
@@ -305,9 +759,28 @@ _Related: mod for `mdx` (altstrument: needs a Machinedrum running MDX X.20); use
 
 _Sources: altstrument (2026-11-06), README (2026-11-11)_
 
+</details>
+
 ### DBX-DR (dark drone for MDX)
 
 **DBX-DR, a dark drone user machine for the Machinedrum's MDX OS: three detuned saws and a sub into a ladder filter.**
+
+Dread, in a drum machine. Three detuned saws and a sub grind through a ladder filter while a feedback loop threatens to take over. DBX-DR is a drone voice for the Machinedrum's MDX system.
+
+- three detuned saws and a square sub
+- ladder filter with saturation
+- feedback that can self-oscillate
+- WARP drift
+
+**Good to know:** The version for the MKI has not been played on a unit.
+
+[repo](https://github.com/MonCalamari/DBX-DR)
+
+<details><summary>Details and change log</summary>
+
+Base OS: Machinedrum MKI/MKII running MDX X.20 (MDS 1.1)
+
+Tests: played on a MKII; MKI not played
 
 Single-voice drone USR machine: three detuned saws and a square sub into saturation and a 4-pole ladder lowpass, with a phase-inverted feedback loop (gain up to 1.5, self-oscillating above 1) and WARP drift. Certified cycle counts per track and block: MKII 2,610, MKI DRAM 3,017, MKI SRAM 2,681; tested on one MKII +Drive UW, MKI certified but not played. Found by GitHub search 2026-11-07.
 
@@ -315,9 +788,29 @@ _Related: mod for `mdx` (README: a USR machine for the Machinedrum running MDX X
 
 _Sources: GitHub search 2026-11-07, README, README (2026-11-11)_
 
+</details>
+
 ### Machinedrum WebLoader (MDX user machines)
 
 **A mobile web page that loads user machines from a library onto a Machinedrum running MDX, over Web MIDI.**
+
+An app store for the Machinedrum. Browse a big library of user machines on your phone, read what each one does, see what is in your slots and load the new ones over MIDI.
+
+- a large library with descriptions
+- slot view shows what a load would replace
+- made for the phone
+
+**Good to know:** Needs MDX. Back up your slots first: many of the machines are quick development builds.
+
+[repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/)
+
+<details><summary>Details and change log</summary>
+
+Version: main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20)
+
+Base OS: Machinedrum running MDX X.20
+
+Tests: README: layouts checked in desktop Chrome at phone sizes; a real WebMIDI write test and a physical phone test are still outstanding; earlier hardware slot reads (MKI UW+, X.20 C) were made with a Python/RtMidi lab tool (read 2026-11-20)
 
 Mobile-first web page (German UI) that loads MDS user machines onto a Machinedrum running MDX X.20 over WebMIDI: a library of 71 machines with PNG descriptions (dbx, murdenihcam, waftlord folders, unchanged originals), a slot view and a load queue, plus a dry run without a device. Ships no firmware or ROM files; protocol sources are pinned in toolchain.lock.json. Found by GitHub search 2026-11-17. 2026-11-20 (README, CREDITS.md, machines/jmamma/README.md): interface now in English; the library has 126 machines, adding 55 X.20-C user machines by jmamma (byte-identical SysEx, description images generated from the release's README and package data). Slots U01-U16 only (an earlier U17 read timed out); the X.20 C profile reads NAK 12 detail 0 as an empty slot, a heuristic for that profile only. "Loaded" means the final commit ACK came back; there is no readback compare. 2026-11-21 (README, CREDITS.md, machines/minimal/): 130 machines; four new development packages by minimal, all effects for an input on the preceding track (the Neighbor input): the CROSSFIELD stereo reverb pair RVB-XA + RVB-XB (r0001; uses UW RAM slots R1 and R2 and almost all of the DSP, reads across tracks outside the MDS specification, so not certified), the three-band OTT compressor NFX-OT (r0003) and the mono-to-stereo decorrelator NFX-DC (r0001). Checked in DSP fixtures (CROSSFIELD also in a firmware emulator), none on a unit. 2026-11-22 (README, CREDITS.md, machines/minimal/RVB-MR.md): 131 machines; new RVB-MR r0001 by minimal, a fully wet reverb after Mutable Instruments Rings (MIT) on the track after its source, mono or as a stereo pair on two tracks, borrowing UW RAM slots R1 (and R2); missing or occupied UW RAM gives silence. A quick-checked development build: 23 DSP checks, no firmware-emulator or unit run, and it misses its DSP target (about 15,700-17,100 cycles per 32-sample block measured in simulation on MKI and MKII). 2026-12-20 (README, CREDITS, NOTICE files): the SysEx files keep their original bytes and the community manifest names each download by URL and SHA-256. 38 of minimal's 39 machines are quick development builds whose cycle counts can understate peak DSP load; the README asks to back up slots before testing them.
 
@@ -325,17 +818,48 @@ _Related: mod for `mdx` (README: loads user machines on MDX X.20); bundles `murd
 
 _Sources: GitHub search 2026-11-17, README (2026-11-17), CREDITS.md, README, CREDITS.md, machines/jmamma/README.md (2026-11-20), README, CREDITS.md, machines/minimal/ (2026-11-21), README, CREDITS.md, machines/minimal/RVB-MR.md (2026-11-22), README.md, CREDITS.md, machines/*/NOTICE.md (read 2026-12-20), README.md, machines/minimal/README.md (read 2026-12-21)_
 
+</details>
+
 ### WTB-03 Packer
 
 **A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.**
+
+Serum wavetables in a Machinedrum? This web page converts them for the WTB-03 user machine, lets you listen to the sweep and sends the result to a sample slot.
+
+- converts up to eight wavetables per slot
+- preview before sending
+
+**Good to know:** Needs a UW with MDX and the WTB-03 machine. The page is in German.
+
+[repo](https://github.com/minimal3734/wtb-03-packer)
+
+<details><summary>Details and change log</summary>
+
+Version: untagged (3ee5849, 2026-12-04)
+
+Base OS: Machinedrum running MDX X.20 with the MDS user machine WTB-03
 
 Static web page (German UI, Chrome or Edge) that converts Serum wavetables into WTB-03 packages (up to eight wavetables per sample slot) for the WTB-03 user machine on a Machinedrum running MDX X.20, previews the sweep as the machine plays it, and sends a package by Sample Dump Standard with handshake into a ROM slot of the loaded sample bank. README documents the package format (a 256-sample header, then the entries); it warns above 102,912 samples, the largest slot checked on an MKI so far. Host tests cover the format and the handshake. Found by GitHub search 2026-12-05.
 
 _Sources: state/NEW.md 2026-12-05, README (2026-12-05)_
 
+</details>
+
 ### mds-harness (Machinedrum user machine harness)
 
 **A development harness that loads Machinedrum user machines into an emulator and plays them from a browser page.**
+
+A rehearsal room for home-made Machinedrum machines. Load yours into the browser, turn its knobs, run a little sequence and export it once it sounds right.
+
+- play a machine without the hardware
+- step sequencer with parameter locks
+- export for the MDX system
+
+**Good to know:** Built and run on Windows only.
+
+[repo](https://github.com/bento909/mds-harness)
+
+<details><summary>Details and change log</summary>
 
 Development harness for MDS 1.1 Machinedrum user machines: loads a .mds package into the dsp56300 emulator core and renders or plays it from a browser page (knobs, a 16-step sequencer, p-locks, a simulated neighbour track, saved renders), and exports an installable .syx through mds-tools' certifier. Built and run only on Windows with MinGW. GPL-3.0. Found by GitHub search 2026-11-14; README read.
 
@@ -343,10 +867,28 @@ _Related: uses tool `mds-tools` (README: the same dsp56300 core as mds-tools; EX
 
 _Sources: state/NEW.md 2026-11-14, README (2026-11-13)_
 
+</details>
+
 ### MCL (MegaCommand Live)
 
 **Firmware for the MegaCommand MIDI controller: a sequencer and live performance system built around the Machinedrum.**
 
+The legendary partner of the Machinedrum. MCL turns the MegaCommand controller into a second sequencer and performance desk, so the old drum machine keeps up with far younger ones.
+
+- sequencer and performance system for the Machinedrum
+- also supports the Analog Four and Monomachine
+- controls the added functions of the MDX system
+
+**Good to know:** Needs the MegaCommand hardware. Projects opened in the newer versions do not open in older ones.
+
+[repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases)
+
+<details><summary>Details and change log</summary>
+
+Version: 5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26)
+
 Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower.
 
 _Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21)_
+
+</details>

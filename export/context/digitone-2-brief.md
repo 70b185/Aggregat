@@ -280,7 +280,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DigiTN2EMU** (emulator, tested: not stated) https://github.com/sunskiefer/DigiTN2EMU
 - **Elektron Emu** (emulator, tested: not stated, base OS one OS version per machine (named in each plug-in's …) https://github.com/xerydian/elektron-emu
 - **Elektron Emu (joshklomp)** (emulator, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
-- **digikit** (loader, tested: partly, base OS Digitakt II target 1.17 (emulator also runs 1.16 as …) https://github.com/ElekLabs/digikit
+- **digikit** (loader, tested: partly, base OS Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 (the …) https://github.com/ElekLabs/digikit
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
 - **Multitone (multi-boot kernel for Digitone II firmwares)** (loader, tested: partly) https://github.com/w0ts/multitone
 - **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos

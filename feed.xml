@@ -60,6 +60,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Describe digikit as the platform its author describes</title>
+    <link href="https://github.com/70b185/Aggregat/commit/868f474a7083a77c4bc69572090312f9806607df"/>
+    <id>https://70b185.github.io/Aggregat/#commit-868f474a7083</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Show midisc-patcher on midisc's card, not as a loader (#54)</title>
     <link href="https://github.com/70b185/Aggregat/commit/793bc30af04867d3ad9c827e8876019149487d14"/>
     <id>https://70b185.github.io/Aggregat/#commit-793bc30af048</id>
@@ -449,13 +456,5 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Rust emulator that boots the Digitakt mk1's own OS unmodified, with screen, keys, encoders and live audio.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: PLAY+ ULTRA (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=playplus-ultra"/>
-    <id>https://70b185.github.io/Aggregat/#project-playplus-ultra</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping.</summary>
   </entry>
 </feed>

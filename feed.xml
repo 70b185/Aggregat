@@ -8,6 +8,13 @@
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
   <entry>
+    <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>digikit as a platform; platform table without a ranking; a check for stale descriptions (#49)</title>
     <link href="https://github.com/70b185/Aggregat/commit/1b841f9a6efc245c4bc860a00ce8a1a5c5b1bcee"/>
     <id>https://70b185.github.io/Aggregat/#commit-1b841f9a6efc</id>
@@ -450,13 +457,5 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="project"/>
     <summary>Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: WTB-03 Packer (Tool, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=wtb-03-packer"/>
-    <id>https://70b185.github.io/Aggregat/#project-wtb-03-packer</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
   </entry>
 </feed>

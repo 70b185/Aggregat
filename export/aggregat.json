@@ -1828,7 +1828,7 @@
    "list": "dev,mods",
    "own_mods": "[]",
    "library": "{}",
-   "devices": "digitone-2,digitone",
+   "devices": "digitone-2",
    "repo": "https://github.com/angellinares/dn2_firmware_explore",
    "license": "AGPL-3.0-or-later",
    "status": "active",

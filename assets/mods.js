@@ -177,10 +177,12 @@
           <b>${esc(short(l.name, 48))}</b><span>${tileCount(l)} · ${esc(devSummary(l))}</span>${tileBrings(l) ? `<span>${esc(tileBrings(l))}</span>` : ""}${parts(D, l.id).map(q =>
             `<span>with <b>${esc(q.name.replace(/\s*\(.*\)$/, ""))}</b>: ${esc(tileBrings(q))}</span>`).join("")}</button>`).join("")}
       </div>
-      ${quiet.length ? `<h2 class="md-h">More loaders and patchers <span>each opens its own page; we list no separate mods for them</span></h2>
+      ${quiet.length ? `<h2 class="md-h">More loaders and patchers <span>the name opens the repo, "details" our entry; we list no separate mods for them</span></h2>
       <div class="md-loaders md-more-ld">
-        ${quiet.map(l => `<a class="md-ld" href="?p=${esc(l.id)}">
-          <b>${esc(l.name.replace(/\s*\(.*\)$/, ""))}</b><span>${esc(devSummary(l))}${tileBrings(l) ? ` · ${esc(tileBrings(l))}` : ""}</span><span>${esc(l.summary || short(l.notes, 140))}</span></a>`).join("")}
+        ${quiet.map(l => { const name = esc(l.name.replace(/\s*\(.*\)$/, ""));     // like a mod's card: name -> repo, details -> our entry
+          return `<div class="md-ld md-ld-card">
+          <div class="md-ld-top"><b>${l.repo ? `<a href="${esc(l.repo)}">${name}</a>` : name}</b><a class="md-perma" href="?p=${esc(l.id)}" title="Page of this entry, with a link you can share">details</a></div>
+          <span>${esc(devSummary(l))}${tileBrings(l) ? ` · ${esc(tileBrings(l))}` : ""}</span><span>${esc(l.summary || short(l.notes, 140))}</span></div>`; }).join("")}
       </div>` : ""}
       <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length - nPacks} shown${nPacks ? ", plus ready packs of them" : ""}${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span>
         <span class="md-sort"><label for="md-sort">Sort by</label>

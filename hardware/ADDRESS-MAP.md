@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-22, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (165 addresses)
 
@@ -414,7 +414,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x4003a768` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4003e40e` | [doc] [digitakt-2.md:168](../hardware/devices/digitakt-2.md#L168) DN2 1.12, 2026-11-10) |
 | `0x4003f154` | [?] [digitakt-2.md:447](../hardware/devices/digitakt-2.md#L447) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
-| `0x40041c96` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x40041c96` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:474](../hardware/devices/digitakt-2.md#L474) Project header bytes and the save stamp (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 229 and 230, 2026-12-21) |
 | `0x40041d18` | [doc] [digitakt-2.md:168](../hardware/devices/digitakt-2.md#L168) DN2 1.12, 2026-11-10) |
 | `0x40041d24` | [doc] [emu] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40042140` | [doc] [digitakt-2.md:298](../hardware/devices/digitakt-2.md#L298) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
@@ -1222,7 +1222,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x28395ff6` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x2839b6ac` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x2839bffc` | [doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
-| `0x40000000` | [hw] [digitone-2-internals.md:148](../hardware/devices/digitone-2-internals.md#L148) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11)<br>[hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image)<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |
+| `0x40000000` | [hw] [digitone-2-internals.md:148](../hardware/devices/digitone-2-internals.md#L148) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11)<br>[hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[hw] [digitone-2.md:386](../hardware/devices/digitone-2.md#L386) The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19)<br>[doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image)<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |
 | `0x40000008` | [doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image) |
 | `0x40000400` | [doc] [firmware-container.md:37](../hardware/common/firmware-container.md#L37) Sections<br>[doc] [digitone-2-internals.md:73](../hardware/devices/digitone-2-internals.md#L73) Image identity<br>[doc] [digitone-2.md:36](../hardware/devices/digitone-2.md#L36) Architecture<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |
 | `0x40000410` | [hw] [digitone-2-internals.md:124](../hardware/devices/digitone-2-internals.md#L124) More from dnfw's notes (read 2026-11-02)<br>[doc] [digitone-2-internals.md:73](../hardware/devices/digitone-2-internals.md#L73) Image identity |
@@ -1337,7 +1337,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x4006f004` | [doc] [digitone-2-machines-sampler-sharc.md:16](../hardware/devices/digitone-2-machines-sampler-sharc.md#L16) A. Adding machines (elekloader machines-dn2, OS 1.12 only) |
 | `0x400734b2` | [doc] [emu] [digitone-2.md:328](../hardware/devices/digitone-2.md#L328) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
 | `0x4007395a` | [doc] [emu] [digitone-2.md:328](../hardware/devices/digitone-2.md#L328) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
-| `0x4007e020` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture |
+| `0x4007e020` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[hw] [digitone-2.md:386](../hardware/devices/digitone-2.md#L386) The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19) |
 | `0x4008cd5c` | [doc] [digitone-2.md:381](../hardware/devices/digitone-2.md#L381) OS 1.11 to 1.12: what moved (2026-12-20) |
 | `0x400987a2` | [doc] [memory-maps.md:97](../hardware/common/memory-maps.md#L97) Details per device |
 | `0x4009ac5c` | [doc] [digitone-2-internals.md:287](../hardware/devices/digitone-2-internals.md#L287) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
@@ -1665,7 +1665,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x47f10000` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x47fe0000` | [emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
 | `0x47ffffcc` | [emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
-| `0x47ffffff` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59) |
+| `0x47ffffff` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[hw] [digitone-2.md:386](../hardware/devices/digitone-2.md#L386) The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19)<br>[doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59) |
 | `0x48000000` | [emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [emu] [digitone-2-internals.md:199](../hardware/devices/digitone-2-internals.md#L199) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12)<br>[doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20)<br>[untagged] [digitone-2-internals.md:6](../hardware/devices/digitone-2-internals.md#L6) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
 | `0x4e6c0000` | [untagged] [digitone-2-internals.md:8](../hardware/devices/digitone-2-internals.md#L8) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
 | `0x4e6e7100` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture |
@@ -1731,7 +1731,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x8c000010` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x9d22b9c8` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0xa0000000` | [hw] [digitone-2-machines-sampler-sharc.md:72](../hardware/devices/digitone-2-machines-sampler-sharc.md#L72) Reading a DSP stop, and what the silicon enforces (dnfw, DN2 1.11)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
-| `0xa50ce100` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture |
+| `0xa50ce100` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[hw] [digitone-2.md:386](../hardware/devices/digitone-2.md#L386) The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19) |
 | `0xbeefbace` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0xdebb20e3` | [doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image) |
 | `0xec038000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
@@ -2402,7 +2402,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
-## Octatrack (MKI, MKII) (755 addresses)
+## Octatrack (MKI, MKII) (757 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2669,6 +2669,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x40031494` | [emu] [octatrack.md:291](../hardware/devices/octatrack.md#L291) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x40031734` | [hw] [octatrack.md:570](../hardware/devices/octatrack.md#L570) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [octatrack.md:466](../hardware/devices/octatrack.md#L466) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24)<br>[doc] [octatrack.md:619](../hardware/devices/octatrack.md#L619) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29)<br>[?] [octatrack.md:512](../hardware/devices/octatrack.md#L512) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x40031944` | [emu] [octatrack.md:158](../hardware/devices/octatrack.md#L158) Modwerk and octabam findings (2026-11-12) |
+| `0x40031970` | [doc] [octatrack.md:752](../hardware/devices/octatrack.md#L752) Screen timers (OS 1.40C, octabam TIMER FIX, 2026-12-21) |
 | `0x4003197a` | [emu] [hw] [octatrack.md:605](../hardware/devices/octatrack.md#L605) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
 | `0x40031abc` | [emu] [hw] [octatrack.md:605](../hardware/devices/octatrack.md#L605) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
 | `0x40031d18` | [emu] [octatrack.md:387](../hardware/devices/octatrack.md#L387) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
@@ -2709,6 +2710,7 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 | `0x4004a9d0` | [doc] [octatrack.md:229](../hardware/devices/octatrack.md#L229) Findings 2026-11-14/15 (KYOTI RELOAD, octabam DLCOPY, Modwerk) |
 | `0x4004aab4` | [hw] [octatrack.md:475](../hardware/devices/octatrack.md#L475) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
 | `0x4004aca4` | [emu] [octatrack.md:485](../hardware/devices/octatrack.md#L485) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4004b500` | [doc] [octatrack.md:752](../hardware/devices/octatrack.md#L752) Screen timers (OS 1.40C, octabam TIMER FIX, 2026-12-21) |
 | `0x4004bd48` | [hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
 | `0x4004d5a0` | [doc] [octatrack.md:520](../hardware/devices/octatrack.md#L520) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x4004d640` | [emu] [octatrack.md:440](../hardware/devices/octatrack.md#L440) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |

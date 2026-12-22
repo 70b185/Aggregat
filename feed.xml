@@ -8,6 +8,30 @@
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
   <entry>
+    <title>New in the catalogue: Track Swing (Analog Rytm MKII) (Mod, Analog Rytm)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=rytm-track-swing"/>
+    <id>https://70b185.github.io/Aggregat/#project-rytm-track-swing</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Modwerk module for the Analog Rytm MKII that gives each of the 12 tracks its own swing amount, kept with the pattern.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Advanced Sequencer (Digitakt II) (Mod, Digitakt II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dt2-advanced-sequencer"/>
+    <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Elekloader format-2 mods for the Digitakt II sequencer, a Playhead module and its companion, built on the official core-dt2 1.2.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: 4Plock (Analog Four MKII pattern viewer) (Tool, Analog Four / Analog Keys)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=4plock"/>
+    <id>https://70b185.github.io/Aggregat/#project-4plock</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A browser pattern viewer for the Analog Four MKII that shows a pattern's trigs and parameter locks, with the lab that decoded its SysEx.</summary>
+  </entry>
+  <entry>
     <title>List every mod a platform ships one by one (#51)</title>
     <link href="https://github.com/70b185/Aggregat/commit/ff4f11686970fdb192d429d323579bf3a5cd4fb2"/>
     <id>https://70b185.github.io/Aggregat/#commit-ff4f11686970</id>
@@ -25,6 +49,13 @@
     <title>Count a platform's mods by author; show telos with elekloader (#52)</title>
     <link href="https://github.com/70b185/Aggregat/commit/b684ac9d45615df9bd446f13a577a7d74bd43643"/>
     <id>https://70b185.github.io/Aggregat/#commit-b684ac9d4561</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Show midisc-patcher on midisc's card, not as a loader (#54)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/793bc30af04867d3ad9c827e8876019149487d14"/>
+    <id>https://70b185.github.io/Aggregat/#commit-793bc30af048</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -425,35 +456,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/9625a403c900b40bfb95e2f9a68bad49cdfda124"/>
     <id>https://70b185.github.io/Aggregat/#commit-9625a403c900</id>
     <updated>2026-12-09T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Greipr (Digitakt II MIDI mediator for norns) (Tool, Digitakt II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=greipr"/>
-    <id>https://70b185.github.io/Aggregat/#project-greipr</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.</summary>
-  </entry>
-  <entry>
-    <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>
-    <link href="https://github.com/70b185/Aggregat/commit/c928d0aaacd3111680e23f63f045128890070527"/>
-    <id>https://70b185.github.io/Aggregat/#commit-c928d0aaacd3</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>A summary sentence for every entry; weekly draft "This week in Elektron mods"</title>
-    <link href="https://github.com/70b185/Aggregat/commit/bad56993564cef4fd630954d44a221590d6d9428"/>
-    <id>https://70b185.github.io/Aggregat/#commit-bad56993564c</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Weekly audit with a first sample, gaps report for mods, watchdog for the daily run</title>
-    <link href="https://github.com/70b185/Aggregat/commit/8e8eaacb84222504fabbb93eed17ef0cc7a6ff48"/>
-    <id>https://70b185.github.io/Aggregat/#commit-8e8eaacb8422</id>
-    <updated>2026-12-08T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

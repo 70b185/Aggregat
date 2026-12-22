@@ -382,5 +382,8 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **After an update, the DSP can keep running the previous firmware until a power cycle** (RIFT test builds, reproduced on a unit; I352). Power the unit off and on once after flashing before you judge a DSP change. `[hw]`
 - **Moving a heavy machine's working memory into the DSP's L1 halves its worst block** (dn2mk2 v1.13: TRX-CY 39,000 to 18,000 cycles, TRX-CP 37,000 to 12,000, bit-identical output). Gate figures, not measured on a unit. `[emu]`
 
+## The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19) {dn2-wishes-1222}
+- **Stock 1.12 sets ACR0 = `0x4007e020` (DDR `0x40000000..0x47ffffff` copyback) and CACR = `0xa50ce100`,** which leaves everything else, the `0x4E...` alias included, cache-inhibited and precise. Per the MCF54418 reference manual a `tas` that misses the RAMBAR is non-cacheable and does not push or invalidate a matching cached line, so a `tas` lock in DDR released by a plain store breaks on the unit (I355, rule A146). Emulators without a data cache pass such code. `[hw]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

@@ -748,5 +748,8 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **A copy of a project folder can stop on a name over 32 characters or more than 256 files.** octabam's SAVE TO NEW stopped without a message and lost the Kits file (I347); stock COPY from the project list refuses such a folder with COPY FAILED. `[doc]`
 - **Free low DSP Y memory per core is only `$795..$fff` in octabam** (BLACKPYRAMIDS_303's section form leaves `$795..$7a4` and `$fec..$fff`), so SIDECHAIN_COMPRESSOR moved its key bus to `Y:$7e00` and its monitor to `Y:$be00`, the tails of the private FX2 slots; every declared FX2 buffer stops by `+$3DFD` and stock's by `+$3DA2`. Emulator checks only. `[emu]`
 
+## Screen timers (OS 1.40C, octabam TIMER FIX, 2026-12-21) {octabam-1222}
+- **The UI's 32 software timers are slots in a list ordered by due time,** run by stock's tick at `0x40031970`, which reads the head slot's next pointer after its callback. A callback that cancels its own timer (as stock's tap-tempo timeout `0x4004b500` does) empties the list (SB58); clear only the slot's callback field inside a callback, or take the slot out first. `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

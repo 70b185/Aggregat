@@ -161,3 +161,7 @@ From Modwerk's playhead research; never checked on a unit.
 - **Wrap and data:** the next step wraps at the track length (track `+0x388`), or at the pattern length (pattern `+0x54`) in per-pattern scale mode; each track's data in the playing pattern is at `0x4199ec38 + t*0x38f`. The PLAY routine `0x4006e816`-`0x4006e8fe` seeds the next step from `0x4199ed0b`. `[?]`
 - **Emulator note:** digiemu advances the sequencer only with audio on (`audio=True`). `[emu]`
 - **Trig LEDs from a TELOS mod:** the Digitakt MK1 QoL mod (v1.5.0, OS 1.54, core 4.5) takes the grid page's call at `0x40035894` (stock `4eb94001d422`) and three LED-setting sites at `0x400358ee`, `0x400359a6` and `0x400358f4`, per its `mod.json`. `[doc]` {dt1-qol-1207}
+
+## MUTE+'s pattern bits; a new project's empty dials (OS 1.54, 2026-12-21) {muteplus-1222} {delayplus-1222}
+- **The pattern's per-track flag words at +0x382 have free bits:** MUTE+ keeps tracks 1-8's mute type, time, IN and QUANT in bits 0-6 and tracks 15/16's ring-out types in bits 8, 11, 12 and 13; the firmware itself uses bits 7, 9 and 10 of that word. `[doc]`
+- **A new project's knob values on a track arrive like turns:** a mod that writes its settings from the automation track's dials must not take the empty dials of a new or stock-made project as knob moves (I354). `[doc]`

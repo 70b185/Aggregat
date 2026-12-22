@@ -490,6 +490,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock; fixed in octabam v0.7.2. May explain the old-Part first hit seen on stock in [I296](INCIDENTS.md#i296-the-first-hit-after-a-part-switch-sounded-like-the-old-part-on-stock-too-a-timing-fix-from-theory-changed-nothing-kyoti-clyps-octatrack-mki) (not confirmed).
 - **Evidence:** `[emu]` {octabam-1220}
 
+### SB58. Closing the tap-tempo window with FUNC still held stops every screen timer until a power cycle (Octatrack)
+- **Device and OS:** Octatrack, OS 1.40C
+- **Area:** UI timers (pop-ups, setup pages, meters)
+- **Symptom:** after tapping the tempo and keeping FUNC held for about 2.5 s after the last tap, pop-ups and setup pages stop redrawing (a CTRL SETUP page stays as it was while its knobs still change values) until a power cycle.
+- **Trigger:** the tap-tempo timeout fires while FUNC is held.
+- **Cause:** per octabam: the screen's 32 software timers are a list ordered by due time. Stock's tick (`0x40031970`) runs the head slot's callback and then reads that slot's next pointer as the new head; tap tempo's timeout (`0x4004b500`) cancels its own timer inside its callback, which clears that pointer and empties the list. Releasing FUNC later also keeps a stale slot number, so the next tap cancels whichever timer took that slot.
+- **Workaround:** octabam's TIMER FIX takes the due slot out of the list before its callback and re-links it after; avoid holding FUNC past the tap window on stock.
+- **Found by:** octabam (modules/timer-fix, gate `verify_timer_fix`, 2026-12-21)
+- **Status:** open in stock; fixed in octabam main
+- **Evidence:** `[doc]` {octabam-1222}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)

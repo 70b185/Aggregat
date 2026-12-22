@@ -3559,6 +3559,39 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {dn2-rift-1221}
 - **Rule:** C11
 
+### I353. MODULATION SETUP crashed with EXCEPTION when a macro targeted a MIDI track's CC values (dn2mk2 v1.14, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 v1.14 PERFORM, found by the project's auditor after release (F59), 2026-12-21
+- **Seen:** a macro target set to VAL1..VAL16 on the active track, when that track is a MIDI track, ends in an EXCEPTION at the next draw. A power cycle clears it; nothing saved is harmed.
+- **Cause:** the write for that target overwrites a stock function.
+- **Fix:** announced for v1.15; until then avoid those targets. The same release hardened MODULATION SETUP against two earlier EXCEPTION reports on v0.96 that never reproduced in the emulator.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** crash
+- **Evidence:** `[doc]` {dn2mk2-1222}
+- **Rule:** C11
+
+### I354. A new project started with the reverb or delay silent, because empty dials were read as knob turns (VERB+ 0.29, DELAY+ 0.28, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, VERB+ up to 0.29 and DELAY+ up to 0.28, by 2026-12-21
+- **Seen:** in a new project, or one made without the mod, the mod's settings were overwritten: LPF went to 0, which silenced the effect, and page 2 was scrambled.
+- **Cause:** the new project's empty dial values on the automation track (15 for the delay, 16 for the reverb) were taken for knob turns and written into the settings.
+- **Fix:** DELAY+ 0.29 and VERB+ 0.30 start a new project at the stock effect; a project already saved that way stays as saved.
+- **Status:** fixed in DELAY+ 0.29 and VERB+ 0.30
+- **Fix checked:** not-stated
+- **Severity:** audio
+- **Evidence:** `[doc]` {delayplus-1222}
+- **Rule:** C11
+
+### I355. A lock taken with tas.b stayed taken from boot on the unit, so every save dropped the Wishes link (DN2 WISHES 1.1.0, Digitone II)
+- **Unit:** Digitone II, OS 1.12, DN2 WISHES 1.1.0 to 2.0, on the DN2, by 2026-12-17
+- **Seen:** every save stored sounds without their Wishes link: matrix routes were lost, a converted LFO's DEP was saved as A, and matrix edits did not go live. The emulator never showed it.
+- **Cause:** the lock was taken with `tas.b` and released with a plain store. On the MCF5441x a `tas` that misses the RAMBAR goes to memory uncached and leaves a cached copy of the line alone, while stock 1.12's ACR0 (`0x4007e020`) makes DDR `0x40000000..0x47ffffff` copyback. The release went only to the cached line, so the CPU read the lock as free while every later `tas` saw it taken. The emulator has no data cache.
+- **Fix:** v1.1.1 takes the lock with interrupts masked and no `tas`; the gate now refuses any `tas` in the project's code. A save that finds the lock busy still stores the link.
+- **Status:** fixed in v1.1.1
+- **Fix checked:** emulator
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {dn2-wishes-1222}
+- **Rule:** A146
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

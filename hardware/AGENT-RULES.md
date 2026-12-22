@@ -292,6 +292,8 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A145. When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock.** A sidechain module read bit 0 of a stock default as MON ON and silenced MAIN on a user's Octatrack; its normaliser for stock values keyed on one field that stock's load had already clamped. `[hw]` {kyoti-1212} Incident: [I330](INCIDENTS.md#i330-a-stock-saved-master-compressor-turned-mon-on-by-itself-and-silenced-main-modwerk-sidechain_compressor-copy-octatrack). Catch a stock default where stock clamps it at load, not from the loaded bytes: a rule on the clamped bytes also reset a user's own setting with the same bytes. {kyoti-1214}
 
+**A146. Do not take a lock with `tas` (or another read-modify-write bus cycle) on memory that the OS caches copyback; mask interrupts and use plain loads and stores instead (ColdFire).** On the MCF5441x a `tas` that misses the RAMBAR goes to memory uncached and ignores a cached copy of the line, so a plain store that releases the lock stays in the cache and the lock reads free to the CPU but taken to the next `tas`. Stock Digitone II 1.12 caches DDR `0x40000000..0x47ffffff` copyback (ACR0 `0x4007e020`). Emulators without a data cache cannot show this; make your gate refuse `tas` in your code. `[hw]` {dn2-wishes-1222} Incident: [I355](INCIDENTS.md#i355-a-lock-taken-with-tasb-stayed-taken-from-boot-on-the-unit-so-every-save-dropped-the-wishes-link-dn2-wishes-110-digitone-ii)
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

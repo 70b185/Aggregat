@@ -470,5 +470,8 @@ Read once, not checked by a second reader.
 ## Project RAM slot numbers over SysEx (DT2 OS 1.16, Digitakt OS 1.53; Digitakt Sample Manager, 2026-09/12) {dt-sample-manager-1221}
 - **The Digitakt II's RAM reply uses internal numbers 1 to 1023; multiples of 128 are reserved for OFF,** so the 1,016 usable slots map to A001..H127 (8 banks of 127). The original Digitakt has 127 slots. Folder names on the +Drive listing are Windows-1252. Checked on both units by the tool's author (2026-09-24/25). `[hw]`
 
+## Project header bytes and the save stamp (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 229 and 230, 2026-12-21) {digikit-1222}
+- **Stock ignores and keeps the unused project header bytes `0x1c..0x1ff`, but reuses two cached slot images without clearing them,** so a marker written there is copied into cleared, saved-as and new projects. A service that tags projects must write and clear the marker at the header's save and load sites itself. The save stamp is written at `0x40041c96` (DT2) by a generator with no seed. Static reading. `[doc]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

@@ -53,6 +53,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Tone down digikit's description (#58)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/dbbc762fcd15921b0bd401ecc0f9841bad1be7f7"/>
+    <id>https://70b185.github.io/Aggregat/#commit-dbbc762fcd15</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Count a platform's mods by author; show telos with elekloader (#52)</title>
     <link href="https://github.com/70b185/Aggregat/commit/b684ac9d45615df9bd446f13a577a7d74bd43643"/>
     <id>https://70b185.github.io/Aggregat/#commit-b684ac9d4561</id>
@@ -448,13 +455,5 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: rouletrro (Digitakt MK1 emulator in Rust) (Emulator, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=rouletrro"/>
-    <id>https://70b185.github.io/Aggregat/#project-rouletrro</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Rust emulator that boots the Digitakt mk1's own OS unmodified, with screen, keys, encoders and live audio.</summary>
   </entry>
 </feed>

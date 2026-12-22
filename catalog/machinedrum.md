@@ -8,13 +8,13 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-21 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/) |
-| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
-| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-21 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
+| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
+| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.6.1 | v1.6.1 | 2026-12-20 | [repo](https://github.com/K-X420/ModuleDrum) |
-| **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule) |
+| **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [homepage](https://sd88me.github.io/mpc-vst-plugins/) |
 | **murdenihcam USR machines** (murdenihcam) | mod | - | MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
-| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
+| **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
 | **WTB-03 Packer** (minimal3734) | tool | - | - | - | 2026-12-04 | [repo](https://github.com/minimal3734/wtb-03-packer) |
 | **MD Drum Engine (Max for Live)** (kansuaudio) | emulator | - | 1.0.5 | - | 2026-11-25 | [repo](https://github.com/kansuaudio/md-drum-engine) |
 | **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
@@ -34,14 +34,14 @@ Data last verified: 2026-12-22
 | **MachineModule (desktop)** (AcidReff) | emulator | - | 0.4.6 | v0.4.6 | 2026-10-16 | [repo](https://github.com/AcidReff/MachineModule) |
 | **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26A09-beta | 26A09-beta | 2026-10-09 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | MDS 1.1; MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
-| **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B | - | 2026-10-09 | [homepage](https://github.com/jmamma/MDX) |
+| **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B | - | 2026-10-09 | [repo](https://github.com/jmamma/MDX) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
 | **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1; your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
-| **Say A! (MCL chromatic A tool)** (BartBral) | tool | - | - | - | 2026-05-21 | [repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html) |
-| **MDDT (Machinedrum Data Tool)** (waftlord) | editor | - | V2.0 | v1.0.0 | 2026-01-04 | [repo](https://github.com/waftlord/mddt) · [web](https://wftlrd.uk/mddt/) |
+| **Say A! (MCL chromatic A tool)** (BartBral) | tool | - | - | - | 2026-05-21 | [repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [homepage](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html) |
+| **MDDT (Machinedrum Data Tool)** (waftlord) | editor | - | V2.0 | v1.0.0 | 2026-01-04 | [repo](https://github.com/waftlord/mddt) · [homepage](https://wftlrd.uk/mddt/) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
-| **MachineDrandom** (Kerem Ergener (per altstrument)) | tool | - | - | - | - | [web app](https://machinedrandom.keremergener.com/) |
-| **SM (Machinedrum sample manager)** (Fyris) | tool | - | - | - | - | [web app](https://sm.fyris.me/) |
+| **MachineDrandom** (Kerem Ergener (per altstrument)) | tool | - | - | - | - | [homepage](https://machinedrandom.keremergener.com/) |
+| **SM (Machinedrum sample manager)** (Fyris) | tool | - | - | - | - | [homepage](https://sm.fyris.me/) |
 
 ## Details
 
@@ -111,7 +111,7 @@ The Machinedrum and the Monomachine, playable in your DAW. This emulation boots 
 
 **Good to know:** You need your own OS files.
 
-[repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases)
+[repo](https://github.com/joelanders/gearmulator-md-mm)
 
 <details><summary>Details and change log</summary>
 
@@ -272,7 +272,7 @@ The Machinedrum operating system for people who never moved on. MDX extends the 
 
 **Good to know:** Comes as a ready-made file, without source code.
 
-[homepage](https://github.com/jmamma/MDX)
+[repo](https://github.com/jmamma/MDX)
 
 <details><summary>Details and change log</summary>
 
@@ -323,7 +323,7 @@ Basses, risers and dub stabs from a Machinedrum. Drelva wrote new voices and eff
 
 **14** Synth voices · **7** Effects
 
-[repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [manual](https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/)
+[repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/)
 
 <details><summary>Details and change log</summary>
 
@@ -425,7 +425,7 @@ Sixteen tracks of Machinedrum inside an Akai MPC, no computer in sight. The plug
 
 **Good to know:** You add your own Machinedrum OS file.
 
-[repo](https://github.com/sd88me/mpc-vst-machinedrum) · [move port](https://github.com/sd88me/schwung-machinemodule) · [monomodule mpc](https://github.com/sd88me/mpc-vst-monomodule)
+[repo](https://github.com/sd88me/mpc-vst-machinedrum) · [homepage](https://sd88me.github.io/mpc-vst-plugins/)
 
 <details><summary>Details and change log</summary>
 
@@ -636,7 +636,7 @@ Look after your Machinedrum data in the browser. MDDT talks to all versions of t
 - works with MK1, MK2 and UW
 - runs in the browser
 
-[repo](https://github.com/waftlord/mddt) · [web](https://wftlrd.uk/mddt/)
+[repo](https://github.com/waftlord/mddt) · [homepage](https://wftlrd.uk/mddt/)
 
 <details><summary>Details and change log</summary>
 
@@ -679,7 +679,7 @@ Shake the Machinedrum and see what falls out. This web app randomises the loaded
 
 **Good to know:** Closed source.
 
-[web app](https://machinedrandom.keremergener.com/)
+[homepage](https://machinedrandom.keremergener.com/)
 
 <details><summary>Details and change log</summary>
 
@@ -699,7 +699,7 @@ The MegaCommand can play Machinedrum samples chromatically, as long as they are 
 - resamples and prepares loops
 - transfer over MIDI, or save as WAV
 
-[repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [web app](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html)
+[repo](https://github.com/BartBral/MCL-Chromatic-A-tool) · [homepage](https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html)
 
 <details><summary>Details and change log</summary>
 
@@ -724,7 +724,7 @@ See what is in your Machinedrum UW's sample slots. This web app shows the wavefo
 
 **Good to know:** Closed source.
 
-[web app](https://sm.fyris.me/)
+[homepage](https://sm.fyris.me/)
 
 <details><summary>Details and change log</summary>
 
@@ -802,7 +802,7 @@ An app store for the Machinedrum. Browse a big library of user machines on your 
 
 **Good to know:** Needs MDX. Back up your slots first: many of the machines are quick development builds.
 
-[repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://gerdtanck.github.io/WebLoader/)
+[repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/)
 
 <details><summary>Details and change log</summary>
 
@@ -881,7 +881,7 @@ The legendary partner of the Machinedrum. MCL turns the MegaCommand controller i
 
 **Good to know:** Needs the MegaCommand hardware. Projects opened in the newer versions do not open in older ones.
 
-[repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases)
+[repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/)
 
 <details><summary>Details and change log</summary>
 

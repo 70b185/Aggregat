@@ -6,8 +6,8 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/) |
-| **Synfact** (GSM1980) | mod | - | Syntakt OS 1.42 | - | 2026-12-21 | [repo](https://github.com/GSM1980/synfact-dev) · [homepage](https://synfact.app) · [old release repo](https://github.com/GSM1980/Synfact-release) · [release copy](https://github.com/nrdsrfr/synfact-release) |
+| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/) |
+| **Synfact** (GSM1980) | mod | - | Syntakt OS 1.42 | - | 2026-12-21 | [repo](https://github.com/GSM1980/synfact-dev) · [homepage](https://synfact.app) |
 | **syntakt-machine45-research** (Humgic) | research | - | Syntakt OS 1.41 | - | 2026-12-13 | [repo](https://github.com/Humgic/syntakt-machine45-research) |
 | **digitakt-to-syntakt** (karlinextra) | tool | - | Digitakt OS 1.52A and Syntakt OS 1.40A pattern dumps | - | 2026-12-12 | [repo](https://github.com/karlinextra/digitakt-to-syntakt) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
@@ -16,19 +16,19 @@ Data last verified: 2026-12-22
 | **SynPat (Syntakt pattern manager)** (nrdsrfr) | tool | - | - | - | 2026-11-25 | [repo](https://github.com/nrdsrfr/synpat) |
 | **trig-seedr** (a1o1) | mod | - | v0.9.0; Analog Rytm MKII OS 1.74 … | v0.9.0 | 2026-11-24 | [repo](https://github.com/a1o1/trig-seedr) · [homepage](https://a1o1.github.io/trig-seedr/) |
 | **Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier)** (bengleg) | mod | - | v2o; Syntakt OS 1.41 only | - | 2026-11-23 | [repo](https://github.com/bengleg/syntakt-project) |
-| **Syntakt Performance Mods (JOG page, PERFORM DJ filter)** (GHNMrec) | mod | - | TEST38b; Syntakt OS 1.41 and 1.42 | - | 2026-11-17 | [repo](https://github.com/GHNMrec/SyntaktPerformanceMods) · [web builder](https://ghnmrec.github.io/SyntaktPerformanceMods/) |
+| **Syntakt Performance Mods (JOG page, PERFORM DJ filter)** (GHNMrec) | mod | - | TEST38b; Syntakt OS 1.41 and 1.42 | - | 2026-11-17 | [repo](https://github.com/GHNMrec/SyntaktPerformanceMods) · [homepage](https://ghnmrec.github.io/SyntaktPerformanceMods/) |
 | **SynCrackd** (Vuulgaris) | mod | - | v0.2; Syntakt OS 1.42 | v0.2 | 2026-11-16 | [repo](https://github.com/Vuulgaris/syncrackd) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
-| **Syntakt MAX (Synthack-OS fork)** (kariGardarsson) | mod | - | Syntakt MAX modular builder RC2; Syntakt OS 1.41 | syntakt-max-v1.0 | 2026-10-21 | [repo](https://github.com/karigardarsson/Synthack-OS) · [release max](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0) · [release builder](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1) · [forum max](https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware) · [forum fm4](https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt) · [max guide](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt.md) · [personal qol 1 42](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt-qol.md) · [personal modular plus](https://github.com/karigardarsson/karigardarsson/blob/main/modular-plus.md#syntakt) · [lumen studio](https://github.com/karigardarsson/karigardarsson/blob/main/lumen.md#syntakt) |
+| **Syntakt MAX (Synthack-OS fork)** (kariGardarsson) | mod | - | Syntakt MAX modular builder RC2; Syntakt OS 1.41 | syntakt-max-v1.0 | 2026-10-21 | [repo](https://github.com/karigardarsson/Synthack-OS) |
 | **SyntHack OS (upstream)** (Angelo-politek) | mod | - | v0.9.0; Syntakt OS 1.41 | v0.9.0 | 2026-10-19 | [repo](https://github.com/Angelo-politek/Synthack-OS) |
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
 | **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
 | **SY FM4** (Rxuting) | mod | - | Syntakt OS 1.40A only (the other Syntakt mods target 1.41) | - | 2026-10-15 | [repo](https://github.com/Rxuting/sy-fm4) |
-| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
 | **syntakt-firmware-workbench** (Bezronczek) | mod | - | Syntakt OS 1.41 only (other files refused, not changed) | - | - | [repo](https://github.com/Bezronczek/syntakt-firmware-workbench) |
-| **sympakt** (sinedied) | tool | - | - | - | - | [repo](https://github.com/sinedied/sympakt) · [web app](https://sinedied.github.io/sympakt/) |
+| **sympakt** (sinedied) | tool | - | - | - | - | [repo](https://github.com/sinedied/sympakt) · [homepage](https://sinedied.github.io/sympakt/) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **SyntktEMU** (sunskiefer) | emulator | unverified entry | - | - | - | [repo](https://github.com/sunskiefer/SyntktEMU) |
 
@@ -43,7 +43,7 @@ Before anybody can mod a firmware, somebody has to open the box. This small comm
 - unpacks and repacks OS files
 - covers the Digi boxes, Syntakt and all Analog Heat versions
 
-[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+[repo](https://github.com/mischa85/elektron-firmware-tool)
 
 <details><summary>Details and change log</summary>
 
@@ -71,7 +71,7 @@ Syntakt MAX is what you get when one person keeps adding the things they miss. I
 
 **Good to know:** Existing sounds that use the replaced SY CHORD waves will change. The builder is a Windows app.
 
-[repo](https://github.com/karigardarsson/Synthack-OS) · [release max](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0) · [release builder](https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1) · [forum max](https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware) · [forum fm4](https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt) · [max guide](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt.md) · [personal qol 1 42](https://github.com/karigardarsson/karigardarsson/blob/main/syntakt-qol.md) · [personal modular plus](https://github.com/karigardarsson/karigardarsson/blob/main/modular-plus.md#syntakt) · [lumen studio](https://github.com/karigardarsson/karigardarsson/blob/main/lumen.md#syntakt)
+[repo](https://github.com/karigardarsson/Synthack-OS)
 
 <details><summary>Details and change log</summary>
 
@@ -102,7 +102,7 @@ A groovebox that handles like a turntable. Hold TEMPO and a platter appears on t
 - DJ filter with resonance and drive
 - can be merged into a Syntakt MAX build
 
-[repo](https://github.com/GHNMrec/SyntaktPerformanceMods) · [web builder](https://ghnmrec.github.io/SyntaktPerformanceMods/)
+[repo](https://github.com/GHNMrec/SyntaktPerformanceMods) · [homepage](https://ghnmrec.github.io/SyntaktPerformanceMods/)
 
 <details><summary>Details and change log</summary>
 
@@ -150,7 +150,7 @@ You flash a small runtime once, then load machines, effects and tools from the c
 
 **Good to know:** The project calls itself experimental until version 1.0. On the Syntakt, only the digital side is covered.
 
-[repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/)
+[repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/)
 
 <details><summary>Details and change log</summary>
 
@@ -204,7 +204,7 @@ Order for your Syntakt samples. Build banks of 64 slots in the browser, preview 
 - preview in the browser
 - export
 
-[repo](https://github.com/sinedied/sympakt) · [web app](https://sinedied.github.io/sympakt/)
+[repo](https://github.com/sinedied/sympakt) · [homepage](https://sinedied.github.io/sympakt/)
 
 <details><summary>Details and change log</summary>
 
@@ -420,7 +420,7 @@ What if the Syntakt could sample? Synfact brings the Digitakt's sample machines 
 - arpeggiator, third LFO and POLY play
 - FX-bus compressor and chorus
 
-[repo](https://github.com/GSM1980/synfact-dev) · [homepage](https://synfact.app) · [old release repo](https://github.com/GSM1980/Synfact-release) · [release copy](https://github.com/nrdsrfr/synfact-release)
+[repo](https://github.com/GSM1980/synfact-dev) · [homepage](https://synfact.app)
 
 <details><summary>Details and change log</summary>
 

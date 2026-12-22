@@ -24,7 +24,7 @@ Write the first layer like a short, lively blog post for a musician. Everything 
   kind: mod                        # mod | loader | emulator | editor | tool | research | resource | request
   devices: [digitakt-2]
   repo: https://github.com/…
-  links: {homepage: https://…, video: https://…, manual: https://…}
+  links: {homepage: https://…}     # optional: the current site, web app or patcher
   status: active
   base_os: "1.17"
   version: "v1.2"
@@ -48,7 +48,8 @@ The header of `data/projects.yml` explains every field.
 | `figures` | up to 3 | Voices, tracks, models, effects, sounds. Leave it out when no number matters to a player. |
 | `good_to_know` | up to 240 characters | A limit, a conflict with another mod, a feature it replaces, or a risk. |
 
-`links` takes as many named links as the project has; each one becomes a button. Version, OS, test state and last
+An entry links the current repository (`repo`) and the homepage, if there is one. Leave out old repositories, mirrors,
+releases, guides and forum threads; add another link only when it is really needed and fits neither. Version, OS, test state and last
 update appear on the page by themselves, so they are never typed into the text.
 
 ## How to write

@@ -8,10 +8,10 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
 | **Modded Cycles Techno Edition** (mbreilly (m_reilly)) | mod | - | v1.24; Model:Cycles OS 1.13 | v1.24 | 2026-12-15 | [repo](https://github.com/mbreilly/Modded_cycles_techno_edition) |
-| **Elektron Model:Samples mods (Yan Hugman)** (YanHugman) | mod | - | v1.5; Model:Samples OS 1.13 only … | v1.5 | 2026-12-08 | [repo](https://github.com/YanHugman/hugman-ms-mods) · [release](https://github.com/YanHugman/hugman-ms-mods/releases/tag/v1.2) |
+| **Elektron Model:Samples mods (Yan Hugman)** (YanHugman) | mod | - | v1.5; Model:Samples OS 1.13 only … | v1.5 | 2026-12-08 | [repo](https://github.com/YanHugman/hugman-ms-mods) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
 | **ms-vis (Model:Samples visualizer)** (kirillrybin) | tool | - | - | - | 2026-11-21 | [repo](https://github.com/kirillrybin/ms-vis) · [homepage](https://kirillrybin.github.io/ms-vis/) |
@@ -21,11 +21,11 @@ Data last verified: 2026-12-22
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **Modded Cycles** (18nelli18, Modded-Cycles contributors) | mod | - | Release 2.0; 1.13 | etude-optimisation-os-2026-10-18 | 2026-10-19 | [repo](https://github.com/18nelli18/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
 | **elektron-model-tweaks** (drumkilla) | mod | - | v2.1.0; 1.13 | v2.1.0 | 2026-10-11 | [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
-| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
+| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
 | **plaits-on-models** (DMDaudio) | mod | - | 1.13 | - | - | [repo](https://github.com/DMDaudio/plaits-on-models) |
 | **ms-multi-output** (Scott Metoyer) | mod | - | 1.13 | - | - | [repo](https://github.com/scottmetoyer/ms-multi-output) |
-| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [web app](https://elekprep-transfer.vercel.app/) |
+| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
 
 ## Details
@@ -43,7 +43,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -73,7 +73,7 @@ Try a mod before it goes anywhere near your hardware. digiemu runs the real oper
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
 
-[repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator)
+[repo](https://github.com/elekloader/digiemu)
 
 <details><summary>Details and change log</summary>
 
@@ -289,7 +289,7 @@ Clean samples before they reach the box. ElekPrep trims without clicks, converts
 - converts to 48 kHz, 16 bit
 - works out loop lengths from tempo and steps
 
-[repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/)
+[repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/)
 
 <details><summary>Details and change log</summary>
 
@@ -312,7 +312,7 @@ Prepare a sample and send it to the +Drive from the same browser tab. It covers 
 
 **Good to know:** Closed source, and the author is not named.
 
-[web app](https://elekprep-transfer.vercel.app/)
+[homepage](https://elekprep-transfer.vercel.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -339,7 +339,7 @@ Everyday annoyances fixed, and a song mode added. These mods for the Model:Sampl
 
 **Good to know:** Avoid combining the LOCKS counter with mods that redraw the same part of the screen.
 
-[repo](https://github.com/YanHugman/hugman-ms-mods) · [release](https://github.com/YanHugman/hugman-ms-mods/releases/tag/v1.2)
+[repo](https://github.com/YanHugman/hugman-ms-mods)
 
 <details><summary>Details and change log</summary>
 

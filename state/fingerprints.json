@@ -9247,6 +9247,23 @@
    "COPYING*"
   ]
  },
+ "mdx": {
+  "checked": "2026-12-22 10:28 UTC",
+  "files": {
+   "README.md": "d6e8c3e8fd22"
+  },
+  "head": "aeb23325110cd6630e77ab582963687c0f17aaaf",
+  "repo": "https://github.com/jmamma/MDX",
+  "seen": "2026-12-22 10:28 UTC",
+  "tags": [],
+  "watch": [
+   "*.md",
+   "*/mod.json",
+   "*.toml",
+   "LICENSE*",
+   "COPYING*"
+  ]
+ },
  "mezclando": {
   "checked": "2026-11-05 08:37 UTC",
   "files": {

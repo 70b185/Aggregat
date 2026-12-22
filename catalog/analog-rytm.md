@@ -8,11 +8,11 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-12-21 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **Track Swing (Analog Rytm MKII)** (sn1c) | mod | - | 0.4.3; Analog Rytm MKII OS 1.74 with core-ar2 0.7 … | - | 2026-12-21 | [repo](https://github.com/sn1c/rytm-track-swing) |
-| **Sidecar | Expander** (trigcondition) | mod | - | Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-20 | [repo](https://github.com/trigcondition/sidecar-expander) · [firmware repo](https://github.com/trigcondition/sidecar-firmware) |
+| **Sidecar | Expander** (trigcondition) | mod | - | Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-20 | [repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
 | **TempoSlice (Analog Rytm MKII)** (Iced-Cream) | mod | - | 1.0; Analog Rytm MKII OS 1.74 … | v1.0 | 2026-12-18 | [repo](https://github.com/Iced-Cream/rytm2-temposlice) |
 | **rytm-builder** (stampman3000-jpg) | tool | - | Analog Rytm OS 1.70 object layout | - | 2026-12-17 | [repo](https://github.com/stampman3000-jpg/rytm-builder) |
@@ -20,13 +20,13 @@ Data last verified: 2026-12-22
 | **TPFM (Sidecar percussion voice)** (amnmkkr) | mod | - | 2.1.0; Sidecar plugin API 2 on a Pi 4 or Pi 5 … | v2.1.0 | 2026-12-16 | [repo](https://github.com/amnmkkr/tpfm) |
 | **Kitsmith** (Alina-sul) | tool | - | Analog Rytm MKII | - | 2026-12-12 | [repo](https://github.com/avocadev-labs/kitsmith) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
-| **Plock (Rytm pattern editor)** (plentyofnames) | editor | - | Analog Rytm OS 1.70 (per altstrument) | v1.0 | 2026-12-10 | [repo](https://github.com/plentyofnames/plock) · [web app](https://plentyofnam.es/plock/plock.html) |
+| **Plock (Rytm pattern editor)** (plentyofnames) | editor | - | Analog Rytm OS 1.70 (per altstrument) | v1.0 | 2026-12-10 | [repo](https://github.com/plentyofnames/plock) · [homepage](https://plentyofnam.es/plock/plock.html) |
 | **DR909 (Sidecar TR-909 voices)** (Mikelar321) | mod | - | 0.5.0; Analog Rytm MKII with the Sidecar expander | - | 2026-12-09 | [repo](https://github.com/Mikelar321/dr909-sidecar) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **rytm2_mods** (Iced-Cream) | mod | - | v1.6; Rytm MKII 1.73, 1.74 | v1.6 | 2026-12-05 | [repo](https://github.com/Iced-Cream/rytm2_mods) |
 | **Sidecar | Expander: Rytm mods** (trigcondition) | mod | - | Rytm firmware 0.5.3; Analog Rytm MKII OS 1.74 | v0.5.3 | 2026-12-03 | [repo](https://github.com/trigcondition/sidecar-mods) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
-| **rytm-mods-src** (MrScruff (published with permission by Iced-Cream)) | mod | - | 1.73 | - | 2026-11-29 | [repo](https://github.com/Iced-Cream/rytm-mods-src) · [alias](https://github.com/connorway32/rytm-mods-src) |
+| **rytm-mods-src** (MrScruff (published with permission by Iced-Cream)) | mod | - | 1.73 | - | 2026-11-29 | [repo](https://github.com/Iced-Cream/rytm-mods-src) |
 | **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-26 | [repo](https://github.com/Iced-Cream/sidecar-emu) |
 | **trig-seedr** (a1o1) | mod | - | v0.9.0; Analog Rytm MKII OS 1.74 … | v0.9.0 | 2026-11-24 | [repo](https://github.com/a1o1/trig-seedr) · [homepage](https://a1o1.github.io/trig-seedr/) |
 | **analoghealth** (Iced-Cream) | mod | - | Rytm MKII 1.74, A4 MKII 1.56 | v1.3 | 2026-11-19 | [repo](https://github.com/Iced-Cream/analoghealth) |
@@ -42,13 +42,13 @@ Data last verified: 2026-12-22
 | **RytmRandomizer** (buzzijose-hub) | tool | - | Analog Rytm MK2 and Analog Four MK2 | - | 2026-09-28 | [repo](https://github.com/buzzijose-hub/rytmrandomizer) |
 | **analog-rytm-mkii-research** (genosdk) | research | - | 1.72 | - | 2026-09-25 | [repo](https://github.com/genosdk/analog-rytm-mkii-research) |
 | **analog-rytm-agent-bridge** (algonormative) | tool | - | Analog Rytm MKII OS 1.72 | - | 2026-09-02 | [repo](https://github.com/algonormative/analog-rytm-agent-bridge) |
-| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
+| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
-| **rytm-rs / rytm-sys** (alisomay) | library | - | Analog Rytm firmware 1.70 | - | 2024-12-07 | [repo](https://github.com/alisomay/rytm-rs) · [sys crate](https://github.com/alisomay/rytm-sys) |
+| **rytm-rs / rytm-sys** (alisomay) | library | - | Analog Rytm firmware 1.70 | - | 2024-12-07 | [repo](https://github.com/alisomay/rytm-rs) |
 | **libanalogrytm** (bsp2) | library | - | - | - | 2023-12-21 | [repo](https://github.com/bsp2/libanalogrytm) |
 | **Chopshop** (Jesus Triana (bandersong)) | mod | - | 1.73 (Rytm), 1.56 (Keys); not 1.74 | - | - | [repo](https://github.com/bandersong/chopshop) · [homepage](https://chopshop-synth.pages.dev/) |
 | **rytm1_mods** (gdeo607) | mod | - | 1.73 | - | - | [repo](https://github.com/gdeo607/rytm1_mods) |
-| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [web app](https://elekprep-transfer.vercel.app/) |
+| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
 | **Sidecar MK1** (tmk009) | mod | unverified entry | - | - | - | [repo](https://github.com/tmk009/Sidecar-MK1) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
 
@@ -67,7 +67,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -100,7 +100,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -309,7 +309,7 @@ MrScruff's Rytm mods read like a list of studio wishes. Euclidean patterns can p
 
 **Good to know:** For OS 1.73 on the MKII.
 
-[repo](https://github.com/Iced-Cream/rytm-mods-src) · [alias](https://github.com/connorway32/rytm-mods-src)
+[repo](https://github.com/Iced-Cream/rytm-mods-src)
 
 <details><summary>Details and change log</summary>
 
@@ -564,7 +564,7 @@ A Raspberry Pi strapped to the Analog Rytm. Sidecar adds polyphonic digital voic
 
 **Good to know:** You need a Raspberry Pi 4B or 5 and a patched Rytm OS. Analog Four support is experimental.
 
-[repo](https://github.com/trigcondition/sidecar-expander) · [firmware repo](https://github.com/trigcondition/sidecar-firmware)
+[repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/)
 
 <details><summary>Details and change log</summary>
 
@@ -657,7 +657,7 @@ Write Analog Rytm tools in Rust. The library opens the machine's sounds, kits an
 - reads and builds Rytm data
 - based on libanalogrytm
 
-[repo](https://github.com/alisomay/rytm-rs) · [sys crate](https://github.com/alisomay/rytm-sys)
+[repo](https://github.com/alisomay/rytm-rs)
 
 <details><summary>Details and change log</summary>
 
@@ -684,7 +684,7 @@ The Rytm's sequencer, spread out where you can see it. Plock pulls the current p
 
 **Good to know:** The newest features, bank editor included, had only been tried against a simulated Rytm.
 
-[repo](https://github.com/plentyofnames/plock) · [web app](https://plentyofnam.es/plock/plock.html)
+[repo](https://github.com/plentyofnames/plock) · [homepage](https://plentyofnam.es/plock/plock.html)
 
 <details><summary>Details and change log</summary>
 
@@ -710,7 +710,7 @@ Clean samples before they reach the box. ElekPrep trims without clicks, converts
 - converts to 48 kHz, 16 bit
 - works out loop lengths from tempo and steps
 
-[repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/)
+[repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/)
 
 <details><summary>Details and change log</summary>
 
@@ -733,7 +733,7 @@ Prepare a sample and send it to the +Drive from the same browser tab. It covers 
 
 **Good to know:** Closed source, and the author is not named.
 
-[web app](https://elekprep-transfer.vercel.app/)
+[homepage](https://elekprep-transfer.vercel.app/)
 
 <details><summary>Details and change log</summary>
 

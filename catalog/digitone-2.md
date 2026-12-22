@@ -6,34 +6,34 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/) |
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **DN2 mk2 Mod (dn2mk2-firmware)** (De-Pattern (builds on dn2_firmware_explore: the history holds 1,149 commits by its author Ángel Linares García and 11 commits identical to dnfw's; git log 2026-11-18)) | mod | - | v1.14 PERFORM; Digitone II stock OS 1.11 ONLY | v1.14 | 2026-12-21 | [repo](https://github.com/De-Pattern/dn2mk2-firmware) · [patcher web](https://de-pattern.github.io/dn2mk2/patcher.html) · [import tool web](https://de-pattern.github.io/dn2mk2/) · [version history](https://github.com/De-Pattern/dn2mk2-firmware/blob/main/FIRMWARE.md) · [safety doc](https://github.com/De-Pattern/dn2mk2-firmware/blob/main/docs/SAFETY.md) |
+| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **DN2 mk2 Mod (dn2mk2-firmware)** (De-Pattern (builds on dn2_firmware_explore: the history holds 1,149 commits by its author Ángel Linares García and 11 commits identical to dnfw's; git log 2026-11-18)) | mod | - | v1.14 PERFORM; Digitone II stock OS 1.11 ONLY | v1.14 | 2026-12-21 | [repo](https://github.com/De-Pattern/dn2mk2-firmware) · [homepage](https://de-pattern.github.io/dn2mk2/patcher.html) |
 | **RIFT (second Digitone II firmware)** (De-Pattern) | mod | - | Digitone II OS 1.11 only | v0.62-t6 | 2026-12-21 | [repo](https://github.com/De-Pattern/DN2-Rift) |
 | **DN2 WISHES** (w0ts) | mod | - | v1.1.1; Digitone II OS 1.12 … | v1.1.1 | 2026-12-21 | [repo](https://github.com/w0ts/dn2-wishes) |
 | **digitone-2-modding-skill** (complex-ping) | agent-skill | - | Digitone II OS 1.11 and 1.12 | - | 2026-12-20 | [repo](https://github.com/complex-ping/digitone-2-modding-skill) |
 | **DN2 Patch Breeder** (McTower2) | tool | - | 1.1.0 | 1.1.0 | 2026-12-20 | [repo](https://github.com/McTower2/DN2-Patch-Breeder) |
 | **quasmod (Digitone II)** (eugene-nhd) | mod | - | 1.0-t4; Digitone II OS 1.11 (your own OS files, not included) | - | 2026-12-20 | [repo](https://github.com/eugene-nhd/quasmod) |
-| **Overtone** (complex-ping) | mod | - | v2.2; Digitone II OS 1.12 only | v2.2 | 2026-12-19 | [repo](https://github.com/complex-ping/overtone) · [forum](https://elektronmods.com/thread-90-overtone-custom-digitone-2-firmware) · [releases](https://github.com/complex-ping/overtone/releases) |
+| **Overtone** (complex-ping) | mod | - | v2.2; Digitone II OS 1.12 only | v2.2 | 2026-12-19 | [repo](https://github.com/complex-ping/overtone) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
 | **Multitone (multi-boot kernel for Digitone II firmwares)** (w0ts) | loader | - | v1.2.1 | v1.2.1 | 2026-12-18 | [repo](https://github.com/w0ts/multitone) |
 | **Tributary** (stampman3000-jpg) | tool | - | v1.4.1 | v1.4.1 | 2026-12-17 | [repo](https://github.com/stampman3000-jpg/mpc-tributary) |
-| **Monomachine FX and routing for Digitone II (DN2mod fork)** (marky1389 (kittito)) | mod | - | v0.648-t29; Digitone II OS 1.11 only | v0.648-t29 | 2026-12-14 | [repo](https://github.com/marky1389/mnm-fx-and-routing-fork) · [release latest](https://github.com/marky1389/mnm-fx-and-routing-fork/releases/tag/v0.648) |
+| **Monomachine FX and routing for Digitone II (DN2mod fork)** (marky1389 (kittito)) | mod | - | v0.648-t29; Digitone II OS 1.11 only | v0.648-t29 | 2026-12-14 | [repo](https://github.com/marky1389/mnm-fx-and-routing-fork) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **digi-roll-studio** (zooloo303) | editor | - | build 0.6.1.9; hardware-verified 2026-11-23: Digitakt II 1.17 | v0.6.1 | 2026-12-11 | [repo](https://github.com/zooloo303/digi-roll-studio) |
 | **Digiwerk (dn2-cfw)** (naturarum) | mod | - | Digiwerk 0.5.0; Digitone II OS 1.12 | v0.5.0 | 2026-12-10 | [repo](https://github.com/naturarum/dn2-cfw) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **OpenBridge - Digitone II** (Donmanouche) | tool | - | 0.1.9; Digitone II OS 1.11 or later | v0.1.9 | 2026-12-05 | [repo](https://github.com/Donmanouche/OpenBridge-Digitone-2) |
 | **dn2_firmware_explore** (angellinares) | research | - | Digitone II OS 1.11 (mods) | pre-rebase/waverider-warp-fm | 2026-12-03 | [repo](https://github.com/angellinares/dn2_firmware_explore) |
-| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8; no OS versions stated; Digitone II product id 0x15 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [web app](https://noiseandmatter.github.io/DNX/) · [forum](https://elektronmods.com/mods.php?id=39) |
+| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8; no OS versions stated; Digitone II product id 0x15 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
-| **DigiRust** (nzimas) | mod | - | v1.6.0; Digitone II OS 1.12 (internal version stays 1.12) | v1.6.0 | 2026-11-27 | [repo](https://github.com/nzimas/digirust) · [release](https://github.com/nzimas/digirust/releases/tag/v1.6.0) |
+| **DigiRust** (nzimas) | mod | - | v1.6.0; Digitone II OS 1.12 (internal version stays 1.12) | v1.6.0 | 2026-11-27 | [repo](https://github.com/nzimas/digirust) |
 | **DigiGlide** (michaeltietjen) | mod | - | image 35; Digitone II OS 1.12 only | beta-35 | 2026-11-22 | [repo](https://github.com/michaeltietjen/digiglide) |
 | **Digitone II mods (vitel2)** (vitel2) | mod | - | Digitone II OS 1.12 … | midi-lfo-run-v1.0 | 2026-11-18 | [repo](https://github.com/vitel2/digitone2-mods) |
 | **DN2 Tools (dn2mk2 browser tools)** (De-Pattern) | tool | - | - | - | 2026-11-16 | [repo](https://github.com/De-Pattern/dn2mk2) |
 | **TERRAIN for Digitone II** (ycmdynp9vw-coder) | mod | - | Digitone II OS 1.12 only | - | 2026-11-16 | [repo](https://github.com/ycmdynp9vw-coder/terrain-dn2) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
-| **DN2 DT2 firmware research** (armio) | mod | - | R027 candidate; Digitone II OS 1.11 | - | 2026-11-12 | [repo](https://github.com/armio/dn2-dt2-firmware-research) · [web app](https://armio.github.io/dn2-dt2-firmware-research/) · [recorder](https://github.com/armio/dn2-dt2-firmware-research/blob/main/docs/recorder.md) · [release](https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r012.json) · [candidate](https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r027.json) |
+| **DN2 DT2 firmware research** (armio) | mod | - | R027 candidate; Digitone II OS 1.11 | - | 2026-11-12 | [repo](https://github.com/armio/dn2-dt2-firmware-research) · [homepage](https://armio.github.io/dn2-dt2-firmware-research/) |
 | **macro-mode (digi_macro)** (toonst) | mod | - | Digitakt II OS 1.17 or Digitone II OS 1.12 … | - | 2026-11-05 | [repo](https://github.com/toonst/digi_macro) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | Digitakt mk1 1.54 … | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
 | **digitone-2-mod-hack** (simonjohansson) | mod | - | Digitone II OS 1.12 | - | 2026-10-28 | [repo](https://github.com/simonjohansson/digitone-2-mod-hack) |
@@ -42,14 +42,14 @@ Data last verified: 2026-12-22
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
 | **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
 | **digihealth** (pina (irpina)) | mod | - | v1.1.1; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
-| **SYXGRID v2** (xrcstrecords) | editor | - | v2.4; Digitone II OS 1.10E, 1.11 and 1.12 projects; stock firmware | v2.4 | 2026-10-11 | [repo](https://github.com/xrcstrecords/syxgrid-digitone-ii) · [web app](https://syxgrid.xrcst.com) · [forum](https://elektronmods.com/thread-43-syxgrid-v2-a-free-editor-for-digitone-ii-projects) |
-| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
+| **SYXGRID v2** (xrcstrecords) | editor | - | v2.4; Digitone II OS 1.10E, 1.11 and 1.12 projects; stock firmware | v2.4 | 2026-10-11 | [repo](https://github.com/xrcstrecords/syxgrid-digitone-ii) · [homepage](https://syxgrid.xrcst.com) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **digi-roll** (zooloo303) | editor | - | per-device OS-build allowlist | v1.0.0 | - | [repo](https://github.com/zooloo303/digi-roll) · [web app](https://zooloo303.github.io/digi-roll/) |
+| **digi-roll** (zooloo303) | editor | - | per-device OS-build allowlist | v1.0.0 | - | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **digitone-syx-toolkit** (emnyeca) | tool | - | - | v0.1.0 | - | [repo](https://github.com/emnyeca/digitone-syx-toolkit) |
-| **Digitone 2 Pattern Manager** (morukutsu) | tool | - | - | - | - | [web app](https://digitone2.morukutsu.fr/) |
+| **Digitone 2 Pattern Manager** (morukutsu) | tool | - | - | - | - | [homepage](https://digitone2.morukutsu.fr/) |
 | **FRACTURE-OS** (Humgic) | mod | unverified entry | - | - | - | [repo](https://github.com/Humgic/FRACTURE-OS) |
 | **Digitone-II (haddersbadders)** (haddersbadders) | mod | unverified entry | - | - | - | [repo](https://github.com/haddersbadders/Digitone-II) |
 | **Digitone II Pattern Commander** (Dissonant Witchcraft) | tool | unverified entry | - | - | - | [homepage](https://dissonantwitchcraft.com/tools/digitone-ii-pattern-commander) |
@@ -72,7 +72,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -101,7 +101,7 @@ Before anybody can mod a firmware, somebody has to open the box. This small comm
 - unpacks and repacks OS files
 - covers the Digi boxes, Syntakt and all Analog Heat versions
 
-[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+[repo](https://github.com/mischa85/elektron-firmware-tool)
 
 <details><summary>Details and change log</summary>
 
@@ -127,7 +127,7 @@ A wavetable-style engine, metallic percussion, Machinedrum drums and a looper, a
 
 **Good to know:** Cannot be combined with dn2mk2. Whether stock OS opens Overtone projects is untested, so back up first.
 
-[repo](https://github.com/complex-ping/overtone) · [forum](https://elektronmods.com/thread-90-overtone-custom-digitone-2-firmware) · [releases](https://github.com/complex-ping/overtone/releases)
+[repo](https://github.com/complex-ping/overtone)
 
 <details><summary>Details and change log</summary>
 
@@ -182,7 +182,7 @@ Roll the dice on your Digitone II. DigiRust generates patches, kits, patterns an
 - pattern break and rhythmic gate, back to normal on release
 - phrases with their own length and clock per track
 
-[repo](https://github.com/nzimas/digirust) · [release](https://github.com/nzimas/digirust/releases/tag/v1.6.0)
+[repo](https://github.com/nzimas/digirust)
 
 <details><summary>Details and change log</summary>
 
@@ -210,7 +210,7 @@ Sometimes a mouse beats sixteen buttons. SYXGRID opens Digitone II projects in t
 
 **Good to know:** Needs a Chromium browser. Some Chrome and Edge versions on macOS have trouble receiving SysEx.
 
-[repo](https://github.com/xrcstrecords/syxgrid-digitone-ii) · [web app](https://syxgrid.xrcst.com) · [forum](https://elektronmods.com/thread-43-syxgrid-v2-a-free-editor-for-digitone-ii-projects)
+[repo](https://github.com/xrcstrecords/syxgrid-digitone-ii) · [homepage](https://syxgrid.xrcst.com)
 
 <details><summary>Details and change log</summary>
 
@@ -241,7 +241,7 @@ Can a Digitone II play samples like a Digitakt II? Here it does. This project mo
 
 **Good to know:** No ready-made firmware is offered, only recipes and builders. USB audio in the newest candidate is untested.
 
-[repo](https://github.com/armio/dn2-dt2-firmware-research) · [web app](https://armio.github.io/dn2-dt2-firmware-research/) · [recorder](https://github.com/armio/dn2-dt2-firmware-research/blob/main/docs/recorder.md) · [release](https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r012.json) · [candidate](https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r027.json)
+[repo](https://github.com/armio/dn2-dt2-firmware-research) · [homepage](https://armio.github.io/dn2-dt2-firmware-research/)
 
 <details><summary>Details and change log</summary>
 
@@ -334,7 +334,7 @@ You flash a small runtime once, then load machines, effects and tools from the c
 
 **Good to know:** The project calls itself experimental until version 1.0. On the Syntakt, only the digital side is covered.
 
-[repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/)
+[repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/)
 
 <details><summary>Details and change log</summary>
 
@@ -360,7 +360,7 @@ A piano roll for boxes that never had one. Draw your melody in the browser and s
 
 **Good to know:** The mk1 devices are only partly covered: pattern import from the Digitakt, live recording into the Digitone.
 
-[repo](https://github.com/zooloo303/digi-roll) · [web app](https://zooloo303.github.io/digi-roll/)
+[repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/)
 
 <details><summary>Details and change log</summary>
 
@@ -537,7 +537,7 @@ Probably the most ambitious Digitone II mod around. It pulls in sample machines 
 
 **Good to know:** Built on OS 1.11 only: a unit on 1.12 has to go back, and projects saved with the newer OS may not open. Several heavy voices at once can cut the sound.
 
-[repo](https://github.com/De-Pattern/dn2mk2-firmware) · [patcher web](https://de-pattern.github.io/dn2mk2/patcher.html) · [import tool web](https://de-pattern.github.io/dn2mk2/) · [version history](https://github.com/De-Pattern/dn2mk2-firmware/blob/main/FIRMWARE.md) · [safety doc](https://github.com/De-Pattern/dn2mk2-firmware/blob/main/docs/SAFETY.md)
+[repo](https://github.com/De-Pattern/dn2mk2-firmware) · [homepage](https://de-pattern.github.io/dn2mk2/patcher.html)
 
 <details><summary>Details and change log</summary>
 
@@ -665,7 +665,7 @@ Moving from a Digitone to a Digitone II? DNX takes your old projects along and c
 
 **Good to know:** Needs a Chromium browser. Close Transfer and Overbridge first.
 
-[repo](https://github.com/NoiseAndMatter/DNX) · [web app](https://noiseandmatter.github.io/DNX/) · [forum](https://elektronmods.com/mods.php?id=39)
+[repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/)
 
 <details><summary>Details and change log</summary>
 
@@ -861,7 +861,7 @@ A shelf for your Digitone II patterns. The web app fetches patterns with their k
 
 **Good to know:** Closed source.
 
-[web app](https://digitone2.morukutsu.fr/)
+[homepage](https://digitone2.morukutsu.fr/)
 
 <details><summary>Details and change log</summary>
 
@@ -938,7 +938,7 @@ The Digitone II as its own effects mixer. This fork of dn2mk2 lets you send a tr
 
 **Good to know:** For OS 1.11 only. The patcher asks for the OS files of several Elektron machines.
 
-[repo](https://github.com/marky1389/mnm-fx-and-routing-fork) · [release latest](https://github.com/marky1389/mnm-fx-and-routing-fork/releases/tag/v0.648)
+[repo](https://github.com/marky1389/mnm-fx-and-routing-fork)
 
 <details><summary>Details and change log</summary>
 

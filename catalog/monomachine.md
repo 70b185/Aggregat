@@ -8,8 +8,8 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases) |
-| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases) |
+| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
+| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **Monomodule for MPC OS** (sd88me) | emulator | - | v1.0.5 | v1.0.5 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-monomodule) |
 | **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
@@ -39,7 +39,7 @@ The Machinedrum and the Monomachine, playable in your DAW. This emulation boots 
 
 **Good to know:** You need your own OS files.
 
-[repo](https://github.com/joelanders/gearmulator-md-mm) · [homepage](https://github.com/joelanders/gearmulator-md-mm/releases)
+[repo](https://github.com/joelanders/gearmulator-md-mm)
 
 <details><summary>Details and change log</summary>
 
@@ -381,7 +381,7 @@ The legendary partner of the Machinedrum. MCL turns the MegaCommand controller i
 
 **Good to know:** Needs the MegaCommand hardware. Projects opened in the newer versions do not open in older ones.
 
-[repo](https://github.com/jmamma/MCL) · [docs](https://jmamma.github.io/MCL/) · [releases](https://github.com/jmamma/MCL/releases)
+[repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/)
 
 <details><summary>Details and change log</summary>
 

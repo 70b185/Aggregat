@@ -170,7 +170,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **Kitbasher** (mod, active, tested: partly, base OS 1.63 / X.14 / 26A09 beta / MDX X.20 B) https://github.com/etcetc000/kitbasher
 - **Machinedrum USR machines (RASP, KOOK, SMSH...)** (mod, active, tested: not-stated, base OS Machinedrum with MDX X.20) https://github.com/SamplesAndSnacks/machinedrum-rasp
 - **Machinedrum USR machines by Drelva** (mod, active, tested: unit, base OS MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed)) https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva
-- **MDX** (mod, active, tested: not-stated)
+- **MDX** (mod, active, tested: not-stated) https://github.com/jmamma/MDX
 - **murdenihcam USR machines** (mod, active, tested: not-stated, base OS MDX X.20 B) https://github.com/murdenihcam/murdenihcam-usr-machines
 
 ## Stock OS files (pin your mod to one of these SHA-256 values)

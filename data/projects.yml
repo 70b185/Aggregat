@@ -19,7 +19,10 @@
 #   devices        list of device slugs (see devices.yml); for an entry in the mods list only the devices it ships mods
 #                  for (tools or file support for other devices go into notes)
 #   repo           primary source repository (null if none known)
-#   links          other URLs: homepage / releases / forum thread
+#   links          only `homepage`: the project's current site, web app or patcher, when it has one. No older or moved
+#                  repos, mirrors, releases, guides or threads: they are in the repo. Two exceptions: `forum` when there is
+#                  no working repo (the daily check watches that thread), and another link only when it is really
+#                  needed and fits neither `repo` nor `homepage`
 #   status         unreachable (repo gone or private) | active | beta | alpha | stable | wip | pre-release | released | done | request
 #                  | unlabeled (README gives no maturity label) | unknown (could not be determined)
 #                  | dormant, inactive (the sources say work has stopped) | archived (the repo is archived on GitHub)
@@ -100,11 +103,7 @@ projects:
     repo: https://github.com/elekloader/elekloader
     license: "GPL-2.0-or-later"
     links:
-      web_app: https://irpina.github.io/elekloader/
-      releases: https://github.com/elekloader/elekloader/releases
-      shop: https://elekloader.github.io/shop/
-      shop_repo: https://github.com/elekloader/shop
-      forum: https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices
+      homepage: https://elekloader.github.io/elekloader/
     status: active
     install: "Mod Shop or builder in the browser from your stock OS file; send the .syx with Elektron Transfer like an OS update (Octatrack: the .bin from the card)"
     contains: "the mod shop (catalog.json in elekloader/shop, e2b9c04, 2026-11-19; moved out of the main repo on 2026-11-08): 208 files (mods and the cores they need) from 48 repos, each repo listed here as its own entry; base mods machine-pages (Digitakt), machines and fxkit (Digitone)"
@@ -332,8 +331,7 @@ projects:
     repo: https://github.com/repeat98/modwerk
     license: "GPL-3.0-or-later by default; backend (since 2026-10-09) and owner workflows and tools (since 2026-10-25) Elastic-2.0; SDK modules keep their own licences (MIT, GPL-2.0-or-later, GPL-2.0-only and others); GitHub shows NOASSERTION"
     links:
-      web_app: https://modwerk.app/
-      forum: https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods
+      homepage: https://modwerk.app/
     status: active
     install: "modwerk.app: flash a Modwerk base for your device as an OS update, then add modules from the site (Octatrack modules load over USB)"
     contains: "sdk modules (2026-11-08) - Rytm MKII: audio-in-fx, chorus, chromatic-aftertouch-fix, control-in-actions, ctrl-all, env-reset-amp, euclid-accents, filter-hz, flanger, live-rec-retrig-fix, loop-sync, main-rms, midi-feedback, phaser, qperf, quick-fill-trig-condition, quick-velocity-aftertouch-assign, sample-rate, silent-pad-trig, slice-loop, temp-save, velocity-humanise, wavefolder; Digitakt mk1: cc-names, cc-recall, cc-remap (2026-11-16), digichain, digieq, digihealth, digimatrix, digimono, digineighbor, digiperform, digipoly, digislicer, digisophie, digistring, digiutils, euclidean, fx-track, input-prefader, midi-expression, midi-retrig, note-accumulator, ram-machines, sample-tools; Digitone mk1: digihealth, digitables; Octatrack (octabam): airwindows-chorus, apply-scene, arp-key-locks, beat-slicer, dejavu, everb, output-matrix, playmodes, poly8, previewvol, ring-sc, stem-rec, tapehead, tiempos, vector and others; 2026-11-16: kits and midi-scenes (from octabam) added, pipo-loop (Rytm) folded into sample-rate and removed; 2026-11-17/18: Rytm MKII midi-engine; Digitakt II euclidean-scale and mute-latch (beside track-names); Octatrack vibrato (port of octabam modules/vibrato at e85f54e0); an empty sdk/analog-rytm-mki/modules/ library; 2026-11-27: Rytm MKII mono-synth; Digitakt mk1 imports ctrlall, kitab, realunits, tracksolo (FLEXMODS), dt-fm, midi-loopback and the dependency seq-events; Digitone mk1 imports digihoard, digiprism, digireel, digiswarm, digitide, digitriad, mutiny and the dependencies fxkit and seq-events; drafts combo and seq; 2026-11-27/28: withdrawn from the library (a saved set that names one still opens, the page lists what was left out): digihealth (Digitakt and Digitone), digineighbor, digislicer, digitables, the Digitone pedals digihoard, digireel, digitriad, digitide, digiprism, digiswarm with fxkit, and every Digitakt and Digitone module that came as another project's released package (digichain, digieq, digimatrix, digimono, digipoly, digiutils, digisophie, ctrlall, kitab, realunits, tracksolo, midi-loopback, dt-fm; Digitone mutiny with seq-events); the library keeps the modules built from source; 2026-11-27: Rytm MKII rave-stab; Octatrack scope and seq moved from drafts into sdk/octatrack/modules; 2026-12-03: Model:Cycles attack; Rytm MKII hh-alloy and sample-layer; Digitakt boomkick; Octatrack defrost and quick-fill-trig-condition; Analog Four MKII euclid-notes (Scale Loom)"
@@ -840,9 +838,6 @@ projects:
     devices: [digitakt, digitakt-2, digitone, digitone-2, syntakt, analog-heat]
     repo: https://github.com/mischa85/elektron-firmware-tool
     license: "MIT"
-    links:
-      forum_mod_list: https://elektronmods.com/mods.php?id=7
-      tutorial: https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack
     status: active
     base_os: any (generic .syx unpack/repack with checksum verification)
     version: null
@@ -897,8 +892,6 @@ projects:
     devices: [digitakt, digitone, model-cycles, model-samples]
     repo: https://github.com/elekloader/digiemu
     license: GPL-2.0
-    links:
-      forum: https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator
     status: stable
     base_os: "your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)"
     version: "v0.4.1 (2026-10-09)"
@@ -926,8 +919,6 @@ projects:
     devices: [digitakt]
     repo: https://github.com/irpina/digineighbor
     license: GPL-2.0
-    links:
-      forum: https://elektronmods.com/thread-21-digineighor-a-neighbor-machine-for-the-digitakt-mk1
     status: alpha
     tested: partly
     tested_note: "README: the routing has run on a unit (OS 1.54); other parts only in the emulator (read 2026-11-11)"
@@ -959,8 +950,6 @@ projects:
     devices: [digitakt]
     repo: https://github.com/soejrd/digisophie
     license: MIT
-    links:
-      news: https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/
     status: unknown
     tested: unit
     tested_note: "1.1.13 on a Digitakt mk1 by the author"
@@ -994,8 +983,6 @@ projects:
     kind: mod
     devices: [digitakt]
     repo: https://github.com/triode-the-andrewsarchus/takt1ccname
-    links:
-      forum: https://elektronmods.com/thread-66-digitakt-mk1-midi-cc-naming
     status: done
     tested: emulator
     tested_note: "README: a Unicorn emulation test suite; no hardware test stated (read 2026-11-11)"
@@ -1028,8 +1015,6 @@ projects:
     devices: [digitakt]
     repo: https://github.com/sumedho/digirequests
     license: GPL-2.0
-    links:
-      cc_names_module: https://github.com/sumedho/digirequests/tree/main/modules/cc-names
     status: unknown
     tested: not-stated
     base_os: "Digitakt mk1 OS 1.53 and 1.54"
@@ -1091,18 +1076,6 @@ projects:
     devices: [digitakt-2]
     repo: https://github.com/karigardarsson/digitakt-ii-research
     license: "MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit); qol/ (QoL runtime and builder) AGPL-3.0-or-later with digikit's NOTICE"
-    links:
-      releases: https://github.com/karigardarsson/digitakt-ii-research/releases
-      release_latest: https://github.com/karigardarsson/digitakt-ii-research/releases/tag/dt2-qol-v1.0.0
-      forum_deja_vu: https://elektronmods.com/thread-80-good-news-everyone-i-got-deja-vu-lfos-running-on-the
-      forum_waveform_zoom: https://elektronmods.com/thread-83-good-news-everyone-i-added-waveform-zoom-to-the-digitakt-ii
-      sample_editing: https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing
-      smart_slice: https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/smartslice.md
-      sample_lab: https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md
-      waveform_zoom: https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/zoom.md
-      cfade: https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/cfade.md
-      qol: https://github.com/karigardarsson/digitakt-ii-research/tree/main/qol
-      all_in_one: https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/ALL_IN_ONE_v0.3.0.md
     status: beta
     tested: unit
     tested_note: "Sample Editing Pack (2026-12-17): all 15 selections passed Windows build checks. Only the full selection matches the hardware-tested pack. Mac GUI checks passed without stock OS. QoL v1.0.0: the author tried QoL features on his Digitakt II across development builds (P-lock colours, PAGE activity, Safe Paste with Undo, STRT compare), but with no firmware hash readback, so the final outputs have no hardware record; LEDs, OLED readability, settings recall and the CHOP demo's sound are open. The emulator checked both outputs. The Sample Editing-only output is byte-identical to the pack accepted on hardware on 2026-11-05. On combined development builds the CHOP demo once played and later was silent with an empty T1 sample field (cause not stated). DV-F/DV-T run in 70b185's Digitakt II builds"
@@ -1176,8 +1149,6 @@ projects:
     devices: [digitone]
     repo: https://github.com/DigiAlchemydsp/RingTone
     license: GPL-2.0
-    links:
-      releases: https://github.com/DigiAlchemydsp/RingTone/releases
     status: wip
     tested: unit
     base_os: "Digitone mk1 / Digitone Keys OS 1.43 and 1.44"
@@ -1213,9 +1184,6 @@ projects:
     devices: [digitone-2]
     repo: https://github.com/complex-ping/overtone
     license: "AGPL-3.0-or-later"
-    links:
-      forum: https://elektronmods.com/thread-90-overtone-custom-digitone-2-firmware
-      releases: https://github.com/complex-ping/overtone/releases
     status: released
     tested: unit
     base_os: "Digitone II OS 1.12 only (patcher refuses any other file); NOT compatible with dn2mk2 (OS 1.11)"
@@ -1320,7 +1288,7 @@ projects:
     repo: https://github.com/nzimas/motorcycles
     license: MIT
     links:
-      web_patcher: https://nzimas.github.io/motorcycles/install.html
+      homepage: https://nzimas.github.io/motorcycles/install.html
     status: wip
     tested: unit
     base_os: "Model:Cycles OS 1.13"
@@ -1354,8 +1322,6 @@ projects:
     devices: [digitone-2]
     repo: https://github.com/nzimas/digirust
     license: "MIT"
-    links:
-      release: https://github.com/nzimas/digirust/releases/tag/v1.6.0
     status: beta
     tested: not-stated
     base_os: "Digitone II OS 1.12 (internal version stays 1.12)"
@@ -1401,8 +1367,7 @@ projects:
     repo: https://github.com/xrcstrecords/syxgrid-digitone-ii
     license: "AGPL-3.0"
     links:
-      web_app: https://syxgrid.xrcst.com
-      forum: https://elektronmods.com/thread-43-syxgrid-v2-a-free-editor-for-digitone-ii-projects
+      homepage: https://syxgrid.xrcst.com
     status: active
     base_os: "Digitone II OS 1.10E, 1.11 and 1.12 projects; stock firmware"
     version: v2.4
@@ -1440,10 +1405,7 @@ projects:
     repo: https://github.com/armio/dn2-dt2-firmware-research
     license: "AGPL-3.0-or-later"
     links:
-      web_app: https://armio.github.io/dn2-dt2-firmware-research/
-      recorder: https://github.com/armio/dn2-dt2-firmware-research/blob/main/docs/recorder.md
-      release: https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r012.json
-      candidate: https://github.com/armio/dn2-dt2-firmware-research/blob/main/releases/r027.json
+      homepage: https://armio.github.io/dn2-dt2-firmware-research/
     status: stable
     tested: partly
     tested_note: "README (2026-11-12): R012 confirmed on hardware; R027 owner-tested, not instrumented, USB audio untested since R023/R024 broke it (I74); R021/R022 fixes still pending hardware confirmation"
@@ -1504,15 +1466,6 @@ projects:
     devices: [syntakt]
     repo: https://github.com/karigardarsson/Synthack-OS
     license: MIT
-    links:
-      release_max: https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-v1.0
-      release_builder: https://github.com/karigardarsson/Synthack-OS/releases/tag/syntakt-max-modular-builder-rc1
-      forum_max: https://elektronmods.com/thread-81-good-news-everyone-syntakt-max-1-0-multiple-custom-firmware
-      forum_fm4: https://elektronmods.com/thread-85-good-news-everyone-sy-fm4-is-here-a-fully-modular-syntakt
-      max_guide: https://github.com/karigardarsson/karigardarsson/blob/main/syntakt.md
-      personal_qol_1_42: https://github.com/karigardarsson/karigardarsson/blob/main/syntakt-qol.md
-      personal_modular_plus: https://github.com/karigardarsson/karigardarsson/blob/main/modular-plus.md#syntakt
-      lumen_studio: https://github.com/karigardarsson/karigardarsson/blob/main/lumen.md#syntakt
     status: beta
     tested: unit
     tested_note: "README: v0.8.0, seven mods running on real hardware; every mod also tested in its emulator first (read 2026-11-11)"
@@ -1555,7 +1508,7 @@ projects:
     devices: [syntakt]
     repo: https://github.com/GHNMrec/SyntaktPerformanceMods
     links:
-      web_builder: https://ghnmrec.github.io/SyntaktPerformanceMods/
+      homepage: https://ghnmrec.github.io/SyntaktPerformanceMods/
     status: wip
     tested: partly
     tested_note: "docs/STATUS.md: the earlier JOG rounds, TEST35a, TEST36b's filter and TEST38 ran on the author's unit (TEST38's DRV label overlapped the slider); TEST38b is not yet on a unit; every part is checked in emulator tests per OS tree (read 2026-11-18)"
@@ -2127,8 +2080,7 @@ projects:
     repo: https://github.com/BlueSGL/Elek_View
     license: "GPL-3.0"
     links:
-      web_app: https://bluesgl.github.io/Elek_View/
-      forum: https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi
+      homepage: https://bluesgl.github.io/Elek_View/
     status: active
     version: "main @ 29fc485 (2026-11-02)"
     last_activity: "2026-11-02"
@@ -2256,8 +2208,7 @@ projects:
     repo: https://github.com/ElekLabs/digikit
     license: "AGPL-3.0-or-later with extra terms"
     links:
-      web_app: https://eleklabs.github.io/digikit/
-      modules: https://eleklabs.github.io/digikit/modules/
+      homepage: https://eleklabs.github.io/digikit/
     status: wip
     install: "eleklabs.github.io/digikit (Chrome or Edge): patch your own stock .syx on the Firmware page and flash it over USB once; then install modules on the Transfer page or from the desktop workbench, with no new flash"
     features:
@@ -2635,7 +2586,7 @@ projects:
     devices: [digitakt-2, digitone-2]
     repo: https://github.com/zooloo303/digi-roll
     links:
-      web_app: https://zooloo303.github.io/digi-roll/
+      homepage: https://zooloo303.github.io/digi-roll/
     status: active
     base_os: "per-device OS-build allowlist (build numbers not listed on the page)"
     version: null
@@ -3135,7 +3086,7 @@ projects:
     repo: https://github.com/sinedied/sympakt
     license: MIT
     links:
-      web_app: https://sinedied.github.io/sympakt/
+      homepage: https://sinedied.github.io/sympakt/
     status: active
     base_os: null
     version: null
@@ -3273,10 +3224,7 @@ projects:
     repo: https://github.com/De-Pattern/dn2mk2-firmware
     license: "AGPL-3.0-or-later"
     links:
-      patcher_web: https://de-pattern.github.io/dn2mk2/patcher.html
-      import_tool_web: https://de-pattern.github.io/dn2mk2/
-      version_history: https://github.com/De-Pattern/dn2mk2-firmware/blob/main/FIRMWARE.md
-      safety_doc: https://github.com/De-Pattern/dn2mk2-firmware/blob/main/docs/SAFETY.md
+      homepage: https://de-pattern.github.io/dn2mk2/patcher.html
     status: wip
     tested: emulator
     tested_note: "v1.14 gated 2026-12-21 in the build session (CLEARED TO FLASH, 85 gates, a new walk of MODULATION SETUP with broken names); nothing on hardware is proven by the gate. v1.13 gated 2026-12-20 in the build session (CLEARED TO FLASH, 85 gates); nothing on hardware is proven by the gate; PERFORM is still switched off. v1.11 and v1.12 gated on the laptop runner 2026-12-19 (CLEARED TO FLASH, 85 gates for v1.12); nothing on hardware is proven by the gate; a slide into a parked voice and SWARMER's parking are not checked yet. v1.10 gated on the laptop runner 2026-12-18 (CLEARED TO FLASH); nothing on hardware is proven by the gate. v1.06 and v1.09 gated on the laptop runner 2026-12-16 (CLEARED TO FLASH); nothing on hardware is proven by the gate. v1.04 and v1.05 gated on the laptop runner 2026-12-15 (CLEARED TO FLASH); nothing on hardware is proven by the gate. The project asks testers for DSP load readings from real units and says nobody has sent any yet (announcement, 2026-12-15). v0.95 gated 2026-12-10 (CLEARED TO FLASH), output compared sample for sample with v0.94; no unit result. Open: PERC and Monomachine glitches with lasting distortion beside a busy hat pattern or ONESHOT, reported on v0.94 (Q-D-17). v0.93 and v0.94 gated on the laptop runner 2026-12-09 (CLEARED TO FLASH), no unit result; the fade-in check has a negative control that fails on v0.93's code. v0.90 (2026-12-07), v0.91 (2026-12-08) and v0.92 (2026-12-09) gated on the laptop runner (CLEARED TO FLASH); the slice keys, the plate, the guard's reserve and the pool's give-back are proven in the emulators only, no unit result. v0.88 gated on the laptop runner 2026-12-07 (CLEARED TO FLASH); the space rules are proven in the emulator only. v0.84-t8: USB can be checked only on a unit (the gate's emulator has no USB controller); a tester reported POOL FULL in a new project on t7 (I319). v0.87 gated on the laptop runner 2026-12-06 (CLEARED TO FLASH, a new flexrestart step); the restart and one-shot fixes are proven in the emulator only. The owner decided (2026-12-05) that FLEX keeps one buffer per slot. v0.86 gated in the emulators 2026-12-05 (CLEARED TO FLASH; a new SHARC runner part holds the sample voices' cost, flexcore checks Octatrack-style one-shots and take restarts), no unit result. v0.84 and v0.85 gated in the emulators 2026-12-04 (CLEARED TO FLASH; the runner plays 44.1, 96 and 22.05 kHz previews against the model, and loads 20 samples at once); both fix bugs a tester found on a unit; no unit result for the fixes yet. v0.83 gated in the emulators 2026-12-03 (CLEARED TO FLASH; the sample link's save run reads the +Drive pool image back and compares every byte), no unit result. v0.80 and v0.81 gated in the emulator (CLEARED TO FLASH, 2026-12-02/03), no unit result. Tester reports: the working project's machines came back as FM TONE after power cycles (2026-12-01, cause open, I284); a FLEX take at GAIN 0 plays back quieter than its source (2026-12-02, O48). v0.79 gated in the emulator (CLEARED TO FLASH, 2026-12-01), no unit result. v0.76-t4 on a tester's unit (2026-12-01): stereo samples on voices 9-16 still play the left channel only (I263); the emulator cannot show it, since there a voice above 8 never reaches the track mix. v0.78 gated in the emulator (CLEARED TO FLASH, 2026-11-30), no unit result; release notes say t3 still sends voices 9-16 mono on some units. v0.77 and test build v0.76-t3 gated in the emulator (CLEARED TO FLASH, 2026-11-29/30), no unit result; testers' units showed the faults of t1 and t2 (I263). v0.76-t1 STEREO test build gated in the emulator (2026-11-28), no unit result yet. v0.76 gated in the emulator (CLEARED TO FLASH, 2026-11-26), no unit result; its 2 ms FLEX offset comes from a tester's measurements on a unit (I230). gated in the emulator (v0.48 adds a first gate step with ColdFire and DSP emulated together); units ran v0.44-v0.47: v0.44 froze (I65), BOUNCE recorded nothing or never played back (I66), a user's v0.47 dropped a sample voice block by block under load (I71); v0.48's fine controls and v0.49's FLEX are not verified on hardware (release notes); a user's old project silenced every track on v0.48 (I73, not reproduced); v0.50's track level is calibrated only in the emulator, which has no master path, and testers are asked to report the GAIN that matches; v0.51's lighter machines and v0.52's MUTE SRC are not verified on hardware (release notes); v0.53 fixes two faults a tester saw on a unit with v0.52 (BUF locks ignored, page LEDs stuck), gated in the emulator; v0.58 crashed a tester's unit in a chord MODE and was pulled (I138); v0.63's +24 dB FLEX gain was the owner's by-ear match, and a tester's measurement on v0.63 showed it 12 dB too high (I185; v0.65 uses +12); v0.64-v0.67 are gated in the emulator (CLEARED TO FLASH) with no unit result yet; v0.67's MIDI-track arp is upstream's work, tested on upstream's unit on 2026-09-17, not yet on this project's unit (FIRMWARE.md, read 2026-11-21); v0.68-v0.69 are gated in the emulator (CLEARED TO FLASH, 2026-11-21) with no unit result; v0.68 returns to +24 dB FLEX levels after the owner's measurement on v0.67, against the tester's I185 figure (O48); the DSP limit's machine weights come from the SHARC runner, not from hardware (read 2026-11-22); v0.73-t1, the first build ported to OS 1.12, passed its full gate on 1.12 and crashed a unit at start-up, pulled 2026-11-25 (I215); v0.74-v0.75 gated in the emulator with no unit result yet (read 2026-11-26)"
@@ -3742,7 +3690,7 @@ projects:
     repo: https://github.com/mzero/elk-herd
     license: "BSD-2-Clause (per other projects)"
     links:
-      web_app: https://electric.kitchen/crunch/elk-herd/
+      homepage: https://electric.kitchen/crunch/elk-herd/
     status: active
     base_os: null
     version: "3.3.7 (2026-10-09) per altstrument"
@@ -3869,8 +3817,7 @@ projects:
     repo: https://github.com/NoiseAndMatter/DNX
     license: "AGPL-3.0-or-later"
     links:
-      web_app: https://noiseandmatter.github.io/DNX/
-      forum: https://elektronmods.com/mods.php?id=39
+      homepage: https://noiseandmatter.github.io/DNX/
     status: beta
     base_os: "no OS versions stated; Digitone II product id 0x15"
     version: 0.9.0-beta.8
@@ -3956,8 +3903,6 @@ projects:
     kind: mod
     devices: [digitakt]
     repo: https://github.com/hotpatchaudio/digipools
-    links:
-      forum: https://elektronmods.com/mods.php?id=57
     status: unknown
     tested: not-stated
     base_os: "Digitakt mk1 OS 1.54"
@@ -4141,8 +4086,6 @@ projects:
     - analog-rytm
     repo: https://github.com/Iced-Cream/rytm-mods-src
     license: "GPL-2.0-only"
-    links:
-      alias: https://github.com/connorway32/rytm-mods-src
     status: active
     tested: partly
     tested_note: "README status table: 0002, 0006, 0008, 0010 and 0012-0015 hardware-verified (0003, 0004 and 0009 built; 0009's display checked on the device); 0013's bus shaper (2026-11-29) timed on a unit with a timing build and heard on it, its accuracy checked in the emulator only; 0017 and 0018, ported to OS 1.74 in Modwerk, ran on a unit 2026-11-08/09 (Modwerk runs T208, T210, T221)"
@@ -4314,8 +4257,6 @@ projects:
     - "altstrument alpha.16 notes (2026-11-20)"
     - "README, doc/md_mm_computer_keyboard.md (2026-12-08)"
     - "doc/md_mm_ram_fields.md (read 2026-12-20)"
-    links:
-      homepage: https://github.com/joelanders/gearmulator-md-mm/releases
   - id: kitbasher
     name: Kitbasher
     summary: "A browser tool that adds new sound models next to the stock machines of a Machinedrum OS you load."
@@ -4501,6 +4442,7 @@ projects:
     kind: mod
     devices:
     - machinedrum
+    repo: https://github.com/jmamma/MDX
     status: active
     tested: not-stated
     version: X.20 B (2026-10-09)
@@ -4513,8 +4455,6 @@ projects:
       - "MIDI additions"
     sources:
     - altstrument (2026-11-01)
-    links:
-      homepage: https://github.com/jmamma/MDX
   - id: murdenihcam-usr-machines
     name: murdenihcam USR machines
     summary: "User machines for the Machinedrum's MDX OS: a slicer, a time stretcher, a granulator and a modulation effect."
@@ -4591,7 +4531,6 @@ projects:
       - "modified SMP-G2 granular machine with named sample slots"
       - "Python assembler, DSP56300 simulator, MDS packager and SysEx send tools"
     links:
-      manual: https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html
       homepage: https://drelvaaudio.com/kits/machinedrum-usr/
     sources:
     - "README, usr/README.md (2026-12-03)"
@@ -4654,8 +4593,6 @@ projects:
     sources:
     - altstrument (2026-11-01)
     - "README (2026-11-11)"
-    links:
-      homepage: https://18nelli18.github.io/Modded-Cycles/
     relations:
     - {type: fork_of, id: modded-cycles, evidence: 'GitHub fork flag'}
   - id: cycles-control-all-config
@@ -5168,8 +5105,6 @@ projects:
     devices:
     - octatrack
     repo: https://github.com/emuyia/ems-octakit
-    links:
-      earlier_listed_copy: https://github.com/LyingDalai/ems-octakit
     status: active
     tested: not-stated
     base_os: 1.40C
@@ -5481,7 +5416,7 @@ projects:
     - ".github/releases/v0.7.2.md, docs/contributing/TRAPS.md, docs/firmware/PARTS.md (read 2026-12-20)"
     - "changelog.d/timer-fix.md, modules/timer-fix/README.md, changelog.d/*.md (read 2026-12-22)"
     links:
-      homepage: https://modwerk.app/
+      homepage: https://sambanks.github.io/octabam/
     relations:
     - {type: cites, id: elektron-firmware-tool, evidence: 'README credits'}
     - {type: bundles, id: ems-octakit, evidence: 'README: module table lists OCTAKIT from emuyia/ems-octakit'}
@@ -5512,8 +5447,6 @@ projects:
       distribution: download. Listed by altstrument; repo not read by us yet.'
     sources:
     - altstrument (2026-11-01)
-    links:
-      homepage: https://ticticelectro.com/2017/08/26/octachainer-v1-3/
   - id: octamax
     name: OCTAMAX
     summary: "Opt-in behaviour patches for the Octatrack MKII, such as lazy part transitions and more arpeggiator scales."
@@ -5940,8 +5873,6 @@ projects:
     base_os: "Syntakt OS 1.42 (source builds from core 2.0, 2026-11-17; the synfact.app builder asks for 1.42 since 2026-11-18); 1.41 for core 1.9.0 and older"
     links:
       homepage: https://synfact.app
-      old_release_repo: https://github.com/GSM1980/Synfact-release
-      release_copy: https://github.com/nrdsrfr/synfact-release
     last_activity: "2026-12-21"
     own_mods:
     - {name: "core-st", version: "2.13.0", path: "mods/core-st", tested: "unit", note: "2.13.0 (2026-12-03, documented 2026-12-07): host API 25 adds a MAIN pitch service (modules may edit the twelve track pitches once a block) and the resident reserve grows to 128 KiB (0x46000000-0x46020000), emulator-checked only, unit validation pending; boot refuses Microtune older than 0.4.1. 2.12.2/2.12.3 (2026-12-06): less MAIN work per block, same output, model figures only; idle bridges unlinked; resident reserve 612 bytes. 2.12.1 (2026-12-05): the boot sender fills the 96-bin waveform cache from the PCM it already sends, HZFS samples can reuse peaks from a WAV1 record in their extent's spare sectors, idle waveform reads take up to 32 KiB per call; host tests only. 2.11-2.12.0: display marks and worst MAIN/AUDIO interrupt timing, host or emulator only. 2.10.1: a project slot naming a library sample the library no longer holds stays empty at a runtime load, as at boot, instead of failing every load with AUDIO ERROR; 2.10.0: factory erase; 2.9.3 (host API 23): a modulation cache slot MSKIP can offer to POLY; 2.9.2 (host API 22): voice-group masks and signed Q16 pitch offsets at the native note pitch writes (for UNISON); 2.9.1/host API 21: Track Relation destination hooks, Sound Setup and Sound loads shared with POLY, the FX route shown for a group's master; all emulator and host tests only. 2.9.0 (host API 20): a persistence service (Kit capacity and project context, the real KitActive found through the application object, redundant global preferences for module settings); 2.8.1 (host API 19): Kit mirrors recognised without LFO3; 2.8.0: wavetables in the pool, the tempo as a hidden machine control, 16 cursor records, UI API 9; 2.7.0 (host API 18): PATTERN menu build events 16/17; all host, Unicorn and emulator only. 2.6.1 (2026-11-23): 32 modules (16 before), 32 parameter providers, a mod-info directory; older cores refuse a bank with more than 16 modules; 2.6.0 merged the MnM branch and moved the destination filter to query 36 (banks built on 2.3.x must be rebuilt); host and emulator only. 2.5.0 (chain directory version 2: the stock chain takes its per-track multimode routine from directory word 3; banks for 1.8-2.4 still work) emulator only; 2.4.0 (host API 16: shared Kit has/get/set and Kit codec notifications, FX_CV event 15 before the FX bus VCA stores) runs under comp-st 0.2.0 on the owner's unit; 2.1.2 (LFO3 labels in module-only banks) confirmed on the owner's unit; 2.1.0 (project operations), 2.1.1, 2.2 (new AUDIO layout) and 2.3 emulator and host tests only; 1.8.1 on the unit (OS 1.41); 2.0.0 is the OS 1.42 port (first local build worked on the unit, final build not on hardware); 2.0.1 streams stock samples instead of building the sample blob that overwrote the core (prototype booted on the owner's unit with 64 five-second samples); 2.0.3 routes the selected-track long-label lookup through the module parameter provider (fixes Chorus modals showing Error = value), emulator only", what: "Hook bus, SMZ4 machine banks with a safe-boot trial, long samples (HZFS)", role: helper}
@@ -8117,7 +8048,7 @@ projects:
     repo: https://github.com/trigcondition/sidecar-expander
     license: "GPL-2.0"
     links:
-      firmware_repo: https://github.com/trigcondition/sidecar-firmware
+      homepage: https://trigcondition.github.io/sidecar-expander/
     status: wip
     tested: emulator
     tested_note: "Pi 0.5.3 with Rytm firmware 0.5.3 is the tested pair (README, KNOWN-ISSUES, 2026-12-03); Pi 0.5.3 with Rytm 0.5.2 is not hardware-tested; most feature marks stay \"in testing\". Pi 0.5.2 with Rytm firmware 0.5.2 is the tested pair (the Rytm side has run on the maintainer's unit since 2026-11-26, I251); Pi 0.5.2 with Rytm 0.5.1.1 or 0.5.0 is not hardware-tested; most feature marks stay in testing (README, what-works-now, 2026-11-28)"
@@ -8287,8 +8218,7 @@ projects:
     repo: https://github.com/sd88me/mpc-vst-machinedrum
     license: "AGPL-3.0"
     links:
-      move_port: https://github.com/sd88me/schwung-machinemodule
-      monomodule_mpc: https://github.com/sd88me/mpc-vst-monomodule
+      homepage: https://sd88me.github.io/mpc-vst-plugins/
     status: active
     version: "v1.0.6 (tag, 2026-12-19): a Sounds mode tile and a Track Edit icon for MPC Plugin SDK 1.2. Before: v1.0.5 (tag, 2026-11-12)"
     last_activity: "2026-12-20"
@@ -8578,7 +8508,7 @@ projects:
     repo: https://github.com/nordseele/otype
     license: GPL-3.0
     links:
-      docs: https://nordseele.github.io/otype-docs/
+      homepage: https://nordseele.github.io/otype-docs/
     status: wip
     tested: unit
     tested_note: "README: developed on an Octatrack MKI, OS 1.40C; not tested on the MKII (read 2026-11-11)"
@@ -8840,7 +8770,7 @@ projects:
     repo: https://github.com/waftlord/mddt
     license: Apache-2.0
     links:
-      web: https://wftlrd.uk/mddt/
+      homepage: https://wftlrd.uk/mddt/
     status: active
     version: V2.0
     last_activity: '2026-01-04'
@@ -8923,8 +8853,6 @@ projects:
     - analog-rytm
     repo: https://github.com/alisomay/rytm-rs
     license: "MIT"
-    links:
-      sys_crate: https://github.com/alisomay/rytm-sys
     status: active
     base_os: Analog Rytm firmware 1.70
     last_activity: '2024-12-07'
@@ -9141,8 +9069,6 @@ projects:
     devices:
     - octatrack
     repo: https://github.com/jhw/ot-tools-io
-    links:
-      python_lib: https://github.com/jhw/octapy
     status: active
     last_activity: '2026-08-03'
     described: "2026-12-21"
@@ -9185,7 +9111,7 @@ projects:
     devices: [analog-rytm]
     repo: https://github.com/plentyofnames/plock
     links:
-      web_app: https://plentyofnam.es/plock/plock.html
+      homepage: https://plentyofnam.es/plock/plock.html
     license: "MIT (README; no licence file)"
     status: active
     base_os: "Analog Rytm OS 1.70 (per altstrument)"
@@ -9271,7 +9197,7 @@ projects:
     devices: [digitakt, digitakt-2, analog-rytm, model-samples]
     repo: https://github.com/luizvarela/elektron-sample-prep
     links:
-      web_app: https://luizvarela.github.io/elektron-sample-prep/
+      homepage: https://luizvarela.github.io/elektron-sample-prep/
     license: "MIT"
     status: inactive
     version: "main @ 9f85fc8 (2026-02-27)"
@@ -9295,7 +9221,7 @@ projects:
     devices: [digitakt-2, digitakt, analog-rytm, model-samples]
     repo: null
     links:
-      web_app: https://elekprep-transfer.vercel.app/
+      homepage: https://elekprep-transfer.vercel.app/
     license: "proprietary"
     status: unknown
     version: "ElekPrep v0.1 (page label)"
@@ -9318,7 +9244,7 @@ projects:
     devices: [digitone-2]
     repo: null
     links:
-      web_app: https://digitone2.morukutsu.fr/
+      homepage: https://digitone2.morukutsu.fr/
     license: "proprietary"
     status: unknown
     notes: >
@@ -9340,7 +9266,7 @@ projects:
     devices: [machinedrum]
     repo: null
     links:
-      web_app: https://machinedrandom.keremergener.com/
+      homepage: https://machinedrandom.keremergener.com/
     license: "proprietary"
     status: unknown
     notes: >
@@ -9360,7 +9286,7 @@ projects:
     devices: [machinedrum]
     repo: https://github.com/BartBral/MCL-Chromatic-A-tool
     links:
-      web_app: https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html
+      homepage: https://bartbral.github.io/MCL-Chromatic-A-tool/md-transfer.html
     license: "not stated"
     status: active
     version: "main @ c241980 (2026-05-21) per altstrument"
@@ -9385,7 +9311,7 @@ projects:
     devices: [machinedrum]
     repo: null
     links:
-      web_app: https://sm.fyris.me/
+      homepage: https://sm.fyris.me/
     license: "proprietary"
     status: unknown
     notes: >
@@ -9404,7 +9330,7 @@ projects:
     devices: [model-cycles]
     repo: https://github.com/tkawamu0622-cmd/model-cycles-web-editor
     links:
-      web_app: https://tkawamu0622-cmd.github.io/model-cycles-web-editor/
+      homepage: https://tkawamu0622-cmd.github.io/model-cycles-web-editor/
     license: "not stated"
     status: active
     version: "main @ 351ea86 (2026-08-25) per altstrument"
@@ -9427,7 +9353,7 @@ projects:
     devices: [model-cycles]
     repo: https://github.com/100demons/bias
     links:
-      web_patcher: https://100demons.github.io/cycles-engines/flasher/
+      homepage: https://100demons.github.io/cycles-engines/flasher/
     status: active
     tested: unit
     base_os: "Model:Cycles OS 1.13"
@@ -9628,7 +9554,7 @@ projects:
     devices: [digitakt-2]
     repo: https://github.com/Lucioic/mezclando
     links:
-      web_patcher: https://lucioic.github.io/mezclando/
+      homepage: https://lucioic.github.io/mezclando/
     status: active
     tested: not-stated
     base_os: "Digitakt II OS 1.17 only"
@@ -9986,8 +9912,6 @@ projects:
     devices: [model-samples]
     repo: https://github.com/YanHugman/hugman-ms-mods
     license: "MIT"
-    links:
-      release: https://github.com/YanHugman/hugman-ms-mods/releases/tag/v1.2
     status: released
     tested: unit
     tested_note: "README (2026-11-29): all mods, Song Chain included, tested on the author's own Model:Samples on OS 1.13; the digiemu emulator was used for testing too"
@@ -10247,7 +10171,7 @@ projects:
     devices: [machinedrum]
     repo: https://github.com/gerdtanck/WebLoader
     links:
-      homepage: https://gerdtanck.github.io/WebLoader/
+      homepage: https://minimal3734.github.io/WebLoader/
     status: wip
     tested: not-stated
     tested_note: "README: layouts checked in desktop Chrome at phone sizes; a real WebMIDI write test and a physical phone test are still outstanding; earlier hardware slot reads (MKI UW+, X.20 C) were made with a Python/RtMidi lab tool (read 2026-11-20)"
@@ -10666,7 +10590,7 @@ projects:
     devices: [model-cycles]
     repo: https://github.com/100demons/feral
     links:
-      flasher: https://100demons.github.io/cycles-engines/flasher/
+      homepage: https://100demons.github.io/cycles-engines/flasher/
     status: active
     base_os: "Model:Cycles OS 1.13"
     license: MIT
@@ -10695,7 +10619,7 @@ projects:
     devices: [model-cycles]
     repo: https://github.com/100demons/blast
     links:
-      flasher: https://100demons.github.io/cycles-engines/flasher/
+      homepage: https://100demons.github.io/cycles-engines/flasher/
     status: active
     base_os: "Model:Cycles OS 1.13"
     license: MIT
@@ -10723,7 +10647,7 @@ projects:
     devices: [model-cycles]
     repo: https://github.com/100demons/punch
     links:
-      flasher: https://100demons.github.io/cycles-engines/flasher/
+      homepage: https://100demons.github.io/cycles-engines/flasher/
     status: active
     base_os: "Model:Cycles OS 1.13"
     license: MIT
@@ -11244,8 +11168,6 @@ projects:
     kind: mod
     devices: [digitone-2]
     repo: https://github.com/marky1389/mnm-fx-and-routing-fork
-    links:
-      release_latest: https://github.com/marky1389/mnm-fx-and-routing-fork/releases/tag/v0.648
     license: "AGPL-3.0"
     status: released
     tested: "partly"
@@ -11659,8 +11581,7 @@ projects:
     repo: https://github.com/jmamma/MCL
     license: "BSD-style (LICENSE)"
     links:
-      docs: https://jmamma.github.io/MCL/
-      releases: https://github.com/jmamma/MCL/releases
+      homepage: https://jmamma.github.io/MCL/
     status: released
     version: "5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26)"
     last_activity: "2026-12-21"

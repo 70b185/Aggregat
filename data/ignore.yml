@@ -351,3 +351,14 @@ ignore:
   - TeD0R/tvai   # scripts for Tonverk project folders and local AI sample generation; Tonverk tools are not catalogued until a Tonverk mod exists (altstrument, 2026-12-20)
   - nerazin/mono4k   # a fork of MONO2K, firmware for the M-VAVE FM-1; not an Elektron device (2026-12-20)
   - kawaiipup/digitakt-m4l   # a Max for Live imitation of a Digitakt, marked discontinued by its author; talks to no device (2026-12-20)
+  # Second repos of catalogued projects, taken out of their `links` on 2026-12-22 (an entry links its current repo only)
+  - elekloader/shop   # elekloader's shop
+  - karigardarsson/karigardarsson   # guides for synthack-os and digitakt-ii-research
+  - connorway32/rytm-mods-src   # the same repo as Iced-Cream/rytm-mods-src
+  - lyingdalai/ems-octakit   # an earlier copy of emuyia/ems-octakit
+  - gsm1980/synfact-release   # an older release repo of synfact
+  - nrdsrfr/synfact-release   # a release copy of synfact
+  - trigcondition/sidecar-firmware   # older firmware releases of sidecar-expander
+  - sd88me/schwung-machinemodule   # the Ableton Move port of machinemodule-mpc
+  - alisomay/rytm-sys   # the low-level part of rytm-rs
+  - jhw/octapy   # the Python sibling of ot-tools-io

@@ -198,6 +198,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **digistring** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/Alez22/digistring
 - **Digitakt LED colours** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core 4.0.1 or later and seq-events (since 0.6); djfilter 0.6+ optional) https://github.com/ceredmeat/DIGITAKT-LED-COLORS
 - **Digitakt MK1 QoL** (mod, unlabeled, tested: not-stated, base OS Digitakt mk1 OS 1.54 with elekloader core 4.5, installed through TELOS) https://github.com/sumuglitch/digitakt-mk1-qol
+- **digitakt-mods** (mod, active, tested: not-stated, base OS Digitakt mk1 1.53/1.54, Digitakt II 1.17) https://github.com/hillzeealex/digitakt-mods
 - **DIGIWAVE (PPG-style wavetable machine)** (mod, wip, tested: unit, base OS Digitakt MKI OS 1.54; elekloader core and machine-pages 1.5 or newer) https://github.com/ceredmeat/DIGIWAVE
 - **DIRECT JUMP (Digitakt)** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54) https://github.com/ClaidArremer/digitakt-directjump
 - **DT-FM** (mod, released, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54) https://github.com/mtalikka/DT-FM

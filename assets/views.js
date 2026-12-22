@@ -171,6 +171,7 @@
       <h2 class="pj-h">${esc(p.name)}</h2>
       <p class="md-by">${esc(p.author)}${p.part_of && byId[p.part_of] ? ` · part of <a href="?p=${esc(p.part_of)}">${esc(byId[p.part_of].name)}</a>` : ""}</p>
       ${all.filter(x => x.part_of === p.id).map(x => `<p class="meta">Includes <a href="?p=${esc(x.id)}">${esc(x.name)}</a>: ${esc(x.summary)}</p>`).join("")}
+      ${all.filter(x => x.packs && D.relations.some(r => r.type === "mod_for" && r.project === x.id && r.target === p.id)).map(x => `<p class="meta">Ready packs of its mods: <a href="?p=${esc(x.id)}">${esc(x.name)}</a></p>`).join("")}
       <div class="md-foot">${devs.map(d => devTag(ctx, d.slug)).join("")}</div>
       <div class="pj-act">${p.repo ? `<a class="tu-btn" href="${esc(p.repo)}">Repository</a>` : ""}
         ${Object.entries(links).map(([k, v]) => [].concat(v).map(u => `<a class="md-x" href="${esc(u)}">${esc(k.replace(/_/g, " "))}</a>`).join(" ")).join(" ")}

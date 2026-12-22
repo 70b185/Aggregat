@@ -271,7 +271,7 @@ new = [p for p in real if p["status"] != "unverified" and found(p) > cut_new]
 
 
 def through(p):
-    return [q for q in real if q["status"] not in ("unreachable", "unverified", "request")
+    return [q for q in real if q["status"] not in ("unreachable", "unverified", "request") and not q.get("packs")
             and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or [])]
 
 
@@ -295,6 +295,12 @@ def platform_order(rows):
 
 def part(p):
     return f" <br>_part of {_pid[p['part_of']]['name']}_" if p.get("part_of") else ""
+
+
+def ready_packs(p):
+    """The entries that offer this platform's mods as ready packs (packs), named with it and not counted as its mods."""
+    qs = [q for q in real if q.get("packs") and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or [])]
+    return "".join(f" <br>_ready packs: {link(q['name'], q['repo'])}_" for q in qs)
 
 
 # catalogued projects that build on the platform's code or ship code from it, without installing through it
@@ -341,13 +347,13 @@ mods.append("\n## Loaders and platforms\n\nThese do not change the sound themsel
             "after one flash. In alphabetical order, a part of a platform right below it. The two counts are not a ranking: a platform is more than its number "
             "of mods, and the counts follow how each project is organised. *By its author* and *By others* count every "
             "mod in the device sections that installs through the platform, by who wrote it, whether it ships in the platform's "
-            "repo or in one of its own (cores and other helper modules do nothing alone and are not counted); "
+            "repo or in one of its own (cores and other helper modules do nothing alone, and ready packs hold mods that are listed already: both are not counted); "
             "*Code reused by* counts catalogued projects that build on its code or ship parts of it. "
             "*Brings* names what the platform gives beside mods, as far as our sources state it; \"-\" means we have "
             "not read it, not that there is nothing.\n")
 mods.append("| Loader / platform | Devices | How it works | Brings | By its author | By others | Code reused by | Note | Tested | Updated | Links |\n"
             "|---|---|---|---|---|---|---|---|---|---|---|")
-mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)}{part(p)} | {devs(p)} | {short(p, 150)} | {brings(p)} | {counts(p)[0]} | "
+mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)}{part(p)}{ready_packs(p)} | {devs(p)} | {short(p, 150)} | {brings(p)} | {counts(p)[0]} | "
          f"{counts(p)[1]} | {built_on[p['id']] or '-'} | {shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
          for p in platform_order(inst)]
 mods.append("\n## What is inside the collections\n\nSome entries bundle many mods or modules. These are the "

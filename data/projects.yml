@@ -46,6 +46,9 @@
 #                  `author`). The lists count a platform's mods by author: those by this person, and those by others.
 #   part_of        optional: the platform this one belongs to, when its own README says so (telos is part of elekloader).
 #                  The website and MODS.md show it together with that platform; it keeps its entry and page.
+#   packs          optional, only value true: the entry only offers other projects' mods again, as ready packs for the
+#                  platform its `mod_for` names. It is a card in the mods list and is named with that platform, but it
+#                  is not counted as one of the platform's mods. Say in `contains` which mods are in which pack.
 #   brings         loaders and platforms, optional: what the platform gives beside its mods, from a fixed list, only
 #                  what our sources state: hot-load (mods are added without a new flash) | safe-boot (the unit starts
 #                  without mods when one fails) | web-builder (builds or patches in the browser) | desktop-app |
@@ -6754,9 +6757,10 @@ projects:
 
   - id: digitakt-mods-hillzeealex
     name: digitakt-mods
-    summary: "A French-language collection of open-source Digitakt mods, checked together and offered as ready packs with a guide."
+    summary: "Ready packs of other people's open-source elekloader mods for the Digitakt and Digitakt II, with a step-by-step guide in French."
     author: hillzeealex
-    kind: tool
+    kind: mod
+    packs: true
     list: mods
     devices:
     - digitakt
@@ -6765,18 +6769,28 @@ projects:
     license: "not stated for the repo; bundled mods keep their own (licenses/: MIT, GPL-2.0-or-later)"
     status: active
     tested: not-stated
+    tested_note: "recipes/README.md: the packs passed elekloader's check against the stock OS, not a test on a unit; each mod was tested by its own author"
     base_os: Digitakt mk1 1.53/1.54, Digitakt II 1.17
     last_activity: '2026-10-29'
-    described: "2026-12-21"
-    notes: French-language collection of open-source .elemod mods for Digitakt mk1 and II, checked together and offered
-      as ready packs with a step-by-step guide. MIT. Found by GitHub search 2026-11-02; README start read.
+    described: "2026-12-22"
+    notes: "The repo holds 48 .elemod files as their authors published them (mods.json names source, licence and SHA-256 of
+      each) and no mod of its own. The user builds the OS from a pack on elekloader's web page. Beside the packs there is a
+      page that sends the finished file over Web MIDI and a script that rebuilds the Digitakt II All-in-One firmware of
+      digitakt-ii-research from its release on a Mac or Linux; that firmware does not combine with the packs. Found by GitHub search 2026-11-02."
     features:
-      - "ready-made packs of open-source Digitakt and Digitakt II mods, checked together"
-      - "step-by-step guide in French"
+      - "four ready packs for the Digitakt (OS 1.54) and one for the Digitakt II (OS 1.17)"
+      - "each pack checked with elekloader against the stock OS for overlaps and memory"
+      - "every mod as a single file too, for the Digitakt also for OS 1.53"
+      - "step-by-step guide in French, with a page that sends the file to the unit"
+    contains: "packs (recipes, 406b249, 2026-10-29) - on crack: DIGISLICER, Digi Poly, STRING, DT-FM, Digi Mono, DH-101. Max synths: the
+      same with STRING-fast in place of STRING, plus Digi Macro, NEIGHBOR, Digi Matrix, Digi Utilities, Digi EQ, digihealth, DIGISNAKE. Effects: Tone+FX, DigiFilter,
+      DIGISLICER, digihealth, Digi Matrix, Digi Utilities. OB-1 + SOPHIE: OB-1, SOPHIE, Digi Mono, DH-101, DIGISLICER, Digi Poly,
+      STRING, digihealth. PERFORM KIT (Digitakt II): perform-direct, perform-levels. Only as a single file: DIGISEQ. Each pack also holds the elekloader core and helper modules it needs"
     sources:
     - GitHub search 2026-11-02
     - README
     - "README (2026-11-11)"
+    - "README, mods.json and recipes (2026-12-22, 406b249)"
     relations:
     - {type: mod_for, id: elekloader, evidence: 'README: packs built on elekloader''s web page'}
 

@@ -43,8 +43,8 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 
 | device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Digitakt (MKI) | proven | 63 | 27 (43 %) | 8 | 11 | 17 | 3 | 2 | 0 | 1 | 0 | 0 |
-| Digitakt II | proven | 16 | 9 (56 %) | 3 | 2 | 2 | 27 | 9 | 4 | 3 | 3 | 2 |
+| Digitakt (MKI) | proven | 64 | 27 (42 %) | 8 | 11 | 18 | 3 | 2 | 0 | 1 | 0 | 0 |
+| Digitakt II | proven | 17 | 9 (53 %) | 3 | 2 | 3 | 27 | 9 | 4 | 3 | 3 | 2 |
 | Digitone (MKI) / Digitone Keys | reported | 54 | 28 (52 %) | 8 | 10 | 6 | 9 | 5 | 1 | 0 | 0 | 1 |
 | Digitone II | proven | 19 | 2 (11 %) | 7 | 3 | 5 | 81 | 13 | 29 | 4 | 5 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 28 | 11 | 8 | 4 | 2 | 1 |

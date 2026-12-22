@@ -9,10 +9,10 @@ Data last verified: 2026-12-22
 | **VERB+ (Digitakt mk1)** (JohanStache) | mod | - | 0.30; Digitakt mk1 OS 1.54 … | v0.30 | 2026-12-22 | [repo](https://github.com/JohanStache/verbplus-dt) |
 | **DELAY+ (Digitakt mk1)** (JohanStache) | mod | - | 0.31; Digitakt mk1 OS 1.54 … | v0.31 | 2026-12-22 | [repo](https://github.com/JohanStache/delayplus-dt) |
 | **MUTE+ (Digitakt mk1)** (JohanStache) | mod | - | 0.5; Digitakt mk1 OS 1.54; elekloader core 4.3 or newer | v0.5 | 2026-12-22 | [repo](https://github.com/JohanStache/muteplus-dt) |
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-12-21 | [repo](https://github.com/Iced-Cream/elkbench) |
-| **Sidecar | Expander** (trigcondition) | mod | - | Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-20 | [repo](https://github.com/trigcondition/sidecar-expander) · [firmware repo](https://github.com/trigcondition/sidecar-firmware) |
+| **Sidecar | Expander** (trigcondition) | mod | - | Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-20 | [repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/) |
 | **Digitakt Sample Manager** (junelectric) | tool | - | 1.0.1; Digitakt II OS 1.16 and Digitakt OS 1.53 (others not tested) | - | 2026-12-20 | [repo](https://github.com/junelectric/Digitakt-Sample-Manager) |
 | **taktone** (water-feature) | mod | - | Digitakt 1.53/1.54 on Digitone mk1 hardware | - | 2026-12-18 | [repo](https://github.com/water-feature/taktone) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
@@ -67,9 +67,9 @@ Data last verified: 2026-12-22
 | **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **DIGISNAKE (Digitakt)** (ClaidArremer) | mod | repo unreachable | Digitakt mk1 | - | 2026-10-27 | [repo](https://github.com/ClaidArremer/digitakt-digisnake) |
-| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) · [news](https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/) |
+| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) |
 | **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
-| **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) · [forum](https://elektronmods.com/mods.php?id=57) |
+| **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) |
 | **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
 | **ModelDigi (Model D oscillators)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.54 (FAST AUDIO on) | modeldigi-v0.1 | 2026-10-23 | [repo](https://github.com/simonjohansson/ModelDigi) |
 | **digislicer** (pina (irpina)) | mod | - | 2.5; Digitakt mk1 OS 1.53 and 1.54 | v2.5 | 2026-10-20 | [repo](https://github.com/irpina/digislicer) |
@@ -79,21 +79,21 @@ Data last verified: 2026-12-22
 | **Request: additional sequencer pages for DN1/DT1** (ChopChop) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1) |
 | **Request: DT MIDI retrigger** (TGN) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-82-dt-midi-retrigger) |
 | **TRIG pages** (digitaktplus) | mod | - | Digitakt mk1 OS 1.53 | - | 2026-10-17 | [repo](https://github.com/digitaktplus/trig-pages) |
-| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) · [forum](https://elektronmods.com/thread-66-digitakt-mk1-midi-cc-naming) |
-| **digirequests (Digitakt request mods)** (sumedho) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) · [cc names module](https://github.com/sumedho/digirequests/tree/main/modules/cc-names) |
+| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) |
+| **digirequests (Digitakt request mods)** (sumedho) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) |
 | **Digitakt Pattern Editor (JUCE)** (mk3stn3r) | editor | - | Digitakt MKI … | - | 2026-10-16 | [repo](https://github.com/mk3stn3r/digitaktEditor) |
 | **digihealth** (pina (irpina)) | mod | - | v1.1.1; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
-| **Digineighbor (NEIGHBOR machine)** (pina (irpina)) | mod | - | 0.7; Digitakt mk1 1.53, 1.54 | v0.6 | 2026-10-09 | [repo](https://github.com/irpina/digineighbor) · [forum](https://elektronmods.com/thread-21-digineighor-a-neighbor-machine-for-the-digitakt-mk1) |
-| **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [web app](https://electric.kitchen/crunch/elk-herd/) |
+| **Digineighbor (NEIGHBOR machine)** (pina (irpina)) | mod | - | 0.7; Digitakt mk1 1.53, 1.54 | v0.6 | 2026-10-09 | [repo](https://github.com/irpina/digineighbor) |
+| **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/) |
 | **Digidrum** (soejrd) | mod | repo unreachable | v0.4.1-alpha.1; Digitakt mk1 OS 1.53 | - | 2026-10-06 | [repo](https://github.com/soejrd/digidrum) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
-| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **rouletrro (Digitakt MK1 emulator in Rust)** (Ondrysak) | emulator | - | Digitakt OS 1.53 only | - | 2026-10-01 | [repo](https://github.com/Ondrysak/rouletrro) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **digitakt-reorder** (daguilarc) | tool | - | - | - | 2026-08-19 | [repo](https://github.com/daguilarc/digitakt_reorder) |
-| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
+| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
 | **dtdump** (droelfdroelf) | tool | repo archived | - | - | 2024-09-20 | [repo](https://github.com/droelfdroelf/dtdump) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
 | **digi1_mods** (gdeo607) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | - | [repo](https://github.com/gdeo607/digi1_mods) |
@@ -101,7 +101,7 @@ Data last verified: 2026-12-22
 | **digirta** (Alez22) | mod | - | 0.3.0; Digitakt mk1 OS 1.53 only | - | - | [repo](https://github.com/Alez22/digirta) |
 | **screendump** (jakobbak) | tool | - | no firmware change needed; Digitakt only (--instrument dt) | - | - | [repo](https://github.com/jakobbak/screendump) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
-| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [web app](https://elekprep-transfer.vercel.app/) |
+| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
 
 ## Details
@@ -119,7 +119,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -152,7 +152,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -179,7 +179,7 @@ Before anybody can mod a firmware, somebody has to open the box. This small comm
 - unpacks and repacks OS files
 - covers the Digi boxes, Syntakt and all Analog Heat versions
 
-[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+[repo](https://github.com/mischa85/elektron-firmware-tool)
 
 <details><summary>Details and change log</summary>
 
@@ -231,7 +231,7 @@ Try a mod before it goes anywhere near your hardware. digiemu runs the real oper
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
 
-[repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator)
+[repo](https://github.com/elekloader/digiemu)
 
 <details><summary>Details and change log</summary>
 
@@ -260,7 +260,7 @@ Octatrack users know the trick: one track listens to another and adds its own ef
 - pitch shift of ±24 semitones that follows notes
 - bit reduction and extra gain up to +31.5 dB
 
-[repo](https://github.com/irpina/digineighbor) · [forum](https://elektronmods.com/thread-21-digineighor-a-neighbor-machine-for-the-digitakt-mk1)
+[repo](https://github.com/irpina/digineighbor)
 
 <details><summary>Details and change log</summary>
 
@@ -292,7 +292,7 @@ Hard, shiny, rubbery percussion in the spirit of its namesake. SOPHIE is a synth
 
 **4** Models
 
-[repo](https://github.com/soejrd/digisophie) · [news](https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/)
+[repo](https://github.com/soejrd/digisophie)
 
 <details><summary>Details and change log</summary>
 
@@ -324,7 +324,7 @@ _Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21)_
 
 **Good to know:** You choose the word list when you build the mod. An early report said names were lost after a restart; we have not seen a fix confirmed.
 
-[repo](https://github.com/triode-the-andrewsarchus/takt1ccname) · [forum](https://elektronmods.com/thread-66-digitakt-mk1-midi-cc-naming)
+[repo](https://github.com/triode-the-andrewsarchus/takt1ccname)
 
 <details><summary>Details and change log</summary>
 
@@ -354,7 +354,7 @@ What happens when somebody reads the wish threads and simply starts building. Th
 
 **Good to know:** The CC names module reportedly has memory problems.
 
-[repo](https://github.com/sumedho/digirequests) · [cc names module](https://github.com/sumedho/digirequests/tree/main/modules/cc-names)
+[repo](https://github.com/sumedho/digirequests)
 
 <details><summary>Details and change log</summary>
 
@@ -941,7 +941,7 @@ The tidy-up tool every Digitakt owner eventually needs. Drag patterns, samples a
 
 **Good to know:** Development has moved away from GitHub. The author rejects AI-generated issues and pull requests.
 
-[repo](https://github.com/mzero/elk-herd) · [web app](https://electric.kitchen/crunch/elk-herd/)
+[repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/)
 
 <details><summary>Details and change log</summary>
 
@@ -984,7 +984,7 @@ A whole sample pool under your fingers. With the POOL machine, every key in the 
 - each key plays another sample slot
 - recorded trigs keep their sample as a lock
 
-[repo](https://github.com/hotpatchaudio/digipools) · [forum](https://elektronmods.com/mods.php?id=57)
+[repo](https://github.com/hotpatchaudio/digipools)
 
 <details><summary>Details and change log</summary>
 
@@ -1582,7 +1582,7 @@ A Raspberry Pi strapped to the Analog Rytm. Sidecar adds polyphonic digital voic
 
 **Good to know:** You need a Raspberry Pi 4B or 5 and a patched Rytm OS. Analog Four support is experimental.
 
-[repo](https://github.com/trigcondition/sidecar-expander) · [firmware repo](https://github.com/trigcondition/sidecar-firmware)
+[repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/)
 
 <details><summary>Details and change log</summary>
 
@@ -1662,7 +1662,7 @@ Clean samples before they reach the box. ElekPrep trims without clicks, converts
 - converts to 48 kHz, 16 bit
 - works out loop lengths from tempo and steps
 
-[repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/)
+[repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/)
 
 <details><summary>Details and change log</summary>
 
@@ -1685,7 +1685,7 @@ Prepare a sample and send it to the +Drive from the same browser tab. It covers 
 
 **Good to know:** Closed source, and the author is not named.
 
-[web app](https://elekprep-transfer.vercel.app/)
+[homepage](https://elekprep-transfer.vercel.app/)
 
 <details><summary>Details and change log</summary>
 

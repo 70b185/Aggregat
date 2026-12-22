@@ -8,10 +8,10 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **octabam** (Sam Banks, Contributors credited per module) | mod | - | 1.40C | v0.7.2 | 2026-12-22 | [repo](https://github.com/sambanks/octabam) · [homepage](https://modwerk.app/) |
+| **octabam** (Sam Banks, Contributors credited per module) | mod | - | 1.40C | v0.7.2 | 2026-12-22 | [repo](https://github.com/sambanks/octabam) · [homepage](https://sambanks.github.io/octabam/) |
 | **Ghostbreak** (pmsorhaindo) | tool | - | Octatrack MKII OS 1.40C | - | 2026-12-22 | [repo](https://github.com/pmsorhaindo/ghostbreak) |
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **Octatrack Manager** (David Ferlay) | tool | - | v0.52.1; Projects saved on OS 1.40 or later | v0.52.1 | 2026-12-21 | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
 | **OT Kyoti FW** (Zac Kyoti) | mod | - | 1.40C | ref/sp12-midside-vem7 | 2026-12-19 | [repo](https://github.com/Zac-Kyoti/octatrack-kyoti-fw) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
@@ -34,7 +34,7 @@ Data last verified: 2026-12-22
 | **Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)** (radiohagen) | mod | - | Octatrack OS 1.40C via octabam | - | 2026-10-31 | [repo](https://github.com/radiohagen/octatrack-modules) |
 | **ReBirth to Octatrack** (alexandrubelc) | tool | - | Octatrack with octabam GARDEN36 or later | - | 2026-10-29 | [repo](https://github.com/alexandrubelc/rebirth2octatrack) |
 | **TrackPatterns** (pgstath) | mod | - | 0.1.0 experimental; Octatrack OS 1.40C (octabam / Modwerk module) | v0.1.0 | 2026-10-23 | [repo](https://github.com/pgstath/TrackPatterns) |
-| **OType** (nordseele) | mod | - | Octatrack firmware (custom; see docs) | - | 2026-10-22 | [repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/) |
+| **OType** (nordseele) | mod | - | Octatrack firmware (custom; see docs) | - | 2026-10-22 | [repo](https://github.com/nordseele/otype) · [homepage](https://nordseele.github.io/otype-docs/) |
 | **OctaDraw** (nordseele) | tool | - | - | v0.13 | 2026-10-21 | [repo](https://github.com/nordseele/octadraw) |
 | **midisc** (bkkbrls-del) | mod | - | MIDISC2.2; 1.40C | 1.40MIDISC | 2026-10-15 | [repo](https://github.com/bkkbrls-del/midisc) |
 | **octalab** (nordseele) | research | - | 1.40C | - | 2026-10-08 | [repo](https://github.com/nordseele/octalab) |
@@ -43,11 +43,11 @@ Data last verified: 2026-12-22
 | **midisc-patcher** (bkkbrls-del) | tool | - | 1.40C | - | 2026-09-18 | [repo](https://github.com/bkkbrls-del/midisc-patcher) |
 | **midisc (1.40MSC)** (sambanks) | mod | - | Octatrack MK1/MK2 OS 1.40C | octabam-gas-1.40MSC | 2026-09-12 | [repo](https://github.com/sambanks/midisc) |
 | **octa-bt-pt** (bryantysinger) | mod | - | Octatrack OS 1.40C only (hash-checked) | - | 2026-08-23 | [repo](https://github.com/bryantysinger/octa-bt-pt) |
-| **OctaChainer 2** (Kai Drange) | tool | - | v2.0.0 | v2.0.0 | 2026-08-05 | [repo](https://github.com/KaiDrange/OctaChainer2) · [homepage](https://ticticelectro.com/2017/08/26/octachainer-v1-3/) |
-| **ot-tools-io** (jhw) | library | - | - | - | 2026-08-03 | [repo](https://github.com/jhw/ot-tools-io) · [python lib](https://github.com/jhw/octapy) |
+| **OctaChainer 2** (Kai Drange) | tool | - | v2.0.0 | v2.0.0 | 2026-08-05 | [repo](https://github.com/KaiDrange/OctaChainer2) |
+| **ot-tools-io** (jhw) | library | - | - | - | 2026-08-03 | [repo](https://github.com/jhw/ot-tools-io) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
 | **OctaLib** (snugsound) | tool | - | - | 0.1.1.0 | 2025-02-28 | [repo](https://github.com/snugsound/OctaLib) |
-| **ems-octakit** (June Kiff (emuyia)) | mod | - | 1.40C | - | - | [repo](https://github.com/emuyia/ems-octakit) · [earlier listed copy](https://github.com/LyingDalai/ems-octakit) |
+| **ems-octakit** (June Kiff (emuyia)) | mod | - | 1.40C | - | - | [repo](https://github.com/emuyia/ems-octakit) |
 | **Octaplay** (devilfish707) | mod | - | 1.40C | - | - | [repo](https://github.com/devilfish707/Octaplay) |
 | **octemu** (Mark Roberts (markandrus)) | emulator | - | 1.40C | - | - | [repo](https://github.com/markandrus/octemu) |
 | **ot-dpo-4ms-ensemble-folding-acid-style** (seren-a) | mod | unverified entry | - | - | - | [repo](https://github.com/seren-a/ot-dpo-4ms-ensemble-folding-acid-style) |
@@ -69,7 +69,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -102,7 +102,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -131,7 +131,7 @@ Octatrack parts have confused people since day one. Octakit replaces them with k
 
 **256** Kits per project
 
-[repo](https://github.com/emuyia/ems-octakit) · [earlier listed copy](https://github.com/LyingDalai/ems-octakit)
+[repo](https://github.com/emuyia/ems-octakit)
 
 <details><summary>Details and change log</summary>
 
@@ -228,7 +228,7 @@ A modular construction kit for the Octatrack. Tick the pieces you want in the br
 - USB audio and MIDI
 - fixes for stock bugs
 
-[repo](https://github.com/sambanks/octabam) · [homepage](https://modwerk.app/)
+[repo](https://github.com/sambanks/octabam) · [homepage](https://sambanks.github.io/octabam/)
 
 <details><summary>Details and change log</summary>
 
@@ -256,7 +256,7 @@ Feed it a folder of hits and you get one long file with the slices already set. 
 - writes the matching slice file
 - app and VST3
 
-[repo](https://github.com/KaiDrange/OctaChainer2) · [homepage](https://ticticelectro.com/2017/08/26/octachainer-v1-3/)
+[repo](https://github.com/KaiDrange/OctaChainer2)
 
 <details><summary>Details and change log</summary>
 
@@ -596,7 +596,7 @@ Program your Octatrack. OType runs little scripts from the card that can touch a
 - save the current take as a WAV and load audio files
 - live scripts on clock, note, CC and trig events
 
-[repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/)
+[repo](https://github.com/nordseele/otype) · [homepage](https://nordseele.github.io/otype-docs/)
 
 <details><summary>Details and change log</summary>
 
@@ -909,7 +909,7 @@ The plumbing for Octatrack software in Rust: it reads and writes the machine's p
 
 **Good to know:** Development happens on GitLab.
 
-[repo](https://github.com/jhw/ot-tools-io) · [python lib](https://github.com/jhw/octapy)
+[repo](https://github.com/jhw/ot-tools-io)
 
 <details><summary>Details and change log</summary>
 

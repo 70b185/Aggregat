@@ -6,8 +6,8 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-12-21 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **digitone-harness** (EnigmaCurry) | tool | - | - | - | 2026-12-19 | [repo](https://github.com/EnigmaCurry/digitone-harness) |
 | **taktone** (water-feature) | mod | - | Digitakt 1.53/1.54 on Digitone mk1 hardware | - | 2026-12-18 | [repo](https://github.com/water-feature/taktone) |
@@ -22,7 +22,7 @@ Data last verified: 2026-12-22
 | **digipivi** (Dracyr (pv)) | mod | - | v0.13; Digitone mk1 and Keys OS 1.44 | v0.13 | 2026-12-10 | [repo](https://github.com/Dracyr/digipivi) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **ESOTERIKA (four Digitone voices)** (DigiAlchemydsp) | mod | - | v1.4; Digitone mk1 / Keys OS 1.44 | v1.4 | 2026-12-04 | [repo](https://github.com/DigiAlchemydsp/ESOTERIKA) |
-| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8; no OS versions stated; Digitone II product id 0x15 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [web app](https://noiseandmatter.github.io/DNX/) · [forum](https://elektronmods.com/mods.php?id=39) |
+| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8; no OS versions stated; Digitone II product id 0x15 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/) |
 | **Digitone Multitrack Sequencer** (morriess) | mod | - | 0.2.0; Digitone mk1 / Keys OS 1.44 … | - | 2026-12-01 | [repo](https://github.com/morriess/Digitone-Multitrack-Sequencer) |
 | **Digitone Drum Mode** (morriess) | mod | - | Digitone mk1 / Keys OS 1.44 … | v0.10.6 | 2026-11-30 | [repo](https://github.com/morriess/Digitone-Drum-Mode) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
@@ -31,7 +31,7 @@ Data last verified: 2026-12-22
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **GESTALT (Digitone)** (ClaidArremer) | mod | - | 5.2; Digitone mk1 / Keys OS 1.44 | - | 2026-11-13 | [repo](https://github.com/ClaidArremer/digitone-gestalt) |
 | **Flex+ (FlexBus machine)** (DigiAlchemydsp) | mod | - | 1.1; Digitone mk1 / Keys OS 1.44 | v1.1 | 2026-11-10 | [repo](https://github.com/DigiAlchemydsp/Flex-Plus) |
-| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | 2.0o; Digitone mk1 / Digitone Keys OS 1.43 and 1.44 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) · [releases](https://github.com/DigiAlchemydsp/RingTone/releases) |
+| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | 2.0o; Digitone mk1 / Digitone Keys OS 1.43 and 1.44 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) |
 | **MUTINY (modular sequencers for Digitone mk1)** (mbaumannn) | mod | - | v0.2.1; Digitone mk1 OS 1.44 | v0.2.1 | 2026-11-08 | [repo](https://github.com/mbaumannn/mutiny) |
 | **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1; Digitone mk1 / Keys | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
 | **SEND FX (Digitone mk1)** (irpina) | mod | - | Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-11-07 | [repo](https://github.com/irpina/digisendfx) |
@@ -70,8 +70,8 @@ Data last verified: 2026-12-22
 | **DigiAlchemy GamePack Vol.1** (DigiAlchemydsp) | mod | - | Digitone mk1 / Keys OS 1.43 | v0.21 | 2026-10-14 | [repo](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) |
 | **Digisophie-DN (SOPHIE for the Digitone)** (x2k77m1 (port); soejrd (Digisophie)) | mod | repo unreachable | 0.1h; Digitone mk1 / Keys OS 1.43 and 1.44 | 0.1h | 2026-10-14 | [repo](https://github.com/x2k77m1/digisophie-dn) |
 | **digitables** (pina (irpina)) | mod | - | 1.4; Digitone mk1 OS 1.43 and 1.44 | v1.3 | 2026-10-07 | [repo](https://github.com/irpina/digitables) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
-| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
@@ -97,7 +97,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -130,7 +130,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -157,7 +157,7 @@ Before anybody can mod a firmware, somebody has to open the box. This small comm
 - unpacks and repacks OS files
 - covers the Digi boxes, Syntakt and all Analog Heat versions
 
-[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+[repo](https://github.com/mischa85/elektron-firmware-tool)
 
 <details><summary>Details and change log</summary>
 
@@ -209,7 +209,7 @@ Try a mod before it goes anywhere near your hardware. digiemu runs the real oper
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
 
-[repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator)
+[repo](https://github.com/elekloader/digiemu)
 
 <details><summary>Details and change log</summary>
 
@@ -241,7 +241,7 @@ One page that turns a polite Digitone mix into something else. RingTone puts a r
 
 **Good to know:** The same author's Tone+FX is the newer version of this idea.
 
-[repo](https://github.com/DigiAlchemydsp/RingTone) · [releases](https://github.com/DigiAlchemydsp/RingTone/releases)
+[repo](https://github.com/DigiAlchemydsp/RingTone)
 
 <details><summary>Details and change log</summary>
 
@@ -619,7 +619,7 @@ Moving from a Digitone to a Digitone II? DNX takes your old projects along and c
 
 **Good to know:** Needs a Chromium browser. Close Transfer and Overbridge first.
 
-[repo](https://github.com/NoiseAndMatter/DNX) · [web app](https://noiseandmatter.github.io/DNX/) · [forum](https://elektronmods.com/mods.php?id=39)
+[repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/)
 
 <details><summary>Details and change log</summary>
 

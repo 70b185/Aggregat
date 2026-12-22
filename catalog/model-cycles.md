@@ -8,8 +8,8 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
 | **Cycles Studio** (barlasardic) | emulator | - | Model:Cycles OS 1.13 only | - | 2026-12-18 | [repo](https://github.com/barlasardic/cycles-studio) |
 | **Modded Cycles Techno Edition** (mbreilly (m_reilly)) | mod | - | v1.24; Model:Cycles OS 1.13 | v1.24 | 2026-12-15 | [repo](https://github.com/mbreilly/Modded_cycles_techno_edition) |
@@ -21,12 +21,12 @@ Data last verified: 2026-12-22
 | **Supermodel REDUX** (AveyCole) | mod | - | V942; Model:Cycles OS 1.13 | v963 | 2026-11-17 | [repo](https://github.com/AveyCole/Supermodel-REDUX) |
 | **Cycles Mod Standard** (durchgemacht) | research | - | draft 0.9; Model:Cycles OS 1.13 | - | 2026-11-12 | [repo](https://github.com/durchgemacht/cycles-mod-standard) |
 | **CyclesEmu (Model:Cycles engine as plug-ins)** (Jackherz) | tool | - | - | v1.0 | 2026-11-10 | [repo](https://github.com/Jackherz/model-cycles-plugin) |
-| **FERAL (nine noisy models)** (100demons) | mod | - | Model:Cycles OS 1.13 | v9.0 | 2026-11-07 | [repo](https://github.com/100demons/feral) · [flasher](https://100demons.github.io/cycles-engines/flasher/) |
-| **BLAST (OPL2-style FM)** (100demons) | mod | - | Model:Cycles OS 1.13 | v3.0 | 2026-11-07 | [repo](https://github.com/100demons/blast) · [flasher](https://100demons.github.io/cycles-engines/flasher/) |
-| **PUNCH (OPL2-style FM percussion)** (100demons) | mod | - | Model:Cycles OS 1.13 | v1.0 | 2026-11-07 | [repo](https://github.com/100demons/punch) · [flasher](https://100demons.github.io/cycles-engines/flasher/) |
-| **Motor:Cycles (rhythmic-noise firmware)** (nzimas) | mod | - | v1.0.0-rc18; Model:Cycles OS 1.13 | v1.0.0-rc18 | 2026-11-03 | [repo](https://github.com/nzimas/motorcycles) · [web patcher](https://nzimas.github.io/motorcycles/install.html) |
-| **BIAS (six-oscillator percussion machine)** (100demons) | mod | - | Model:Cycles OS 1.13 | - | 2026-11-03 | [repo](https://github.com/100demons/bias) · [web patcher](https://100demons.github.io/cycles-engines/flasher/) |
-| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi) |
+| **FERAL (nine noisy models)** (100demons) | mod | - | Model:Cycles OS 1.13 | v9.0 | 2026-11-07 | [repo](https://github.com/100demons/feral) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
+| **BLAST (OPL2-style FM)** (100demons) | mod | - | Model:Cycles OS 1.13 | v3.0 | 2026-11-07 | [repo](https://github.com/100demons/blast) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
+| **PUNCH (OPL2-style FM percussion)** (100demons) | mod | - | Model:Cycles OS 1.13 | v1.0 | 2026-11-07 | [repo](https://github.com/100demons/punch) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
+| **Motor:Cycles (rhythmic-noise firmware)** (nzimas) | mod | - | v1.0.0-rc18; Model:Cycles OS 1.13 | v1.0.0-rc18 | 2026-11-03 | [repo](https://github.com/nzimas/motorcycles) · [homepage](https://nzimas.github.io/motorcycles/install.html) |
+| **BIAS (six-oscillator percussion machine)** (100demons) | mod | - | Model:Cycles OS 1.13 | - | 2026-11-03 | [repo](https://github.com/100demons/bias) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
+| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
 | **Cycles One-Shot** (durchgemacht) | mod | repo unreachable | v0.18; 1.13 | v0.15 | 2026-11-02 | [repo](https://github.com/durchgemacht/cycles-one-shot) |
 | **Vladiktron Spoke** (imaf6971) | emulator | - | v0.1.0; 1.13 | v0.1.0 | 2026-10-30 | [repo](https://github.com/imaf6971/vladiktron-spoke) |
 | **Cycles Engines** (100demons) | loader | - | Model:Cycles OS 1.13 only | phase-5 | 2026-10-30 | [repo](https://github.com/100demons/cycles-engines) |
@@ -40,11 +40,11 @@ Data last verified: 2026-12-22
 | **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
 | **Elektron-Model-Machinedrum** (Talachan12) | mod | - | Model:Cycles OS 1.13 … | - | 2026-10-12 | [repo](https://github.com/Talachan12/Elektron-Model-Machinedrum) |
 | **elektron-model-tweaks** (drumkilla) | mod | - | v2.1.0; 1.13 | v2.1.0 | 2026-10-11 | [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/) |
-| **Chord Keys** (Nico Heuser) | mod | - | 1.13 | - | 2026-10-07 | [repo](https://github.com/byNicoHeuser/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
+| **Chord Keys** (Nico Heuser) | mod | - | 1.13 | - | 2026-10-07 | [repo](https://github.com/byNicoHeuser/Modded-Cycles) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
 | **Model-TG** (TinyGregAudio) | mod | - | v1.1.0; 1.13 | v1.1.0 | 2026-10-02 | [repo](https://github.com/TinyGregAudio/Model-TG) |
 | **CyclesBridge** (robertfrombadlistener) | tool | - | - | - | 2026-10-01 | [repo](https://github.com/robertfrombadlistener/CyclesBridge) |
-| **Model:Cycles Web Editor** (tkawamu0622-cmd) | editor | - | - | - | 2026-08-25 | [repo](https://github.com/tkawamu0622-cmd/model-cycles-web-editor) · [web app](https://tkawamu0622-cmd.github.io/model-cycles-web-editor/) |
+| **Model:Cycles Web Editor** (tkawamu0622-cmd) | editor | - | - | - | 2026-08-25 | [repo](https://github.com/tkawamu0622-cmd/model-cycles-web-editor) · [homepage](https://tkawamu0622-cmd.github.io/model-cycles-web-editor/) |
 | **Model:Cycles .mcpst format notes** (kg4zow) | research | - | - | - | 2022-04-12 | [repo](https://github.com/kg4zow/model-cycles) |
 | **plaits-on-models** (DMDaudio) | mod | - | 1.13 | - | - | [repo](https://github.com/DMDaudio/plaits-on-models) |
 | **ms-multi-output** (Scott Metoyer) | mod | - | 1.13 | - | - | [repo](https://github.com/scottmetoyer/ms-multi-output) |
@@ -66,7 +66,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -99,7 +99,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -127,7 +127,7 @@ Try a mod before it goes anywhere near your hardware. digiemu runs the real oper
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
 
-[repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator)
+[repo](https://github.com/elekloader/digiemu)
 
 <details><summary>Details and change log</summary>
 
@@ -159,7 +159,7 @@ A Model:Cycles that writes its own rhythmic noise. Hold a step and the box gener
 
 **about 30** Sound recipes · **7** Kick types
 
-[repo](https://github.com/nzimas/motorcycles) · [web patcher](https://nzimas.github.io/motorcycles/install.html)
+[repo](https://github.com/nzimas/motorcycles) · [homepage](https://nzimas.github.io/motorcycles/install.html)
 
 <details><summary>Details and change log</summary>
 
@@ -186,7 +186,7 @@ Your device's small screen, large in a browser tab. Useful for streams, tutorial
 
 **Good to know:** No other program may use the device's MIDI port at the same time.
 
-[repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi)
+[repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/)
 
 <details><summary>Details and change log</summary>
 
@@ -280,7 +280,7 @@ Chords without music theory homework. The trig keys of the Model:Cycles become a
 - arpeggiator and Syntakt engines
 - separate USB audio for every track
 
-[repo](https://github.com/byNicoHeuser/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/)
+[repo](https://github.com/byNicoHeuser/Modded-Cycles)
 
 <details><summary>Details and change log</summary>
 
@@ -802,7 +802,7 @@ A piano roll for the smallest FM box. Draw the melody in the browser, set the pa
 - piano roll and sequencer in the browser
 - works with stock firmware
 
-[repo](https://github.com/tkawamu0622-cmd/model-cycles-web-editor) · [web app](https://tkawamu0622-cmd.github.io/model-cycles-web-editor/)
+[repo](https://github.com/tkawamu0622-cmd/model-cycles-web-editor) · [homepage](https://tkawamu0622-cmd.github.io/model-cycles-web-editor/)
 
 <details><summary>Details and change log</summary>
 
@@ -828,7 +828,7 @@ Fat, folded percussion for the Model:Cycles. BIAS stacks six oscillators, bends 
 
 **Good to know:** Hungry for processing power, and it does not combine with every effect package of model27.
 
-[repo](https://github.com/100demons/bias) · [web patcher](https://100demons.github.io/cycles-engines/flasher/)
+[repo](https://github.com/100demons/bias) · [homepage](https://100demons.github.io/cycles-engines/flasher/)
 
 <details><summary>Details and change log</summary>
 
@@ -888,7 +888,7 @@ Nine ways to misbehave. FERAL is a noise machine for the Model:Cycles with two m
 
 **9** Models
 
-[repo](https://github.com/100demons/feral) · [flasher](https://100demons.github.io/cycles-engines/flasher/)
+[repo](https://github.com/100demons/feral) · [homepage](https://100demons.github.io/cycles-engines/flasher/)
 
 <details><summary>Details and change log</summary>
 
@@ -915,7 +915,7 @@ The sound of nineties game music. BLAST gives the Model:Cycles fourteen melodic 
 
 **14** Models
 
-[repo](https://github.com/100demons/blast) · [flasher](https://100demons.github.io/cycles-engines/flasher/)
+[repo](https://github.com/100demons/blast) · [homepage](https://100demons.github.io/cycles-engines/flasher/)
 
 <details><summary>Details and change log</summary>
 
@@ -942,7 +942,7 @@ Percussion from the sound card era. PUNCH packs twelve FM drums with a proper DO
 
 **12** Engines
 
-[repo](https://github.com/100demons/punch) · [flasher](https://100demons.github.io/cycles-engines/flasher/)
+[repo](https://github.com/100demons/punch) · [homepage](https://100demons.github.io/cycles-engines/flasher/)
 
 <details><summary>Details and change log</summary>
 

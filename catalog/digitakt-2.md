@@ -6,15 +6,15 @@ Data last verified: 2026-12-22
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/) |
-| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices) |
-| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods) |
+| **digikit** (Em D (ElekLabs)) | loader | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 | - | 2026-12-22 | [repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/) |
+| **elekloader** (pina (irpina)) | loader | - | Digitakt mk1 1.53/1.54 … | voices-ar2-v0.1 | 2026-12-21 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2026-12-21 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **sample-shepherd** (julesyoungberg) | tool | - | - | - | 2026-12-21 | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **Advanced Sequencer (Digitakt II)** (tnecul) | mod | - | Digitakt II OS 1.17 with elekloader core-dt2 1.2 | v0.2.2-experimental | 2026-12-21 | [repo](https://github.com/tnecul/dt2-advanced-sequencer) |
 | **Digitakt Sample Manager** (junelectric) | tool | - | 1.0.1; Digitakt II OS 1.16 and Digitakt OS 1.53 (others not tested) | - | 2026-12-20 | [repo](https://github.com/junelectric/Digitakt-Sample-Manager) |
 | **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | - | v0.7.1; stock Digitakt II (no OS version named) | v0.7.1 | 2026-12-19 | [repo](https://github.com/sasha-ilatovskii/greipr) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.7; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.4.2 | 2026-12-18 | [repo](https://github.com/elekloader/telos) |
-| **Digitakt II Sample Editing Pack, QoL and All-in-One** (kariGardarsson) | mod | - | Digitakt II OS 1.17 (1.16 for legacy Deja Vu only) | v1.0.0-macos-preview | 2026-12-17 | [repo](https://github.com/karigardarsson/digitakt-ii-research) · [releases](https://github.com/karigardarsson/digitakt-ii-research/releases) · [release latest](https://github.com/karigardarsson/digitakt-ii-research/releases/tag/dt2-qol-v1.0.0) · [forum deja vu](https://elektronmods.com/thread-80-good-news-everyone-i-got-deja-vu-lfos-running-on-the) · [forum waveform zoom](https://elektronmods.com/thread-83-good-news-everyone-i-added-waveform-zoom-to-the-digitakt-ii) · [sample editing](https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing) · [smart slice](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/smartslice.md) · [sample lab](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md) · [waveform zoom](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/zoom.md) · [cfade](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/cfade.md) · [qol](https://github.com/karigardarsson/digitakt-ii-research/tree/main/qol) · [all in one](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/ALL_IN_ONE_v0.3.0.md) |
+| **Digitakt II Sample Editing Pack, QoL and All-in-One** (kariGardarsson) | mod | - | Digitakt II OS 1.17 (1.16 for legacy Deja Vu only) | v1.0.0-macos-preview | 2026-12-17 | [repo](https://github.com/karigardarsson/digitakt-ii-research) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **digi-roll-studio** (zooloo303) | editor | - | build 0.6.1.9; hardware-verified 2026-11-23: Digitakt II 1.17 | v0.6.1 | 2026-12-11 | [repo](https://github.com/zooloo303/digi-roll-studio) |
 | **Digitakt II advanced-sequencer patcher (EN9T)** (tnecul) | mod | repo unreachable | Digitakt II OS 1.17 (stock file SHA-256 26c22f66...) | - | 2026-12-09 | [repo](https://github.com/tnecul/dt2-advanced-sequencer-patcher) |
@@ -33,8 +33,8 @@ Data last verified: 2026-12-22
 | **digimod (Digitakt II mod builder)** (endlea) | loader | - | 0.2.0; Digitakt II OS 1.16 | 0.2.0 | 2026-11-07 | [repo](https://github.com/endlea/digimod) |
 | **Elektron Project Companion** (Claptom-music) | tool | - | - | - | 2026-11-07 | [repo](https://github.com/Claptom-music/elektron-project-companion) |
 | **macro-mode (digi_macro)** (toonst) | mod | - | Digitakt II OS 1.17 or Digitone II OS 1.12 … | - | 2026-11-05 | [repo](https://github.com/toonst/digi_macro) |
-| **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) | mod | - | Digitakt II OS 1.17 only | v1.0.0 | 2026-11-04 | [repo](https://github.com/Lucioic/mezclando) · [web patcher](https://lucioic.github.io/mezclando/) |
-| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi) |
+| **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) | mod | - | Digitakt II OS 1.17 only | v1.0.0 | 2026-11-04 | [repo](https://github.com/Lucioic/mezclando) · [homepage](https://lucioic.github.io/mezclando/) |
+| **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Frame Lab (keyframer-lab)** (heavylight-industries) | tool | - | - | - | 2026-10-27 | [repo](https://github.com/heavylight-industries/keyframer-lab) |
@@ -42,21 +42,21 @@ Data last verified: 2026-12-22
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
 | **Elektron Emu (joshklomp)** (joshklomp) | emulator | - | user-supplied OS files | - | 2026-10-17 | [repo](https://github.com/joshklomp/emu-elektron) |
 | **dt_song_mgmt** (zhelnov) | tool | - | Digitakt II project files | - | 2026-10-14 | [repo](https://github.com/zhelnov/dt_song_mgmt) |
-| **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [web app](https://electric.kitchen/crunch/elk-herd/) |
+| **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/) |
 | **Digitakt II reverse-engineering knowledge base** (Fadedlimes) | research | - | Digitakt II OS 1.17 | - | 2026-10-07 | [repo](https://github.com/Fadedlimes/My-personal-Digitakt-II-reverse-engeneering-knowledge-base) |
-| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Digitakt II splash screens** (octplane) | mod | - | Digitakt II OS 1.16 | - | 2026-09-25 | [repo](https://github.com/octplane/digitakt-ii-splash-screens) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **digitakt-ii-firmware-research** (lalzart) | research | - | Digitakt II OS 1.15C | - | 2026-08-16 | [repo](https://github.com/lalzart/digitakt-ii-firmware-research-public) |
-| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
+| **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **digi-roll** (zooloo303) | editor | - | per-device OS-build allowlist | v1.0.0 | - | [repo](https://github.com/zooloo303/digi-roll) · [web app](https://zooloo303.github.io/digi-roll/) |
+| **digi-roll** (zooloo303) | editor | - | per-device OS-build allowlist | v1.0.0 | - | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
 | **digitakt2-perform** (toonst) | mod | - | v1.0; Digitakt II OS 1.17 (1.18+ would need addresses found again) | v1.0 | - | [repo](https://github.com/toonst/digitakt2-perform) |
 | **DigiSplash-II** (Fadedlimes) | mod | - | Digitakt II OS 1.17; host Linux/macOS with Python 3.9+ | - | - | [repo](https://github.com/Fadedlimes/digisplash-ii) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **digitakt-midi-mcp** (feamster) | tool | - | Digitakt II … | - | - | [repo](https://github.com/feamster/digitakt-midi-mcp) |
 | **dt2-capicola (Capicola time stretch for STRETCH/REPITCH/SLICE/GRID)** (hy3na-k1ng) | mod | repo unreachable | Digitakt II (version in the vendored README) | - | - | [repo](https://github.com/hy3na-k1ng/dt2-capicola) |
-| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [web app](https://elekprep-transfer.vercel.app/) |
+| **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
 | **selache (SHARC+ toolchain)** (js216 (ElekLabs keeps a fork)) | tool | unverified entry | - | - | - | [repo](https://github.com/js216/selache) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
 
@@ -75,7 +75,7 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 
 **Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
-[repo](https://github.com/elekloader/elekloader) · [web app](https://irpina.github.io/elekloader/) · [releases](https://github.com/elekloader/elekloader/releases) · [shop](https://elekloader.github.io/shop/) · [shop repo](https://github.com/elekloader/shop) · [forum](https://elektronmods.com/thread-30-elekloader-a-mod-loader-for-elektron-devices)
+[repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
@@ -108,7 +108,7 @@ Once an Octatrack-only project called Octamod, now a workshop for half the Elekt
 
 **Good to know:** The project is on hiatus with minimal support, but builds and downloads still work.
 
-[repo](https://github.com/repeat98/modwerk) · [web app](https://modwerk.app/) · [forum](https://elektronmods.com/thread-36-octamod-app-central-hub-for-all-octatrack-mods)
+[repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -135,7 +135,7 @@ Before anybody can mod a firmware, somebody has to open the box. This small comm
 - unpacks and repacks OS files
 - covers the Digi boxes, Syntakt and all Analog Heat versions
 
-[repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack)
+[repo](https://github.com/mischa85/elektron-firmware-tool)
 
 <details><summary>Details and change log</summary>
 
@@ -192,7 +192,7 @@ Sample editing on the Digitakt II, the way you wish it had shipped. Take the pac
 
 **Good to know:** Always start from the stock OS file, not from an already modded one. Plaits can click in the All-in-One beta.
 
-[repo](https://github.com/karigardarsson/digitakt-ii-research) · [releases](https://github.com/karigardarsson/digitakt-ii-research/releases) · [release latest](https://github.com/karigardarsson/digitakt-ii-research/releases/tag/dt2-qol-v1.0.0) · [forum deja vu](https://elektronmods.com/thread-80-good-news-everyone-i-got-deja-vu-lfos-running-on-the) · [forum waveform zoom](https://elektronmods.com/thread-83-good-news-everyone-i-added-waveform-zoom-to-the-digitakt-ii) · [sample editing](https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing) · [smart slice](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/smartslice.md) · [sample lab](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md) · [waveform zoom](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/zoom.md) · [cfade](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/cfade.md) · [qol](https://github.com/karigardarsson/digitakt-ii-research/tree/main/qol) · [all in one](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/ALL_IN_ONE_v0.3.0.md)
+[repo](https://github.com/karigardarsson/digitakt-ii-research)
 
 <details><summary>Details and change log</summary>
 
@@ -239,7 +239,7 @@ Your device's small screen, large in a browser tab. Useful for streams, tutorial
 
 **Good to know:** No other program may use the device's MIDI port at the same time.
 
-[repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi)
+[repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/)
 
 <details><summary>Details and change log</summary>
 
@@ -267,7 +267,7 @@ You flash a small runtime once, then load machines, effects and tools from the c
 
 **Good to know:** The project calls itself experimental until version 1.0. On the Syntakt, only the digital side is covered.
 
-[repo](https://github.com/ElekLabs/digikit) · [web app](https://eleklabs.github.io/digikit/) · [modules](https://eleklabs.github.io/digikit/modules/)
+[repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/)
 
 <details><summary>Details and change log</summary>
 
@@ -315,7 +315,7 @@ A piano roll for boxes that never had one. Draw your melody in the browser and s
 
 **Good to know:** The mk1 devices are only partly covered: pattern import from the Digitakt, live recording into the Digitone.
 
-[repo](https://github.com/zooloo303/digi-roll) · [web app](https://zooloo303.github.io/digi-roll/)
+[repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/)
 
 <details><summary>Details and change log</summary>
 
@@ -756,7 +756,7 @@ The tidy-up tool every Digitakt owner eventually needs. Drag patterns, samples a
 
 **Good to know:** Development has moved away from GitHub. The author rejects AI-generated issues and pull requests.
 
-[repo](https://github.com/mzero/elk-herd) · [web app](https://electric.kitchen/crunch/elk-herd/)
+[repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/)
 
 <details><summary>Details and change log</summary>
 
@@ -1063,7 +1063,7 @@ Clean samples before they reach the box. ElekPrep trims without clicks, converts
 - converts to 48 kHz, 16 bit
 - works out loop lengths from tempo and steps
 
-[repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/)
+[repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/)
 
 <details><summary>Details and change log</summary>
 
@@ -1086,7 +1086,7 @@ Prepare a sample and send it to the +Drive from the same browser tab. It covers 
 
 **Good to know:** Closed source, and the author is not named.
 
-[web app](https://elekprep-transfer.vercel.app/)
+[homepage](https://elekprep-transfer.vercel.app/)
 
 <details><summary>Details and change log</summary>
 
@@ -1111,7 +1111,7 @@ Mix two patterns like two records. Mezclando puts a second pattern next to the o
 
 **Good to know:** The stock SONG functions move to key combinations.
 
-[repo](https://github.com/Lucioic/mezclando) · [web patcher](https://lucioic.github.io/mezclando/)
+[repo](https://github.com/Lucioic/mezclando) · [homepage](https://lucioic.github.io/mezclando/)
 
 <details><summary>Details and change log</summary>
 

@@ -142,6 +142,7 @@
         <p>${esc(p.summary || short(p.notes, feats(p).length ? 130 : 190))}</p>
         ${feats(p).length ? `<ul class="md-feat">${feats(p).slice(0, 4).map(f => `<li>${esc(f)}</li>`).join("")}${feats(p).length > 4
           ? `<li class="md-more"><a href="?p=${esc(p.id)}">${feats(p).length - 4} more</a></li>` : ""}</ul>` : ""}
+        ${parts(D, p.id).map(q => `<p class="md-note">with <a href="?p=${esc(q.id)}">${esc(q.name)}</a></p>`).join("")}
         ${p.contains ? `<details><summary>What is inside</summary><div>${esc(p.contains)}</div></details>` : ""}
         <div class="md-foot">${devs(p)}<span class="md-via">via ${esc(via(p))}</span></div>
         ${os ? `<div class="md-os">${esc(os)}</div>` : ""}

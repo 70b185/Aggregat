@@ -248,6 +248,7 @@ def links2(p):
 
 def mrow(p, show_dev=False):
     st = f" <br>_{shown_status(p)}_" if shown_status(p) and p["status"] not in ("unverified", "unreachable") else ""
+    st += "".join(f" <br>_patcher: {link(q['name'], q['repo'])}_" for q in patchers if q["part_of"] == p["id"])
     dv = f" | {devs(p)}" if show_dev else ""
     # the feature list (read from the README) says what a mod does better than the first sentence of our notes
     what = cut("; ".join(p["features"]), 320) if p.get("features") else short(p, 150)
@@ -258,8 +259,11 @@ def mrow(p, show_dev=False):
 MHEAD = "| Mod | What it does | Install via | Needs OS | Tested | Updated | Links |\n|---|---|---|---|---|---|---|"
 inst = [p for p in bylist["mods"] if p["kind"] == "loader" or p.get("list") == "mods" and p["kind"] == "tool"]
 inst += [p for p in projects if p.get("own_mods") and p not in inst]   # platforms with mods of their own, from any list
+# a patcher that only builds one mod (part_of that mod) is named in the mod's row, not among the platforms
+patchers = [p for p in inst if p.get("part_of") and p["part_of"] not in {q["id"] for q in inst}]
+inst = [p for p in inst if p not in patchers]
 # a platform's own mods (own_mods) are listed as mods of their devices, installed via the platform
-real = [p for p in bylist["mods"] if p not in inst] + [r for p in inst for r in own_rows(p)]
+real = [p for p in bylist["mods"] if p not in inst and p not in patchers] + [r for p in inst for r in own_rows(p)]
 # the mods of a platform have rows of their own, so the platform is no collection
 colls = [p for p in bylist["mods"] if p.get("contains") and not p.get("own_mods")]
 by_upd = lambda rows: sorted(rows, key=updated, reverse=True)

@@ -45,7 +45,8 @@
 #   made_by        loaders and platforms, optional: every name the platform's own author goes by (default: the first name in
 #                  `author`). The lists count a platform's mods by author: those by this person, and those by others.
 #   part_of        optional: the platform this one belongs to, when its own README says so (telos is part of elekloader).
-#                  The website and MODS.md show it together with that platform; it keeps its entry and page.
+#                  The website and MODS.md show it together with that platform; it keeps its entry and page. Also for a
+#                  patcher that only builds one mod: it names that mod, and is shown on the mod's card, not as a loader.
 #   packs          optional, only value true: the entry only offers other projects' mods again, as ready packs for the
 #                  platform its `mod_for` names. It is a card in the mods list and is named with that platform, but it
 #                  is not counted as one of the platform's mods. Say in `contains` which mods are in which pack.
@@ -4918,29 +4919,32 @@ projects:
     - "README (2026-11-11)"
   - id: midisc-patcher
     name: midisc-patcher
-    summary: "A browser patcher that builds the Octatrack OS with MIDI scene locks from your own OS 1.40C file."
+    summary: "A browser patcher for the midisc mod: it builds an older version of the Octatrack OS with MIDI scene locks from your own OS 1.40C file."
     author: bkkbrls-del
     kind: tool
-    brings: [web-builder]
+    part_of: midisc
     list: mods
     devices:
     - octatrack
     repo: https://github.com/bkkbrls-del/midisc-patcher
     license: "not stated"
-    status: active
+    status: unlabeled
     tested: not-stated
     base_os: 1.40C
     version: main @ 1ce2245 (2026-09-18)
     last_activity: '2026-09-18'
-    described: "2026-12-21"
-    notes: 'Browser patcher for the frozen 1.40MIDISC8.1 Octatrack OS (MIDI scene locks) from your OS 1.40C file.
-      Licence: unspecified; distribution: patch-your-own. Listed by altstrument.'
+    described: "2026-12-22"
+    notes: "2026-12-22: the live page that both READMEs link (bkkbrls-del.github.io/midisc-patcher) did not load. The page's files are in
+      the repo, and a local copy opens in a browser; we did not build an OS with it. It holds one fixed build,
+      1.40MIDISC8.1; midisc itself went on to MIDISC2.2 (2026-10-15), which is built with that repo's Python script. The page
+      warns of unfinished work, crashes and data loss. Listed by altstrument."
     features:
       - "builds the 1.40MIDISC8.1 OS (MIDI scene locks) from your own OS 1.40C"
       - "runs entirely in the browser"
     sources:
     - altstrument (2026-11-01)
     - "README (2026-11-11)"
+    - "README, index.html and patcher.js (2026-12-22, 1ce2245)"
     relations:
     - {type: builds_on, id: midisc, evidence: 'README: patcher for the 1.40MIDISC build'}
   - id: midisc
@@ -4956,16 +4960,19 @@ projects:
     tested: not-stated
     base_os: 1.40C
     version: "MIDISC2.2 (2026-10-15)"
-    last_activity: '2026-10-08'
-    described: "2026-12-21"
-    notes: 'MIDI scene locks for Octatrack OS 1.40C. Licence: MIT; distribution: patch-your-own. Listed by altstrument;
-      README read 2026-11-11.'
+    last_activity: '2026-10-15'
+    described: "2026-12-22"
+    install: "octabam, Modwerk or its own Python build script"
+    notes: 'MIDI scene locks for Octatrack OS 1.40C. The repo ships no firmware: its script fetches the stock OS, checks it and
+      writes the card file. The browser patcher midisc-patcher builds only the older 1.40MIDISC8.1. octabam and Modwerk carry
+      MIDI scene locks after this mod as modules of their own. Listed by altstrument.'
     features:
       - "MIDI scene locks"
     sources:
     - altstrument (2026-11-01)
     - "README (2026-11-11)"
     - "README (2026-12-21)"
+    - "README and docs (2026-12-22, 09f0e67)"
     relations:
     - {type: mod_for, id: octabam, evidence: 'README: built as octabam modules / with the octabam remixer'}
     - {type: mod_for, id: modwerk, evidence: 'modwerk own_mods: ships it as its Octatrack module "MIDI Scenes"'}

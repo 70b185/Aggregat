@@ -110,11 +110,12 @@
       return [own ? `${own} by ${makers(l)[0]}` : "", ms.length - own ? `${ms.length - own} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
     const tileBrings = l => list(l.brings).map(b => BRINGS[b] || b).join(" · ");
     // the picker lists platforms with catalogued mods for the chosen devices; the chosen one always stays visible,
-    // so a device filter can never hide the way back. Platforms whose mods are not catalogued one by one get a line.
+    // so a device filter can never hide the way back. Platforms whose mods are not catalogued one by one get tiles of their own below.
     // a part of a platform (part_of) has no tile of its own: it is named on the platform's
     const ls = loaders.filter(l => l.id === S.via || !l.part_of && (loaderCount(l.id) && ctx.devOk(list(l.devices))))
       .sort((a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"}));   // by name: the counts are no ranking
-    const quiet = loaders.filter(l => !l.part_of && !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)));
+    const quiet = loaders.filter(l => !l.part_of && !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)))
+      .sort((a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"}));
     const devSummary = l => { const ds = list(l.devices).map(d => (ctx.devName[d] || d).replace(/ \(.*\)$/, ""));
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
     const nHelp = S.via ? own(byId[S.via]).filter(isHelper).length : 0;
@@ -160,8 +161,11 @@
           <b>${esc(short(l.name, 48))}</b><span>${tileCount(l)} · ${esc(devSummary(l))}</span>${tileBrings(l) ? `<span>${esc(tileBrings(l))}</span>` : ""}${parts(D, l.id).map(q =>
             `<span>with <b>${esc(q.name.replace(/\s*\(.*\)$/, ""))}</b>: ${esc(tileBrings(q))}</span>`).join("")}</button>`).join("")}
       </div>
-      ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}
-        (their mods are not catalogued one by one; see each page)</p>` : ""}
+      ${quiet.length ? `<h2 class="md-h">More loaders and patchers <span>each opens its own page; we list no separate mods for them</span></h2>
+      <div class="md-loaders md-more-ld">
+        ${quiet.map(l => `<a class="md-ld" href="?p=${esc(l.id)}">
+          <b>${esc(l.name.replace(/\s*\(.*\)$/, ""))}</b><span>${esc(devSummary(l))}${tileBrings(l) ? ` · ${esc(tileBrings(l))}` : ""}</span><span>${esc(l.summary || short(l.notes, 140))}</span></a>`).join("")}
+      </div>` : ""}
       <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length} shown${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
       ${S.via ? parts(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> is part of ${esc(byId[S.via].name)}: ${esc(q.summary)}</p>`).join("") : ""}
       <div class="md-grid">${rows.map(card).join("") || `<div class="empty">${S.via && ctx.devs.length

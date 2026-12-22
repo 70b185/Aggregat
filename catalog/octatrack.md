@@ -36,7 +36,7 @@ Data last verified: 2026-12-21
 | **TrackPatterns** (pgstath) | mod | - | 0.1.0 experimental, tested on one MKII; Octatrack OS 1.40C (octabam / Modwerk module) | v0.1.0 | 2026-10-23 | [repo](https://github.com/pgstath/TrackPatterns) |
 | **OType** (nordseele) | mod | - | Octatrack firmware (custom; see docs) | - | 2026-10-22 | [repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/) |
 | **OctaDraw** (nordseele) | tool | - | - | v0.13 | 2026-10-21 | [repo](https://github.com/nordseele/octadraw) |
-| **midisc** (bkkbrls-del) | mod | - | MIDISC2.2 (2026-10-15); 1.40C | 1.40MIDISC | 2026-10-08 | [repo](https://github.com/bkkbrls-del/midisc) |
+| **midisc** (bkkbrls-del) | mod | - | MIDISC2.2 (2026-10-15); 1.40C | 1.40MIDISC | 2026-10-15 | [repo](https://github.com/bkkbrls-del/midisc) |
 | **octalab** (nordseele) | research | - | 1.40C | - | 2026-10-08 | [repo](https://github.com/nordseele/octalab) |
 | **octa-panel** (Tim Hastie) | emulator | - | octatrick-2.9 (2026-09-29); 1.40C | octatrick-2.9 | 2026-09-29 | [repo](https://github.com/timhastie/octa-panel) |
 | **PassOS** (theremoteviewer) | mod | - | v1.0 (2026-09-28); 1.40C | v1.0 | 2026-09-28 | [repo](https://github.com/theremoteviewer/octa-passos) |
@@ -88,23 +88,23 @@ _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
 ### midisc-patcher
 
-**A browser patcher that builds the Octatrack OS with MIDI scene locks from your own OS 1.40C file.**
+**A browser patcher for the midisc mod: it builds an older version of the Octatrack OS with MIDI scene locks from your own OS 1.40C file.**
 
-Browser patcher for the frozen 1.40MIDISC8.1 Octatrack OS (MIDI scene locks) from your OS 1.40C file. Licence: unspecified; distribution: patch-your-own. Listed by altstrument.
+2026-12-22: the live page that both READMEs link (bkkbrls-del.github.io/midisc-patcher) did not load. The page's files are in the repo, and a local copy opens in a browser; we did not build an OS with it. It holds one fixed build, 1.40MIDISC8.1; midisc itself went on to MIDISC2.2 (2026-10-15), which is built with that repo's Python script. The page warns of unfinished work, crashes and data loss. Listed by altstrument.
 
 _Related: builds on `midisc` (README: patcher for the 1.40MIDISC build) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README, index.html and patcher.js (2026-12-22, 1ce2245)_
 
 ### midisc
 
 **MIDI scene locks for the Octatrack.**
 
-MIDI scene locks for Octatrack OS 1.40C. Licence: MIT; distribution: patch-your-own. Listed by altstrument; README read 2026-11-11.
+MIDI scene locks for Octatrack OS 1.40C. The repo ships no firmware: its script fetches the stock OS, checks it and writes the card file. The browser patcher midisc-patcher builds only the older 1.40MIDISC8.1. octabam and Modwerk carry MIDI scene locks after this mod as modules of their own. Listed by altstrument.
 
 _Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer); mod for `modwerk` (modwerk own_mods: ships it as its Octatrack module "MIDI Scenes") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21), README and docs (2026-12-22, 09f0e67)_
 
 ### octa-panel
 

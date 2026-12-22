@@ -24,33 +24,22 @@
   const lib = p => { try { const l = JSON.parse(p.library || "{}"); return l.modules ? l : null; } catch (e) { return null; } };
   // what the mod does, in a few points read from its README (projects.yml features), stored as a JSON list
   const feats = p => { try { return JSON.parse(p.features || "[]"); } catch (e) { return []; } };
-  const TESTED = {"unit": "yes, on a unit", "partly": "partly", "emulator": "emulator only", "not-stated": "not stated"};
-  const T_ORDER = ["unit", "partly", "emulator", "not-stated"];
-  // a platform's own mods become ONE mod card "<platform> mods" installed via it (one entry per repo, like every
-  // other collection); each mod is listed under "What is inside". scripts/build.py builds catalog/MODS.md the same way.
+  const TESTED = {"unit": "tested on a unit", "partly": "partly tested on a unit", "emulator": "emulator only", "not-stated": "tests not stated"};
+  const isHelper = m => m.role === "helper";
+  const shortAuthor = a => String(a || "").split(/\s*[(;]/)[0];
+  // a platform's own mods are one card each, installed via it. Left out: helper modules (cores, hook buses), named on
+  // the platform's page, and mods that are catalogue entries themselves (own_entry). scripts/build.py does the same.
   function ownMods(D) {
-    const order = (D.devices || []).map(d => d.slug), dn = Object.fromEntries((D.devices || []).map(d => [d.slug, d.name.replace(/ \(.*\)$/, "")]));
-    return D.projects.filter(p => own(p).length).map(p => {
-      const ms = own(p), pdev = list(p.devices), mdev = m => m.devices || pdev;
-      let devs = order.filter(d => ms.some(m => mdev(m).includes(d))); if (!devs.length) devs = pdev;
-      const label = m => m.name + (m.author && m.author !== p.author ? ` (${m.author})` : "");
-      const body = devs.length > 1 && ms.some(m => m.devices)
-        ? devs.map(d => `${dn[d] || d}: ${ms.filter(m => mdev(m).includes(d)).map(label).join(", ")}`).join("; ")
-        : ms.map(label).join(", ");
-      const ts = Object.fromEntries(T_ORDER.map(t => [t, ms.filter(m => (m.tested || "not-stated") === t).map(m => m.name)]));
-      const used = T_ORDER.filter(t => ts[t].length);
-      const tested = used.length === 1 ? used[0] : ts.unit.length || ts.partly.length ? "partly" : ts.emulator.length ? "emulator" : "not-stated";
-      return {id: `${p.id}--own`, name: p.name.replace(/\s*\(.*\)$/, "") + " mods", author: p.author, kind: "mod", list: "mods",
-        devices: devs.join(","), status: p.status, notes: `${ms.length} ${lib(p) ? `listed here (${lib(p).modules} in its library; drafts count extra)` : "mods of its own"}: ${body}`, tested,
-        tested_note: used.length === 1 ? "" : used.map(t => `${TESTED[t]}: ${ts[t].join(", ")}`).join("; "),
-        contains: ms.map(m => `${m.name}${m.version ? " " + m.version : ""}: ${m.what} [${TESTED[m.tested] || "not stated"}${m.access === "beta" ? "; closed beta" : ""}]`).join("; "),
-        base_os: "", last_activity: p.last_activity, pushed: p.pushed, first_seen: p.first_seen, links: "{}",
-        repo: p.repo, platform: p.id};
-    });
+    return D.projects.filter(p => own(p).length).flatMap(p => own(p).filter(m => !isHelper(m) && !m.own_entry).map(m => ({
+      id: `${p.id}:${m.path || m.name}`, name: m.name, author: m.author || shortAuthor(p.author), kind: "mod", list: "mods",
+      devices: (m.devices || list(p.devices)).join(","), status: p.status, summary: m.what, notes: "", version: m.version,
+      tested: m.tested, access: m.access, origin: m.origin, last_activity: m.updated || "", first_seen: m.first_seen || "",
+      base_os: "", links: "{}", platform: p.id,
+      repo: m.path && /^https:\/\/github\.com\//.test(p.repo || "") ? `${p.repo}/tree/HEAD/${m.path}` : p.repo})));
   }
 
-  // The one list of mods every view counts from (mods tab, device bar): catalogue mods plus one card per
-  // platform's own mods, without loaders; unreachable repos and unverified leads only when asked for.
+  // The one list of mods every view counts from (mods tab, device bar): catalogue mods plus one card for
+  // each mod a platform ships itself, without loaders; unreachable repos and unverified leads only when asked for.
   const HIDDEN = ["unreachable", "unverified", "request"];
   const SHOWN_STATUS = {unreachable: "repo unreachable", archived: "repo archived", unverified: "unverified lead", request: "request"};
   function catalogue(D, withHidden) {
@@ -76,7 +65,7 @@
   function filtered(D, words) {
     const hosts = hostsOf(D), via = viaOf(D);
     let rows = catalogue(D, S.all);
-    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.summary, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
+    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.origin, p.summary, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
       .join(" ").toLowerCase().includes(w)));
     if (S.via) rows = rows.filter(p => (hosts[p.id] || []).includes(S.via));
     return rows;
@@ -104,14 +93,14 @@
     };
     rows = rows.slice().sort(SORT[S.sort]);
     const nNew = catalogue(D, false).filter(p => found(p) > cutNew).length;
-    const total = catalogue(D, S.all).length;
+    const total = catalogue(D, S.all).length, nOwn = catalogue(D, S.all).filter(p => p.platform).length;
 
     const loaderCount = id => catalogue(D, S.all).filter(p => (hosts[p.id] || []).includes(id)).length;
     // what a tile says: the platform's own mods and the catalogued projects by others, never one bare number
     const othersCount = id => catalogue(D, S.all).filter(p => !p.platform && (hosts[p.id] || []).includes(id)).length;
     const BRINGS = {"hot-load": "no new flash per mod", "safe-boot": "safe boot", "web-builder": "browser builder", "desktop-app": "desktop app",
       "emulator": "emulator", "sdk": "SDK", "tests": "tests", "profiling": "profiling"};   // long labels: scripts/build.py
-    const tileCount = l => { const o = Math.max(lib(l) ? lib(l).modules : 0, own(l).length), x = othersCount(l.id);
+    const tileCount = l => { const o = Math.max(lib(l) ? lib(l).modules : 0, own(l).length) - own(l).filter(isHelper).length, x = othersCount(l.id);
       return [o ? `${o} own` : "", x ? `${x} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
     const tileBrings = l => list(l.brings).map(b => BRINGS[b] || b).join(" · ");
     // the picker lists platforms with catalogued mods for the chosen devices; the chosen one always stays visible,
@@ -121,6 +110,7 @@
     const quiet = loaders.filter(l => !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)));
     const devSummary = l => { const ds = list(l.devices).map(d => (ctx.devName[d] || d).replace(/ \(.*\)$/, ""));
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
+    const nHelp = S.via ? own(byId[S.via]).filter(isHelper).length : 0;
     const shownDate = p => S.sort === "found" ? found(p) : updated(p);
     const dateTitle = S.sort === "found" ? "added to Aggregat" : "last update (release, forum post or push)";
 
@@ -129,12 +119,15 @@
       const isNew = p.status !== "unverified" && found(p) > cutNew;
       // maturity words (wip, beta, stable...) are the authors' own and not checkable: only checkable facts are shown
       const st = SHOWN_STATUS[p.status] && p.status !== "unverified" ? `<span class="md-st">${SHOWN_STATUS[p.status]}</span>` : "";
-      const os = p.base_os ? short(p.base_os, 70) : "";
+      // a platform's mod: its own version and test state, and where it comes from; the OS is the platform's
+      const os = p.platform ? [p.version ? `version ${p.version}` : "", TESTED[p.tested] || "tests not stated", p.access === "beta" ? "closed beta" : ""].filter(Boolean).join(" · ")
+        : p.base_os ? short(p.base_os, 70) : "";
+      const from = p.platform && p.origin && byId[p.origin] ? ` · from <a href="?p=${esc(p.origin)}">${esc(byId[p.origin].name.replace(/\s*\(.*\)$/, ""))}</a>` : "";
       return `<article style="--dc:var(--c-${esc(list(p.devices)[0] || "")})" class="md-card md-k-${esc(p.kind)}${["unreachable", "unverified"].includes(p.status) ? " md-dim" : ""}">
         <div class="md-top">${isNew ? `<span class="md-new">new</span>` : ""}${p.status === "unverified" ? `<span class="md-st">unverified lead</span>` : st}
           <a class="md-perma" href="?p=${esc(p.platform || p.id)}" title="Page of this entry, with a link you can share">details</a><span class="md-date" title="${dateTitle}">${esc(shownDate(p) || "")}</span></div>
         <h3>${p.repo ? `<a href="${esc(p.repo)}">${esc(p.name)}</a>` : esc(p.name)}</h3>
-        <div class="md-by">${esc(short(p.author, 60))}</div>
+        <div class="md-by">${esc(short(p.author, 60))}${from}</div>
         <p>${esc(p.summary || short(p.notes, feats(p).length ? 130 : 190))}</p>
         ${feats(p).length ? `<ul class="md-feat">${feats(p).slice(0, 4).map(f => `<li>${esc(f)}</li>`).join("")}${feats(p).length > 4
           ? `<li class="md-more"><a href="?p=${esc(p.id)}">${feats(p).length - 4} more</a></li>` : ""}</ul>` : ""}
@@ -145,7 +138,7 @@
     };
 
     root.innerHTML = `
-      <p class="md-lead">${total} mods, ${nNew} new in the last 7 days${S.all ? "" : nHidden ? ` (${nHidden} more are unreachable or not yet checked by us; tick the box below to see them)` : ""}.
+      <p class="md-lead">${total} mods: ${total - nOwn} projects of their own and ${nOwn} that ship with a platform. ${nNew} new in the last 7 days${S.all ? "" : nHidden ? ` (${nHidden} more are unreachable or not yet checked by us; tick the box below to see them)` : ""}.
         Mods are unofficial: <a href="https://github.com/70b185/aggregat/blob/master/hardware/common/recovery.md">read the recovery notes</a> before you flash anything.</p>
       <div class="md-ctl">
         <select id="md-sort" aria-label="Sort">
@@ -161,7 +154,7 @@
       </div>
       ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}
         (their mods are not catalogued one by one; see each page)</p>` : ""}
-      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length} shown</span></h2>
+      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length} shown${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
       <div class="md-grid">${rows.map(card).join("") || `<div class="empty">${S.via && ctx.devs.length
         ? `${esc(byId[S.via].name)} has no catalogued mods for the chosen device. <button class="md-x" id="md-clear2">show all of its mods</button>`
         : "Nothing matches."}</div>`}</div>`;

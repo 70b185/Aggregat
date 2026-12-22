@@ -73,7 +73,9 @@
               "author": {"type": "string"}, "devices": {"type": "array", "items": {"$ref": "#/$defs/slug"}},
               "version": {"type": ["string", "number"]}, "path": {"type": "string"}, "note": {"type": "string"},
               "origin": {"type": "string"},
-              "access": {"enum": ["beta"]}
+              "access": {"enum": ["beta"]},
+              "role": {"enum": ["helper"]},
+              "own_entry": {"const": true}
             }
           }
         }

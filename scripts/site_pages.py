@@ -18,6 +18,8 @@ import shutil
 
 import yaml
 
+import own_mods
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://70b185.github.io/Aggregat/"
 OUT = ROOT / "p"
@@ -165,6 +167,7 @@ def entry_page(p, devs, by_id):
     if p.get("own_mods"):
         body += ["<h2>Mods it ships</h2>", "<ul>" + "".join(
             f"<li><b>{escape(str(m['name']))}</b>: {escape(str(m['what']))}"
+            + (' <span class="m">(helper module)</span>' if m.get("role") == "helper" else "")
             + (f' <span class="m">({escape(TESTED[m["tested"]])})</span>' if m.get("tested") else "")
             + (' <span class="m">(closed beta, sign-up needed)</span>' if m.get("access") == "beta" else "")
             + (f' <span class="m">(from <a href="../{escape(m["origin"])}/">{escape(m["origin"])}</a>)</span>' if m.get("origin") else "") + "</li>"
@@ -187,17 +190,30 @@ def device_page(d, projects):
         return (f'<li><a href="../../p/{escape(p["id"])}/">{escape(p["name"])}</a> <span class="m">by {escape(short(p["author"], 50))}'
                 + "".join(f" · {escape(b)}" for b in bits if b) + f"</span><br>{escape(what(p))}</li>")
 
+    own = sorted(((p, m) for p in projects if p["status"] != "unreachable" for m in own_mods.cards(p)
+                  if slug in (m.get("devices") or p.get("devices") or [])), key=lambda x: (x[0]["name"].lower(), x[1]["name"].lower()))
+
+    def own_item(p, m):
+        bits = [TESTED.get(m.get("tested"), ""), "closed beta" if m.get("access") == "beta" else ""]
+        return (f'<li><a href="{escape(own_mods.mod_url(p, m) or "../../p/" + p["id"] + "/")}" rel="nofollow">{escape(m["name"])}</a> '
+                f'<span class="m">via <a href="../../p/{escape(p["id"])}/">{escape(p["name"])}</a>'
+                + (f" · by {escape(short(m['author'], 50))}" if m.get("author") else "")
+                + "".join(f" · {escape(b)}" for b in bits if b) + f"</span><br>{escape(m['what'])}</li>")
+
     title = f"{name.split(' (')[0]} mods and custom firmware"
     desc = short(f"{len(mods)} mods and custom firmware projects for the Elektron {name}, each with how far it was tested and "
                  f"which OS it needs, plus {len(rest)} tools, emulators and research projects.", 260)
     body = [f"<h1>{escape(name)}: mods and custom firmware</h1>",
             f"<p>{len(mods)} mods and custom firmware projects and {len(rest)} tools, emulators and research projects for the "
-            f"Elektron {escape(name)}, collected from public sources. Each entry says how far its author tested it.</p>",
+            f"Elektron {escape(name)}, collected from public sources"
+            + (f", plus {len(own)} mods that loaders and platforms ship themselves" if own else "") + ". Each entry says how far its author tested it.</p>",
             f'<p><a class="go" href="../../?t=mods&amp;d={escape(slug)}">Browse and filter in the catalogue</a></p>']
     if d.get("recovery"):
         body.append(f"<p><b>Way back to stock OS:</b> {escape(d['recovery'])}. {escape(str(d.get('recovery_note') or ''))}</p>")
     if mods:
         body += ["<h2>Mods</h2>", "<ul>" + "".join(item(p) for p in mods) + "</ul>"]
+    if own:
+        body += ["<h2>Mods that ship with a platform</h2>", "<ul>" + "".join(own_item(p, m) for p, m in own) + "</ul>"]
     if rest:
         body += ["<h2>Tools, emulators and research</h2>", "<ul>" + "".join(item(p) for p in rest) + "</ul>"]
     body += ["<h2>For mod developers</h2>",

@@ -102,7 +102,7 @@ _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
 MIDI scene locks for Octatrack OS 1.40C. Licence: MIT; distribution: patch-your-own. Listed by altstrument; README read 2026-11-11.
 
-_Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer); mod for `modwerk` (modwerk own_mods: ships it as its Octatrack module "MIDI Scenes") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
@@ -150,7 +150,7 @@ _Sources: altstrument (2026-11-01), README (2026-11-12), README, install and lic
 
 Octabam module with playhead modes (reverse, ping-pong, random, shuffle) per track or shared. Licence: MIT; distribution: patch-your-own. Listed by altstrument.
 
-_Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer); mod for `modwerk` (modwerk own_mods: ships it as its Octatrack module "Play Modes") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: altstrument (2026-11-01), README (2026-11-11)_
 

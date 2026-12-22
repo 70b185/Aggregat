@@ -28,6 +28,7 @@ import sys
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "mcp"))
+import own_mods as own_mods_lib  # noqa: E402
 import make_db  # noqa: E402  (standard library only; the MCP server uses the same builder)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -238,6 +239,7 @@ for line in (ROOT / "hardware/CONFLICTS.md").read_text(encoding="utf-8").split("
 
 # ---------------------------------------------------------------- projects, relations
 prow, rrow = [], []
+OWN_DATES = own_mods_lib.load()
 FIRST_SEEN = json.loads((ROOT / "state" / "first_seen.json").read_text()) if (ROOT / "state" / "first_seen.json").exists() else {}
 META_FILE = ROOT / "state" / "repo_meta.json"   # scripts/repo_meta.py: public GitHub numbers per repo
 REPO_META = json.loads(META_FILE.read_text()) if META_FILE.exists() else {}
@@ -251,7 +253,7 @@ for p in plist:
     owner, gm = gh_meta(p.get("repo"))
     prow.append({
         "id": p["id"], "name": p["name"], "summary": p.get("summary"), "author": p.get("author"), "kind": p["kind"],
-        "list": ",".join(dict.fromkeys([p.get("list") or KIND_LIST.get(p["kind"]) or ""] + list(p.get("also_lists") or []))).strip(","), "own_mods": json.dumps(p.get("own_mods") or []), "library": json.dumps(p.get("library") or {}), "devices": ",".join(p.get("devices") or []),
+        "list": ",".join(dict.fromkeys([p.get("list") or KIND_LIST.get(p["kind"]) or ""] + list(p.get("also_lists") or []))).strip(","), "own_mods": json.dumps([dict(m, **OWN_DATES.get(own_mods_lib.key(p, m), {})) for m in p.get("own_mods") or []]), "library": json.dumps(p.get("library") or {}), "devices": ",".join(p.get("devices") or []),
         "repo": p.get("repo"), "license": p.get("license"), "status": p.get("status"), "base_os": p.get("base_os"),
         "version": p.get("version"), "last_activity": str(p.get("last_activity") or ""),
         "tested": p.get("tested"), "tested_note": p.get("tested_note"), "install": p.get("install"),
@@ -408,7 +410,8 @@ meta = {"checked": checked, "generator": "scripts/export_db.py",
 own_mods = [{"platform": p["id"], "name": m["name"], "author": m.get("author") or p.get("author"),
              "devices": ",".join(m.get("devices") or p.get("devices") or []), "version": m.get("version"),
              "path": m.get("path"), "tested": m.get("tested"), "note": m.get("note"), "origin": m.get("origin"), "access": m.get("access"),
-             "what": m.get("what")} for p in plist for m in p.get("own_mods") or []]
+             "what": m.get("what"), "role": m.get("role"), "own_entry": 1 if m.get("own_entry") else None,
+             "updated": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("updated")} for p in plist for m in p.get("own_mods") or []]
 TABLES = {
     "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "own_mods": own_mods, "rules": rules,
     "sources": sources, "conflicts": conflicts, "facts": facts, "addresses": addresses,

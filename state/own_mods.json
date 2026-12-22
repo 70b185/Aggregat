@@ -1,0 +1,1056 @@
+{
+ "cycles-engines:LiXR": {
+  "first_seen": "2026-12-08"
+ },
+ "cycles-engines:SAM": {
+  "first_seen": "2026-12-08"
+ },
+ "digikit:modules/fx/digikit/ascend": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-14"
+ },
+ "digikit:modules/fx/digikit/freqshift": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-13"
+ },
+ "digikit:modules/lfo-shape/digikit/lfo_shapes_1": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-13"
+ },
+ "digikit:modules/machine/digikit/pluck": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-14"
+ },
+ "digikit:modules/machine/digikit/shot": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "digikit:modules/machine/fadedlimes/analog": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-11-21"
+ },
+ "digikit:modules/machine/fadedlimes/bd": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-11-21"
+ },
+ "digikit:modules/machine/fadedlimes/pd": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-11-21"
+ },
+ "digikit:modules/machine/tom/tb303": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-13"
+ },
+ "digikit:modules/tool/digikit/debug": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-18"
+ },
+ "digikit:modules/tool/digikit/mantra": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21"
+ },
+ "digikit:modules/tool/digikit/probe": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-16"
+ },
+ "digikit:modules/tool/digikit/project-manager": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-19"
+ },
+ "digikit:modules/tool/digikit/remote": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-16"
+ },
+ "digikit:modules/tool/digikit/track-manager": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-19"
+ },
+ "digikit:modules/tool/digikit/track-solo": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-15"
+ },
+ "digikit:modules/tool/digikit/usb-fast": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-16"
+ },
+ "digikit:modules/tool/tools/bootscreen": {
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-16"
+ },
+ "digimod:mods/musical-wave": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "digimod:mods/oneshot-zoom": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "digimod:mods/plaits": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "digimod:mods/polyphony": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-07"
+ },
+ "digimod:mods/sysload": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "elekloader:mods/amp-ar2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "elekloader:mods/core": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/core-a4mk2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-18"
+ },
+ "elekloader:mods/core-ar2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-21"
+ },
+ "elekloader:mods/core-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/core-dn2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-19"
+ },
+ "elekloader:mods/core-dt2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-19"
+ },
+ "elekloader:mods/core-mc": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/core-ms": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-01"
+ },
+ "elekloader:mods/core-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-01"
+ },
+ "elekloader:mods/digihalo-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digihoard-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digiprism-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digireel-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digiswarm-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digitide-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/digitriad-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/drive-loader-a4mk2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/drive-loader-ar2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/dspbus-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-25"
+ },
+ "elekloader:mods/dspbusy-dn2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-01"
+ },
+ "elekloader:mods/dspload-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-16"
+ },
+ "elekloader:mods/fxkit-dn1": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-18"
+ },
+ "elekloader:mods/intercepts-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-28"
+ },
+ "elekloader:mods/machine-pages": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-06"
+ },
+ "elekloader:mods/machines-dn1": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-10"
+ },
+ "elekloader:mods/machines-dn2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-10"
+ },
+ "elekloader:mods/machines-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-17"
+ },
+ "elekloader:mods/sendbus-ar2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-16"
+ },
+ "elekloader:mods/seq-events-dn1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-14"
+ },
+ "elekloader:mods/seq-events-dt1": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-14"
+ },
+ "elekloader:mods/seq-events-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-24"
+ },
+ "elekloader:mods/seqrows-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-13"
+ },
+ "elekloader:mods/settings-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-16"
+ },
+ "elekloader:mods/smpl-knob-c": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-19"
+ },
+ "elekloader:mods/smpl-machines": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-19"
+ },
+ "elekloader:mods/trig-events-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-28"
+ },
+ "elekloader:mods/usb-audio-in-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-25"
+ },
+ "elekloader:mods/usb-audio-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-25"
+ },
+ "elekloader:mods/usb-midi-ot": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-28"
+ },
+ "elekloader:mods/usb-ot": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-28"
+ },
+ "elekloader:mods/voices-ar2": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "modwerk:sdk/analog-four-mkii/modules/euclid-notes": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/analog-bd": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-04"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/audio-in-fx": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-03"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/chorus": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/comp-preview": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-09"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/control-in-actions": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-25"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/ctrl-all": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/ctrl-in-perf": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-09"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/dice-lock": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-05"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/env-reset-amp": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/euclid-accents": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/filter-hz": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-16"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/flanger": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/hh-alloy": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-11"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/improved-amp": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-04"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/improved-comp": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/improved-fltr": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-24"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/improved-machine-browser": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-08"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/kit-ab": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-09"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/lfo-rnd": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-02"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/light-taps": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-27"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/live-rec-retrig-fix": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-16"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/loop-sync": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-27"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/main-rms": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/midi-engine": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/midi-feedback": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/midi-mute": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-09"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/mono-synth": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-03"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/phaser": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-05"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/quick-fill-trig-condition": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-04"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/rave-stab": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-02"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/sample-layer": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/sample-rate": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/scene-mutes": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-09"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/sidechain": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-06"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/silent-pad-trig": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-23"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/slice-loop": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/temp-save": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-10"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/velocity-humanise": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/voice-dac": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-10"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/wavefolder": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/digitakt-ii/modules/airwindows-chorus": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/chord-arp": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-01"
+ },
+ "modwerk:sdk/digitakt-ii/modules/euclidean-scale": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-30"
+ },
+ "modwerk:sdk/digitakt-ii/modules/fet76": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/flanger": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/fuzzbox": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/lofi2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/mackity": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/midiverb": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/mute-latch": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/digitakt-ii/modules/phaser": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/resonator": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/scat-johnson": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/track-names": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/transient": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/tuned-comb": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/vca160": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt-ii/modules/vibrato": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/digitakt/modules/boomkick": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-02"
+ },
+ "modwerk:sdk/digitakt/modules/cc-names": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-15"
+ },
+ "modwerk:sdk/digitakt/modules/cc-recall": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-29"
+ },
+ "modwerk:sdk/digitakt/modules/cc-remap": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-16"
+ },
+ "modwerk:sdk/digitakt/modules/crossfader": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/digitakt/modules/digiperform": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-28"
+ },
+ "modwerk:sdk/digitakt/modules/digistring": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-28"
+ },
+ "modwerk:sdk/digitakt/modules/euclidean": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-04"
+ },
+ "modwerk:sdk/digitakt/modules/fx-track": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/digitakt/modules/input-prefader": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-10-21"
+ },
+ "modwerk:sdk/digitakt/modules/live-looper": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-28"
+ },
+ "modwerk:sdk/digitakt/modules/midi-expression": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-07"
+ },
+ "modwerk:sdk/digitakt/modules/midi-retrig": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-14"
+ },
+ "modwerk:sdk/digitakt/modules/midi-velocity-lfo": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-11"
+ },
+ "modwerk:sdk/digitakt/modules/note-accumulator": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-10-15"
+ },
+ "modwerk:sdk/digitakt/modules/ram-machines": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-28"
+ },
+ "modwerk:sdk/digitakt/modules/sample-tools": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-28"
+ },
+ "modwerk:sdk/digitone/modules/kitbank": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-20"
+ },
+ "modwerk:sdk/drafts/arr-rows": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-29"
+ },
+ "modwerk:sdk/drafts/combo": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-18"
+ },
+ "modwerk:sdk/drafts/ghost-cut": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-22"
+ },
+ "modwerk:sdk/drafts/midi-cc-slots": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-12"
+ },
+ "modwerk:sdk/drafts/smart-reload": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/model-cycles/modules/attack": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-03"
+ },
+ "modwerk:sdk/model-cycles/modules/control-all-config": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-03"
+ },
+ "modwerk:sdk/model-cycles/modules/maxsaw": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "modwerk:sdk/octatrack/modules/airwindows-chorus": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/octatrack/modules/amiga": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-14"
+ },
+ "modwerk:sdk/octatrack/modules/analog-bassdrum": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-16"
+ },
+ "modwerk:sdk/octatrack/modules/apply-scene": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/arp-key-locks": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/bar-led": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/bbd": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/beat-slicer": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-22"
+ },
+ "modwerk:sdk/octatrack/modules/bounce": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-09"
+ },
+ "modwerk:sdk/octatrack/modules/butter-fingers": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-18"
+ },
+ "modwerk:sdk/octatrack/modules/cassettebox": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "modwerk:sdk/octatrack/modules/cc-map": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/cx-osc": {
+  "first_seen": "2026-12-15",
+  "updated": "2026-12-16"
+ },
+ "modwerk:sdk/octatrack/modules/defrost": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-02"
+ },
+ "modwerk:sdk/octatrack/modules/dejavu": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/direct-jump-kyoti": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-19"
+ },
+ "modwerk:sdk/octatrack/modules/echohall": {
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-10"
+ },
+ "modwerk:sdk/octatrack/modules/euclid": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-19"
+ },
+ "modwerk:sdk/octatrack/modules/everb": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/fet76": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/flanger": {
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/fuzzbox": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-05"
+ },
+ "modwerk:sdk/octatrack/modules/glitchbox": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-04"
+ },
+ "modwerk:sdk/octatrack/modules/grain": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-02"
+ },
+ "modwerk:sdk/octatrack/modules/grainbox": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-06"
+ },
+ "modwerk:sdk/octatrack/modules/kits": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-20"
+ },
+ "modwerk:sdk/octatrack/modules/lfo-view": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-17"
+ },
+ "modwerk:sdk/octatrack/modules/lofi2": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/loopbox": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-05"
+ },
+ "modwerk:sdk/octatrack/modules/mackity": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-25"
+ },
+ "modwerk:sdk/octatrack/modules/micro-timing": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-06"
+ },
+ "modwerk:sdk/octatrack/modules/midi-scenes": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-19"
+ },
+ "modwerk:sdk/octatrack/modules/midiverb": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-27"
+ },
+ "modwerk:sdk/octatrack/modules/miniverb": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/mute-modes": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-11"
+ },
+ "modwerk:sdk/octatrack/modules/output-matrix": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/page-loop": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/pattern-mute": {
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/pattern-sample-locks": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-19"
+ },
+ "modwerk:sdk/octatrack/modules/phaser": {
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/pickup-free-loop": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-09"
+ },
+ "modwerk:sdk/octatrack/modules/play-start": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-12"
+ },
+ "modwerk:sdk/octatrack/modules/playmodes": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-26"
+ },
+ "modwerk:sdk/octatrack/modules/poly8": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-14"
+ },
+ "modwerk:sdk/octatrack/modules/previewvol": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/quantize-live-rec-toggle": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/quantizer": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-21"
+ },
+ "modwerk:sdk/octatrack/modules/quick-fill-trig-condition": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-03"
+ },
+ "modwerk:sdk/octatrack/modules/recorder-loop-fix": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/repitch": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/octatrack/modules/resonator": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-19"
+ },
+ "modwerk:sdk/octatrack/modules/ring-sc": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-23"
+ },
+ "modwerk:sdk/octatrack/modules/ringbank": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-30"
+ },
+ "modwerk:sdk/octatrack/modules/rlen-plen": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-09"
+ },
+ "modwerk:sdk/octatrack/modules/scat-johnson": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-20"
+ },
+ "modwerk:sdk/octatrack/modules/scope": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-28"
+ },
+ "modwerk:sdk/octatrack/modules/screen-off": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-20"
+ },
+ "modwerk:sdk/octatrack/modules/seq": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-13"
+ },
+ "modwerk:sdk/octatrack/modules/shatter": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-07"
+ },
+ "modwerk:sdk/octatrack/modules/shred": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "modwerk:sdk/octatrack/modules/sidechain-compressor": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/slice-mem": {
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-12"
+ },
+ "modwerk:sdk/octatrack/modules/slow-lfo": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/songbook": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-20"
+ },
+ "modwerk:sdk/octatrack/modules/stem-rec": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/synth": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-20"
+ },
+ "modwerk:sdk/octatrack/modules/syntiz": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-24"
+ },
+ "modwerk:sdk/octatrack/modules/tapeecho": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-23"
+ },
+ "modwerk:sdk/octatrack/modules/tapehead": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/temp-save": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-14"
+ },
+ "modwerk:sdk/octatrack/modules/tempo-lfo": {
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-10"
+ },
+ "modwerk:sdk/octatrack/modules/tiempos": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/track-solo": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-09"
+ },
+ "modwerk:sdk/octatrack/modules/track-trig-mode": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/transient": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/trig-mute": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/tuned-comb": {
+  "first_seen": "2026-12-10",
+  "updated": "2026-12-09"
+ },
+ "modwerk:sdk/octatrack/modules/tuner": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-16"
+ },
+ "modwerk:sdk/octatrack/modules/ungemach": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-26"
+ },
+ "modwerk:sdk/octatrack/modules/usb-audio-out-tracks-main-cue": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-30"
+ },
+ "modwerk:sdk/octatrack/modules/vca160": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/vector": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-13"
+ },
+ "modwerk:sdk/octatrack/modules/verberation": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-08"
+ },
+ "modwerk:sdk/octatrack/modules/vibrato": {
+  "first_seen": "2026-12-13",
+  "updated": "2026-11-17"
+ },
+ "modwerk:sdk/octatrack/modules/void": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-04"
+ },
+ "synfact:mods/arp-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/chorus-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/comp-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "synfact:mods/core-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/digimono-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-15"
+ },
+ "synfact:mods/fm-tone-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-09"
+ },
+ "synfact:mods/grain-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-05"
+ },
+ "synfact:mods/icache-lock-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-18"
+ },
+ "synfact:mods/kitload-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "synfact:mods/lfo3-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-16"
+ },
+ "synfact:mods/livemute-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "synfact:mods/machines-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-03"
+ },
+ "synfact:mods/md-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/microtune-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "synfact:mods/mix-fast-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-07"
+ },
+ "synfact:mods/modulation-skip-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-09"
+ },
+ "synfact:mods/playhead-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-16"
+ },
+ "synfact:mods/poly-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-18"
+ },
+ "synfact:mods/recorder-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/sample-manager-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/samplers-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-21"
+ },
+ "synfact:mods/seq128-st": {
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-18"
+ },
+ "synfact:mods/seqstep-st": {
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-18"
+ },
+ "synfact:mods/state-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-16"
+ },
+ "synfact:mods/system-info-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-15"
+ },
+ "synfact:mods/wavetable-st": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-15"
+ }
+}

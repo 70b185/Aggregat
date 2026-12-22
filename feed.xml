@@ -8,6 +8,13 @@
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
   <entry>
+    <title>dn2-firmware-explore: its mods are for the Digitone II only</title>
+    <link href="https://github.com/70b185/Aggregat/commit/b13f40ab404c7a107a3582bf6765503b7b93a39f"/>
+    <id>https://70b185.github.io/Aggregat/#commit-b13f40ab404c</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
     <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
     <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
@@ -449,13 +456,5 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="project"/>
     <summary>A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Digitakt MK1 QoL (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitakt-mk1-qol"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitakt-mk1-qol</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.</summary>
   </entry>
 </feed>

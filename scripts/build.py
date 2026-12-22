@@ -8,6 +8,7 @@ Needs PyYAML (pip install pyyaml).
 from pathlib import Path
 import yaml
 
+import own_mods
 from mdlinks import relink
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -174,7 +175,12 @@ def gh(p):
     return _meta.get(m.group(1).removesuffix(".git"), {}) if m else {}
 
 
+_own_dates = own_mods.load()
+
+
 def updated(p):
+    if p.get("_owner"):      # a platform's own mod has a date of its own, not the last push to the platform's repo
+        return str(p.get("last_activity") or "-")
     return max(str(p.get("last_activity") or ""), str(gh(p).get("pushed") or "")) or "-"
 
 
@@ -186,32 +192,25 @@ T_ORDER = ["unit", "partly", "emulator", "not-stated"]
 
 
 def own_rows(p):
-    """The mods a loader or platform ships itself (own_mods), as ONE mod entry "<platform> mods" installed via it
-    (one entry per repo, like every other collection); each mod is listed in its contents. assets/mods.js does the same."""
-    ms = p.get("own_mods") or []
-    if not ms:
-        return []
-    lib = p.get("library")
-    pdev = p.get("devices") or []
-    mdev = lambda m: m.get("devices") or pdev
-    devs = [d for d in dev_order if any(d in mdev(m) for m in ms)] or pdev
-    label = lambda m: m["name"] + (f" ({m['author']})" if m.get("author") and m["author"] != p.get("author") else "")
-    if len(devs) > 1 and any(m.get("devices") for m in ms):
-        body = "; ".join(f"{dev_names.get(d, d)}: " + ", ".join(label(m) for m in ms if d in mdev(m)) for d in devs)
-    else:
-        body = ", ".join(label(m) for m in ms)
-    ts = {t: [m["name"] for m in ms if m.get("tested", "not-stated") == t] for t in T_ORDER}
-    used = [t for t in T_ORDER if ts[t]]
-    agg = used[0] if len(used) == 1 else ("partly" if ts["unit"] or ts["partly"] else
-                                          "emulator" if ts["emulator"] else "not-stated")
-    return [{"id": f"{p['id']}--own", "name": re.sub(r"\s*\(.*\)$", "", p["name"]) + " mods",
-             "author": p.get("author"), "kind": "mod", "devices": devs, "status": p["status"],
-             "notes": f"{len(ms)} {'listed here (' + str(lib['modules']) + ' in its library; drafts count extra)' if lib else 'mods of its own'}: {body}", "tested": agg,
-             "tested_note": None if len(used) == 1 else "; ".join(f"{TESTED[t]}: {', '.join(ts[t])}" for t in used),
-             "contains": "; ".join(f"{m['name']}{' ' + m['version'] if m.get('version') else ''}: {m['what']} "
-                                   f"[{TESTED.get(m.get('tested'), 'not stated')}{'; closed beta' if m.get('access') == 'beta' else ''}]" for m in ms),
-             "base_os": None, "last_activity": p.get("last_activity"), "repo": p.get("repo"),
-             "relations": [{"type": "mod_for", "id": p["id"]}], "_found": _first.get(p["id"], str(checked)), "_owner": p["id"]}]
+    """The mods a loader or platform ships itself (own_mods), one row each, installed via it. Left out: helper modules
+    and mods that are catalogue entries themselves (own_mods.cards). assets/mods.js does the same."""
+    rows = []
+    for m in own_mods.cards(p):
+        d = _own_dates.get(own_mods.key(p, m), {})
+        origin = f"; from {m['origin']}" if m.get("origin") else ""
+        beta = "closed beta, sign-up needed" if m.get("access") == "beta" else None
+        rows.append({"id": own_mods.key(p, m), "name": m["name"] + (f" {m['version']}" if m.get("version") else ""),
+                     "author": own_author(p, m), "kind": "mod", "devices": m.get("devices") or p["devices"],
+                     "status": p["status"], "summary": m["what"] + origin, "notes": "", "tested": m.get("tested"),
+                     "tested_note": beta, "base_os": None, "last_activity": d.get("updated"), "repo": own_mods.mod_url(p, m),
+                     "relations": [{"type": "mod_for", "id": p["id"]}], "_found": d.get("first_seen", str(checked)),
+                     "_owner": p["id"]})
+    return rows
+
+
+def own_author(p, m):
+    """Who wrote a platform's mod; without a name of its own, the platform's author in short."""
+    return m.get("author") or re.split(r"\s*[(;]", str(p.get("author") or "not named"))[0]
 
 
 TESTED = {"unit": "yes, on a unit", "partly": "partly", "emulator": "emulator only", "not-stated": "not stated"}
@@ -261,14 +260,14 @@ inst = [p for p in bylist["mods"] if p["kind"] == "loader" or p.get("list") == "
 inst += [p for p in projects if p.get("own_mods") and p not in inst]   # platforms with mods of their own, from any list
 # a platform's own mods (own_mods) are listed as mods of their devices, installed via the platform
 real = [p for p in bylist["mods"] if p not in inst] + [r for p in inst for r in own_rows(p)]
-# a platform with own mods is shown there by its "<platform> mods" entry, which lists them
-colls = [p for p in bylist["mods"] if p.get("contains") and not p.get("own_mods")] + [r for r in real if r.get("_owner")]
+# the mods of a platform have rows of their own, so the platform is no collection
+colls = [p for p in bylist["mods"] if p.get("contains") and not p.get("own_mods")]
 by_upd = lambda rows: sorted(rows, key=updated, reverse=True)
 # "new": added in the last 7 days, but not during the catalogue's first bulk imports (until BULK_UNTIL)
 BULK_UNTIL = "2026-11-03"
 cut_new = max(str(_dt.date.fromisoformat(str(checked)) - _dt.timedelta(days=7)), BULK_UNTIL)
 new = [p for p in real if p["status"] != "unverified" and found(p) > cut_new]
-# projects by other authors that install through the platform (the platform's own "<platform> mods" row is not one)
+# projects by other authors that install through the platform (the platform's own mods are counted apart)
 cnt = {p["id"]: sum(1 for q in real if not q.get("_owner") and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or []))
        for p in inst}
 BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot when a mod fails", "web-builder": "builds in the browser",
@@ -279,6 +278,8 @@ BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot w
 def own_count(p):
     """The platform's own mods or modules: the count of its library when we counted one, else the ones listed here."""
     lib, n = p.get("library"), len(p.get("own_mods") or [])
+    helpers = len(own_mods.helpers(p))
+    n = f"{n} ({helpers} of them helpers)" if helpers else n
     if lib:
         return f"{n} listed here ({lib['modules']} counted in its library on {lib['counted']})"
     return n or "-"
@@ -327,7 +328,8 @@ mods.append("\n## Loaders and platforms\n\nThese do not change the sound themsel
             "and the mods you pick and build the custom OS on your computer or in the browser, or load mods on the unit "
             "after one flash. In alphabetical order. The two counts are not a ranking: a platform is more than its number "
             "of mods, and the counts follow how each project is organised. *Own mods* are the mods or modules in the "
-            "platform's own repo; *By others* are catalogued projects in repos of their own that install through it; "
+            "platform's own repo, each with a row of its own in the device sections (cores and other helper modules, "
+            "which do nothing alone, are only on the platform's page); *By others* are catalogued projects in repos of their own that install through it; "
             "*Code reused by* counts catalogued projects that build on its code or ship parts of it. "
             "*Brings* names what the platform gives beside mods, as far as our sources state it; \"-\" means we have "
             "not read it, not that there is nothing.\n")
@@ -348,7 +350,8 @@ for s in dev_order:
     rows = [p for p in real if s in p["devices"]]
     if rows:
         n_unit = sum(1 for p in rows if GROUPS[0][1](p))
-        mods.append(f"\n## {dev_names[s]}\n\n{len(rows)} entries, {n_unit} reported running on a unit.\n")
+        mods.append(f"\n## {dev_names[s]}\n\n{len(rows)} mods, {n_unit} reported running on a unit; "
+                    f"{sum(1 for p in rows if p.get('_owner'))} of them ship with a platform, the others are projects of their own.\n")
         for title, f in GROUPS:
             g = [p for p in rows if f(p)]
             if g:

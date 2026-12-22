@@ -171,6 +171,9 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 ## 8. Mods, firmware, loaders and emulators for this device
 
 - **Cycles Studio** (emulator, tested: emulator, base OS Model:Cycles OS 1.13 only (your own ZIP or .syx from …) https://github.com/barlasardic/cycles-studio
+- **digiemu** (emulator, tested: not stated, base OS your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, …) https://github.com/elekloader/digiemu
+- **Elektron Emu** (emulator, tested: not stated, base OS one OS version per machine (named in each plug-in's …) https://github.com/xerydian/elektron-emu
+- **Elektron Emu (joshklomp)** (emulator, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **Vladiktron Spoke** (emulator, tested: not stated, base OS 1.13) https://github.com/imaf6971/vladiktron-spoke
 - **Cycles Engines** (loader, tested: not-stated, base OS Model:Cycles OS 1.13 only) https://github.com/100demons/cycles-engines
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
@@ -180,10 +183,10 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **BLAST (OPL2-style FM)** (mod, tested: emulator, base OS Model:Cycles OS 1.13) https://github.com/100demons/blast
 - **Chord Keys** (mod, tested: unit, base OS 1.13) https://github.com/byNicoHeuser/Modded-Cycles
 - **Control All Config** (mod, tested: not-stated, base OS 1.13) https://github.com/durchgemacht/cycles-control-all-config
-- **Cycles Mods** (mod, tested: partly, base OS Model:Cycles) https://github.com/100demons/cycles-mods
+- **Cycles Mods** (mod, tested: partly, base OS Model:Cycles OS 1.13) https://github.com/100demons/cycles-mods
 - **Cycles One-Shot** (mod, tested: unit, base OS 1.13) https://github.com/durchgemacht/cycles-one-shot
 - **elektron-model-cycles-dev** (mod, tested: not stated) https://github.com/janneruohomaki/elektron-model-cycles-dev
-- **Elektron-Model-Machinedrum** (mod, tested: not-stated, base OS Model:Cycles) https://github.com/Talachan12/Elektron-Model-Machinedrum
+- **Elektron-Model-Machinedrum** (mod, tested: not-stated, base OS Model:Cycles OS 1.13, with voices from your own …) https://github.com/Talachan12/Elektron-Model-Machinedrum
 - **elektron-model-tweaks** (mod, tested: unit, base OS 1.13) https://github.com/drumkilla/elektron-model-tweaks
 - **FERAL (nine noisy models)** (mod, tested: unit, base OS Model:Cycles OS 1.13) https://github.com/100demons/feral
 - **MIDI MONITOR (elekloader std-showcase)** (mod, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, …) https://github.com/elekloader/std-showcase

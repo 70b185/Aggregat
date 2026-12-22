@@ -36,7 +36,7 @@ Data last verified: 2026-12-21
 | **TrackPatterns** (pgstath) | mod | - | 0.1.0 experimental, tested on one MKII; Octatrack OS 1.40C (octabam / Modwerk module) | v0.1.0 | 2026-10-23 | [repo](https://github.com/pgstath/TrackPatterns) |
 | **OType** (nordseele) | mod | - | Octatrack firmware (custom; see docs) | - | 2026-10-22 | [repo](https://github.com/nordseele/otype) · [docs](https://nordseele.github.io/otype-docs/) |
 | **OctaDraw** (nordseele) | tool | - | - | v0.13 | 2026-10-21 | [repo](https://github.com/nordseele/octadraw) |
-| **midisc** (bkkbrls-del) | mod | - | MIDISC2.1 (2026-10-08); 1.40C | 1.40MIDISC | 2026-10-08 | [repo](https://github.com/bkkbrls-del/midisc) |
+| **midisc** (bkkbrls-del) | mod | - | MIDISC2.2 (2026-10-15); 1.40C | 1.40MIDISC | 2026-10-08 | [repo](https://github.com/bkkbrls-del/midisc) |
 | **octalab** (nordseele) | research | - | 1.40C | - | 2026-10-08 | [repo](https://github.com/nordseele/octalab) |
 | **octa-panel** (Tim Hastie) | emulator | - | octatrick-2.9 (2026-09-29); 1.40C | octatrick-2.9 | 2026-09-29 | [repo](https://github.com/timhastie/octa-panel) |
 | **PassOS** (theremoteviewer) | mod | - | v1.0 (2026-09-28); 1.40C | v1.0 | 2026-09-28 | [repo](https://github.com/theremoteviewer/octa-passos) |
@@ -104,7 +104,7 @@ MIDI scene locks for Octatrack OS 1.40C. Licence: MIT; distribution: patch-your-
 
 _Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
 ### octa-panel
 
@@ -176,13 +176,13 @@ _Sources: altstrument (2026-11-01), user guide and test cases (2026-11-17), tags
 
 ### Octatrick
 
-**Additions for the Octatrack: a two-operator FM machine, a scale quantiser, direct pattern jump and a tuner.**
+**Six additions for the Octatrack: an FM synth and a drum machine, a scale quantiser, direct pattern jump, a tuner and a processor load display.**
 
 Four octabam additions for OS 1.40C (two-op FM machine, scale quantizer, pattern jump, tuner) plus USB MIDI and 20-ch USB audio; MKI hardware-tested builds. Licence: MIT; distribution: patch-your-own. Listed by altstrument. 2026-11-15 (README): on the unit the OS version reads OTRICK2.23; the build script points the module wrappers at the newest octatrick-modules tag (v2.23) before octabam re-pins them.
 
 _Related: mod for `octabam` (README: built as octabam modules / with the octabam remixer); cites `octamax` (README: builds on or credits octamax's reverse engineering (passos: facts only, nothing copied)); uses tool `octa-panel` (README: an emulator with a virtual front panel, timhastie/octa-panel) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11), README 2.23 (2026-11-15)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README 2.23 (2026-11-15), README (2026-12-21)_
 
 ### octemu
 
@@ -206,13 +206,13 @@ _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
 ### Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)
 
-**The source of several octabam modules for the Octatrack: MIDI scales, loopback, follow, harmony and a Euclid LFO.**
+**The source of several octabam modules for the Octatrack: MIDI scales, loopback, follow, harmony, musical units and a Euclid LFO.**
 
 Source of several octabam modules (MIDI scales, loopback, follow, harmony, musical units, a Euclid LFO, an experimental percussion voice and a CPU supersaw). octabam supplies the builder and platform.
 
 _Related: builds on `octabam` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### midisc (1.40MSC)
 
@@ -290,13 +290,13 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
 ### aCiDtRacK modules
 
-**octabam modules for the Octatrack: a circuit-modelled TB-303 voice per track, Devil Fish mods, a distortion and a compressor.**
+**octabam modules for the Octatrack: a circuit-modelled TB-303 voice, Devil Fish mods, pedals, compressors, a granular delay and a drone machine.**
 
 octabam modules - a circuit-modelled TB-303 voice per track on the ColdFire (calibrated against recordings), Devil Fish mods, an SD-1/RAT-style distortion and a dbx-160-style compressor. The README marks what is proven. MIT. 2026-11-25: now the author's showcase: module, remix and tool folders to copy into an octabam checkout (no platform code of its own). octabam carries OCTA303, dEVILish, DISTORX, FET76, MORPH and dB666 (as VCA160) itself and is the copy to build; own here: AtoMizer, STROJ, OCTA303 SEAM and the acidhyb remix. OCTA303 allows 2 tracks per Part (MAX 2 OCTA-303). Code written with Claude per the README. Module ids clash in places (AtoMizer prefers 0x1e, octabam's RESONATOR id) and the remix README and module READMEs disagree on DISTORX and dB666 ids.
 
 _Related: builds on `octabam` (README); cites `octatrack-kyoti-fw` (README credits: the dispatcher hook site); cites `octatrick` (README credits: the FLEX renderer integration it follows) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README and module READMEs (2026-11-25)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README and module READMEs (2026-11-25), README (2026-12-21)_
 
 ### TurboMIDI (C++)
 
@@ -374,13 +374,13 @@ _Sources: GitHub search 2026-11-02, README, README, commit log; altstrument ot-t
 
 ### STEP VIEW (Octatrack step editor)
 
-**A step editor and piano-roll view for the Octatrack's eight MIDI tracks.**
+**A step editor for the Octatrack's audio and MIDI tracks on its own screen, with a piano roll, a p-lock window and an arranger timeline.**
 
 A step editor and piano-roll pitch view for the eight MIDI tracks (MIXER + MIDI): all tracks at 32 steps a row, one track's 64 steps, notes with VEL and LEN per step. Found by GitHub search 2026-11-08. 2026-11-11: the Split view also shows the audio tracks (each step's trig and its p-locks), and Pages with the audio tracks shows the cursor track's page values beside that page's SETUP. 2026-11-12 (README): works on both sides, the 8 audio tracks and the 8 MIDI tracks (MIDI switches); YES opens a lock window with every p-lock on a step (Pitch stays MIDI only). Later on 2026-11-12: each row of the Tracks view shows only that track's own steps, with its length at the row's end (briefly a separate lengths view). 2026-11-13 (README): every row follows its own track while playing; Pages shows the cursor step's parameters underneath in the lock window's five columns; a note window for MIDI steps; FX SETUP locks through a patch to octabam's PLOCKS P2; the newest parts (lock-window layout, FX SETUP locks) are emulator-only so far. 2026-11-14 (README): the Split view became STEPS in the arranger's ARR menu, so MIXER + MIDI cycles Tracks, Pages and Pitch; track lengths are set at each row's end (SCALE PER TRACK); copy, clear and paste work in full on the audio tracks; SETUP pages show in the lock window (locked only for FX with PLOCKS P2). v0.9/v0.9.1 (2026-11-14): MIXER + MIDI toggles Tracks and Pages only; Pitch opens with a double press of a MIDI track key; the MIDI track-names feature was dropped; undo and redo up to nine steps. 2026-11-15 (README): the track number flashes M for muted MIDI tracks too; a track's length flashes when picked, and YES opens the Octatrack's SCALE window for that track. 2026-11-16 (README): the STEPS view is now called Arranger Steps; no change in function. 2026-11-26 (README, commit of 2026-11-25): in Pages the p-lock panel opens only with a page key (the same key shuts it, the grid gets its rows back); a page key pressed twice in the lock window goes back to Pages' panel; the play mark is a thin bar; with MULTI (MULTI-SAMPLER, same author) in the build, STEP VIEW's page hook draws MULTI's pages.
 
 _Related: mod for `octabam` (README: a module for octabam) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-08, README, README (2026-11-11), README (2026-11-12), README (2026-11-13), README (2026-11-14), README v0.9.1 (2026-11-14), README (2026-11-15), README (2026-11-16), README (2026-11-26)_
+_Sources: GitHub search 2026-11-08, README, README (2026-11-11), README (2026-11-12), README (2026-11-13), README (2026-11-14), README v0.9.1 (2026-11-14), README (2026-11-15), README (2026-11-16), README (2026-11-26), README (2026-12-21)_
 
 ### MULTI-SAMPLER (Octatrack multisampler)
 

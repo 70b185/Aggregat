@@ -239,7 +239,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **DigiSplash-II** (mod, tested: unit, base OS Digitakt II OS 1.17; host Linux/macOS with Python 3.9+) https://github.com/Fadedlimes/digisplash-ii
 - **Digitakt II advanced-sequencer patcher (EN9T)** (mod, tested: not-stated, base OS Digitakt II OS 1.17 (stock file SHA-256 26c22f66...)) https://github.com/tnecul/dt2-advanced-sequencer-patcher
 - **Digitakt II Sample Editing Pack, QoL and All-in-One** (mod, tested: unit, base OS Digitakt II OS 1.17 (1.16 for legacy Deja Vu only)) https://github.com/karigardarsson/digitakt-ii-research
-- **Digitakt II splash screens** (mod, tested: unit, base OS Digitakt II) https://github.com/octplane/digitakt-ii-splash-screens
+- **Digitakt II splash screens** (mod, tested: unit, base OS Digitakt II OS 1.16) https://github.com/octplane/digitakt-ii-splash-screens
 - **digitakt2-perform** (mod, tested: partly, base OS Digitakt II OS 1.17 (1.18+ would need addresses found again)) https://github.com/toonst/digitakt2-perform
 - **dt2-capicola (Capicola time stretch for STRETCH/REPITCH/SLICE/GRID)** (mod, tested: unit, base OS Digitakt II (version in the vendored README)) https://github.com/hy3na-k1ng/dt2-capicola
 - **EUC+ (melodies for the Euclidean sequencer)** (mod, tested: emulator, base OS Digitakt II OS 1.17; elekloader core-dt2 1.0) https://github.com/joesciii/eucplus

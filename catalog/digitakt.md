@@ -33,7 +33,7 @@ Data last verified: 2026-12-21
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0 (tag, 2026-12-08); stock OS; profiles from Elektron's published MIDI tables (no OS version named) | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **Digitakt MK1 QoL** (sumuglitch) | mod | - | v1.5.0 (tag, 2026-12-06; first public commit the same day); Digitakt mk1 OS 1.54 with elekloader core 4.5, installed through TELOS | v1.5.0 | 2026-12-06 | [repo](https://github.com/sumuglitch/digitakt-mk1-qol) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1 (first commit 2026-11-30); Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests) | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
-| **PUMP (Digitakt)** (ClaidArremer) | mod | - | 1.4 (2026-11-01): REL reads as the stock compressor's (more is slower), RAT shows its ratios, FUNC + YES is TEMP SAVE again; the repo stays at 1.4, PUMP carries on in GESTALT; Digitakt mk1 | - | 2026-11-27 | [repo](https://github.com/ClaidArremer/digitakt-pump) |
+| **PUMP (Digitakt)** (ClaidArremer) | mod | - | 1.4 (2026-11-01): REL reads as the stock compressor's (more is slower), RAT shows its ratios, FUNC + YES is TEMP SAVE again; the repo stays at 1.4, PUMP carries on in GESTALT; Digitakt mk1 OS 1.54 | - | 2026-11-27 | [repo](https://github.com/ClaidArremer/digitakt-pump) |
 | **GESTALT (Digitakt)** (ClaidArremer) | mod | - | 1.0 (2026-11-27): RADS and PUMP on two master pages (FUNC + LFO 1/4 and 2/4) with oscilloscope-style screens; WARM saturation back in PUMP, RATIO removed; per-page copy, paste and clear; kits from 0.x and PUMP 1.x load; builds for OS 1.54 and 1.53; Digitakt mk1 OS 1.53/1.54, elekloader core 4.1 | - | 2026-11-27 | [repo](https://github.com/ClaidArremer/digitakt-gestalt) |
 | **ZIBENS (drum-synth machine)** (ceredmeat) | mod | - | 0.7 (tag v0.7, 2026-11-23); Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages | v0.7 | 2026-11-23 | [repo](https://github.com/ceredmeat/ZIBENS) |
 | **VILNIS (west coast machine)** (ceredmeat) | mod | - | 0.4 (mod.json, 2026-11-23); Digitakt MKI OS 1.54; elekloader core 4.4 and machine-pages 1.11 | v0.4 | 2026-11-23 | [repo](https://github.com/ceredmeat/VILNIS) |
@@ -41,7 +41,7 @@ Data last verified: 2026-12-21
 | **DigiARCADE (games)** (ceredmeat) | mod | - | digiarcade 0.1 (README, 2026-11-23); Digitakt MKI OS 1.54 only; elekloader core 4.4 and seq-events; ledcolors 1.0+ optional for the trig lights | v0.1 | 2026-11-23 | [repo](https://github.com/ceredmeat/DigiArcade) |
 | **PLAY+ (Digitakt mk1)** (JohanStache) | mod | - | 0.4 (2026-11-22, untagged): DRNK added as PLAY value 12; Digitakt mk1 OS 1.54; elekloader core 4.1+ and machine-pages (render event) | - | 2026-11-22 | [repo](https://github.com/JohanStache/play-dt) |
 | **T9-KeyScale (Digitakt mk1)** (zambari) | mod | - | 0.14 (tag, 2026-11-20): the eMMC addresses set per OS in mod.json; 0.13 (2026-11-20) moved its screens ahead of stock Quantize on FUNC + TRIG; Digitakt mk1 OS 1.54; elekloader core 4.1 and seq-events | v0.14 | 2026-11-20 | [repo](https://github.com/zambari/t9-keyscale) |
-| **DT-FM** (mtalikka) | mod | - | v1.2.1 (2026-10-09); Digitakt mk1 OS 1.53 | v1.2.1 | 2026-11-19 | [repo](https://github.com/mtalikka/DT-FM) |
+| **DT-FM** (mtalikka) | mod | - | v1.2.1 (2026-10-09); Digitakt mk1 OS 1.53 and 1.54 | v1.2.1 | 2026-11-19 | [repo](https://github.com/mtalikka/DT-FM) |
 | **NO INPUT (Digitakt mk1)** (ntrrptr) | mod | - | 0.6 (tag, 2026-11-19); 0.7 in development on main; Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and machine-pages 1.5+ | v0.6 | 2026-11-19 | [repo](https://github.com/ntrrptr/noinput-dt) |
 | **TRANSPOSE (Digitakt mk1)** (ntrrptr) | mod | - | 0.6.3 (tag, 2026-11-18); Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 and seq-events 0.2 | v0.6.3 | 2026-11-18 | [repo](https://github.com/ntrrptr/transpose-dt) |
 | **MIDI Loopback (Digitakt mk1)** (ntrrptr) | mod | - | 1.6 (tag, 2026-11-18); Digitakt mk1 OS 1.53 and 1.54; elekloader core 4.1 | v1.6 | 2026-11-18 | [repo](https://github.com/ntrrptr/midi-loopback-dt) |
@@ -56,37 +56,37 @@ Data last verified: 2026-12-21
 | **Sidecar (Digitakt mod)** (trigcondition) | mod | - | mod 0.3 (2026-11-10); Digitakt mk1 | - | 2026-11-10 | [repo](https://github.com/trigcondition/sidecar-digitakt) |
 | **Flex+ (FlexBus machine)** (DigiAlchemydsp) | mod | - | 1.1 (2026-11-10; elemod files keep the machine revision 1.0); Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); Digitakt mk1 OS 1.54 (core 4.0 + machine-pages 1.1) | v1.1 | 2026-11-10 | [repo](https://github.com/DigiAlchemydsp/Flex-Plus) |
 | **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1; Digitone mk1 / Keys | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
-| **MIDI Expression for the Digitakt (Digi-Expression)** (tekomelu) | mod | - | 0.12.1-experimental; Digitakt MKI OS 1.54 | - | 2026-11-05 | [repo](https://github.com/tekomelu/Digi-Expression) |
+| **MIDI Expression for the Digitakt (Digi-Expression)** (tekomelu) | mod | - | 0.13.0-experimental (2026-11-07); Digitakt MKI OS 1.54 | - | 2026-11-05 | [repo](https://github.com/tekomelu/Digi-Expression) |
 | **Filter+ (13 filter types)** (DigiAlchemydsp) | mod | - | 1.0 (2026-11-02); Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.0 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
-| **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b (tag, 2026-10-31); Digitone mk1, Digitakt mk1 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
+| **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b (tag, 2026-10-31); Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
 | **Digitakt integrated sidecar** (soejrd) | research | - | Digitakt mk1 OS 1.54 | - | 2026-10-30 | [repo](https://github.com/soejrd/digitakt-sidecar) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | main @ c79bd5e (2026-10-29), no releases yet; Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 (Digitakt II not supported) | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
-| **digistring** (Alez22) | mod | - | v0.8.0 (2026-10-05); Digitakt mk1 OS 1.53 only | v0.8.0 | 2026-10-29 | [repo](https://github.com/Alez22/digistring) |
+| **digistring** (Alez22) | mod | - | v0.8.0 (2026-10-05); the README describes 0.9.0 (2026-10-29), not tagged; Digitakt mk1 OS 1.53 and 1.54 | v0.8.0 | 2026-10-29 | [repo](https://github.com/Alez22/digistring) |
 | **digitakt-mods** (hillzeealex) | tool | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 (B01) | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **DIGISNAKE (Digitakt)** (ClaidArremer) | mod | repo unreachable | Digitakt mk1 | - | 2026-10-27 | [repo](https://github.com/ClaidArremer/digitakt-digisnake) |
-| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0 (2026-10-26); Digitakt mk1 OS 1.53 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) · [news](https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/) |
-| **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3 (2026-10-24); Digitakt mk1 OS 1.53 (Digitakt II explicitly out of scope) | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
+| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0 (2026-10-26); Digitakt mk1 OS 1.53 and 1.54 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) · [news](https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/) |
+| **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3 (2026-10-24); Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
 | **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) · [forum](https://elektronmods.com/mods.php?id=57) |
-| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1, Digitone mk1 / Keys | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
+| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
 | **ModelDigi (Model D oscillators)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.54 (FAST AUDIO on) | modeldigi-v0.1 | 2026-10-23 | [repo](https://github.com/simonjohansson/ModelDigi) |
-| **digislicer** (pina (irpina)) | mod | - | 2.5 (2026-10-20); Digitakt mk1 OS 1.53 only | v2.5 | 2026-10-20 | [repo](https://github.com/irpina/digislicer) |
+| **digislicer** (pina (irpina)) | mod | - | 2.5 (2026-10-20); Digitakt mk1 OS 1.53 and 1.54 | v2.5 | 2026-10-20 | [repo](https://github.com/irpina/digislicer) |
 | **diginular** (Horhik) | mod | - | Digitakt mk1 OS 1.54 | v0.10.0 | 2026-10-20 | [repo](https://github.com/Horhik/diginular) |
 | **digiscreen** (irpina) | tool | - | main @ 2faefb1 (2026-10-19), untagged | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
-| **reslicer** (tonyrewin) | mod | - | Digitakt mk1 | - | 2026-10-19 | [repo](https://github.com/tonyrewin/reslicer-digitakt) |
+| **reslicer** (tonyrewin) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-19 | [repo](https://github.com/tonyrewin/reslicer-digitakt) |
 | **Request: additional sequencer pages for DN1/DT1** (ChopChop) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1) |
 | **Request: DT MIDI retrigger** (TGN) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-82-dt-midi-retrigger) |
 | **TRIG pages** (digitaktplus) | mod | - | Digitakt mk1 OS 1.53 | - | 2026-10-17 | [repo](https://github.com/digitaktplus/trig-pages) |
-| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) · [forum](https://elektronmods.com/thread-66-digitakt-mk1-midi-cc-naming) |
-| **digirequests (Digitakt request mods)** (sumedho) | mod | - | - | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) · [cc names module](https://github.com/sumedho/digirequests/tree/main/modules/cc-names) |
+| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) · [forum](https://elektronmods.com/thread-66-digitakt-mk1-midi-cc-naming) |
+| **digirequests (Digitakt request mods)** (sumedho) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) · [cc names module](https://github.com/sumedho/digirequests/tree/main/modules/cc-names) |
 | **Digitakt Pattern Editor (JUCE)** (mk3stn3r) | editor | - | main @ 08a6c0c (2026-10-16), no releases; Digitakt MKI; offline sample playback over USB audio needs OS 1.20 or later | - | 2026-10-16 | [repo](https://github.com/mk3stn3r/digitaktEditor) |
-| **digihealth** (pina (irpina)) | mod | - | v1.1.1 (2026-10-14); Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys OS 1.43 (1.1, SYSTEM INFO only) | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
+| **digihealth** (pina (irpina)) | mod | - | v1.1.1 (2026-10-14); Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 and 1.44; Digitone II OS 1.12 (experimental) | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
 | **Digineighbor (NEIGHBOR machine)** (pina (irpina)) | mod | - | 0.7 (commit 2026-10-09; latest tagged release v0.6, 2026-10-02); Digitakt mk1 1.53, 1.54 | v0.6 | 2026-10-09 | [repo](https://github.com/irpina/digineighbor) · [forum](https://elektronmods.com/thread-21-digineighor-a-neighbor-machine-for-the-digitakt-mk1) |
 | **elk-herd** (mzero) | tool | - | 3.3.7 (2026-10-09) per altstrument | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [web app](https://electric.kitchen/crunch/elk-herd/) |
 | **Digidrum** (soejrd) | mod | repo unreachable | v0.4.1-alpha.1 (2026-10-06); Digitakt mk1 OS 1.53 (Digitone and Syntakt are stated goals, not current targets) | - | 2026-10-06 | [repo](https://github.com/soejrd/digidrum) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1 (2026-10-09); firmware from the forum's firmware list; one user reports it needs 1.43 | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1 (2026-10-09); your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README) | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
 | **rouletrro (Digitakt MK1 emulator in Rust)** (Ondrysak) | emulator | - | main (2026-10-01), untagged, one commit; Digitakt OS 1.53 only (the MAIN OS is checked by hash; the user supplies the file) | - | 2026-10-01 | [repo](https://github.com/Ondrysak/rouletrro) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1 (2026-09-30); Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
@@ -96,7 +96,7 @@ Data last verified: 2026-12-21
 | **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | main @ 9f85fc8 (2026-02-27) | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [web app](https://luizvarela.github.io/elektron-sample-prep/) |
 | **dtdump** (droelfdroelf) | tool | repo archived | - | - | 2024-09-20 | [repo](https://github.com/droelfdroelf/dtdump) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **digi1_mods** (gdeo607) | mod | - | builds v3p, v3q-spectrum, v3r-all; elekloader build 2.0d; Digitakt mk1 OS 1.53 | - | - | [repo](https://github.com/gdeo607/digi1_mods) |
+| **digi1_mods** (gdeo607) | mod | - | builds v3p, v3q-spectrum, v3r-all; elekloader build 2.0d; Digitakt mk1 OS 1.53 and 1.54 | - | - | [repo](https://github.com/gdeo607/digi1_mods) |
 | **digigrain** (lucykowal) | mod | - | Digitakt mk1 OS 1.53 | - | - | [repo](https://github.com/lucykowal/digigrain) |
 | **digirta** (Alez22) | mod | - | 0.3.0 (build file name, no published release); Digitakt mk1 OS 1.53 only | - | - | [repo](https://github.com/Alez22/digirta) |
 | **screendump** (jakobbak) | tool | - | no firmware change needed; Digitakt only (--instrument dt) | - | - | [repo](https://github.com/jakobbak/screendump) |
@@ -148,7 +148,7 @@ _Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
 
 ### digiemu
 
-**An emulator for testing Digitakt mk1 and Digitone mk1 mods without hardware.**
+**An emulator for the Digitakt mk1, Digitone mk1, Model:Cycles and Model:Samples that runs their own OS on Windows and Apple silicon Macs.**
 
 2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
 
@@ -156,7 +156,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-0
 
 _Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 20_
+_Sources: forum thread 20, README (2026-12-21)_
 
 ### Digineighbor (NEIGHBOR machine)
 
@@ -172,7 +172,7 @@ _Sources: forum thread 21, elekloader release v0.4.0, README (2026-11-11)_
 
 ### Digisophie / Sophie for Digitakt
 
-**SOPHIE, a metallic percussion machine for the Digitakt mk1, adapted from Sophie for Schwung.**
+**SOPHIE, a metallic percussion machine for the Digitakt mk1 with four models: FUSE, BOOM, PIPE and SHARD.**
 
 Metallic percussion machine (FUSE, BOOM, PIPE, SHARD), fixed-point adaptation of "Sophie for Schwung" by mestela. Repo distributes source only. Needs elekloader. last_activity = Synthtopia article date. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open).
 
@@ -180,7 +180,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: four models FUSE,
 
 _Related: mod for `elekloader` (catalogue notes: "needs elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: synthtopia, gearnews, README (2026-11-11)_
+_Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21)_
 
 ### takt1ccname (MIDI CC naming)
 
@@ -190,7 +190,7 @@ Author says it is "done and as good as it's going to get" (2026-10-15). Uses a c
 
 _Related: mod for `elekloader` (README: built as an elekloader linkable mod); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 66, README (2026-11-11)_
+_Sources: forum thread 66, README (2026-11-11), README (2026-12-21)_
 
 ### digirequests (Digitakt request mods)
 
@@ -200,7 +200,7 @@ Module collection suggested in the CC-naming thread. Its cc-names module reporte
 
 _Related: mod for `elekloader` (README: each mod is an Elekloader format-2 module); mod for `modwerk` (README: each folder is laid out for Modwerk's source builder) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 66, README (2026-11-11)_
+_Sources: forum thread 66, README (2026-11-11), README (2026-12-21)_
 
 ### x0x (808/909 kick machines)
 
@@ -244,11 +244,11 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v0.8.0 adds OS 1.
 
 _Related: mod for `modwerk` (modwerk sdk/digitakt/modules/digistring names this repo as source (2026-11-09)); mod for `elekloader` (catalogue notes: "elekloader mod") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-10-29; read 2026-12-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-10-29; read 2026-12-11), README (2026-12-21)_
 
 ### DigiFilter
 
-**Extra per-track filter modes for the Digitakt mk1: band-pass, comb, TRASH and Oberheim-style types.**
+**Extra per-track filter modes for the Digitakt mk1 and Digitone mk1: band-pass, comb, TRASH and Oberheim-style types.**
 
 Extra per-track filter modes (BP, BP2, COMB, TRASH). README: audio path done and validated, FLTR response curve cosmetic gap, known BP clipping at some frequencies. GPL-2.0-or-later, 6 commits. Note: the Tone+FX package list also names a digifilter-1.0 package.
 
@@ -256,7 +256,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v1.3 adds a Digit
 
 _Related: mod for `elekloader` (README: build needs elekloader 0.5+ and its cores); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
 
 ### Filter+ (13 filter types)
 
@@ -282,13 +282,13 @@ _Sources: GitHub README, lapin-list, README (2026-11-11)_
 
 ### digi1_mods
 
-**A patch set for the Digitakt mk1 with chords on audio tracks, synth machines, Plaits-style engines and utility pages.**
+**A set of elekloader mods for the Digitakt mk1: chords on audio tracks, synth machines, Plaits engines, an LFO matrix, scope pages and an EQ.**
 
 Patch set with a POLY core, synth machines and utility pages. "Unofficial and unsupported". Hardware test state per README: v3r-all confirmed on a unit, v3p / v3q not yet tested, 2.0d build only checked in emulation. MIT for the author's code, 6 commits, 4 stars. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open).
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu); bundles `tone-fx` (README: Tone+FX, Digital Alchemy DSP's master effects suite, ported) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
 
 ### Digi CMI
 
@@ -310,7 +310,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: 2.5 replaces GRID
 
 _Related: mod for `elekloader` (catalogue notes: a curated mod in the elekloader shop); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.2.0, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, elekloader release v0.2.0, README (2026-11-11), README (2026-12-21)_
 
 ### DT-FM
 
@@ -322,7 +322,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: eight algorithms,
 
 _Related: builds on `digisophie` (notes); mod for `elekloader` (README changelog: compatibility with other Elekloader mods); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README, DSP.md, THIRD_PARTY.md (2026-11-20)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README, DSP.md, THIRD_PARTY.md (2026-11-20), README (2026-12-21)_
 
 ### Digidrum
 
@@ -354,7 +354,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: FAST AUDIO runs h
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21)_
 
 ### digirta
 
@@ -430,11 +430,11 @@ _Sources: GitHub stub, digi-roll-studio README, SYXGRID README, altstrument (202
 
 ### digiscreen
 
-**An Android web page that mirrors the screen of a Digitakt mk1, Digitone mk1 or Model over USB MIDI.**
+**An Android web page that mirrors the screen of a Digitakt, Digitone, Model:Cycles or Model:Samples over USB MIDI.**
 
 Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
 
-_Sources: altstrument tools page_
+_Sources: altstrument tools page, README (2026-12-21)_
 
 ### DigiPools
 
@@ -472,7 +472,7 @@ S.A.M. (1982 speech synthesiser) as a machine: type a phrase on the naming scree
 
 _Related: mod for `elekloader` (README: built with elekloader from the stock OS file); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21)_
 
 ### DIGISEQ (Digitakt)
 
@@ -502,7 +502,7 @@ SP-303 Vinyl-Sim-style levelling master compressor in place of the stock compres
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); variant of `gestalt-digitakt` (README: PUMP now lives on in GESTALT for Digitakt) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, CHANGELOG (2026-11-27; read 2026-12-08)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, CHANGELOG (2026-11-27; read 2026-12-08), README (2026-12-21)_
 
 ### DIRECT JUMP (Digitakt)
 
@@ -570,7 +570,7 @@ The instrument's screen live in a terminal or window at 30 fps for OBS capture; 
 
 _Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
 
 ### reslicer
 
@@ -580,7 +580,7 @@ Gives the SLICE knob beat divisions (1/1 to 1/16T) at the project tempo and a ra
 
 _Related: mod for `elekloader` (README: an elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### digitakt-mods
 
@@ -600,7 +600,7 @@ Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file s
 
 _Related: mod for `elekloader` (catalogue notes: a machine "via elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### diginular
 
@@ -778,11 +778,11 @@ _Sources: GitHub search 2026-11-17, README (2026-11-17), mod.json_
 
 **Pitch bend, mod wheel, aftertouch and breath from an external keyboard for the Digitakt mk1's tracks.**
 
-Pitch bend, mod wheel, aftertouch and breath controller from an external keyboard: modulation of audio tracks 1-8, pass-through to MIDI out on tracks A-H, velocity sensitivity per track, presets, saved with the project. A Modwerk SDK module, not submitted to the Modwerk library yet. Tested with host unit checks and in digiemu; ships a hardware stress-test script. Found by GitHub search 2026-11-05.
+Pitch bend, mod wheel, aftertouch and breath controller from an external keyboard: modulation of audio tracks 1-8, pass-through to MIDI out on tracks A-H, velocity sensitivity per track, presets, saved with the project. A Modwerk SDK module, in the Modwerk library since 2026-11-07. Tested with host unit checks and in digiemu; ships a hardware stress-test script. Found by GitHub search 2026-11-05.
 
 _Related: mod for `modwerk` (README: a module for Modwerk, written with the Modwerk SDK); uses tool `digiemu` (README: tested on the firmware in the digiemu emulator) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-06, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-12-21)_
 
 ### Flex+ (FlexBus machine)
 
@@ -866,13 +866,13 @@ _Sources: state/NEW.md 2026-11-16, README (2026-11-16)_
 
 ### flexmods (Digitakt elekloader mods)
 
-**A collection of 22 mods for the Digitakt mk1, from trig modes, scenes and fills to generative sequencing.**
+**A collection of 28 mods for the Digitakt mk1, from trig modes, scenes and fills to generative sequencing.**
 
 A collection of 22 elekloader mods for the Digitakt MKI, each its own .elemod in the releases; every mod works alone and with the others, and with all 22 in one build the OS is close to its memory limit (VISUALS, about 11 KB, and FREQSEQ are the largest). Key combinations are chosen not to clash (TRK + a key for several mods). Six mods add pages after the stock master pages (FUNC + LFO). seq-events comes from the FX LOCKS release (digitakt-fx-locks). The same author's ZIBENS, DIGIWAVE, FX Locks and LED colours are separate repos. No .syx shared. Found by GitHub search 2026-11-18. 2026-11-24 (tag v1.5, 2026-11-23): 28 mods. New: DASH (one read-only screen of the active track's values), DICE + AUTOPILOT (random rhythms per track or a slow mutation every 1-8 loops that pulls back to the original; the stored pattern is never written), G-EQ (4-band master EQ), SONIC MAX (master enhancer), GLUE (bus compressor with needle meter, parallel MIX and side-chain high pass), HELP (key and knob cards for every mod in the build, also for the author's other mods), PROJECT LINK (keeps eight mods' settings per project through hooks on new, load and save project). DEJA VU is merged into LFO+ 0.6 (29 waves, chaos waves, an envelope follower, LFO restart from another track's trigs); Elekloader refuses a build that still has the old dejavu. Snake and Pong moved from VISUALS to DigiARCADE. Several mods borrow their save buffers only while loading or saving, which frees RAM. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open).
 
 _Related: mod for `elekloader` (README: pick the .elemod files in Elekloader with core 4.4 and seq-events) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-18, README (2026-11-18), tag v1.5, README, mod READMEs and mod.json (2026-11-24), tag v1.5.1, README, mod.json (2026-11-25), tags v1.5.2-v1.5.4, README, visuals README and mod.json (2026-12-09; read 2026-12-10)_
+_Sources: state/NEW.md 2026-11-18, README (2026-11-18), tag v1.5, README, mod READMEs and mod.json (2026-11-24), tag v1.5.1, README, mod.json (2026-11-25), tags v1.5.2-v1.5.4, README, visuals README and mod.json (2026-12-09; read 2026-12-10), README (2026-12-21)_
 
 ### T9-KeyScale (Digitakt mk1)
 

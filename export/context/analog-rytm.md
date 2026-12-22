@@ -214,6 +214,8 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 ## 8. Mods, firmware, loaders and emulators for this device
 
 - **analog-emu (rytm-emu)** (emulator, wip, tested: not stated, base OS Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42) https://github.com/trigcondition/analog-emu
+- **Elektron Emu** (emulator, wip, tested: not stated, base OS one OS version per machine (named in each plug-in's README); not read by us) https://github.com/xerydian/elektron-emu
+- **Elektron Emu (joshklomp)** (emulator, wip, tested: not stated, base OS user-supplied OS files) https://github.com/joshklomp/emu-elektron
 - **sidecar-emu (Sidecar emulator)** (emulator, wip, tested: not stated) https://github.com/Iced-Cream/sidecar-emu
 - **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
 - **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (closed beta since 2026-12-11: sign-up needed, 200 places shared by all machines, install over USB); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk

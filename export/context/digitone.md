@@ -171,37 +171,36 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
-- **digiemu** (emulator, stable, tested: not stated, base OS firmware from the forum's firmware list; one user reports it needs 1.43) https://github.com/elekloader/digiemu
+- **digiemu** (emulator, stable, tested: not stated, base OS your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)) https://github.com/elekloader/digiemu
 - **digiemu-vst3** (emulator, wip, tested: not-stated, base OS Digitakt OS 1.53 or Digitone OS 1.44 (.syx from Elektron, not included)) https://github.com/Tuth/digiemu-vst3
 - **elekloader** (loader, active, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed) https://github.com/elekloader/elekloader
 - **Modwerk (formerly Octamod)** (loader, active, tested: partly, base OS Octatrack 1.40C; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (research); Digitakt 1.53/1.54; Digitone 1.43/1.44; Digitakt II 1.17 (closed beta since 2026-12-11: sign-up needed, 200 places shared by all machines, install over USB); Digitone II research ongoing; Model:Cycles 1.13 (base 6ecdd4b9 released 2026-12-03, built from the user's own OS file); Analog Four MKII 1.56 (A4 base from core-a4 0.5; one author-tested module)) https://github.com/repeat98/modwerk
 - **telos (elekloader OS)** (loader, wip, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on core-dt2 1.2; Digitone II 1.12 on core-dn2 0.5; Model:Cycles/Samples 1.13 on core-mc/ms 0.4; Digitone mk1 now needs core-dn1 5.4 (5.0-5.3 build, but every mod is refused with E26). Digitone mk1 / Keys OS 1.43 and 1.44 on elekloader core-dn1 5.0 or newer; Octatrack MKI/MKII OS 1.40C on core-ot 0.41 or newer (emulator); Analog Rytm MKII OS 1.74 on core-ar2 0.18; Analog Four MKII OS 1.56 on core-a4mk2 0.10 (both built against stock only)) https://github.com/elekloader/telos
 - **ARP MENU (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digiarpmenu
-- **CHOKE GROUPS (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 3.1 or later) https://github.com/irpina/digichoke
+- **CHOKE GROUPS (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.1 (built from source when read on 2026-12-21)) https://github.com/irpina/digichoke
 - **CTRL+ / USER CFG (Digitone mk1)** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44; core-dn1 4.0) https://github.com/DigiAlchemydsp/CTRL-PLUS
 - **DigiAlchemy GamePack Vol.1** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1
 - **DigiArp MIDI (DA27)** (mod, beta, tested: unit, base OS Digitone mk1 OS 1.44; elekloader core 4.1.1 + seq-events 0.1) https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator
 - **DigiCandy** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiCandy
-- **DigiChroma** (mod, pre-release, tested: emulator, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2; source option DIGITONE needs unreleased core-dn1 3.3)) https://github.com/irpina/digichroma
-- **DigiCosm** (mod, pre-release, tested: unit, base OS Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2), checked in digikit's emulator) https://github.com/irpina/digicosm
-- **DigiHalo** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihalo
-- **digihealth** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys OS 1.43 (1.1, SYSTEM INFO only)) https://github.com/elekloader/digihealth
-- **DigiHoard** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digihoard
+- **DigiFilter** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/DigiAlchemydsp/DigiFilter
+- **DigiHalo** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 4.1)) https://github.com/irpina/digihalo
+- **digihealth** (mod, wip, tested: unit, base OS Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 and 1.44; Digitone II OS 1.12 (experimental)) https://github.com/elekloader/digihealth
+- **DigiHoard** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 4.1)) https://github.com/irpina/digihoard
 - **digipivi** (mod, active, tested: emulator, base OS Digitone mk1 and Keys OS 1.44 (pinned by hash); elekloader core-dn1 5.4 and seq-events 0.1) https://github.com/Dracyr/digipivi
-- **DigiPrism** (mod, wip, tested: unit, base OS Digitone mk1 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiprism
-- **DigiReel** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digireel
-- **DIGISEQ (Digitone)** (mod, wip, tested: unit, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digiseq
+- **DigiPrism (formerly DigiChroma)** (mod, wip, tested: unit, base OS Digitone mk1 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiprism
+- **DigiReel** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 4.1)) https://github.com/irpina/digireel
+- **DIGISEQ (Digitone)** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/ClaidArremer/digitone-digiseq
 - **DIGISNAKE (Digitone)** (mod, unreachable, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-digisnake
 - **Digisophie-DN (SOPHIE for the Digitone)** (mod, unreachable, tested: unit, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/x2k77m1/digisophie-dn
 - **DigiSplash** (mod, unlabeled, tested: unit, base OS Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43) https://github.com/DigiAlchemydsp/DigiSplash
-- **DigiSwarm** (mod, wip, tested: unit, base OS Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiswarm
+- **DigiSwarm (formerly DigiCosm)** (mod, wip, tested: unit, base OS Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1)) https://github.com/irpina/digiswarm
 - **digitables** (mod, released, tested: partly, base OS Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys same OS file, untried) https://github.com/irpina/digitables
-- **DigiTide** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitide
+- **DigiTide** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 4.1)) https://github.com/irpina/digitide
 - **Digitone arp modifications** (mod, wip, tested: unit, base OS Digitone mk1 / Keys OS 1.44) https://github.com/scotblock/digitone-arp-mod
 - **Digitone Degrader** (mod, unreachable, tested: not stated) https://github.com/morriess/Digitone-Degrader
 - **Digitone Drum Mode** (mod, beta, tested: partly, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later (the build pins 5.4) and seq-events) https://github.com/morriess/Digitone-Drum-Mode
 - **Digitone Multitrack Sequencer** (mod, beta, tested: emulator, base OS Digitone mk1 / Keys OS 1.44; elekloader core-dn1 5.3 or later and seq-events) https://github.com/morriess/Digitone-Multitrack-Sequencer
-- **DigiTriad** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 3.2)) https://github.com/irpina/digitriad
+- **DigiTriad** (mod, beta, tested: unit, base OS Digitone mk1 (elekloader core-dn1 4.1)) https://github.com/irpina/digitriad
 - **DIRECT JUMP (Digitone)** (mod, wip, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/ClaidArremer/digitone-directjump
 - **DN1-LAB 0.2.1 alpha** (mod, unverified, tested: not stated) https://github.com/Jickssa/DN1-LAB-0.2.1-alpha
 - **DRUM+ (FM drum machine for Digitone mk1)** (mod, released, tested: unit, base OS Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and machines companion 0.2)) https://github.com/DigiAlchemydsp/DRUM-PLUS
@@ -216,14 +215,14 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 - **MIDI LOOPBACK (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digiloop
 - **MIDI MONITOR (elekloader std-showcase)** (mod, alpha, tested: emulator, base OS Digitakt mk1 1.53/1.54, Digitone mk1 1.43/1.44, Model:Cycles and Model:Samples 1.13, Digitakt II 1.17, Digitone II 1.12, Analog Rytm MKII 1.74, Analog Four MKII 1.56; needs elekloader's std1 cores (most still draft pull requests)) https://github.com/elekloader/std-showcase
 - **MUTINY (modular sequencers for Digitone mk1)** (mod, active, tested: unit, base OS Digitone mk1 OS 1.44) https://github.com/mbaumannn/mutiny
-- **OB-1 (elektrob-1)** (mod, wip, tested: partly, base OS Digitakt mk1, Digitone mk1 / Keys) https://github.com/simonjohansson/elektrob-1
+- **OB-1 (elektrob-1)** (mod, wip, tested: partly, base OS Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44) https://github.com/simonjohansson/elektrob-1
 - **PHREAKOID** (mod, unreachable, tested: unit, base OS Digitone mk1) https://github.com/x2k77m1/phreakoid
 - **plock2sound** (mod, unreachable, tested: not-stated, base OS 1.43 (Digitone mk1 and Keys)) https://github.com/AvroraPolnareff/plock2sound
 - **PROGRAM CHANGE -> SOUND (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digipcsound
-- **PUMP (Digitone)** (mod, wip, tested: partly, base OS Digitone mk1 / Keys) https://github.com/ClaidArremer/digitone-pump
-- **RingTone (master ring mod / wavefold / EQ)** (mod, wip, tested: unit, base OS Digitone mk1 / Digitone Keys OS 1.43) https://github.com/DigiAlchemydsp/RingTone
+- **PUMP (Digitone)** (mod, wip, tested: partly, base OS Digitone mk1 / Keys OS 1.44) https://github.com/ClaidArremer/digitone-pump
+- **RingTone (master ring mod / wavefold / EQ)** (mod, wip, tested: unit, base OS Digitone mk1 / Digitone Keys OS 1.43 and 1.44) https://github.com/DigiAlchemydsp/RingTone
 - **SampleTone** (mod, unreachable, tested: not-stated, base OS Digitone mk1 / Keys OS 1.44) https://github.com/x2k77m1/sampletone
-- **SAY IT** (mod, wip, tested: emulator, base OS Digitone mk1, Digitakt mk1) https://github.com/DigiAlchemydsp/sayit
+- **SAY IT** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54) https://github.com/DigiAlchemydsp/sayit
 - **SEND FX (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44) https://github.com/irpina/digisendfx
 - **SOLO & MUTE GROUPS (Digitone mk1)** (mod, wip, tested: emulator, base OS Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)) https://github.com/irpina/digisolo
 - **taktone** (mod, wip, tested: not-stated, base OS Digitakt 1.53/1.54 on Digitone mk1 hardware) https://github.com/water-feature/taktone

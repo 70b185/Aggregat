@@ -4,9 +4,23 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions (#49)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1b841f9a6efc245c4bc860a00ce8a1a5c5b1bcee"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1b841f9a6efc</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: Digitakt Sample Manager (Tool, Digitakt, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-sample-manager"/>
@@ -16,16 +30,16 @@
     <summary>A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI.</summary>
   </entry>
   <entry>
-    <title>Daily update 2026-12-21</title>
-    <link href="https://github.com/70b185/Aggregat/commit/85d68695b56b9337576fa83e0b7a0027435f3423"/>
-    <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
+    <title>Compare every followed repo with its description</title>
+    <link href="https://github.com/70b185/Aggregat/commit/a8ce19b21426b5773b02a10a2d220e28c8bfbf73"/>
+    <id>https://70b185.github.io/Aggregat/#commit-a8ce19b21426</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="update"/>
   </entry>
   <entry>
-    <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked</title>
-    <link href="https://github.com/70b185/Aggregat/commit/1216894988d71eb42d820574d7ce6bf0a2387872"/>
-    <id>https://70b185.github.io/Aggregat/#commit-1216894988d7</id>
+    <title>Daily update 2026-12-21</title>
+    <link href="https://github.com/70b185/Aggregat/commit/85d68695b56b9337576fa83e0b7a0027435f3423"/>
+    <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -398,14 +412,7 @@
     <id>https://70b185.github.io/Aggregat/#project-greipr</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A monome norns script between MIDI controllers and a stock Digitakt II, with soft takeover, macros and scene morphing.</summary>
-  </entry>
-  <entry>
-    <title>Static pages per entry and device; quieter change report and code search</title>
-    <link href="https://github.com/70b185/Aggregat/commit/e5c7a1888a7d780481a97e894701d8662bccd628"/>
-    <id>https://70b185.github.io/Aggregat/#commit-e5c7a1888a7d</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="update"/>
+    <summary>A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.</summary>
   </entry>
   <entry>
     <title>Database file out of git (built from the JSON on demand); status values documented, last push on the pages</title>
@@ -450,13 +457,5 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="project"/>
     <summary>Colours the Digitakt mk1's trig LEDs by what each trig carries, such as locks, micro timing or conditions.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: WTB-03 Packer (Tool, Machinedrum)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=wtb-03-packer"/>
-    <id>https://70b185.github.io/Aggregat/#project-wtb-03-packer</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A web page that converts Serum wavetables into packages for the WTB-03 user machine on the Machinedrum.</summary>
   </entry>
 </feed>

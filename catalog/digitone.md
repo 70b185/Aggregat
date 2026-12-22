@@ -16,7 +16,7 @@ Data last verified: 2026-12-21
 | **Overwitch** (dagargo) | tool | - | 2.2 (2025-12-21) | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **LYRA (Digitakt mk1 and Digitone mk1)** (JohanStache) | mod | - | 0.5 (release v0.5, 2026-12-11): lower CPU use and a smaller file, output identical to 0.4. Digitone folder: LYRA and LYRA LITE 0.3, LYRA FM 0.1 (untagged); Digitakt mk1 OS 1.53/1.54 (elekloader, machine-pages); Digitone mk1 and Keys OS 1.44 (elekloader core-dn1 5.3, machines 0.6) | v0.5 | 2026-12-11 | [repo](https://github.com/JohanStache/lyra-dt) |
 | **digiemu-vst3** (Tuth) | emulator | - | first commit (2026-12-10), no release; Digitakt OS 1.53 or Digitone OS 1.44 (.syx from Elektron, not included) | v1.0.0 | 2026-12-10 | [repo](https://github.com/Tuth/digiemu-vst3) |
-| **DIGISEQ (Digitone)** (ClaidArremer) | mod | - | 0.2 (2026-10-26), Digitone mk1/Keys OS 1.43/1.44; CHANGELOG.md added 2026-11-02; Digitone mk1 / Keys | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-digiseq) |
+| **DIGISEQ (Digitone)** (ClaidArremer) | mod | - | 0.2 (2026-10-26), Digitone mk1/Keys OS 1.43/1.44; CHANGELOG.md added 2026-11-02; Digitone mk1 / Keys OS 1.44 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-digiseq) |
 | **DIRECT JUMP (Digitone)** (ClaidArremer) | mod | - | Digitone mk1 OS 1.44 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-directjump) |
 | **digipivi** (Dracyr (pv)) | mod | - | v0.13 (2026-12-10): Dulcarnon 0.13 with the Euclidean and Turing pages in one mod, and BACT Macros 0.1; Digitone mk1 and Keys OS 1.44 (pinned by hash); elekloader core-dn1 5.4 and seq-events 0.1 | v0.13 | 2026-12-10 | [repo](https://github.com/Dracyr/digipivi) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0 (tag, 2026-12-08); stock OS; profiles from Elektron's published MIDI tables (no OS version named) | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
@@ -31,13 +31,13 @@ Data last verified: 2026-12-21
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **GESTALT (Digitone)** (ClaidArremer) | mod | - | 5.2 (2026-11-08): SHAPE morphs the fold's curve; Digitone mk1 / Keys OS 1.44 (1.43 untested), elekloader core-dn1 4.0 or later | - | 2026-11-13 | [repo](https://github.com/ClaidArremer/digitone-gestalt) |
 | **Flex+ (FlexBus machine)** (DigiAlchemydsp) | mod | - | 1.1 (2026-11-10; elemod files keep the machine revision 1.0); Digitone mk1 / Keys OS 1.44 (core-dn1 4.0 + machines 0.2); Digitakt mk1 OS 1.54 (core 4.0 + machine-pages 1.1) | v1.1 | 2026-11-10 | [repo](https://github.com/DigiAlchemydsp/Flex-Plus) |
-| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | 2.0o (2026-09-30); Digitone mk1 / Digitone Keys OS 1.43 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) · [releases](https://github.com/DigiAlchemydsp/RingTone/releases) |
+| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | 2.0o (2026-09-30); Digitone mk1 / Digitone Keys OS 1.43 and 1.44 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) · [releases](https://github.com/DigiAlchemydsp/RingTone/releases) |
 | **MUTINY (modular sequencers for Digitone mk1)** (mbaumannn) | mod | - | v0.2.1 (tag, 2026-11-08; mutiny-0.2.1.elemod); Digitone mk1 OS 1.44 | v0.2.1 | 2026-11-08 | [repo](https://github.com/mbaumannn/mutiny) |
 | **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1; Digitone mk1 / Keys | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
 | **SEND FX (Digitone mk1)** (irpina) | mod | - | Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-11-07 | [repo](https://github.com/irpina/digisendfx) |
 | **DigiArp MIDI (DA27)** (aleks-karachevtsev) | mod | - | DA27 0.9-dev11 (experimental beta); Digitone mk1 OS 1.44; elekloader core 4.1.1 + seq-events 0.1 | v0.9.0-beta | 2026-11-07 | [repo](https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator) |
 | **LFOX** (x2k77m1) | mod | repo unreachable | v1.0c (tag, 2026-11-05; v1.0b and v1.0a before); Digitone mk1 / Keys OS 1.44 only; elekloader core-dn1 4.0 | v1.0c | 2026-11-05 | [repo](https://github.com/x2k77m1/lfox) |
-| **CHOKE GROUPS (Digitone mk1)** (irpina) | mod | - | choke 0.1, no release yet; Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 3.1 or later | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digichoke) |
+| **CHOKE GROUPS (Digitone mk1)** (irpina) | mod | - | choke 0.2 (2026-11-05), no release yet; Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.1 (built from source when read on 2026-12-21) | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digichoke) |
 | **PROGRAM CHANGE -> SOUND (Digitone mk1)** (irpina) | mod | - | 0.1, no release yet; Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased) | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digipcsound) |
 | **MIDI LOOPBACK (Digitone mk1)** (irpina) | mod | - | loopback 0.1, no release yet; Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased) | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digiloop) |
 | **SOLO & MUTE GROUPS (Digitone mk1)** (irpina) | mod | - | 0.1, no release yet; Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased) | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digisolo) |
@@ -45,39 +45,37 @@ Data last verified: 2026-12-21
 | **CTRL+ / USER CFG (Digitone mk1)** (DigiAlchemydsp) | mod | - | usercfg 0.6a (README); Digitone mk1 / Keys OS 1.44; core-dn1 4.0 | v0.6a | 2026-11-04 | [repo](https://github.com/DigiAlchemydsp/CTRL-PLUS) |
 | **Filter+ (13 filter types)** (DigiAlchemydsp) | mod | - | 1.0 (2026-11-02); Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.0 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS) |
 | **DRUM+ (FM drum machine for Digitone mk1)** (DigiAlchemydsp) | mod | - | 1.0 (2026-11-02); Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and machines companion 0.2) | v1.0.1 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/DRUM-PLUS) |
-| **PUMP (Digitone)** (ClaidArremer) | mod | - | 2.12 (2026-11-02): FUNC + YES is the stock TEMP SAVE again; 2.11 reversed REL to match the stock compressor; Digitone mk1 / Keys | - | 2026-11-02 | [repo](https://github.com/ClaidArremer/digitone-pump) |
-| **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b (tag, 2026-10-31); Digitone mk1, Digitakt mk1 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
-| **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
+| **PUMP (Digitone)** (ClaidArremer) | mod | - | 2.12 (2026-11-02): FUNC + YES is the stock TEMP SAVE again; 2.11 reversed REL to match the stock compressor; Digitone mk1 / Keys OS 1.44 | - | 2026-11-02 | [repo](https://github.com/ClaidArremer/digitone-pump) |
+| **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b (tag, 2026-10-31); Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | main @ c79bd5e (2026-10-29), no releases yet; Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 (Digitakt II not supported) | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
 | **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 (B01) | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **SampleTone** (x2k77m1) | mod | repo unreachable | Digitone mk1 / Keys OS 1.44 | - | 2026-10-27 | [repo](https://github.com/x2k77m1/sampletone) |
 | **PHREAKOID** (x2k77m1) | mod | repo unreachable | Digitone mk1 | v1.0a | 2026-10-26 | [repo](https://github.com/x2k77m1/phreakoid) |
 | **Digitone MK1 Modding Project** (rumorismo) | research | - | Digitone mk1 / Keys OS 1.44 (1.43 named as compatible) | - | 2026-10-26 | [repo](https://github.com/rumorismo/Elektron-Mods) |
 | **DIGISNAKE (Digitone)** (ClaidArremer) | mod | repo unreachable | Digitone mk1 / Keys | - | 2026-10-25 | [repo](https://github.com/ClaidArremer/digitone-digisnake) |
-| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1, Digitone mk1 / Keys | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
+| **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3 (2026-10-24); Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
+| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
 | **Digitone arp modifications** (scotblock) | mod | - | Digitone mk1 / Keys OS 1.44 | patches-2026-10-20-e11 | 2026-10-20 | [repo](https://github.com/scotblock/digitone-arp-mod) |
 | **digiscreen** (irpina) | tool | - | main @ 2faefb1 (2026-10-19), untagged | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **VAWT** (x2k77m1) | mod | repo unreachable | Digitone mk1 / Keys OS 1.43, 1.44 | v0.1z | 2026-10-19 | [repo](https://github.com/x2k77m1/VAWT) |
 | **Request: additional sequencer pages for DN1/DT1** (ChopChop) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1) |
-| **DigiTide** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 3.2) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitide) |
-| **DigiTriad** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 3.2) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitriad) |
-| **DigiReel** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 3.2) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digireel) |
-| **DigiHoard** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 3.2) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihoard) |
-| **DigiHalo** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 3.2) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihalo) |
-| **DigiPrism** (irpina) | mod | - | 0.2 beta; Digitone mk1 (elekloader, fxkit on core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiprism) |
-| **DigiSwarm** (irpina) | mod | - | 0.2 beta; Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiswarm) |
-| **digihealth** (pina (irpina)) | mod | - | v1.1.1 (2026-10-14); Digitakt mk1 OS 1.53 (digihealth 1.0); Digitone mk1 + Keys OS 1.43 (1.1, SYSTEM INFO only) | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
+| **DigiTide** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitide) |
+| **DigiTriad** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitriad) |
+| **DigiReel** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digireel) |
+| **DigiHoard** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihoard) |
+| **DigiHalo** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihalo) |
+| **DigiPrism (formerly DigiChroma)** (irpina) | mod | - | 0.2 beta; Digitone mk1 (elekloader, fxkit on core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiprism) |
+| **DigiSwarm (formerly DigiCosm)** (irpina) | mod | - | 0.2 beta; Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiswarm) |
+| **digihealth** (pina (irpina)) | mod | - | v1.1.1 (2026-10-14); Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 and 1.44; Digitone II OS 1.12 (experimental) | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
 | **DigiAlchemy GamePack Vol.1** (DigiAlchemydsp) | mod | - | Digitone mk1 / Keys OS 1.43 | v0.21 | 2026-10-14 | [repo](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) |
 | **Digisophie-DN (SOPHIE for the Digitone)** (x2k77m1 (port); soejrd (Digisophie)) | mod | repo unreachable | 0.1h (2026-10-14); Digitone mk1 / Keys OS 1.43 and 1.44 | 0.1h | 2026-10-14 | [repo](https://github.com/x2k77m1/digisophie-dn) |
 | **digitables** (pina (irpina)) | mod | - | 1.4 (commit 2026-10-07; no GitHub release yet); Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys same OS file, untried | v1.3 | 2026-10-07 | [repo](https://github.com/irpina/digitables) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1 (2026-10-09); firmware from the forum's firmware list; one user reports it needs 1.43 | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1 (2026-10-09); your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README) | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) · [forum](https://elektronmods.com/thread-20-digiemu-a-digitakt-and-digitone-emulator) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) · [forum mod list](https://elektronmods.com/mods.php?id=7) · [tutorial](https://elektronmods.com/thread-8-first-steps-in-elektron-firmware-modding-unpack-edit-repack) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1 (2026-09-30); Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0 (2026-09-30); Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **DigiCosm** (pina (irpina)) | mod | - | 0.1; Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2), checked in digikit's emulator | v0.2 | - | [repo](https://github.com/irpina/digicosm) |
-| **DigiChroma** (pina (irpina)) | mod | - | 0.1; Digitone mk1 OS 1.43 and 1.44 (core-dn1 3.2; source option DIGITONE needs unreleased core-dn1 3.3) | v0.2 | - | [repo](https://github.com/irpina/digichroma) |
 | **Elektroid** (dagargo) | tool | - | 3.4 (2026-08-22) | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **plock2sound** (AvroraPolnareff) | mod | repo unreachable | v1.0; 1.43 (Digitone mk1 and Keys) | - | - | [repo](https://github.com/AvroraPolnareff/plock2sound) · [forum](https://elektronmods.com/mods.php?id=29) |
 | **Digitone Degrader** (morriess) | mod | repo unreachable | - | - | - | [repo](https://github.com/morriess/Digitone-Degrader) |
@@ -128,7 +126,7 @@ _Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
 
 ### digiemu
 
-**An emulator for testing Digitakt mk1 and Digitone mk1 mods without hardware.**
+**An emulator for the Digitakt mk1, Digitone mk1, Model:Cycles and Model:Samples that runs their own OS on Windows and Apple silicon Macs.**
 
 2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
 
@@ -136,7 +134,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-0
 
 _Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 20_
+_Sources: forum thread 20, README (2026-12-21)_
 
 ### RingTone (master ring mod / wavefold / EQ)
 
@@ -146,7 +144,7 @@ Master effects with a DIGI FX page. Tested on hardware and in digiemu. Open item
 
 _Related: mod for `elekloader` (catalogue notes: "built with elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub release 2.0o, README (2026-11-11)_
+_Sources: GitHub release 2.0o, README (2026-11-11), README (2026-12-21)_
 
 ### x0x (808/909 kick machines)
 
@@ -171,6 +169,18 @@ _Sources: forum thread 78_
 Forum thread listing stock firmware. Not fetched in detail yet. Remember: this aggregator links to stock firmware sources but never hosts them.
 
 _Sources: forum overview_
+
+### DigiFilter
+
+**Extra per-track filter modes for the Digitakt mk1 and Digitone mk1: band-pass, comb, TRASH and Oberheim-style types.**
+
+Extra per-track filter modes (BP, BP2, COMB, TRASH). README: audio path done and validated, FLTR response curve cosmetic gap, known BP clipping at some frequencies. GPL-2.0-or-later, 6 commits. Note: the Tone+FX package list also names a digifilter-1.0 package.
+
+_Latest seen (2026-10-31, secondary directories): altstrument: v1.3 adds a Digitone mk1/Keys build (six filter modes) and splits Filter+FX into its own project; v1.2 caps Digitakt OB resonance at 75 %; v1.1b lowers per-voice cost. Stock OS: Digitakt 1.54, Digitone 1.44. GPL-2.0-or-later._
+
+_Related: mod for `elekloader` (README: build needs elekloader 0.5+ and its cores); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
 
 ### Filter+ (13 filter types)
 
@@ -214,7 +224,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: FAST AUDIO runs h
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21)_
 
 ### DigiCandy
 
@@ -250,30 +260,6 @@ _Related: unclear `ringtone` (Tone+FX README calls RingTone "the older RingTone 
 
 _Sources: GitHub README, lapin-list, README (2026-11-11), releases/4.3b README and notes (2026-11-14), docs/PATTERN-STORAGE.md (2026-11-14)_
 
-### DigiCosm
-
-**Microcosm-style effects for the Digitone mk1's audio inputs.**
-
-Microcosm-style effects for the audio inputs. "Nothing has run on a Keys". Not yet: saving loops, program changes, expression pedal. GPL-2.0-or-later, 2 commits, 3 stars.
-
-_Latest seen (2026-10-31, secondary directories): Renamed DigiSwarm (altstrument: v0.1.2, 2026-10-18; grain/micro-loop effects and looper). v0.2 (2026-10-18) adds a mixer, two LFOs and pattern-stored p-locks and drops presets. Repo now github.com/irpina/digiswarm (elektronmods lists it as "Digicosm - a Hologram Microcosm Inspired Effects Processor")._
-
-_Related: mod for `elekloader` (README: an elekloader mod on fxkit (core-dn1 4.1)); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
-
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
-
-### DigiChroma
-
-**A Chroma Console-style effects pedal for the Digitone mk1's audio inputs, with four reorderable modules.**
-
-Chroma Console-style effects pedal for the inputs: four reorderable modules, five effects each. Emulator only, not on hardware. GPL-2.0-or-later, 1 commit.
-
-_Latest seen (2026-10-31, secondary directories): Renamed DigiPrism (altstrument: v0.1.1, 2026-10-18; Digitone audio-input effects pedal, pre-release). v0.2 (2026-10-18) adds a mixer, two LFOs and pattern-stored p-locks and drops presets. Repo now github.com/irpina/digiprism._
-
-_Related: mod for `elekloader` (README: an elekloader mod on fxkit (core-dn1 4.1)); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
-
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
-
 ### Elektroid
 
 **A sample and SysEx manager for many Elektron devices.**
@@ -308,11 +294,11 @@ _Sources: elektronmods id 39, SYXGRID README, docs/samples.md (2026-11-15), docs
 
 ### digiscreen
 
-**An Android web page that mirrors the screen of a Digitakt mk1, Digitone mk1 or Model over USB MIDI.**
+**An Android web page that mirrors the screen of a Digitakt, Digitone, Model:Cycles or Model:Samples over USB MIDI.**
 
 Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
 
-_Sources: altstrument tools page_
+_Sources: altstrument tools page, README (2026-12-21)_
 
 ### plock2sound
 
@@ -340,7 +326,7 @@ Two-channel pedal for the Digitone mk1 audio inputs: a wet channel (reverb, dela
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### DigiTriad
 
@@ -350,7 +336,7 @@ Three-voice rhythmic pitch shifter for the Digitone mk1 inputs, chromatic or in 
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### DigiReel
 
@@ -360,7 +346,7 @@ Time-warp pedal for the Digitone mk1 inputs: an always-listening tape played at 
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### DigiHoard
 
@@ -370,7 +356,7 @@ Echo collector for the Digitone mk1 inputs: a delay that plays from a 3-minute m
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### DigiHalo
 
@@ -380,7 +366,7 @@ Reverb pedal for the Digitone mk1 inputs with twelve reverb machines. elekloader
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### digitakt-digitone-mcp
 
@@ -410,7 +396,7 @@ S.A.M. (1982 speech synthesiser) as a machine: type a phrase on the naming scree
 
 _Related: mod for `elekloader` (README: built with elekloader from the stock OS file); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21)_
 
 ### SampleTone
 
@@ -450,7 +436,7 @@ Digitone mk1 version of DIGISEQ (per-track sequencer choice). elekloader mod. GP
 
 _Related: variant of `digiseq-digitakt` (same author, Digitone build); mod for `elekloader` (catalogue notes: "elekloader mod"); bundles `digisnake-digitone` (README: DIGISNAKE carries on in DIGISEQ for Digitone, unchanged) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21)_
 
 ### PUMP (Digitone)
 
@@ -460,7 +446,7 @@ Digitone version of the PUMP master compressor. elekloader mod (id pump). GPL. F
 
 _Related: variant of `pump-digitakt` (same author, Digitone build); mod for `elekloader` (catalogue notes: "elekloader mod"); vendors `ringtone` (README: adapted from Tone+FX's digictl (DigiAlchemydsp/RingTone), GPL-2.0-or-later) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21)_
 
 ### DIRECT JUMP (Digitone)
 
@@ -482,16 +468,6 @@ _Related: variant of `digisnake-digitakt` (same author, Digitone build); mod for
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
-### Elektron-Screen-Tool
-
-**Shows the instrument's screen live in a terminal or window at 30 fps, for screen capture.**
-
-The instrument's screen live in a terminal or window at 30 fps for OBS capture; fork of jakobbak/screendump. MIT. Found by GitHub search 2026-11-02; README start read.
-
-_Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
-
-_Sources: GitHub search 2026-11-02, README_
-
 ### OB-1 (elektrob-1)
 
 **OB-1, a machine after the Oberheim OB-1 oscillator section for the Digitakt mk1 and Digitone mk1.**
@@ -500,7 +476,7 @@ Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file s
 
 _Related: mod for `elekloader` (catalogue notes: a machine "via elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### elkflash
 
@@ -558,7 +534,7 @@ _Related: vendors `elekloader` (README: repo tree includes elekloader); uses too
 
 _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
-### DigiPrism
+### DigiPrism (formerly DigiChroma)
 
 **Turns the Digitone mk1 into an effects pedal for its audio inputs: four reorderable modules with five effects each.**
 
@@ -566,9 +542,9 @@ Turns the Digitone mk1 into a pedal for its audio inputs. Four reorderable modul
 
 _Related: mod for `elekloader` (README: an elekloader mod on fxkit (core-dn1 4.1)); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
-### DigiSwarm
+### DigiSwarm (formerly DigiCosm)
 
 **A granular and loop effects engine for the Digitone mk1's two audio inputs, with eleven engines and a 60-second looper.**
 
@@ -576,7 +552,7 @@ Granular/loop effects engine for the Digitone mk1's two audio inputs (eleven eng
 
 _Related: mod for `elekloader` (catalogue notes: source also in elekloader as mods/digiswarm-dn1); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
 
 ### CTRL+ / USER CFG (Digitone mk1)
 
@@ -590,13 +566,13 @@ _Sources: GitHub search 2026-11-05, README, README (2026-11-11)_
 
 ### CHOKE GROUPS (Digitone mk1)
 
-**Two choke groups for the Digitone mk1, set per track: a note fades out the other tracks of its group.**
+**Four choke groups for the Digitone mk1, set per track and lockable per step: a note fades out the other tracks of its group.**
 
-Two choke groups set per track from the Mod Menu and saved with the project: a note on a track fades out the voices of the group's other tracks over one 32-sample block (0.7 ms). Names no firmware address (uses ev_voice_on, ev_render_voices, fw_voice_track). Checked only in digiemu (11 voices choked, output RMS measured); not heard, not on a unit.
+Four choke groups (A to D; two in 0.1), set per synth track with CHK on the second TRIG page and saved per pattern: a note on a track fades out the voices of the group's other tracks over one 32-sample block (0.7 ms). Names no firmware address (uses ev_voice_on, ev_render_voices, fw_voice_track). Checked only in digiemu (11 voices choked, output RMS measured); not heard, not on a unit.
 
 _Related: mod for `elekloader` (README: an elekloader mod on core-dn1); uses tool `digiemu` (README: checked in digiemu (headless Session)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-05, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-05, README, README (2026-11-11), README (2026-12-21)_
 
 ### PROGRAM CHANGE -> SOUND (Digitone mk1)
 

@@ -155,6 +155,7 @@ Report results with the [test-result issue form](https://github.com/70b185/Aggre
 
 ## 8. Mods, firmware, loaders and emulators for this device
 
+- **digiemu** (emulator, tested: not stated, base OS your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, …) https://github.com/elekloader/digiemu
 - **elekloader** (loader, tested: unit, base OS Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; …) https://github.com/elekloader/elekloader
 - **telos (elekloader OS)** (loader, tested: partly, base OS Digitakt mk1 1.53/1.54 on core 4.5; Digitakt II 1.17 on …) https://github.com/elekloader/telos
 - **Elektron Model:Samples mods (Yan Hugman)** (mod, tested: unit, base OS Model:Samples OS 1.13 only; built in Elekloader (core …) https://github.com/YanHugman/hugman-ms-mods

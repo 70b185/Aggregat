@@ -25,6 +25,7 @@ Data last verified: 2026-12-21
 | **a4mk1-mpe (MPE for the Analog Four MK1)** (ClaidArremer) | mod | - | mod 0013-mpe (main, 2026-11-16: optional kit switch); Analog Four MK1 OS 1.56 only (not MKII or Analog Keys) | - | 2026-11-16 | [repo](https://github.com/ClaidArremer/a4mk1-mpe) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-11-14 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
+| **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **Analog Four / Keys MK1 OS 1.56 mods** (hugz202) | mod | - | Analog Four / Analog Keys MK1, OS 1.56 only (not MKII) | - | 2026-10-28 | [repo](https://github.com/hugz202/AE-analog-four-mods) |
 | **RytmRandomizer** (buzzijose-hub) | tool | - | main @ 892aaff (2026-09-28); Analog Rytm MK2 and Analog Four MK2 | - | 2026-09-28 | [repo](https://github.com/buzzijose-hub/rytmrandomizer) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
@@ -103,6 +104,16 @@ _Sources: GitHub code search 2026-11-03, README_
 Emulator for Analog Rytm, Analog Four/Keys and the Syntakt that boots your own OS file (Syntakt: main screen, digital tracks and modelled analog tracks sound), for testing mods. MIT. Found by GitHub search 2026-11-02; README start read.
 
 _Sources: GitHub search 2026-11-02, README_
+
+### Elektron-Screen-Tool
+
+**Shows the instrument's screen live in a terminal or window at 30 fps, for screen capture.**
+
+The instrument's screen live in a terminal or window at 30 fps for OBS capture; fork of jakobbak/screendump. MIT. Found by GitHub search 2026-11-02; README start read.
+
+_Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
 
 ### analoghealth
 

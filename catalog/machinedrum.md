@@ -33,7 +33,7 @@ Data last verified: 2026-12-21
 | **Machinedrum USR machines (RASP, KOOK, SMSH...)** (SamplesAndSnacks) | mod | - | Machinedrum with MDX X.20 | - | 2026-10-18 | [repo](https://github.com/SamplesAndSnacks/machinedrum-rasp) |
 | **MachineModule (desktop)** (AcidReff) | emulator | - | 0.4.6 (native Apple Silicon JIT) | v0.4.6 | 2026-10-16 | [repo](https://github.com/AcidReff/MachineModule) |
 | **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26A09-beta (2026-10-09) | 26A09-beta | 2026-10-09 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
-| **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | main @ c446179 (2026-10-09); MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
+| **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | MDS 1.1 (2026-10-23); MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
 | **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B (2026-10-09) | - | 2026-10-09 | [homepage](https://github.com/jmamma/MDX) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
 | **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1 (pre-release, 2026-09-25); your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
@@ -75,9 +75,9 @@ _Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/e
 
 **A browser tool that adds new sound models next to the stock machines of a Machinedrum OS you load.**
 
-Browser tool adding extra sound models next to the stock machines of a Machinedrum OS you load (1.63, X.14, 26A09 beta, MDX X.20 B). Licence: GPL-3.0-or-later; distribution: browser-installer. Listed by altstrument; README read 2026-11-11.
+Browser tool adding extra sound models next to the stock machines of a Machinedrum OS you load (1.63, X.14, 26A09 beta, MDX X.20 B). Licence: GPL-3.0-or-later; distribution: browser-installer. Listed by altstrument; README read 2026-11-11. 2026-12-21 (README): patching is temporarily disabled, and MDX X.20 is not supported at the moment.
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
 ### machinedrum-kit
 
@@ -105,7 +105,7 @@ _Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14)_
 
 Machine Dump Standard: spec, example DSP machines and Python packers for custom machines in the USR slots of MDX 2.0. Licence: unspecified; distribution: source-only. Listed by altstrument.
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
 
 ### mds-tools (MDS packer and certifier)
 

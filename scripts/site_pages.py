@@ -156,6 +156,11 @@ def entry_page(p, devs, by_id):
             f'<p><a class="go" href="../../?p={escape(pid)}">Open in the catalogue</a>'
             + (f'<a class="go" href="{escape(p["repo"])}" rel="nofollow">Project page</a>' if p.get("repo") else "") + "</p>",
             "<dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"]
+    for q in ([by_id[p["part_of"]]] if p.get("part_of") else []):
+        body += [f'<p>Part of <a href="../{escape(q["id"])}/">{escape(q["name"])}</a>.</p>']
+    for q in by_id.values():
+        if q.get("part_of") == pid:
+            body += [f'<p>Includes <a href="../{escape(q["id"])}/">{escape(q["name"])}</a>: {escape(q["summary"])}</p>']
     if p.get("brings"):
         body += ["<p>Beside its mods it brings: " + escape(", ".join(BRINGS[b] for b in p["brings"])) + ".</p>"]
     if p.get("features"):
@@ -166,7 +171,7 @@ def entry_page(p, devs, by_id):
                  f"{escape(str(lib['how']))}).</p>"]
     if p.get("own_mods"):
         body += ["<h2>Mods it ships</h2>", "<ul>" + "".join(
-            f"<li><b>{escape(str(m['name']))}</b>: {escape(str(m['what']))}"
+            f"<li><b>{escape(str(m['name']))}</b>" + (f" by {escape(m['author'])}" if m.get("author") else "") + f": {escape(str(m['what']))}"
             + (' <span class="m">(helper module)</span>' if m.get("role") == "helper" else "")
             + (f' <span class="m">({escape(TESTED[m["tested"]])})</span>' if m.get("tested") else "")
             + (' <span class="m">(closed beta, sign-up needed)</span>' if m.get("access") == "beta" else "")

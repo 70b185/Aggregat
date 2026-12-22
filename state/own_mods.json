@@ -577,10 +577,6 @@
   "first_seen": "2026-12-08",
   "updated": "2026-11-20"
  },
- "modwerk:sdk/drafts/arr-rows": {
-  "first_seen": "2026-12-08",
-  "updated": "2026-11-29"
- },
  "modwerk:sdk/drafts/combo": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-18"
@@ -592,10 +588,6 @@
  "modwerk:sdk/drafts/midi-cc-slots": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-12"
- },
- "modwerk:sdk/drafts/smart-reload": {
-  "first_seen": "2026-12-08",
-  "updated": "2026-12-08"
  },
  "modwerk:sdk/model-cycles/modules/attack": {
   "first_seen": "2026-12-08",
@@ -628,6 +620,10 @@
  "modwerk:sdk/octatrack/modules/arp-key-locks": {
   "first_seen": "2026-12-13",
   "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/arr-rows": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-11-29"
  },
  "modwerk:sdk/octatrack/modules/bar-led": {
   "first_seen": "2026-12-13",
@@ -860,6 +856,10 @@
  "modwerk:sdk/octatrack/modules/slow-lfo": {
   "first_seen": "2026-12-13",
   "updated": "2026-11-12"
+ },
+ "modwerk:sdk/octatrack/modules/smart-reload": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/songbook": {
   "first_seen": "2026-12-08",

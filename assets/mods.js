@@ -26,6 +26,11 @@
   const feats = p => { try { return JSON.parse(p.features || "[]"); } catch (e) { return []; } };
   const TESTED = {"unit": "tested on a unit", "partly": "partly tested on a unit", "emulator": "emulator only", "not-stated": "tests not stated"};
   const isHelper = m => m.role === "helper";
+  const parts = (D, id) => D.projects.filter(p => p.part_of === id);     // telos is part of elekloader
+  // the first person an author field names; a mod counts as the platform author's when it names that person or nobody
+  const firstName = a => String(a || "").trim().split(/\s*[(;,]/)[0];
+  const makers = p => list(p.made_by).length ? list(p.made_by) : [firstName(p.author)];
+  const byMaker = (p, m) => makers(p).some(n => n.toLowerCase() === firstName(m.author).toLowerCase());
   const shortAuthor = a => String(a || "").split(/\s*[(;]/)[0];
   // a platform's own mods are one card each, installed via it. Left out: helper modules (cores, hook buses), named on
   // the platform's page, and mods that are catalogue entries themselves (own_entry). scripts/build.py does the same.
@@ -52,6 +57,8 @@
     const hosts = {};
     D.relations.forEach(r => { if (r.type === "mod_for") (hosts[r.project] = hosts[r.project] || []).push(r.target); });
     ownMods(D).forEach(m => { hosts[m.id] = [m.platform]; });
+    // a mod for a part of a platform is found under the platform too
+    Object.values(hosts).forEach(hs => hs.slice().forEach(h => { const up = (D.projects.find(p => p.id === h) || {}).part_of; if (up && !hs.includes(up)) hs.push(up); }));
     return hosts;
   }
   // every filter of the mods view except the device: the device bar counts from this, so its numbers follow the
@@ -96,18 +103,18 @@
     const total = catalogue(D, S.all).length, nOwn = catalogue(D, S.all).filter(p => p.platform).length;
 
     const loaderCount = id => catalogue(D, S.all).filter(p => (hosts[p.id] || []).includes(id)).length;
-    // what a tile says: the platform's own mods and the catalogued projects by others, never one bare number
-    const othersCount = id => catalogue(D, S.all).filter(p => !p.platform && (hosts[p.id] || []).includes(id)).length;
+    // what a tile says: the mods it leads to, by who wrote them, never one bare number
     const BRINGS = {"hot-load": "no new flash per mod", "safe-boot": "safe boot", "web-builder": "browser builder", "desktop-app": "desktop app",
       "emulator": "emulator", "sdk": "SDK", "tests": "tests", "profiling": "profiling"};   // long labels: scripts/build.py
-    const tileCount = l => { const o = Math.max(lib(l) ? lib(l).modules : 0, own(l).length) - own(l).filter(isHelper).length, x = othersCount(l.id);
-      return [o ? `${o} own` : "", x ? `${x} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
+    const tileCount = l => { const ms = catalogue(D, S.all).filter(p => (hosts[p.id] || []).includes(l.id)), own = ms.filter(m => byMaker(l, m)).length;
+      return [own ? `${own} by ${makers(l)[0]}` : "", ms.length - own ? `${ms.length - own} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
     const tileBrings = l => list(l.brings).map(b => BRINGS[b] || b).join(" · ");
     // the picker lists platforms with catalogued mods for the chosen devices; the chosen one always stays visible,
     // so a device filter can never hide the way back. Platforms whose mods are not catalogued one by one get a line.
-    const ls = loaders.filter(l => l.id === S.via || (loaderCount(l.id) && ctx.devOk(list(l.devices))))
+    // a part of a platform (part_of) has no tile of its own: it is named on the platform's
+    const ls = loaders.filter(l => l.id === S.via || !l.part_of && (loaderCount(l.id) && ctx.devOk(list(l.devices))))
       .sort((a, b) => a.name.localeCompare(b.name, "en", {sensitivity: "base"}));   // by name: the counts are no ranking
-    const quiet = loaders.filter(l => !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)));
+    const quiet = loaders.filter(l => !l.part_of && !loaderCount(l.id) && l.id !== S.via && ctx.devOk(list(l.devices)));
     const devSummary = l => { const ds = list(l.devices).map(d => (ctx.devName[d] || d).replace(/ \(.*\)$/, ""));
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
     const nHelp = S.via ? own(byId[S.via]).filter(isHelper).length : 0;
@@ -150,11 +157,13 @@
       <h2 class="md-h">Loaders and platforms <span>pick one to see its mods</span></h2>
       <div class="md-loaders">
         ${ls.map(l => `<button class="md-ld${S.via === l.id ? " on" : ""}" data-v="${esc(l.id)}" title="${esc(l.summary || short(l.notes, 220))}">
-          <b>${esc(short(l.name, 48))}</b><span>${tileCount(l)} · ${esc(devSummary(l))}</span>${tileBrings(l) ? `<span>${esc(tileBrings(l))}</span>` : ""}</button>`).join("")}
+          <b>${esc(short(l.name, 48))}</b><span>${tileCount(l)} · ${esc(devSummary(l))}</span>${tileBrings(l) ? `<span>${esc(tileBrings(l))}</span>` : ""}${parts(D, l.id).map(q =>
+            `<span>with <b>${esc(q.name.replace(/\s*\(.*\)$/, ""))}</b>: ${esc(tileBrings(q))}</span>`).join("")}</button>`).join("")}
       </div>
       ${quiet.length ? `<p class="md-note md-quiet">Also: ${quiet.map(l => `<a href="?p=${esc(l.id)}">${esc(short(l.name, 40))}</a>`).join(", ")}
         (their mods are not catalogued one by one; see each page)</p>` : ""}
       <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length} shown${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
+      ${S.via ? parts(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> is part of ${esc(byId[S.via].name)}: ${esc(q.summary)}</p>`).join("") : ""}
       <div class="md-grid">${rows.map(card).join("") || `<div class="empty">${S.via && ctx.devs.length
         ? `${esc(byId[S.via].name)} has no catalogued mods for the chosen device. <button class="md-x" id="md-clear2">show all of its mods</button>`
         : "Nothing matches."}</div>`}</div>`;

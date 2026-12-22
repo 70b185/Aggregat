@@ -11,6 +11,7 @@ everything) says nothing about one mod and is skipped, so such a commit does not
 """
 import datetime
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -40,6 +41,20 @@ def helpers(p):
 def cards(p):
     """The platform's mods that get a card: no helpers, and none that is a catalogue entry itself (own_entry)."""
     return [m for m in p.get("own_mods") or [] if m.get("role") != "helper" and not m.get("own_entry")]
+
+
+def first_name(author):
+    """The first person an author field names: "gdeo607 (port); Alez22 (STRING)" -> "gdeo607"."""
+    return re.split(r"\s*[(;,]", str(author or "").strip())[0]
+
+
+def maker(p):
+    return (p.get("made_by") or [first_name(p.get("author"))])[0]
+
+
+def by_maker(p, author):
+    """Is this mod by the platform's own author? A mod without an author field is."""
+    return not author or first_name(author).lower() in {n.lower() for n in p.get("made_by") or [first_name(p.get("author"))]}
 
 
 def mod_url(p, m):

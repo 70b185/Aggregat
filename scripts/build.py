@@ -267,22 +267,34 @@ by_upd = lambda rows: sorted(rows, key=updated, reverse=True)
 BULK_UNTIL = "2026-11-03"
 cut_new = max(str(_dt.date.fromisoformat(str(checked)) - _dt.timedelta(days=7)), BULK_UNTIL)
 new = [p for p in real if p["status"] != "unverified" and found(p) > cut_new]
-# projects by other authors that install through the platform (the platform's own mods are counted apart)
-cnt = {p["id"]: sum(1 for q in real if not q.get("_owner") and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or []))
-       for p in inst}
+# every mod that installs through a platform (its own and catalogued projects), counted by who wrote it
+
+
+def through(p):
+    return [q for q in real if q["status"] not in ("unreachable", "unverified", "request")
+            and any(x["type"] == "mod_for" and x["id"] == p["id"] for x in q.get("relations") or [])]
+
+
 BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot when a mod fails", "web-builder": "builds in the browser",
           "desktop-app": "desktop app", "emulator": "own emulator", "sdk": "SDK for mod authors", "tests": "automated tests for mods",
           "profiling": "profiling and logs"}   # the same labels are in assets/mods.js and scripts/site_pages.py
 
 
-def own_count(p):
-    """The platform's own mods or modules: the count of its library when we counted one, else the ones listed here."""
-    lib, n = p.get("library"), len(p.get("own_mods") or [])
-    helpers = len(own_mods.helpers(p))
-    n = f"{n} ({helpers} of them helpers)" if helpers else n
-    if lib:
-        return f"{n} listed here ({lib['modules']} counted in its library on {lib['counted']})"
-    return n or "-"
+def counts(p):
+    """(mods by the platform's own author, with the author's name; mods by others)."""
+    qs = through(p)
+    mine = sum(own_mods.by_maker(p, q.get("author")) for q in qs)
+    return f"{mine} by {own_mods.maker(p)}" if mine else "-", len(qs) - mine or "-"
+
+
+def platform_order(rows):
+    """Alphabetical, with a part of a platform (part_of) right below that platform."""
+    top = sorted((p for p in rows if not p.get("part_of")), key=lambda q: q["name"].lower())
+    return [x for p in top for x in [p] + sorted((q for q in rows if q.get("part_of") == p["id"]), key=lambda q: q["name"].lower())]
+
+
+def part(p):
+    return f" <br>_part of {_pid[p['part_of']]['name']}_" if p.get("part_of") else ""
 
 
 # catalogued projects that build on the platform's code or ship code from it, without installing through it
@@ -326,18 +338,18 @@ else:
     mods.append("Nothing new.")
 mods.append("\n## Loaders and platforms\n\nThese do not change the sound themselves: they take your stock OS file "
             "and the mods you pick and build the custom OS on your computer or in the browser, or load mods on the unit "
-            "after one flash. In alphabetical order. The two counts are not a ranking: a platform is more than its number "
-            "of mods, and the counts follow how each project is organised. *Own mods* are the mods or modules in the "
-            "platform's own repo, each with a row of its own in the device sections (cores and other helper modules, "
-            "which do nothing alone, are only on the platform's page); *By others* are catalogued projects in repos of their own that install through it; "
+            "after one flash. In alphabetical order, a part of a platform right below it. The two counts are not a ranking: a platform is more than its number "
+            "of mods, and the counts follow how each project is organised. *By its author* and *By others* count every "
+            "mod in the device sections that installs through the platform, by who wrote it, whether it ships in the platform's "
+            "repo or in one of its own (cores and other helper modules do nothing alone and are not counted); "
             "*Code reused by* counts catalogued projects that build on its code or ship parts of it. "
             "*Brings* names what the platform gives beside mods, as far as our sources state it; \"-\" means we have "
             "not read it, not that there is nothing.\n")
-mods.append("| Loader / platform | Devices | How it works | Brings | Own mods | By others | Code reused by | Note | Tested | Updated | Links |\n"
+mods.append("| Loader / platform | Devices | How it works | Brings | By its author | By others | Code reused by | Note | Tested | Updated | Links |\n"
             "|---|---|---|---|---|---|---|---|---|---|---|")
-mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)} | {devs(p)} | {short(p, 150)} | {brings(p)} | {own_count(p)} | "
-         f"{cnt[p['id']] or '-'} | {built_on[p['id']] or '-'} | {shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
-         for p in sorted(inst, key=lambda q: q["name"].lower())]
+mods += [f"| **{cut(p['name'], 90)}** <br>{cut(p.get('author', '?'), 40)}{part(p)} | {devs(p)} | {short(p, 150)} | {brings(p)} | {counts(p)[0]} | "
+         f"{counts(p)[1]} | {built_on[p['id']] or '-'} | {shown_status(p) or '-'} | {tested(p)} | {updated(p)} | {links2(p)} |"
+         for p in platform_order(inst)]
 mods.append("\n## What is inside the collections\n\nSome entries bundle many mods or modules. These are the "
             "names their repos list; each collection still appears once in its device sections.\n")
 mods.append("| Collection | Devices | Contents |\n|---|---|---|")

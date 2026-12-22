@@ -67,6 +67,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Rewrite every project page for people, with a template for new entries (#56)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/5e6641001661f39668a027faa3311c6d5e4745b0"/>
+    <id>https://70b185.github.io/Aggregat/#commit-5e6641001661</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Compare every followed repo with its description (#50)</title>
     <link href="https://github.com/70b185/Aggregat/commit/4249388c640d390ab388f0629e939abaa0128d0d"/>
     <id>https://70b185.github.io/Aggregat/#commit-4249388c640d</id>
@@ -450,13 +457,5 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="project"/>
     <summary>An expanded PLAY+ for the Digitakt mk1: 30 play modes for the ONESHOT machine, from granular and tape to waveshaping.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Greipr (Digitakt II MIDI mediator for norns) (Tool, Digitakt II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=greipr"/>
-    <id>https://70b185.github.io/Aggregat/#project-greipr</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.</summary>
   </entry>
 </feed>

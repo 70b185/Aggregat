@@ -34,7 +34,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **Digi2String (STRING)** (gdeo607 (port); Alez22 (STRING)) - port of **digistring** (README: a floating-point port of Alez22's karplus.c); builds on **Digi2Core (machines-dt2 and sdk-dt2)** (README: machines-dt2 0.2 (Digi2Core)). [repo](https://github.com/gdeo607/Digi2String)
 - **digiemu** (pina (irpina)) - builds on **digikit** (README: digiemu is derived from m-dwyer/digikit at an upstream commit). [repo](https://github.com/elekloader/digiemu)
 - **digiemu-vst3** (Tuth) - port of **digiemu** (README: a native C++ port of digiemu by elekloader). [repo](https://github.com/Tuth/digiemu-vst3)
-- **digikit** (Em D (GitHub m-dwyer); develops in the ElekLabs organisation repo) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/ElekLabs/digikit)
+- **digikit** (Em D (ElekLabs)) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/ElekLabs/digikit)
 - **DIGISEQ (Digitakt)** (ClaidArremer) - bundles **DIGISNAKE (Digitakt)** (README: DIGISNAKE for Digitakt, unchanged, as its SNAKE type). [repo](https://github.com/ClaidArremer/digitakt-digiseq)
 - **DIGISEQ (Digitone)** (ClaidArremer) - variant of **DIGISEQ (Digitakt)** (same author, Digitone build); bundles **DIGISNAKE (Digitone)** (README: DIGISNAKE carries on in DIGISEQ for Digitone, unchanged). [repo](https://github.com/ClaidArremer/digitone-digiseq)
 - **DIGISNAKE (Digitakt)** (ClaidArremer) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/ClaidArremer/digitakt-digisnake)

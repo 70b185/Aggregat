@@ -172,6 +172,7 @@ def main(sync=False):
         if p["id"] in ids:
             err(f"{rel}: duplicate id {p['id']} (also in {ids[p['id']]})")
         ids[p["id"]] = rel
+    installs_via = {(p["id"], r["id"]) for p, _ in entries for r in p.get("relations") or [] if r["type"] == "mod_for"}
     for p, rel in entries:
         for d in p.get("devices") or []:
             if d not in devices:
@@ -184,6 +185,8 @@ def main(sync=False):
                 err(f"{rel} [{p['id']}] own_mods {m['name']}: access {m['access']!r} is not 'beta' (leave it out for open mods)")
             if m.get("origin") and m["origin"] not in ids:
                 err(f"{rel} [{p['id']}] own_mods {m['name']}: origin {m['origin']!r} is not a catalogue id")
+            if m.get("own_entry") and (m.get("origin"), p["id"]) not in installs_via:
+                err(f"{rel} [{p['id']}] own_mods {m['name']}: own_entry needs an `origin` whose entry has `mod_for` {p['id']}")
         for r in p.get("relations") or []:
             if r["id"] not in ids:
                 err(f"{rel} [{p['id']}]: relation {r['type']} -> {r['id']!r}, which is not in the catalogue")

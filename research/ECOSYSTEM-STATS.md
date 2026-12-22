@@ -118,8 +118,8 @@ Platforms that mods are built for (`mod_for` relations), with the incidents that
 | platform | mods for it | incidents citing it |
 |---|---|---|
 | [elekloader](../p/elekloader/) | 112 | 3 |
+| [Modwerk (formerly Octamod)](../p/modwerk/) | 13 | 103 |
 | [octabam](../p/octabam/) | 12 | 39 |
-| [Modwerk (formerly Octamod)](../p/modwerk/) | 11 | 103 |
 | [Cycles Engines](../p/cycles-engines/) | 4 | 0 |
 | [Sidecar / Expander](../p/sidecar-expander/) | 4 | 1 |
 | [MDX](../p/mdx/) | 3 | 0 |

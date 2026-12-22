@@ -46,7 +46,7 @@ SCHEMA = {
     "incidents": "id TEXT PRIMARY KEY, \"group\" TEXT, title TEXT, unit TEXT, seen TEXT, cause TEXT, cause_found_by TEXT, "
                  "fix TEXT, status TEXT, fix_checked TEXT, severity TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT",
     "incident_rules": "incident TEXT, rule TEXT",
-    "own_mods": "platform TEXT, name TEXT, author TEXT, devices TEXT, version TEXT, path TEXT, tested TEXT, note TEXT, origin TEXT, access TEXT, what TEXT",
+    "own_mods": "platform TEXT, name TEXT, author TEXT, devices TEXT, version TEXT, path TEXT, tested TEXT, note TEXT, origin TEXT, access TEXT, what TEXT, role TEXT, own_entry INTEGER, updated TEXT",
     "stock_os": "device TEXT, model TEXT, os TEXT, file TEXT, sha256 TEXT, released TEXT, sources TEXT, pinned_by TEXT, "
                 "pinned_count INTEGER, other_sha256 TEXT",
     "os_support": "device TEXT, project TEXT, use TEXT, os TEXT, ported TEXT, evidence TEXT, note TEXT",

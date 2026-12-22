@@ -541,3 +541,33 @@ def test_platform_table_is_no_ranking():
     assert dk[4] == str(len(data["digikit"]["own_mods"])) and "own emulator" in dk[3]
     emulators = (ROOT / "catalog" / "DEV-TOOLS.md").read_text(encoding="utf-8").split("## Emulators")[1].split("\n## ")[0]
     assert "| **digikit**" in emulators
+
+
+def test_platform_mods_are_listed_one_by_one():
+    """Every mod a platform ships has a row of its own; helpers and mods with an entry of their own do not get a second one."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import own_mods
+    projects = yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]
+    text = (ROOT / "catalog" / "MODS.md").read_text(encoding="utf-8")
+    dt2 = text.split("\n## Digitakt II\n")[1].split("\n## ")[0]
+    dk = next(p for p in projects if p["id"] == "digikit")
+    for m in own_mods.cards(dk):
+        if "digitakt-2" in (m.get("devices") or dk["devices"]):
+            assert f"| **{m['name']}" in dt2, m["name"]
+    assert "digikit mods" not in text
+    el = next(p for p in projects if p["id"] == "elekloader")
+    shown = {m["name"] for m in own_mods.cards(el)}
+    assert "core-dn1" not in shown and "DigiHalo" not in shown and "usb-audio-ot" in shown
+    assert text.count("| **DigiHalo**") == 1
+    state = own_mods.load()
+    assert all(own_mods.key(p, m) in state for p in projects for m in p.get("own_mods") or [])
+
+
+def test_own_mod_dates_skip_sweeps():
+    """A commit that touches many mods (a licence header) does not date any of them."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import own_mods
+    paths = [f"mods/m{i}" for i in range(8)]
+    log = ("@2026-12-20\n\n" + "\n".join(f"{p}/LICENSE" for p in paths) + "\n@2026-12-10\n\nmods/m1/a.c\nREADME.md\n"
+           "@2026-12-01\n\nmods/m1/b.c\nmods/m2/a.c\nmods/m10/a.c\n")
+    assert own_mods.last_changes(log, paths) == {"mods/m1": "2026-12-10", "mods/m2": "2026-12-01"}

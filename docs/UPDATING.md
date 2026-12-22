@@ -49,7 +49,8 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
    - a platform's module folder changed (a module added, removed or renamed) -> bring `own_mods` in line with the
      folders, one row per module, with `tested` from what the module's own README or the test notes say
      After the edits run `python3 scripts/own_mods.py --fetch`: it reads from each platform's git history the day each
-     of its mods last changed (`state/own_mods.json`); "Recently updated" sorts by it. No date is entered by hand
+     of its mods last changed and, for a mod that has none yet, the day it came out (`state/own_mods.json`); the sort
+     orders "Last updated" and "Release date" of the mods list use them. No date is entered by hand
    - changed README of a mod -> also check its `features` list (the main things it does, a few short points in our own words) and update it, with `README (YYYY-MM-DD)` in `sources`
    - a changed entry with a line "fixes waiting for a unit" -> standing task: look in the diff for a unit result for
      those incidents (release notes, test logs, TESTING.md). If one shows the fix ran on a unit, set its

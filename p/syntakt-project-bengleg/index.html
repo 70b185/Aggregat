@@ -20,17 +20,19 @@ main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h
 a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
 .m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
 ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+.lead{font-size:17px}.fig span{margin-right:24px}.fig b{font-size:20px}.know{border-left:3px solid var(--fg);padding-left:14px}summary{cursor:pointer;margin:12px 0}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
 <body><main>
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>Syntakt custom firmware (DelayCtrl, DJ filter, Drive rectifier)</h1>
 <p class="m">Mod for Syntakt</p>
-<p>Syntakt mods built on SyntHack OS: a freeze and beat repeat on the delay, a DJ filter and a drive rectifier.</p>
-<p><a class="go" href="../../?p=syntakt-project-bengleg">Open in the catalogue</a><a class="go" href="https://github.com/bengleg/syntakt-project" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>bengleg</dd><dt>Devices</dt><dd><a href="../../d/syntakt/">Syntakt</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit: PROJECT_STATUS: DelayCtrl&#x27;s freeze, chop-lock, fades and delay silencing, the DJ filter and the Drive rectifier are confirmed on hardware; DelayCtrl&#x27;s 9-step rate list and the FX SYN page have no hardware result; a four-feature build from the browser page is checked in headless Chrome only (read 2026-11-23) <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Syntakt OS 1.41 only (the build refuses any other stock file)</dd><dt>Version</dt><dd>v2o (tested baseline, untagged, 2026-11-23); v2l the known-good fallback</dd><dt>Install</dt><dd>build from your own Syntakt_OS1.41.syx on the GitHub Pages builder or with tools/build/build.py, then send it with Elektron Transfer</dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-23</dd><dt>Last push</dt><dd>2026-11-23</dd><dt>Source</dt><dd><a href="https://github.com/bengleg/syntakt-project" rel="nofollow">github.com/bengleg/syntakt-project</a></dd></dl>
-<h2>What it does</h2>
+<p class="lead">Syntakt mods built on SyntHack OS: a freeze and beat repeat on the delay, a DJ filter and a drive rectifier.</p>
+<p>A Syntakt for people who miss the Octatrack&#x27;s delay freeze. DelayCtrl catches the sound and repeats it while you hold on, a DJ filter sweeps the FX track, and the drive gets a rectifier for when it should hurt.</p>
+<h2>Highlights</h2>
 <ul><li>DelayCtrl: MOD B becomes an Octatrack-style freeze and beat repeat with chop-lock and fades</li><li>DJ filter in the FX filter&#x27;s TYPE list (in place of LP-Notch)</li><li>a rectifier mixed into the FX Drive above 5</li><li>a rearranged FX SYN page with reverb, filter and send controls</li><li>browser builder that patches your own OS 1.41 file locally</li></ul>
+<p><a class="go" href="../../?p=syntakt-project-bengleg">Open in the catalogue</a><a class="go" href="https://github.com/bengleg/syntakt-project" rel="nofollow">Project page</a></p>
+<dl><dt>Kind</dt><dd>Mod</dd><dt>By</dt><dd>bengleg</dd><dt>Devices</dt><dd><a href="../../d/syntakt/">Syntakt</a></dd><dt>Status</dt><dd>wip <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Syntakt OS 1.41 only</dd><dt>Version</dt><dd>v2o</dd><dt>Install</dt><dd>build from your own Syntakt_OS1.41.syx on the GitHub Pages builder or with tools/build/build.py, then send it with Elektron Transfer</dd><dt>Licence</dt><dd>MIT</dd><dt>Last activity seen</dt><dd>2026-11-23</dd><dt>Last push</dt><dd>2026-11-23</dd><dt>Source</dt><dd><a href="https://github.com/bengleg/syntakt-project" rel="nofollow">github.com/bengleg/syntakt-project</a></dd></dl>
 <p class="m">Sources: state/NEW.md 2026-11-23; README, MANUAL, PROJECT_STATUS, RECOVERY, LICENSE (2026-11-23); PROJECT_STATUS, STATE (2026-11-24)</p>
 <footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
 may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>

@@ -43,7 +43,7 @@ New in the catalogue
   https://70b185.github.io/Aggregat/p/digitakt-sample-manager/
 - 4Plock (Analog Four MKII pattern viewer) (tool, Analog Four / Analog Keys): A browser pattern viewer for the Analog Four MKII that shows a pattern's trigs and parameter locks, with the lab that decoded its SysEx.
   https://70b185.github.io/Aggregat/p/4plock/
-- Advanced Sequencer (Digitakt II) (mod, Digitakt II): Elekloader format-2 mods for the Digitakt II sequencer, a Playhead module and its companion, built on the official core-dt2 1.2. Tests: partly run on a unit.
+- Advanced Sequencer (Digitakt II) (mod, Digitakt II): Sequencer mods for the Digitakt II, installed through elekloader: a Playhead module and the companion it needs. Tests: partly run on a unit.
   https://70b185.github.io/Aggregat/p/dt2-advanced-sequencer/
 - Track Swing (Analog Rytm MKII) (mod, Analog Rytm): A Modwerk module for the Analog Rytm MKII that gives each of the 12 tracks its own swing amount, kept with the pattern. Tests: partly run on a unit.
   https://70b185.github.io/Aggregat/p/rytm-track-swing/

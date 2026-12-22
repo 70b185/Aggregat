@@ -20,20 +20,24 @@ main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h
 a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
 .m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
 ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+.lead{font-size:17px}.fig span{margin-right:24px}.fig b{font-size:20px}.know{border-left:3px solid var(--fg);padding-left:14px}summary{cursor:pointer;margin:12px 0}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}</style>
 </head>
 <body><main>
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>digimod (Digitakt II mod builder)</h1>
 <p class="m">Loader / platform for Digitakt II</p>
-<p>A local mod builder for the Digitakt II that packs an OS file from the mods you tick and checks it before download.</p>
+<p class="lead">A local mod builder for the Digitakt II that packs an OS file from the mods you tick and checks it before download.</p>
+<p>A tidy workshop for the Digitakt II that runs on your own computer. Tick the mods, get a firmware and, on a Mac, watch it boot in an emulator first. The star is Polyphony, which lets a track play chords by borrowing voices from idle ones.</p>
+<h2>Highlights</h2>
+<ul><li>Polyphony: up to eight voices per track</li><li>Plaits engines</li><li>Musical WAVE and Deja Vu LFOs</li><li>waveform zoom and a system load page</li></ul>
+<p class="know"><b>Good to know</b><br>Works with OS 1.16 only.</p>
 <p><a class="go" href="../../?p=digimod">Open in the catalogue</a><a class="go" href="https://github.com/endlea/digimod" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Loader / platform</dd><dt>By</dt><dd>endlea</dd><dt>Devices</dt><dd><a href="../../d/digitakt-2/">Digitakt II</a></dd><dt>Status</dt><dd>active <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit: per mod: each mod README says what ran on hardware <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt II OS 1.16</dd><dt>Version</dt><dd>0.2.0 (tag, 2026-11-07; Polyphony mod revised)</dd><dt>Licence</dt><dd>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-07</dd><dt>Last push</dt><dd>2026-11-07</dd><dt>Source</dt><dd><a href="https://github.com/endlea/digimod" rel="nofollow">github.com/endlea/digimod</a></dd></dl>
+<dl><dt>Kind</dt><dd>Loader / platform</dd><dt>By</dt><dd>endlea</dd><dt>Devices</dt><dd><a href="../../d/digitakt-2/">Digitakt II</a></dd><dt>Status</dt><dd>active <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>Digitakt II OS 1.16</dd><dt>Version</dt><dd>0.2.0</dd><dt>Licence</dt><dd>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later</dd><dt>Last activity seen</dt><dd>2026-11-07</dd><dt>Last push</dt><dd>2026-11-07</dd><dt>Source</dt><dd><a href="https://github.com/endlea/digimod" rel="nofollow">github.com/endlea/digimod</a></dd></dl>
 <p>Beside its mods it brings: own emulator.</p>
 <h2>Mods it ships</h2>
 <ul><li><b>Polyphony</b>: VOICES 1-8 per track, borrowing the DSP channels of idle tracks; chords recorded per trig, a chord editor on the TRIG page <span class="m">(partly tested on a unit)</span></li><li><b>Plaits</b> by Em D (digikit); Plaits by Emilie Gillet; port to 1.16 by endlea: Mutable Instruments Plaits as a PLAITS machine on the DSP: 25 models, four DX7 banks (port of digikit&#x27;s Plaits as pinned by the Digitakt II All-in-One) <span class="m">(emulator only)</span> <span class="m">(from <a href="../digikit/">digikit</a>)</span></li><li><b>Musical WAVE / Deja Vu</b> by Kári Garðarsson; port to 1.16 by endlea: LFO WAVE values 7-15: Deja Vu random loops (fixed or new per trig) and seven scale quantizers for SAMPLE TUNE (Kári Garðarsson&#x27;s Déjà Vu V5.1 and Musical WAVE V4 from the Digitakt II All-in-One, ported from 1.17 to 1.16) <span class="m">(emulator only)</span> <span class="m">(from <a href="../digitakt-ii-research/">digitakt-ii-research</a>)</span></li><li><b>One-Shot Zoom</b> by Kári Garðarsson; port to 1.16 by endlea: Zoom (1x, 2x, 3.75x) and pan the waveform on the ONESHOT SRC page with encoder C; display only (Kári Garðarsson&#x27;s ONESHOT Zoom V11, ported from 1.17 to 1.16) <span class="m">(emulator only)</span> <span class="m">(from <a href="../digitakt-ii-research/">digitakt-ii-research</a>)</span></li><li><b>System Load</b>: SETTINGS &gt; SYSTEM &gt; SYSTEM LOAD: DSP load (now, average, peak) and the voices in use <span class="m">(partly tested on a unit)</span></li></ul>
-<h2>Contains</h2>
-<p>musical-wave (Deja Vu), oneshot-zoom, plaits, polyphony, sysload</p>
+<details><summary>What is inside</summary><p>musical-wave (Deja Vu), oneshot-zoom, plaits, polyphony, sysload</p></details>
 <p class="m">Sources: GitHub search 2026-11-06; README</p>
 <footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
 may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>

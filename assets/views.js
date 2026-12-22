@@ -162,6 +162,12 @@
     const md = window.AggMd || (s => esc(s));
     const devs = list(p.devices).map(s => D.devices.find(d => d.slug === s)).filter(Boolean);
     const inMods = list(p.list).includes("mods") && p.kind !== "loader";
+    const json = (v, d) => { try { return JSON.parse(v || "") || d; } catch (e) { return d; } };
+    const hl = json(p.highlights, []), figs = Object.entries(json(p.figures, {}));
+    const updated = (p.pushed || p.last_activity || p.updated || "").slice(0, 10);
+    const facts = [["Runs on", p.os_short], ["Tested", p.tested && p.tested !== "not-stated" ? TESTED[p.tested] || p.tested : ""],
+      ["Version", p.version_short ?? p.version], ["Last update", updated]].filter(([, v]) => v);
+    const gone = {unreachable: "The repository is offline or private.", archived: "The repository is archived; no further work is expected."}[p.status];
     const kv = [["Kind", inMods ? "" : p.kind], ["Note", ({unreachable: "repo unreachable", archived: "repo archived", unverified: "not yet verified by us", request: "a request, no project yet"})[p.status] || ""], ["Tested", p.tested ? `${TESTED[p.tested] || p.tested}${p.tested_note ? ` (${p.tested_note})` : ""}` : ""],
       ["Base OS", p.base_os], ["Version", p.version], ["Licence", p.license || p.gh_license], ["Last activity", [p.last_activity, p.pushed && `pushed ${p.pushed.slice(0, 10)}`].filter(Boolean).join(" · ")],
       ["Created", p.created && p.created.slice(0, 10)], ["Stars", p.stars], ["In Aggregat since", p.first_seen], ["Install", p.install]].filter(([, v]) => v !== null && v !== undefined && v !== "");
@@ -170,25 +176,33 @@
       <p class="meta"><a href="?t=mods">← all mods</a></p>
       <h2 class="pj-h">${esc(p.name)}</h2>
       <p class="md-by">${esc(p.author)}${p.part_of && byId[p.part_of] ? ` · part of <a href="?p=${esc(p.part_of)}">${esc(byId[p.part_of].name)}</a>` : ""}</p>
-      ${all.filter(x => x.part_of === p.id).map(x => `<p class="meta">Includes <a href="?p=${esc(x.id)}">${esc(x.name)}</a>: ${esc(x.summary)}</p>`).join("")}
-      ${all.filter(x => x.packs && D.relations.some(r => r.type === "mod_for" && r.project === x.id && r.target === p.id)).map(x => `<p class="meta">Ready packs of its mods: <a href="?p=${esc(x.id)}">${esc(x.name)}</a></p>`).join("")}
       <div class="md-foot">${devs.map(d => devTag(ctx, d.slug)).join("")}</div>
+      ${p.summary ? `<p class="pj-sum">${esc(p.summary)}</p>` : ""}
+      ${p.story ? `<p class="pj-story">${esc(p.story)}</p>` : ""}
+      ${figs.length ? `<div class="pj-figs">${figs.map(([k, v]) => `<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("")}</div>` : ""}
+      ${hl.length ? `<h3>Highlights</h3><ul class="pj-feat">${hl.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+      ${p.good_to_know || gone ? `<p class="pj-know"><b>Good to know</b> ${esc(p.good_to_know || gone)}</p>` : ""}
+      ${facts.length ? `<dl class="pj-facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
       <div class="pj-act">${p.repo ? `<a class="tu-btn" href="${esc(p.repo)}">Repository</a>` : ""}
         ${Object.entries(links).map(([k, v]) => [].concat(v).map(u => `<a class="md-x" href="${esc(u)}">${esc(k.replace(/_/g, " "))}</a>`).join(" ")).join(" ")}
         <button class="md-x" id="pj-copy">copy link</button></div>
-      ${fs.length ? `<h3>What it does</h3><ul class="pj-feat">${fs.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
-        <p class="meta">In our words, from the sources listed below.</p>` : ""}
-      ${p.summary ? `<p class="pj-sum">${esc(p.summary)}</p>` : ""}
-      <div class="text pj-notes">${md(p.notes, "data/projects.yml")}</div>
-      ${p.contains ? `<h3>What is inside</h3><p class="text">${esc(p.contains)}</p>` : ""}
-      ${ms.length ? `<h3>Mods it ships (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}${m.author ? ` by ${esc(m.author)}` : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.role === "helper" ? "; helper module" : ""}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}${m.origin ? "; from " + esc(m.origin) : ""}</span></li>`).join("")}</ul>` : ""}
-      <dl class="pj-kv">${kv.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
-      ${rel.length ? `<h3>Related entries</h3><ul>${rel.join("")}</ul>` : ""}
+      ${all.filter(x => x.part_of === p.id).map(x => `<p class="meta">Includes <a href="?p=${esc(x.id)}">${esc(x.name)}</a>: ${esc(x.summary)}</p>`).join("")}
+      ${all.filter(x => x.packs && D.relations.some(r => r.type === "mod_for" && r.project === x.id && r.target === p.id)).map(x => `<p class="meta">Ready packs of its mods: <a href="?p=${esc(x.id)}">${esc(x.name)}</a></p>`).join("")}
+      ${ms.length ? `<h3>${p.platform ? `All mods in ${esc(name(p.platform))}` : "Mods it ships"} (${ms.length})</h3><ul>${ms.map(m => `<li><b>${esc(m.name)}</b>${m.version ? " " + esc(m.version) : ""}${m.author ? ` by ${esc(m.author)}` : ""}: ${esc(m.what)} <span class="meta">${esc(TESTED[m.tested] || "tests not stated")}${m.role === "helper" ? "; helper module" : ""}${m.access === "beta" ? "; closed beta, sign-up needed" : ""}${m.origin ? "; from " + esc(m.origin) : ""}</span></li>`).join("")}</ul>` : ""}
+      ${rel.length ? `<h3>Related entries</h3><ul>${rel.map(l => l.replace(/ <span class="meta">.*<\/span>/, "")).join("")}</ul>` : ""}
       ${inMods || p.kind === "loader" ? `<div class="cm-card"><h3>Before you flash</h3>
         <ul>${devs.map(d => `<li>${esc(devShort(ctx, d.slug))}: <span class="fd-rec fd-rec-${esc(d.recovery)}">${esc(RECOVERY[d.recovery] || "")}</span>
           · <a href="?t=mods&d=${esc(d.slug)}">all mods</a> · <a href="?t=stock_bugs&d=${esc(d.slug)}">stock bugs</a> · <a href="${BLOB}export/context/${esc(d.slug)}-brief.md">agent pack</a></li>`).join("")}</ul>
         <p class="meta">Mods are unofficial and can brick a unit. Back up first, keep the stock OS file and a DIN MIDI interface at hand. <a href="${BLOB}hardware/common/recovery.md">Recovery notes</a>.</p></div>` : ""}
-      ${srcs.length ? `<p class="meta">Sources: ${srcs.map(s => md(String(s), "data/projects.yml")).join(" · ")}</p>` : ""}
+      <details class="pj-log"><summary>Details and change log</summary>
+        <p class="meta">Everything we noted about this project, in our own words and for developers: versions, tests and dated changes.</p>
+        <dl class="pj-kv">${kv.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+        ${fs.length && fs.join() !== hl.join() ? `<h3>All features</h3><ul class="pj-feat">${fs.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+        ${p.contains ? `<h3>What is inside</h3><p class="text">${esc(p.contains)}</p>` : ""}
+        ${rel.some(l => l.includes("class=\"meta\"")) ? `<h3>How the related entries are linked</h3><ul>${rel.join("")}</ul>` : ""}
+        ${p.notes ? `<h3>Notes</h3><div class="text pj-notes">${md(p.notes, "data/projects.yml")}</div>` : ""}
+        ${srcs.length ? `<p class="meta">Sources: ${srcs.map(s => md(String(s), "data/projects.yml")).join(" · ")}</p>` : ""}
+      </details>
       <p class="meta">Something wrong or missing? <a href="${BLOB}data/projects.yml">Edit data/projects.yml</a> (search for <code>id: ${esc(p.platform || p.id)}</code>) or open an issue.</p>
     </article>`;
     const cp = root.querySelector("#pj-copy");

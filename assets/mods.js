@@ -74,7 +74,7 @@
   function filtered(D, words) {
     const hosts = hostsOf(D), via = viaOf(D);
     let rows = catalogue(D, S.all);
-    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.origin, p.summary, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
+    if (words.length) rows = rows.filter(p => words.every(w => [p.id, p.name, p.author, p.origin, p.summary, p.story, p.notes, p.contains, feats(p).join(" "), p.base_os, p.version, via(p)]
       .join(" ").toLowerCase().includes(w)));
     if (S.via) rows = rows.filter(p => (hosts[p.id] || []).includes(S.via));
     return rows;

@@ -18,6 +18,7 @@ import shutil
 
 import yaml
 
+import entry_text
 import own_mods
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +44,7 @@ main{max-width:820px;margin:0 auto;padding:24px}h1{font-size:22px;margin:8px 0}h
 a{color:var(--fg);text-underline-offset:2px}a:hover{background:var(--fg);color:var(--bg);text-decoration:none}
 .m,dt{color:var(--mute)}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:16px 0}dd{margin:0}
 ul{padding-left:20px}li{margin:4px 0}.go{display:inline-block;border:1px solid var(--fg);padding:6px 12px;margin:8px 8px 0 0;text-decoration:none}
+.lead{font-size:17px}.fig span{margin-right:24px}.fig b{font-size:20px}.know{border-left:3px solid var(--fg);padding-left:14px}summary{cursor:pointer;margin:12px 0}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px}"""
 
 
@@ -118,6 +120,18 @@ BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot w
           "profiling": "profiling and logs"}   # as in scripts/build.py
 
 
+def story(p):
+    """The part a reader sees first: the story, its highlights, the figures and what to know before trying it."""
+    out = [f"<p>{escape(p['story'])}</p>"] if p.get("story") else []
+    if p.get("figures"):
+        out.append('<p class="fig">' + " ".join(f"<span><b>{escape(str(v))}</b> {escape(k)}</span>" for k, v in p["figures"].items()) + "</p>")
+    if entry_text.highlights(p):
+        out += ["<h2>Highlights</h2>", "<ul>" + "".join(f"<li>{escape(h)}</li>" for h in entry_text.highlights(p)) + "</ul>"]
+    if p.get("good_to_know"):
+        out.append(f'<p class="know"><b>Good to know</b><br>{escape(p["good_to_know"])}</p>')
+    return out
+
+
 def entry_page(p, devs, by_id):
     pid = p["id"]
     is_mod = IN_MODS(p) and p["kind"] != "loader"
@@ -131,12 +145,12 @@ def entry_page(p, devs, by_id):
         rows.append(("Devices", ", ".join(f'<a href="../../d/{escape(s)}/">{escape(devs.get(s, s))}</a>' for s in p["devices"])))
     rows.append(("Status", escape(p["status"]) + ' <span class="m">(the author\'s word, or ours when the project gives none)</span>'))
     if p.get("tested"):
-        rows.append(("Tested", escape(TESTED[p["tested"]]) + (": " + escape(p["tested_note"]) if p.get("tested_note") else "")
-                     + ' <span class="m">(a claim we read, not our own test)</span>'))
-    for label, key in (("Needs OS", "base_os"), ("Version", "version"), ("Install", "install"), ("Licence", "license"),
-                       ("Last activity seen", "last_activity")):
-        if p.get(key):
-            rows.append((label, escape(short(p[key], 220))))
+        rows.append(("Tested", escape(TESTED[p["tested"]]) + ' <span class="m">(a claim we read, not our own test)</span>'))
+    for label, value in (("Needs OS", entry_text.short_os(p.get("base_os"))), ("Version", entry_text.short_version(p.get("version"))),
+                         ("Install", short(p.get("install"), 220)), ("Licence", short(p.get("license"), 220)),
+                         ("Last activity seen", str(p.get("last_activity") or ""))):
+        if value:
+            rows.append((label, escape(value)))
     pushed, days = last_push(p)
     if pushed:
         rows.append(("Last push", escape(pushed) + (f' <span class="m">({days // 30} months before the last check'
@@ -152,7 +166,7 @@ def entry_page(p, devs, by_id):
             if re.match(r"https?://\S+$", str(u)):
                 rows.append((k.replace("_", " ").capitalize(), link(u)))
     body = [f"<h1>{escape(p['name'])}</h1>", f'<p class="m">{escape(kind)}' + (f" for {escape(names)}" if names else "") + "</p>",
-            f"<p>{escape(what(p))}</p>",
+            f'<p class="lead">{escape(what(p))}</p>'] + story(p) + [
             f'<p><a class="go" href="../../?p={escape(pid)}">Open in the catalogue</a>'
             + (f'<a class="go" href="{escape(p["repo"])}" rel="nofollow">Project page</a>' if p.get("repo") else "") + "</p>",
             "<dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"]
@@ -166,8 +180,6 @@ def entry_page(p, devs, by_id):
             body += [f'<p>Ready packs of its mods: <a href="../{escape(q["id"])}/">{escape(q["name"])}</a>.</p>']
     if p.get("brings"):
         body += ["<p>Beside its mods it brings: " + escape(", ".join(BRINGS[b] for b in p["brings"])) + ".</p>"]
-    if p.get("features"):
-        body += ["<h2>What it does</h2>", "<ul>" + "".join(f"<li>{escape(f)}</li>" for f in p["features"]) + "</ul>"]
     if p.get("library"):
         lib = p["library"]
         body += [f"<p>Its own library holds <b>{lib['modules']} modules</b> (counted {escape(str(lib['counted']))}: "
@@ -181,7 +193,9 @@ def entry_page(p, devs, by_id):
             + (f' <span class="m">(from <a href="../{escape(m["origin"])}/">{escape(m["origin"])}</a>)</span>' if m.get("origin") else "") + "</li>"
             for m in p["own_mods"]) + "</ul>"]
     if p.get("contains"):
-        body += ["<h2>Contains</h2>", f"<p>{escape(short(p['contains'], 900))}</p>"]
+        body += [f"<details><summary>What is inside</summary><p>{escape(short(p['contains'], 900))}</p></details>"]
+    if p.get("features") and p["features"] != entry_text.highlights(p):
+        body += ["<details><summary>All features</summary><ul>" + "".join(f"<li>{escape(f)}</li>" for f in p["features"]) + "</ul></details>"]
     body.append(f'<p class="m">Sources: {escape(short("; ".join(str(s) for s in p["sources"]), 400))}</p>')
     return page(title, desc, f"{SITE}p/{pid}/", "\n".join(body))
 

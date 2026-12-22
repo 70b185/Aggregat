@@ -189,6 +189,8 @@ def main(sync=False):
                 err(f"{rel} [{p['id']}] own_mods {m['name']}: own_entry needs an `origin` whose entry has `mod_for` {p['id']}")
         if p.get("part_of") and p["part_of"] not in ids:
             err(f"{rel} [{p['id']}]: part_of {p['part_of']!r} is not a catalogue id")
+        if p.get("packs") and (not p.get("contains") or not any(i == p["id"] for i, _ in installs_via)):
+            err(f"{rel} [{p['id']}]: packs needs `contains` and a `mod_for` relation to its platform")
         for r in p.get("relations") or []:
             if r["id"] not in ids:
                 err(f"{rel} [{p['id']}]: relation {r['type']} -> {r['id']!r}, which is not in the catalogue")

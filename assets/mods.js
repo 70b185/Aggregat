@@ -27,6 +27,8 @@
   const TESTED = {"unit": "tested on a unit", "partly": "partly tested on a unit", "emulator": "emulator only", "not-stated": "tests not stated"};
   const isHelper = m => m.role === "helper";
   const parts = (D, id) => D.projects.filter(p => p.part_of === id);     // telos is part of elekloader
+  // entries that only offer a platform's mods again as ready packs: named with it, not counted as its mods
+  const packsFor = (D, id) => D.projects.filter(p => p.packs && D.relations.some(r => r.type === "mod_for" && r.project === p.id && r.target === id));
   // the first person an author field names; a mod counts as the platform author's when it names that person or nobody
   const firstName = a => String(a || "").trim().split(/\s*[(;,]/)[0];
   const makers = p => list(p.made_by).length ? list(p.made_by) : [firstName(p.author)];
@@ -106,7 +108,7 @@
     // what a tile says: the mods it leads to, by who wrote them, never one bare number
     const BRINGS = {"hot-load": "no new flash per mod", "safe-boot": "safe boot", "web-builder": "browser builder", "desktop-app": "desktop app",
       "emulator": "emulator", "sdk": "SDK", "tests": "tests", "profiling": "profiling"};   // long labels: scripts/build.py
-    const tileCount = l => { const ms = catalogue(D, S.all).filter(p => (hosts[p.id] || []).includes(l.id)), own = ms.filter(m => byMaker(l, m)).length;
+    const tileCount = l => { const ms = catalogue(D, S.all).filter(p => !p.packs && (hosts[p.id] || []).includes(l.id)), own = ms.filter(m => byMaker(l, m)).length;
       return [own ? `${own} by ${makers(l)[0]}` : "", ms.length - own ? `${ms.length - own} by others` : ""].filter(Boolean).join(", ") || "no mods listed"; };
     const tileBrings = l => list(l.brings).map(b => BRINGS[b] || b).join(" · ");
     // the picker lists platforms with catalogued mods for the chosen devices; the chosen one always stays visible,
@@ -119,6 +121,7 @@
     const devSummary = l => { const ds = list(l.devices).map(d => (ctx.devName[d] || d).replace(/ \(.*\)$/, ""));
       return ds.length > 2 ? `${ds.length} devices` : ds.join(", "); };
     const nHelp = S.via ? own(byId[S.via]).filter(isHelper).length : 0;
+    const nPacks = S.via ? rows.filter(p => p.packs).length : 0;
     const shownDate = p => S.sort === "found" ? found(p) : updated(p);
     const dateTitle = S.sort === "found" ? "added to Aggregat" : "last update (release, forum post or push)";
 
@@ -132,7 +135,7 @@
         : p.base_os ? short(p.base_os, 70) : "";
       const from = p.platform && p.origin && byId[p.origin] ? ` · from <a href="?p=${esc(p.origin)}">${esc(byId[p.origin].name.replace(/\s*\(.*\)$/, ""))}</a>` : "";
       return `<article style="--dc:var(--c-${esc(list(p.devices)[0] || "")})" class="md-card md-k-${esc(p.kind)}${["unreachable", "unverified"].includes(p.status) ? " md-dim" : ""}">
-        <div class="md-top">${isNew ? `<span class="md-new">new</span>` : ""}${p.status === "unverified" ? `<span class="md-st">unverified lead</span>` : st}
+        <div class="md-top">${isNew ? `<span class="md-new">new</span>` : ""}${p.status === "unverified" ? `<span class="md-st">unverified lead</span>` : st}${p.packs ? `<span class="md-st">ready packs</span>` : ""}
           <a class="md-perma" href="?p=${esc(p.platform || p.id)}" title="Page of this entry, with a link you can share">details</a><span class="md-date" title="${dateTitle}">${esc(shownDate(p) || "")}</span></div>
         <h3>${p.repo ? `<a href="${esc(p.repo)}">${esc(p.name)}</a>` : esc(p.name)}</h3>
         <div class="md-by">${esc(short(p.author, 60))}${from}</div>
@@ -166,8 +169,9 @@
         ${quiet.map(l => `<a class="md-ld" href="?p=${esc(l.id)}">
           <b>${esc(l.name.replace(/\s*\(.*\)$/, ""))}</b><span>${esc(devSummary(l))}${tileBrings(l) ? ` · ${esc(tileBrings(l))}` : ""}</span><span>${esc(l.summary || short(l.notes, 140))}</span></a>`).join("")}
       </div>` : ""}
-      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length} shown${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
-      ${S.via ? parts(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> is part of ${esc(byId[S.via].name)}: ${esc(q.summary)}</p>`).join("") : ""}
+      <h2 class="md-h">${S.via ? `Mods for ${esc(byId[S.via].name)} <button class="md-x" id="md-clear">show all</button>` : "Mods"} <span>${rows.length - nPacks} shown${nPacks ? ", plus ready packs of them" : ""}${nHelp ? `; <a href="?p=${esc(S.via)}">${nHelp} helper modules</a> are on the platform's page` : ""}</span></h2>
+      ${S.via ? parts(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> is part of ${esc(byId[S.via].name)}: ${esc(q.summary)}</p>`).join("")
+        + packsFor(D, S.via).map(q => `<p class="md-note"><a href="?p=${esc(q.id)}">${esc(q.name)}</a> by ${esc(q.author)}: ${esc(q.summary)}</p>`).join("") : ""}
       <div class="md-grid">${rows.map(card).join("") || `<div class="empty">${S.via && ctx.devs.length
         ? `${esc(byId[S.via].name)} has no catalogued mods for the chosen device. <button class="md-x" id="md-clear2">show all of its mods</button>`
         : "Nothing matches."}</div>`}</div>`;

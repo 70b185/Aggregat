@@ -27,7 +27,7 @@ SCHEMA = {
     "meta": "key TEXT PRIMARY KEY, value TEXT",
     "devices": "slug TEXT PRIMARY KEY, name TEXT, family TEXT, phase INTEGER, recovery TEXT, recovery_note TEXT",
     "projects": "id TEXT PRIMARY KEY, name TEXT, summary TEXT, author TEXT, kind TEXT, list TEXT, own_mods TEXT, library TEXT, devices TEXT, repo TEXT, "
-                "license TEXT, status TEXT, base_os TEXT, version TEXT, last_activity TEXT, tested TEXT, tested_note TEXT, install TEXT, contains TEXT, features TEXT, brings TEXT, made_by TEXT, part_of TEXT, first_seen TEXT, notes TEXT, links TEXT, "
+                "license TEXT, status TEXT, base_os TEXT, version TEXT, last_activity TEXT, tested TEXT, tested_note TEXT, install TEXT, contains TEXT, features TEXT, brings TEXT, made_by TEXT, part_of TEXT, packs INTEGER, first_seen TEXT, notes TEXT, links TEXT, "
                 "sources TEXT, owner TEXT, created TEXT, pushed TEXT, stars INTEGER, forks INTEGER, language TEXT, gh_fork INTEGER, gh_license TEXT",
     "relations": "project TEXT, type TEXT, target TEXT, evidence TEXT",
     "rules": "id TEXT PRIMARY KEY, section TEXT, title TEXT, text TEXT, evidence TEXT, sources TEXT, devices TEXT",

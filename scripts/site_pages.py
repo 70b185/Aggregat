@@ -121,7 +121,7 @@ BRINGS = {"hot-load": "adds mods without a new flash", "safe-boot": "safe boot w
 def entry_page(p, devs, by_id):
     pid = p["id"]
     is_mod = IN_MODS(p) and p["kind"] != "loader"
-    kind = "Mod" if is_mod else KIND.get(p["kind"], p["kind"])
+    kind = "Mod packs" if p.get("packs") else "Mod" if is_mod else KIND.get(p["kind"], p["kind"])
     names = ", ".join(devs.get(s, s) for s in p.get("devices") or [])
     title = f"{p['name']} - {kind}" + (f" for {names}" if names else "")
     bits = [TESTED.get(p.get("tested"), ""), f"needs {short(p['base_os'], 60)}" if p.get("base_os") else ""]
@@ -161,6 +161,9 @@ def entry_page(p, devs, by_id):
     for q in by_id.values():
         if q.get("part_of") == pid:
             body += [f'<p>Includes <a href="../{escape(q["id"])}/">{escape(q["name"])}</a>: {escape(q["summary"])}</p>']
+    for q in by_id.values():
+        if q.get("packs") and any(r["type"] == "mod_for" and r["id"] == pid for r in q.get("relations") or []):
+            body += [f'<p>Ready packs of its mods: <a href="../{escape(q["id"])}/">{escape(q["name"])}</a>.</p>']
     if p.get("brings"):
         body += ["<p>Beside its mods it brings: " + escape(", ".join(BRINGS[b] for b in p["brings"])) + ".</p>"]
     if p.get("features"):

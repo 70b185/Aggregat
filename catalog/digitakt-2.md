@@ -35,7 +35,7 @@ Data last verified: 2026-12-21
 | **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) | mod | - | Digitakt II OS 1.17 only | v1.0.0 | 2026-11-04 | [repo](https://github.com/Lucioic/mezclando) · [web patcher](https://lucioic.github.io/mezclando/) |
 | **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | main @ 29fc485 (2026-11-02) | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [web app](https://bluesgl.github.io/Elek_View/) · [forum](https://elektronmods.com/thread-93-elek-view-see-your-devices-screens-in-a-browser-via-webmidi) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
-| **digitakt-mods** (hillzeealex) | tool | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
+| **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Frame Lab (keyframer-lab)** (heavylight-industries) | tool | - | - | - | 2026-10-27 | [repo](https://github.com/heavylight-industries/keyframer-lab) |
 | **coldfire-rs** (FirestormAudio) | tool | - | not firmware-specific; targets the NXP ColdFire V4e chips MCF54410 and MCF54415-MCF54418 | mcf5441x-pac-v0.1.0 | 2026-10-25 | [repo](https://github.com/FirestormAudio/coldfire-rs) |
 | **Elektron Emu** (xerydian) | emulator | - | one OS version per machine (named in each plug-in's README); not read by us | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
@@ -373,13 +373,13 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
 ### digitakt-mods
 
-**A French-language collection of open-source Digitakt mods, checked together and offered as ready packs with a guide.**
+**Ready packs of other people's open-source elekloader mods for the Digitakt and Digitakt II, with a step-by-step guide in French.**
 
-French-language collection of open-source .elemod mods for Digitakt mk1 and II, checked together and offered as ready packs with a step-by-step guide. MIT. Found by GitHub search 2026-11-02; README start read.
+The repo holds 48 .elemod files as their authors published them (mods.json names source, licence and SHA-256 of each) and no mod of its own. The user builds the OS from a pack on elekloader's web page. Beside the packs there is a page that sends the finished file over Web MIDI and a script that rebuilds the Digitakt II All-in-One firmware of digitakt-ii-research from its release on a Mac or Linux; that firmware does not combine with the packs. Found by GitHub search 2026-11-02.
 
 _Related: mod for `elekloader` (README: packs built on elekloader's web page) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, mods.json and recipes (2026-12-22, 406b249)_
 
 ### elkflash
 

@@ -64,7 +64,7 @@ Data last verified: 2026-12-21
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | main @ c79bd5e (2026-10-29), no releases yet; Digitakt mk1 1.54; Digitone mk1 1.44; Digitone II 1.12 (Digitakt II not supported) | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
 | **digistring** (Alez22) | mod | - | v0.8.0 (2026-10-05); the README describes 0.9.0 (2026-10-29), not tagged; Digitakt mk1 OS 1.53 and 1.54 | v0.8.0 | 2026-10-29 | [repo](https://github.com/Alez22/digistring) |
-| **digitakt-mods** (hillzeealex) | tool | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
+| **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 (B01) | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **DIGISNAKE (Digitakt)** (ClaidArremer) | mod | repo unreachable | Digitakt mk1 | - | 2026-10-27 | [repo](https://github.com/ClaidArremer/digitakt-digisnake) |
 | **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0 (2026-10-26); Digitakt mk1 OS 1.53 and 1.54 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) · [news](https://www.synthtopia.com/content/2026/09/30/unofficial-mods-for-elektron-digitakt-adds-metallic-percussion-synth-machine/) |
@@ -584,13 +584,13 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12
 
 ### digitakt-mods
 
-**A French-language collection of open-source Digitakt mods, checked together and offered as ready packs with a guide.**
+**Ready packs of other people's open-source elekloader mods for the Digitakt and Digitakt II, with a step-by-step guide in French.**
 
-French-language collection of open-source .elemod mods for Digitakt mk1 and II, checked together and offered as ready packs with a step-by-step guide. MIT. Found by GitHub search 2026-11-02; README start read.
+The repo holds 48 .elemod files as their authors published them (mods.json names source, licence and SHA-256 of each) and no mod of its own. The user builds the OS from a pack on elekloader's web page. Beside the packs there is a page that sends the finished file over Web MIDI and a script that rebuilds the Digitakt II All-in-One firmware of digitakt-ii-research from its release on a Mac or Linux; that firmware does not combine with the packs. Found by GitHub search 2026-11-02.
 
 _Related: mod for `elekloader` (README: packs built on elekloader's web page) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, mods.json and recipes (2026-12-22, 406b249)_
 
 ### OB-1 (elektrob-1)
 

@@ -7,8 +7,8 @@ Data checked 2026-12-21, research snapshot `f5ead08ffe21`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
-| Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~7,190 | [digitakt.md](digitakt.md) | ~24,406 | 112 | 3 | 0 |
-| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~8,012 | [digitakt-2.md](digitakt-2.md) | ~97,356 | 521 | 27 | 2 |
+| Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~7,225 | [digitakt.md](digitakt.md) | ~24,443 | 112 | 3 | 0 |
+| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~8,047 | [digitakt-2.md](digitakt-2.md) | ~97,394 | 521 | 27 | 2 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~6,966 | [digitone.md](digitone.md) | ~25,103 | 107 | 9 | 1 |
 | Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~10,633 | [digitone-2.md](digitone-2.md) | ~144,014 | 680 | 81 | 12 |
 | Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~6,297 | [syntakt.md](syntakt.md) | ~60,216 | 302 | 28 | 4 |

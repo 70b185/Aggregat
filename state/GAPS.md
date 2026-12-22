@@ -23,8 +23,8 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 36 | install |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 35 | install |
 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 34 | install |
 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 33 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
@@ -61,9 +61,9 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install, licence |
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) (`rytm-mk1-mods-hugz202`) | 5 | version, install |
 | [telos (elekloader OS)](../p/telos/) (`telos`) | 5 | install |
+| [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 5 | version, install |
 | [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | version, install |
 | [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | version, licence |
-| [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 4 | version, install |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
 | [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |

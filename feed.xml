@@ -60,13 +60,6 @@
     <category term="update"/>
   </entry>
   <entry>
-    <title>Describe digikit as the platform its author describes</title>
-    <link href="https://github.com/70b185/Aggregat/commit/868f474a7083a77c4bc69572090312f9806607df"/>
-    <id>https://70b185.github.io/Aggregat/#commit-868f474a7083</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
     <title>Show midisc-patcher on midisc's card, not as a loader (#54)</title>
     <link href="https://github.com/70b185/Aggregat/commit/793bc30af04867d3ad9c827e8876019149487d14"/>
     <id>https://70b185.github.io/Aggregat/#commit-793bc30af048</id>
@@ -91,6 +84,13 @@
     <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
     <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
     <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Describe digikit as the platform its author describes (#57)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/27de961a7b06d63d4367fa621001cacb1a680cd3"/>
+    <id>https://70b185.github.io/Aggregat/#commit-27de961a7b06</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

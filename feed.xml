@@ -109,6 +109,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Link each project's current repo and homepage only (#60)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/050f90e96e5ae822a8ef240819d4e4e63e701ac1"/>
+    <id>https://70b185.github.io/Aggregat/#commit-050f90e96e5a</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Digitakt Sample Manager (Tool, Digitakt, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-sample-manager"/>
     <id>https://70b185.github.io/Aggregat/#project-digitakt-sample-manager</id>
@@ -447,13 +454,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="project"/>
     <summary>A VST3 instrument for Windows that runs your own Digitakt mk1 or Digitone mk1 firmware inside a DAW.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: trigwire (remote control over USB MIDI) (Tool, Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm, Analog Four / Analog Keys, Model:Cycles, Model:Samples, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=trigwire"/>
-    <id>https://70b185.github.io/Aggregat/#project-trigwire</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI.</summary>
   </entry>
 </feed>

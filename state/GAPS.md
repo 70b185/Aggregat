@@ -18,6 +18,7 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | Entry | Stars | Missing |
 |---|---|---|
 | [digikit](../p/digikit/) (`digikit`) | 76 | version |
+| [MDX](../p/mdx/) (`mdx`) | 75 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
@@ -66,6 +67,7 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
 | [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |
+| [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 3 | version |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
 | [model909](../p/model909/) (`model909`) | 3 | install |
 | [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (`octabam2elemod`) | 3 | licence |
@@ -76,7 +78,6 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
 | [DIRECT JUMP (Digitakt)](../p/directjump-digitakt/) (`directjump-digitakt`) | 2 | version |
-| [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 2 | version |
 | [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
 | [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
 | [DigiHoard](../p/digihoard/) (`digihoard`) | 1 | version |
@@ -107,7 +108,6 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 | [Digitone arp modifications](../p/digitone-arp-mod/) (`digitone-arp-mod`) | 0 | version, install, licence |
 | [DIRECT JUMP (Digitone)](../p/directjump-digitone/) (`directjump-digitone`) | 0 | version |
 | [Digitone MK1 Modding Project](../p/elektron-mods-rumorismo/) (`elektron-mods-rumorismo`) | 0 | version, install, licence |
-| [MDX](../p/mdx/) (`mdx`) | 0 | base OS, install, licence |
 | [Model:Samples battery base](../p/model-samples-battery-base/) (`model-samples-battery-base`) | 0 | base OS |
 | [OT MODS (Hteah)](../p/ot-mods-hteah/) (`ot-mods-hteah`) | 0 | version |
 | [PassOS](../p/passos/) (`passos`) | 0 | install |

@@ -4,7 +4,7 @@
 
 For people (and agents) who build mods: toolchains, emulators, firmware unpackers, protocol libraries and research write-ups. Pair this with [hardware/](../hardware/README.md), which collects the rules and device facts.
 
-Data last verified: 2026-12-22. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-23. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -14,7 +14,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|
-| **Ghostbreak** (pmsorhaindo) | Octatrack (MKI, MKII) | A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples. | - | main 2026-12-22: an Electron studio app over a JSON-RPC … | [repo](https://github.com/pmsorhaindo/ghostbreak) |
+| **Ghostbreak** (pmsorhaindo) | Octatrack (MKI, MKII) | A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples. | - | main 2026-12-22: groove mining (measures timing, dynamics … | [repo](https://github.com/pmsorhaindo/ghostbreak) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) <br>_uses analog-emu_ | Analog Rytm (MKI, MKII), Analog Four / Analog Keys, Digitone (MKI) / Digitone Keys, Digitakt (MKI) | A local MCP server that gives AI agents shared tools for testing Elektron units and their emulators. | - | - | [repo](https://github.com/Iced-Cream/elkbench) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | Machinedrum (incl. UW), Monomachine, Analog Four / Analog Keys | Firmware for the MegaCommand MIDI controller: a sequencer and live performance system built around the Machinedrum. | - | 5.11 (tag, 2026-12-21): MDX bank selection matched, the … | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **elkflash** (Iced-Cream) <br>_cites elektroid; uses analog-emu_ | Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitakt II, Digitone II, Syntakt | A command-line flasher that sends an Elektron OS file to a unit over USB. | - | 0.7.0 (2026-11-13): on Windows, --wait tells a unit that … | [repo](https://github.com/Iced-Cream/elkflash) |
@@ -79,6 +79,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|
+| **Digitakt Hardware Probe (dt1-probe)** (sasha-ilatovskii) | Digitakt (MKI) | A read-only browser probe that guides a Digitakt mk1 owner through capturing SysEx dump layouts and CC and NRPN behaviour. | - | first commit (2026-12-22) | [repo](https://github.com/sasha-ilatovskii/dt1-probe) |
 | **syntakt-machine45-research** (Humgic) <br>_cites synthack-os-upstream; cites sy-fm4_ | Syntakt | Documentation and check tools for adding a separate 46th machine to the Syntakt. | - | main @ 9511030 (2026-10-28), no tagged releases | [repo](https://github.com/Humgic/syntakt-machine45-research) |
 | **dn2_firmware_explore** (angellinares) <br>_builds on elektron-firmware-tool; cites digihealth; uses digikit; cites dn2-cfw; cites octabam; cites octa-bt-pt; cites dn2mk2_ | Digitone II | Tools to inspect and rebuild Digitone and Digitone II firmware, with mods for the Digitone II such as a wavetable machine and a fourth LFO. | - | directjump (2026-11-11/12, by w-winter); lfo4 1.0.6 (1.0.7 … | [repo](https://github.com/angellinares/dn2_firmware_explore) |
 | **dt2-machine-lab** (lalzart) <br>_bundles dt2-capicola; uses digikit_ | Digitakt II | Source, builds and offline tests for experimental custom Digitakt II machines. | - | Sketchbook 0.2.0 as a digikit Tools module with an … | [repo](https://github.com/lalzart/dt2-machine-lab) |

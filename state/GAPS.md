@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1136 of 1278 are filled (89 %); 116 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1142 of 1284 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -17,7 +17,7 @@ As of 2026-12-22: 213 entries in the mods list (without unreachable repos, unver
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [digikit](../p/digikit/) (`digikit`) | 76 | version |
+| [digikit](../p/digikit/) (`digikit`) | 77 | version |
 | [MDX](../p/mdx/) (`mdx`) | 75 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |

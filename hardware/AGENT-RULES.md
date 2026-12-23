@@ -294,6 +294,10 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A146. Do not take a lock with `tas` (or another read-modify-write bus cycle) on memory that the OS caches copyback; mask interrupts and use plain loads and stores instead (ColdFire).** On the MCF5441x a `tas` that misses the RAMBAR goes to memory uncached and ignores a cached copy of the line, so a plain store that releases the lock stays in the cache and the lock reads free to the CPU but taken to the next `tas`. Stock Digitone II 1.12 caches DDR `0x40000000..0x47ffffff` copyback (ACR0 `0x4007e020`). Emulators without a data cache cannot show this; make your gate refuse `tas` in your code. `[hw]` {dn2-wishes-1222} Incident: [I355](INCIDENTS.md#i355-a-lock-taken-with-tasb-stayed-taken-from-boot-on-the-unit-so-every-save-dropped-the-wishes-link-dn2-wishes-110-digitone-ii)
 
+**A147. While stock has the DSP paused (Octatrack USB DISK MODE, `0x460bb422` set), send the DSP nothing, no loads or withdrawals either, and wait a few frames after it ends.** octabam's demand loader withdrew an idle effect in DISK MODE and the DSP stopped until a power cycle (I356).
+
+**A148. Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for.** Songbook took book 2, saved by stock into book 1's slots, for book 1 and wrote it over book 1's backup (I357); keep the backup when the live slots carry another book's names.
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

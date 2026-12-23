@@ -542,8 +542,13 @@ def test_platform_table_is_no_ranking():
     dk = next(r for r in rows if r[0].startswith("**digikit**"))
     data = {p["id"]: p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"]}
     others = sum(1 for m in data["digikit"]["own_mods"] if m.get("author") and m["author"] != "Em D")
+    # entries of their own that install through digikit (mod_for) count as mods by others too
+    others += sum(1 for p in data.values() if p.get("author") != "Em D" and not p.get("packs")
+                  and any(x["type"] == "mod_for" and x["id"] == "digikit" for x in p.get("relations") or []))
     # mods by other authors are never counted as the platform author's
-    assert others and dk[4] == f"{len(data['digikit']['own_mods']) - others} by Em D" and dk[5] == str(others)
+    assert others
+    mine = sum(1 for m in data["digikit"]["own_mods"] if not (m.get("author") and m["author"] != "Em D"))
+    assert dk[4] == f"{mine} by Em D" and dk[5] == str(others)
     assert "own emulator" in dk[3]
     emulators = (ROOT / "catalog" / "DEV-TOOLS.md").read_text(encoding="utf-8").split("## Emulators")[1].split("\n## ")[0]
     assert "| **digikit**" in emulators

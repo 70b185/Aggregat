@@ -476,6 +476,9 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **Five OS 1.42 sequencer sites use a track's step:** `0x4008cf78` and `0x4008cf8c` (trig preparation at a step's tick 0), `0x4008c27c` (the trig of a pattern started mid-way), `0x4008d230` (each tick's copy of the step and the step before, for the UI) and `0x4008b7be` (the step the trig and page LEDs show). Synfact's seqstep-st service hooks these for Playhead and for 128-step tracks; the sequencer itself keeps counting forwards. `[doc]`
 - **The MAIN audio interrupt runs `0x4009f1be` for the native drum oscillators of tracks 9 to 11** (track 12 has a separate cymbal path): it writes the waveform switches, the oscillator calibration codes and a 32-value control ramp into the analog control frame. Synfact core 2.16.3 replaces three fragments with 616 bytes inside the old switch region, pinned to stock's SHA-256, and checks all 256 mode values, 1,024 calibration cases and 768 ramps against stock in the emulator. `[emu]`
 
+## Filter TYPE values with added types (OS 1.42, Synfact Digital Filters 0.1.0, 2026-12-22) {synfact-1223}
+- **The FLTR page's TYPE keeps OFF at value 7** between EQ 5 and the added types, so MIDI and LFOs still find it; Digital Filters only reorders the knob (LP, HP, EQ 1-5, new types, OFF last). A sound saved with an added type keeps it; tried on a unit. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

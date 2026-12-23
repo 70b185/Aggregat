@@ -751,5 +751,11 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 ## Screen timers (OS 1.40C, octabam TIMER FIX, 2026-12-21) {octabam-1222}
 - **The UI's 32 software timers are slots in a list ordered by due time,** run by stock's tick at `0x40031970`, which reads the head slot's next pointer after its callback. A callback that cancels its own timer (as stock's tap-tempo timeout `0x4004b500` does) empties the list (SB58); clear only the slot's callback field inside a callback, or take the slot out first. `[doc]`
 
+## External clock count, DISK MODE and demand loads (OS 1.40C, octabam, 2026-12-22) {octabam-1223}
+- **External clock watchdog:** the MIDI task sets a count at `0x46104cac` to 7 per clock byte, the system task takes one off per 60 Hz tick (`0x40056caa`) and pauses playback at 0; the DIN and USB MIDI interrupts stamp each clock byte at `0x46c8345a` (DMA timer 0). A burst of late ticks can pause a running clock (SB59). `[doc]`
+- **USB DISK MODE flag `0x460bb422`:** while set, the stock frame interrupt sends core A `0x8b` instead of `0x8c` and starts none of the frame's transfers (`0x4000ab08`, `0x4000a8fc`); a mod that still messages the DSP then can stop it (I356). `[hw]` (symptom) / `[doc]` (code)
+- **Copying a demand-loaded effect in one frame costs too much:** a whole MODULATION block took about 40 % of core B's frame and, with tracks at 60 to 75 %, made core B miss its exchange with core A; 64 code words a frame (MODULATION in 24 frames, about 9 ms) avoids it. `[?]` (inferred from unit readings)
+- **Slide deltas** sit in the step record at `0x80001658`, 32 bytes per track; stock interpolates them every frame even when all are zero (SLIDE REST skips such tracks). `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

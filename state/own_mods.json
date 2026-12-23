@@ -57,7 +57,7 @@
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
@@ -87,7 +87,7 @@
  },
  "digikit:modules/tool/digikit/usb-fast": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "published": "2026-11-11"
  },
  "digikit:modules/tool/tools/bootscreen": {
@@ -207,12 +207,12 @@
  },
  "elekloader:mods/drive-loader-a4mk2": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "published": "2026-11-17"
  },
  "elekloader:mods/drive-loader-ar2": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "published": "2026-11-10"
  },
  "elekloader:mods/dspbus-ot": {
@@ -297,7 +297,7 @@
  },
  "elekloader:mods/smpl-machines": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "published": "2026-11-19"
  },
  "elekloader:mods/trig-events-ot": {
@@ -402,7 +402,7 @@
  },
  "modwerk:sdk/analog-rytm-mkii/modules/improved-amp": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-04",
+  "updated": "2026-12-22",
   "published": "2026-11-09"
  },
  "modwerk:sdk/analog-rytm-mkii/modules/improved-comp": {
@@ -497,7 +497,7 @@
  },
  "modwerk:sdk/analog-rytm-mkii/modules/sample-rate": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "published": "2026-11-02"
  },
  "modwerk:sdk/analog-rytm-mkii/modules/scene-mutes": {
@@ -842,7 +842,7 @@
  },
  "modwerk:sdk/octatrack/modules/euclid": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "published": "2026-10-01"
  },
  "modwerk:sdk/octatrack/modules/everb": {
@@ -922,7 +922,7 @@
  },
  "modwerk:sdk/octatrack/modules/miniverb": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-12",
+  "updated": "2026-12-22",
   "published": "2026-10-01"
  },
  "modwerk:sdk/octatrack/modules/mute-modes": {
@@ -1077,7 +1077,7 @@
  },
  "modwerk:sdk/octatrack/modules/songbook": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "published": "2026-11-24"
  },
  "modwerk:sdk/octatrack/modules/stem-rec": {
@@ -1097,7 +1097,7 @@
  },
  "modwerk:sdk/octatrack/modules/tapeecho": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-23",
+  "updated": "2026-12-22",
   "published": "2026-10-01"
  },
  "modwerk:sdk/octatrack/modules/tapehead": {
@@ -1202,13 +1202,18 @@
  },
  "synfact:mods/core-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-10-29"
  },
  "synfact:mods/digimono-st": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-15",
   "published": "2026-11-11"
+ },
+ "synfact:mods/filter-st": {
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-22",
+  "published": "2026-12-22"
  },
  "synfact:mods/fm-tone-st": {
   "first_seen": "2026-12-08",
@@ -1247,7 +1252,7 @@
  },
  "synfact:mods/md-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-11-20"
  },
  "synfact:mods/microtune-st": {
@@ -1277,17 +1282,17 @@
  },
  "synfact:mods/recorder-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-10-29"
  },
  "synfact:mods/sample-manager-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-10-29"
  },
  "synfact:mods/samplers-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "2026-10-29"
  },
  "synfact:mods/seq128-st": {

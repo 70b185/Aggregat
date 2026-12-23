@@ -473,5 +473,9 @@ Read once, not checked by a second reader.
 ## Project header bytes and the save stamp (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 229 and 230, 2026-12-21) {digikit-1222}
 - **Stock ignores and keeps the unused project header bytes `0x1c..0x1ff`, but reuses two cached slot images without clearing them,** so a marker written there is copied into cleared, saved-as and new projects. A service that tags projects must write and clear the marker at the header's save and load sites itself. The save stamp is written at `0x40041c96` (DT2) by a generator with no seed. Static reading. `[doc]`
 
+## Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) {digikit-1223}
+- **Stock drops the release of a key that a view swallowed:** the button decoder (in the panel UART receive interrupt, IPL 3) queues no record for such a release, so no view, release callback or walker hook sees it; control keys are not swallowed and give both. Same code on DT2, DN2 and Syntakt 1.42 (DN2 release branch at `0x4011fecc`, swallow map at `0x445a2e10`). `[emu]` (measured), `[doc]` (code checked against image bytes by a second reader)
+- **Stock DSP load in the emulator, no module, no card:** about 209,000 instructions per block on DT2 1.17 and 333,500 on DN2 1.12, of 666,667 at 1 GHz and 1,500 blocks a second. No device calibration exists, so these are not cycle figures for a unit. `[emu]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

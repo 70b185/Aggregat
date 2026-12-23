@@ -622,8 +622,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) �
 - **Unit:** Octatrack MKII, OS 1.40C (octabam images OCTABAMS4 and OCTABAMS5, both with STEM REC), 2026-11-08/09
 - **Seen:** 8 Nov: the DSP frame count stopped in 3 of 19 effect switches during play; panel and MIDI still answered, a power cycle was needed. 9 Nov: OCTABAMS5 froze once in 118 switches with panel, audio and USB all stopped.
 - **Cause (open; found by a scripted program-change soak with the load meter and loader diagnostics polled over USB):** the demand loader's BASE/MODULATION transition is the larger factor (only the loader changed between the two images, and the rate fell from about 1 in 6 to 1 in 118); STEM REC and its 18 MiB reserve are not cleared. Candidate for the total freeze: two waits in the frame interrupt with no time limit (the loader's wait before each host word, and stock's spin until the DSP takes the frame's host command).
-- **Fix:** partial (one copy per load). Time limits on the waits and copying a slice per frame are proposed, not made.
-- **Status:** open (HYPOTHESES H22).
+- **Fix:** partial (one copy per load). Since 2026-12-22 DLCOPY copies 64 code words a frame and publishes the effect after the last slice (a whole MODULATION block in one frame had taken about 40 % of core B's frame); the reverb guard reads the code's span instead of BOUND. {octabam-1223}
+- **Status:** sliced copy in octabam main (2026-12-22); the gates run one core and cannot see the stall, so open on the unit (HYPOTHESES H22).
 - **Fix checked:** open
 - **Severity:** crash
 - **Evidence:** `[hw]` {octabam-failures} {octabam-dl}
@@ -864,7 +864,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) �
 - **Seen:** at the first START after boot, or at a program change, the sequencer held step 1 and the DSP stopped taking frames while panel and USB still answered; a power cycle cleared it. With a USB capture open, 5 of 8 first STARTs stalled (4 or 20 channels alike) and 1 in 27 program changes; without a capture, 0 of 13 first STARTs and 0 of 64 program changes.
 - **Cause (measured timing, DSP side inferred):** at START and at a program change one frame interrupt runs 475-585 µs (a frame is 362.8 µs), so the next one enters late. A log of entry times showed: 128-149 µs late, the unit catches up; 155-223 µs late, it skips one frame and runs on; both stalls entered 149 and 155 µs late. A USB capture adds 25-30 µs to the START frame and moved it onto that boundary; adding 60 µs to every frame interrupt without a capture moved it past and caused no stall. Inferred: the ColdFire's transfer chain is still sending when the DSP starts its next frame.
 - **Fix:** octabam's FRAME GUARD holds an entry 110-190 µs late until it is 190 µs late, so the DSP skips one frame cleanly; with it 32 first STARTs and 192 program changes ran without a stall at 20 channels. A first version mis-reduced the lateness after a skip and still stalled in a long program-change soak; corrected 2026-11-13. Not measured: what the skipped frame does to sounding audio; an MKI.
-- **Status:** guarded; on a test image with extra load, 7 of 16 STARTs froze the whole unit 8.2 s later (not seen on shipping images, open).
+- **Status:** guarded; on a test image with extra load, 7 of 16 STARTs froze the whole unit 8.2 s later (not seen on shipping images, open). 2026-12-22: on a heavy project recording over USB about 40 late entries in a row still froze playback, because the guard\'s frame was 0.5 µs too long and read lateness about 20 µs low; TGRID is now 0.1 µs over a frame (gate `verify_frame_guard`) {octabam-1223}.
 - **Fix checked:** unit
 - **Severity:** crash
 - **Evidence:** `[hw]` (timing) / `[?]` (DSP-side mechanism) {octabam-frameguard}
@@ -3552,7 +3552,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) �
 - **Unit:** Digitone II, OS 1.11, RIFT v0.62-t4 and t6 test builds, reproduced on a unit, 2026-12-20
 - **Seen:** right after the update, FASCIA voices could stay silent; after one power cycle they played.
 - **Cause:** per the release notes, the update's own restart seems to leave the DSP running the firmware from before the update.
-- **Fix:** none yet; the notes tell users to power off and on once after flashing, and 0.62-t7 is to check for it.
+- **Fix:** none yet; the notes tell users to power off and on once after flashing. Since v0.62-t9 (2026-12-22) RIFT asks the DSP for its build identity at start-up and shows UPDATE NOT FINISHED / POWER OFF AND ON on every RIFT machine page while the old DSP firmware runs {dn2-rift-1223}.
 - **Status:** open
 - **Fix checked:** none
 - **Severity:** function
@@ -3562,12 +3562,12 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) �
 ### I353. MODULATION SETUP crashed with EXCEPTION when a macro targeted a MIDI track's CC values (dn2mk2 v1.14, Digitone II)
 - **Unit:** Digitone II, OS 1.11, dn2mk2 v1.14 PERFORM, found by the project's auditor after release (F59), 2026-12-21
 - **Seen:** a macro target set to VAL1..VAL16 on the active track, when that track is a MIDI track, ends in an EXCEPTION at the next draw. A power cycle clears it; nothing saved is harmed.
-- **Cause:** the write for that target overwrites a stock function.
-- **Fix:** announced for v1.15; until then avoid those targets. The same release hardened MODULATION SETUP against two earlier EXCEPTION reports on v0.96 that never reproduced in the emulator.
-- **Status:** open
-- **Fix checked:** none
+- **Cause:** a MIDI track's CC value names come from a stock function that returns a string object; SETUP called it as if it returned a pointer and so wrote over the function's first instruction, which the next draw ran (vector 4) {dn2mk2-1223}.
+- **Fix:** v1.15 (2026-12-22) takes those names from the parameter table and never calls the function; a gate walk of VAL16..VAL1 on MIDI tracks fails on v1.14 and passes on v1.15. It fits the two v0.96 reports; that it caused both is not proven. The same release hardened MODULATION SETUP against two earlier EXCEPTION reports on v0.96 that never reproduced in the emulator.
+- **Status:** fixed in v1.15
+- **Fix checked:** emulator
 - **Severity:** crash
-- **Evidence:** `[doc]` {dn2mk2-1222}
+- **Evidence:** `[doc]` {dn2mk2-1222} {dn2mk2-1223}
 - **Rule:** C11
 
 ### I354. A new project started with the reverb or delay silent, because empty dials were read as knob turns (VERB+ 0.29, DELAY+ 0.28, Digitakt mk1)
@@ -3591,6 +3591,30 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) �
 - **Severity:** data-loss
 - **Evidence:** `[hw]` {dn2-wishes-1222}
 - **Rule:** A146
+
+### I356. The DSP stopped for good in USB DISK MODE when the demand loader unloaded an idle effect (octabam, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, octabam images with the demand loader, before 2026-12-22
+- **Seen:** during a DISK MODE session the DSP's frame count stopped and stayed stopped after it, also through project reloads; no sound while panel and USB still answered. REMIX SWITCH could refuse to restart (`DSP STOPPED: REBOOT`); a power cycle cleared it.
+- **Cause (inferred from the stopped unit's readings):** an effect loaded on demand and then unused ran out its 10 s while DISK MODE was on, so the loader sent its withdrawal. In DISK MODE (`0x460bb422` set) the stock frame interrupt starts none of the frame's transfers, but DLPUMP ran before that test and still sent to the DSP. Why that stops the frame interrupt is open.
+- **Fix:** DLPUMP sends and counts nothing while `0x460bb422` is set and for four ping-0 frames after; a cut message resumes.
+- **Status:** fixed in octabam main (2026-12-22)
+- **Fix checked:** emulator
+- **Note:** the gate checks that nothing is sent; it cannot show the stop.
+- **Severity:** crash
+- **Evidence:** `[hw]` (symptom) / `[?]` (mechanism) {octabam-1223}
+- **Rule:** A147
+
+### I357. Songbook lost book 1 when stock saved book 2 over its slots and the module then overwrote the backup (Modwerk Songbook 0.2.4, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk Songbook 0.2.4, the developer's unit, 2026-12-20
+- **Seen:** book 1's arrangements were gone; its backup held book 2's.
+- **Cause:** a start with no set ran while book 2 was in the arrangement slots, so stock saved book 2 over arr01..08; the next book switch took that copy for book 1 and wrote it over book 1's backup. Separately, a SAVE seen with no project open wrote `arrlists.strd` to the card's root (2026-12-15).
+- **Fix:** 0.2.5 writes nothing when no project is open; on a start on book 1 whose slots hold another book's names (3 or more) and whose backup differs, it shows `BOOK 1 LOST: OPEN IT`, restores book 1 from the backup when opened, and keeps the backup instead of overwriting it.
+- **Status:** fixed in 0.2.5
+- **Fix checked:** emulator
+- **Note:** a host gate covers the 2026-12-20 case; RAM trials on the developer's MKII ran without it.
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {modwerk-1223}
+- **Rule:** A148
 
 ## E. Emulator or toolchain disagreed with the unit
 

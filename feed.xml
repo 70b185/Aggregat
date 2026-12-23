@@ -4,9 +4,33 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: TaktDrop (Tool, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=taktdrop"/>
+    <id>https://70b185.github.io/Aggregat/#project-taktdrop</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A CLAP plugin for Windows that sends audio clips dropped on it from the DAW straight to a Digitakt mk1 over USB.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: Digitakt Hardware Probe (dt1-probe) (Research, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dt1-probe"/>
+    <id>https://70b185.github.io/Aggregat/#project-dt1-probe</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A read-only browser probe that guides a Digitakt mk1 owner through capturing SysEx dump layouts and CC and NRPN behaviour.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: AutoDigiEQ (Mod, Digitone II, Digitakt II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=autodigieq"/>
+    <id>https://70b185.github.io/Aggregat/#project-autodigieq</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A digikit module that corrects the Digitone II's or Digitakt II's master output for your headphones, with a web picker and USB install.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Track Swing (Analog Rytm MKII) (Mod, Analog Rytm)</title>
     <link href="https://70b185.github.io/Aggregat/?p=rytm-track-swing"/>
@@ -430,29 +454,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-0a9ae2c472f1</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Digitakt II advanced-sequencer patcher (EN9T) (Mod, Digitakt II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dt2-advanced-sequencer-patcher"/>
-    <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer-patcher</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A patcher that adds advanced sequencer features to your own copy of the Digitakt II OS.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DR909 (Sidecar TR-909 voices) (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dr909-sidecar"/>
-    <id>https://70b185.github.io/Aggregat/#project-dr909-sidecar</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Sidecar user machine that adds ten TR-909-style drum voices to the Analog Rytm MKII.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: digiemu-vst3 (Emulator, Digitakt, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digiemu-vst3"/>
-    <id>https://70b185.github.io/Aggregat/#project-digiemu-vst3</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A VST3 instrument for Windows that runs your own Digitakt mk1 or Digitone mk1 firmware inside a DAW.</summary>
   </entry>
 </feed>

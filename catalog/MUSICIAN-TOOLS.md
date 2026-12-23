@@ -4,7 +4,7 @@
 
 Software for using and managing the devices - editors, sample and project managers, Overbridge audio, screen mirrors, control from a computer or an AI agent. **None of these change the firmware.**
 
-Data last verified: 2026-12-22. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-23. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [DEV-TOOLS.md](DEV-TOOLS.md) (development tools). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -12,10 +12,11 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 
 | Project | Kind | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|---|
+| **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | A command-line tool that organises a sample library, exports it per instrument and syncs it to a sampler without breaking the projects on it. | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **4Plock (Analog Four MKII pattern viewer)** (plentyofnames) <br>_cites plock_ | tool | Analog Four / Analog Keys | A browser pattern viewer for the Analog Four MKII that shows a pattern's trigs and parameter locks, with the lab that decoded its SysEx. | - | first version, read only (main, 2026-12-22) | [repo](https://github.com/plentyofnames/4plock) |
+| **TaktDrop** (enauj) | tool | Digitakt (MKI) | A CLAP plugin for Windows that sends audio clips dropped on it from the DAW straight to a Digitakt mk1 over USB. | - | first commit (2026-12-22) | [repo](https://github.com/enauj/TaktDrop) |
 | **Octatrack Manager** (David Ferlay) <br>_builds on ot-tools-io_ | tool | Octatrack (MKI, MKII) | A desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on cards and backups. | - | v0.52.1 (tag, 2026-12-21): the Audio Pool page shows the … | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
 | **Machinedrum WebLoader (MDX user machines)** (gerdtanck) <br>_mod for mdx; bundles murdenihcam-usr-machines_ | tool | Machinedrum (incl. UW) | A mobile web page that loads user machines from a library onto a Machinedrum running MDX, over Web MIDI. | - | main (2026-12-21): 217 machines; minimal's set now 43, … | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
-| **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | A command-line tool that organises a sample library, exports it per instrument and syncs it to a sampler without breaking the projects on it. | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **DN2 Patch Breeder** (McTower2) | tool | Digitone II | A browser tool that breeds Digitone II patches over Web MIDI: 16 variations of a parent, auditioned and mixed. | - | 1.1.0 (tag, 2026-12-20; CHANGELOG 2026-12-19): … | [repo](https://github.com/McTower2/DN2-Patch-Breeder) |
 | **Digitakt Sample Manager** (junelectric) | tool | Digitakt (MKI), Digitakt II | A native macOS app that browses the +Drive and arranges Project RAM on a Digitakt or Digitakt II over USB MIDI. | - | 1.0.1 (build 18, README, 2026-12-20) | [repo](https://github.com/junelectric/Digitakt-Sample-Manager) |
 | **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | Digitakt II | A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing. | - | v0.7.1 (tag, 2026-12-19): v0.7.0 adds Nudge step lists, … | [repo](https://github.com/sasha-ilatovskii/greipr) |

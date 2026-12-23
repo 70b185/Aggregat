@@ -385,5 +385,9 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 ## The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19) {dn2-wishes-1222}
 - **Stock 1.12 sets ACR0 = `0x4007e020` (DDR `0x40000000..0x47ffffff` copyback) and CACR = `0xa50ce100`,** which leaves everything else, the `0x4E...` alias included, cache-inhibited and precise. Per the MCF54418 reference manual a `tas` that misses the RAMBAR is non-cacheable and does not push or invalidate a matching cached line, so a `tas` lock in DDR released by a plain store breaks on the unit (I355, rule A146). Emulators without a data cache pass such code. `[hw]`
 
+## Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) {digikit-1223}
+- **Stock drops the release of a key that a view swallowed:** the button decoder (in the panel UART receive interrupt, IPL 3) queues no record for such a release, so no view, release callback or walker hook sees it; control keys are not swallowed and give both. Same code on DT2, DN2 and Syntakt 1.42 (DN2 release branch at `0x4011fecc`, swallow map at `0x445a2e10`). `[emu]` (measured), `[doc]` (code checked against image bytes by a second reader)
+- **Stock DSP load in the emulator, no module, no card:** about 209,000 instructions per block on DT2 1.17 and 333,500 on DN2 1.12, of 666,667 at 1 GHz and 1,500 blocks a second. No device calibration exists, so these are not cycle figures for a unit. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

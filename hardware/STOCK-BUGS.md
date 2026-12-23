@@ -501,6 +501,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock; fixed in octabam main
 - **Evidence:** `[doc]` {octabam-1222}
 
+### SB59. A busy Octatrack pauses playback while an external MIDI clock is still arriving (Octatrack)
+- **Device and OS:** Octatrack, OS 1.40C
+- **Area:** external MIDI clock, transport
+- **Symptom:** following an external clock, a very busy unit (for example a heavy project recording over USB) pauses playback although the clock never stopped.
+- **Trigger:** the MIDI and system tasks run late, so the system task handles several 60 Hz ticks in one burst.
+- **Cause:** per octabam: the MIDI task sets a count at `0x46104cac` to 7 for each clock byte; the system task takes one off per tick message (`0x40056caa`) and pauses at 0. Seven queued ticks in a burst use up the count while clock bytes still wait for the MIDI task.
+- **Workaround:** octabam's CLOCK FIX lets the count reach 0 only when no clock byte has arrived for 92 ms, timed from the stamp the DIN and USB MIDI interrupts write per clock byte (`0x46c8345a`, DMA timer 0); a real stop still pauses at the same point.
+- **Found by:** octabam (modules/clock-fix, gate `verify_clock_fix`, 2026-12-22)
+- **Status:** open in stock; fixed in octabam main
+- **Evidence:** `[doc]` {octabam-1223}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)

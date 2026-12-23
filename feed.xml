@@ -32,6 +32,13 @@
     <summary>A digikit module that corrects the Digitone II's or Digitakt II's master output for your headphones, with a web picker and USB install.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-23</title>
+    <link href="https://github.com/70b185/Aggregat/commit/022122842a6cdcc7389895ef4d4e668595b08b24"/>
+    <id>https://70b185.github.io/Aggregat/#commit-022122842a6c</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Track Swing (Analog Rytm MKII) (Mod, Analog Rytm)</title>
     <link href="https://70b185.github.io/Aggregat/?p=rytm-track-swing"/>
     <id>https://70b185.github.io/Aggregat/#project-rytm-track-swing</id>
@@ -445,13 +452,6 @@
     <title>Daily update 2026-12-11: fold 24 changed repos, add 6, promote ghostbreak</title>
     <link href="https://github.com/70b185/Aggregat/commit/3458f1b788449308d703389354996b7521a25e66"/>
     <id>https://70b185.github.io/Aggregat/#commit-3458f1b78844</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Modwerk: show its library count (150 modules) beside the catalogued mods</title>
-    <link href="https://github.com/70b185/Aggregat/commit/0a9ae2c472f19a745c59f3f2455c37177d294456"/>
-    <id>https://70b185.github.io/Aggregat/#commit-0a9ae2c472f1</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="update"/>
   </entry>

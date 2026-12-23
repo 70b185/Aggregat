@@ -25,17 +25,17 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 36 | install |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
-| [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 34 | install |
+| [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 35 | install |
+| [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install, licence |
+| [Synfact](../p/synfact/) (`synfact`) | 34 | install |
 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 33 | install |
-| [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 33 | install, licence |
-| [Synfact](../p/synfact/) (`synfact`) | 33 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
+| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 14 | version, install |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
-| [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 13 | version, install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
@@ -45,13 +45,13 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [Multitone (multi-boot kernel for Digitone II firmwares)](../p/multitone/) (`multitone`) | 9 | base OS, install |
 | [rytm-fw-re](../p/rytm-fw-re/) (`rytm-fw-re`) | 9 | licence |
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
+| [model27](../p/model27/) (`model27`) | 8 | install |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
 | [digigrain](../p/digigrain/) (`digigrain`) | 7 | version, licence |
 | [DigiRust](../p/digirust/) (`digirust`) | 7 | install |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
 | [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
-| [model27](../p/model27/) (`model27`) | 7 | install |
 | [murdenihcam USR machines](../p/murdenihcam-usr-machines/) (`murdenihcam-usr-machines`) | 7 | install |
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |
@@ -78,6 +78,7 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
 | [DIRECT JUMP (Digitakt)](../p/directjump-digitakt/) (`directjump-digitakt`) | 2 | version |
+| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 2 | install |
 | [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
 | [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
 | [DigiHoard](../p/digihoard/) (`digihoard`) | 1 | version |
@@ -90,7 +91,6 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
 | [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
 | [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install, licence |
-| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 1 | install |
 | [reslicer](../p/reslicer-digitakt/) (`reslicer-digitakt`) | 1 | version |
 | [Sidecar (Digitakt mod)](../p/sidecar-digitakt/) (`sidecar-digitakt`) | 1 | install |
 | [Supermodel REDUX](../p/supermodel-redux/) (`supermodel-redux`) | 1 | install |

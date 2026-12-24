@@ -16,6 +16,13 @@
     <summary>A singing voice machine for the Digitone II on OS 1.11, built on dnfw, that sings syllables as a scat singer, a bass or a choir.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-24</title>
+    <link href="https://github.com/70b185/Aggregat/commit/de4a4709555931d15410f96148b39938d6ce45d6"/>
+    <id>https://70b185.github.io/Aggregat/#commit-de4a47095559</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: TaktDrop (Tool, Digitakt, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=taktdrop"/>
     <id>https://70b185.github.io/Aggregat/#project-taktdrop</id>
@@ -447,13 +454,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="project"/>
     <summary>An octabam module with a FLEX machine that plays sample chains the way the Digitakt's slice machine does.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Maschine MD-MM (mo0kid) (Emulator, Machinedrum, Monomachine)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=maschine-md-mm-upstream"/>
-    <id>https://70b185.github.io/Aggregat/#project-maschine-md-mm-upstream</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.</summary>
   </entry>
 </feed>

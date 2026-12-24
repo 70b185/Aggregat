@@ -22,8 +22,8 @@ As of 2026-12-24: 215 entries in the mods list (without unreachable repos, unver
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 37 | install |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 36 | install |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 35 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install, licence |

@@ -479,6 +479,12 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 ## Filter TYPE values with added types (OS 1.42, Synfact Digital Filters 0.1.0, 2026-12-22) {synfact-1223}
 - **The FLTR page's TYPE keeps OFF at value 7** between EQ 5 and the added types, so MIDI and LFOs still find it; Digital Filters only reorders the knob (LP, HP, EQ 1-5, new types, OFF last). A sound saved with an added type keeps it; tried on a unit. `[hw]`
 
+## Start-up, restart and the AUDIO CPU's SRAM (OS 1.42, digikit findings 220-222, Synfact sram-code-st, 2026-12-23) {digikit-1224} {synfact-1224}
+- **The bootstrap (section 2) runs from file offset 0 at `0x800003fc`** (reset PC word `0x80000f0e`), touches neither the eMMC nor the peer CPU, and draws its logo before it stages MAIN. If its key scan gets no panel answer it sets bits 0x60 at `0x80000c5c`; MAIN reads bit 0x40 as a reduced boot (no panel UART, no UI task, no USB/MIDI tables). `[doc]` (checked against image bytes by a second reader)
+- **No watchdog register is referenced in sections 2 or 3,** so any hang is permanent; every stock software reset leaves the codec, audio DMA, peer, display, panel and USB running (I358). `[doc]`
+- **One `SourcePageView` object serves every track** (built once at `0x400351fa`, pointer at `MainScreenView+0xc0`), so a per-machine page count must be set live. `[doc]` / `[emu]` (pointer measured)
+- **On the AUDIO CPU a missed 16-byte code line costs about 30.7 cycles from DDR and 16 from internal SRAM;** code in SRAM still goes through the I-cache and runs with stock's RAMBAR value. Synfact's sram-code-st frees 16.3 KB of that SRAM for machine code. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

@@ -3616,6 +3616,28 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {modwerk-1223}
 - **Rule:** A148
 
+### I358. A Syntakt did not come back from a software restart after a module upload (digikit runtime, Syntakt)
+- **Unit:** Syntakt, OS 1.42 with the digikit runtime, 2026-12-18
+- **Seen:** after a flash, an upload of about 250 KB of services and modules and a software restart, nothing answered over USB for at least 3 minutes; the sequencer picture stayed, keys did nothing and the output gave noise. A short power-off with USB still connected gave a black screen and noise; unplugged for 30 s, it started normally. Other restarts worked.
+- **Cause:** open. Four emulator scenarios did not reproduce it. The stock image has no watchdog, so any hang is permanent, and no stock software reset stops the codec, audio DMA, peer CPU, display, panel or USB first.
+- **Fix:** none yet.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** crash
+- **Evidence:** `[hw]` (symptom) {digikit-1224}
+- **Rule:** C11
+
+### I359. An Octatrack froze at 100 % CPU with a large Modwerk set (Modwerk, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, Modwerk sets of 30 and 34 modules, two players' reports, by 2026-12-23
+- **Seen:** the CPU meter at 100 % and a freeze during play; syncs failed with refusal 5 (busy).
+- **Cause:** open. A review of unit records found most installed but unused modules cost next to nothing; FM Synth named on any Part in any bank stays awake (+25.9 points of the longest frame on a pattern without an FM track, 0.1.5) and 0.1.5 kept about 11 mean points a track after its notes ended. The CPU guard judges the longest frame, not the CPU meter. On an MKII with no modules, audio also stopped after frame entries forced about 100 Âµs late, a separate candidate.
+- **Fix:** FM Synth 0.1.7 fixes the after-note cost; the site no longer claims modules are refused from 85 % CPU. Measurements on an MKII and the late-frame stop are next.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** crash
+- **Evidence:** `[hw]` (reports and unit records) / `[?]` (cause) {modwerk-1224}
+- **Rule:** C11
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

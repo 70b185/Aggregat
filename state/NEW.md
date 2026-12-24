@@ -1,15 +1,5 @@
-# New repos to triage (2026-12-23)
+# New repos to triage (2026-12-24)
 
-Found by `scripts/find_new.py --since 2026-11-23 --code --authors`. Only repos that are in neither `data/projects.yml`, `data/candidates.yml` nor `data/ignore.yml`; an entry disappears once it is added or ignored. Triage: docs/UPDATING.md, "Finding new projects".
+Found by `scripts/find_new.py --since 2026-11-24 --code --authors`. Only repos that are in neither `data/projects.yml`, `data/candidates.yml` nor `data/ignore.yml`; an entry disappears once it is added or ignored. Triage: docs/UPDATING.md, "Finding new projects".
 
-1 from the keyword search, 0 new repos of catalogued authors, 0 from the code search.
-
-## Keyword search
-
-| pushed | created | repo | description |
-|---|---|---|---|
-| 2026-12-23 | 2026-12-23 | [fabiocosentinoit/Syntakt-Intel](https://github.com/fabiocosentinoit/Syntakt-Intel) |  |
-
-## Problems
-
-- code search stopped at query 5 of 15 (`Digitone_OS1`): GitHub asks to wait 736 s; the queries after it were not run
+0 from the keyword search, 0 new repos of catalogued authors, 0 from the code search.

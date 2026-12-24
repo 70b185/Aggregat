@@ -477,5 +477,8 @@ Read once, not checked by a second reader.
 - **Stock drops the release of a key that a view swallowed:** the button decoder (in the panel UART receive interrupt, IPL 3) queues no record for such a release, so no view, release callback or walker hook sees it; control keys are not swallowed and give both. Same code on DT2, DN2 and Syntakt 1.42 (DN2 release branch at `0x4011fecc`, swallow map at `0x445a2e10`). `[emu]` (measured), `[doc]` (code checked against image bytes by a second reader)
 - **Stock DSP load in the emulator, no module, no card:** about 209,000 instructions per block on DT2 1.17 and 333,500 on DN2 1.12, of 666,667 at 1 GHz and 1,500 blocks a second. No device calibration exists, so these are not cycle figures for a unit. `[emu]`
 
+## LFO destination clamp (DT2 1.17, digikit finding 225, 2026-12-23) {digikit-1224}
+- **Setting LFO 1's destination by CC 105 to a module machine's START (or END, PLAY, SMP) does not take:** the DEST controller clamps the index to 25. Whether the controller or the destination page limits it is open. `[emu]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

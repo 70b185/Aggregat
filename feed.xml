@@ -4,16 +4,24 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
   <entry>
-    <title>New in the catalogue: TaktDrop (Tool, Digitakt)</title>
+    <title>New in the catalogue: Voyce (Digitone II singing voice machine) (Mod, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digivoice-voyce"/>
+    <id>https://70b185.github.io/Aggregat/#project-digivoice-voyce</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A singing voice machine for the Digitone II on OS 1.11, built on dnfw, that sings syllables as a scat singer, a bass or a choir.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: TaktDrop (Tool, Digitakt, Digitakt II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=taktdrop"/>
     <id>https://70b185.github.io/Aggregat/#project-taktdrop</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A CLAP plugin for Windows that sends audio clips dropped on it from the DAW straight to a Digitakt mk1 over USB.</summary>
+    <summary>A CLAP plugin for Windows that sends audio clips dropped on it from the DAW straight to a Digitakt or Digitakt II over USB.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: Digitakt Hardware Probe (dt1-probe) (Research, Digitakt)</title>
@@ -447,12 +455,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Machinedrum and Monomachine emulator app driven by a Native Instruments Maschine MK3, from your own OS images.</summary>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-11: fold 24 changed repos, add 6, promote ghostbreak</title>
-    <link href="https://github.com/70b185/Aggregat/commit/3458f1b788449308d703389354996b7521a25e66"/>
-    <id>https://70b185.github.io/Aggregat/#commit-3458f1b78844</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

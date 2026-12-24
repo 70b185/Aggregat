@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1142 of 1284 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-24: 215 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1147 of 1290 are filled (89 %); 117 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 55 |
 | tested | 0 |
-| install | 57 |
+| install | 58 |
 | features | 0 |
 | licence | 24 |
 
@@ -71,6 +71,7 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
 | [model909](../p/model909/) (`model909`) | 3 | install |
 | [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (`octabam2elemod`) | 3 | licence |
+| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 3 | install |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
 | [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 2 | version |
@@ -78,7 +79,6 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
 | [DIRECT JUMP (Digitakt)](../p/directjump-digitakt/) (`directjump-digitakt`) | 2 | version |
-| [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 2 | install |
 | [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
 | [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
 | [DigiHoard](../p/digihoard/) (`digihoard`) | 1 | version |
@@ -106,6 +106,7 @@ As of 2026-12-23: 214 entries in the mods list (without unreachable repos, unver
 | [Digitakt integrated sidecar](../p/digitakt-sidecar-pi/) (`digitakt-sidecar-pi`) | 0 | version |
 | [digitone-2-mod-hack](../p/digitone-2-mod-hack/) (`digitone-2-mod-hack`) | 0 | version |
 | [Digitone arp modifications](../p/digitone-arp-mod/) (`digitone-arp-mod`) | 0 | version, install, licence |
+| [Voyce (Digitone II singing voice machine)](../p/digivoice-voyce/) (`digivoice-voyce`) | 0 | install |
 | [DIRECT JUMP (Digitone)](../p/directjump-digitone/) (`directjump-digitone`) | 0 | version |
 | [Digitone MK1 Modding Project](../p/elektron-mods-rumorismo/) (`elektron-mods-rumorismo`) | 0 | version, install, licence |
 | [Model:Samples battery base](../p/model-samples-battery-base/) (`model-samples-battery-base`) | 0 | base OS |

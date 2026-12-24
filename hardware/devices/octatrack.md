@@ -757,5 +757,10 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Copying a demand-loaded effect in one frame costs too much:** a whole MODULATION block took about 40 % of core B's frame and, with tracks at 60 to 75 %, made core B miss its exchange with core A; 64 code words a frame (MODULATION in 24 frames, about 9 ms) avoids it. `[?]` (inferred from unit readings)
 - **Slide deltas** sit in the step record at `0x80001658`, 32 bytes per track; stock interpolates them every frame even when all are zero (SLIDE REST skips such tracks). `[doc]`
 
+## Modules at rest and late frames (OS 1.40C, Modwerk review, 2026-12-23) {modwerk-1224}
+- **Installed but unused Modwerk modules cost little:** 69 of 77 at most +0.2 points of the mean frame each; 76 together +9.3 mean and about +14 of the longest frame; unplaced modules on the DSPs nothing measurable. With 76 unused modules the STATUS CPU meter read about 59-62 % on a light pattern. `[hw]`
+- **The STATUS CPU meter, the mean frame and the longest frame (share of the 362.8 µs frame) do not convert into each other;** Modwerk's CPU guard judges the longest frame against 110 %, so 100 % on the meter without CPU FULL is possible (I359). `[doc]`
+- **On an MKII with no modules, audio stopped after frame entries were forced about 100 µs late,** also with the present 190 µs FRAME GUARD wait. `[hw]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

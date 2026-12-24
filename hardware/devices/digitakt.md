@@ -165,3 +165,6 @@ From Modwerk's playhead research; never checked on a unit.
 ## MUTE+'s pattern bits; a new project's empty dials (OS 1.54, 2026-12-21) {muteplus-1222} {delayplus-1222}
 - **The pattern's per-track flag words at +0x382 have free bits:** MUTE+ keeps tracks 1-8's mute type, time, IN and QUANT in bits 0-6 and tracks 15/16's ring-out types in bits 8, 11, 12 and 13; the firmware itself uses bits 7, 9 and 10 of that word. `[doc]`
 - **A new project's knob values on a track arrive like turns:** a mod that writes its settings from the automation track's dials must not take the empty dials of a new or stock-made project as knob moves (I354). `[doc]`
+
+## MUTE+ 0.6 choke groups in the track-flag words (OS 1.54, 2026-12-23) {muteplus-1224}
+- **Choke groups are stored in the pattern's track-flag words (+0x382),** two tracks a word in the words of tracks 10-13 (bits 0-2 and 3-5); the cut takes under 7 ms. `[doc]`

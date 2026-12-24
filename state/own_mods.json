@@ -27,7 +27,7 @@
  },
  "digikit:modules/machine/digikit/shot": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "published": "2026-11-02"
  },
  "digikit:modules/machine/fadedlimes/analog": {
@@ -57,7 +57,7 @@
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
@@ -72,12 +72,12 @@
  },
  "digikit:modules/tool/digikit/remote": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "published": "2026-10-22"
  },
  "digikit:modules/tool/digikit/track-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "published": "2026-11-20"
  },
  "digikit:modules/tool/digikit/track-solo": {
@@ -417,7 +417,7 @@
  },
  "modwerk:sdk/analog-rytm-mkii/modules/improved-machine-browser": {
   "first_seen": "2026-12-08",
-  "updated": "2026-11-08",
+  "updated": "2026-12-23",
   "published": "2026-11-08"
  },
  "modwerk:sdk/analog-rytm-mkii/modules/kit-ab": {
@@ -1190,6 +1190,11 @@
   "updated": "2026-12-21",
   "published": "2026-10-30"
  },
+ "synfact:mods/chain-fast-st": {
+  "first_seen": "2026-12-24",
+  "updated": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "synfact:mods/chorus-st": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-21",
@@ -1202,27 +1207,27 @@
  },
  "synfact:mods/core-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "2026-10-29"
  },
  "synfact:mods/digimono-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "published": "2026-11-11"
  },
  "synfact:mods/filter-st": {
   "first_seen": "2026-12-23",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "2026-12-22"
  },
  "synfact:mods/fm-tone-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-11-09",
+  "updated": "2026-12-23",
   "published": "2026-10-29"
  },
  "synfact:mods/grain-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-05",
+  "updated": "2026-12-23",
   "published": "2026-12-03"
  },
  "synfact:mods/icache-lock-st": {
@@ -1252,7 +1257,7 @@
  },
  "synfact:mods/md-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "2026-11-20"
  },
  "synfact:mods/microtune-st": {
@@ -1292,7 +1297,7 @@
  },
  "synfact:mods/samplers-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "2026-10-29"
  },
  "synfact:mods/seq128-st": {
@@ -1305,6 +1310,11 @@
   "updated": "2026-12-18",
   "published": "2026-12-16"
  },
+ "synfact:mods/sram-code-st": {
+  "first_seen": "2026-12-24",
+  "updated": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "synfact:mods/state-st": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-16",
@@ -1312,12 +1322,12 @@
  },
  "synfact:mods/system-info-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "published": "2026-10-29"
  },
  "synfact:mods/wavetable-st": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "published": "2026-11-25"
  }
 }

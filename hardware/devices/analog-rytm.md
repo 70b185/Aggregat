@@ -492,3 +492,6 @@ RAM boots on the author's MKII (never flashed).
 
 ## +Drive machine slots (MKII OS 1.74, elekloader drive-loader-ar2 0.24, 2026-12-22) {elekloader-1223}
 - **+Drive mods take machine slots by count:** the loader offers the slots the flashed build leaves (core-ar2 0.13 and later: 34..52, less those flashed mods claim), keeps at most 64 machines over its files and records slots and the latest 64 freed slots in `/mods/.store`; `core_machines` holds 19 entries, flashed and +Drive together. A saved sound names its machine by slot. `[doc]`
+
+## core-ar2 0.37 events used by lfo-rnd 1.6 and velocity-humanise 1.3 (MKII OS 1.74, rytm2-mods v1.7, 2026-12-23) {rytm2-mods-1224}
+- **core-ar2 0.37 owns the param block and trig velocity sites** and offers them as `ev_param_block` and `ev_trig_vel`; mods that patched those sites themselves no longer link with it. lfo-rnd 1.6 (6 sites, was 7) and velocity-humanise 1.3 subscribe instead and were confirmed on a unit with core 0.40, flashed and from the +Drive. `[hw]`

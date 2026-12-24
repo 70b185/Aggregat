@@ -389,5 +389,9 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Stock drops the release of a key that a view swallowed:** the button decoder (in the panel UART receive interrupt, IPL 3) queues no record for such a release, so no view, release callback or walker hook sees it; control keys are not swallowed and give both. Same code on DT2, DN2 and Syntakt 1.42 (DN2 release branch at `0x4011fecc`, swallow map at `0x445a2e10`). `[emu]` (measured), `[doc]` (code checked against image bytes by a second reader)
 - **Stock DSP load in the emulator, no module, no card:** about 209,000 instructions per block on DT2 1.17 and 333,500 on DN2 1.12, of 666,667 at 1 GHz and 1,500 blocks a second. No device calibration exists, so these are not cycle figures for a unit. `[emu]`
 
+## Overbridge Engine's local protocol and the kit's machine byte (OS 1.12, dn2-wishes app, 2026-12-17/23) {dn2-wishes-1224}
+- **Elektron's Digitone II app 2.26.10 on macOS talks to Overbridge Engine on localhost:** a master port 46000 and per-device slave ports 46010-46012; the app writes only on 46010. Measured from two packet captures. `[doc]`
+- **A kit's sound record names its machine type at byte 244** (name at +12); kit FX and master values sit at kit cell 5760 + 2c (chorus DPTH 5810, delay TIME 5824, reverb DEC 5844). `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

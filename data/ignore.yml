@@ -362,3 +362,4 @@ ignore:
   - sd88me/schwung-machinemodule   # the Ableton Move port of machinemodule-mpc
   - alisomay/rytm-sys   # the low-level part of rytm-rs
   - jhw/octapy   # the Python sibling of ot-tools-io
+  - fabiocosentinoit/Syntakt-Intel   # only a CI workflow that builds the Syntakt plug-in of xerydian/elektron-emu for Intel Macs; no code of its own

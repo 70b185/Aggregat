@@ -632,6 +632,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock; worked around in Sidecar 0.5.3
 - **Evidence:** `[emu]` {sidecar-mods-1203}
 
+### SB60. DIN MIDI OUT can lose messages or freeze the screen and keys when clock or transport bytes are sent (Analog Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.73 and 1.74 (same code and addresses)
+- **Area:** DIN MIDI OUT
+- **Symptom:** MIDI messages on the DIN socket are lost; rarely, at a double STOP, the screen and keys freeze while audio goes on.
+- **Trigger:** OUTPUT TO on MIDI or MIDI + USB with CLOCK SEND or TRANSPORT SEND on, so real-time bytes (F8, FA, FB, FC) go out between DMA transfers of messages.
+- **Cause:** per sidecar-mods: messages leave a 4096-byte ring at `0x4b809000` by eDMA channel 37; real-time bytes go via the UART9 interrupt (`0x4000175e`). When they are out, the interrupt trusts the channel's DONE bit (`0x400017fa`): if the DMA interrupt (`0x400018da`, same level, served later) has not booked the transfer yet, the books run ahead of the wire and a writer waits in a loop with no time-out (`0x40001dfa..0x40001e34`), which is the UI task at STOP STOP; if DONE is left from the previous transfer, the waiting transfer is dropped. State words at `0x413da65c..0x413da67c`.
+- **Workaround:** sidecar-mods 0032-din-tx tells the cases apart by the channel's source address (TCD 37 SADDR `0xfc0454a0`); or keep clock and transport off DIN.
+- **Found by:** sidecar-mods (mods/0032-din-tx, 2026-12-23)
+- **Status:** open in stock; fixed in the Sidecar Rytm firmware 0.6.0 (emulator only)
+- **Evidence:** `[doc]` / `[emu]` {sidecar-mods-1225}
+
 ## Model:Cycles
 
 ### SB15. A random exception while browsing (filesystem block cache)

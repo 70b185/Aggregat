@@ -485,6 +485,10 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **One `SourcePageView` object serves every track** (built once at `0x400351fa`, pointer at `MainScreenView+0xc0`), so a per-machine page count must be set live. `[doc]` / `[emu]` (pointer measured)
 - **On the AUDIO CPU a missed 16-byte code line costs about 30.7 cycles from DDR and 16 from internal SRAM;** code in SRAM still goes through the I-cache and runs with stock's RAMBAR value. Synfact's sram-code-st frees 16.3 KB of that SRAM for machine code. `[hw]`
 
+## Parameter rows: CC numbers and setting values with no page (DT2 1.17, DN2 1.12, ST 1.42, digikit findings 237-239, 2026-12-24) {digikit-1225}
+- **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
+- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

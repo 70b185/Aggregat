@@ -363,3 +363,5 @@ ignore:
   - alisomay/rytm-sys   # the low-level part of rytm-rs
   - jhw/octapy   # the Python sibling of ot-tools-io
   - fabiocosentinoit/Syntakt-Intel   # only a CI workflow that builds the Syntakt plug-in of xerydian/elektron-emu for Intel Macs; no code of its own
+  - whizpah/ballista-reverb   # a Eurorack reverb design, not for an Elektron device
+  - aashpis/Elastomer   # a VST/CLAP wavetable synth inspired by the Monomachine, not for an Elektron device

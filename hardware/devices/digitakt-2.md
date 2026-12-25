@@ -480,5 +480,9 @@ Read once, not checked by a second reader.
 ## LFO destination clamp (DT2 1.17, digikit finding 225, 2026-12-23) {digikit-1224}
 - **Setting LFO 1's destination by CC 105 to a module machine's START (or END, PLAY, SMP) does not take:** the DEST controller clamps the index to 25. Whether the controller or the destination page limits it is open. `[emu]`
 
+## Parameter rows: CC numbers and setting values with no page (DT2 1.17, DN2 1.12, ST 1.42, digikit findings 237-239, 2026-12-24) {digikit-1225}
+- **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
+- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

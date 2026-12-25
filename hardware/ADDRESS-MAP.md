@@ -3,9 +3,9 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 
-## Digitakt (MKI) (165 addresses)
+## Digitakt (MKI) (169 addresses)
 
 | Address | Facts |
 |---|---|
@@ -27,6 +27,8 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x40000400` | [doc] [digitakt.md:104](../hardware/devices/digitakt.md#L104) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x40000438` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0x40000538` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
+| `0x40003d90` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
+| `0x40003f5e` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
 | `0x400099b6` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
 | `0x4000a770` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
 | `0x4000a7d6` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
@@ -169,6 +171,8 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x800032c4` | [doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x80003360` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x80008000` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
+| `0x80009a80` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
+| `0x8000bf40` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
 | `0x8000edc4` | [emu] [digitakt.md:105](../hardware/devices/digitakt.md#L105) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x8000f700` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x80010000` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
@@ -999,7 +1003,7 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (758 addresses)
+## Digitone II (760 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1115,8 +1119,8 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x003c0000` | [doc] [hw] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11)<br>[hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00400000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00414141` | [doc] [dt2-dn2-limits-and-audio-chain.md:36](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L36) 2. Memory |
-| `0x00457fff` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
-| `0x00458000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
+| `0x00457fff` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:397](../hardware/devices/digitone-2.md#L397) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
+| `0x00458000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01)<br>[doc] [digitone-2.md:397](../hardware/devices/digitone-2.md#L397) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0x004d8000` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x004d80e0` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x005d7fff` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
@@ -1172,6 +1176,7 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x02df1000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x02e1a000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x08000000` | [doc] [memory-maps.md:35](../hardware/common/memory-maps.md#L35) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
+| `0x0af00622` | [doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0x10000000` | [emu] [digitone-2-internals.md:165](../hardware/devices/digitone-2-internals.md#L165) dn2mk2 v0.49 FLEX (OS 1.11, 2026-11-11) |
 | `0x20000000` | [doc] [digitone-2-machines-sampler-sharc.md:6](../hardware/devices/digitone-2-machines-sampler-sharc.md#L6) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
 | `0x20004a36` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
@@ -1677,7 +1682,7 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x4fffffff` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
-| `0x80000000` | [doc] [emu] [digitone-2.md:282](../hardware/devices/digitone-2.md#L282) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[doc] [digitone-2-internals.md:73](../hardware/devices/digitone-2-internals.md#L73) Image identity<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20)<br>[untagged] [digitone-2-internals.md:7](../hardware/devices/digitone-2-internals.md#L7) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
+| `0x80000000` | [doc] [emu] [digitone-2.md:282](../hardware/devices/digitone-2.md#L282) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[doc] [digitone-2-internals.md:73](../hardware/devices/digitone-2-internals.md#L73) Image identity<br>[doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20)<br>[doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24)<br>[untagged] [digitone-2-internals.md:7](../hardware/devices/digitone-2-internals.md#L7) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
 | `0x80000018` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono)<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
 | `0x800003fc` | [doc] [digitone-2-internals.md:73](../hardware/devices/digitone-2-internals.md#L73) Image identity<br>[doc] [digitone-2-internals.md:132](../hardware/devices/digitone-2-internals.md#L132) Disassembly pitfalls (agents will hit these)<br>[doc] [digitone-2-internals.md:218](../hardware/devices/digitone-2-internals.md#L218) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image) |
 | `0x80000400` | [doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |
@@ -1718,7 +1723,7 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x8052db90` | [emu] [digitone-2-internals.md:63](../hardware/devices/digitone-2-internals.md#L63) How much of a Digitakt II is inside a Digitone II (dnfw `dt2-machine-port.md`, DN2 1.11 vs DT2 1.16)<br>[doc] [digitone-2-internals.md:334](../hardware/devices/digitone-2-internals.md#L334) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x8052dba4` | [doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
 | `0x8052dbc0` | [emu] [hw] [digitone-2.md:291](../hardware/devices/digitone-2.md#L291) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20)<br>[doc] [digitone-2-internals.md:334](../hardware/devices/digitone-2-internals.md#L334) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
-| `0x8052fbe0` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
+| `0x8052fbe0` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0x80531000` | [hw] [digitone-2-machines-sampler-sharc.md:72](../hardware/devices/digitone-2-machines-sampler-sharc.md#L72) Reading a DSP stop, and what the silicon enforces (dnfw, DN2 1.11)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x80800000` | [hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory |
 | `0x80a00000` | [hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
@@ -1728,12 +1733,13 @@ Data checked 2026-12-24, research snapshot `f5ead08ffe21`.
 | `0x82400000` | [emu] [digitone-2-internals.md:265](../hardware/devices/digitone-2-internals.md#L265) RIFT v0.5 BREATH and v0.6 SILT: records, DDR delay lines, DSP budget (OS 1.11, 2026-11-17) |
 | `0x824c0000` | [emu] [digitone-2-internals.md:265](../hardware/devices/digitone-2-internals.md#L265) RIFT v0.5 BREATH and v0.6 SILT: records, DDR delay lines, DSP budget (OS 1.11, 2026-11-17) |
 | `0x82a00000` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
-| `0x84000000` | [emu] [digitone-2-internals.md:265](../hardware/devices/digitone-2-internals.md#L265) RIFT v0.5 BREATH and v0.6 SILT: records, DDR delay lines, DSP budget (OS 1.11, 2026-11-17)<br>[doc] [digitone-2-machines-sampler-sharc.md:38](../hardware/devices/digitone-2-machines-sampler-sharc.md#L38) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31) |
+| `0x84000000` | [emu] [digitone-2-internals.md:265](../hardware/devices/digitone-2-internals.md#L265) RIFT v0.5 BREATH and v0.6 SILT: records, DDR delay lines, DSP budget (OS 1.11, 2026-11-17)<br>[doc] [digitone-2-machines-sampler-sharc.md:38](../hardware/devices/digitone-2-machines-sampler-sharc.md#L38) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31)<br>[doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0x8422b9c8` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x8c000000` | [doc] [memory-maps.md:35](../hardware/common/memory-maps.md#L35) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x8c00000f` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x8c000010` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x9d22b9c8` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
+| `0x9fffffff` | [doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0xa0000000` | [hw] [digitone-2-machines-sampler-sharc.md:72](../hardware/devices/digitone-2-machines-sampler-sharc.md#L72) Reading a DSP stop, and what the silicon enforces (dnfw, DN2 1.11)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0xa50ce100` | [hw] [digitone-2.md:40](../hardware/devices/digitone-2.md#L40) Architecture<br>[hw] [digitone-2.md:386](../hardware/devices/digitone-2.md#L386) The ColdFire data cache and `tas` (OS 1.12, DN2 WISHES 1.1.1, 2026-12-19) |
 | `0xbeefbace` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |

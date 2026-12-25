@@ -393,5 +393,13 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Elektron's Digitone II app 2.26.10 on macOS talks to Overbridge Engine on localhost:** a master port 46000 and per-device slave ports 46010-46012; the app writes only on 46010. Measured from two packet captures. `[doc]`
 - **A kit's sound record names its machine type at byte 244** (name at +12); kit FX and master values sit at kit cell 5760 + 2c (chorus DPTH 5810, delay TIME 5824, reverb DEC 5844). `[emu]`
 
+## eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) {dn2-cfw-1225}
+- **In normal use stock 1.12 writes and erases nothing at or above eMMC sector `0x458000` (2,224 MiB);** the highest sector a normal write or TRIM can reach is `0x457fff`. The only write above it is the factory service command `#RECEIVE_AUDIO`. `[doc]` (code read, verified by the notes' own second pass)
+- **The DSP's DDR setup word `0x0af00622` (section 7 offset `0x2888`) means a 16-bit 512 MB part at `0x80000000..0x9fffffff`;** stock names no DDR address above `0x8052fbe0`, and dn2mk2 keeps its sample pool at `0x84000000`. `[doc]` (field decode inferred)
+
+## Parameter rows: CC numbers and setting values with no page (DT2 1.17, DN2 1.12, ST 1.42, digikit findings 237-239, 2026-12-24) {digikit-1225}
+- **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
+- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

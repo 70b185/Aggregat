@@ -303,6 +303,12 @@ the elekloader core's own use. Not checked on a unit by Modwerk.
 | `0x47bc0000` | `0x47be0000` | elekloader (Digitakt mk1 build for Taktone, core 4.0+) | the linker's mods' area, 128 KB, kept below Taktone's payload | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
 | `0x47be0000` | ? | Taktone | converter payload, about 1.2 KB (placed past the build's RAM instead when that ends higher) | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
 
+## Digitakt mk1 SRAM (`digitakt`)
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x80009a80` | `0x8000bf40` | stock (Overbridge mode) / USB MULTI | stock's USB buffer area, used only in Overbridge mode; USB MULTI keeps its 12-channel packets there in USB AUDIO/MIDI mode | 1.54 | `[doc]` {usbmulti-1225} |
+
 ## Octatrack DSP X memory (`octatrack`)
 
 DSP56300 X-memory words, written `$xxxx` in the projects' notes.

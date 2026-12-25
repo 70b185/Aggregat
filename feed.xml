@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: WERPSLICE for Digitakt mk1 (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitakt-werpslice"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitakt-werpslice</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An elekloader machine for the Digitakt mk1 that joins WERP's time-stretch with the SLICE machine's slice grid.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: USB MULTI for Digitakt mk1 (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitakt-usbmulti"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitakt-usbmulti</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An elekloader mod for the Digitakt mk1 that makes USB AUDIO/MIDI mode send 12 class-compliant channels to the computer instead of 2.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Voyce (Digitone II singing voice machine) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digivoice-voyce"/>
@@ -438,21 +454,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="project"/>
     <summary>An octabam module that adds a master stage with EQ, drive and a soft-clip ceiling on the Octatrack's main outputs.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MASHUP (Octatrack) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octatrack-mashup"/>
-    <id>https://70b185.github.io/Aggregat/#project-octatrack-mashup</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An octabam module that plays beat-repeats, scrambles, rolls and backspins on the Octatrack's main outs from the trig keys.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DIGISLICE (Octatrack) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octatrack-digislice"/>
-    <id>https://70b185.github.io/Aggregat/#project-octatrack-digislice</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An octabam module with a FLEX machine that plays sample chains the way the Digitakt's slice machine does.</summary>
   </entry>
 </feed>

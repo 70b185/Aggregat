@@ -2,12 +2,12 @@
 
 # Index by device
 
-Data last verified: 2026-12-24. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-25. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 96 | 1 | 3 |
-| [Digitakt II](digitakt-2.md) | 52 | 2 | 1 |
+| [Digitakt (MKI)](digitakt.md) | 98 | 1 | 3 |
+| [Digitakt II](digitakt-2.md) | 52 | 3 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 71 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 45 | 5 | 2 |
 | [Syntakt](syntakt.md) | 23 | 1 | 1 |

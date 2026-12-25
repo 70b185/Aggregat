@@ -168,3 +168,6 @@ From Modwerk's playhead research; never checked on a unit.
 
 ## MUTE+ 0.6 choke groups in the track-flag words (OS 1.54, 2026-12-23) {muteplus-1224}
 - **Choke groups are stored in the pattern's track-flag words (+0x382),** two tracks a word in the words of tracks 10-13 (bits 0-2 and 3-5); the cut takes under 7 ms. `[doc]`
+
+## USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) {usbmulti-1225}
+- **The audio render builds the 12-channel Overbridge block (main, tracks 1-8, inputs) on every pass, also in USB AUDIO/MIDI mode;** stock copies only the main pair out. The stream's writer is `0x40003f5e` and its start `0x40003d90`; stock's USB buffer area `0x80009a80..0x8000bf40` is used only in Overbridge mode. `[doc]`

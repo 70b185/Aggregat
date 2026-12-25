@@ -18,10 +18,10 @@ As of 2026-12-25: 217 entries in the mods list (without unreachable repos, unver
 | Entry | Stars | Missing |
 |---|---|---|
 | [digikit](../p/digikit/) (`digikit`) | 77 | version |
-| [MDX](../p/mdx/) (`mdx`) | 75 | base OS, install, licence |
-| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 73 | install, licence |
+| [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
+| [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 74 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
-| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 38 | base OS, install, licence |
+| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 39 | base OS, install, licence |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 37 | install |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
@@ -33,8 +33,8 @@ As of 2026-12-25: 217 entries in the mods list (without unreachable repos, unver
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
+| [Kitbasher](../p/kitbasher/) (`kitbasher`) | 14 | install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 14 | version, install |
-| [Kitbasher](../p/kitbasher/) (`kitbasher`) | 13 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 11 | install |

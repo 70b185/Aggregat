@@ -24,6 +24,13 @@
     <summary>An elekloader mod for the Digitakt mk1 that makes USB AUDIO/MIDI mode send 12 class-compliant channels to the computer instead of 2.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-25</title>
+    <link href="https://github.com/70b185/Aggregat/commit/21b981e6c0211f9ce814968978f519fb7fbaf5a0"/>
+    <id>https://70b185.github.io/Aggregat/#commit-21b981e6c021</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Voyce (Digitone II singing voice machine) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digivoice-voyce"/>
     <id>https://70b185.github.io/Aggregat/#project-digivoice-voyce</id>
@@ -446,13 +453,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="project"/>
     <summary>An octabam module that brings DIGISEQ's sequencer types, an arp and a scale keyboard to the Octatrack's audio tracks.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: MOCKTRON (Octatrack) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octatrack-mocktron"/>
-    <id>https://70b185.github.io/Aggregat/#project-octatrack-mocktron</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An octabam module that adds a master stage with EQ, drive and a soft-clip ceiling on the Octatrack's main outputs.</summary>
   </entry>
 </feed>

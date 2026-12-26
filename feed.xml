@@ -24,6 +24,13 @@
     <summary>A shared base module for Digitakt II elekloader mods that gives them per-pattern storage and pattern lifecycle hooks.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-26</title>
+    <link href="https://github.com/70b185/Aggregat/commit/a1cf28966907550e45a542a4df5cdf25a3e0fc30"/>
+    <id>https://70b185.github.io/Aggregat/#commit-a1cf28966907</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: WERPSLICE for Digitakt mk1 (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-werpslice"/>
     <id>https://70b185.github.io/Aggregat/#project-digitakt-werpslice</id>
@@ -445,13 +452,6 @@
     <link href="https://github.com/70b185/Aggregat/commit/2fef85ba9b6821c4d755b77eedbbb57ab15cce00"/>
     <id>https://70b185.github.io/Aggregat/#commit-2fef85ba9b68</id>
     <updated>2026-12-13T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-12: fold 16 changed repos, I329-I330, A145</title>
-    <link href="https://github.com/70b185/Aggregat/commit/370a6ccf601bf4c777e27997e42de75d8a81995d"/>
-    <id>https://70b185.github.io/Aggregat/#commit-370a6ccf601b</id>
-    <updated>2026-12-12T00:00:00Z</updated>
     <category term="update"/>
   </entry>
 </feed>

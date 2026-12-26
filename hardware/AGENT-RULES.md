@@ -298,6 +298,8 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A148. Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for.** Songbook took book 2, saved by stock into book 1's slots, for book 1 and wrote it over book 1's backup (I357); keep the backup when the live slots carry another book's names.
 
+**A149. Before a pattern, Part or bank change starts an effect, check that the memory it starts in is free.** Modwerk's Octatrack base started a delay or reverb in memory another effect still used, and the sound stopped for good (I360); keep the new effect dry until the old one has let go, then start it clean, and never send data a frame is still writing.
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

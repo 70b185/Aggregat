@@ -1,6 +1,6 @@
 # Aggregat
 
-> Index and agent knowledge base for community firmware, mods and tools on Elektron devices: 371 projects, 2951 hardware facts with evidence tags, 203 rules for agents, 359 incidents on real units and 60 bugs in Elektron's own OS. Metadata only, no firmware. CC0.
+> Index and agent knowledge base for community firmware, mods and tools on Elektron devices: 373 projects, 2960 hardware facts with evidence tags, 204 rules for agents, 360 incidents on real units and 60 bugs in Elektron's own OS. Metadata only, no firmware. CC0.
 
 Everything is second-hand; re-check addresses against the cited source. Evidence: [hw] real unit, [emu] emulator only, [doc] stated without a test, [?] inferred. All safety rules (section A) apply to every flash.
 

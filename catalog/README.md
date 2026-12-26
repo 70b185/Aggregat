@@ -2,17 +2,17 @@
 
 # Index by device
 
-Data last verified: 2026-12-25. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-26. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
 | [Digitakt (MKI)](digitakt.md) | 98 | 1 | 3 |
-| [Digitakt II](digitakt-2.md) | 52 | 3 | 1 |
+| [Digitakt II](digitakt-2.md) | 53 | 3 | 1 |
 | [Digitone (MKI) / Digitone Keys](digitone.md) | 71 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 45 | 5 | 2 |
 | [Syntakt](syntakt.md) | 23 | 1 | 1 |
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 4 | 1 | 1 |
-| [Octatrack (MKI, MKII)](octatrack.md) | 42 | 3 | 0 |
+| [Octatrack (MKI, MKII)](octatrack.md) | 43 | 3 | 0 |
 | [Analog Rytm (MKI, MKII)](analog-rytm.md) | 41 | 2 | 0 |
 | [Analog Four / Analog Keys](analog-four-keys.md) | 24 | 1 | 0 |
 | [Model:Cycles](model-cycles.md) | 40 | 2 | 0 |

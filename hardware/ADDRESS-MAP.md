@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-26, research snapshot `f5ead08ffe21`.
 
 ## Digitakt (MKI) (169 addresses)
 
@@ -179,7 +179,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (733 addresses)
+## Digitakt II (738 addresses)
 
 | Address | Facts |
 |---|---|
@@ -466,12 +466,15 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x4006448a` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x400645a0` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40068b96` | [emu] [digitakt-2.md:280](../hardware/devices/digitakt-2.md#L280) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
+| `0x400691e2` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x40069b8e` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40069ca4` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4006ad2a` | [?] [digitakt-2.md:447](../hardware/devices/digitakt-2.md#L447) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
+| `0x4006c494` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4006cc62` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4006de70` | [emu] [digitakt-2.md:280](../hardware/devices/digitakt-2.md#L280) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x40070384` | [?] [digitakt-2.md:447](../hardware/devices/digitakt-2.md#L447) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
+| `0x400754c8` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4007a752` | [doc] [digitakt-2.md:460](../hardware/devices/digitakt-2.md#L460) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x4007e020` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x4009e2a2` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
@@ -595,7 +598,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011e674` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e87a` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
-| `0x4011e954` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
+| `0x4011e954` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25)<br>[doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x4011eb5a` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x4011ebd0` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011f08e` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
@@ -682,6 +685,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x4015b868` | [doc] [digitakt-2.md:201](../hardware/devices/digitakt-2.md#L201) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12)<br>[doc] [digitakt-2.md:219](../hardware/devices/digitakt-2.md#L219) USB take-over failures and card speed (digikit, 2026-11-13)<br>[doc] [digitakt-2.md:250](../hardware/devices/digitakt-2.md#L250) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4015b92a` | [doc] [digitakt-2.md:201](../hardware/devices/digitakt-2.md#L201) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40198b7e` | [doc] [emu] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x4019ae1c` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4019dbda` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x401c3dac` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401c3e30` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
@@ -810,6 +814,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x44f35fa0` | [doc] [digitakt-2.md:460](../hardware/devices/digitakt-2.md#L460) Stock scrolling text, the LOAD PRESET list and the track toggle grid (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 209-211, 2026-12-17) |
 | `0x44f37098` | [doc] [digitakt-2.md:289](../hardware/devices/digitakt-2.md#L289) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x44f370a0` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x44f370f0` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x44f37100` | [emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x44f39c40` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x44f5de40` | [emu] [digitakt-2.md:280](../hardware/devices/digitakt-2.md#L280) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
@@ -1003,7 +1008,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (760 addresses)
+## Digitone II (763 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1338,6 +1343,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x40060dde` | [doc] [digitone-2-internals.md:237](../hardware/devices/digitone-2-internals.md#L237) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
 | `0x40065ae8` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x4006604e` | [doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
+| `0x40066df0` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x40067820` | [emu] [digitone-2.md:270](../hardware/devices/digitone-2.md#L270) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x4006eabe` | [doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
 | `0x4006efcc` | [doc] [digitone-2-machines-sampler-sharc.md:16](../hardware/devices/digitone-2-machines-sampler-sharc.md#L16) A. Adding machines (elekloader machines-dn2, OS 1.12 only) |
@@ -1462,7 +1468,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011fecc` | [doc] [emu] [digitone-2.md:389](../hardware/devices/digitone-2.md#L389) Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) |
 | `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
-| `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
+| `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29)<br>[emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x401204ce` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x40120a02` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x40120f38` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -1517,6 +1523,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x40139104` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x4013ac54` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x4018e0a8` | [doc] [emu] [digitone-2-internals.md:299](../hardware/devices/digitone-2-internals.md#L299) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
+| `0x4018ea30` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4019e83a` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x401d5650` | [doc] [digitone-2-internals.md:303](../hardware/devices/digitone-2-internals.md#L303) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19) |
 | `0x401de168` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
@@ -1632,6 +1639,7 @@ Data checked 2026-12-25, research snapshot `f5ead08ffe21`.
 | `0x44647900` | [doc] [digitone-2-internals.md:282](../hardware/devices/digitone-2-internals.md#L282) digikit findings 147-149 on DN2 1.12 (static, 2026-11-18) |
 | `0x44648900` | [doc] [digitone-2-internals.md:282](../hardware/devices/digitone-2-internals.md#L282) digikit findings 147-149 on DN2 1.12 (static, 2026-11-18)<br>[doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x44648940` | [emu] [digitone-2.md:230](../hardware/devices/digitone-2.md#L230) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
+| `0x44648980` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4464abf0` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x4464bbf0` | [doc] [emu] [digitone-2-internals.md:201](../hardware/devices/digitone-2-internals.md#L201) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12)<br>[doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x4664ac9c` | [hw] [digitone-2-internals.md:124](../hardware/devices/digitone-2-internals.md#L124) More from dnfw's notes (read 2026-11-02) |

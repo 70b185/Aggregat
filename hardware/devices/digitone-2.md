@@ -401,5 +401,10 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
 - **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
 
+## The main screen's effect views and operator new (digikit finding 241, 2026-12-25) {digikit-1226}
+- **The main screen view is built once and holds three ParameterPageViews** (the track FX key's, the send effects' and the master's). DN2 1.12: `MainScreenView::getInstance` `0x4018ea30`, its pointer at `0x44648980`; slot 20 `0x40066df0`; operator new `0x401202c8`. `[emu]`
+- **Opening a view from another calls `setPage(view, 0)`, from the UI task or, during a project load, from BgWorker;** `setPage` reads the page list only to count it. No destructor of the three views ran over a project save and load. `[emu]` / `[?]` (whether BgWorker reads an old list)
+- **Operator new returns 0 when the buddy heap has no block of the size;** it traps only for a request of 0 bytes. A mod that allocates a view buffer must check for 0. `[doc]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

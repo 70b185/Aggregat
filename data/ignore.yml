@@ -365,3 +365,12 @@ ignore:
   - fabiocosentinoit/Syntakt-Intel   # only a CI workflow that builds the Syntakt plug-in of xerydian/elektron-emu for Intel Macs; no code of its own
   - whizpah/ballista-reverb   # a Eurorack reverb design, not for an Elektron device
   - aashpis/Elastomer   # a VST/CLAP wavetable synth inspired by the Monomachine, not for an Elektron device
+  - LakortWPS/Elektron-Digitakt-2---Cheatsheet-App   # a cheat-sheet app for the Digitakt II's stock controls; no firmware, mod or developer tool (2026-12-26)
+  - m7mdsa98/HollowKnightNGPlus   # a mod for the game Hollow Knight; no Elektron device (2026-12-26)
+  - avocadev-labs/USBInstrumentMonitor   # Mac menu-bar apps that monitor the USB audio of an Octatrack or Rytm and send MIDI transport; a host utility, no firmware or mod (2026-12-26)
+  - avocadev-labs/AvocadoMonitorCore   # the shared code of those menu-bar apps; no firmware or mod (2026-12-26)
+  - avocadev-labs/AvocadoRytm   # a Rytm MKII panel as a plug-in for Ableton Live; a controller, no firmware or mod (2026-12-26)
+  - avocadev-labs/OctatrackBridge   # Max for Live devices for the Octatrack MKII (its face in Live, a crossfader); a controller, no firmware or mod (2026-12-26)
+  - avocadev-labs/RytmSwitcher   # a Max for Live device that switches the Rytm's patterns and kits; a controller, no firmware or mod (2026-12-26)
+  - avocadev-labs/AvoBop   # a Max for Live mapping from a BopPad to the Rytm MKII; a controller, no firmware or mod (2026-12-26)
+  - avocadev-labs/ElektronSysExInspector   # a Mac app that inspects, backs up and restores Rytm MKII SysEx; a librarian, no firmware or mod (2026-12-26)

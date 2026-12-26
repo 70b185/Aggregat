@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: Octamidisyx (Tool, Octatrack)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=octamidsyx"/>
+    <id>https://70b185.github.io/Aggregat/#project-octamidsyx</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A small Mac app that sends an Octatrack firmware .syx file over 5-pin MIDI to the startup menu's MIDI UPGRADE.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: dt2-base-expander (BASE-XPAND) (Mod, Digitakt II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dt2-base-expander"/>
+    <id>https://70b185.github.io/Aggregat/#project-dt2-base-expander</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A shared base module for Digitakt II elekloader mods that gives them per-pattern storage and pattern lifecycle hooks.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: WERPSLICE for Digitakt mk1 (Mod, Digitakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=digitakt-werpslice"/>
@@ -90,7 +106,7 @@
     <id>https://70b185.github.io/Aggregat/#project-dt2-advanced-sequencer</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="project"/>
-    <summary>Sequencer mods for the Digitakt II, installed through elekloader: a Playhead module and the companion it needs.</summary>
+    <summary>Sequencer mods for the Digitakt II, installed through elekloader: a Playhead module on the shared dt2-base-expander base.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: 4Plock (Analog Four MKII pattern viewer) (Tool, Analog Four / Analog Keys)</title>
@@ -437,21 +453,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-370a6ccf601b</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: SHAMPLE (Octatrack) (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octatrack-shample"/>
-    <id>https://70b185.github.io/Aggregat/#project-octatrack-shample</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An octabam module that records the Octatrack's main outputs to the card from bar to bar with FUNC + REC3.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: OCTASEQ (Mod, Octatrack)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=octatrack-octaseq"/>
-    <id>https://70b185.github.io/Aggregat/#project-octatrack-octaseq</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An octabam module that brings DIGISEQ's sequencer types, an arp and a scale keyboard to the Octatrack's audio tracks.</summary>
   </entry>
 </feed>

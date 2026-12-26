@@ -12,7 +12,7 @@
  },
  "digikit:modules/fx/digikit/freqshift": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-13",
+  "updated": "2026-12-25",
   "published": "2026-10-24"
  },
  "digikit:modules/lfo-shape/digikit/lfo_shapes_1": {
@@ -27,7 +27,7 @@
  },
  "digikit:modules/machine/digikit/shot": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "published": "2026-11-02"
  },
  "digikit:modules/machine/fadedlimes/analog": {
@@ -52,42 +52,42 @@
  },
  "digikit:modules/tool/digikit/debug": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "published": "2026-11-01"
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-16",
+  "updated": "2026-12-26",
   "published": "2026-10-31"
  },
  "digikit:modules/tool/digikit/project-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "published": "2026-11-28"
  },
  "digikit:modules/tool/digikit/remote": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "published": "2026-10-22"
  },
  "digikit:modules/tool/digikit/track-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "published": "2026-11-20"
  },
  "digikit:modules/tool/digikit/track-solo": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "published": "2026-12-11"
  },
  "digikit:modules/tool/digikit/usb-fast": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "published": "2026-11-11"
  },
  "digikit:modules/tool/tools/bootscreen": {
@@ -525,6 +525,11 @@
   "updated": "2026-11-10",
   "published": "2026-11-05"
  },
+ "modwerk:sdk/analog-rytm-mkii/modules/turing": {
+  "first_seen": "2026-12-26",
+  "updated": "2026-12-24",
+  "published": "2026-12-22"
+ },
  "modwerk:sdk/analog-rytm-mkii/modules/velocity-humanise": {
   "first_seen": "2026-12-13",
   "updated": "2026-11-07",
@@ -857,7 +862,7 @@
  },
  "modwerk:sdk/octatrack/modules/flanger": {
   "first_seen": "2026-12-09",
-  "updated": "2026-12-08",
+  "updated": "2026-12-25",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/fuzzbox": {
@@ -902,7 +907,7 @@
  },
  "modwerk:sdk/octatrack/modules/mackity": {
   "first_seen": "2026-12-08",
-  "updated": "2026-11-25",
+  "updated": "2026-12-25",
   "published": "2026-11-25"
  },
  "modwerk:sdk/octatrack/modules/micro-timing": {
@@ -917,7 +922,7 @@
  },
  "modwerk:sdk/octatrack/modules/midiverb": {
   "first_seen": "2026-12-08",
-  "updated": "2026-11-27",
+  "updated": "2026-12-25",
   "published": "2026-11-25"
  },
  "modwerk:sdk/octatrack/modules/miniverb": {
@@ -952,7 +957,7 @@
  },
  "modwerk:sdk/octatrack/modules/phaser": {
   "first_seen": "2026-12-09",
-  "updated": "2026-12-08",
+  "updated": "2026-12-25",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/pickup-free-loop": {
@@ -1002,12 +1007,12 @@
  },
  "modwerk:sdk/octatrack/modules/repitch": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-17",
+  "updated": "2026-12-25",
   "published": "2026-10-01"
  },
  "modwerk:sdk/octatrack/modules/resonator": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "published": "2026-11-24"
  },
  "modwerk:sdk/octatrack/modules/ring-sc": {

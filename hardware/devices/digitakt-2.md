@@ -484,5 +484,10 @@ Read once, not checked by a second reader.
 - **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
 - **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
 
+## The main screen's effect views and operator new (digikit finding 241, 2026-12-25) {digikit-1226}
+- **The main screen view is built once and holds three ParameterPageViews** (the track FX key's, the send effects' and the master's). DT2 1.17: `MainScreenView::getInstance` `0x4019ae1c`, its pointer at `0x44f370f0`; `setPage` `0x400691e2` (the master view's `0x400754c8`); slot 20 `0x4006c494`; operator new `0x4011e954`. `[emu]`
+- **Opening a view from another calls `setPage(view, 0)`, from the UI task or, during a project load, from BgWorker;** `setPage` reads the page list only to count it. No destructor of the three views ran over a project save and load. `[emu]` / `[?]` (whether BgWorker reads an old list)
+- **Operator new returns 0 when the buddy heap has no block of the size;** it traps only for a request of 0 bytes. A mod that allocates a view buffer must check for 0. `[doc]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

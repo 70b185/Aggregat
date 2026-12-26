@@ -762,5 +762,10 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **The STATUS CPU meter, the mean frame and the longest frame (share of the 362.8 µs frame) do not convert into each other;** Modwerk's CPU guard judges the longest frame against 110 %, so 100 % on the meter without CPU FULL is possible (I359). `[doc]`
 - **On an MKII with no modules, audio stopped after frame entries were forced about 100 µs late,** also with the present 190 µs FRAME GUARD wait. `[hw]`
 
+## MIDI UPGRADE, USB clock and DISK MODE (OS 1.40C, Octamidisyx and Modwerk, 2026-12-25) {octamidsyx-1226} {modwerk-1226}
+- **The startup menu's MIDI UPGRADE (hold FUNC at power on) listens only to the 5-pin MIDI IN, not to USB.** A sender cannot see whether the unit accepted the file; only the screen says. `[doc]`
+- **MIDI clock over USB in a heavy project:** in Modwerk's base before 0.8.11, clock ticks that had to wait made the tempo jump (120 BPM read as 157) and the unit ran ahead of the computer; 0.8.11 keeps the tempo steady. `[hw]` / `[?]` (whether stock does the same is not stated)
+- **Leaving USB DISK MODE while the computer still has the card open** could freeze a Modwerk Octatrack; base 0.8.11 no longer freezes, but files the computer is still copying are lost, so eject first. `[emu]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

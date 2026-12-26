@@ -3636,7 +3636,20 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** none
 - **Severity:** crash
 - **Evidence:** `[hw]` (reports and unit records) / `[?]` (cause) {modwerk-1224}
+- **Note:** 2026-12-26: Octatrack base 0.8.11 counts seventeen effects at lower CPU cost and its CPU guard drops fewer notes; no new report on the freeze {modwerk-1226}
 - **Rule:** C11
+
+### I360. Octatrack audio stopped for good after a Part, bank or pattern change started an effect (Modwerk base, Octatrack)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk Octatrack base 0.8.10 and earlier, by 2026-12-25
+- **Seen:** the sound stopped and did not come back after a Part, bank or pattern change that started a delay or reverb module.
+- **Cause:** the change started the module in memory that another effect was still using. A related fault let T1 to T8's note data be sent while it was still being written after a late audio frame, which stopped the sound in the emulator.
+- **Fix:** Octatrack base 0.8.11 keeps such an effect dry for a moment and then starts it clean, and sends the note data only when it is whole.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Note:** the final 0.8.11 code ran on one MKII from RAM and was flashed there; the note-data fault was seen in the emulator only.
+- **Severity:** audio
+- **Evidence:** `[hw]` (0.8.11 run) / `[emu]` (note data) {modwerk-1226}
+- **Rule:** A149
 
 ## E. Emulator or toolchain disagreed with the unit
 

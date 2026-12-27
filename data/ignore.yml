@@ -374,3 +374,5 @@ ignore:
   - avocadev-labs/RytmSwitcher   # a Max for Live device that switches the Rytm's patterns and kits; a controller, no firmware or mod (2026-12-26)
   - avocadev-labs/AvoBop   # a Max for Live mapping from a BopPad to the Rytm MKII; a controller, no firmware or mod (2026-12-26)
   - avocadev-labs/ElektronSysExInspector   # a Mac app that inspects, backs up and restores Rytm MKII SysEx; a librarian, no firmware or mod (2026-12-26)
+  - marky1389/MNM-Control-VST3   # a macOS VST3 editor and host sequencer for the Monomachine over MIDI; an editor and controller, no firmware or mod (2026-12-27)
+  - DanimanX/ReplicantSynth   # a standalone software groovebox inspired by the Syntakt; no Elektron device (2026-12-27)

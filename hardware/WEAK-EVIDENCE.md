@@ -3,7 +3,7 @@
 
 221 of 2982 facts carry no evidence tag or only `[?]`. Each is a small contribution waiting to happen: find the source and add the tag (`[hw]`, `[emu]` or `[doc]`), or turn the claim into a test in [HYPOTHESES.md](HYPOTHESES.md). Many untagged bullets are pointers or open questions, not claims; those just need `[?]` or a rewording.
 
-Data checked 2026-12-26, research snapshot `d48687c52a0e`.
+Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 
 - untagged: 149
 - only `[?]`: 72

@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `d48687c52a0e` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `604c9df767be` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `d48687c52a0e` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `604c9df767be` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -133,6 +133,7 @@ emulator, `doc` = read in code or documents.
 | H71 | G7 | On stock Analog Rytm, a pattern written by SysEx into the slot the unit is playing does not show until the pattern is changed or reloaded. | Analog Rytm | Send a stored-pattern dump to the slot that is playing (stock, no mod) and listen whether the change plays at once or only after switching away and back. |
 | H73 | G4 | The stall that digikit's emulator shows when a project is saved right after a large sample upload is an emulator effect and does not happen on a stock unit. | Digitakt II, Digitone II | Upload a large sample set (for example 64 MiB) with Transfer, then CREATE NEW and SAVE PROJECT AS; note whether the save finishes within 90 s. |
 | H75 | G7 | The stock OS takes an OS update much more slowly in USB AUDIO/MIDI mode than in USB MIDI mode. | Digitakt II, Digitone II | On a stock unit set USB CONFIG to USB MIDI, send the stock OS file with Transfer and time it from start to the end of the bar; then do the same in USB AUDIO/MIDI. Keep to the normal update rules (A2, A4). |
+| H77 | G7 | A stock Digitakt II (OS 1.17) sends pattern dumps with wrong bytes over USB MIDI when the computer reads slowly (SB61). | Digitakt II | On a stock unit request the same pattern dump 20 times over USB MIDI, once with the computer idle and once under heavy load; recompute each checksum (SB61 says how) and count the wrong ones. Note the computer, its system and the USB CONFIG mode. |
 | H6 | G8 | The DT2's SHARC DDR above the sample pool window (`0x9d22b9c8` up to `0xa0000000`, about 46 MB) is never written by stock, as the DN2's tail `0x80531000-0xa0000000` is not. | DT2 | dnfw's method: fill the range with a pattern at boot, then scan it during heavy playback, pattern and kit changes, FX extremes, sample loads and a save. Expect a reserved top part for Capicola builds only. |
 | H7 | G3 | The DT2's ColdFire runs the same FreeRTOS layout as the DN2: higher priority numbers run first, prio 0 never runs, prio 1 is the idle loop; the main task's stack is barely used. | DT2 | With the USB probe: find the ready table and the running-task pointer, sample them 60 times. |
 | H8 | G8 | The DN2's digikit flash cave `0x402fb7a8` (2,136 B on 1.11) keeps its bytes through a cold boot, as the DT2's `0x403117c4` does. | DN2 | A canary in the cave, read back after a cold boot and after playback. Combine with H9. |

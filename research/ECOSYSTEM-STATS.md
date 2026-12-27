@@ -132,8 +132,8 @@ Confirmed hypotheses leave [HYPOTHESES.md](../hardware/HYPOTHESES.md) for a devi
 |---|---|
 | hypotheses, build, open | 17 |
 | hypotheses, probe, open | 12 |
-| hypotheses, stock, open | 45 |
-| hypotheses answered so far (H1-H76 minus those still listed) | 2 |
+| hypotheses, stock, open | 46 |
+| hypotheses answered so far (H1-H77 minus those still listed) | 2 |
 | conflicts open / settled | 55 / 24 |
 | shared tasks open / done | 15 / 9 |
 
@@ -179,5 +179,5 @@ Statements read again against the source they cite ([AUDIT.md](../hardware/AUDIT
 
 - **Drawn at random:** 45 read: confirmed 38, differs 6, source gone 0, could not be checked 1. Of the 44 that could be compared, 86 % matched their source. A small sample: read it as a spot check, not as a rate for the whole collection.
 - **Picked because a script or a risk pointed at them:** 23 read: confirmed 17, differs 2, source gone 0, could not be checked 4. Of the 19 that could be compared, 89 % matched their source.
-- **Not independently checked** (only the maintainer's unpublished notes): 3 rules, 5 incidents and 79 facts; they are marked wherever they appear.
+- **Not independently checked** (only the maintainer's unpublished notes): 3 rules, 5 incidents and 80 facts; they are marked wherever they appear.
 - What the scripts found: [SOURCE-CHECK.md](../state/SOURCE-CHECK.md) and [CONTRADICTIONS.md](../state/CONTRADICTIONS.md).

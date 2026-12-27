@@ -26,8 +26,24 @@ pin: Digitakt II 1.17 (improvements only), Digitone II 1.12 (improvements only),
 [Heat +FX](https://www.elektron.se/se/analog-heat-fx-os-release-notes), read 2026-11-07). A bug seen on the pinned
 version is therefore probably also in the newest one; that is an inference until someone checks.
 
-Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatrack](#octatrack) ·
+Devices: [Digitakt II](#digitakt-ii) · [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatrack](#octatrack) ·
 [Analog Rytm](#analog-rytm) · [Model:Cycles](#modelcycles) · [Monomachine](#monomachine) · [Analog Four](#analog-four) · [Syntakt](#syntakt) · [Looks like a bug, is not](#looks-like-a-bug-is-not)
+
+## Digitakt II
+
+SB20 (below, under Digitone II) concerns the Digitakt II too.
+
+### SB61. A pattern dump over USB MIDI can arrive with wrong bytes when the computer reads too slowly (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Area:** USB MIDI send, SysEx dumps
+- **Symptom:** a pattern dump arrives with its full length and a normal end, but bytes inside it are wrong.
+- **Trigger:** the host fetches the dump more slowly than the OS queues it. In the emulator, with one piece fetched every 0.125 ms, all five dumps tried were wrong in many places.
+- **Cause:** the OS queues the dump in pieces of 192 USB bytes (144 SysEx bytes) and does not hold back when the queue is full: with 21 pieces waiting, the next one overwrites the start of the oldest, which spoils 45 SysEx bytes.
+- **Workaround:** on the host, check every dump's checksum and request the whole dump again when it is wrong; the length does not show the fault. The last five bytes are checksum (two 7-bit bytes, high first), count (the same) and `F7`; the checksum is the sum of all bytes from byte 10 (counted from 0) up to those five, modulo 16384 ([sysex-and-midi.md](common/sysex-and-midi.md)). A program with its own USB driver should also keep many reads waiting, about 32 of at least 512 bytes: each piece ends one read, and a pattern dump has 708 pieces. In firmware, changing one number was enough in a private test: all four dumps were then right in the emulator.
+- **Test tip:** before you blame your dump parser or your mod for a damaged pattern, recompute the checksum of the raw dump.
+- **Found by:** 70b185 (private notes, reported 2026-12-27; stock OS in an emulator)
+- **Status:** open in stock; emulator only, not checked on a unit (H77) (not independently checked)
+- **Evidence:** `[emu]` {own-findings-1227}
 
 ## Digitone II
 

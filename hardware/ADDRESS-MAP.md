@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-27, research snapshot `d48687c52a0e`.
+Data checked 2026-12-27, research snapshot `604c9df767be`.
 
 ## Digitakt (MKI) (169 addresses)
 
@@ -279,7 +279,7 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0x002ca3f4` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x002ca414` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x00300000` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11) |
+| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:137](../hardware/common/sysex-and-midi.md#L137) DN2 1.11) |
 | `0x003ffc00` | [doc] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x00400000` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x00414141` | [doc] [dt2-dn2-limits-and-audio-chain.md:36](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L36) 2. Memory |
@@ -604,8 +604,8 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0x4011d4a2` | [doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x4011df50` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011e150` | [doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4011e318` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
-| `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011e318` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
+| `0x4011e598` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x4011e674` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e87a` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x4011e954` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25)<br>[doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -613,9 +613,9 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0x4011ebd0` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4011f08e` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4011f5c4` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
-| `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011fc8c` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x4011fecc` | [doc] [emu] [digitakt-2.md:477](../hardware/devices/digitakt-2.md#L477) Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) |
-| `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011ff0c` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:79](../hardware/devices/digitakt-2-sharc-measured.md#L79) 8. Measuring on the unit without a debugger |
 | `0x40120006` | [hw] [digitakt-2-sharc-measured.md:79](../hardware/devices/digitakt-2-sharc-measured.md#L79) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x40121adc` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
@@ -908,12 +908,12 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0xa0000005` | [hw] [digitakt-2.md:212](../hardware/devices/digitakt-2.md#L212) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xa50ce100` | [doc] [digitakt-2.md:254](../hardware/devices/digitakt-2.md#L254) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0xa5a5a5a5` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
-| `0xbacef00c` | [doc] [sysex-and-midi.md:60](../hardware/common/sysex-and-midi.md#L60) Dump messages and device ids across generations (task T22, 2026-11-02) |
-| `0xbeefbace` | [doc] [sysex-and-midi.md:60](../hardware/common/sysex-and-midi.md#L60) Dump messages and device ids across generations (task T22, 2026-11-02) |
+| `0xbacef00c` | [doc] [sysex-and-midi.md:61](../hardware/common/sysex-and-midi.md#L61) Dump messages and device ids across generations (task T22, 2026-11-02) |
+| `0xbeefbace` | [doc] [sysex-and-midi.md:61](../hardware/common/sysex-and-midi.md#L61) Dump messages and device ids across generations (task T22, 2026-11-02) |
 | `0xdebb20e3` | [doc] [firmware-container.md:23](../hardware/common/firmware-container.md#L23) Checksums and signing |
 | `0xec038000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0xec070000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
-| `0xec074000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11) |
+| `0xec070000` | [emu] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
+| `0xec074000` | [emu] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11) |
 | `0xec090000` | [untagged] [os-update-protocol.md:38](../hardware/common/os-update-protocol.md#L38) Validation (before any erase; run up to three times) |
 | `0xec09000e` | [doc] [digitakt-2.md:210](../hardware/devices/digitakt-2.md#L210) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xec094000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
@@ -1136,7 +1136,7 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0x00380000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-machines-sampler-sharc.md:29](../hardware/devices/digitone-2-machines-sampler-sharc.md#L29) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x0039c000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x0039ffff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11)<br>[hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
+| `0x003c0000` | [doc] [hw] [sysex-and-midi.md:137](../hardware/common/sysex-and-midi.md#L137) DN2 1.11)<br>[hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00400000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted) |
 | `0x00414141` | [doc] [dt2-dn2-limits-and-audio-chain.md:36](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L36) 2. Memory |
 | `0x00457fff` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:397](../hardware/devices/digitone-2.md#L397) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
@@ -1479,15 +1479,15 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0x4011dc1a` | [doc] [digitone-2-internals.md:295](../hardware/devices/digitone-2-internals.md#L295) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x4011de30` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x4011e110` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x4011e318` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
-| `0x4011e598` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011e318` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
+| `0x4011e598` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x4011ed4a` | [emu] [digitone-2-internals.md:200](../hardware/devices/digitone-2-internals.md#L200) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12) |
 | `0x4011ee16` | [doc] [digitone-2.md:165](../hardware/devices/digitone-2.md#L165) elekloader core-dn2 0.5: what a loader on the unit needs (DN2 1.12, 2026-11-19) |
 | `0x4011f3c0` | [emu] [hw] [digitone-2.md:285](../hardware/devices/digitone-2.md#L285) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x4011fac4` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011fc8c` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x4011fecc` | [doc] [emu] [digitone-2.md:389](../hardware/devices/digitone-2.md#L389) Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) |
-| `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
+| `0x4011ff0c` | [emu] [sysex-and-midi.md:131](../hardware/common/sysex-and-midi.md#L131) DN2 1.12) `[doc]` |
 | `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29)<br>[emu] [digitone-2.md:412](../hardware/devices/digitone-2.md#L412) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x401204ce` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x40120a02` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -1781,9 +1781,9 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 | `0xbeefbace` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0xdebb20e3` | [doc] [digitone-2-internals.md:220](../hardware/devices/digitone-2-internals.md#L220) Bootstrap and the recovery path (dnfw `docs/bootstrap.md`, 1.10E image) |
 | `0xec038000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0xec070000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
+| `0xec070000` | [emu] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11)<br>[doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
 | `0xec070004` | [doc] [hw] [digitone-2.md:280](../hardware/devices/digitone-2.md#L280) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
-| `0xec074000` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.11) |
+| `0xec074000` | [emu] [sysex-and-midi.md:136](../hardware/common/sysex-and-midi.md#L136) DN2 1.11) |
 | `0xec090000` | [doc] [digitone-2.md:170](../hardware/devices/digitone-2.md#L170) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20)<br>[untagged] [os-update-protocol.md:38](../hardware/common/os-update-protocol.md#L38) Validation (before any erase; run up to three times) |
 | `0xec094000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0xec094018` | [doc] [hw] [digitone-2.md:172](../hardware/devices/digitone-2.md#L172) Modwerk's Digitone II research page: processors and the SHARC link (OS 1.12, 2026-11-20) |

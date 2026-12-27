@@ -15,6 +15,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Stock bug SB61: pattern dumps over USB MIDI can carry wrong bytes (Digitakt II)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/e0ab3dd92c2e3d8cb6f64be0178cd7c13a41f762"/>
+    <id>https://70b185.github.io/Aggregat/#commit-e0ab3dd92c2e</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Correct rule A26 (reply words 7-678 are audio) and add incidents I361-I364 (#62)</title>
     <link href="https://github.com/70b185/Aggregat/commit/cf82dec29c4762ef2d8123820fc231e1ec67184c"/>
     <id>https://70b185.github.io/Aggregat/#commit-cf82dec29c47</id>
@@ -444,13 +451,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-025be97aa343</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: digitakt-to-syntakt (Tool, Digitakt, Syntakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitakt-to-syntakt"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitakt-to-syntakt</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Python tool that converts Digitakt pattern SysEx dumps into Syntakt patterns and sends them to the unit.</summary>
   </entry>
 </feed>

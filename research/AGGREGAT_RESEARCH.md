@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `6305185ffed5` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `d48687c52a0e` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `6305185ffed5` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `d48687c52a0e` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -139,7 +139,7 @@ emulator, `doc` = read in code or documents.
 | H9 | G8 | The DT2 flash cave `0x403117c4-0x40312000` is safe on a stock image; the freeze report (O18) came from something else in that build. | DT2 | A stock image plus a canary in the cave, read back after a cold start after a long power-off (A40). |
 | H10 | G8 | DN2 L2 `0x200918c0-0x200c2000` is not written by stock in normal use (O19). | DN2 | A canary or a write watch over the range during playback, pattern changes and a save (T24). |
 | H11 | G8 | DN2 RAM `0x46700000-0x46701300` is written by stock only when a +Drive transfer is over 60,672 bytes (S17: project save and load reach it). | DN2 | A canary at `0x46700000`, read back after loading a large sample or project from +Drive. |
-| H12 | G3 | Direct hook writes may race reply publication on a DN2. Digikit measured 3,995 of 4,000 zero diagnostic words on a DT2; its own diagnostic clears overwrote the previous block's record in the DN2 emulator. Silicon DMA timing remains unmeasured. | DN2 | Compare a hook's direct counter writes with static-word publication at block tail, without clearing prior reply records; count arrivals on the ColdFire side. |
+| H12 | G3 | Direct hook writes may race reply publication on a DN2. Digikit measured 3,995 of 4,000 zero diagnostic words on a DT2; its own diagnostic clears overwrote the previous block's record in the DN2 emulator. Silicon DMA timing remains unmeasured. | DN2 | Compare a hook's direct counter writes with static-word publication at block tail, both in reply word 2 (words 7-678 are audio, A26, and digikit's word 25 is one of them), without clearing prior reply records; count arrivals on the ColdFire side. |
 | H76 | G3 | The last eight words of the DT2's reply record (679-686) can carry a mod's status word on some block or from some write site; on the DN2 the same words (`+0xa9c..+0xabc`) are called unused by stock. Words 7-678 are audio and are out (A26). | DT2, DN2 | A probe build: write a counter to each of the eight words at the block tail, read all of them on the ColdFire for 1,000 blocks, stopped and playing, and count which arrive. |
 | H28 | G4 | On a project load, `write_live_project` (DT2 `0x400df95a`) and `fx_array.load` (`0x400daf54`) run in the project-load task (stack `0x4039beac` + `0x4000`), not in the UI task (stack `0x4096775c` + `0x28000`); finding 135 shows reachability only. | DT2 (DN2 at its own addresses) | PC probe at those addresses logging A7 and SR while a project loads; A7 in the first range = project task. |
 | H62 | G2 | A stock Analog Rytm MKII (OS 1.74) spends CPU on silence until a power cycle: from a slot's first SYN trig the render calls that slot's machine every block whether it sounds or not (no idle test at `0x40121208`), and delay and reverb once used never decay to exact zero and run at full cost with every send at 0. STOP, a kit load or a project load do not clear it. | Analog Rytm | Read the render load with a probe at boot, after triggering all eight voices once, after one delay and reverb use, after STOP and after a kit reload. Does it stay up until a power cycle? |

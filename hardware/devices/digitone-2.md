@@ -399,7 +399,12 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 
 ## Parameter rows: CC numbers and setting values with no page (DT2 1.17, DN2 1.12, ST 1.42, digikit findings 237-239, 2026-12-24) {digikit-1225}
 - **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
-- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
+- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock, unless its record flag is set while LIVE RECORDING runs (see "Parameter writes" on this page). `[emu]`
+
+## Parameter writes, live recording and lock rows (DN2 1.11/1.12, 2026-12-27) {own-findings-1227}
+- **The fifth argument of the stock parameter setter `0x40037326` (object, parameter, value, track, record flag) decides whether live recording sees the change.** `[doc]` (static) {own-findings-1227}
+- **Ticks a step by track SCALE** are 3, 4, 6, 8, 12, 24 and 48; the table is at `0x401f6f18` on OS 1.12. `[doc]` (static) {own-findings-1227}
+- **The lock writer `0x4003ceee` (OS 1.12) walks 80 rows and returns 0 when none is free,** so check that a lock was stored. `[doc]` (static) {own-findings-1227}
 
 ## The main screen's effect views and operator new (digikit finding 241, 2026-12-25) {digikit-1226}
 - **The main screen view is built once and holds three ParameterPageViews** (the track FX key's, the send effects' and the master's). DN2 1.12: `MainScreenView::getInstance` `0x4018ea30`, its pointer at `0x44648980`; slot 20 `0x40066df0`; operator new `0x401202c8`. `[emu]`

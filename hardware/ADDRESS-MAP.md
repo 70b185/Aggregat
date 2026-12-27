@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-26, research snapshot `6305185ffed5`.
+Data checked 2026-12-26, research snapshot `d48687c52a0e`.
 
 ## Digitakt (MKI) (169 addresses)
 
@@ -1023,7 +1023,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (773 addresses)
+## Digitone II (776 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1309,9 +1309,11 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x40031a56` | [doc] [digitone-2-internals.md:296](../hardware/devices/digitone-2-internals.md#L296) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x40034460` | [emu] [digitone-2.md:260](../hardware/devices/digitone-2.md#L260) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
 | `0x40034ba6` | [hw] [digitone-2-internals.md:256](../hardware/devices/digitone-2-internals.md#L256) dn2mk2 v0.58 SCALES: KB SETUP scale tables and the chord-MODE crash (OS 1.11, 2026-11-17) |
+| `0x40037326` | [doc] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) Parameter writes, live recording and lock rows (DN2 1.11/1.12, 2026-12-27) |
 | `0x4003bc16` | [emu] [digitone-2.md:329](../hardware/devices/digitone-2.md#L329) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
 | `0x4003bce2` | [emu] [digitone-2.md:329](../hardware/devices/digitone-2.md#L329) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
 | `0x4003bdb2` | [emu] [digitone-2.md:329](../hardware/devices/digitone-2.md#L329) RIFT v0.52/v0.53 and dn2mk2 v0.90-v0.92: stock's hidden SLICES trig mode, slice keys, a plate in the reverb's place, pool give-back (OS 1.11, 2026-12-08/09) |
+| `0x4003ceee` | [doc] [digitone-2.md:407](../hardware/devices/digitone-2.md#L407) Parameter writes, live recording and lock rows (DN2 1.11/1.12, 2026-12-27) |
 | `0x4003e426` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x4003f0ec` | [doc] [digitone-2-internals.md:150](../hardware/devices/digitone-2-internals.md#L150) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11) |
 | `0x4003f106` | [doc] [digitone-2-internals.md:150](../hardware/devices/digitone-2-internals.md#L150) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11) |
@@ -1361,7 +1363,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x40060dde` | [doc] [digitone-2-internals.md:237](../hardware/devices/digitone-2-internals.md#L237) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
 | `0x40065ae8` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x4006604e` | [doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
-| `0x40066df0` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
+| `0x40066df0` | [emu] [digitone-2.md:410](../hardware/devices/digitone-2.md#L410) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x40067820` | [emu] [digitone-2.md:270](../hardware/devices/digitone-2.md#L270) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x4006eabe` | [doc] [digitone-2-internals.md:289](../hardware/devices/digitone-2-internals.md#L289) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
 | `0x4006efcc` | [doc] [digitone-2-machines-sampler-sharc.md:16](../hardware/devices/digitone-2-machines-sampler-sharc.md#L16) A. Adding machines (elekloader machines-dn2, OS 1.12 only) |
@@ -1486,7 +1488,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x4011fc8c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
 | `0x4011fecc` | [doc] [emu] [digitone-2.md:389](../hardware/devices/digitone-2.md#L389) Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) |
 | `0x4011ff0c` | [emu] [sysex-and-midi.md:130](../hardware/common/sysex-and-midi.md#L130) DN2 1.12) `[doc]` |
-| `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29)<br>[emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
+| `0x401202c8` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29)<br>[emu] [digitone-2.md:410](../hardware/devices/digitone-2.md#L410) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x401204ce` | [doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x40120a02` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x40120f38` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -1541,7 +1543,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x40139104` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x4013ac54` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x4018e0a8` | [doc] [emu] [digitone-2-internals.md:299](../hardware/devices/digitone-2-internals.md#L299) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x4018ea30` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
+| `0x4018ea30` | [emu] [digitone-2.md:410](../hardware/devices/digitone-2.md#L410) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4019e83a` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x401d5650` | [doc] [digitone-2-internals.md:303](../hardware/devices/digitone-2-internals.md#L303) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19) |
 | `0x401de168` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
@@ -1553,6 +1555,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x401f3a14` | [doc] [digitone-2.md:272](../hardware/devices/digitone-2.md#L272) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x401f3c34` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x401f3d10` | [doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
+| `0x401f6f18` | [doc] [digitone-2.md:406](../hardware/devices/digitone-2.md#L406) Parameter writes, live recording and lock rows (DN2 1.11/1.12, 2026-12-27) |
 | `0x401f7400` | [doc] [digitone-2-internals.md:75](../hardware/devices/digitone-2-internals.md#L75) Image identity |
 | `0x401f7c04` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x401f7d42` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
@@ -1659,7 +1662,7 @@ Data checked 2026-12-26, research snapshot `6305185ffed5`.
 | `0x44647900` | [doc] [digitone-2-internals.md:282](../hardware/devices/digitone-2-internals.md#L282) digikit findings 147-149 on DN2 1.12 (static, 2026-11-18) |
 | `0x44648900` | [doc] [digitone-2-internals.md:282](../hardware/devices/digitone-2-internals.md#L282) digikit findings 147-149 on DN2 1.12 (static, 2026-11-18)<br>[doc] [digitone-2-internals.md:294](../hardware/devices/digitone-2-internals.md#L294) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x44648940` | [emu] [digitone-2.md:230](../hardware/devices/digitone-2.md#L230) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
-| `0x44648980` | [emu] [digitone-2.md:405](../hardware/devices/digitone-2.md#L405) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
+| `0x44648980` | [emu] [digitone-2.md:410](../hardware/devices/digitone-2.md#L410) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4464abf0` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x4464bbf0` | [doc] [emu] [digitone-2-internals.md:201](../hardware/devices/digitone-2-internals.md#L201) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12)<br>[doc] [emu] [digitone-2.md:229](../hardware/devices/digitone-2.md#L229) digikit findings 161, 162 and 168: the stock heap and project menus over USB, a USB target test on a unit (DN2 1.12, 2026-11-28/29) |
 | `0x4664ac9c` | [hw] [digitone-2-internals.md:124](../hardware/devices/digitone-2-internals.md#L124) More from dnfw's notes (read 2026-11-02) |

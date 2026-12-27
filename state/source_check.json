@@ -6,7 +6,7 @@
 "address:378d8",
 "address:40a38b18"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "repeat98/modwerk"
 ]
@@ -15,7 +15,7 @@
 "tokens": [
 "address:4003bc0e"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "I215": {
 "tokens": [
@@ -23,7 +23,7 @@
 "address:46709340",
 "address:467e8000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "naturarum/dn2-cfw",
 "angellinares/dn2_firmware_explore"
@@ -33,7 +33,7 @@
 "tokens": [
 "number:3780"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "zac-kyoti/octatrack-kyoti-fw 4c4778e (2026-10-14)"
 ]
@@ -42,7 +42,7 @@
 "tokens": [
 "address:33da2"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "sambanks/octabam",
 "repeat98/modwerk"
@@ -52,7 +52,7 @@
 "tokens": [
 "number:166667"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "O53": {
 "tokens": [
@@ -60,7 +60,7 @@
 "address:45b00000",
 "name:core_stock_info"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "elekloader/elekloader",
 "lalzart/dt2-machine-lab"
@@ -73,7 +73,7 @@
 "tokens": [
 "address:700000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "naturarum/dn2-cfw",
 "lalzart/dt2-machine-lab"
@@ -86,7 +86,7 @@
 "tokens": [
 "number:18466"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "elekloader/elekloader 40f8a20 (2026-12-17)"
 ]
@@ -95,7 +95,7 @@
 "tokens": [
 "address:4002d0b4"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "elekloader/elekloader 40f8a20 (2026-12-17)"
 ]
@@ -104,7 +104,7 @@
 "tokens": [
 "number:88000"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "trigcondition/sidecar-mods c5a80c7 (2026-10-19)"
 ]
@@ -113,7 +113,7 @@
 "tokens": [
 "number:89016"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "repeat98/modwerk b1e043de1 (2026-11-17)"
 ]
@@ -122,7 +122,7 @@
 "tokens": [
 "address:40000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "naturarum/dn2-cfw",
 "angellinares/dn2_firmware_explore"
@@ -137,7 +137,7 @@
 "address:4013c42c",
 "address:f6341c"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "ceredmeat/flexmods",
 "mtalikka/dt-fm"
@@ -162,7 +162,7 @@
 "address:4006f98a",
 "address:4006f9a6"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "elekloader/elekloader",
 "irpina/elekloader"
@@ -175,7 +175,7 @@
 "tokens": [
 "address:4199ec40"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "elekloader/elekloader",
 "irpina/elekloader"
@@ -189,7 +189,7 @@
 "address:40013ee4",
 "address:4002479a"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "ceredmeat/flexmods"
 ],
@@ -202,19 +202,19 @@
 "address:47fddeb0",
 "number:24240"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "digitakt-2#3c01b045": {
 "tokens": [
 "number:333500"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "digitakt-2#54a38d9b": {
 "tokens": [
 "name:DT2_SHARC_BUDGET"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "repeat98/modwerk 4fb1b911c (2026-12-12)"
 ]
@@ -224,7 +224,7 @@
 "address:4012ca8a",
 "address:4012e3c4"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "eleklabs/digikit 1cfcab4c1 (2026-11-12)"
 ]
@@ -234,7 +234,7 @@
 "address:40965a40",
 "name:FUN_400f2ce0"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "eleklabs/digikit 50f049cc8 (2026-11-13)"
 ]
@@ -248,7 +248,7 @@
 "address:4005f920",
 "address:4005fcd4"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "gdeo607/digi2core",
 "karigardarsson/digitakt-ii-research"
@@ -263,7 +263,7 @@
 "address:40006d1c",
 "address:40006d2c"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "w0ts/dn2-wishes"
 ],
@@ -275,7 +275,7 @@
 "tokens": [
 "address:4003bc0e"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "morriess/digitone-mods 8d29690 (2026-11-16)"
 ]
@@ -285,7 +285,7 @@
 "address:40094688",
 "number:69712"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "repeat98/modwerk 4b735e943 (2026-11-28)",
 "repeat98/modwerk 7f9dc64f4 (2026-11-28)"
@@ -295,7 +295,7 @@
 "tokens": [
 "address:4008cf00"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "gsm1980/synfact-dev"
 ],
@@ -314,7 +314,7 @@
 "address:40094bc2",
 "address:40094be2"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "elekloader/elekloader",
 "irpina/elekloader"
@@ -327,7 +327,7 @@
 "tokens": [
 "name:digiarp_midi_on"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "morriess/digitone-mods 5e3752a (2026-11-19)"
 ]
@@ -336,7 +336,7 @@
 "tokens": [
 "name:patch_list_copy"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "eleklabs/digikit 4f97c3747 (2026-12-24)"
 ]
@@ -345,14 +345,14 @@
 "tokens": [
 "number:333500"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "digitone-2#fea77eb1": {
 "tokens": [
 "address:466c0000",
 "address:46709340"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "naturarum/dn2-cfw",
 "angellinares/dn2_firmware_explore"
@@ -362,13 +362,13 @@
 "tokens": [
 "number:7836956"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "digitone-2-machines-sampler-sharc#216f3666": {
 "tokens": [
 "number:8159948"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "digitone-2-os111-reference#749f993e": {
 "tokens": [
@@ -376,7 +376,7 @@
 "address:40287544",
 "address:40287a8c"
 ],
-"since": "2026-12-27",
+"since": "",
 "other": true,
 "also": [
 "naturarum/dn2-cfw",
@@ -387,7 +387,7 @@
 "tokens": [
 "address:200f5a74"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "gdeo607/digi2core"
 ]
@@ -397,7 +397,7 @@
 "address:2001ab7c",
 "address:200f5a74"
 ],
-"since": "2026-12-27",
+"since": "",
 "other": true,
 "also": [
 "elekloader/elekloader",
@@ -408,7 +408,7 @@
 "tokens": [
 "address:4002d36c"
 ],
-"since": "2026-12-27",
+"since": "",
 "other": true,
 "also": [
 "lalzart/dt2-machine-lab",
@@ -420,7 +420,7 @@
 "address:400d24e0",
 "address:400de1e0"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "elekloader/elekloader",
 "irpina/elekloader"
@@ -435,7 +435,7 @@
 "address:46708000",
 "address:46900000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "complex-ping/digitone-2-modding-skill",
 "naturarum/dn2-cfw"
@@ -446,7 +446,7 @@
 "address:4671a000",
 "address:47ffffcc"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "naturarum/dn2-cfw",
 "eleklabs/digikit"
@@ -456,7 +456,7 @@
 "tokens": [
 "address:46a00000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "complex-ping/digitone-2-modding-skill",
 "naturarum/dn2-cfw"
@@ -466,7 +466,7 @@
 "tokens": [
 "address:200f5a74"
 ],
-"since": "2026-12-27",
+"since": "",
 "other": true,
 "also": [
 "gdeo607/digi2core"
@@ -476,13 +476,13 @@
 "tokens": [
 "number:18812"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "octatrack#385a6877": {
 "tokens": [
 "address:100b14dc"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "repeat98/modwerk"
 ],
@@ -494,7 +494,7 @@
 "tokens": [
 "address:80006a60"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "zac-kyoti/octatrack-kyoti-fw",
 "repeat98/modwerk"
@@ -504,7 +504,7 @@
 "tokens": [
 "address:460d1a54"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "zac-kyoti/octatrack-kyoti-fw",
 "mxldyn/octamax"
@@ -518,7 +518,7 @@
 "address:40098300",
 "address:40098bff"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "sambanks/octabam a56a249e (2026-11-22)"
 ]
@@ -528,13 +528,13 @@
 "number:123547",
 "number:128255"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "syntakt#19399792": {
 "tokens": [
 "address:8000041c"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "eleklabs/digikit 09bfc301b (2026-12-18)"
 ]
@@ -544,7 +544,7 @@
 "address:40338740",
 "address:40339000"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "angelo-politek/synthack-os"
 ]
@@ -554,7 +554,7 @@
 "address:378d8",
 "address:40a38b18"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "repeat98/modwerk"
 ],
@@ -567,7 +567,7 @@
 "address:378d8",
 "address:40a38b18"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "repeat98/modwerk"
 ],
@@ -581,19 +581,19 @@
 "number:128255",
 "number:5283"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "syntakt#9f88239a": {
 "tokens": [
 "number:166667"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "syntakt#a4340ef2": {
 "tokens": [
 "address:8000041c"
 ],
-"since": "2026-12-27",
+"since": "",
 "history": [
 "eleklabs/digikit 09bfc301b (2026-12-18)"
 ]
@@ -602,7 +602,7 @@
 "tokens": [
 "address:444e38c0"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "gsm1980/synfact-dev",
 "angelo-politek/synthack-os"
@@ -612,7 +612,7 @@
 "tokens": [
 "address:1001ffff"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "repeat98/modwerk"
 ]
@@ -626,7 +626,7 @@
 "address:43bd7409",
 "address:43bd753c"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "eleklabs/digikit",
 "a1o1/trig-seedr"
@@ -641,7 +641,7 @@
 "address:478c0000",
 "number:1744"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "eleklabs/digikit",
 "m-dwyer/digikit"
@@ -651,19 +651,19 @@
 "tokens": [
 "number:515808"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "sysex-and-midi#3357d7f1": {
 "tokens": [
 "number:2506"
 ],
-"since": "2026-12-27"
+"since": ""
 },
 "toolchain-and-emulators#31699a85": {
 "tokens": [
 "name:undoc16"
 ],
-"since": "2026-12-27",
+"since": "",
 "also": [
 "eleklabs/digikit",
 "m-dwyer/digikit"

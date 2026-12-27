@@ -289,7 +289,9 @@ def report(c, with_history):
     entries = {}
     for i, miss in bad.items():
         prev = was_bad.get(i, {})
-        entries[i] = {"tokens": [":".join(t) for t in miss], "since": prev.get("since", today)}
+        # since: the day a figure that was there before went missing; empty when it was missing at the first look, so that
+        # an audit row of any date settles it
+        entries[i] = {"tokens": [":".join(t) for t in miss], "since": prev.get("since", today if i in was_ok else "")}
         if i in was_ok or prev.get("vanished"):
             entries[i]["vanished"] = True
         if res[i].get("other"):

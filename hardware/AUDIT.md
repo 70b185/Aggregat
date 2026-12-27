@@ -109,4 +109,3 @@ are not drawn, because no reader can compare them; they carry the words "not ind
 | 2026-12-27 | D13 | kyoti-clyps-scope | confirmed | the key for `0x80000012` was missing; octabam's `scales.s` also calls it a long |
 | 2026-12-27 | E5 | synfact-1117 | confirmed | the key for `kitChanged` was missing |
 | 2026-12-27 | I116 | synfact-1117, synfact-1126 | confirmed | `0x40a38b18 + 0x378d8` was in the notes until 2026-11-25, when the project found that the object is not there; our Status says so |
-| 2026-12-27 | I136 | drummode-1117 | source-gone | the notes with the release path `0x4003bc0e` were removed from the repo on 2026-11-16; its history has them |

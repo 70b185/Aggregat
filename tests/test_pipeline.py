@@ -470,12 +470,99 @@ def test_audit_sample_and_totals(repo):
     a = subprocess.run([PY, str(repo / "scripts" / "audit_sample.py"), "--seed", "t"], capture_output=True, text=True, check=True).stdout
     b = subprocess.run([PY, str(repo / "scripts" / "audit_sample.py"), "--seed", "t"], capture_output=True, text=True, check=True).stdout
     assert a == b and a.count("\n- `") == 15
+    assert "\n## Rules\n" in a and "\n## Incidents that stopped a unit or lost data\n" in a and "\n## Random\n" in a
     log = (repo / "hardware" / "AUDIT.md").read_text(encoding="utf-8")
     done = re.findall(r"^\| \d{4}-\d{2}-\d{2} \| `?([^|`]+?)`? \|", log, re.M)
     assert done and not any(f"- `{i}`" in a for i in done)
     run("ecosystem_stats.py", repo)
     stats = (repo / "research" / "ECOSYSTEM-STATS.md").read_text(encoding="utf-8")
-    assert f"## Audit" in stats and f"{len(done)} so far" in stats
+    assert f"## Audit" in stats and f"{len(done)} so far" in stats and "Drawn at random" in stats
+
+
+def test_private_sources_are_marked(repo):
+    """What rests only on unpublished notes says so in the database, the context pack and the MCP answer."""
+    import sqlite3
+    con = sqlite3.connect(repo / "export" / "aggregat.sqlite")
+    private = {k for k, u in con.execute("SELECT key, url FROM sources") if u == "-"}
+    assert private
+    for table in ("rules", "facts", "incidents", "stock_bugs"):
+        for keys, basis in con.execute(f"SELECT sources, basis FROM {table}"):
+            keys = set(filter(None, (keys or "").split(",")))
+            assert basis == ("none" if not keys else "private" if keys <= private else "public")
+    brief = (repo / "export" / "context" / "digitakt-2-brief.md").read_text(encoding="utf-8")
+    assert re.search(r"\*\*A25\*\*.*\(not independently checked\)", brief)
+    out = subprocess.run([PY, str(repo / "mcp" / "aggregat_mcp.py"), "--call", "rules_for", '{"device": "DT2", "query": "guard each block"}'],
+                         capture_output=True, text=True, check=True).stdout
+    assert "not independently checked: rests only on unpublished notes" in out
+
+
+def test_withdrawn_claims_do_not_come_back(repo, tmp_path):
+    """Every pattern of data/corrections.yml catches its own wrong claim and lets a sentence through that calls it wrong."""
+    import yaml
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import find_places
+    page = repo / "hardware" / "common" / "memory-maps.md"
+    before = page.read_text(encoding="utf-8")
+    try:
+        page.write_text(before + "\n- Reply words `670-676` are free for mod data on the DT2. `[hw]`\n", encoding="utf-8")
+        r = subprocess.run([PY, str(repo / "scripts" / "validate.py")], capture_output=True, text=True)
+        assert r.returncode and "withdrawn claim 'reply-words-free'" in r.stdout
+        page.write_text(before + "\n- Until 2026-12-27 we said that words `670-676` are free. That was wrong.\n", encoding="utf-8")
+        assert "reply-words-free" not in subprocess.run([PY, str(repo / "scripts" / "validate.py")], capture_output=True, text=True).stdout
+    finally:
+        page.write_text(before, encoding="utf-8")
+    for c in yaml.safe_load((ROOT / "data" / "corrections.yml").read_text(encoding="utf-8"))["corrections"]:
+        assert re.search(c["pattern"], c["wrong"], re.I), c["id"]
+        assert not re.search(c["pattern"], c["right"], re.I) or find_places.said_wrong(c["right"]), c["id"]
+
+
+def test_differs_row_names_the_other_places(repo):
+    log = repo / "hardware" / "AUDIT.md"
+    before = log.read_text(encoding="utf-8")
+    try:
+        log.write_text(before + "| 2099-01-04 | A1 | digikit | differs | a number was wrong |\n", encoding="utf-8")
+        assert "Other places" in subprocess.run([PY, str(repo / "scripts" / "validate.py")], capture_output=True, text=True).stdout
+    finally:
+        log.write_text(before, encoding="utf-8")
+
+
+def test_find_places(tmp_path):
+    """An address is found in the other files that carry it, also when a correction took it out of only one of them."""
+    for d in ("scripts", "mcp", "data", "hardware", "research", "docs"):
+        shutil.copytree(ROOT / d, tmp_path / d, ignore=shutil.ignore_patterns("__pycache__"))
+    git = lambda *a: subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.org", *a], check=True, capture_output=True)
+    git("init", "-q"), git("add", "-A"), git("commit", "-qm", "t")
+    page = tmp_path / "hardware" / "STOCK-BUGS.md"
+    page.write_text(page.read_text(encoding="utf-8").replace("0x400d24d0", "0x400d24e0"), encoding="utf-8")
+    out = subprocess.run([PY, str(tmp_path / "scripts" / "find_places.py"), "--diff"], capture_output=True, text=True, check=True).stdout
+    assert "0x400d24d0 (taken out of hardware/STOCK-BUGS.md)" in out
+    assert "hardware/common/memory-maps.md" in out and "hardware/devices/octatrack.md" in out
+
+
+def test_contradictions(repo):
+    """Deterministic, and a range one page calls free while another uses it is reported."""
+    page, run_ = repo / "state" / "CONTRADICTIONS.md", lambda: run("contradictions.py", repo)
+    run_()
+    first = sha(page)
+    run_()
+    assert sha(page) == first
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import contradictions
+    base = {"kind": "fact", "file": "f", "line": 1, "evidence": "doc", "keys": [], "devices": {"octatrack"}, "basis": "public", "severity": "", "section": "", "title": ""}
+    con = sqlite3.connect(repo / "export" / "aggregat.sqlite")
+    con.row_factory = sqlite3.Row
+    free, used = contradictions.claims([{**base, "id": "a", "text": "RAM `0x46111000-0x46112000` is free for mods."},
+                                        {**base, "id": "b", "text": "Stock overwrites `0x46111800-0x46111900` at every load."}], con)
+    assert [x[2] for x in free] == ["a"] and used[0][2] == "b"
+
+
+def test_source_check_tokens():
+    """What the source check looks up: addresses, numbers and code names, no dates, no keys, no rounded values."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import check_sources
+    t = check_sources.tokens("The table at `0x400D24D0` has 2,064 bytes, read by `delay_update` since 2026-12-27, about 9000 times. {octabam-1227}")
+    assert ("address", "400d24d0") in t and ("number", "2064") in t and ("name", "delay_update") in t
+    assert not any(v in ("2026", "1227", "9000") for _, v in t)
 
 
 def test_database_is_built_from_the_json(repo, tmp_path):

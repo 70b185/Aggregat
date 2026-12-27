@@ -371,8 +371,9 @@ function hl(html, words) {
   const re = new RegExp("(" + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
   return html.split(/(<[^>]+>)/).map(p => p.startsWith("<") ? p : p.replace(re, "<mark>$1</mark>")).join("");
 }
-function evChip(e) {
-  return list(e).map(x => `<span class="chip ev-${x === "?" ? "q" : x}">[${esc(x)}]</span>`).join(" ");
+function evChip(e, basis) {
+  return list(e).map(x => `<span class="chip ev-${x === "?" ? "q" : x}">[${esc(x)}]</span>`).join(" ") +
+    (basis === "private" ? ` <span class="chip" title="Rests only on unpublished notes, so nobody else could check it yet">not independently checked</span>` : "");
 }
 function devChips(d) { return list(d).map(x => `<span class="chip">${esc(devName[x] || x)}</span>`).join(" "); }
 
@@ -406,7 +407,7 @@ const VIEWS = {
     hay: f => [f.text, f.section, f.file, f.addresses, f.sources].join(" "),
     dev: f => f.devices, ev: f => f.evidence,
     html: (f, w) => `<div class="head"><a class="meta" href="${REPO}${esc(f.file)}#L${f.line}">${esc(f.file.replace("hardware/",""))}:${f.line}</a>
-        <span class="meta">${esc(f.section)}</span> ${evChip(f.evidence)} ${devChips(f.devices)}</div>
+        <span class="meta">${esc(f.section)}</span> ${evChip(f.evidence, f.basis)} ${devChips(f.devices)}</div>
         <div class="text">${hl(md(f.text, f.file), w)}</div>`
   },
   projects: {
@@ -430,7 +431,7 @@ const VIEWS = {
     rows: () => D.rules,
     hay: r => [r.id, r.section, r.text, r.sources].join(" "),
     dev: r => r.devices, ev: r => r.evidence,
-    html: (r, w) => `<div class="head"><span class="title">${esc(r.id)}</span> <span class="meta">${esc(r.section)}</span> ${evChip(r.evidence)} ${devChips(r.devices)}</div>
+    html: (r, w) => `<div class="head"><span class="title">${esc(r.id)}</span> <span class="meta">${esc(r.section)}</span> ${evChip(r.evidence, r.basis)} ${devChips(r.devices)}</div>
         <div class="text">${hl(md(r.text, "hardware/AGENT-RULES.md"), w)}</div>`
   },
   stock_bugs: {
@@ -438,7 +439,7 @@ const VIEWS = {
     hay: b => [b.id, b.title, b.device_os, b.area, b.symptom, b.trigger, b.cause, b.workaround, b.test_tip, b.found_by, b.status].join(" "),
     dev: b => b.devices,
     ev: b => b.evidence,
-    html: (b, w) => `<div class="head"><span class="title">${esc(b.id)}</span> ${evChip(b.evidence)}
+    html: (b, w) => `<div class="head"><span class="title">${esc(b.id)}</span> ${evChip(b.evidence, b.basis)}
         <span class="title">${hl(esc(b.title), w)}</span> ${devChips(b.devices)}</div>
         <div class="meta">${hl(esc(b.device_os), w)} · ${esc(b.area)} · ${esc(b.status)}</div>
         <div class="text"><b>Symptom:</b> ${hl(md(b.symptom, "hardware/STOCK-BUGS.md"), w)}</div>
@@ -454,7 +455,7 @@ const VIEWS = {
     hay: i => [i.id, i.group, i.title, i.unit, i.seen, i.cause, i.cause_found_by, i.fix, i.status, i.fix_checked, i.severity, i.rules].join(" "),
     dev: i => i.devices,
     ev: i => i.evidence,
-    html: (i, w) => `<div class="head"><span class="title">${esc(i.id)}</span> <span class="chip">${esc(INC_GROUP[i.group] || i.group)}</span>${i.severity ? ` <span class="chip" title="the worst thing the incident did to a unit, as we read it">${esc(i.severity)}</span>` : ""} ${evChip(i.evidence)}
+    html: (i, w) => `<div class="head"><span class="title">${esc(i.id)}</span> <span class="chip">${esc(INC_GROUP[i.group] || i.group)}</span>${i.severity ? ` <span class="chip" title="the worst thing the incident did to a unit, as we read it">${esc(i.severity)}</span>` : ""} ${evChip(i.evidence, i.basis)}
         <span class="title">${hl(esc(i.title), w)}</span> ${devChips(i.devices)}</div>
         <div class="meta">${hl(esc(i.unit), w)}</div>
         <div class="text"><b>Seen:</b> ${hl(md(i.seen, "hardware/INCIDENTS.md"), w)}</div>

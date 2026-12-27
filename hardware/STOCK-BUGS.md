@@ -409,17 +409,17 @@ Devices: [Digitone II](#digitone-ii) · [Digitone mk1](#digitone-mk1) · [Octatr
 - **Status:** open in stock
 - **Evidence:** `[hw]` {modwerk-1125}
 
-### SB40. The stock DELAY reads 16 bytes past its own table (Octatrack)
+### SB40. The stock DELAY reads the zero bytes behind its filter values, so they are not free (Octatrack)
 - **Device and OS:** Octatrack, OS 1.40C
 - **Area:** effects
-- **Symptom:** none reported; a latent out-of-bounds read.
-- **Trigger:** the DELAY effect's table lookup.
-- **Cause:** the read reaches 16 bytes past the table at `0x400d24d0`.
-- **Workaround:** a mod that places data right after that table should leave those bytes as they are.
+- **Symptom:** none in stock. A mod that puts code or data there changes the DELAY's filter.
+- **Trigger:** a DELAY in FX2 with high BASE and WDTH.
+- **Cause:** the coefficient table at `0x400d1ce0` has 508 filled entries. The lookup goes up to entry 1023, so it also reads the 2,064 zero bytes `0x400d24d0-0x400d2ce0`; zero there means filter open. Until 2026-12-27 this entry said 16 bytes, which was too few.
+- **Workaround:** leave the whole range `0x400d24d0-0x400d2ce0` as it is.
 - **Test tip:** none.
-- **Found by:** Modwerk (Scale Quantizer upstream notes)
+- **Found by:** Modwerk (Scale Quantizer upstream notes); the full extent by KYOTI and octabam
 - **Status:** open in stock
-- **Evidence:** `[doc]` {modwerk-1125}
+- **Evidence:** `[doc]` {modwerk-1125} {octabam-delay-1227} {kyoti-caves}
 
 ### SB42. A sample path longer than the card allows can lock the sample browser until a power cycle (Octatrack)
 - **Device and OS:** Octatrack, OS 1.40C

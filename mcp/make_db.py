@@ -31,11 +31,11 @@ SCHEMA = {
                 "sources TEXT, owner TEXT, created TEXT, pushed TEXT, stars INTEGER, forks INTEGER, language TEXT, gh_fork INTEGER, gh_license TEXT, "
                 "story TEXT, highlights TEXT, figures TEXT, good_to_know TEXT, version_short TEXT, os_short TEXT",
     "relations": "project TEXT, type TEXT, target TEXT, evidence TEXT",
-    "rules": "id TEXT PRIMARY KEY, section TEXT, title TEXT, text TEXT, evidence TEXT, sources TEXT, devices TEXT",
+    "rules": "id TEXT PRIMARY KEY, section TEXT, title TEXT, text TEXT, evidence TEXT, sources TEXT, devices TEXT, basis TEXT",
     "sources": "key TEXT PRIMARY KEY, what TEXT, url TEXT",
     "conflicts": "id TEXT PRIMARY KEY, status TEXT, topic TEXT, a TEXT, b TEXT, details TEXT, devices TEXT",
     "facts": "id INTEGER PRIMARY KEY, fid TEXT UNIQUE, file TEXT, line INTEGER, section TEXT, text TEXT, evidence TEXT, "
-             "sources TEXT, devices TEXT, addresses TEXT",
+             "sources TEXT, devices TEXT, addresses TEXT, basis TEXT",
     "ram_tenancy": "device TEXT, space TEXT, start INTEGER, \"end\" INTEGER, user TEXT, use TEXT, os TEXT, evidence TEXT, sources TEXT",
     "addresses": "address TEXT, value INTEGER, fid TEXT, file TEXT, line INTEGER, section TEXT, devices TEXT, evidence TEXT",
     "goals": "id TEXT PRIMARY KEY, goal TEXT, status TEXT, moved_by TEXT",
@@ -45,14 +45,14 @@ SCHEMA = {
     "research_links": "item TEXT, goal TEXT, via TEXT",
     "participants": "project TEXT, repo TEXT",
     "incidents": "id TEXT PRIMARY KEY, \"group\" TEXT, title TEXT, unit TEXT, seen TEXT, cause TEXT, cause_found_by TEXT, "
-                 "fix TEXT, status TEXT, fix_checked TEXT, severity TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT",
+                 "fix TEXT, status TEXT, fix_checked TEXT, severity TEXT, evidence TEXT, sources TEXT, rules TEXT, fact_file TEXT, devices TEXT, basis TEXT",
     "incident_rules": "incident TEXT, rule TEXT",
     "own_mods": "platform TEXT, name TEXT, author TEXT, devices TEXT, version TEXT, path TEXT, tested TEXT, note TEXT, origin TEXT, access TEXT, what TEXT, role TEXT, own_entry INTEGER, updated TEXT, published TEXT",
     "stock_os": "device TEXT, model TEXT, os TEXT, file TEXT, sha256 TEXT, released TEXT, sources TEXT, pinned_by TEXT, "
                 "pinned_count INTEGER, other_sha256 TEXT",
     "os_support": "device TEXT, project TEXT, use TEXT, os TEXT, ported TEXT, evidence TEXT, note TEXT",
     "stock_bugs": "id TEXT PRIMARY KEY, title TEXT, device_os TEXT, area TEXT, symptom TEXT, \"trigger\" TEXT, cause TEXT, "
-                  "workaround TEXT, test_tip TEXT, found_by TEXT, status TEXT, evidence TEXT, sources TEXT, incidents TEXT, devices TEXT",
+                  "workaround TEXT, test_tip TEXT, found_by TEXT, status TEXT, evidence TEXT, sources TEXT, incidents TEXT, devices TEXT, basis TEXT",
 }
 
 

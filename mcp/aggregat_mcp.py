@@ -87,6 +87,11 @@ def link(file, line=None):
     return f"{file}:{line}" if line else file
 
 
+def unchecked(r):
+    """A statement that rests only on unpublished notes says so in every answer."""
+    return {"note": "not independently checked: rests only on unpublished notes"} if r["basis"] == "private" else {}
+
+
 # ------------------------------------------------------------------ tools
 def search_facts(query: str, device: str = None, evidence: str = None, limit: int = 20):
     """Full-text search over the hardware facts, best evidence first. An address (0x...) searches the address index."""
@@ -96,12 +101,12 @@ def search_facts(query: str, device: str = None, evidence: str = None, limit: in
         return check_address(query.strip(), device=device)
     dc, da = dev_clause("f.devices", slug)
     ec, ea = ((" AND f.evidence LIKE ?", [f"%{evidence}%"]) if evidence else ("", []))
-    sql = (f"SELECT f.fid, f.file, f.line, f.section, f.evidence, f.devices, f.text FROM facts f "
+    sql = (f"SELECT f.fid, f.file, f.line, f.section, f.evidence, f.basis, f.devices, f.text FROM facts f "
            f"WHERE f.id IN (SELECT rowid FROM facts_fts WHERE facts_fts MATCH ?){dc}{ec} "
            f"ORDER BY {EV_RANK.format(c='f.evidence')}, f.file, f.line LIMIT ?")
     found = rows(sql, fts_query(query), *da, *ea, limit)
     return {"query": query, "device": slug, "count": len(found),
-            "facts": [{"id": r["fid"], "where": link(r["file"], r["line"]), "evidence": r["evidence"] or "untagged",
+            "facts": [{"id": r["fid"], "where": link(r["file"], r["line"]), "evidence": r["evidence"] or "untagged", **unchecked(r),
                        "section": r["section"], "devices": r["devices"], "text": r["text"]} for r in found]}
 
 
@@ -113,7 +118,7 @@ def get_fact(id: str):
     f = r[0]
     keys = [k for k in (f["sources"] or "").split(",") if k]
     src = rows(f"SELECT key, what, url FROM sources WHERE key IN ({','.join('?' * len(keys))})", *keys) if keys else []
-    return {"id": f["fid"], "where": link(f["file"], f["line"]), "section": f["section"], "evidence": f["evidence"],
+    return {"id": f["fid"], "where": link(f["file"], f["line"]), "section": f["section"], "evidence": f["evidence"], **unchecked(f),
             "devices": f["devices"], "addresses": f["addresses"], "text": f["text"], "sources": src}
 
 
@@ -121,7 +126,7 @@ def rules_for(device: str = None, section: str = None, full_text: bool = True, q
     """Agent rules: every safety rule (section A) plus the rules that name the device. section: a letter A-G to filter.
     query: only rules whose text has all these words (the full list is long); it narrows what you read, not what applies."""
     slug = dev_slug(device)
-    rs = rows("SELECT id, section, title, text, evidence, devices FROM rules")
+    rs = rows("SELECT id, section, title, text, evidence, basis, devices FROM rules")
     words = (query or "").lower().split()
     out = []
     for r in rs:
@@ -132,7 +137,7 @@ def rules_for(device: str = None, section: str = None, full_text: bool = True, q
             continue
         if words and not all(w in f"{r['title']} {r['text']}".lower() for w in words):
             continue
-        out.append({"id": r["id"], "section": r["section"], "evidence": r["evidence"],
+        out.append({"id": r["id"], "section": r["section"], "evidence": r["evidence"], **unchecked(r),
                     **({"text": r["text"]} if full_text else {"title": r["title"]})})
     out.sort(key=lambda r: (r["id"][0], int(re.sub(r"\D", "", r["id"]) or 0)))
     return {"device": slug, "count": len(out), "rules": out}
@@ -245,7 +250,7 @@ def preflight(device: str, os_version: str = None):
     if not slug:
         raise ValueError("device is required")
     dc, da = dev_clause("devices", slug)
-    recovery = rows(f"SELECT fid, file, line, evidence, text FROM facts WHERE (file LIKE '%recovery.md' OR file LIKE "
+    recovery = rows(f"SELECT fid, file, line, evidence, basis, text FROM facts WHERE (file LIKE '%recovery.md' OR file LIKE "
                     f"'%flash-procedure.md'){dc} ORDER BY {EV_RANK.format(c='evidence')}", *da)
     bugs = rows(f"SELECT id, title, device_os, status, workaround FROM stock_bugs WHERE 1=1{dc}", *da)
     inc = rows(f"SELECT id, title, cause, fix, rules FROM incidents WHERE 1=1{dc}", *da)
@@ -268,7 +273,7 @@ def preflight(device: str, os_version: str = None):
             "Read the stock bugs below first, so you do not blame the mod for them.",
         ],
         "key_rules": [r for r in safety if r["id"] in must],
-        "recovery_facts": [{"id": r["fid"], "where": link(r["file"], r["line"]), "evidence": r["evidence"], "text": r["text"]} for r in recovery],
+        "recovery_facts": [{"id": r["fid"], "where": link(r["file"], r["line"]), "evidence": r["evidence"], **unchecked(r), "text": r["text"]} for r in recovery],
         "recovery_status": (rows("SELECT recovery, recovery_note FROM devices WHERE slug = ?", slug) or [{}])[0],
         "stock_bugs": bugs, "incidents": inc,
         "mods_for_this_os" if os_version else "mods": mods,

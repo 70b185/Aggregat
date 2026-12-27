@@ -1,7 +1,7 @@
 # Digitakt II (OS 1.17) - SHARC facts measured on a real unit
 
 **Findings by 70b185 (owner of this repo)**, from their own private Digitakt II DSP project (a replacement for the STRETCH machine's SHARC code), notes up to
-2026-10-29. Key: {own-dt2-notes}. **Not public, not listed in INDEX.** Many figures are measured on a real Digitakt II with a
+2026-10-29. Key: {own-dt2-notes}. **Not public, so not independently checked** where no other source is cited. Many figures are measured on a real Digitakt II with a
 read-only USB probe or with telemetry sent as audio, so they carry `[hw]` here. Everything else is static reading or emulator `[emu]`.
 Addresses are DT2 OS 1.17. The section 7 (SHARC) image is byte-identical to 1.16, so digikit's 1.16 SHARC addresses apply.
 Code addresses marked "sw" are short-word SHARC addresses. DM data addresses are byte addresses, 4 units per 32-bit word.

@@ -29,6 +29,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "mcp"))
 import entry_text  # noqa: E402
+import items  # noqa: E402
 import own_mods as own_mods_lib  # noqa: E402
 import make_db  # noqa: E402  (standard library only; the MCP server uses the same builder)
 
@@ -417,6 +418,10 @@ own_mods = [{"platform": p["id"], "name": m["name"], "author": m.get("author") o
              "what": m.get("what"), "role": m.get("role"), "own_entry": 1 if m.get("own_entry") else None,
              "updated": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("updated"),
              "published": OWN_DATES.get(own_mods_lib.key(p, m), {}).get("published")} for p in plist for m in p.get("own_mods") or []]
+# what each statement rests on: public, private (only unpublished notes, nobody else can check it) or none (no source key)
+PRIVATE = items.private_keys(sources)
+for r in rules + facts + incidents + stock_bugs:
+    r["basis"] = items.basis([k for k in r["sources"].split(",") if k], PRIVATE)
 TABLES = {
     "meta": meta, "devices": devices, "projects": prow, "relations": rrow, "own_mods": own_mods, "rules": rules,
     "sources": sources, "conflicts": conflicts, "facts": facts, "addresses": addresses,

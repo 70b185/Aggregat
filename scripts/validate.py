@@ -13,6 +13,9 @@ Checks
   - every {source-key} cited in hardware/ resolves in hardware/SOURCES.md
   - data/stock-os.yml: devices, project ids and source keys exist; SHA-256 values are well formed and unique
   - every rule an incident names exists in hardware/AGENT-RULES.md; incident and stock-bug ids are unique; every incident says where its fix was checked
+  - data/corrections.yml: no withdrawn claim stands in a hand-written file again; data/reviewed.yml names items that exist
+  - hardware/AUDIT.md: a `differs` row from 2026-12-28 on says which other places were looked at
+  - a rule or an incident that rests only on unpublished notes says "not independently checked"
   - no firmware-like binaries are tracked (the repository holds metadata only)
 Exit code 1 on any error; warnings do not fail.
 """
@@ -24,6 +27,9 @@ import subprocess
 import sys
 
 import yaml
+
+import find_places
+import items
 
 ROOT = Path(__file__).resolve().parent.parent
 errors, warnings = [], []
@@ -104,6 +110,38 @@ def broken_links():
 
 
 USES = {"patch", "donor", "analysis", "runs-on"}
+
+
+def check_content():
+    """Checks on what the pages say: withdrawn claims, corrections made in one place only, rules nobody else can check."""
+    corrections = load_yaml("data/corrections.yml").get("corrections") or []
+    for c in corrections:
+        missing = [k for k in ("id", "date", "wrong", "right", "pattern") if not c.get(k)]
+        if missing:
+            err(f"data/corrections.yml {c.get('id')}: no {', '.join(missing)}")
+            return
+    for rel, line, c, sentence in find_places.withdrawn(corrections):
+        err(f"{rel}:{line}: withdrawn claim '{c['id']}' ({c['date']}): \"{sentence.strip()[:120]}\". Right: {c['right']}")
+    for p in load_yaml("data/reviewed.yml").get("pairs") or []:
+        if len(p.get("ids") or []) < 2 or not p.get("date") or not p.get("note"):
+            err(f"data/reviewed.yml: {p.get('ids')}: needs two or more ids, a date and a note")
+
+    for m in items.ROW.finditer((ROOT / "hardware" / "AUDIT.md").read_text(encoding="utf-8")):
+        date, item, _, verdict, note = m.groups()
+        if verdict == "differs" and date >= "2026-12-28" and "other places:" not in note.lower():
+            err(f"hardware/AUDIT.md {item} ({date}): a 'differs' row ends with 'Other places: ...' "
+                f"(run python3 scripts/find_places.py '{item}' and say what you corrected there, or none)")
+
+    private = {k for k, url in re.findall(r"(?m)^\| `?([a-z0-9][\w-]*)`? \|.*\| (\S+) \|\s*$", (ROOT / "hardware" / "SOURCES.md").read_text(encoding="utf-8")) if url == "-"}
+    text = (ROOT / "hardware" / "AGENT-RULES.md").read_text(encoding="utf-8")
+    for block in re.split(r"(?m)^(?=\*\*[A-G]\d+\.|## )", text):
+        h = re.match(r"\*\*([A-G]\d+)\.", block)
+        if h and items.basis(set(items.KEYS.findall(block)), private) == "private" and items.UNCHECKED not in block:
+            err(f"hardware/AGENT-RULES.md {h.group(1)}: rests only on unpublished notes; write '({items.UNCHECKED})' at its end")
+    for block in re.split(r"(?m)^(?=### |## )", (ROOT / "hardware" / "INCIDENTS.md").read_text(encoding="utf-8")):
+        h = re.match(r"### (I\d+)\.", block)
+        if h and items.basis(set(items.KEYS.findall(block)), private) == "private" and items.UNCHECKED not in block:
+            err(f"hardware/INCIDENTS.md {h.group(1)}: rests only on unpublished notes; write '({items.UNCHECKED})' after its evidence")
 
 
 def check_stock_os(devices, ids, known):
@@ -228,6 +266,7 @@ def main(sync=False):
                     err(f"{f.relative_to(ROOT)}:{n}: source key {{{k}}} is not in hardware/SOURCES.md")
 
     check_stock_os(devices, ids, known)
+    check_content()
 
     # incidents, stock bugs, rules
     rules = set(re.findall(r"^\*\*([A-G]\d+)\.", (ROOT / "hardware" / "AGENT-RULES.md").read_text(encoding="utf-8"), re.M))

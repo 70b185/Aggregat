@@ -55,8 +55,9 @@ def ev_key(e):
     return min((EV_ORDER.get(x, 4) for x in lst(e)), default=4)
 
 
-def tag(e):
-    return " ".join(f"[{x}]" for x in lst(e)) or "[untagged]"
+def tag(e, basis=""):
+    """Evidence tags as text. A statement that rests only on unpublished notes says so."""
+    return (" ".join(f"[{x}]" for x in lst(e)) or "[untagged]") + (" (not independently checked)" if basis == "private" else "")
 
 
 def tokens(text):
@@ -132,13 +133,13 @@ def main():
         brief = []
         brief += ["## 1. Safety rules (all devices, never skip)", "",
                   "Titles only; full text in [AGENT-RULES.md](" + REPO + "hardware/AGENT-RULES.md).", ""]
-        brief += [f"- **{r['id']}** {r['title']} {tag(r['evidence'])}" for r in safety] + [""]
+        brief += [f"- **{r['id']}** {r['title']} {tag(r['evidence'], r['basis'])}" for r in safety] + [""]
         if dev_rules:
             brief += [f"## 2. Rules that name the {name}", ""]
             brief += [f"- **{r['id']}** ({r['section'].split(' ', 1)[0].rstrip('.')}) "
                       + abs_links(re.sub(rf"^{r['id']}\.\s*", "", r["text"]), "hardware/AGENT-RULES.md") for r in dev_rules] + [""]
         brief += ["## 3. Recovery and flashing", ""]
-        brief += ([f"- {tag(f['evidence'])} {abs_links(f['text'], f['file'])} (`{f['fid']}`, [{f['file']}:{f['line']}]({REPO}{f['file']}#L{f['line']}))"
+        brief += ([f"- {tag(f['evidence'], f['basis'])} {abs_links(f['text'], f['file'])} (`{f['fid']}`, [{f['file']}:{f['line']}]({REPO}{f['file']}#L{f['line']}))"
                    for f in recovery] or ["- Nothing device-specific recorded; read [recovery.md](" + REPO +
                                           "hardware/common/recovery.md) and treat recovery as unproven."]) + [""]
         brief += ["## 4. Bugs in Elektron's own OS (check before you blame your mod)", ""]
@@ -179,7 +180,7 @@ def main():
 
         full = list(brief)          # the full pack keeps every section in full; the brief pack is rebuilt below
         more = f"Full text in the full pack [{slug}.md]({slug}.md)"
-        safety_lines = [f"- **{r['id']}** {r['title']} {tag(r['evidence'])}" for r in safety]
+        safety_lines = [f"- **{r['id']}** {r['title']} {tag(r['evidence'], r['basis'])}" for r in safety]
         severe = [i for i in d_inc if i["severity"] in SEVERE]
         others = [i for i in d_inc if i["severity"] not in SEVERE]
 
@@ -192,7 +193,7 @@ def main():
                 b += [f"## 2. Rules that name the {name}", "", f"Titles only. {more}, or ask `rules_for`.", ""]
                 b += [f"- **{r['id']}** {r['title']}" for r in dev_rules] + [""]
             b += ["## 3. Recovery and flashing", ""]
-            b += ([f"- {tag(f['evidence'])} {abs_links(f['text'], f['file']) if level < 2 else cut(f['text'], 300)} (`{f['fid']}`)" for f in recovery]
+            b += ([f"- {tag(f['evidence'], f['basis'])} {abs_links(f['text'], f['file']) if level < 2 else cut(f['text'], 300)} (`{f['fid']}`)" for f in recovery]
                   or ["- Nothing device-specific recorded; read [recovery.md](" + REPO +
                       "hardware/common/recovery.md) and treat recovery as unproven."]) + [""]
             b += ["## 4. Bugs in Elektron's own OS (check before you blame your mod)", ""]
@@ -243,7 +244,7 @@ def main():
                 break
         full += [f"## 9. All {len(d_facts)} facts, best evidence first", ""]
         for f in d_facts:
-            full.append(f"- {tag(f['evidence'])} {abs_links(f['text'], f['file'])} — `{f['fid']}` [{f['file']}:{f['line']}]({REPO}{f['file']}#L{f['line']})"
+            full.append(f"- {tag(f['evidence'], f['basis'])} {abs_links(f['text'], f['file'])} — `{f['fid']}` [{f['file']}:{f['line']}]({REPO}{f['file']}#L{f['line']})"
                         + (f" · {abs_links(f['section'], f['file'])}" if f["section"] else ""))
         full.append("")
 
@@ -283,8 +284,13 @@ def main():
         for f in by_file[file]:
             t = f["text"] if len(f["text"]) <= 220 else f["text"][:217].rsplit(" ", 1)[0] + " ..."
             t = relink(t, f["file"], "hardware/WEAK-EVIDENCE.md")
-            out.append(f"- [L{f['line']}](../{file}#L{f['line']}) {tag(f['evidence'])} {t} `{f['fid']}`")
+            out.append(f"- [L{f['line']}](../{file}#L{f['line']}) {tag(f['evidence'], f['basis'])} {t} `{f['fid']}`")
         out.append("")
+    nokey = [f for f in facts if f["basis"] == "none" and f not in weak]
+    out += [f"## Tagged, but without a source key ({len(nokey)})", "",
+            "These carry an evidence tag and do not say where it comes from. Add the `{source-key}`.", ""]
+    out += [f"- [{f['file'].replace('hardware/', '')}:{f['line']}](../{f['file']}#L{f['line']}) {tag(f['evidence'])} "
+            f"{relink(f['text'] if len(f['text']) <= 160 else f['text'][:157].rsplit(' ', 1)[0] + ' ...', f['file'], 'hardware/WEAK-EVIDENCE.md')} `{f['fid']}`" for f in nokey] + [""]
     write(ROOT / "hardware" / "WEAK-EVIDENCE.md", "\n".join(out))
 
     # ------------------------------------------------------------ address map

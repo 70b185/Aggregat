@@ -3651,6 +3651,41 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` (0.8.11 run) / `[emu]` (note data) {modwerk-1226}
 - **Rule:** A149
 
+### I361. A build hung right after the boot animation, very likely from compressed hardware loops (private test build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private test build, 2026-12-26
+- **Seen:** the build was flashed, the boot animation ran, then nothing. The emulator had run the same image without a fault.
+- **Cause (inferred, not proven alone):** very likely twelve compressed hardware loops in the build's SHARC code, the fault of I15. The next build held other changes too, so the loops were not isolated.
+- **Fix:** loop bodies in 48-bit instructions, and a checker over the finished DSP stream that must report 0 before a build is given out. The next build started and ran.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Note:** no long run of the fixed build yet.
+- **Severity:** no-boot
+- **Evidence:** `[hw]` (symptom, next build) / `[?]` (cause) {own-findings-1227}
+- **Rule:** A45, C4
+
+### I363. MIDI routing was dead after a machine change set at the start (private MPE module on digikit's runtime, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, digikit runtime 0.20.0 with a private MPE module, 2026-12-20
+- **Seen:** after the restart the module's log ended after its first line. Notes on the member channels played as on stock, and 11 of 20 checks passed. No fault event and no crash record. The same files passed 20 of 20 in the emulator (DSP off).
+- **Cause:** not known. Suspect: the module committed a machine and a filter type from its tick right after the firmware reported ready.
+- **Fix:** the feature became a switch, off by default, with a log line before and after each commit. Later the same day filter type commits while the unit was running came back, and the unit passed 20 of 20. A machine change right after the start was not tried again.
+- **Status:** worked around; the cause is open
+- **Fix checked:** open
+- **Severity:** function
+- **Evidence:** `[hw]` (symptom, later run) / `[?]` (cause) {own-findings-1227}
+- **Rule:** C4, C11
+
+### I364. Linked parameters jumped back, because several parameters share one storage index (private MPE module, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, the same private MPE module, 2026-12-20
+- **Seen:** with several tracks linked, FLTR KEY TRACKING fell to 0 % while the encoder turned, and TUNE jumped and stuck.
+- **Cause (read from the parameter table and an emulator log):** the table uses a storage index more than once. Index 48 is Key Tracking (largest raw value `0x6400`), Reverb FX Routing (`0x100`) and a MIDI machine's CC16 value; index 25 is Tune, chorus depth, MIDI channel and Trig Fill. Copying through every code cut the value to the smallest range, and the cut value came back as a change.
+- **Fix:** compare the storage words, and set each one through a single code that belongs to the track's own machine, filter type or pages.
+- **Status:** fixed; the unit's owner reports that it runs clean
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` (symptom, fix) / `[doc]` (static, cause) / `[emu]` (log) {own-findings-1227}
+- **Rule:** A150
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#parameter-writes-lock-rows-and-shared-storage-indexes-dt2-117-dn2-111112-2026-12-27-own-findings-1227)
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x
@@ -4059,6 +4094,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** function
 - **Evidence:** `[hw]` {modwerk-1205}
 - **Rule:** A114
+
+### I362. Half an instruction was left behind the last jump of a patch (private build, Digitakt II, found in review)
+- **Unit:** none; a private Digitakt II build (OS 1.17), found in review on 2026-12-26 and never seen on a unit
+- **Seen:** nothing on a unit.
+- **Cause (read from the code):** a patch over stock code ended inside an old instruction. The processor fetches past the jump, so it can read the torn half.
+- **Fix:** overwrite up to the next instruction border. The build's checker now looks for it.
+- **Status:** fixed
+- **Fix checked:** source
+- **Severity:** none
+- **Evidence:** `[doc]` (static, review) {own-findings-1227}
+- **Rule:** D2
 
 ## R. Recovery and transfer links
 

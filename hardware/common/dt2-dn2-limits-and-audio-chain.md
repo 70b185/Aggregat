@@ -16,7 +16,7 @@ Addresses are for these exact OS versions only (rule C1).
 | Knobs per page | 8 + Track Level | 8 + Track Level |
 | Pages per machine | 1 (SRC has one descriptor) | set by data, no cap found |
 | Machine slots saved and sent to the DSP | 10 (sound index 25-34, shared by all types) | 40 (25-64) |
-| P-locks | any saved slot, 80 lanes per pattern | same |
+| P-locks | any saved slot, 80 lanes per pattern (a new pattern took 79 in the emulator, [digitakt-2.md](../devices/digitakt-2.md)) | same |
 - **The parameter table has 53 absolute references to its base, so rows cannot be appended in place.** Projects (digikit `core/params`, dnfw's hook bus) relocate the table and raise the bounds. On DT2 no stock machine uses knob C. `[doc]`
 - There are 55 FX rows (codes `0x69-0x9f`, the same on both devices) and no free FX rows. A new FX code defaults to 0 in a new kit unless the FX index-to-code table is patched (DT2: 71 words at `0x4316e854`). `[doc]`
 

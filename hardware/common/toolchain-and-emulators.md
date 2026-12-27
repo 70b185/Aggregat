@@ -53,6 +53,8 @@ These hold for every ColdFire V4/V4e box here. Instruction counts come from the 
 - dn2-cfw's fork (branch `dn2-1.12`): 1.12 boots to the main screen, PLAY runs the sequencer, DIN MIDI works incl. virtual ports on Mac, live play ~0.8x real time. `[doc]` {dn2-cfw}
 - A whole-DSP SHARC emulator (Overtone, the modding skill): used with digikit for ~160 checks per build. `[doc]` {overtone} {dn2-modding-skill}
 - **Emulators do not model the timing of the two chips or the link between them** (dn2mk2 FIRMWARE.md) - so DSP-time overruns are only found on a unit. `[doc]` {dn2mk2-firmware-md}
+- **Traps in digikit's emulator (commit 5a3b0a22f, reported 2026-12-27):** condition flags are lost when an interrupt lands between a compare and its jump; `ROT` with an immediate is not implemented; it counts instructions, not cycles. So rule these out before you look for a fault in your own code. `[emu]` {own-findings-1227}
+- **USB audio senders can be tested without a unit:** run the stock driver in Unicorn and connect it to Linux over usbip, then try late and missed interrupts, wrong rates and a host that stops fetching. It does not replace a test with real hosts (A93). `[emu]` {own-findings-1227}
 - **dsp56kEmu quirks seen by KYOTI:**
   - `move x:(rN+$disp),a` (two-word displacement form into accumulator a) read the wrong word in the emulator, while destination b was fine.
   - Short immediates into data ALU registers are left-aligned, and `asr` leaves bits in acc0 that `tst`/`cmp` see; the hardware behaves the same for these two.

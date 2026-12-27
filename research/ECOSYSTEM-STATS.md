@@ -171,7 +171,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5351; the ten most starred hold 47 %, 129 entries have none. 213 GitHub owners; the five with the most entries: claidarremer (22), irpina (18), digialchemydsp (13), gdeo607 (8), iced-cream (8).
+GitHub stars over all entries: 5356; the ten most starred hold 47 %, 129 entries have none. 213 GitHub owners; the five with the most entries: claidarremer (22), irpina (18), digialchemydsp (13), gdeo607 (8), iced-cream (8).
 
 ## Audit
 

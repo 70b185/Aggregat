@@ -157,7 +157,7 @@ table (unit, OS, what happened, evidence tag, link to the details).
 | SHARC timing | ✅ | 1.000 GHz, 666,667 cycles per 32-sample block, 1,500 blocks/s (conflict S1 settled). | - |
 | Silicon costs | ✅ | Taken jump ~7 cycles, CALL+RTS ~14, L2 miss ~58; device cycles ~2x emulator counts (A35). | [digitakt-2-dsp-optimizing.md](../hardware/devices/digitakt-2-dsp-optimizing.md) |
 | RTOS and missed blocks | ✅ | FreeRTOS on the SHARC; a late block is a whole missed block; stock never misses on its own (A25). | [digitakt-2-sharc-measured.md](../hardware/devices/digitakt-2-sharc-measured.md) |
-| ColdFire <-> SHARC reply words | ✅ | Words 670-676 arrive untouched; word 0 is a true load figure on DT2 (A26, S5, S6). | - |
+| ColdFire <-> SHARC reply words | ✅ | Words 7-678 are audio (32 frames of 84 bytes) on DT2 and DN2, so no word is known to be free on the DT2; word 0 is a true load figure on DT2 (A26, S5, S6). | H76 |
 | Unsafe encodings | ✅ | Same-DAG stores (two independent unit cases), SIMD moves, negative shift immediates: run in the emulator, hang the unit (A33, A41). digikit's patchkit refuses same-DAG stores at build time. | - |
 | "Bitcrush until reboot" | ❓ | Not caused by missed blocks; appears only with several custom-engine tracks at extreme settings. Cause unknown. | T7 |
 | Free L2 on 1.17 | ❓ | Static says up to `0x200fa000`, a unit clicked past `0x200f5a74` (O7). | T15 |
@@ -168,7 +168,7 @@ table (unit, OS, what happened, evidence tag, link to the details).
 | Bootstrap-menu recovery | 🟢 | **Used on a unit:** after a crashing build, official OS 1.16 was restored over DIN via Transfer's recovery mode (dt2-machine-lab, 2026-10-06). A cheap USB-MIDI cable adapter delivered nothing. One report; more welcome. | T1 (a second report, ideally on 1.17) |
 | OS version gate | ✅ | DT2 refuses OS below "0060" (S8). | - |
 | Sample path to a voice | 🟡 | Via link port 0 (LP0/DMA30), fed from a ColdFire Rapid-GPIO endpoint - two independent static/emulator readings agree (digikit f15, lalzart). The physical bridge is unknown. | Confirm on a unit. |
-| ColdFire <-> SHARC frame | 🟡 | A full-duplex `0xabc`-byte DSPI2 frame, 16 records of `0x60` bytes, the **same shape as on the DN2** (lalzart, static). Return content open. | T19 |
+| ColdFire <-> SHARC frame | 🟡 | A full-duplex `0xabc`-byte DSPI2 frame, 16 records of `0x60` bytes, the **same shape as on the DN2** (lalzart, static). The return is mostly audio for USB and Overbridge (A26). | T19 |
 | Memory map, machine API, parameter table | 🟡 | Sample pool, heap, slot table and voice records mapped for 1.16 (dt2-machine-lab, emulator); the rest partial; many DN2 findings likely transfer (85 % shared SHARC functions). | T19 |
 | Project file format (`.dt2prj`) | 🟢 | Song slots: LZ4 32 KiB blocks (dt-song-mgmt). Rest ⬜. | T18 |
 

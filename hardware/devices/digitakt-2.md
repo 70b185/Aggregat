@@ -110,7 +110,7 @@ lalzart's public research grades each claim. Everything below is **static or sim
   - ColdFire eDMA29 sends and eDMA28 receives; the SHARC uses SPI2 with completed-image double buffering.
   - The send is driven from a level-5 interrupt that a level-6 eDMA-completion path forces in software.
   - Link settings: SPI mode 1, 16-bit MSB-first, one `0x55e`-word window.
-  - The meaning of the SHARC-to-ColdFire return content is open. Compare the DN2's frame and reply words in [digitone-2-internals.md](digitone-2-internals.md). This is a second, independent reading of the shared design (research map T19).
+  - The SHARC-to-ColdFire return content, open in this source, is mostly audio for USB and Overbridge: words 7-678 ([digitakt-2-sharc-measured.md](digitakt-2-sharc-measured.md#4-the-coldfire---sharc-reply-record)) {own-findings-1227}. Compare the DN2's frame and reply words in [digitone-2-internals.md](digitone-2-internals.md). This is a second, independent reading of the shared design (research map T19).
 - **Project samples reach the SHARC over a different path:** ColdFire Rapid-GPIO byte/strobe/ready endpoint -> SHARC link port 0 (LP0_RX, DMA30). Samples are described by five-word resource descriptors with 4 KiB pages. This agrees with digikit finding 15 ([digitakt-2-sharc-measured.md](digitakt-2-sharc-measured.md)). The physical bridge between the two endpoints is not identified.
 - **Audio output:** two 64-word banks are selected, then sent by a two-bank circular DMA descriptor (DMA10) to SPORT4 half A. Codec and pin are not identified.
 - **Update path:**
@@ -162,7 +162,7 @@ These figures are from the source and emulator runs, not from a unit. `[emu]`
 
 ## SHARC measured on a real unit
 Which of these hold on the Digitone II, and which DN2 findings hold here: [`../common/dt2-dn2-sharc-crosscheck.md`](../common/dt2-dn2-sharc-crosscheck.md).
-Clock (1.000 GHz, 666,667 cycles/block), FreeRTOS task map, free reply words, missed-block behaviour, the STRETCH contract, memory limits and selcc traps: [`digitakt-2-sharc-measured.md`](digitakt-2-sharc-measured.md). `[hw]` {own-dt2-notes}
+Clock (1.000 GHz, 666,667 cycles/block), FreeRTOS task map, the reply record (most of it audio, A26), missed-block behaviour, the STRETCH contract, memory limits and selcc traps: [`digitakt-2-sharc-measured.md`](digitakt-2-sharc-measured.md). `[hw]` {own-dt2-notes}
 
 ## Sound parameters, overdrive and run-time machines (digikit, DT2 1.17 / DN2 1.12, 2026-11-10) {digikit-f119}
 - **Reading a track's Sound parameter words** needs no fixed address: get the project singleton, its ProjectSettings at project + `0x30` (static analysis only), the selected track from `view_track` (clamped 0-15), then `native_track_sound(active kit, track)` = kit + `0x6c` + `0x3c0` x track; vtable slot `0x28` of that Sound object returns the record pointer `*(sound + 0x10)` (0 when none is bound), and word i is a big-endian s16 at record + `0x14` + 2i. Anchors: settings `0x40041d18` (DT2 1.17) / `0x4003e40e` (DN2 1.12); `native_track_sound` `0x40035cca` / `0x40030e66`. The array holds 71 words on the DT2 and 101 on the DN2. `[doc]`
@@ -482,12 +482,27 @@ Read once, not checked by a second reader.
 
 ## Parameter rows: CC numbers and setting values with no page (DT2 1.17, DN2 1.12, ST 1.42, digikit findings 237-239, 2026-12-24) {digikit-1225}
 - **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
-- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
+- **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock, unless its record flag is set while LIVE RECORDING runs (see "Parameter writes" on this page). `[emu]`
 
 ## The main screen's effect views and operator new (digikit finding 241, 2026-12-25) {digikit-1226}
 - **The main screen view is built once and holds three ParameterPageViews** (the track FX key's, the send effects' and the master's). DT2 1.17: `MainScreenView::getInstance` `0x4019ae1c`, its pointer at `0x44f370f0`; `setPage` `0x400691e2` (the master view's `0x400754c8`); slot 20 `0x4006c494`; operator new `0x4011e954`. `[emu]`
 - **Opening a view from another calls `setPage(view, 0)`, from the UI task or, during a project load, from BgWorker;** `setPage` reads the page list only to count it. No destructor of the three views ran over a project save and load. `[emu]` / `[?]` (whether BgWorker reads an old list)
 - **Operator new returns 0 when the buddy heap has no block of the size;** it traps only for a request of 0 bytes. A mod that allocates a view buffer must check for 0. `[doc]`
+
+## USB audio with 42 channels, USB levels and a slow OS update (DT2 1.17, 2026-12-27) {own-findings-1227}
+- **42 capture channels ran on a Digitakt II for 12 minutes (2026-12-26)** into an Android tablet with its own USB driver, and 0 dropouts were counted. Only two tracks carried sound. A full pattern, a long run, macOS, iPadOS and Windows are open. A private build; the method is that of naturarum's usb-multi 0.4 for the Digitone II. `[hw]` {own-findings-1227} {dn2-usb-multi}
+- **Clamp the packet size of a USB audio sender to 5-7 frames** instead of trusting stock's rate measurement: it keeps only 13 bits. `[doc]` (static) {own-findings-1227} A public review of the Digitone II sender: {dn2mk2-usb-review}.
+- **An OS update was sent much more slowly in USB AUDIO/MIDI than in USB MIDI.** One observation on a unit; the cause is not known and stock was not compared (H75). `[hw]` {own-findings-1227}
+- **Levels of stock USB audio, 1 kHz at 0 dBFS on track 1:** USB OUT gives -19.6 dBFS post fader and -13.4 dBFS pre fader. What comes back from the computer leaves the unit 19.3 dB below its own main at USB TO MAIN 0, and 1.3 dB below at +18. Stock OS 1.17 with the real DSP code in digikit's emulator, not measured on a unit. `[emu]` {own-findings-1227}
+
+## Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) {own-findings-1227}
+- **The fifth argument of the stock parameter setter (object, parameter, value, track, record flag) decides whether live recording sees the change:** DT2 `0x4003b570`, DN2 `0x40037326`. `[doc]` (static) {own-findings-1227}
+- **Stock LIVE RECORDING takes no pitch bend, aftertouch, mod wheel or breath.** `[emu]` {own-findings-1227}
+- **Ticks a step by track SCALE** are 3, 4, 6, 8, 12, 24 and 48; the table is at DT2 1.17 `0x4020e28c` and DN2 1.12 `0x401f6f18`. `[doc]` (static) {own-findings-1227}
+- **A new pattern took 79 lock rows, one for each track and parameter; later ones were not written.** So check that a lock was stored before you rely on it. The DN2 1.12 lock writer `0x4003ceee` walks 80 rows and returns 0 when none is free (static), so why a new pattern takes one less is open. `[emu]` {own-findings-1227}
+- **Several parameter rows share one storage index** (I364): index 48 is Key Tracking (0 to `0x6400`), Reverb FX Routing (0 to `0x100`) and CC16 Value (0 to `0x7f00`); index 25 is Tune, chorus Depth, MIDI Channel and Trig Fill. Rule A150. `[doc]` (static, table `0x4020f59c`) {own-findings-1227}
+- **The UI task can be more than three steps late,** for example while a menu saves. Code that reads controllers there has to keep the last value of each kind, or a pitch bend stays stuck. `[emu]` {own-findings-1227}
+- **The five MIDI handlers are called from the MIDI input task only,** DIN and USB one after the other; POLY KEYS comes from the UI task. `[doc]` (static) {own-findings-1227}
 
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

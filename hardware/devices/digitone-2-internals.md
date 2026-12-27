@@ -64,7 +64,7 @@ Complements [`digitone-2.md`](digitone-2.md) (overview) and [`digitone-2-os111-r
 
 ## The three ColdFire <-> SHARC layers (dnfw `audio-dma.md`, `dsp-control-block.md`, lalzart cross-check) {dn2-cfdsp}
 1. **Boot:** section 7 is uploaded over DSPI.
-2. **Control:** a full-duplex frame of 0xabc = **2,748 bytes** over DSPI2 every block. The payload inside differs: **DT2 0x802 = 2,050 bytes, DN2 0xa80 = 2,688 bytes**. Part of it is a shared SRAM block at `0x80005xxx`.
+2. **Control:** a full-duplex frame of 0xabc = **2,748 bytes** over DSPI2 every block. The payload inside differs: **DT2 0x802 = 2,050 bytes, DN2 0xa80 = 2,688 bytes**. Part of it is a shared SRAM block at `0x80005xxx`. That is the frame to the DSP; the reply is mostly audio. Its words 7-678 (DN2 1.12: `0x800053c0-0x80005e40`) are 28 channels for USB and Overbridge, so never write there (rule A26). `[doc]` (static) {own-findings-1227}
 3. **Audio:** SSI0 with eDMA 48 (in) and 50 (out), double-buffered windows `0x4E6DF100` (in) and `0x4E6E0100` (out), 64-byte TDM frames.
 - **The audio slots are configuration, not constants:** the engine indexes the TDM frame through bytes at `0x80005366-0x80005368` (enable and slot pair), set by an applier (`0x40025982`) from settings and the kit. A per-stream routing mod would change those bytes. `[doc]`
 - Link alignment: a routine searches the receive half for the marker `0x007FFFFF` and, on a hit, slips the DMA by two frames by patching CITER/BITER. `[doc]`

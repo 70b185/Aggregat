@@ -61,6 +61,8 @@ Failures of these kinds passed the author's earlier checks.
 
 ## Before you publish
 
+- [ ] Digitakt II and Digitone II: nothing is written into the DSP's reply words 7-678, they are USB and Overbridge audio
+  (A26); hardware loops end in 48-bit instructions in the finished DSP stream (A45).
 - [ ] Verify the image: checksums, only the intended sections differ from stock, size under the transfer limit
   (2 MiB on the Digitone II, A9), the main OS unpacks to exactly what you patched (A6).
 - [ ] Gate what you ship: your patcher saves only a build whose hash matches one that passed your checks (A8), and you

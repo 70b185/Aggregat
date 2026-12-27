@@ -44,7 +44,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | proven | 66 | 27 (41 %) | 8 | 12 | 19 | 4 | 2 | 0 | 1 | 1 | 0 |
-| Digitakt II | proven | 21 | 9 (43 %) | 5 | 2 | 4 | 27 | 9 | 4 | 3 | 3 | 2 |
+| Digitakt II | proven | 21 | 9 (43 %) | 5 | 2 | 4 | 31 | 11 | 4 | 4 | 3 | 3 |
 | Digitone (MKI) / Digitone Keys | reported | 54 | 28 (52 %) | 8 | 10 | 6 | 9 | 5 | 1 | 0 | 0 | 1 |
 | Digitone II | proven | 21 | 3 (14 %) | 8 | 3 | 5 | 83 | 13 | 31 | 4 | 5 | 14 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 29 | 11 | 8 | 4 | 2 | 1 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 360 incidents: 132 unit, 72 emulator, 35 source, 24 not-stated, 56 open, 41 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 364 incidents: 134 unit, 72 emulator, 36 source, 24 not-stated, 57 open, 41 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -96,20 +96,20 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [Sidecar / Expander](../p/sidecar-expander/) | - | I210 | - |
 | [telos (elekloader OS)](../p/telos/) | - | I117 | - |
 
-Waiting, but citing no catalogued repository: I18, I136.
+Waiting, but citing no catalogued repository: I18, I136, I362, I363.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 360 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 364 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 106 | 29 % |
 | [octabam](../p/octabam/) | 40 | 11 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 28 | 8 % |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 27 | 8 % |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 27 | 7 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 21 | 6 % |
-| [Synfact](../p/synfact/) | 20 | 6 % |
+| [Synfact](../p/synfact/) | 20 | 5 % |
 | [digikit](../p/digikit/) | 13 | 4 % |
 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | 7 | 2 % |
 
@@ -131,9 +131,9 @@ Confirmed hypotheses leave [HYPOTHESES.md](../hardware/HYPOTHESES.md) for a devi
 | what | count |
 |---|---|
 | hypotheses, build, open | 17 |
-| hypotheses, probe, open | 11 |
-| hypotheses, stock, open | 44 |
-| hypotheses answered so far (H1-H74 minus those still listed) | 2 |
+| hypotheses, probe, open | 12 |
+| hypotheses, stock, open | 45 |
+| hypotheses answered so far (H1-H76 minus those still listed) | 2 |
 | conflicts open / settled | 55 / 24 |
 | shared tasks open / done | 15 / 9 |
 
@@ -143,13 +143,13 @@ Rules confirmed by the most incidents:
 
 | rule | incidents | title |
 |---|---|---|
-| C11 | 32 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
+| C11 | 33 | Every failure or test on a unit becomes an incident, and every incident that teaches something general becomes a rule. |
 | A65 | 13 | Judge a load budget by the playing load and include the new module's own cost. |
 | A34 | 11 | On ColdFire-audio devices (Syntakt, Digitakt mk1, Digitone mk1), the audio interrupt is the budget. |
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
 | C10 | 11 | Calibrate the emulator against stock and the unit before trusting its numbers. |
 
-17 of 149 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A7, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
+17 of 150 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A7, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
 
 ## Licences
 

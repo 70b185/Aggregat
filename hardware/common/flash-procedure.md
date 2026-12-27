@@ -13,6 +13,7 @@ family-wide (FUNC at power-on, TRIG 4), but the numbers (timings, sections) are 
 ## Numbers
 - MIDI DIN runs at 31,250 baud, about 3,125 bytes/s; a 2,209,184-byte image needs at least ~12 minutes (derived, not timed). Do not interrupt. `[doc]` {dn2-flashing}
 - Nothing is written until reception completes. The receiver has **no error recovery**: a bad sequence number or checksum freezes the progress bar with no message and no retransmit. Checksums and sequence counters are content-independent, so the receiver cannot tell a modified image from stock. `[doc]` {dn2-flashing} {dn2mk2-safety}
+- An update over USB was much slower in USB AUDIO/MIDI than in USB MIDI on one Digitakt II (one observation, cause unknown, stock not compared, H75). Until that is settled, USB MIDI is the better mode for sending an update. `[hw]` {own-findings-1227}
 
 ## The "stalls at ~80 %" problem
 - Reported 2026-09-11: Transfer showed 100 % sent while the device bar froze near 80 %; stock 1.10E stalled over the same route, so the link was at fault, not the image. Root cause in that case: a Focusrite Scarlett 4i4's MIDI went idle mid-transfer and dropped packets; the stall point varied (30/70/80 %). `[hw]` {dn2-flashing}

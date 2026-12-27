@@ -504,5 +504,8 @@ Read once, not checked by a second reader.
 - **The UI task can be more than three steps late,** for example while a menu saves. Code that reads controllers there has to keep the last value of each kind, or a pitch bend stays stuck. `[emu]` {own-findings-1227}
 - **The five MIDI handlers are called from the MIDI input task only,** DIN and USB one after the other; POLY KEYS comes from the UI task. `[doc]` (static) {own-findings-1227}
 
+## Room in the buddy heap for a 2 MiB module arena (DT2 1.17, DN2 1.12, ST 1.42, digikit finding 243, 2026-12-26) {digikit-1227}
+- **digikit's module arena could grow from 512 KiB (`524256`) to 2 MiB (`2097120`) with no allocation failing:** every operator new and free was traced from a cold boot through SAVE PROJECT AS, LOAD PROJECT, CREATE NEW, pattern copy and the +Drive browser (788 k events on DT2, 777 k on DN2, 65 k on the Syntakt) and replayed against the bigger arena. The largest load found was a DT2 old-format project load (blocks up to 14.5 MB). `[emu]` (no hardware)
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

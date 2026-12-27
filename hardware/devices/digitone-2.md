@@ -411,5 +411,13 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Opening a view from another calls `setPage(view, 0)`, from the UI task or, during a project load, from BgWorker;** `setPage` reads the page list only to count it. No destructor of the three views ran over a project save and load. `[emu]` / `[?]` (whether BgWorker reads an old list)
 - **Operator new returns 0 when the buddy heap has no block of the size;** it traps only for a request of 0 bytes. A mod that allocates a view buffer must check for 0. `[doc]`
 
+## USB MULTI/MIDI and stereo voices in the newest test builds (RIFT v0.62-t16, dn2mk2 v1.19-t1, 2026-12-26) {dn2-rift-1227} {dn2mk2-1227}
+- **Both De-Pattern firmwares now offer USB MULTI/MIDI** (SETTINGS > SYSTEM > USB CONFIG): 42 inputs at 48 kHz with no driver, tracks 1-16 as stereo pairs on 1-32, the main mix on 33-34, delay, reverb and chorus on 35-40, the audio inputs on 41-42; Overbridge does not run in this mode. dn2mk2 v1.17-t1 corrected a wrong address that garbled channels 1-12 and 33-34. `[doc]` (neither test build has a stated run on a unit)
+- **Open faults of the mode:** a loud squeal was heard on v0.84-t8 and is not promised gone; the unit can freeze when USB CONFIG changes and the computer can hang when its audio device changes (cause not found); all inputs can turn to noise through a hub or on an iPad, cured by picking another USB CONFIG or replugging. Never change USB CONFIG during an OS upgrade, and leave the mode before flashing stock. `[doc]` / `[?]` (testers' reports, not counted)
+- **dn2mk2 stereo voices:** at most four stereo notes sound at once and further ones play in mono while the sample still shows ST; a ringing long sample counts. v1.16 counts a stereo sample at half its size, so going back to it with stereo samples in a project can overwrite part of them. `[doc]`
+
+## Room in the buddy heap for a 2 MiB module arena (DT2 1.17, DN2 1.12, ST 1.42, digikit finding 243, 2026-12-26) {digikit-1227}
+- **digikit's module arena could grow from 512 KiB (`524256`) to 2 MiB (`2097120`) with no allocation failing:** every operator new and free was traced from a cold boot through SAVE PROJECT AS, LOAD PROJECT, CREATE NEW, pattern copy and the +Drive browser (788 k events on DT2, 777 k on DN2, 65 k on the Syntakt) and replayed against the bigger arena. The largest load found was a DT2 old-format project load (blocks up to 14.5 MB). `[emu]` (no hardware)
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

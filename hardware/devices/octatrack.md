@@ -767,5 +767,9 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **MIDI clock over USB in a heavy project:** in Modwerk's base before 0.8.11, clock ticks that had to wait made the tempo jump (120 BPM read as 157) and the unit ran ahead of the computer; 0.8.11 keeps the tempo steady. `[hw]` / `[?]` (whether stock does the same is not stated)
 - **Leaving USB DISK MODE while the computer still has the card open** could freeze a Modwerk Octatrack; base 0.8.11 no longer freezes, but files the computer is still copying are lost, so eject first. `[emu]`
 
+## FX2 delay memory and module starts (OS 1.40C, Modwerk base 0.8.12, 2026-12-26) {modwerk-1227}
+- **All four FX2 slots of a DSP core (T1-T4 on core 1, T5-T8 on core 0) can hold a delay or reverb module in base 0.8.12;** before, delay memory ran out at three. A dear module can still run out of DSP time first. `[hw]` (RAM run on one MKII, not flashed) / `[doc]` (a fourth Dub Johnson not yet tried on a unit)
+- **Effects that a Part change, pattern change or project load brings in together now start one per frame:** by Modwerk's count, eight Vibratos or five Tuned Combs on T5-T8 starting in the same instant took more effect time than the frame has. `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

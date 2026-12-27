@@ -4,9 +4,23 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>Daily update 2026-12-27</title>
+    <link href="https://github.com/70b185/Aggregat/commit/e47a7c6c2f784f9a705525c752397a342a8d412a"/>
+    <id>https://70b185.github.io/Aggregat/#commit-e47a7c6c2f78</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Correct rule A26 (reply words 7-678 are audio) and add incidents I361-I364 (#62)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/cf82dec29c4762ef2d8123820fc231e1ec67184c"/>
+    <id>https://70b185.github.io/Aggregat/#commit-cf82dec29c47</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: Octamidisyx (Tool, Octatrack)</title>
     <link href="https://70b185.github.io/Aggregat/?p=octamidsyx"/>
@@ -437,20 +451,6 @@
     <title>Modwerk and elekloader: list every library module as an own mod</title>
     <link href="https://github.com/70b185/Aggregat/commit/dfde6260586c1e9492c955740c7caf3c18ac2177"/>
     <id>https://70b185.github.io/Aggregat/#commit-dfde6260586c</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Modwerk: Digitakt II closed beta, 14 effects as own_mods, access field</title>
-    <link href="https://github.com/70b185/Aggregat/commit/639999d538a44752a0022a9005700b14d6d820c2"/>
-    <id>https://70b185.github.io/Aggregat/#commit-639999d538a4</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-13: fold 10 changed repos, add 2, I331</title>
-    <link href="https://github.com/70b185/Aggregat/commit/2fef85ba9b6821c4d755b77eedbbb57ab15cce00"/>
-    <id>https://70b185.github.io/Aggregat/#commit-2fef85ba9b68</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <category term="update"/>
   </entry>

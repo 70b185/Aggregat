@@ -489,6 +489,9 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **A stock parameter row is 60 bytes on DT2 and DN2 and 52 on the Syntakt;** its word +0x18 holds the CC number in its high half (-1 for none), which the receive path and the CC map builder read. `[doc]`
 - **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock. `[emu]`
 
+## Room in the buddy heap for a 2 MiB module arena (DT2 1.17, DN2 1.12, ST 1.42, digikit finding 243, 2026-12-26) {digikit-1227}
+- **digikit's module arena could grow from 512 KiB (`524256`) to 2 MiB (`2097120`) with no allocation failing:** every operator new and free was traced from a cold boot through SAVE PROJECT AS, LOAD PROJECT, CREATE NEW, pattern copy and the +Drive browser (788 k events on DT2, 777 k on DN2, 65 k on the Syntakt) and replayed against the bigger arena. The largest load found was a DT2 old-format project load (blocks up to 14.5 MB). `[emu]` (no hardware)
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

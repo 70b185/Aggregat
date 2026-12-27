@@ -42,7 +42,6 @@ Found in an earlier run or in the repository's history, not in today's files: th
 | `syntakt#621fe1cb` | [devices/syntakt.md:347](../hardware/devices/syntakt.md#L347) | `0x378d8`, `0x40a38b18` | synfact-1126 | last changed in gsm1980/synfact-dev 9abee6e (2026-11-25); also in repeat98/modwerk |
 | `O53` | [CONFLICTS.md:58](../hardware/CONFLICTS.md#L58) | `0x44200000`, `0x45b00000`, `core_stock_info` | modwerk-1128 | last changed in repeat98/modwerk 3eb9d12dd (2026-11-27); also in elekloader/elekloader, lalzart/dt2-machine-lab |
 | `O55` | [CONFLICTS.md:60](../hardware/CONFLICTS.md#L60) | `0x700000` | telos-1202 | last changed in elekloader/telos 658fd12 (2026-11-29); also in naturarum/dn2-cfw, lalzart/dt2-machine-lab |
-| `I318` | [INCIDENTS.md:3189](../hardware/INCIDENTS.md#L3189) | 3,780 | kyoti-1208, kyoti-1209 | last changed in zac-kyoti/octatrack-kyoti-fw 4c4778e (2026-10-14) |
 | `analog-four-keys#772e16db` | [devices/analog-four-keys.md:119](../hardware/devices/analog-four-keys.md#L119) | 18,466 | elekloader-1118 | last changed in elekloader/elekloader 40f8a20 (2026-12-17) |
 | `analog-rytm#6b648114` | [devices/analog-rytm.md:195](../hardware/devices/analog-rytm.md#L195) | 88,000 | sidecar-0516, sidecar-mods-1116 | last changed in trigcondition/sidecar-mods c5a80c7 (2026-10-19) |
 | `analog-rytm#9d9ca728` | [devices/analog-rytm.md:245](../hardware/devices/analog-rytm.md#L245) | 89,016 | modwerk-1117, modwerk-rytm-1116 | last changed in repeat98/modwerk b1e043de1 (2026-11-17) |
@@ -76,6 +75,7 @@ Often our own sum, a rounded value or a value from a second source.
 
 | Item | Where | Not found | Source keys | Hint |
 |---|---|---|---|---|
+| `I318` | [INCIDENTS.md:3189](../hardware/INCIDENTS.md#L3189) | 3,780 | kyoti-1208, kyoti-1209 | - |
 | `sysex-and-midi#3357d7f1` | [common/sysex-and-midi.md:168](../hardware/common/sysex-and-midi.md#L168) | 2,506 | elektroid-readme | - |
 | `digitakt-2#3c01b045` | [devices/digitakt-2.md:478](../hardware/devices/digitakt-2.md#L478) | 333,500 | digikit-1223 | - |
 | `digitone-2-machines-sampler-sharc#0547798d` | [devices/digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) | 7,836,956 | digikit-sharcmap | - |

@@ -1,0 +1,41 @@
+name: check-sources
+
+# Once a week: is every address, number and code name we state in the source we cite? (scripts/check_sources.py)
+# Clones the cited repositories without their history (read as text only, nothing in them is run) and commits
+# state/SOURCE-CHECK.md. The weekly audit on Monday morning takes the findings first (hardware/AUDIT.md).
+# GitHub starts scheduled workflows here about 8 hours late, so Sunday 08:17 UTC lands on Sunday afternoon.
+on:
+  schedule:
+    - cron: "17 8 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:          # shares the queue with check-updates, so the two never push at the same time
+  group: check-updates
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Compare with the sources, commit the report
+        run: |
+          python3 scripts/check_sources.py --report --history --cache "$RUNNER_TEMP/sources"
+          git config user.name "aggregat-bot"
+          git config user.email "aggregat-bot@users.noreply.github.com"
+          git add state/SOURCE-CHECK.md state/source_check.json
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -q -m "check-sources: weekly comparison with the cited sources"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          done
+          echo "could not push after 3 attempts"; exit 1

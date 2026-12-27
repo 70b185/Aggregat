@@ -33,9 +33,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A22** Never touch an FPGA bitstream or its configuration path [doc]
 - **A23** "Success! Rebooting" is not proof. [doc] [hw]
 - **A24** Keep private card data above the MmcFs guard and above `0x800000`; [doc]
-- **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw]
+- **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw] (not independently checked)
 - **A26** Never publish in reply words 7-678 (DT2/DN2): they are audio. [doc] [hw]
-- **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw]
+- **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw] (not independently checked)
 - **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [hw]
 - **A29** Leave a trail the ColdFire can read when the DSP stops. [hw]
 - **A30** Keep the container under `0x200000` bytes and section 2's table version stock. [doc]
@@ -129,10 +129,10 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
 - **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 - **A146** Do not take a lock with `tas` (or another read-modify-write bus cycle) on memory that the OS caches copyback; mask interrupts and use plain loads and stores instead (ColdFire). [hw]
-- **A147** While stock has the DSP paused (Octatrack USB DISK MODE, `0x460bb422` set), send the DSP nothing, no loads or withdrawals either, and wait a few frames after it ends. [untagged]
-- **A148** Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for. [untagged]
-- **A149** Before a pattern, Part or bank change starts an effect, check that the memory it starts in is free. [untagged]
-- **A150** Copy a track's sound by storage index, each index once, through a parameter that belongs to the track's own machine, filter type or pages (DT2/DN2). [doc] [hw]
+- **A147** While stock has the DSP paused (Octatrack USB DISK MODE, `0x460bb422` set), send the DSP nothing, no loads or withdrawals either, and wait a few frames after it ends. [?] [hw]
+- **A148** Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for. [hw]
+- **A149** Before a pattern, Part or bank change starts an effect, check that the memory it starts in is free. [emu] [hw]
+- **A150** Copy a track's sound by storage index, each index once, through a parameter that belongs to the track's own machine, filter type or pages (DT2/DN2). [doc] [hw] (not independently checked)
 
 ## 2. Rules that name the Octatrack (MKI, MKII)
 
@@ -180,7 +180,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **SB37** SAVE TO NEW reports FILE NOT FOUND for a project with no `.strd` files (Octatrack) (Octatrack, OS 1.40C; open in stock). Workaround: none needed; the new folder is complete. octabam's COPY PROJECT adds the sidecar files …
 - **SB38** Adding a row at END OF ARR. has no 256-row limit and writes past the arrangement (Octatrack) (Octatrack, OS 1.40C; open in stock). Workaround: stay below 256 rows; octabam's ARR ROW CAP adds the missing check. A saved 256-row …
 - **SB39** After a LOAD the arranger can stay "running" with nothing playing, and refuses every arrangement (Octatrack) (Octatrack MKI, OS 1.40C; open in stock). Workaround: Modwerk's Songbook calls the reset after a load.
-- **SB40** The stock DELAY reads 16 bytes past its own table (Octatrack) (Octatrack, OS 1.40C; open in stock). Workaround: a mod that places data right after that table should leave those bytes as they are.
+- **SB40** The stock DELAY reads the zero bytes behind its filter values, so they are not free (Octatrack) (Octatrack, OS 1.40C; open in stock). Workaround: leave the whole range `0x400d24d0-0x400d2ce0` as it is.
 - **SB42** A sample path longer than the card allows can lock the sample browser until a power cycle (Octatrack) (Octatrack, OS 1.40C; open in stock). Workaround: keep set, folder and file names short enough that every path stays within 259 …
 - **SB44** A retriggered track recorder leaves its old bank reading "recording" (Octatrack) (Octatrack MKII, OS 1.40C; stock behaviour, harmless on stock). Workaround: read only the selected bank's row (rule A102).
 - **SB46** The power-up check of the current Part fixes only one of its two copies (Octatrack) (Octatrack MKI/MKII, OS 1.40C; open in stock). Workaround: a mod that reads the Part from SRAM should clamp it to 0-3 itself.
@@ -209,7 +209,7 @@ Titles only. Full text in the full pack [octatrack.md](octatrack.md), or ask `ru
 - **I357** [data-loss] Songbook lost book 1 when stock saved book 2 over its slots and the module then overwrote the backup (Modwerk Songbook 0.2.4, Octatrack MKII). Fix: 0.2.5 writes nothing when no project is open; on a start on book 1 whose slots hold … Fix checked: emulator. Rules: A148.
 - **I5** [crash] EP0 data stages of a multiple of 64 bytes stall or freeze (stock USB driver). Fix: size replies a byte short, or clear ZLT when priming. Fix checked: none. Rules: A39.
 - **I28** [crash] A select value outside its count stalled the sequencer. Fix: stamp old projects' stored values after a layout change. Fix checked: none. Rules: E3,C9.
-- **I29** [crash] DSP scratch at `$84` and up hung the unit. Fix: stay inside the per-instance block. Fix checked: none. Rules: D11.
+- **I29** [crash] DSP scratch at `$84` and up hung the unit. Fix: keep state in the module's own block, `$00-$83`, or in the Y state table. Fix checked: none. Rules: D11.
 - **I30** [crash] Key events posted into stock's queues crashed the unit minutes later. Fix: feed the panel parser its own bytes instead. Fix checked: none. Rules: A50.
 - **I48** [crash] A menu table in a "free" zero run crashed the unit. Fix: larger code goes to a loader-copied area (octabam's loader stub at `0x4010fdf0`). Fix checked: none. Rules: D11,A43.
 - **I57** [crash] A demand-loader soak froze an Octatrack MKII. Fix: partial (one copy per load). Since 2026-12-22 DLCOPY copies 64 code words a frame and … Fix checked: open. Rules: A51,A29.

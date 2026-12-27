@@ -33,9 +33,9 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A22** Never touch an FPGA bitstream or its configuration path [doc]
 - **A23** "Success! Rebooting" is not proof. [doc] [hw]
 - **A24** Keep private card data above the MmcFs guard and above `0x800000`; [doc]
-- **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw]
+- **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw] (not independently checked)
 - **A26** Never publish in reply words 7-678 (DT2/DN2): they are audio. [doc] [hw]
-- **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw]
+- **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw] (not independently checked)
 - **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [hw]
 - **A29** Leave a trail the ColdFire can read when the DSP stops. [hw]
 - **A30** Keep the container under `0x200000` bytes and section 2's table version stock. [doc]
@@ -129,10 +129,10 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A144** Keep per-voice state that stock DSP routines touch every sample in L1, not DDR, until a unit has run it. [hw]
 - **A145** When a mod gives its own meaning to a byte stock already stores, accept only the mod's own value as ON, and test with projects saved on stock. [hw]
 - **A146** Do not take a lock with `tas` (or another read-modify-write bus cycle) on memory that the OS caches copyback; mask interrupts and use plain loads and stores instead (ColdFire). [hw]
-- **A147** While stock has the DSP paused (Octatrack USB DISK MODE, `0x460bb422` set), send the DSP nothing, no loads or withdrawals either, and wait a few frames after it ends. [untagged]
-- **A148** Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for. [untagged]
-- **A149** Before a pattern, Part or bank change starts an effect, check that the memory it starts in is free. [untagged]
-- **A150** Copy a track's sound by storage index, each index once, through a parameter that belongs to the track's own machine, filter type or pages (DT2/DN2). [doc] [hw]
+- **A147** While stock has the DSP paused (Octatrack USB DISK MODE, `0x460bb422` set), send the DSP nothing, no loads or withdrawals either, and wait a few frames after it ends. [?] [hw]
+- **A148** Before a mod replaces its backup of data stock also saves, check that the live copy is really the one the backup stands for. [hw]
+- **A149** Before a pattern, Part or bank change starts an effect, check that the memory it starts in is free. [emu] [hw]
+- **A150** Copy a track's sound by storage index, each index once, through a parameter that belongs to the track's own machine, filter type or pages (DT2/DN2). [doc] [hw] (not independently checked)
 
 ## 2. Rules that name the Digitakt II
 
@@ -150,7 +150,7 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 
 ## 3. Recovery and flashing
 
-- [hw] An update over USB was much slower in USB AUDIO/MIDI than in USB MIDI on one Digitakt II (one observation, cause unknown, stock not compared, H75). Until that is settled, USB MIDI is the better mode for sending an update. `[hw]` {own-findings-1227} (`flash-procedure#ddb2bf19`)
+- [hw] (not independently checked) An update over USB was much slower in USB AUDIO/MIDI than in USB MIDI on one Digitakt II (one observation, cause unknown, stock not compared, H75). Until that is settled, USB MIDI is the better mode for sending an update. `[hw]` {own-findings-1227} (`flash-procedure#ddb2bf19`)
 - [hw] Test your DIN interface before you need it. On a DT2, a generic "USB2.0-MIDI" cable adapter (VID 1a86, PID 752d) delivered nothing, while a controller's DIN out worked. Cheap cable adapters are known to drop or mangle long SysEx; a stock-OS dry run with your exact cable is the only proof. `[hw]` {dt2-lab-coldfire-fix} ([I44](https://github.com/70b185/Aggregat/blob/master/hardware/INCIDENTS.md#i44-recovery-used-on-a-digitakt-ii-after-a-crashing-build-a-cheap-cable-delivered-nothing)) (`recovery#73f47f95`)
 - [doc] Digitakt II OS 1.16 is no longer on Elektron's download page (author suggests asking Elektron support). Keep stock files you may need. `[doc]` {digitakt-ii-research} (`recovery#5a9efa40`)
 - [doc] Two upgrade paths: from within the OS (Transfer, DROP page, confirm with YES on the device; devices whose OS does not fully support Transfer are sent to the LEGACY OS UPGRADE page) and from the Startup Menu (device's MIDI port, not USB; hold FUNC while powering on; TRIG 4 = OS UPGRADE; Transfer in LEGACY OS UPGRADE mode). `[doc]` {elektron-dt2-notes} {elektron-dn2-notes} (`recovery#67684a45`)

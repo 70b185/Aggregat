@@ -402,6 +402,8 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **The stock value setter needs no open page:** the parameter object comes from the Project (a page's vtable slot 49 adds `view+0x68`); it clamps to the row's range and writes the live value only, never a p-lock, unless its record flag is set while LIVE RECORDING runs (see "Parameter writes" on this page). `[emu]`
 
 ## Parameter writes, live recording and lock rows (DN2 1.11/1.12, 2026-12-27) {own-findings-1227}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
 - **The fifth argument of the stock parameter setter `0x40037326` (object, parameter, value, track, record flag) decides whether live recording sees the change.** `[doc]` (static) {own-findings-1227}
 - **Ticks a step by track SCALE** are 3, 4, 6, 8, 12, 24 and 48; the table is at `0x401f6f18` on OS 1.12. `[doc]` (static) {own-findings-1227}
 - **The lock writer `0x4003ceee` (OS 1.12) walks 80 rows and returns 0 when none is free,** so check that a lock was stored. `[doc]` (static) {own-findings-1227}

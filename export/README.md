@@ -22,7 +22,7 @@ Query tools over the same database for agents: the MCP server in [`../mcp/`](../
 | `projects` | `data/projects.yml`, `state/repo_meta.json` | id, name, summary (one sentence that says what the project is), story (two to five sentences for musicians), highlights (JSON list), figures (JSON object), good_to_know, version_short and os_short (the short forms the pages show), author, kind, list, own_mods (JSON list, see the next table), made_by (names of a platform's own author), part_of (the platform it belongs to), packs (1 when the entry only offers other projects' mods as ready packs), devices, repo, license, status, base_os, version, last_activity, tested, tested_note (mods: unit / partly / emulator / not-stated, as the authors claim), notes, links, sources; from GitHub (`scripts/repo_meta.py`, refreshed daily): owner, created, pushed, stars, forks, language, gh_fork, gh_license (GitHub's licence detection, used only when `license` is empty) |
 | `relations` | `relations:` in projects.yml | project, type, target, evidence |
 | `own_mods` | `own_mods:` in projects.yml, `state/own_mods.json` | platform (project id), name, author, devices, version, path, tested, note, origin, access (`beta` when the mod is only offered to signed-up testers, else empty), what, role (`helper` for a core or shared module that does nothing on its own), own_entry (1 when `origin` is this very mod), updated (day its folder last changed) and published (day its folder first appeared in the platform's public repo), both from `state/own_mods.json`: mods a loader or platform ships itself, without an entry of their own |
-| `rules` | `hardware/AGENT-RULES.md` | id (A1, B7...), section, title, text, evidence, sources, devices |
+| `rules` | `hardware/AGENT-RULES.md` | id (A1, B7...), section, title, text, evidence, sources, devices, basis |
 | `sources` | `hardware/SOURCES.md` | key, what, url |
 | `conflicts` | `hardware/CONFLICTS.md` | id (O1.., S1..), status, topic, a, b, details, devices |
 | `incidents` | `hardware/INCIDENTS.md` | id (I1..), group (stock, mod, emulator-or-tool, recovery-or-link), title, unit, seen, cause, cause_found_by, fix, status, fix_checked (unit / emulator / source / not-stated / open / none: where the fix was last shown to work), severity (no-boot / data-loss / crash / audio / function / none: the worst thing it did to a unit, as we read it), evidence, sources, rules, fact_file, devices |
@@ -39,6 +39,9 @@ Query tools over the same database for agents: the MCP server in [`../mcp/`](../
 | `hypotheses` | `hardware/HYPOTHESES.md` | id (H1..), goals, inference, derived_from, devices, test, kind (stock/probe/build), status |
 | `research_links` | goal columns of both | item (T/H id), goal, via |
 | `participants` | `research/PARTICIPANTS.md` | project, repo |
+
+`basis` (rules, facts, incidents, stock_bugs) says what a statement rests on: `public` (at least one source a reader can
+open), `private` (only the maintainer's unpublished notes: not independently checked) or `none` (no source key).
 
 A fact is one top-level bullet (with its continuation lines). `evidence` is the tag in the
 bullet (`hw`, `emu`, `doc`, `?`); without one, the tag in the section's lead paragraph, its

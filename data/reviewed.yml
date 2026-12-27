@@ -1,0 +1,22 @@
+# Pairs that scripts/contradictions.py reports and that a reader found to be right on both sides.
+# ids: the item ids as state/CONTRADICTIONS.md prints them; three or more ids settle every pair among them. A fact's id
+# changes with its text, so an edited fact is asked about again. note: why both are right. date: when it was read.
+pairs:
+  - ids: ["digitone-2#a5c4ac1c", "digitone-2#b9cf5340", "digitone-2-internals#92dd8e5e", "digitone-2-internals#d9999dc8"]
+    date: 2026-12-27
+    note: Stock leaves the SRAM tail alone; the mod Wishes uses it. RAM-TENANCY.md lists that use.
+  - ids: ["digitone-2-os111-reference#5171ef65", "memory-maps#7046340b", "RAM-TENANCY digitone-2 0x466c0000"]
+    date: 2026-12-27
+    note: The first one quotes the skill's claim and says in the same sentence that its bottom end is wrong (S17).
+  - ids: ["octatrack#0d7d1a9c", "octatrack#4526d9ad", "memory-maps#31cc8c22"]
+    date: 2026-12-27
+    note: Since 2026-12-27 all three say that the DELAY table's zero end is in use.
+  - ids: ["syntakt#c6615b71", "syntakt#1ce523e8", "syntakt#51a4357b"]
+    date: 2026-12-27
+    note: Two processors. The first is the main processor's RAM, the other two are the voice CPU's own.
+  - ids: ["analog-rytm#e7e99172", "analog-rytm#5a9c3b12"]
+    date: 2026-12-27
+    note: 0x4013f1c8 is the routine (OS 1.73), 0x40120f0a the place in the audio interrupt just after the call (1.74).
+  - ids: ["digitakt-2#7eb16029", "digitakt-2#d00078d7"]
+    date: 2026-12-27
+    note: 0x4011e150 is the routine, 0x4020afb8 the table of key names.

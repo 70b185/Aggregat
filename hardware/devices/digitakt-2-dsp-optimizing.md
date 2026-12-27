@@ -131,4 +131,6 @@ Instruction counts come from the listings, with no stalls modelled. Use them as 
 - **digikit's emulator is not repeatable at the host-command level** (spike 2026-12-05, not merged): the controller takes a host command between 250k-instruction chunks, so where it lands depends on wall time; only inputs scheduled at an instruction count are exact. Two runs of the same test differed in the ColdFire-to-SHARC (DSPI) frames by frame 54. The link carries one 2,748-byte frame per 32-sample block, about 1,500 a second, 4.19 MB raw per emulated second (about 36 KB gzipped). In a coupled run the ColdFire waits on the SHARC reply in only 15-16 % of frame wall time, yet a run without the SHARC is 2-5x faster per test; the rest is likely contention and per-frame work on the ColdFire thread. Write emulator tests that need exact timing with scheduled inputs. `[emu]` {digikit-1206}
 
 ## The stock DSP computes silent voices (stock OS 1.17, digikit's emulator, reported 2026-12-27) {own-findings-1227}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
 - **With nothing playing, stock runs 206,480 instructions a block, and about 17,100 of them can be skipped with bit-identical output.** The places: `0x1cb426`, `0x1cddbe`, `0x1cdefb`, `0x1cdbef` and `0x1ccc00`. These are instructions, not cycles (C10). `[emu]` {own-findings-1227}

@@ -1,0 +1,48 @@
+# Claims that were wrong and must not come back. scripts/validate.py reads every sentence of the hand-written files
+# (hardware/, research/, docs/, data/projects.yml) and stops when a sentence matches `pattern` and does not itself say
+# that the claim is wrong (words such as wrong, not free, in use, earlier, older, corrected, or a conflict id like S6).
+# hardware/CONFLICTS.md and hardware/AUDIT.md are left out: they quote the wrong value on purpose.
+#
+# Add an entry when a corrected claim could brick a unit or lose data, or when several projects still repeat it, and
+# only when a pattern can name it exactly. Backticks are removed before the search; upper and lower case are the same.
+corrections:
+  - id: reply-words-free
+    date: 2026-12-27
+    wrong: DSP reply words 670-676 are free for mod data on the Digitakt II.
+    right: Words 7-678 are audio; no reply word is known to be free on the Digitakt II (rule A26, conflict S6).
+    pattern: 'words? 67\d(\s*(-|to)\s*67\d)?\b[^.|]{0,80}\b(free|untouched|usable|safe)\b'
+  - id: octatrack-delay-table-free
+    date: 2026-12-27
+    wrong: The zero bytes 0x400d24d0-0x400d2ce0 of the Octatrack OS are free space.
+    right: The stock DELAY reads all of them as the zero end of its filter table (stock bug SB40).
+    pattern: '0x400d24[de]0\W{1,8}0x400d2c[de][0f]\b[^.|]{0,60}\b(is|are|stays?|as) (free|unused|empty)\b'
+  - id: dn2-111-ram-free
+    date: 2026-11-04
+    wrong: 0x46700000-0x46900000 is unused by stock on the Digitone II, OS 1.11.
+    right: The MMC bounce buffer reaches 0x46701300 (conflict S17).
+    pattern: '0x46700000\W{1,8}0x46900000[^.|]{0,60}\b(unused|free)\b'
+  - id: dn2-112-heap
+    date: 2026-11-14
+    wrong: The firmware heap of Digitone II OS 1.12 is at 0x4464abf0.
+    right: That is OS 1.11; on 1.12 it is at 0x4464bbf0 (conflict S22).
+    pattern: '(\b1\.12\b.{0,40}\b(heap|arena)\b|\b(heap|arena)\b.{0,40}\b1\.12\b)[^.|]{0,40}0x4464abf0\b'
+  - id: syntakt-ram-above-bss
+    date: 2026-11-02
+    wrong: Syntakt RAM above the BSS, around 0x47000000, is free for mod code.
+    right: Sample loading overwrites 0x45565490-0x48000000; reserve a heap block at boot (conflict S13).
+    pattern: 'syntakt[^.|]{0,80}0x47000000[^.|]{0,60}\b(is|are) (free|unused)\b'
+  - id: dt1-device-byte
+    date: 2026-11-02
+    wrong: The Digitakt mk1's SysEx device byte is 0x14.
+    right: It is 0x0A; 0x14 is the Digitakt II (conflict S14).
+    pattern: '(\bDT1\b|digitakt mk1|digitakt mki\b)[^.|]{0,60}\bdevice (byte|id)\b[^.|]{0,20}0x14\b'
+  - id: sharc-975-mhz
+    date: 2026-11-01
+    wrong: The SHARC of the Digitakt II and Digitone II runs at about 975 MHz, 650k cycles per block.
+    right: 1.000 GHz and 666,667 cycles per block (conflict S1).
+    pattern: '\b97[05] ?MHz\b|\b650k cycles\b'
+  - id: dt2-ddr-64
+    date: 2026-11-01
+    wrong: The Digitakt II has 64 MiB of DDR.
+    right: 128 MiB (conflict S2).
+    pattern: '(\bDT2\b|digitakt ii\b)[^.|]{0,40}\b64 Mi?B\b[^.|]{0,20}\bDDR|\bDDR[^.|]{0,20}\b64 Mi?B\b[^.|]{0,40}(\bDT2\b|digitakt ii\b)'

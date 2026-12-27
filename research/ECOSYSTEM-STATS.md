@@ -75,9 +75,9 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [digikit](../p/digikit/) | I53 I181 I351 | I114 I265 | - |
 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | - | - | I68 I286 I287 |
 | [DN2 WISHES](../p/dn2-wishes/) | I294 I355 | - | I293 |
+| [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I18 I94 |
 | [Sidecar / Expander: Rytm mods](../p/sidecar-mods/) | I111 I195 I251 | - | - |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) | I52 | I51 | - |
-| [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I94 |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) | I162 I277 | - | - |
 | [MULTI-SAMPLER (Octatrack multisampler)](../p/multi-sampler/) | - | I262 | I313 |
 | [trig-seedr](../p/trig-seedr/) | - | I112 I126 | - |
@@ -96,7 +96,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [Sidecar / Expander](../p/sidecar-expander/) | - | I210 | - |
 | [telos (elekloader OS)](../p/telos/) | - | I117 | - |
 
-Waiting, but citing no catalogued repository: I18, I136, I362, I363.
+Waiting, but citing no catalogued repository: I136, I362, I363.
 
 ## Who the knowledge comes from
 
@@ -105,7 +105,7 @@ Projects whose sources are cited by the most of the 364 incidents (one incident 
 | project | incidents citing it | share |
 |---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 106 | 29 % |
-| [octabam](../p/octabam/) | 40 | 11 % |
+| [octabam](../p/octabam/) | 43 | 12 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 28 | 8 % |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 27 | 7 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 21 | 6 % |
@@ -119,7 +119,7 @@ Platforms that mods are built for (`mod_for` relations), with the incidents that
 |---|---|---|
 | [elekloader](../p/elekloader/) | 116 | 3 |
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 14 | 106 |
-| [octabam](../p/octabam/) | 12 | 40 |
+| [octabam](../p/octabam/) | 12 | 43 |
 | [Cycles Engines](../p/cycles-engines/) | 4 | 0 |
 | [Sidecar / Expander](../p/sidecar-expander/) | 4 | 1 |
 | [MDX](../p/mdx/) | 3 | 0 |
@@ -175,4 +175,9 @@ GitHub stars over all entries: 5351; the ten most starred hold 47 %, 129 entries
 
 ## Audit
 
-Items read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md), a random sample each week): 45 so far, the last on 2026-12-21. Confirmed 38, differs 6, source gone 0, could not be checked 1. Of the 44 that could be compared, 86 % matched their source. 30 were facts, 15 incidents. A small sample: read it as a spot check, not as a rate for the whole collection.
+Statements read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md)): 68 so far, the last on 2026-12-27 (facts 30, incidents 21, rules 16, stock bugs 1).
+
+- **Drawn at random:** 45 read: confirmed 38, differs 6, source gone 0, could not be checked 1. Of the 44 that could be compared, 86 % matched their source. A small sample: read it as a spot check, not as a rate for the whole collection.
+- **Picked because a script or a risk pointed at them:** 23 read: confirmed 17, differs 2, source gone 0, could not be checked 4. Of the 19 that could be compared, 89 % matched their source.
+- **Not independently checked** (only the maintainer's unpublished notes): 3 rules, 5 incidents and 79 facts; they are marked wherever they appear.
+- What the scripts found: [SOURCE-CHECK.md](../state/SOURCE-CHECK.md) and [CONTRADICTIONS.md](../state/CONTRADICTIONS.md).

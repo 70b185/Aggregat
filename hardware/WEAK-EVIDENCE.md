@@ -21,7 +21,7 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 - [L24](../hardware/common/dt2-dn2-sharc-crosscheck.md#L24) [untagged] The IIR0 and FIR0 accelerators compute in a different order from the hardware reference (IIR0 output from stored word 5, FIR0 sums added in pairs, INIDX/OUTIDX written the other way round in ACM). Read on a DN2; ... `dt2-dn2-sharc-crosscheck#656cf65b`
 - [L30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) [untagged] Free L2: DT2 problems start past `0x200f5a74` on a unit, although the static map shows free space up to `0x200fa000`. DN2: usable `0x20088400-0x200b0000` per the DN2 skill, and one block in L2 stopped a unit from ... `dt2-dn2-sharc-crosscheck#9f35571b`
 - [L31](../hardware/common/dt2-dn2-sharc-crosscheck.md#L31) [untagged] Code in L2 "dead" stock FX spots stopped a DN2 at random moments (Digiwerk SC01); no DT2 test of the same idea. {dn2-cfw-roadmap} `dt2-dn2-sharc-crosscheck#82711870`
-- [L32](../hardware/common/dt2-dn2-sharc-crosscheck.md#L32) [untagged] Per-sample stores into a stock DDR output buffer crashed a DT2; render into L2 and copy once. No DN2 test. {own-dt2-notes} `dt2-dn2-sharc-crosscheck#592604ca`
+- [L32](../hardware/common/dt2-dn2-sharc-crosscheck.md#L32) [untagged] (not independently checked) Per-sample stores into a stock DDR output buffer crashed a DT2; render into L2 and copy once. No DN2 test. {own-dt2-notes} `dt2-dn2-sharc-crosscheck#592604ca`
 - [L33](../hardware/common/dt2-dn2-sharc-crosscheck.md#L33) [untagged] The FreeRTOS layout (idle task, unused priorities 2-4 and 6) was measured on the DT2. The DN2 image has the same FreeRTOS files, but the addresses must be re-found. {own-dt2-notes} {digikit-sharcmap} `dt2-dn2-sharc-crosscheck#405370ac`
 - [L36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) [untagged] DSP DDR: on the DN2, `0x80531000-0xa0000000` (~507 MB) was never written in a fill-and-scan test on a unit. On the DT2 that range is the sample pool: its window runs from `0x8422b9c8` to `0x9d22b9c8`. Do not carry ... `dt2-dn2-sharc-crosscheck#d9996a44`
 - [L37](../hardware/common/dt2-dn2-sharc-crosscheck.md#L37) [untagged] How stock spends the block: the DN2 engine renders every voice every block (~63-65 % flat by dnfw's idle-task method, a held voice adds ~8k cycles; elekloader reads ~80 %, conflict O15). The DT2 engine scales with ... `dt2-dn2-sharc-crosscheck#e006a529`
@@ -131,7 +131,7 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 - [L33](../hardware/devices/analog-heat.md#L33) [untagged] Elektroid (sample/SysEx manager) lists Analog Heat MKI, MKII and +FX. Overwitch (Overbridge audio on Linux) lists Analog Heat, MKII and +FX. {elektroid} {overwitch} `analog-heat#6343a0a9`
 - [L34](../hardware/devices/analog-heat.md#L34) [untagged] screendump lists Analog Heat as known but not implemented. {screendump} `analog-heat#13800af5`
 - [L35](../hardware/devices/analog-heat.md#L35) [untagged] Neither the Lapin list nor altstrument.org carries a firmware entry for any Analog Heat. `analog-heat#c060e8fd`
-- [L83](../hardware/devices/analog-heat.md#L83) [?] Context: there is still no public Heat +FX firmware research, and Elektron ended firmware-mod discussion on Elektronauts on 2026-09-23. The owner has paused further firmware-internals work. Update 2026-11-03: a first ... `analog-heat#7e3e9656`
+- [L83](../hardware/devices/analog-heat.md#L83) [?] (not independently checked) Context: there is still no public Heat +FX firmware research, and Elektron ended firmware-mod discussion on Elektronauts on 2026-09-23. The owner has paused further firmware-internals work. Update 2026-11-03: a first ... `analog-heat#7e3e9656`
 
 ## [hardware/devices/analog-rytm.md](../hardware/devices/analog-rytm.md) (8)
 
@@ -165,15 +165,15 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 
 - [L51](../hardware/devices/digitakt-2-sharc-measured.md#L51) [untagged] Samples go to the DSP over link port 0 (LP0_CTL `0x30FFE000`; SEC sources 81/82/168), not over the frame link. LP1 is unused. One transfer is 0x401 words: a tag and 1,024 payload words. Tag `0xFFFFFFFF` means a slot ... `digitakt-2-sharc-measured#b5c49fef`
 - [L56](../hardware/devices/digitakt-2-sharc-measured.md#L56) [untagged] Slot table: 0x14-byte records at DM `0x257810 + slot*0x14` (start L/R relative to the pool, length, ...), at most 0x401 slots. `digitakt-2-sharc-measured#e0bedf06`
-- [L69](../hardware/devices/digitakt-2-sharc-measured.md#L69) [untagged] No integer `/` or `%` where the operand can be 0 (`___umod32` runs LCNTR = 32 - leftz(x); 0 means a hang). `digitakt-2-sharc-measured#b467f060`
-- [L70](../hardware/devices/digitakt-2-sharc-measured.md#L70) [untagged] No loops with early exit (`break`/`return`): they become DO loops left by a jump. `digitakt-2-sharc-measured#2e16691e`
-- [L71](../hardware/devices/digitakt-2-sharc-measured.md#L71) [untagged] `int more = a < b; while (more)` compiled into an endless loop. Write a counted `for` with an `if` body. `digitakt-2-sharc-measured#233eec88`
-- [L72](../hardware/devices/digitakt-2-sharc-measured.md#L72) [untagged] Large initialised `static const float` tables arrive as garbage, so compute them at run time. Complex float expressions passed as arguments lost terms. `static int a = 1, b;` lost `b`. Keep compound conditions ... `digitakt-2-sharc-measured#403727cc`
-- [L73](../hardware/devices/digitakt-2-sharc-measured.md#L73) [untagged] selas: multifunction (MUL+ALU) and dual-load forms are encoded wrongly; `Ia = MODIFY(Ib, ..)` becomes `Ib = ..`; system registers (MODE1, LCNTR, EMUCLK) moved in 48-bit form are wrong, so use compressed code. ... `digitakt-2-sharc-measured#2d8f9647`
-- [L74](../hardware/devices/digitakt-2-sharc-measured.md#L74) [untagged] selcc treats R3, R5-R7 as scratch where the ADI ABI preserves them: save them at the bridge. `digitakt-2-sharc-measured#77aea11f`
-- [L75](../hardware/devices/digitakt-2-sharc-measured.md#L75) [untagged] A selcc peephole bug (frame-reload forwarding clobbering the reload register) was patched locally. The patch also added a `SELCC_SAFE=1` switch that skips the post-allocation peepholes. If code misbehaves only when ... `digitakt-2-sharc-measured#ed4396dd`
-- [L76](../hardware/devices/digitakt-2-sharc-measured.md#L76) [untagged] DAG registers moved via the same DAG's addressing hang the unit; move them through R registers. Same rule as the DN2 skill. `digitakt-2-sharc-measured#aac4adde`
-- [L81](../hardware/devices/digitakt-2-sharc-measured.md#L81) [untagged] Load display build: show peak cycles per call on the playhead. This is the only figure that includes real DDR stalls without a probe. `digitakt-2-sharc-measured#aa8d9525`
+- [L69](../hardware/devices/digitakt-2-sharc-measured.md#L69) [untagged] (not independently checked) No integer `/` or `%` where the operand can be 0 (`___umod32` runs LCNTR = 32 - leftz(x); 0 means a hang). `digitakt-2-sharc-measured#b467f060`
+- [L70](../hardware/devices/digitakt-2-sharc-measured.md#L70) [untagged] (not independently checked) No loops with early exit (`break`/`return`): they become DO loops left by a jump. `digitakt-2-sharc-measured#2e16691e`
+- [L71](../hardware/devices/digitakt-2-sharc-measured.md#L71) [untagged] (not independently checked) `int more = a < b; while (more)` compiled into an endless loop. Write a counted `for` with an `if` body. `digitakt-2-sharc-measured#233eec88`
+- [L72](../hardware/devices/digitakt-2-sharc-measured.md#L72) [untagged] (not independently checked) Large initialised `static const float` tables arrive as garbage, so compute them at run time. Complex float expressions passed as arguments lost terms. `static int a = 1, b;` lost `b`. Keep compound conditions ... `digitakt-2-sharc-measured#403727cc`
+- [L73](../hardware/devices/digitakt-2-sharc-measured.md#L73) [untagged] (not independently checked) selas: multifunction (MUL+ALU) and dual-load forms are encoded wrongly; `Ia = MODIFY(Ib, ..)` becomes `Ib = ..`; system registers (MODE1, LCNTR, EMUCLK) moved in 48-bit form are wrong, so use compressed code. ... `digitakt-2-sharc-measured#2d8f9647`
+- [L74](../hardware/devices/digitakt-2-sharc-measured.md#L74) [untagged] (not independently checked) selcc treats R3, R5-R7 as scratch where the ADI ABI preserves them: save them at the bridge. `digitakt-2-sharc-measured#77aea11f`
+- [L75](../hardware/devices/digitakt-2-sharc-measured.md#L75) [untagged] (not independently checked) A selcc peephole bug (frame-reload forwarding clobbering the reload register) was patched locally. The patch also added a `SELCC_SAFE=1` switch that skips the post-allocation peepholes. If code misbehaves only when ... `digitakt-2-sharc-measured#ed4396dd`
+- [L76](../hardware/devices/digitakt-2-sharc-measured.md#L76) [untagged] (not independently checked) DAG registers moved via the same DAG's addressing hang the unit; move them through R registers. Same rule as the DN2 skill. `digitakt-2-sharc-measured#aac4adde`
+- [L81](../hardware/devices/digitakt-2-sharc-measured.md#L81) [untagged] (not independently checked) Load display build: show peak cycles per call on the playhead. This is the only figure that includes real DDR stalls without a probe. `digitakt-2-sharc-measured#aa8d9525`
 
 ## [hardware/devices/digitakt-2.md](../hardware/devices/digitakt-2.md) (11)
 
@@ -297,3 +297,10 @@ Data checked 2026-12-27, research snapshot `d48687c52a0e`.
 - [L497](../hardware/devices/syntakt.md#L497) [untagged] Free executable storage on CPU #2: unresolved (machine-45 research). `syntakt#2a55c1d3`
 - [L498](../hardware/devices/syntakt.md#L498) [untagged] OS 1.42 addresses: all mod projects target 1.41 (SY FM4 targets 1.40A). digikit's 1.42 dry run (2026-11-18) hits 81 of 106 ColdFire anchor rules; the earlier "27 of 172" was withdrawn. `syntakt#c505639a`
 - [L499](../hardware/devices/syntakt.md#L499) [untagged] The FPGA's role. (Section 8 is now known to be the shared ARM image found on other devices, not a second FPGA: CONFLICTS S15.) `syntakt#77ff85c6`
+
+## Tagged, but without a source key (2)
+
+These carry an evidence tag and do not say where it comes from. Add the `{source-key}`.
+
+- [devices/analog-heat.md:20](../hardware/devices/analog-heat.md#L20) [doc] Check 2026-11-05: +FX OS 1.02 is still the newest (release-notes page last updated 2024-10-16); Modwerk still lists the Heat as "open: no public firmware ... `analog-heat#e8a1289f`
+- [devices/digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) [doc] digikit's patchkit (used by digitakt-ii-research's All-in-One and dt2-machine-lab), elekloader's core-dt2 (used by digitakt2-perform) and the hand-placed ... `digitakt-2#c6300eb6`

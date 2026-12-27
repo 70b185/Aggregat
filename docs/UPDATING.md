@@ -90,9 +90,25 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   Give each row in `own_mods` the `author` its manifest names; a row without one counts as the platform author's. Do not rank platforms by a count, in the lists or
   in a post: the counts follow how a project is organised, not what it can do. Fill `brings` only from what a source
   states.
-- **Audit, once a week:** `python3 scripts/audit_sample.py` draws 10 facts and 5 incidents. Read each against the
-  source it cites and add a row to [`hardware/AUDIT.md`](../hardware/AUDIT.md) (the file says how); correct what
-  differs in the same change. The totals show in `research/ECOSYSTEM-STATS.md`.
+- **New statements, every update run, after `rebuild.py` and before the commit:** `python3 scripts/check_sources.py --new`
+  looks up every address, number and name you just wrote in the source you cite (under a minute, a few lines of output).
+  An address it does not find is a typing error, the wrong source key or a value of your own: correct it or say in the
+  text where the value comes from.
+- **Every correction:** `python3 scripts/find_places.py ITEM` before the edit, `python3 scripts/find_places.py --diff` after
+  it. Both list the other places that carry the same address, figure or claim; correct them in the same commit. If the wrong
+  claim could brick a unit or lose data, or several projects still repeat it, add it to
+  [`data/corrections.yml`](../data/corrections.yml): `validate.py` then refuses it when it comes back.
+- **Contradictions, every update run:** [`state/CONTRADICTIONS.md`](../state/CONTRADICTIONS.md) is normally empty. A pair in it
+  means that one of the two is wrong, or that both are right and the reason belongs into
+  [`data/reviewed.yml`](../data/reviewed.yml).
+- **A source nobody else can open** (a row in `hardware/SOURCES.md` whose URL is `-`): a rule or an incident that rests only
+  on such keys ends with "(not independently checked)". The database, the context packs, the MCP server and the website add
+  the note to facts by themselves (column `basis`).
+- **Source check, once a week, by the Action `check-sources.yml`:** it compares all statements with their GitHub sources and
+  writes [`state/SOURCE-CHECK.md`](../state/SOURCE-CHECK.md). Nothing to do in a daily run; the audit takes its lines first.
+- **Audit, once a week:** `python3 scripts/audit_sample.py --passages` prints 15 statements, the riskiest first, with the
+  passages of their sources. Compare, add a row each to [`hardware/AUDIT.md`](../hardware/AUDIT.md) (the file says how) and
+  correct what differs, everywhere, in the same change. The totals show in `research/ECOSYSTEM-STATS.md`.
 
 ## Stock OS register (`data/stock-os.yml`)
 - **A project changes the OS it needs** (a diff names a new version, a builder refuses another file): update its `support` row (`os`, newest first). If it existed before the release and now takes the newest OS, add `ported` with the date of the first commit that supports it and that commit in `evidence`. A new mod that needs a particular stock file gets a row too.

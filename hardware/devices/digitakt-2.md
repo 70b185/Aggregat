@@ -490,12 +490,16 @@ Read once, not checked by a second reader.
 - **Operator new returns 0 when the buddy heap has no block of the size;** it traps only for a request of 0 bytes. A mod that allocates a view buffer must check for 0. `[doc]`
 
 ## USB audio with 42 channels, USB levels and a slow OS update (DT2 1.17, 2026-12-27) {own-findings-1227}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
 - **42 capture channels ran on a Digitakt II for 12 minutes (2026-12-26)** into an Android tablet with its own USB driver, and 0 dropouts were counted. Only two tracks carried sound. A full pattern, a long run, macOS, iPadOS and Windows are open. A private build; the method is that of naturarum's usb-multi 0.4 for the Digitone II. `[hw]` {own-findings-1227} {dn2-usb-multi}
 - **Clamp the packet size of a USB audio sender to 5-7 frames** instead of trusting stock's rate measurement: it keeps only 13 bits. `[doc]` (static) {own-findings-1227} A public review of the Digitone II sender: {dn2mk2-usb-review}.
 - **An OS update was sent much more slowly in USB AUDIO/MIDI than in USB MIDI.** One observation on a unit; the cause is not known and stock was not compared (H75). `[hw]` {own-findings-1227}
 - **Levels of stock USB audio, 1 kHz at 0 dBFS on track 1:** USB OUT gives -19.6 dBFS post fader and -13.4 dBFS pre fader. What comes back from the computer leaves the unit 19.3 dB below its own main at USB TO MAIN 0, and 1.3 dB below at +18. Stock OS 1.17 with the real DSP code in digikit's emulator, not measured on a unit. `[emu]` {own-findings-1227}
 
 ## Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) {own-findings-1227}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
 - **The fifth argument of the stock parameter setter (object, parameter, value, track, record flag) decides whether live recording sees the change:** DT2 `0x4003b570`, DN2 `0x40037326`. `[doc]` (static) {own-findings-1227}
 - **Stock LIVE RECORDING takes no pitch bend, aftertouch, mod wheel or breath.** `[emu]` {own-findings-1227}
 - **Ticks a step by track SCALE** are 3, 4, 6, 8, 12, 24 and 48; the table is at DT2 1.17 `0x4020e28c` and DN2 1.12 `0x401f6f18`. `[doc]` (static) {own-findings-1227}

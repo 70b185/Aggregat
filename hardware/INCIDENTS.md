@@ -30,7 +30,8 @@ reading, not the project's word; the same fault can be worse on another unit.
 
 Evidence levels as everywhere: `[hw]` seen on a unit, `[emu]` emulator, `[doc]` a project's own statement. "Cause
 found by" says whether the cause was measured on the unit, read statically from the code, shown in an emulator, or is
-unknown. Source keys `{â€¦}` resolve in [SOURCES.md](SOURCES.md). The website and `export/aggregat.sqlite` (table
+unknown. Source keys `{â€¦}` resolve in [SOURCES.md](SOURCES.md); "(not independently checked)" marks an incident known only
+from unpublished notes. The website and `export/aggregat.sqlite` (table
 `incidents`) carry the same list.
 
 Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â·
@@ -144,7 +145,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** behaviour of the host side.
 - **Fix checked:** none
 - **Severity:** function
-- **Evidence:** `[hw]`
+- **Evidence:** `[hw]` {dnx-known-issues} {dn2-midirpc}
 - **Rule:** F7
 - **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)
 
@@ -326,7 +327,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** fixed.
 - **Fix checked:** not-stated
 - **Severity:** crash
-- **Evidence:** `[hw]` {own-dt2-notes}
+- **Evidence:** `[hw]` {own-dt2-notes} (not independently checked)
 - **Rule:** A52
 - **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
 
@@ -338,7 +339,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** open conflict.
 - **Fix checked:** open
 - **Severity:** no-boot
-- **Evidence:** `[hw]` (report)
+- **Evidence:** `[hw]` (report, a comment in the capicola builder that dt2-machine-lab carries) {dt2-lab-capicola}
 - **Rule:** A43
 - **Fact:** [common/memory-maps.md](common/memory-maps.md)
 
@@ -458,19 +459,19 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** rule.
 - **Fix checked:** none
 - **Severity:** crash
-- **Evidence:** `[hw]`
+- **Evidence:** `[hw]` {octabam-stamp-1227}
 - **Rule:** E3, C9
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
 ### I29. DSP scratch at `$84` and up hung the unit
 - **Unit:** Octatrack (DSP56300)
-- **Seen:** hang.
-- **Cause:** r7 scratch `$00-$83` is the per-instance block; above it belongs to others.
-- **Fix:** stay inside the per-instance block.
+- **Seen:** octabam's BusDelay kept its write address and glide state at `$84-$88`; on a track with a sample playing the unit hung.
+- **Cause:** `$84-$8a` holds stock's own state of that track between two calls. Scratch inside one call is fine there; anything a mod keeps from call to call is not.
+- **Fix:** keep state in the module's own block, `$00-$83`, or in the Y state table.
 - **Status:** rule.
 - **Fix checked:** none
 - **Severity:** crash
-- **Evidence:** `[hw]`
+- **Evidence:** `[hw]` {octabam-traps} {octabam-delay-1227}
 - **Rule:** D11
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -548,13 +549,13 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 
 ### I48. A menu table in a "free" zero run crashed the unit
 - **Unit:** Octatrack
-- **Seen:** crash.
+- **Seen:** crash: `VEC:03` in the menu draw loop.
 - **Cause:** the 15 KB zero run at `0x401087e4` lies in the PROJECT subsystem's RAM (the zero region above `0x400d8000`).
 - **Fix:** larger code goes to a loader-copied area (octabam's loader stub at `0x4010fdf0`).
 - **Status:** rule.
 - **Fix checked:** none
 - **Severity:** crash
-- **Evidence:** `[hw]`
+- **Evidence:** `[hw]` (octalab, as octabam reports it) {octabam-delay-1227}
 - **Rule:** D11, A43
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -3660,7 +3661,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** unit
 - **Note:** no long run of the fixed build yet.
 - **Severity:** no-boot
-- **Evidence:** `[hw]` (symptom, next build) / `[?]` (cause) {own-findings-1227}
+- **Evidence:** `[hw]` (symptom, next build) / `[?]` (cause) {own-findings-1227} (not independently checked)
 - **Rule:** A45, C4
 
 ### I363. MIDI routing was dead after a machine change set at the start (private MPE module on digikit's runtime, Digitakt II)
@@ -3671,7 +3672,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** worked around; the cause is open
 - **Fix checked:** open
 - **Severity:** function
-- **Evidence:** `[hw]` (symptom, later run) / `[?]` (cause) {own-findings-1227}
+- **Evidence:** `[hw]` (symptom, later run) / `[?]` (cause) {own-findings-1227} (not independently checked)
 - **Rule:** C4, C11
 
 ### I364. Linked parameters jumped back, because several parameters share one storage index (private MPE module, Digitakt II)
@@ -3682,7 +3683,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** fixed; the unit's owner reports that it runs clean
 - **Fix checked:** unit
 - **Severity:** function
-- **Evidence:** `[hw]` (symptom, fix) / `[doc]` (static, cause) / `[emu]` (log) {own-findings-1227}
+- **Evidence:** `[hw]` (symptom, fix) / `[doc]` (static, cause) / `[emu]` (log) {own-findings-1227} (not independently checked)
 - **Rule:** A150
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#parameter-writes-lock-rows-and-shared-storage-indexes-dt2-117-dn2-111112-2026-12-27-own-findings-1227)
 
@@ -4103,7 +4104,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Status:** fixed
 - **Fix checked:** source
 - **Severity:** none
-- **Evidence:** `[doc]` (static, review) {own-findings-1227}
+- **Evidence:** `[doc]` (static, review) {own-findings-1227} (not independently checked)
 - **Rule:** D2
 
 ## R. Recovery and transfer links

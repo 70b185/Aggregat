@@ -22,6 +22,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Check content against its sources by script, audit the riskiest first (#63)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/7ce6ffcc5607612613713dad0ddd21b5ac296e91"/>
+    <id>https://70b185.github.io/Aggregat/#commit-7ce6ffcc5607</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Hardware facts from the 2026-12-27 run, after PR 62</title>
     <link href="https://github.com/70b185/Aggregat/commit/6aa3cf20bf231134911431a24e08c6af444ddc58"/>
     <id>https://70b185.github.io/Aggregat/#commit-6aa3cf20bf23</id>
@@ -445,13 +452,5 @@
     <updated>2026-12-13T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Python tool that converts Digitakt pattern SysEx dumps into Syntakt patterns and sends them to the unit.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Digitakt sound bank builder (digitakt_sfm) (Tool, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitakt-sfm"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitakt-sfm</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Python scripts that turn drum-kit WAVs into named, tagged Digitakt Sounds (.dtsnd) and print a kit map.</summary>
   </entry>
 </feed>

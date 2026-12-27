@@ -2,7 +2,7 @@
 
 # Model:Samples
 
-Data last verified: 2026-12-26
+Data last verified: 2026-12-27
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
@@ -27,6 +27,7 @@ Data last verified: 2026-12-26
 | **ms-multi-output** (Scott Metoyer) | mod | - | 1.13 | - | - | [repo](https://github.com/scottmetoyer/ms-multi-output) |
 | **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
+| **Model-Samples-mods** (kingof9x) | mod | unverified entry | - | - | - | [repo](https://github.com/kingof9x/Model-Samples-mods) |
 
 ## Details
 
@@ -537,5 +538,19 @@ _Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
 Found in the altstrument data folder (2026-12-07). A paid, closed-source macOS audio editor and sample manager: records a Digitakt or Analog Rytm over Overbridge into one multichannel file, slices on transients, and with its Pro add-on writes copies of samples in the format of about 45 samplers, Elektron ones among them, for Elektron Transfer. Writes nothing to firmware. Kept as a candidate: a general audio editor with Elektron support as one feature, not a tool made for an Elektron device; the catalogue's closed tools so far are made for one.
 
 _Sources: altstrument soundedit.yaml (2026-12-07)_
+
+</details>
+
+### Model-Samples-mods
+
+**A repo named for Model:Samples modifications that holds only a one-line README so far.**
+
+[repo](https://github.com/kingof9x/Model-Samples-mods)
+
+<details><summary>Details and change log</summary>
+
+2026-12-27 (NEW.md triage): one commit on 2026-12-14, a README that reads only 'model:samples modifications', no other files. List once it says what it does.
+
+_Sources: state/NEW.md 2026-12-27_
 
 </details>

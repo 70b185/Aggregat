@@ -3,7 +3,7 @@
 
 For agents: load the **brief** pack before you touch a unit (every safety rule title, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions, catalogued projects; at most about 12,000 tokens), and the **full** pack when you need the full text of each and the hardware facts too. Token counts are estimates (characters / 4). Each fact carries a stable id (`file-stem#hash`) that survives moved lines; cite it.
 
-Data checked 2026-12-26, research snapshot `f5ead08ffe21`.
+Data checked 2026-12-27, research snapshot `f5ead08ffe21`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Data checked 2026-12-26, research snapshot `f5ead08ffe21`.
 | Analog Rytm (MKI, MKII) | [analog-rytm-brief.md](analog-rytm-brief.md) | ~7,150 | [analog-rytm.md](analog-rytm.md) | ~66,056 | 344 | 32 | 11 |
 | Analog Four / Analog Keys | [analog-four-keys-brief.md](analog-four-keys-brief.md) | ~5,309 | [analog-four-keys.md](analog-four-keys.md) | ~19,230 | 91 | 3 | 1 |
 | Model:Cycles | [model-cycles-brief.md](model-cycles-brief.md) | ~5,682 | [model-cycles.md](model-cycles.md) | ~29,297 | 136 | 10 | 1 |
-| Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~4,586 | [model-samples.md](model-samples.md) | ~25,682 | 132 | 1 | 1 |
+| Model:Samples | [model-samples-brief.md](model-samples-brief.md) | ~4,610 | [model-samples.md](model-samples.md) | ~25,709 | 132 | 1 | 1 |
 | Machinedrum (incl. UW) | [machinedrum-brief.md](machinedrum-brief.md) | ~4,756 | [machinedrum.md](machinedrum.md) | ~16,219 | 80 | 2 | 1 |
 | Monomachine | [monomachine-brief.md](monomachine-brief.md) | ~4,647 | [monomachine.md](monomachine.md) | ~16,490 | 81 | 2 | 1 |
 

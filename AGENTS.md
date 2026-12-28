@@ -76,4 +76,6 @@ projects' code into this repository. Do not post firmware-mod links on Elektrona
 - **Corrections**: a wrong claim is rarely in one place. Run `python3 scripts/find_places.py ITEM` (or `--diff` after the
   edit) and correct every place in the same change; [`hardware/AUDIT.md`](hardware/AUDIT.md) says how content is checked.
 - **Update procedure** (finding and folding changes from catalogued repos): [`docs/UPDATING.md`](docs/UPDATING.md).
+- **Unread notes**: the daily run reads the first two projects of `state/UNREAD.md`, with one subagent per project on the
+  Sonnet model (the owner asked for exactly this, to save tokens). Brief and limits: `docs/UPDATING.md`.
 - **Style**: plain English, short sentences, facts before opinions, dates as YYYY-MM-DD.

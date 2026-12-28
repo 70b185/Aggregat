@@ -41,6 +41,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import unread_notes  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "fingerprints.json"
 REPORT = ROOT / "state" / "CHANGES.md"
@@ -294,6 +297,13 @@ def main():
         lines.append("- code-only (HEAD moved, no watched file or tag changed): " + ", ".join(r["id"] for r in by["code-only"]))
     if by["new"]:
         lines.append("- new baseline: " + ", ".join(r["id"] for r in by["new"]))
+        for r in by["new"]:
+            notes = sorted((p for p in r["files"] if unread_notes.kind_of(p) is not None),
+                           key=lambda p: (unread_notes.kind_of(p), p))
+            if r["kind"] == "project" and notes:
+                lines.append(f"  - {r['id']}: {len(notes)} test, research or status notes to read (then mark them with "
+                             f"unread_notes.py --read {r['id']} GLOB): " + " ".join(notes[:12])
+                             + (" ..." if len(notes) > 12 else ""))
     if by["empty"]:
         lines.append("- empty (repo exists, no commit yet; nothing to do): " + ", ".join(r["id"] for r in by["empty"]))
     for r in by["error"]:
@@ -313,6 +323,10 @@ def main():
         for r in results:
             if r["status"] in ("error", "empty"):
                 continue
+            # Storing the baseline of a changed repo says its diff was read, so its added notes count as read. The
+            # files of a new entry do not: only its README was read so far (state/UNREAD.md lists the rest).
+            if r["kind"] == "project" and r["status"] == "changed":
+                unread_notes.mark(r["id"], r["added"])
             state[r["id"]] = {"repo": r["repo"], "head": r["head"], "tags": r["tags"],
                               "files": r["files"], "watch": targets[r["id"]]["watch"],
                               "checked": now if r["status"] != "unchanged" else state.get(r["id"], {}).get("checked", now),

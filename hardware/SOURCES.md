@@ -802,3 +802,13 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | octabam-1228 | sambanks/octabam `changelog.d/rec-crosstrack-fix.md`, `changelog.d/rec-crosstrack-main.md` (Octatrack OS 1.40C, 2026-12-27; read 2026-12-28) | https://github.com/sambanks/octabam |
 | digikit-1228 | ElekLabs/digikit `docs/findings/244-send-amounts-stock-paths.md`, `245-stored-dsp-initialisation.md` (DT2 1.17, DN2 1.12, 2026-12-27; read 2026-12-28) | https://github.com/ElekLabs/digikit |
 | a4-d05-1228 | miker-os/A4-D05_mod `README.md`, `CHANGELOG.md`, `MANUAL.md` (Analog Four MKI OS 1.56, v0.1.0-alpha.2, 2026-12-23; read 2026-12-28) | https://github.com/miker-os/A4-D05_mod |
+| digi-expression-1228 | tekomelu/Digi-Expression `docs/RESEARCH-OS154.md`, `docs/HARDWARE-TESTS.md`, `module/midi-expression/TESTING.md`, `results/hardware/` (Digitakt mk1 OS 1.54, 2026-11-07; read 2026-12-28) | https://github.com/tekomelu/Digi-Expression |
+| digi-macro-1228 | toonst/digi_macro `docs/STATUS.md`, `docs/findings/s1-input.md` to `s7-project-storage.md` (DT2 1.17, DN2 1.12, 2026-11-05; read 2026-12-28) | https://github.com/toonst/digi_macro |
+| digiglide-1228 | michaeltietjen/digiglide `notes/build_log.md`, `notes/open_questions.md` (DN2 OS 1.11 and 1.12, images 1-35, 2026-11-22; read 2026-12-28) | https://github.com/michaeltietjen/digiglide |
+| voyce-1228 | shhimhuntingrabbits/digivoice-voyce `docs/how-voyce-was-built.md`, `docs/project_notes/` (DN2 OS 1.11, 2026-12-22; read 2026-12-28) | https://github.com/shhimhuntingrabbits/digivoice-voyce |
+| fadedlimes-kb-1228 | Fadedlimes Digitakt II knowledge base, all seven notes (DT2 1.17, 2026-10-05/07; read 2026-12-28) | https://github.com/Fadedlimes/My-personal-Digitakt-II-reverse-engeneering-knowledge-base |
+| eucplus-1228 | joesciii/eucplus `docs/RESEARCH-LOG.md` (DT2 1.17, digikit emulator, 2026-11-03/05; read 2026-12-28) | https://github.com/joesciii/eucplus |
+| digipivi-1228 | Dracyr/digipivi `docs/findings/dn1-pattern-storage.md`, `dn1-144-sequencer.md`, `dt1-154-sequencer.md`, `plocks.md`, `punch.md`, `seqpage09.md`, `quality.md` (DN1 1.44, DT1 1.54, digiemu, 2026-12-10; read 2026-12-28) | https://github.com/Dracyr/digipivi |
+| bengleg-1228 | bengleg/syntakt-project `DISCOVERY_LOG.md`, `HISTORY.md`, `STATE.md`, `docs/` (Syntakt OS 1.41, 2026-11-23; read 2026-12-28) | https://github.com/bengleg/syntakt-project |
+| syx-toolkit-1228 | emnyeca/digitone-syx-toolkit `docs/analysis/` (Japanese; Digitone II pattern dumps, 2026-06-05; read 2026-12-28) | https://github.com/emnyeca/digitone-syx-toolkit |
+| trigwire-1228 | vkorf/trigwire `docs/HARDWARE-LOG.md`, `docs/VERIFY.md` (Syntakt OS 1.42 on a unit, 2026-12-07; read 2026-12-28) | https://github.com/vkorf/trigwire |

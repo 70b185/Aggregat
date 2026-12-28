@@ -648,9 +648,9 @@ Write Digitone II patterns with a Python script. The tool captures and compares 
 
 <details><summary>Details and change log</summary>
 
-Python CLI (+ Tkinter GUI) to capture, replay, diff and hex-view SysEx, and to generate Digitone II PATTERN .syx from an empty template. README (Japanese) says Digitone II only. Hardware-validated: pattern-wide mode, tracks 1-8, steps 1-128, normal trigs, pitch, velocity, length (inherit/explicit/INF), tempo/speed/total steps, import/send. Not supported: chords, track-default rewriting, condition/probability/micro timing/retrig, non-destructive editing. Length encoding per README: inherit = 0xFF, explicit INF = 0x7F, finite 0x00..0x7E. 47 commits, licence not shown.
+Python CLI (+ Tkinter GUI) to capture, replay, diff and hex-view SysEx, and to generate Digitone II PATTERN .syx from an empty template. README (Japanese) says Digitone II only. Hardware-validated: pattern-wide mode, tracks 1-8, steps 1-128, normal trigs, pitch, velocity, length (inherit/explicit/INF), tempo/speed/total steps, import/send. Not supported: chords, track-default rewriting, condition/probability/micro timing/retrig, non-destructive editing. Length encoding per README: inherit = 0xFF, explicit INF = 0x7F, finite 0x00..0x7E. 47 commits, licence not shown. 2026-12-28 (analysis documents): the trig record, its micro timing byte and chords as several records; the per-track length and speed fields were not yet checked on a unit.
 
-_Sources: GitHub README, SYXGRID README_
+_Sources: GitHub README, SYXGRID README, docs/analysis, docs/hardware-validation (2026-12-28)_
 
 </details>
 
@@ -729,11 +729,11 @@ Base OS: Digitakt II OS 1.17 or Digitone II OS 1.12, exactly (the build checks t
 
 Tests: older build on a unit; current build and DN2 version emulator only
 
-Eight performance macros (PAGE+MOD), each moving up to four parameters on chosen tracks. README: earlier builds ran on a DT2; the current per-kit build only in an emulator; the DN2 version never on a unit. GPL. Found by GitHub search 2026-11-02; README start read. 2026-11-05: macro setups are kept per kit and in the project (autosave across a restart not yet checked on a unit); older setups are not read after the format change; MM_KITS=0 builds one setup for the unit.
+Eight performance macros (PAGE+MOD), each moving up to four parameters on chosen tracks. README: earlier builds ran on a DT2; the current per-kit build only in an emulator; the DN2 version never on a unit. GPL. Found by GitHub search 2026-11-02; README start read. 2026-11-05: macro setups are kept per kit and in the project (autosave across a restart not yet checked on a unit); older setups are not read after the format change; MM_KITS=0 builds one setup for the unit. 2026-12-28 (findings s1-s7): the findings give the stock key, LED and frame routines on both devices, and the LED colours seen on a unit (I372).
 
 _Related: mod for `elekloader` (README: built with elekloader); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), docs/STATUS, docs/findings (2026-12-28)_
 
 </details>
 
@@ -1075,9 +1075,9 @@ Base OS: Digitone II OS 1.12 only (the patcher checks the official file's hash)
 
 Tests: README: image 35 has been played on one unit, the author's; most checks run in an emulator; storage formats may still change between builds (read 2026-11-22)
 
-A Digitone II firmware mod in which a track holds a chord and its voices glide into the next chord along shaped paths; a port of the author's Brickglide engine (from his brickchord project) to FM TONE, WAVETONE, FM DRUM and SWARMER tracks, as four extra pages after the machine's SYN pages. A Python patcher (no packages) builds the image from the user's own official OS 1.12 file and writes it only if the result matches the tested image byte for byte; install with Elektron Transfer. The README gives the DIN MIDI recovery (FUNC + TRIG 4 at power-on, about 12-15 minutes) and ships no Elektron firmware. 26 commits, all by the author; created 2026-11-13. Found by GitHub search 2026-11-22. 2026-11-23: listed by altstrument (beta-35, patch-your-own, no brick-risk flag).
+A Digitone II firmware mod in which a track holds a chord and its voices glide into the next chord along shaped paths; a port of the author's Brickglide engine (from his brickchord project) to FM TONE, WAVETONE, FM DRUM and SWARMER tracks, as four extra pages after the machine's SYN pages. A Python patcher (no packages) builds the image from the user's own official OS 1.12 file and writes it only if the result matches the tested image byte for byte; install with Elektron Transfer. The README gives the DIN MIDI recovery (FUNC + TRIG 4 at power-on, about 12-15 minutes) and ships no Elektron firmware. 26 commits, all by the author; created 2026-11-13. Found by GitHub search 2026-11-22. 2026-11-23: listed by altstrument (beta-35, patch-your-own, no brick-risk flag). 2026-12-28 (build log): the log names what failed on the unit and why, image by image; lost notes on other tracks were cured in the emulator only (I370, I371).
 
-_Sources: state/NEW.md 2026-11-22, README, NOTICE (2026-11-22), altstrument directory entry (2026-11-23)_
+_Sources: state/NEW.md 2026-11-22, README, NOTICE (2026-11-22), altstrument directory entry (2026-11-23), notes/build_log, notes/open_questions (2026-12-28)_
 
 </details>
 
@@ -1193,9 +1193,11 @@ Version: v0.2.0 (tag, 2026-12-08)
 
 Base OS: stock OS; profiles from Elektron's published MIDI tables (no OS version named)
 
-Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
+Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not reported (read 2026-12-28)
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
+Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
+
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
 
 </details>
 
@@ -1311,11 +1313,11 @@ Base OS: Digitone II OS 1.11, built from your own OS file (Windows PC, DIN MIDI 
 
 Tests: README: one Digitone II on OS 1.11 on 2026-12-22, all test steps passed; step locks on VOICE and SYL tried on the instrument (read 2026-12-24)
 
-2026-12-24 (README): a new machine in MACHINE SEL, in the slot dnfw's Waverider uses, with 24 knobs on three pages. DSP load 33.7 % silent, 41.3 % with 16 Scat notes and 64.2 % with the heaviest chord measured, against the project's 70 % limit. Its 643 KB of sounds sit on the +Drive past the area Elektron uses, written once by four extra installs; whether they survive an OS update is not known. Includes seven dnfw mods (lfolength, degreetranspose, arpscale, arpplocks, moddest, fxmod, usbprobe); machine slot, page code, sound loader and build tools come from dnfw, mostly Waverider. Created 2026-12-23. Found by GitHub search 2026-12-24.
+2026-12-24 (README): a new machine in MACHINE SEL, in the slot dnfw's Waverider uses, with 24 knobs on three pages. DSP load 33.7 % silent, 41.3 % with 16 Scat notes and 64.2 % with the heaviest chord measured, against the project's 70 % limit. Its 643 KB of sounds sit on the +Drive past the area Elektron uses, written once by four extra installs; whether they survive an OS update is not known. Includes seven dnfw mods (lfolength, degreetranspose, arpscale, arpplocks, moddest, fxmod, usbprobe); machine slot, page code, sound loader and build tools come from dnfw, mostly Waverider. Created 2026-12-23. Found by GitHub search 2026-12-24. 2026-12-28 (project notes): load tables, listening results and the design of the sound store; its place on the +Drive is also where DN2 mk2 and RIFT keep their library (O61, I374).
 
 _Related: builds on `dn2-firmware-explore` (README: built on dnfw; machine slot, page code, sound loader and build tools come from it) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-24, README (2026-12-24)_
+_Sources: state/NEW.md 2026-12-24, README (2026-12-24), docs/how-voyce-was-built, docs/project_notes (2026-12-28)_
 
 </details>
 

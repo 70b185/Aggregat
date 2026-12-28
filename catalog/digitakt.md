@@ -1964,11 +1964,13 @@ Version: 0.13.0-experimental (2026-11-07)
 
 Base OS: Digitakt MKI OS 1.54
 
-Pitch bend, mod wheel, aftertouch and breath controller from an external keyboard: modulation of audio tracks 1-8, pass-through to MIDI out on tracks A-H, velocity sensitivity per track, presets, saved with the project. A Modwerk SDK module, in the Modwerk library since 2026-11-07. Tested with host unit checks and in digiemu; ships a hardware stress-test script. Found by GitHub search 2026-11-05.
+Tests: the author's Digitakt mk1: 0.12.4 passed the full test program over DIN and USB, 0.13.0 passed 11 of 11 checks (read 2026-12-28)
+
+Pitch bend, mod wheel, aftertouch and breath controller from an external keyboard: modulation of audio tracks 1-8, pass-through to MIDI out on tracks A-H, velocity sensitivity per track, presets, saved with the project. A Modwerk SDK module, in the Modwerk library since 2026-11-07. Tested with host unit checks and in digiemu; ships a hardware stress-test script. Found by GitHub search 2026-11-05. 2026-12-28 (test documents): the author records every run on a Digitakt mk1. Version 0.8 froze the unit, 0.12.4 passed a full run over DIN and USB, 0.13.0 a short one (I366, I375).
 
 _Related: mod for `modwerk` (README: a module for Modwerk, written with the Modwerk SDK); uses tool `digiemu` (README: tested on the firmware in the digiemu emulator) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-12-21), docs/RESEARCH-OS154, docs/HARDWARE-TESTS, TESTING, results/hardware (2026-12-28)_
 
 </details>
 
@@ -2536,9 +2538,11 @@ Version: v0.2.0 (tag, 2026-12-08)
 
 Base OS: stock OS; profiles from Elektron's published MIDI tables (no OS version named)
 
-Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
+Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not reported (read 2026-12-28)
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
+Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
+
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
 
 </details>
 

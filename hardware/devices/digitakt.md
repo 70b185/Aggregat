@@ -171,3 +171,16 @@ From Modwerk's playhead research; never checked on a unit.
 
 ## USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) {usbmulti-1225}
 - **The audio render builds the 12-channel Overbridge block (main, tracks 1-8, inputs) on every pass, also in USB AUDIO/MIDI mode;** stock copies only the main pair out. The stream's writer is `0x40003f5e` and its start `0x40003d90`; stock's USB buffer area `0x80009a80..0x8000bf40` is used only in Overbridge mode. `[doc]`
+
+## The live MIDI path in and out (OS 1.54, digiemu and one unit, Digi Expression, 2026-11-07) {digi-expression-1228}
+- **MIDI input dispatcher** `0x400d48d6-0x400d49f2` takes messages from the DIN and USB queues and calls `handler[status >> 4](msg, len, flag)` from a 16-entry table at `0x401b8dd4`. Stock drops poly aftertouch, channel aftertouch and pitch bend: their entries are bare `rts`. A mod can take them by pointing a table entry at its own handler. `[emu]`
+- **Note router** `0x400d5c1c` (channel, note, velocity, flag): the auto channel plays only the active track; otherwise every track whose TRACK CHANNEL (16 longs at `0x4197c700`) matches. CC goes through `0x400d4cb8`. `[emu]`
+- **Sending from MIDI tracks:** `0x400e0ddc` (track, channel, id, value, force) handles ids 21 pitch bend, 22 aftertouch, 23 CC 1, 24 CC 2 and 25-32 the CC VAL slots, and skips a value equal to the last one sent unless forced. The bytes go through buffers without a lock and without a length check, so only the MIDI tracks' task may use them. `[emu]` Sending from other tasks froze a unit (I366). `[hw]`
+- **DIN driver** `0x400028c6`: a 4 KB ring, and it waits in a loop when the ring is full. `[emu]`
+- **Measured round trip of pitch bend on a unit:** 0.9 ms USB to USB, 1.9 ms DIN to USB, 2.0 ms USB to DIN, 2.9 ms DIN to DIN. A flood of 15,511 messages in 20 s over USB with the sequencer at 160 BPM left no stuck note. `[hw]`
+- **Spare bytes in a sound:** stock saves parameter slots 0-45 only; the six saved and unused bytes of a sound (the first long and slot 0) are all claimed by four Modwerk modules, so a further mod needs a file of its own. `[doc]`
+- **Project save and load:** the slot number is in `d4` at `0x4004da62` (save) and in `d3` at `0x4004fe28` (load). Writing a 5 KB file holds the UI task for about 0.12 s, so write only while the sequencer is stopped. `[emu]`
+
+## Pattern data (OS 1.54, static reading and digiemu, digipivi, 2026-12) {digipivi-1228}
+- **The active pattern** is at `*0x4199ec38`: 16 tracks of 911 bytes, then the parameter locks from `+0x38f0` (6,965 bytes a track; 108 bytes a step, s16 values, -1 = no lock). Track length is at `+0x388`, speed `+0x38b`, probability `+0x38c`. `[emu]`
+- **A lock trig is a full trig with its sound, filter and LFO switched off:** FUNC + grid press writes `0x6801`, a normal press `0x0281`. Code that tests bit 0 alone takes a lock trig for a note. `[emu]`

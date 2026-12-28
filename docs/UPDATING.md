@@ -140,8 +140,27 @@ Triage every entry of `state/NEW.md` in each update run: read the README start (
 - add it to `data/ignore.yml` with a one-line reason when it is out of scope, or a copy or fork without changes of its
   own (compare with the original: only notices, links or a mirror do not count);
 - put it in `data/candidates.yml` when the README does not settle it.
+**A new entry is not done with its README.** Its test logs, findings and post-mortems are what Aggregat collects, and the
+first baseline marks every file as seen, so later change reports never name them. `check_updates.py --only <ids> --update`
+prints the note files of a new entry: read the test results, known issues and post-mortems in the same run, fold them, and
+mark what you read with `python3 scripts/unread_notes.py --read ID GLOB`. What you do not get to stays in
+[`state/UNREAD.md`](../state/UNREAD.md).
+
 An entry leaves the report once it is in one of the three files. New entries get a fingerprint baseline on the next
 `check_updates.py --only <ids> --update`. Without `--report` the script prints the same lists for a manual run.
+
+## Notes nobody has read yet (every run)
+[`state/UNREAD.md`](../state/UNREAD.md) (from `scripts/unread_notes.py`, part of the rebuild) lists the test logs, findings
+and status notes in the watched repos that are not in the register `state/read_notes.json`. Projects from which nothing was
+read come first, then those with results from a unit, the Digitakt, Digitone and Syntakt before the other devices.
+1. Each run reads the **first two projects** of the list: `python3 scripts/unread_notes.py --show ID` names the files; read
+   them as text from a blobless clone, never run anything from it. With a large pile read the results first, about 100 KB a
+   run, and leave the rest for the next one.
+2. Fold what is new: failures on a unit into `INCIDENTS.md` (rule C11), facts into the device pages, `tested` and the notes
+   into `data/projects.yml`, each with a source key.
+3. Mark what you read, also when nothing in it was new: `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
+Files that a repo adds later are named in `state/CHANGES.md`; storing the baseline of that change marks them as read. Only
+Markdown files are watched, so also look for result logs (`.txt`, `.log`) beside the notes you read.
 
 ## Research results from other projects (manual, maintainer only)
 Results come in two ways: **Test result** issues in this repo, and the results tables of `AGGREGAT_RESEARCH.md` files

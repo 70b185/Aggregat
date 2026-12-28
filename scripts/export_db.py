@@ -63,7 +63,7 @@ FILE_DEVICE = {
 }
 TEXT_DEVICE = [
     (r"\bDigitakt II\b|\bDT2\b", "digitakt-2"), (r"\bDigitone II\b|\bDN2\b", "digitone-2"),
-    (r"\bDigitakt (mk1|MKI)\b|\bDT1\b|\bDT mk1\b", "digitakt"), (r"\bDigitone (mk1|MKI)\b|\bDN1\b|\bDigitone Keys\b", "digitone"),
+    (r"\bDigitakt \(?(mk1|MKI)\b|\bDT1\b|\bDT mk1\b", "digitakt"), (r"\bDigitone \(?(mk1|MKI)\b|\bDN1\b|\bDigitone Keys\b", "digitone"),
     (r"\bSyntakt\b", "syntakt"), (r"\bAnalog Heat\b|\bHeat \+FX\b", "analog-heat"), (r"\bOctatrack\b", "octatrack"),
     (r"\bRytm\b", "analog-rytm"), (r"\bAnalog Four\b|\bA4\b|\bAnalog Keys\b", "analog-four-keys"),
     (r"\bModel:Cycles\b", "model-cycles"), (r"\bModel:Samples\b", "model-samples"),

@@ -183,6 +183,14 @@ removed on 2026-11-16).
 - **Project data list:** the header's fields end at +0x1c; core-dn1 5.5's ELKP list starts at +0x1c and keeps other tags. Older cores put it at +0x20; a load still finds it there, and the next save moves it down. `[doc]`
 - **TELOS on core-dn1 5.0-5.3** refuses every mod (E26): those cores have no `core_tasks`, so there is no safe moment to write sites. `[doc]` {telos-1202}
 
+## Pattern and kit storage: what is really free (OS 1.44, static reading and digiemu, digipivi, 2026-12) {digipivi-1228}
+- **The pattern in RAM has no free byte:** the array at track `+0x180` is the sound lock of each step (synth tracks only). `[emu]`
+- **The saved pattern has 187 unused bytes** at `+0x4745-0x47ff` of its `0x4800`, and the last of 80 lock columns is never used. Stock neither reads them nor keeps them: a stock save writes zeros there. A mod must write its data after the pattern save `0x400091a0` and read it after the pattern load `0x40009022`; copy and paste work in RAM and need their own hook. `[emu]`
+- **All 128 patterns are unpacked in RAM;** a pattern change only moves the pointer `*0x4138f214`. `[emu]`
+- **Sound parameter slots 0, 26, 41 and 65 belong to no synth parameter.** Set to +127 or -127, they left the sound bit-identical. Factory kits hold 0 in slots 0, 26 and 65, but 127 in slot 41 in 59 of 64 sounds, so slot 41 has no safe "off". `[emu]`
+- **Order in the step fire:** the step is read, then its trig, condition, notes, velocity and locks; `0x400fdce0` takes a probability of 100 or more as "always" without using the random source. `[doc]`
+- Not run on a unit, says the project.
+
 ## Notes
 - digihealth 1.1 brings SYSTEM INFO only; FAST AUDIO is not ported to Digitone. {digihealth}
 - DigiSplash and DigiCandy support Digitone mk1 + Keys at OS 1.43. {digisplash} {digicandy}

@@ -887,11 +887,11 @@ Base OS: Digitakt II OS 1.17 or Digitone II OS 1.12, exactly (the build checks t
 
 Tests: older build on a unit; current build and DN2 version emulator only
 
-Eight performance macros (PAGE+MOD), each moving up to four parameters on chosen tracks. README: earlier builds ran on a DT2; the current per-kit build only in an emulator; the DN2 version never on a unit. GPL. Found by GitHub search 2026-11-02; README start read. 2026-11-05: macro setups are kept per kit and in the project (autosave across a restart not yet checked on a unit); older setups are not read after the format change; MM_KITS=0 builds one setup for the unit.
+Eight performance macros (PAGE+MOD), each moving up to four parameters on chosen tracks. README: earlier builds ran on a DT2; the current per-kit build only in an emulator; the DN2 version never on a unit. GPL. Found by GitHub search 2026-11-02; README start read. 2026-11-05: macro setups are kept per kit and in the project (autosave across a restart not yet checked on a unit); older setups are not read after the format change; MM_KITS=0 builds one setup for the unit. 2026-12-28 (findings s1-s7): the findings give the stock key, LED and frame routines on both devices, and the LED colours seen on a unit (I372).
 
 _Related: mod for `elekloader` (README: built with elekloader); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), docs/STATUS, docs/findings (2026-12-28)_
 
 </details>
 
@@ -1005,9 +1005,11 @@ A developer's private notebook on the Digitakt II, opened to the public: how the
 
 Base OS: Digitakt II OS 1.17
 
-Personal RE documentation of the DT2 (hardware contracts, post-mortems, SHARC audio pipeline, a granular machine, boot/splash) per the Digiwerk prior-art survey; no README text and no licence (no rights granted). Found by GitHub search 2026-11-02; README start read.
+Tests: the notes report failed and recovered builds on one Digitakt II; no finished build is offered (read 2026-12-28)
 
-_Sources: GitHub search 2026-11-02, README_
+Personal RE documentation of the DT2 (hardware contracts, post-mortems, SHARC audio pipeline, a granular machine, boot/splash) per the Digiwerk prior-art survey; no README text and no licence (no rights granted). Found by GitHub search 2026-11-02; README start read. 2026-12-28 (all seven notes): post-mortems of a granular machine and a boot animation that stopped or silenced a Digitakt II, with the author's reading of the causes (I367-I369, I373).
+
+_Sources: GitHub search 2026-11-02, README, all notes (2026-12-28)_
 
 </details>
 
@@ -1255,11 +1257,11 @@ Base OS: Digitakt II OS 1.17; elekloader core-dt2 1.0
 
 Tests: README: emulator only; the first hardware build (E201) not yet confirmed on a unit
 
-Adds Torso T-1-style generated melodies to the stock Euclidean sequencer: each Euclid hit gets a note from a pool of scale degrees in the pattern's KB SCALE and ROOT NOTE, moved by a phrase shape and a seeded, lockable random sequence. Own NOTES and RANDOM pages opened from the stock Euclid page; off by default per track; works on audio tracks (repitched) and MIDI tracks; patterns stay stock; settings are lost at power-off for now. Hooks the end of the audio and MIDI step fire (0x400d6e10, 0x400d7234 on OS 1.17). Built from your own OS file with shell scripts for Linux; a research log and a design document come with it. Credits Aggregat's rules and device facts for its build checks and flash procedure. Found via the owner 2026-11-08.
+Adds Torso T-1-style generated melodies to the stock Euclidean sequencer: each Euclid hit gets a note from a pool of scale degrees in the pattern's KB SCALE and ROOT NOTE, moved by a phrase shape and a seeded, lockable random sequence. Own NOTES and RANDOM pages opened from the stock Euclid page; off by default per track; works on audio tracks (repitched) and MIDI tracks; patterns stay stock; settings are lost at power-off for now. Hooks the end of the audio and MIDI step fire (0x400d6e10, 0x400d7234 on OS 1.17). Built from your own OS file with shell scripts for Linux; a research log and a design document come with it. Credits Aggregat's rules and device facts for its build checks and flash procedure. Found via the owner 2026-11-08. 2026-12-28 (research log): how stock Euclid picks its steps and locks, and two emulator runs that disagree on whether audio tracks follow the new notes.
 
 _Related: mod for `elekloader` (README: an Elekloader linkable mod (format 2), requires core-dt2 1.0); uses tool `digikit` (README: every EUC+ test runs in digikit's Digitakt II emulator); cites `mezclando` (commit 2026-11-08: Mezclando as prior art in docs/EXTENDED-EUCLID.md) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: owner 2026-11-08, README, mods/eucplus-dt2/mod.json, README (2026-11-11)_
+_Sources: owner 2026-11-08, README, mods/eucplus-dt2/mod.json, README (2026-11-11), docs/RESEARCH-LOG (2026-12-28)_
 
 </details>
 
@@ -1344,9 +1346,11 @@ Version: v0.2.0 (tag, 2026-12-08)
 
 Base OS: stock OS; profiles from Elektron's published MIDI tables (no OS version named)
 
-Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
+Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not reported (read 2026-12-28)
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
+Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
+
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
 
 </details>
 

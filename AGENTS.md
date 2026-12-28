@@ -65,7 +65,7 @@ projects' code into this repository. Do not post firmware-mod links on Elektrona
   `hardware/DUPLICATES.md`, `hardware/WEAK-EVIDENCE.md`, `hardware/ADDRESS-MAP.md`, `hardware/STOCK-OS.md` (from
   `data/stock-os.yml`), `research/ECOSYSTEM-STATS.md` (from the database), everything in `export/`,
   `p/` and `d/` (the static pages), `sitemap.xml`, `feed.xml`, `state/GAPS.md`, `state/CONTRADICTIONS.md`,
-  `state/SOURCE-CHECK.md`, `state/WEEKLY.md` (the draft of the weekly post).
+  `state/SOURCE-CHECK.md`, `state/UNREAD.md` (notes in watched repos nobody has read yet), `state/WEEKLY.md` (the draft of the weekly post).
 - **Rebuild everything** after an edit: `python3 scripts/rebuild.py` (runs the generators in the right order).
 - **Check before you commit**: `python3 scripts/validate.py` (schema and cross-references) and
   `python3 -m pytest -q tests`. Pull requests run both.

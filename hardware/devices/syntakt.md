@@ -492,6 +492,17 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 ## Room in the buddy heap for a 2 MiB module arena (DT2 1.17, DN2 1.12, ST 1.42, digikit finding 243, 2026-12-26) {digikit-1227}
 - **digikit's module arena could grow from 512 KiB (`524256`) to 2 MiB (`2097120`) with no allocation failing:** every operator new and free was traced from a cold boot through SAVE PROJECT AS, LOAD PROJECT, CREATE NEW, pattern copy and the +Drive browser (788 k events on DT2, 777 k on DN2, 65 k on the Syntakt) and replayed against the bigger arena. The largest load found was a DT2 old-format project load (blocks up to 14.5 MB). `[emu]` (no hardware)
 
+## DelayCtrl, DJ filter and rectifier: results and dead ends (OS 1.41, 2026-11-03/23) {bengleg-1228}
+- **On the unit:** freeze, chop, fades, the DJ filter, its TYPE text and the drive rectifier work; the later 9-step rate list was not confirmed. `[hw]`
+- **FREQ does not go through the kit setter `0x4000DA32`** when an encoder is turned, and `0x4003B4D2` is the encoder press handler, not the value path: probes on both logged nothing. `[hw]`
+- **Setting a filter's level through its control voltages** made the DJ filter far too quiet; reverted. `[hw]`
+- **DelayCtrl and fx3 patch the same places** (`0x4008F828`, `0x4008FB04`), so they cannot be combined as they are. `[doc]`
+
+## trigwire's run on a unit (OS 1.42, Overbridge mode, 2026-12-07) {trigwire-1228}
+- **A muted track still plays incoming MIDI notes;** mute stops only the sequencer's own trigs. `[hw]`
+- **The per-track Overbridge returns are taken before the track level,** so check a level on the main output. `[hw]`
+- **The external input's level is a kit setting** and starts at 0 in a new kit. `[hw]`
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

@@ -234,3 +234,14 @@ The Heat's first table is received on MIDI CH MAIN. For the FX blocks the manual
 ## Where the official MIDI tables live (forum reports from before the manuals were read)
 - Digitakt (mk1) manual: **Appendix A** lists sound parameters with CC numbers; high-resolution control needs NRPN, which is **four CC messages** (CC 99 = NRPN MSB, CC 98 = NRPN LSB, CC 6 = data MSB, CC 38 = data LSB), the MSB/LSB per parameter come from the manual; "Receive CC/NRPN" must be enabled under SETTINGS > MIDI CONFIG > PORT CONFIG. Digitone (mk1): Appendix B (MIDI implementation), ratio offsets are in a table B.3, CC 70-77 drive the MIDI track's CC value parameters. A forum user reports that the Digitakt II manual lists no CC values for the Euclidean sequencer parameters and that some Euclidean NRPNs misbehaved before OS 1.10 ("Some NRPN parameters regarding the Euclidean sequencer didn't work as intended" is in the 1.10 notes). The Octatrack is said to be the only Elektron device that answers a CC request. Manuals are updated with every OS - always use the one for the OS in hand. `[?]` {elektronauts-dt2-sample-slot} {elektronauts-heat-midi} {elektron-dt2-notes}
 
+## Digitone II pattern dumps: trigs and chords (digitone-syx-toolkit, 2026-05) {syx-toolkit-1228}
+Found by changing one thing at a time on a unit and comparing dumps; the project calls the checksum range not finally settled.
+- **A trig is a 6-byte record** after unpacking: track, step, note, velocity, length, micro timing (signed, -23 to 23). `0xFF` in velocity or length takes the track's default. `[hw]`
+- **Records are not sorted:** a new trig takes the lowest free place, and deleting one does not close the gap. The same music can give different dumps, so compare records, not bytes. `[hw]`
+- **A chord is several records with the same track and step** (up to 16 notes), confirmed on track 8. `[hw]`
+- **Each step also has a 2-byte state** at `4 + 1187 x track + 2 x step`, counted from 0; a trig needs both. `[hw]`
+- **The shown note of a chord** is the one with the earliest micro timing, then the one added first; the trig's NOTE moves the whole chord. `[hw]`
+
+## Check the test setup before the unit {digi-expression-1228} {trigwire-1228}
+- **Some USB MIDI interfaces lose messages just after a clock byte** (I375): connect the interface's output to its own input and count first. `[hw]`
+- **Closing an input port can block in python-rtmidi 1.5.8 on macOS** while the unit sends a lot (I376). `[hw]`

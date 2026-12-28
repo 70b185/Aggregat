@@ -3698,6 +3698,103 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[doc]` {a4-d05-1228}
 - **Rule:** A151
 
+### I366. Sending MIDI from the MIDI input and UI tasks froze the unit (Digi Expression 0.8, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, Digi Expression 0.8 on Modwerk, the author's unit, by 2026-11-05
+- **Seen:** the unit froze when a MIDI track passed expression through.
+- **Cause (as the author states it):** 0.8 sent MIDI itself from the MIDI input task and the UI task. That held everything back, or let a second task into the DIN driver.
+- **Fix:** from 0.9 the mod posts one record to the MIDI tracks' own task and appends its bytes there; nothing else sends.
+- **Status:** fixed; 0.9.2 passed 25 of 25 scripted checks on the unit, 0.12.4 a 20 s flood of 15,511 messages
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {digi-expression-1228}
+- **Rule:** A50, A152
+- **Fact:** [devices/digitakt.md](devices/digitakt.md)
+
+### I367. A longer DSP section froze the unit at the boot loading bar (private build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private machine build, 2026-10
+- **Seen:** after a 2,016-byte block was added to section 7 the unit froze at the loading bar.
+- **Cause (the author's reading, doubtful):** the author says the ColdFire sends exactly 321,016 bytes, so any other length breaks the transfer. Other projects ship longer sections 7 that boot (A46, digitone-2-internals.md), so the length alone does not explain it; how the block was added is not described.
+- **Fix:** the author keeps section 7 at its stock length and replaces code in place. The unit was recovered.
+- **Status:** worked around; the cause is open
+- **Fix checked:** not-stated
+- **Severity:** no-boot
+- **Evidence:** `[hw]` (symptom) / `[?]` (cause) {fadedlimes-kb-1228}
+- **Rule:** A46, C4
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I368. A patch in the loop all voices share silenced every machine and stopped the sequencer (private build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private machine build, 2026-10
+- **Seen:** the screen and menus worked, but PLAY did nothing and every machine was silent.
+- **Cause (read from the disassembly afterwards):** two patched spots taken for a single call and for dead code (short-word addresses `0x1C6AF1`, `0x1C6EB7`) belong to the loop over all 32 voices and to a wavetable routine. The DSP crashed on the first voice, and without its frame interrupt (vector 191) the sequencer does not advance.
+- **Fix:** patch only inside the replaced machine's own slot (STRETCH, short-word `0x1C6782` to `0x1C686E`, 472 bytes).
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` (symptom) / `[doc]` (static, cause) {fadedlimes-kb-1228}
+- **Rule:** C4, D11
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I369. An eighth machine stopped the cold start with an exception, though the emulator ran it (private build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private build with an added machine, 2026-10
+- **Seen:** EXCEPTION screens at start: V04 (illegal instruction) at `0x40311A64`, V0B (Line-F) and stops in the start-up of the machine list.
+- **Cause (the author's reading):** several faults in a row: a hand-made `move.l #imm,d16(sp)`, which the ColdFire lacks; code past `0x40310000`, which the author first blamed on the memory map and then on clearing at start; code in padding inside constant data; and a filter table built for six machines (`0x400522C4`) that an emulator run from a snapshot taken after the start never built.
+- **Fix:** none that ran; the author advises to replace a machine in place.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** no-boot
+- **Evidence:** `[hw]` (symptom) / `[?]` (cause) {fadedlimes-kb-1228}
+- **Rule:** A42, A43, A72, C4
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I370. A chord mod made other tracks lose notes (DigiGlide images 21-26, Digitone II)
+- **Unit:** Digitone II, OS 1.12, DigiGlide image 25, the author's unit, 2026-11-16
+- **Seen:** with DigiGlide on for one track, the bass and drums of other tracks lost notes; with it off the pattern was complete.
+- **Cause (from emulator counts, not timed on the unit):** the mod did its chord work on the audio frames that carry note-ons: up to 66,160 code bytes on such a frame. A frame that comes too late is dropped with the note-ons of every track.
+- **Fix:** image 28 works out a chord on the next frame without note-ons and reads one parameter per block; the worst note frame fell to 20,272. Image 30 also avoids frames with note-offs.
+- **Status:** fixed in the emulator; no unit result of the fix found in the log
+- **Fix checked:** emulator
+- **Note:** the emulator never drops a late frame, so all notes came through there. The frame budget is 667 microseconds; stock already uses about 64 % by the author's estimate.
+- **Severity:** audio
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cost) / `[?]` (cause) {digiglide-1228}
+- **Rule:** A34, A153
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I371. Glides stopped a third of the way on every untouched sound (DigiGlide, Digitone II)
+- **Unit:** Digitone II, OS 1.12, DigiGlide builds 3 and 4, 2026-11
+- **Seen:** glides ended a third or half of the way, and presets sounded out of tune.
+- **Cause (read from the unit and the emulator):** the mod kept settings in Sound slots it took for empty. Every stock sound holds `0x2700` (39) in slot 93, and slot 94 reads `0x3f00`, `0x0100` or 0 depending on the sound. The tests had always written the mod's own value first.
+- **Fix:** a mark with values stock never uses (`0x0200`, `0x0300`) shows that the mod has set the slots; any other value means defaults.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {digiglide-1228}
+- **Rule:** A145, A77
+- **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
+
+### I372. FUNC looked held for good after a FUNC chord (macro-mode, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, an early macro-mode build, by 2026-11
+- **Seen:** pushing a knob alone opened the setup screen, and NO there reset the macros.
+- **Cause (from a key log in the emulator):** the mod tracked FUNC from press and release events. FUNC's release comes with flags `0x00`, not `0x10` as for most keys, and after FUNC + NO it does not reach the key event at all.
+- **Fix:** read held keys from the firmware's own query (`0x4011e150`, DN2 1.12 `0x4011fac4`).
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** function
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cause) {digi-macro-1228}
+- **Rule:** A50
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I373. A repaired splash lottery brought up a boot screen that ends in a loud noise (custom boot animation, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private boot-screen build, 2026-10
+- **Seen:** a loud pop or screech when the sound came on after the start.
+- **Cause (the author's reading):** stock almost always shows its first scene. With the random source repaired, the fifth scene ran too; it draws into 24 KB at `0x4314D5D8-0x431535D8`, which the author says the audio buffers share. Graphics written past file offset `0x3113D0` gave the same kind of noise.
+- **Fix:** the fifth scene is switched off by its threshold.
+- **Status:** fixed, says the author
+- **Fix checked:** not-stated
+- **Severity:** audio
+- **Evidence:** `[doc]` {fadedlimes-kb-1228}
+- **Rule:** A7, A92
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x
@@ -4118,6 +4215,18 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[doc]` (static, review) {own-findings-1227} (not independently checked)
 - **Rule:** D2
 
+### I374. The compiler removed a safety check from a storage write guard (Voyce, Digitone II, found in the emulator)
+- **Unit:** none; Digitone II OS 1.11 build in digikit's emulator, 2026-12-20
+- **Seen:** the guard of the only routine that writes the +Drive accepted a write of 513 bytes, though the source refuses sizes that are not whole sectors.
+- **Cause (shown in the emulator and the compiled code):** GCC saw that every caller in the same file passes whole sectors and left the test out of the compiled routine.
+- **Fix:** `__attribute__((noipa))` on the guard and the write routine; a test calls the routine directly with 13 bad ranges, all refused.
+- **Status:** fixed before anything was installed
+- **Fix checked:** emulator
+- **Severity:** none
+- **Evidence:** `[emu]` {voyce-1228}
+- **Rule:** A19
+- **Fact:** [common/toolchain-and-emulators.md](common/toolchain-and-emulators.md)
+
 ## R. Recovery and transfer links
 
 ### I43. Recovery stalled at ~80 %: the MIDI link, not the image
@@ -4398,3 +4507,27 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** function
 - **Evidence:** `[hw]` {modwerk-1206}
 - **Rule:** A54
+
+### I375. A USB MIDI interface lost every message sent just after a clock byte (test setup of Digi Expression, Digitakt mk1)
+- **Unit:** no unit needed: a 4-in, 4-out USB MIDI interface with its output cabled to its own input, 2026-11
+- **Seen:** live input over DIN lost messages while a clock ran, which looked like a fault of the mod.
+- **Cause (measured without the Digitakt):** the interface drops any message that follows a clock byte within about 0.3 ms on its DIN output: 300 of 300. A loose cable also set bits in the bytes.
+- **Fix:** test the interface alone with a loop cable first; the test program now waits 0.4 ms after each clock byte.
+- **Status:** worked around
+- **Fix checked:** unit
+- **Severity:** none
+- **Evidence:** `[hw]` {digi-expression-1228}
+- **Rule:** A36, C12
+- **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)
+
+### I376. Closing a MIDI input port hung the computer's program while the Syntakt sent a lot (trigwire, Syntakt)
+- **Unit:** Syntakt, OS 1.42, Overbridge mode, macOS, python-rtmidi 1.5.8, 2026-12-07
+- **Seen:** applying a kit while a pattern played hung in 2 of 4 tries.
+- **Cause (as the author states it):** closing the input port blocked in python-rtmidi while much data came in.
+- **Fix:** commands that only send no longer open the input.
+- **Status:** fixed; 6 of 6 tries passed
+- **Fix checked:** unit
+- **Severity:** none
+- **Evidence:** `[hw]` {trigwire-1228}
+- **Rule:** C12
+- **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)

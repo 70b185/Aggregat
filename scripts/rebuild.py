@@ -13,7 +13,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-STEPS = ["first_seen.py", "own_mods.py", "build.py", "stock_os.py", "research_snapshot.py", "export_db.py", "contradictions.py", "ecosystem_stats.py", "gaps.py", "agent_packs.py", "find_duplicates.py", "feed.py", "site_pages.py", "weekly_digest.py"]
+STEPS = ["first_seen.py", "own_mods.py", "build.py", "stock_os.py", "research_snapshot.py", "export_db.py", "contradictions.py", "ecosystem_stats.py", "gaps.py", "unread_notes.py", "agent_packs.py", "find_duplicates.py", "feed.py", "site_pages.py", "weekly_digest.py"]
 
 
 def main():

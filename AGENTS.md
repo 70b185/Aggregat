@@ -65,7 +65,7 @@ projects' code into this repository. Do not post firmware-mod links on Elektrona
   `hardware/DUPLICATES.md`, `hardware/WEAK-EVIDENCE.md`, `hardware/ADDRESS-MAP.md`, `hardware/STOCK-OS.md` (from
   `data/stock-os.yml`), `research/ECOSYSTEM-STATS.md` (from the database), everything in `export/`,
   `p/` and `d/` (the static pages), `sitemap.xml`, `feed.xml`, `state/GAPS.md`, `state/CONTRADICTIONS.md`,
-  `state/SOURCE-CHECK.md`, `state/WEEKLY.md` (the draft of the weekly post).
+  `state/SOURCE-CHECK.md`, `state/UNREAD.md` (notes in watched repos nobody has read yet), `state/WEEKLY.md` (the draft of the weekly post).
 - **Rebuild everything** after an edit: `python3 scripts/rebuild.py` (runs the generators in the right order).
 - **Check before you commit**: `python3 scripts/validate.py` (schema and cross-references) and
   `python3 -m pytest -q tests`. Pull requests run both.
@@ -76,4 +76,6 @@ projects' code into this repository. Do not post firmware-mod links on Elektrona
 - **Corrections**: a wrong claim is rarely in one place. Run `python3 scripts/find_places.py ITEM` (or `--diff` after the
   edit) and correct every place in the same change; [`hardware/AUDIT.md`](hardware/AUDIT.md) says how content is checked.
 - **Update procedure** (finding and folding changes from catalogued repos): [`docs/UPDATING.md`](docs/UPDATING.md).
+- **Unread notes**: the daily run reads the first two projects of `state/UNREAD.md`, with one subagent per project on the
+  Sonnet model (the owner asked for exactly this, to save tokens). Brief and limits: `docs/UPDATING.md`.
 - **Style**: plain English, short sentences, facts before opinions, dates as YYYY-MM-DD.

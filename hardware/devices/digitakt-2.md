@@ -514,5 +514,25 @@ Read once, not checked by a second reader.
 ## Send amounts in a kit (digikit finding 244, 2026-12-27) {digikit-1228}
 - **A track's send amount is one byte (0-127), the high byte of a Sound halfword in each kit's RAM** (DT2 1.17: `Sound[69]` and `Sound[70]`). Pattern copy and paste copy the whole kit in RAM, so the amounts follow; finding 244 lists what kit load, clear and the other stock operations do. `[emu]` (one run, no second check)
 
+## A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) {fadedlimes-kb-1228}
+One person's notes, written with failures on a unit; addresses not checked by us, and some claims contradict each other.
+- **A longer section 7 froze one build at the loading bar** (I367); the note's "exactly 321,016 bytes" does not hold for other projects. `[hw]` (symptom) / `[?]` (cause)
+- **The STRETCH machine's own code** is short-word `0x1C6782-0x1C686E` (472 bytes), reached through a table at `0x8055C840`; code outside it is shared by all voices (I368). `[doc]`
+- **Two stages per voice:** the machine's entry runs once per note and sets pitch and loop points, a common loop renders 64 samples at 96 kHz for each of 32 voices. A looped slice of 20.07 ms sounds as a steady 49.8 Hz tone. `[doc]`
+- **An eighth machine** needs the machine list, its filter table, the rank map and a 28-byte vector (`0x4005262C`, `0x40052652`) enlarged together (I369). `[doc]`
+- **Boot graphics:** the frames of one stock animation at file offsets `0x30339C-0x30539C` (8 KB) can be replaced; the area at `0x2E0800` holds fonts, and one stock scene can end in noise (I373). `[doc]`
+
+## Macro mode's readings: keys, LEDs, frame values (DT2 1.17, DN2 1.12, 2026-11) {digi-macro-1228}
+- **LED palette seen on a unit:** the high nibble of the value is an index, not a colour mask: 0 off, 1 red, 2 green, 3 deep blue, 4 yellow, 5 light blue, 6 purple, 7 white, 8 orange. `[hw]`
+- **FUNC and PAGE releases** come with flags `0x00`, other keys' with `0x10`, and after FUNC + NO the FUNC release does not come at all (I372). `[emu]`
+- **Turns pass through views that do not take them:** the pattern popup and mute mode hand every knob to the page below. A mod page must do the same, or the hidden stock page changes. `[hw]`
+- **Two card sectors `0x2DF0E00` and `0x2DF0E01`** hold the mod's setup in two copies, between the end of the +Drive and digikit's store; on the Digitone II `0x7FF000` and `0x7FF001`, where TELOS also keeps a list ([O60](../CONFLICTS.md)). `[emu]`
+
+## Euclid, transport and the voice's pitch (DT2 1.17, digikit emulator, 2026-11-03/05) {eucplus-1228}
+- **Euclid hits use the grid's steps in order:** hit 1 plays with step 1's locks, hit 2 with step 2's. FUNC + CLEAR sets the pulses to 0. `[emu]`
+- **STOP already prepares step 0:** the sequencer runs one more fire while stopped, and PLAY sends that event at once. A mod must treat a fire while stopped as the first note. `[emu]`
+- **Run state** at `0x43164f94`: 0 stopped, 1 playing, 2 paused. Scale and root are kept per pattern, not per track (`+121725`, `+121727`). `[emu]`
+- **Open:** whether an audio track follows the note a mod writes into the event (byte `+38`). Two emulator setups gave opposite results on the same day; MIDI tracks do follow it. `[?]`
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

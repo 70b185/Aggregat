@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `604c9df767be` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `82fdf3db45be` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `604c9df767be` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `82fdf3db45be` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -223,3 +223,5 @@ emulator, `doc` = read in code or documents.
 | O57 | Does the Model:Cycles 1.13 act on incoming NRPNs? |
 | O58 | What does stock Model:Cycles 1.13 do with a machine number it does not know? |
 | O59 | What the Digitone II SHARC routines `0x1c1f1e` and `0x1c244d` are (OS 1.11) |
+| O60 | Who may use Digitone II +Drive sector `0x7FF000` (OS 1.12) |
+| O61 | Is Digitone II +Drive `0x700000` free (OS 1.11)? |

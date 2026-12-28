@@ -188,6 +188,8 @@ extension and called them free until v0.65.
 | `0x700000` | ? | dn2mk2 / RIFT | +Drive library to the device's end: superblock `DN2L`, index, folders, sample frames | 1.11 | `[doc]` {dn2mk2-1121} |
 | `0x7fe000` | `0x7ff000` | TELOS 0.4 | the mod store (2 MB), below `0x800000` against rule A24 (O55) | 1.12 | `[doc]` {telos-1202} |
 | `0x7ff000` | ? | TELOS 0.4 | one project-list sector each | 1.12 | `[doc]` {telos-1202} |
+| `0x7ff000` | `0x7ff002` | macro-mode (digi_macro) | two copies of its setup; TELOS uses the same start (O60) | 1.12 | `[emu]` {digi-macro-1228} |
+| `0x700000` | `0x702000` | Voyce | its sound store: two header copies, four parts; dn2mk2 and RIFT start their library here (O61) | 1.11 | `[hw]` {voyce-1228} |
 | `0x40000` | `0x50000` | stock | the two power-fail banks of the working-project image (A at `0x40000`, B at `0x48000`; `COKi` header), inside the stock area above | 1.11 | `[doc]` {dn2mk2-1203} |
 | `0x4d8000` | `0x5d8000` | Multitone | root `MTRO`, 64 parts of `0x4000` sectors (slot headers, kernel records, header log `MTHL` at `0x4d80e0`), inside what the 1.11 notes call the factory buffer (O56) | 1.12 | `[doc]` {multitone-1204} |
 | `0x5d8000` | `0x5ee800` | Multitone shared cells (`DN2W`) | shared data records of guests | 1.12 | `[doc]` {multitone-1204} |

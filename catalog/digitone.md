@@ -1954,9 +1954,11 @@ Version: v0.2.0 (tag, 2026-12-08)
 
 Base OS: stock OS; profiles from Elektron's published MIDI tables (no OS version named)
 
-Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
+Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not reported (read 2026-12-28)
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09)_
+Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
+
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
 
 </details>
 
@@ -2016,11 +2018,11 @@ Base OS: Digitone mk1 and Keys OS 1.44 (pinned by hash); elekloader core-dn1 5.4
 
 Tests: docs/findings (read 2026-12-16): the sequencer work is checked in digiemu against a reference model; findings mark hardware runs as open. No unit result stated.
 
-Dulcarnon adds EUCLID SEQ (clustered and subdivided Euclidean rhythms combined with boolean operators, which can be frozen into trigs) and TURING MACHINE (a shift-register melody that walks or jumps within a key and range) to the Mod Menu. BACT Macros merges breath control and aftertouch into one screen of eight macros and saves its routings as stock does. Prerelease mods in the source: PV Punch (16 performance effects on the trig keys), PV Perform (macros and scenes) and PV Remote (sends the panel over MIDI for an emulator). The author's own forge is the primary home (altstrument links it); the GitHub repo is the copy we watch. Every build happens on the user's machine from the user's stock OS file; the repo holds no Elektron firmware (NOTICE). Found through altstrument's directory 2026-12-16.
+Dulcarnon adds EUCLID SEQ (clustered and subdivided Euclidean rhythms combined with boolean operators, which can be frozen into trigs) and TURING MACHINE (a shift-register melody that walks or jumps within a key and range) to the Mod Menu. BACT Macros merges breath control and aftertouch into one screen of eight macros and saves its routings as stock does. Prerelease mods in the source: PV Punch (16 performance effects on the trig keys), PV Perform (macros and scenes) and PV Remote (sends the panel over MIDI for an emulator). The author's own forge is the primary home (altstrument links it); the GitHub repo is the copy we watch. Every build happens on the user's machine from the user's stock OS file; the repo holds no Elektron firmware (NOTICE). Found through altstrument's directory 2026-12-16. 2026-12-28 (findings): the free bytes in Digitone mk1 patterns, kits and sounds, and an emulator crash on legal code.
 
 _Related: mod for `elekloader` (mod.json: each mod requires elekloader's core, and Dulcarnon its seq-events) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument firmwares/elektron-digitone/digipivi.yaml (2026-12-16), NOTICE, AGENTS.md, mods/*/mod.json, docs/findings file list (2026-12-16)_
+_Sources: altstrument firmwares/elektron-digitone/digipivi.yaml (2026-12-16), NOTICE, AGENTS.md, mods/*/mod.json, docs/findings file list (2026-12-16), docs/findings: pattern storage, sequencer DN1/DT1, plocks, core22, punch, quality, seqpage09 (2026-12-28)_
 
 </details>
 

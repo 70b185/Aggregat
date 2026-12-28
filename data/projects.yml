@@ -3697,7 +3697,8 @@ projects:
       1-128, normal trigs, pitch, velocity, length (inherit/explicit/INF), tempo/speed/total steps, import/send.
       Not supported: chords, track-default rewriting, condition/probability/micro timing/retrig, non-destructive editing.
       Length encoding per README: inherit = 0xFF, explicit INF = 0x7F, finite 0x00..0x7E. 47 commits, licence not shown.
-    sources: [GitHub README, SYXGRID README]
+      2026-12-28 (analysis documents): the trig record, its micro timing byte and chords as several records; the per-track length and speed fields were not yet checked on a unit.
+    sources: [GitHub README, SYXGRID README, "docs/analysis, docs/hardware-validation (2026-12-28)"]
 
   - id: digitakt-midi-mcp
     name: digitakt-midi-mcp
@@ -7131,7 +7132,7 @@ projects:
       builds ran on a DT2; the current per-kit build only in an emulator; the DN2 version never on a unit. GPL. Found
       by GitHub search 2026-11-02; README start read. 2026-11-05: macro setups are kept per kit and in the project
       (autosave across a restart not yet checked on a unit); older setups are not read after the format change;
-      MM_KITS=0 builds one setup for the unit.'
+      MM_KITS=0 builds one setup for the unit. 2026-12-28 (findings s1-s7): the findings give the stock key, LED and frame routines on both devices, and the LED colours seen on a unit (I372).'
     features:
       - "eight performance macros (PAGE + MOD)"
       - "each macro moves up to four parameters on the tracks you choose"
@@ -7140,6 +7141,7 @@ projects:
     - GitHub search 2026-11-02
     - README
     - "README (2026-11-11)"
+    - docs/STATUS, docs/findings (2026-12-28)
     relations:
     - {type: mod_for, id: elekloader, evidence: 'README: built with elekloader'}
     - {type: uses_tool, id: digikit, evidence: 'README: checks or gates run in digikit''s emulator (not shipped)'}
@@ -7507,12 +7509,18 @@ projects:
     status: unknown
     base_os: Digitakt II OS 1.17
     last_activity: '2026-10-07'
-    notes: Personal RE documentation of the DT2 (hardware contracts, post-mortems, SHARC audio pipeline, a granular
+    notes: >
+      Personal RE documentation of the DT2 (hardware contracts, post-mortems, SHARC audio pipeline, a granular
       machine, boot/splash) per the Digiwerk prior-art survey; no README text and no licence (no rights granted).
       Found by GitHub search 2026-11-02; README start read.
+      2026-12-28 (all seven notes): post-mortems of a granular machine and a boot animation that stopped or silenced a Digitakt II, with the author's reading of the causes (I367-I369, I373).
     sources:
     - GitHub search 2026-11-02
     - README
+    - all notes (2026-12-28)
+    tested: partly
+    tested_note: "the notes report failed and recovered builds on one Digitakt II; no finished build is offered (read 2026-12-28)"
+
   - id: digitakt-ii-splash-screens
     name: Digitakt II splash screens
     summary: "A 16-byte patch that lets the Digitakt II rotate through all five stock boot animations."
@@ -9982,7 +9990,7 @@ projects:
     devices: [digitakt]
     repo: https://github.com/tekomelu/Digi-Expression
     status: wip
-    tested: emulator
+    tested: unit
     base_os: "Digitakt MKI OS 1.54"
     license: GPL-3.0-or-later
     version: "0.13.0-experimental (2026-11-07)"
@@ -9992,16 +10000,18 @@ projects:
       Pitch bend, mod wheel, aftertouch and breath controller from an external keyboard: modulation of audio tracks 1-8,
       pass-through to MIDI out on tracks A-H, velocity sensitivity per track, presets, saved with the project. A Modwerk SDK module, in the Modwerk library since 2026-11-07. Tested with host unit checks and in digiemu; ships a
       hardware stress-test script. Found by GitHub search 2026-11-05.
+      2026-12-28 (test documents): the author records every run on a Digitakt mk1. Version 0.8 froze the unit, 0.12.4 passed a full run over DIN and USB, 0.13.0 a short one (I366, I375).
     features:
       - "pitch bend, mod wheel, aftertouch and breath from an external keyboard"
       - "modulate audio track parameters"
       - "pass them through on MIDI tracks"
       - "velocity sensitivity per track"
       - "presets, saved with the project"
-    sources: [GitHub search 2026-11-06, README, "README (2026-11-11)", "README (2026-12-21)"]
+    sources: [GitHub search 2026-11-06, README, "README (2026-11-11)", "README (2026-12-21)", "docs/RESEARCH-OS154, docs/HARDWARE-TESTS, TESTING, results/hardware (2026-12-28)"]
     relations:
     - {type: mod_for, id: modwerk, evidence: 'README: a module for Modwerk, written with the Modwerk SDK'}
     - {type: uses_tool, id: digiemu, evidence: 'README: tested on the firmware in the digiemu emulator'}
+    tested_note: "the author's Digitakt mk1: 0.12.4 passed the full test program over DIN and USB, 0.13.0 passed 11 of 11 checks (read 2026-12-28)"
 
   - id: ms-mods-yanhugman
     name: Elektron Model:Samples mods (Yan Hugman)
@@ -10894,13 +10904,14 @@ projects:
       end of the audio and MIDI step fire (0x400d6e10, 0x400d7234 on OS 1.17). Built from your own OS file with
       shell scripts for Linux; a research log and a design document come with it. Credits Aggregat's rules and
       device facts for its build checks and flash procedure. Found via the owner 2026-11-08.
+      2026-12-28 (research log): how stock Euclid picks its steps and locks, and two emulator runs that disagree on whether audio tracks follow the new notes.
     features:
       - "generated melodies for the stock Euclidean sequencer, Torso T-1 style"
       - "notes from the pattern's scale and root"
       - "NOTES page: range, phrase shape and length"
       - "RANDOM page: variance, seed and lock"
       - "off by default, patterns are not rewritten"
-    sources: [owner 2026-11-08, README, mods/eucplus-dt2/mod.json, "README (2026-11-11)"]
+    sources: [owner 2026-11-08, README, mods/eucplus-dt2/mod.json, "README (2026-11-11)", "docs/RESEARCH-LOG (2026-12-28)"]
     relations:
     - {type: mod_for, id: elekloader, evidence: 'README: an Elekloader linkable mod (format 2), requires core-dt2 1.0'}
     - {type: uses_tool, id: digikit, evidence: 'README: every EUC+ test runs in digikit''s Digitakt II emulator'}
@@ -12630,13 +12641,14 @@ projects:
       power-on, about 12-15 minutes) and ships no Elektron firmware. 26 commits, all by the author; created
       2026-11-13. Found by GitHub search 2026-11-22.
       2026-11-23: listed by altstrument (beta-35, patch-your-own, no brick-risk flag).
+      2026-12-28 (build log): the log names what failed on the unit and why, image by image; lost notes on other tracks were cured in the emulator only (I370, I371).
     features:
       - "one key or trig plays a whole chord (type, extension, key, voicing)"
       - "voices glide from chord to chord along shaped paths, with glide time, timing and order per track"
       - "Moves such as Bloom, Cascade and Spiral, plus drift, vibrato and scrubbing"
       - "works on FM TONE, WAVETONE, FM DRUM and SWARMER tracks as four extra pages"
     install: "python3 install/digiglide_patch.py on the official Digitone_II_OS1.12.syx, then send the result with Elektron Transfer"
-    sources: ["state/NEW.md 2026-11-22", "README, NOTICE (2026-11-22)", "altstrument directory entry (2026-11-23)"]
+    sources: ["state/NEW.md 2026-11-22", "README, NOTICE (2026-11-22)", "altstrument directory entry (2026-11-23)", "notes/build_log, notes/open_questions (2026-12-28)"]
 
   # ================================================================ found 2026-11-23
   - id: syntakt-project-bengleg
@@ -12670,6 +12682,7 @@ projects:
       main; checked only in headless Chrome with the owner's stock file (a wrong .syx shows Ready until Build is
       pressed, then it is refused); the engine stays synfact-dev pinned at fcbc288, licence GPL-3.0-or-later for
       that code. Still open: the DelayCtrl 9-step rate list on a unit. Listed by altstrument 2026-11-23.
+      2026-12-28 (history and discovery log): which attempts failed and which parts the author confirmed on the unit.
     features:
       - "DelayCtrl: MOD B becomes an Octatrack-style freeze and beat repeat with chop-lock and fades"
       - "DJ filter in the FX filter's TYPE list (in place of LP-Notch)"
@@ -12677,7 +12690,7 @@ projects:
       - "a rearranged FX SYN page with reverb, filter and send controls"
       - "browser builder that patches your own OS 1.41 file locally"
     install: "build from your own Syntakt_OS1.41.syx on the GitHub Pages builder or with tools/build/build.py, then send it with Elektron Transfer"
-    sources: ["state/NEW.md 2026-11-23", "README, MANUAL, PROJECT_STATUS, RECOVERY, LICENSE (2026-11-23)", "PROJECT_STATUS, STATE (2026-11-24)"]
+    sources: ["state/NEW.md 2026-11-23", "README, MANUAL, PROJECT_STATUS, RECOVERY, LICENSE (2026-11-23)", "PROJECT_STATUS, STATE (2026-11-24)", "DISCOVERY_LOG, HISTORY, STATE, docs (2026-12-28)"]
     relations:
     - {type: builds_on, id: synthack-os-upstream, evidence: 'README and PROJECT_STATUS: built on SyntHack-OS by Angelo-politek; upstream SyntHack mods in mods/'}
     - {type: uses_tool, id: synfact, evidence: 'README: the browser build needs synfact-dev js/src at a pinned commit, never vendored'}
@@ -13045,7 +13058,7 @@ projects:
     repo: https://github.com/vkorf/trigwire
     license: MIT
     status: active
-    tested: not-stated
+    tested: partly
     base_os: "stock OS; profiles from Elektron's published MIDI tables (no OS version named)"
     version: "v0.2.0 (tag, 2026-12-08)"
     last_activity: "2026-12-08"
@@ -13057,12 +13070,15 @@ projects:
       Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial
       (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump
       back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09.
+      2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
     features:
       - "set any parameter by name from Python, the command line or an MCP server"
       - "snapshots of a box's state, saved and applied"
       - "receive SysEx dumps to files and send them back"
       - "an AI assistant can play and shape the box and control Ableton Live"
-    sources: ["state/NEW.md 2026-12-09", "README, tags (2026-12-09)"]
+    sources: ["state/NEW.md 2026-12-09", "README, tags (2026-12-09)", "docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)"]
+    tested_note: "the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not reported (read 2026-12-28)"
+
   - id: octaslice
     name: OctaSlice
     summary: "A browser app that cuts full tracks into bar-aligned sections and exports them with Octatrack slice files."
@@ -13241,12 +13257,13 @@ projects:
       and scenes) and PV Remote (sends the panel over MIDI for an emulator). The author's own forge is the primary home
       (altstrument links it); the GitHub repo is the copy we watch. Every build happens on the user's machine from the
       user's stock OS file; the repo holds no Elektron firmware (NOTICE). Found through altstrument's directory 2026-12-16.
+      2026-12-28 (findings): the free bytes in Digitone mk1 patterns, kits and sounds, and an emulator crash on legal code.
     features:
       - "Euclidean rhythm generator per synth track, freezable into trigs"
       - "Turing-style shift-register melody with a quantizer"
       - "eight macros from breath control and aftertouch"
     install: "add core-dn1 5.4 and seq-events 0.1 to an elekloader build from your own Digitone OS 1.44 file, then the digipivi mods from the release or the Elekloader Shop"
-    sources: ["altstrument firmwares/elektron-digitone/digipivi.yaml (2026-12-16)", "NOTICE, AGENTS.md, mods/*/mod.json, docs/findings file list (2026-12-16)"]
+    sources: ["altstrument firmwares/elektron-digitone/digipivi.yaml (2026-12-16)", "NOTICE, AGENTS.md, mods/*/mod.json, docs/findings file list (2026-12-16)", "docs/findings: pattern storage, sequencer DN1/DT1, plocks, core22, punch, quality, seqpage09 (2026-12-28)"]
     relations:
     - {type: mod_for, id: elekloader, evidence: 'mod.json: each mod requires elekloader''s core, and Dulcarnon its seq-events'}
   - id: elektron-mods-water-feature
@@ -13847,12 +13864,13 @@ projects:
       whether they survive an OS update is not known. Includes seven dnfw mods (lfolength, degreetranspose, arpscale,
       arpplocks, moddest, fxmod, usbprobe); machine slot, page code, sound loader and build tools come from dnfw, mostly
       Waverider. Created 2026-12-23. Found by GitHub search 2026-12-24.
+      2026-12-28 (project notes): load tables, listening results and the design of the sound store; its place on the +Drive is also where DN2 mk2 and RIFT keep their library (O61, I374).
     features:
       - "a singing voice machine with six voices and per-voice syllable lists"
       - "syllables and voices lockable per step"
       - "up to 16 notes, chords share up to 90 singers"
       - "seven dnfw mods included (LFO length, degree transpose, arp scale and p-locks, mod destinations, FX mod)"
-    sources: ["state/NEW.md 2026-12-24", "README (2026-12-24)"]
+    sources: ["state/NEW.md 2026-12-24", "README (2026-12-24)", "docs/how-voyce-was-built, docs/project_notes (2026-12-28)"]
     relations:
     - {type: builds_on, id: dn2-firmware-explore, evidence: 'README: built on dnfw; machine slot, page code, sound loader and build tools come from it'}
 

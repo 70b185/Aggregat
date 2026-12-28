@@ -424,5 +424,21 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 ## Send amounts in a kit (digikit finding 244, 2026-12-27) {digikit-1228}
 - **A track's send amount is one byte (0-127), the high byte of a Sound halfword in each kit's RAM** (DN2 1.12: `Sound[100]`). Pattern copy and paste copy the whole kit in RAM, so the amounts follow; finding 244 lists what kit load, clear and the other stock operations do. `[emu]` (one run, no second check)
 
+## DigiGlide's build log: pitch, voices, slots (DN2 1.11/1.12, 2026-11-09/22) {digiglide-1228}
+- **A sounding voice can be bent from the ColdFire:** the note word of each voice in the frame is read every block in steps of 1/256 semitone, and a change without a note-on does not restart the envelope. No DSP code is needed. `[emu]`
+- **Reserving voices for a track:** the stock setter `0x40029094` (config, track, count) gives a track its own voices; writing the byte alone does nothing. `[emu]`
+- **Sound slots are not empty:** every stock sound holds `0x2700` in slot 93 (I371). `[hw]`
+- **`0x4018a97a` builds the app object** when the pointer `0x446478d0` is still 0. Called from a page hook during the start it froze some builds in the emulator and not others; read the pointer instead. `[emu]`
+- **A retrig ends its first note twice:** at the retrig and at the note's own length; a mod that drives the voices must swallow the second note-off. `[emu]`
+- **Heavy work on note frames cost other tracks their notes** (I370). `[hw]` (symptom) / `[?]` (cause)
+
+## Voyce on the unit: singers, load, the card (DN2 1.11, 2026-12-20/22) {voyce-1228}
+- **Load on one unit:** silent 33.7 %, 16 Scat notes 41.3 %, four Choir notes 43.1 %, 12 high Choir notes 64.2 %, FM Tone with 16 notes 63.8 %. One run missed 3 of 45,010 frames, the repeat none; the cause is not known. `[hw]`
+- **Estimates against the unit:** the project's first voice engine cost 3.5 to 4 times its estimate, the later one 1.3 to 1.5 times, so it measured early on the unit. `[hw]`
+- **DSP memory keeps its contents over a restart,** partly even over a short power cut, so a marker there can point at old data. Voyce clears its marker in the first frame. `[doc]`
+- **Key velocity reaches the DSP times 256.** Read as 0-127 it plays far too soft or wrong; the PC model had agreed with itself. `[doc]`
+- **The amp's release also cuts sound a machine makes after key-up:** at the stock value 24 it is 25 dB down after 0.2 s, at 100 about 1 dB. `[emu]`
+- **Its sounds sit at +Drive sectors `0x700000-0x702000`,** where dn2mk2 and RIFT keep their library ([O61](../CONFLICTS.md)). It writes only if the place is blank or its own. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

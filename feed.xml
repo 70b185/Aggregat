@@ -31,6 +31,20 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Fold the notes of ten projects and list what nobody has read yet</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1c8e6825ff8f224caf0ea580299571e22210fc19"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1c8e6825ff8f</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Audit 2026-W53: 14 confirmed, 1 differs, 0 not checked (#65)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/175e9b1a08feef86afa4d5edd5d50e998ce309dd"/>
+    <id>https://70b185.github.io/Aggregat/#commit-175e9b1a08fe</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-27</title>
     <link href="https://github.com/70b185/Aggregat/commit/e47a7c6c2f784f9a705525c752397a342a8d412a"/>
     <id>https://70b185.github.io/Aggregat/#commit-e47a7c6c2f78</id>
@@ -438,20 +452,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-4dc0a28401ad</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-15: fold 16 changed repos, Modwerk hiatus, I335</title>
-    <link href="https://github.com/70b185/Aggregat/commit/47ffbee28fe0970243dfab8579c68c296b7a93b4"/>
-    <id>https://70b185.github.io/Aggregat/#commit-47ffbee28fe0</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: VERB+ (Digitakt mk1) (Mod, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=verbplus-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-verbplus-dt</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>VERB+ gives the Digitakt mk1's stock reverb a second page: size, diffusion, tail, width, pump, lo-fi and freeze.</summary>
   </entry>
 </feed>

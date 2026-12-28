@@ -728,3 +728,33 @@ def test_entry_page_leads_with_the_story():
     p = next(p for p in yaml.safe_load((ROOT / "data" / "projects.yml").read_text(encoding="utf-8"))["projects"] if p["id"] == "elekloader")
     import html
     assert html.escape(p["story"]) in page and page.index(html.escape(p["story"])) < page.index("<dl>")
+
+
+def test_first_generation_boxes_get_their_device():
+    """"Digitakt (mk1)" names the device too; seven incidents had none in the database until 2026-12-28."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import export_db
+    assert export_db.devices_in("Digitakt (mk1), OS 1.54") == export_db.devices_in("Digitakt mk1") == ["digitakt"]
+    assert export_db.devices_in("Digitone (mk1) and Digitakt II") == ["digitakt-2", "digitone"]
+
+
+def test_unread_notes_finds_what_a_first_baseline_hides():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import unread_notes as u
+    assert [u.kind_of(p) for p in ("docs/HARDWARE-TESTS.md", "docs/findings/01-boot.md", "HANDOFF.md")] == [0, 1, 2]
+    assert not any(u.kind_of(p) is not None for p in ("README.md", "CHANGELOG.md", "vendor/x/TESTING.md", "mod.json", "MANUAL.md"))
+    prints = {"new": {"files": {"README.md": "a", "TESTING.md": "b"}}, "old": {"files": {"docs/STATUS.md": "c"}},
+              "fork": {"files": {"docs/STATUS.md": "c"}}, "dir-x": {"files": {"TESTING.md": "d"}}}
+    notes = u.notes_by_project(prints, {"old": "2026-11-01", "fork": "2026-12-01", "new": "2026-12-28"})
+    assert notes == {"new": {"TESTING.md": 0}, "old": {"docs/STATUS.md": 2}}      # a copied file counts once
+    assert u.unread(notes, {"old": ["docs/STATUS.md"]}) == {"new": {"TESTING.md": 0}}
+    left = {"a": {"STATUS.md": 2}, "b": {"TESTING.md": 0}, "c": {"TESTING.md": 0}}
+    assert u.ranked(left, {"c": ["x.md"]}, {"a": ["digitakt"], "b": ["octatrack"], "c": ["digitakt"]}) == ["b", "a", "c"]
+
+
+def test_marking_notes_as_read(tmp_path, monkeypatch):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import unread_notes as u
+    monkeypatch.setattr(u, "REGISTER", tmp_path / "read.json")
+    assert u.mark("p", ["TESTING.md", "src/main.c"]) == 1 and u.mark("p", ["TESTING.md"]) == 0
+    assert u.load(u.REGISTER) == {"p": ["TESTING.md"]}

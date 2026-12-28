@@ -298,8 +298,8 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 ### I15. A frequency shifter froze the unit at boot
 - **Unit:** Digitakt II (digikit `fx/freqshift`, send route)
 - **Seen:** frozen at boot; the emulator showed nothing.
-- **Cause (two causes, isolated on the unit):** a selas defect left a nested hardware-loop end compressed; code copied into L2 at run time was not written back from the data cache.
-- **Fix:** `.NOCOMPRESS` around nested loops; cache write-back before running copied code. Ran on send and master 2026-10-30.
+- **Cause (two suspects, not isolated):** very likely a selas defect that left a nested hardware-loop end compressed. The code copied into L2 at run time was also not written back from the data cache. Both were changed in one build; the project says that a build with only the loop fix would tell which one stopped the unit. (corrected 2026-12-28)
+- **Fix:** `.NOCOMPRESS` around nested loops (later a fix in digikit's fork of the assembler); cache write-back before running copied code. With both, it ran on send and master on a unit, 2026-10-30.
 - **Status:** fixed.
 - **Fix checked:** unit
 - **Severity:** no-boot

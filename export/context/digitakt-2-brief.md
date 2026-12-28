@@ -36,7 +36,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw] (not independently checked)
 - **A26** Never publish in reply words 7-678 (DT2/DN2): they are audio. [doc] [hw]
 - **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw] (not independently checked)
-- **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [hw]
+- **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [doc]
 - **A29** Leave a trail the ColdFire can read when the DSP stops. [hw]
 - **A30** Keep the container under `0x200000` bytes and section 2's table version stock. [doc]
 - **A31** A negative is only as good as the search that produced it. [doc]
@@ -173,7 +173,7 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 
 31 incidents. The 13 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt-2.md](digitakt-2.md); or ask `list_incidents`.
 
-- **I15** [no-boot] A frequency shifter froze the unit at boot. Fix: `.NOCOMPRESS` around nested loops; cache write-back before running copied code. Ran on send and master 2026-10-30. Fix checked: unit. Rules: A45,A28,A41.
+- **I15** [no-boot] A frequency shifter froze the unit at boot. Fix: `.NOCOMPRESS` around nested loops (later a fix in digikit's fork of the assembler); cache write-back before running copied code. With both, it ran on send and master on a unit, 2026-10-30. Fix checked: unit. Rules: A45,A28,A41.
 - **I16** [no-boot] A decoded section 7 over 1 MiB crashed the unit. Fix: keep the decoded section 7 under `0xfffff` bytes. Fix checked: none. Rules: A46.
 - **I18** [no-boot] The flash cave reportedly froze a unit at the logo. Fix: check the bytes the other cave users leave; prove the cave on a hard run. Fix checked: open. Rules: A43.
 - **I44** [no-boot] Recovery used on a Digitakt II after a crashing build; a cheap cable delivered nothing. Fix: rehearse recovery with your exact cable and the stock file. Fix checked: none. Rules: A11,A36.

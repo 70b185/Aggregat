@@ -7,7 +7,7 @@
    "devices": 13,
    "relations": 554,
    "rules": 206,
-   "sources": 795,
+   "sources": 796,
    "conflicts": 79,
    "facts": 2994,
    "goals": 8,
@@ -24860,8 +24860,8 @@
    "id": "A28",
    "section": "A. Safety - never skip",
    "title": "Code you copy into SHARC memory at run time must be written back from the data cache before it runs.",
-   "text": "A28. Code you copy into SHARC memory at run time must be written back from the data cache before it runs. Use a write-back invalidation of the DM and PM caches together (`SHL1C_CFG`), then an instruction-cache invalidation, and keep the 12 instructions after every cache-register write 48-bit. Never mix invalidation and write-back-invalidation in one write. The emulator has no cache model. `[hw]` {digikit-f91} Incidents: [I15](INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot), [I35](INCIDENTS.md#i35-usb-replies-stayed-stale-for-minutes).",
-   "evidence": "hw",
+   "text": "A28. Code you copy into SHARC memory at run time must be written back from the data cache before it runs. Use a write-back invalidation of the DM and PM caches together (`SHL1C_CFG`), then an instruction-cache invalidation, and keep the 12 instructions after every cache-register write 48-bit. Never mix invalidation and write-back-invalidation in one write. The emulator has no cache model. `[doc]` (the chip manual, read by digikit; whether a missing write-back alone stops a unit is not shown: the build that ran had the loop fix of A45 too) {digikit-f91} Incidents: [I15](INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot), [I35](INCIDENTS.md#i35-usb-replies-stayed-stale-for-minutes).",
+   "evidence": "doc",
    "sources": "digikit-f91",
    "devices": "",
    "basis": "public"
@@ -25030,7 +25030,7 @@
    "id": "A45",
    "section": "A. Safety - never skip",
    "title": "Keep the end of every SHARC hardware loop in 48-bit ISA (DT2/DN2).",
-   "text": "A45. Keep the end of every SHARC hardware loop in 48-bit ISA (DT2/DN2). The last 11 instructions of a hardware loop, and all of a loop shorter than that, must be legacy 48-bit instructions; the rest of the code may be compressed. Three projects reached this independently: - digikit: a selas defect left the end of a nested loop compressed, and `fx/freqshift` froze a real Digitakt II at boot while the emulator ran it ([digitakt-2.md](devices/digitakt-2.md)) {digikit-f91}; - the digitone-2-modding-skill checks it with `hwrules.py`, and stock DN2 1.11 obeys it in all 286 loops; its full list (loop end, `LCE`, CALL and branch spacing, same-DAG) is in [digitone-2-os111-firmware-map.md](devices/digitone-2-os111-firmware-map.md) {dn2-skill-scripts}; - the DT2 Plaits port compresses everything else and keeps loop ends in ISA ([digitakt-2-dsp-optimizing.md](devices/digitakt-2-dsp-optimizing.md)). Incidents: [I15](INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot), [I361](INCIDENTS.md#i361-a-build-hung-right-after-the-boot-animation-very-likely-from-compressed-hardware-loops-private-test-build-digitakt-ii). Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41), since the emulator does not enforce it. `[hw]` Check the finished DSP stream too, not only each source file: a private Digitakt II build with twelve compressed loops passed the emulator and hung after the boot animation (I361; very likely this cause, not proven alone). `[hw]` (the hang) {own-findings-1227}",
+   "text": "A45. Keep the end of every SHARC hardware loop in 48-bit ISA (DT2/DN2). The last 11 instructions of a hardware loop, and all of a loop shorter than that, must be legacy 48-bit instructions; the rest of the code may be compressed. Three projects reached this independently: - digikit: a selas defect left the end of a nested loop compressed, and `fx/freqshift` froze a real Digitakt II at boot while the emulator ran it; very likely this cause, since the fixed build also wrote the data cache back ([digitakt-2.md](devices/digitakt-2.md)) {digikit-f91}; - the digitone-2-modding-skill checks it with `hwrules.py`, and stock DN2 1.11 obeys it in all 286 loops; its full list (loop end, `LCE`, CALL and branch spacing, same-DAG) is in [digitone-2-os111-firmware-map.md](devices/digitone-2-os111-firmware-map.md) {dn2-skill-scripts}; - the DT2 Plaits port compresses everything else and keeps loop ends in ISA ([digitakt-2-dsp-optimizing.md](devices/digitakt-2-dsp-optimizing.md)). Incidents: [I15](INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot), [I361](INCIDENTS.md#i361-a-build-hung-right-after-the-boot-animation-very-likely-from-compressed-hardware-loops-private-test-build-digitakt-ii). Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41), since the emulator does not enforce it. `[hw]` Check the finished DSP stream too, not only each source file: a private Digitakt II build with twelve compressed loops passed the emulator and hung after the boot animation (I361; very likely this cause, not proven alone). `[hw]` (the hang) {own-findings-1227}",
    "evidence": "hw",
    "sources": "digikit-f91,dn2-skill-scripts,own-findings-1227",
    "devices": "digitakt-2,digitone-2",
@@ -30474,6 +30474,11 @@
    "url": "https://github.com/elekloader/elekloader/blob/HEAD/docs/DRIVE-MACHINES.md"
   },
   {
+   "key": "elekloader-1228",
+   "what": "elekloader/elekloader `mods/seq-events-dt1/README.md` (Digitakt mk1 OS 1.53/1.54, main 069fd13, 2026-12-22; read 2026-12-28 for the weekly audit)",
+   "url": "https://github.com/elekloader/elekloader/blob/HEAD/mods/seq-events-dt1/README.md"
+  },
+  {
    "key": "dn2mk2-1224",
    "what": "De-Pattern/dn2mk2-firmware `releases/v1.16.md`, `FIRMWARE.md` (Digitone II OS 1.11, 2026-12-23; read 2026-12-24)",
    "url": "https://github.com/De-Pattern/dn2mk2-firmware/blob/HEAD/releases/v1.16.md"
@@ -33006,26 +33011,26 @@
    "file": "hardware/devices/analog-rytm.md",
    "line": 20,
    "section": "Analog Rytm (MKI, MKII) - OS 1.73 / 1.74 / Flash and recovery",
-   "text": "The bootstrap supports several flash vendors and picks the geometry from the RDID:",
-   "evidence": "",
-   "sources": "analog-emu-mk1,rytm-fw-re,rytm-mk1-mods",
+   "text": "The bootstrap supports several flash vendors and picks the geometry from the RDID: | Vendor | Page | Erase block | |---|---|---| | Spansion `0x01 2018` | 0x200 | 0x40000 | | Winbond `0xEF` | 0x100 | 0x10000 | | Macronix `0xC2` | 0x100 | 0x10000 | | ISSI `0x9D` | 0x100 | 0x10000 | | EON `0x1C` | 0x100 | 0x10000 | The geometry therefore differs per unit. This very likely explains the two geometries reported for DT2/DN2 (CONFLICTS O8) and why a Spansion-only protection command does nothing on a Winbond unit (O9). `[doc]` {rytm-fw-re}",
+   "evidence": "doc",
+   "sources": "rytm-fw-re",
    "devices": "analog-rytm",
-   "addresses": "",
+   "addresses": "0x10000,0x40000",
    "id": 129,
-   "fid": "analog-rytm#6ad83236",
+   "fid": "analog-rytm#0dc958c3",
    "basis": "public"
   },
   {
    "file": "hardware/devices/analog-rytm.md",
-   "line": 21,
+   "line": 31,
    "section": "Analog Rytm (MKI, MKII) - OS 1.73 / 1.74 / Flash and recovery",
-   "text": "An OS `.syx` can be sent from a host script over USB, as Elektron Transfer sends it: rytm-mods-src's `tools/flash.py` needs Transfer and Overbridge closed, and the unit asks for YES before it takes the file. `[doc]` {rytm-mods-src-1130} | Vendor | Page | Erase block | |---|---|---| | Spansion `0x01 2018` | 0x200 | 0x40000 | | Winbond `0xEF` | 0x100 | 0x10000 | | Macronix `0xC2` | 0x100 | 0x10000 | | ISSI `0x9D` | 0x100 | 0x10000 | | EON `0x1C` | 0x100 | 0x10000 | The geometry therefore differs per unit. This very likely explains the two geometries reported for DT2/DN2 (CONFLICTS O8) and why a Spansion-only protection command does nothing on a Winbond unit (O9). `[doc]`",
+   "text": "An OS `.syx` can be sent from a host script over USB, as Elektron Transfer sends it: rytm-mods-src's `tools/flash.py` needs Transfer and Overbridge closed, and the unit asks for YES before it takes the file. `[doc]` {rytm-mods-src-1130}",
    "evidence": "doc",
    "sources": "rytm-mods-src-1130",
    "devices": "analog-rytm",
-   "addresses": "0x10000,0x40000",
+   "addresses": "",
    "id": 130,
-   "fid": "analog-rytm#f7b9bf24",
+   "fid": "analog-rytm#ed8a98a9",
    "basis": "public"
   },
   {
@@ -38622,13 +38627,13 @@
    "file": "hardware/devices/digitakt-2.md",
    "line": 49,
    "section": "Digitakt II / Hardware test evidence for the mods",
-   "text": "A second SHARC stop on a real DT2: `fx/freqshift` on the send route froze the unit at boot; the emulator showed nothing (findings 77, 91). Two causes were found. `[hw]` {digikit-f91} ([I15](../INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot)) A selas defect left the end of a nested hardware loop compressed (VISA). The last 11 instructions of every hardware loop must be 48-bit ISA, so wrap nested loops in `.NOCOMPRESS` ([rule A45](../AGENT-RULES.md)). Code copied into L2 at run time was not written back from the data cache. After both fixes, freqshift ran on the send and master routes (2026-10-30).",
+   "text": "A second SHARC stop on a real DT2: `fx/freqshift` on the send route froze the unit at boot; the emulator showed nothing (findings 77, 91). Two faults were found and fixed together; the loop end is the likely cause, not proven alone. `[hw]` {digikit-f91} ([I15](../INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot)) A selas defect left the end of a nested hardware loop compressed (VISA). The last 11 instructions of every hardware loop must be 48-bit ISA, so wrap nested loops in `.NOCOMPRESS` ([rule A45](../AGENT-RULES.md)). Code copied into L2 at run time was not written back from the data cache. After both fixes, freqshift ran on the send and master routes (2026-10-30).",
    "evidence": "hw",
    "sources": "digikit-f91",
    "devices": "digitakt-2",
    "addresses": "",
    "id": 561,
-   "fid": "digitakt-2#c4f41259",
+   "fid": "digitakt-2#1a314068",
    "basis": "public"
   },
   {
@@ -43237,13 +43242,13 @@
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
-   "text": "Step fire (seq-events-dt1): the audio tracks fire from `0x4006f4be` and the MIDI tracks from `0x4006f846`, with the same addresses and bytes on OS 1.53 and 1.54. seq-events hooks 15 jsr sites (audio `0x4006f4dc`, `0x4006f51a`, `0x4006f564`, `0x4006f56e`, `0x4006f582`, `0x4006f5be`, `0x4006f750`, `0x4006f772`; MIDI `0x4006f864`, `0x4006f8a4`, `0x4006f8ee`, `0x4006f8f8`, `0x4006f90c`, `0x4006f98a`, `0x4006f9a6`), none shared with core's or Machine Pages' sites; Euclidean patches `0x4006f51a` and `0x4006f584` (inside seq-events' `0x4006f582` site), so the two cannot share a build. The sequencer re-arm is at `0x4006fb82`. `[emu]` {modwerk-1128}",
+   "text": "Step fire (seq-events-dt1): the audio tracks fire from `0x4006f4be` and the MIDI tracks from `0x4006f846`, with the same addresses and bytes on OS 1.53 and 1.54. seq-events hooks 15 jsr sites (audio `0x4006f4dc`, `0x4006f51a`, `0x4006f564`, `0x4006f56e`, `0x4006f582`, `0x4006f5be`, `0x4006f750`, `0x4006f772`; MIDI `0x4006f864`, `0x4006f8a4`, `0x4006f8ee`, `0x4006f8f8`, `0x4006f90c`, `0x4006f98a`, `0x4006f9a6`), none shared with core's or Machine Pages' sites; Euclidean patches `0x4006f51a` and `0x4006f584` (inside seq-events' `0x4006f582` site), so the two cannot share a build. The sequencer re-arm is at `0x4006fb82`. `[emu]` {modwerk-1128} {elekloader-1228}",
    "evidence": "emu",
-   "sources": "gestalt-dt-1128,modwerk-1128",
+   "sources": "elekloader-1228,gestalt-dt-1128,modwerk-1128",
    "devices": "digitakt",
    "addresses": "0x4006f4be,0x4006f4dc,0x4006f51a,0x4006f564,0x4006f56e,0x4006f582,0x4006f584,0x4006f5be,0x4006f750,0x4006f772,0x4006f846,0x4006f864,0x4006f8a4,0x4006f8ee,0x4006f8f8,0x4006f90c,0x4006f98a,0x4006f9a6,0x4006fb82",
    "id": 916,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "basis": "public"
   },
   {
@@ -66039,13 +66044,13 @@
    "file": "hardware/common/dt2-dn2-sharc-crosscheck.md",
    "line": 12,
    "section": "Digitakt II and Digitone II SHARC: which findings hold on both (task T19, 2026-11-02) / 1. Shown on both units `[hw]`",
-   "text": "Hardware loop ends in 48-bit ISA (rule A45): a DT2 froze at boot from a compressed loop end; stock DN2 1.11 obeys the rule in all 286 loops and the DN2 skill enforces it. {digikit-f91} {dn2-skill-scripts}",
+   "text": "Hardware loop ends in 48-bit ISA (rule A45): a DT2 froze at boot, very likely from a compressed loop end (I15); stock DN2 1.11 obeys the rule in all 286 loops and the DN2 skill enforces it. {digikit-f91} {dn2-skill-scripts}",
    "evidence": "hw",
    "sources": "digikit-f91,dn2-skill-scripts",
    "devices": "digitakt-2,digitone-2",
    "addresses": "",
    "id": 2670,
-   "fid": "dt2-dn2-sharc-crosscheck#b91823d8",
+   "fid": "dt2-dn2-sharc-crosscheck#1356fa87",
    "basis": "public"
   },
   {
@@ -71335,9 +71340,9 @@
   {
    "address": "0x10000",
    "value": 65536,
-   "fid": "analog-rytm#f7b9bf24",
+   "fid": "analog-rytm#0dc958c3",
    "file": "hardware/devices/analog-rytm.md",
-   "line": 21,
+   "line": 20,
    "section": "Analog Rytm (MKI, MKII) - OS 1.73 / 1.74 / Flash and recovery",
    "devices": "analog-rytm",
    "evidence": "doc"
@@ -71345,9 +71350,9 @@
   {
    "address": "0x40000",
    "value": 262144,
-   "fid": "analog-rytm#f7b9bf24",
+   "fid": "analog-rytm#0dc958c3",
    "file": "hardware/devices/analog-rytm.md",
-   "line": 21,
+   "line": 20,
    "section": "Analog Rytm (MKI, MKII) - OS 1.73 / 1.74 / Flash and recovery",
    "devices": "analog-rytm",
    "evidence": "doc"
@@ -84975,7 +84980,7 @@
   {
    "address": "0x4006f4be",
    "value": 1074197694,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -84985,7 +84990,7 @@
   {
    "address": "0x4006f4dc",
    "value": 1074197724,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -84995,7 +85000,7 @@
   {
    "address": "0x4006f51a",
    "value": 1074197786,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85005,7 +85010,7 @@
   {
    "address": "0x4006f564",
    "value": 1074197860,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85015,7 +85020,7 @@
   {
    "address": "0x4006f56e",
    "value": 1074197870,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85025,7 +85030,7 @@
   {
    "address": "0x4006f582",
    "value": 1074197890,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85035,7 +85040,7 @@
   {
    "address": "0x4006f584",
    "value": 1074197892,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85045,7 +85050,7 @@
   {
    "address": "0x4006f5be",
    "value": 1074197950,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85055,7 +85060,7 @@
   {
    "address": "0x4006f750",
    "value": 1074198352,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85065,7 +85070,7 @@
   {
    "address": "0x4006f772",
    "value": 1074198386,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85075,7 +85080,7 @@
   {
    "address": "0x4006f846",
    "value": 1074198598,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85085,7 +85090,7 @@
   {
    "address": "0x4006f864",
    "value": 1074198628,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85095,7 +85100,7 @@
   {
    "address": "0x4006f8a4",
    "value": 1074198692,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85105,7 +85110,7 @@
   {
    "address": "0x4006f8ee",
    "value": 1074198766,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85115,7 +85120,7 @@
   {
    "address": "0x4006f8f8",
    "value": 1074198776,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85125,7 +85130,7 @@
   {
    "address": "0x4006f90c",
    "value": 1074198796,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85135,7 +85140,7 @@
   {
    "address": "0x4006f98a",
    "value": 1074198922,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85145,7 +85150,7 @@
   {
    "address": "0x4006f9a6",
    "value": 1074198950,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -85155,7 +85160,7 @@
   {
    "address": "0x4006fb82",
    "value": 1074199426,
-   "fid": "digitakt#4a4d361a",
+   "fid": "digitakt#0b5b47f2",
    "file": "hardware/devices/digitakt.md",
    "line": 141,
    "section": "Digitakt (mk1) / seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27)",
@@ -117552,9 +117557,9 @@
    "title": "A frequency shifter froze the unit at boot",
    "unit": "Digitakt II (digikit `fx/freqshift`, send route)",
    "seen": "frozen at boot; the emulator showed nothing.",
-   "cause": "a selas defect left a nested hardware-loop end compressed; code copied into L2 at run time was not written back from the data cache.",
-   "cause_found_by": "two causes, isolated on the unit",
-   "fix": "`.NOCOMPRESS` around nested loops; cache write-back before running copied code. Ran on send and master 2026-10-30.",
+   "cause": "very likely a selas defect that left a nested hardware-loop end compressed. The code copied into L2 at run time was also not written back from the data cache. Both were changed in one build; the project says that a build with only the loop fix would tell which one stopped the unit. (corrected 2026-12-28)",
+   "cause_found_by": "two suspects, not isolated",
+   "fix": "`.NOCOMPRESS` around nested loops (later a fix in digikit's fork of the assembler); cache write-back before running copied code. With both, it ran on send and master on a unit, 2026-10-30.",
    "status": "fixed.",
    "fix_checked": "unit",
    "severity": "no-boot",

@@ -24,6 +24,13 @@
     <summary>An Analog Four MKI firmware mod that plays, sequences and edits a Roland D-05 from the CV track, with its envelopes drawn on screen.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-28</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ace57715057557f8b68c8720728ecd4189b474cb"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ace577150575</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-27</title>
     <link href="https://github.com/70b185/Aggregat/commit/e47a7c6c2f784f9a705525c752397a342a8d412a"/>
     <id>https://70b185.github.io/Aggregat/#commit-e47a7c6c2f78</id>
@@ -446,12 +453,5 @@
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="project"/>
     <summary>VERB+ gives the Digitakt mk1's stock reverb a second page: size, diffusion, tail, width, pump, lo-fi and freeze.</summary>
-  </entry>
-  <entry>
-    <title>Incidents: check every not-stated fix against its source</title>
-    <link href="https://github.com/70b185/Aggregat/commit/e09b03581b642e67857e24dffcbc8d2c1d9f5ae7"/>
-    <id>https://70b185.github.io/Aggregat/#commit-e09b03581b64</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

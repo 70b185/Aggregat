@@ -18,7 +18,6 @@ Rytm MKII (`core-ar2`).
 ## Flash and recovery
 - SPI NOR on DSPI `0xfc05c000`; layout: `0x00000-0x7FFFF` bootstrap + FPGA (**never write**), `0x80000+` the MAIN OS image. Images are staged in DDR at `0x3FF80008` with the same `size / checksum (i ^ word[i])` header as the small boxes. `[doc]`
 - **The bootstrap supports several flash vendors and picks the geometry from the RDID:**
-- **An OS `.syx` can be sent from a host script over USB, as Elektron Transfer sends it:** rytm-mods-src's `tools/flash.py` needs Transfer and Overbridge closed, and the unit asks for YES before it takes the file. `[doc]` {rytm-mods-src-1130}
 
   | Vendor | Page | Erase block |
   |---|---|---|
@@ -28,7 +27,8 @@ Rytm MKII (`core-ar2`).
   | ISSI `0x9D` | 0x100 | 0x10000 |
   | EON `0x1C` | 0x100 | 0x10000 |
 
-  The geometry therefore differs per unit. This very likely explains the two geometries reported for DT2/DN2 (CONFLICTS O8) and why a Spansion-only protection command does nothing on a Winbond unit (O9). `[doc]`
+  The geometry therefore differs per unit. This very likely explains the two geometries reported for DT2/DN2 (CONFLICTS O8) and why a Spansion-only protection command does nothing on a Winbond unit (O9). `[doc]` {rytm-fw-re}
+- **An OS `.syx` can be sent from a host script over USB, as Elektron Transfer sends it:** rytm-mods-src's `tools/flash.py` needs Transfer and Overbridge closed, and the unit asks for YES before it takes the file. `[doc]` {rytm-mods-src-1130}
 - The bootstrap also gates on a version-date field (image +0x10, 4 ASCII chars) per chip family, and refuses older versions. `[doc]`
 - **Recovery is FUNC at power-on, OS UPGRADE, DIN MIDI only.** The startup-menu receiver never enumerates USB (verified: no USB events while it shows READY TO RECEIVE). USB updates are received only by the running OS. **Once a custom OS that does not implement the USB update is on the unit, the only way back is DIN** ("one USB shot per custom-OS cycle"). `[hw]`
   - rytm-fw-re rebuilt a DIN sender from an FT232RL (2 x 200 ohm) and streamed stock 1.74 back in about 10 minutes. `[hw]`

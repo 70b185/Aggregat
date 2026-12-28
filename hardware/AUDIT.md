@@ -109,3 +109,18 @@ are not drawn, because no reader can compare them; they carry the words "not ind
 | 2026-12-27 | D13 | kyoti-clyps-scope | confirmed | the key for `0x80000012` was missing; octabam's `scales.s` also calls it a long |
 | 2026-12-27 | E5 | synfact-1117 | confirmed | the key for `kitChanged` was missing |
 | 2026-12-27 | I116 | synfact-1117, synfact-1126 | confirmed | `0x40a38b18 + 0x378d8` was in the notes until 2026-11-25, when the project found that the object is not there; our Status says so |
+| 2026-12-28 | analog-rytm#25484b1e | elekloader-ar2-1120 | confirmed | the sentence was in SKIPS.md until elekloader 40f8a20 (2026-12-17) rewrote it; worker address and trace date read there |
+| 2026-12-28 | analog-rytm#f7b9bf24 | rytm-mods-src-1130, rytm-fw-re | confirmed | the flash table is in rytm-fw-re `docs/flash-driver.md`; a bullet about `tools/flash.py` stood between the table and its sentence, so the table seemed to cite rytm-mods-src. Moved, and the table has its own key now |
+| 2026-12-28 | digitakt#3743024e | modwerk-1128 | confirmed | all addresses are in the kitab module that modwerk 7f9dc64f4 (2026-11-28) removed; read in the history |
+| 2026-12-28 | digitakt#4a4d361a | modwerk-1128 | confirmed | modwerk dropped seq-events on 2026-12-06 (6fe915e6c); all 15 sites are in elekloader `mods/seq-events-dt1/README.md` today, key added. Run on 1.54 in the emulator only; for 1.53 the bytes were compared |
+| 2026-12-28 | A101 | octabam-1127 | confirmed | 6 of 22 without the reset, 3 of 170 with it |
+| 2026-12-28 | A81 | mcte-1120 | confirmed | the changelog describes the case on ATMOS; the general rule is ours |
+| 2026-12-28 | A95 | drum-mode-1126, octabam-1209, modwerk-1211 | confirmed | `[hw]` is the Drum Mode symptom; its fix is still "to check" on a unit |
+| 2026-12-28 | I44 | dt2-lab-coldfire-fix | confirmed | the source calls it Transfer Recovery mode; the interface that worked was the DIN out of a Launch Control 3 |
+| 2026-12-28 | I15 | digikit-f91 | differs | we said two causes, "isolated on the unit". Both fixes went into one build, and the finding keeps open which one removed the stop (the loop end is the likely one). Cause and fix rewritten. A28 had `[hw]` for the cache write-back alone, now `[doc]`. Other places: A28 and A45 in AGENT-RULES.md, devices/digitakt-2.md, common/dt2-dn2-sharc-crosscheck.md, hardware/README.md |
+| 2026-12-28 | I104 | synfact-main-opt | confirmed | address, return address and cause are in `docs/IDLE-MAIN-PERFORMANCE.md` |
+| 2026-12-28 | octatrack#657d3e2b | octatrack-kyoti-fw-1121 | confirmed | the unit run is in the note after it: every RC2 item but one, not this one, passed on the author's MKI |
+| 2026-12-28 | I311 | modwerk-1206 | confirmed | (random) trials 18 and 19 in the module's TESTING.md |
+| 2026-12-28 | digitone-2#0de1989e | digikit-f184 | confirmed | (random) the finding also says that a higher number is more urgent |
+| 2026-12-28 | octatrack#dbe03f43 | octabam | confirmed | (random) CHIP.md section 2, measured on the board with probe 55 |
+| 2026-12-28 | analog-rytm#3fd73c7b | rytm-fw-re | confirmed | (random) our own rule; STATUS.md supports it (the startup menu receives over DIN only, USB updates need the running OS) |

@@ -46,7 +46,7 @@ Coverage: **medium**. Projects: [../../catalog/digitakt-2.md](../../catalog/digi
   - Rung B added the DSP link and voice hook (sections 3 and 7) and played stock audio.
   - Rung C, a machine loaded at run time (pluck, 4,484 B uploaded over SysEx), **halted the SHARC at the first trig**. Breadcrumbs narrowed it to the step after the type match.
   - The fix (C3d2) was to route 17 DAG-register stores through an R register, the same-DAG rule. With it, pluck played at ~1,500 dispatches/s with DSP load 41.5 -> 42 %.
-- **A second SHARC stop on a real DT2: `fx/freqshift` on the send route froze the unit at boot; the emulator showed nothing** (findings 77, 91). Two causes were found. `[hw]` {digikit-f91} ([I15](../INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot))
+- **A second SHARC stop on a real DT2: `fx/freqshift` on the send route froze the unit at boot; the emulator showed nothing** (findings 77, 91). Two faults were found and fixed together; the loop end is the likely cause, not proven alone. `[hw]` {digikit-f91} ([I15](../INCIDENTS.md#i15-a-frequency-shifter-froze-the-unit-at-boot))
   - A selas defect left the end of a nested hardware loop compressed (VISA). The last 11 instructions of every hardware loop must be 48-bit ISA, so wrap nested loops in `.NOCOMPRESS` ([rule A45](../AGENT-RULES.md)).
   - Code copied into L2 at run time was not written back from the data cache.
   - After both fixes, freqshift ran on the send and master routes (2026-10-30).

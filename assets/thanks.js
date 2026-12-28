@@ -1,12 +1,12 @@
-/* A thank-you for one day: 2026-12-28 (Vienna time), for Analog Meat, the first public Analog Heat +FX mod we have found,
+/* A thank-you for 24 hours, until 2026-12-29 14:30 Vienna time, for Analog Meat, the first public Analog Heat +FX mod we have found,
    and for ceredmeat, whose FLEXMODS three of its effects come from.
    A Drive knob turns up, its eight lights (one per circuit of the Heat) come on, the sine on the small screen saturates
    and ends as a heart. Shown on the mods list with only the Analog Heat picked, on the page of Analog Meat and on
-   d/analog-heat/. After that day the file does nothing: delete it with its <script> tags in index.html and
+   d/analog-heat/. After that the file does nothing: delete it with its <script> tags in index.html and
    scripts/site_pages.py. */
 (() => {
-  const today = () => new Date().toLocaleDateString("sv-SE", {timeZone: "Europe/Vienna"}) === "2026-12-28";
-  if (!today()) return;
+  const on = () => Date.now() < Date.parse("2026-12-29T14:30:00+01:00");
+  if (!on()) return;
   const W = 80, H = 40, N = 120, LOOP = 16;   // screen pixels, points of the line, seconds
   const still = matchMedia("(prefers-reduced-motion:reduce)");
   const ramp = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
@@ -73,7 +73,7 @@
       start ??= now;
       const s = (now - start) / 1000;
       if (still.matches) { draw(10); return; }
-      if (Math.floor(s / LOOP) !== Math.floor(last / LOOP) && !today()) { el.remove(); return; }
+      if (Math.floor(s / LOOP) !== Math.floor(last / LOOP) && !on()) { el.remove(); return; }
       if (s - last > .03) { draw(s); last = s; }
       requestAnimationFrame(frame);
     };

@@ -242,7 +242,7 @@ def device_page(d, projects):
              f'<ul><li><a href="{REPO}export/context/{escape(slug)}-brief.md">Context pack</a>: safety rules, recovery, stock '
              f'bugs and incidents for this device</li><li><a href="{REPO}catalog/{escape(slug)}.md">The same list as Markdown</a></li></ul>']
     if slug == "analog-heat":
-        body.append('<script src="../../assets/thanks.js"></script>')   # only shows on 2026-12-28, see the file
+        body.append('<script src="../../assets/thanks.js"></script>')   # only shows until 2026-12-29, see the file
     return page(title, desc, f"{SITE}d/{slug}/", "\n".join(body), "website")
 
 

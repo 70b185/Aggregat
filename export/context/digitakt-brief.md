@@ -36,7 +36,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A25** Guard each block, not the average (DT2/DN2 SHARC). [hw] (not independently checked)
 - **A26** Never publish in reply words 7-678 (DT2/DN2): they are audio. [doc] [hw]
 - **A27** Analog Heat +FX: change only section 3 (MAIN OS), and keep custom code below `0x40206000`. [hw] (not independently checked)
-- **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [hw]
+- **A28** Code you copy into SHARC memory at run time must be written back from the data cache before it runs. [doc]
 - **A29** Leave a trail the ColdFire can read when the DSP stops. [hw]
 - **A30** Keep the container under `0x200000` bytes and section 2's table version stock. [doc]
 - **A31** A negative is only as good as the search that produced it. [doc]

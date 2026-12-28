@@ -3227,12 +3227,12 @@ Data checked 2026-12-28, research snapshot `604c9df767be`.
 | Address | Facts |
 |---|---|
 | `0x00000000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0x00010000` | [hw] [analog-rytm.md:384](../hardware/devices/analog-rytm.md#L384) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:21](../hardware/devices/analog-rytm.md#L21) Flash and recovery |
+| `0x00010000` | [hw] [analog-rytm.md:384](../hardware/devices/analog-rytm.md#L384) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:20](../hardware/devices/analog-rytm.md#L20) Flash and recovery |
 | `0x00014eb3` | [doc] [analog-rytm.md:295](../hardware/devices/analog-rytm.md#L295) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
 | `0x00014eb9` | [doc] [analog-rytm.md:296](../hardware/devices/analog-rytm.md#L296) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
 | `0x0001fff8` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
 | `0x0001ffff` | [doc] [analog-rytm.md:65](../hardware/devices/analog-rytm.md#L65) 1.74) |
-| `0x00040000` | [doc] [analog-rytm.md:21](../hardware/devices/analog-rytm.md#L21) Flash and recovery<br>[doc] [analog-rytm.md:89](../hardware/devices/analog-rytm.md#L89) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
+| `0x00040000` | [doc] [analog-rytm.md:20](../hardware/devices/analog-rytm.md#L20) Flash and recovery<br>[doc] [analog-rytm.md:89](../hardware/devices/analog-rytm.md#L89) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
 | `0x000401bf` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
 | `0x00040288` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
 | `0x00040290` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |

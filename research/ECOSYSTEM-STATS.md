@@ -175,9 +175,9 @@ GitHub stars over all entries: 5358; the ten most starred hold 47 %, 131 entries
 
 ## Audit
 
-Statements read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md)): 68 so far, the last on 2026-12-27 (facts 30, incidents 21, rules 16, stock bugs 1).
+Statements read again against the source they cite ([AUDIT.md](../hardware/AUDIT.md)): 83 so far, the last on 2026-12-28 (facts 38, incidents 25, rules 19, stock bugs 1).
 
-- **Drawn at random:** 45 read: confirmed 38, differs 6, source gone 0, could not be checked 1. Of the 44 that could be compared, 86 % matched their source. A small sample: read it as a spot check, not as a rate for the whole collection.
-- **Picked because a script or a risk pointed at them:** 23 read: confirmed 17, differs 2, source gone 0, could not be checked 4. Of the 19 that could be compared, 89 % matched their source.
+- **Drawn at random:** 49 read: confirmed 42, differs 6, source gone 0, could not be checked 1. Of the 48 that could be compared, 88 % matched their source. A small sample: read it as a spot check, not as a rate for the whole collection.
+- **Picked because a script or a risk pointed at them:** 34 read: confirmed 27, differs 3, source gone 0, could not be checked 4. Of the 30 that could be compared, 90 % matched their source.
 - **Not independently checked** (only the maintainer's unpublished notes): 3 rules, 5 incidents and 80 facts; they are marked wherever they appear.
 - What the scripts found: [SOURCE-CHECK.md](../state/SOURCE-CHECK.md) and [CONTRADICTIONS.md](../state/CONTRADICTIONS.md).

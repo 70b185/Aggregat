@@ -4,10 +4,11 @@
 
 Data last verified: 2026-12-28
 
-> No community firmware mod found yet (2026-10-31). Generic tooling covers it: elektron-firmware-tool (firmware container), Elektroid (sample/SysEx manager) and Overwitch (Overbridge audio on Linux) list Analog Heat MKI/MKII/+FX. screendump names it as 'not implemented'. Neither the Lapin list nor altstrument.org has a firmware entry for it. Last official OS we saw on elektron.se: Analog Heat MKI/MKII OS 1.22 (2024-10-16); the +FX has its own OS (release notes last updated 2024-10-16) and MKII firmware is not interchangeable with +FX.
+> First public firmware mod found on 2026-12-28: Analog Meat, for the +FX on OS 1.02. None found for the MKI and MKII. Generic tooling covers all three: elektron-firmware-tool (firmware container), Elektroid (sample/SysEx manager) and Overwitch (Overbridge audio on Linux) list Analog Heat MKI/MKII/+FX. screendump names it as 'not implemented'. Neither the Lapin list nor altstrument.org has a firmware entry for it. Last official OS we saw on elektron.se: Analog Heat MKI/MKII OS 1.22 (2024-10-16); the +FX has its own OS (release notes last updated 2024-10-16) and MKII firmware is not interchangeable with +FX.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **Analog Meat** (hillbillypolenta) | mod | - | Analog Heat +FX OS 1.02 only (not MKI or MKII) | - | 2026-12-28 | [repo](https://github.com/hillbillypolenta/analog-meat) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
@@ -128,6 +129,39 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+
+</details>
+
+### Analog Meat
+
+**A firmware mod for the Analog Heat +FX that keeps the analog Heat circuit and swaps the other effects for a mastering chain.**
+
+Put the Heat last in line and let it finish the mix. EQ, glue compressor, transient shaper, stereo width and a true-peak limiter sit around the analog distortion, in any order you like, and the delay stays short enough to play live. It is the first public mod we have found for this box.
+
+- four-band EQ, dynamic EQ and bus compressor
+- transient shaper, three-band width and enhancer
+- true-peak limiter to put at the end
+- SPECTRUM and LOUDNESS screens while you hold YES or NO
+
+**7** New effects · **2** Meter screens
+
+**Good to know:** Delay, reverb, chorus, bits, warble, the stock compressor and bass focus are gone, and so are their settings in your presets. Back them up first. Recovery needs a DIN MIDI interface.
+
+[repo](https://github.com/hillbillypolenta/analog-meat)
+
+<details><summary>Details and change log</summary>
+
+Version: no release or tag; built from the source (2026-12-28)
+
+Base OS: Analog Heat +FX OS 1.02 only (not MKI or MKII)
+
+Tests: README: it has run on one real Analog Heat +FX; the load figures were measured on that unit (read 2026-12-28)
+
+2026-12-28 (README, manual, os102, developing, installing, CREDITS): the first public repo we found with the whole way to a Heat +FX mod: source, build script, tests, install and recovery guide, and notes on OS 1.02. Searched that day: this catalogue, GitHub repos and code, GitLab projects, the elektronmods.com mod list and the web; the MultiMode beta announced there on 2026-11-02 had no code in the copy of its thread we could read (2026-12-27). TRANSIENTS replaces bits, G-EQ warble, GLUE the compressor, WIDTH bass focus, DYNAMIC EQ chorus, SONIC MAX delay and LIMITER reverb. G-EQ, GLUE and SONIC MAX are ports from FLEXMODS, the load meter is a port of DigiHealth; the limiter, width, transient shaper, dynamic EQ and meters were written for the project by Claude (CREDITS). Only the limiter and SONIC MAX's PHASE add delay, 4.3 ms at most together. Load on the author's unit with everything set: 69.9 % on average, 76.4 % for the longest block (stock: 75.6 % and 80.8 %). The build script accepts only the stock file with the known SHA-256, checks every byte it replaces and confirms that only the main OS changed; the repo holds no firmware. Stored presets get a mark in two spare bytes, so stock presets load with the new effects off. A digiemu patch for the +FX and a check script are included. Repo created 2026-12-27.
+
+_Related: vendors `flexmods` (CREDITS: G-EQ, GLUE and SONIC MAX are ported from FLEXMODS); vendors `digihealth` (CREDITS: the load meter is ported from DigiHealth); uses tool `digiemu` (docs/developing.md: tools/check.py runs a build in digiemu, with a patch for the +FX); uses tool `elektron-firmware-tool` (README: build.py needs elektron-firmware-tool) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: README, CREDITS.md, docs/manual.md, docs/installing.md, docs/developing.md, docs/os102.md, build.py (2026-12-28)_
 
 </details>
 

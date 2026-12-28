@@ -8,6 +8,14 @@
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
   <entry>
+    <title>New in the catalogue: Analog Meat (Mod, Analog Heat)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=analog-meat"/>
+    <id>https://70b185.github.io/Aggregat/#project-analog-meat</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A firmware mod for the Analog Heat +FX that keeps the analog Heat circuit and swaps the other effects for a mastering chain.</summary>
+  </entry>
+  <entry>
     <title>New in the catalogue: A4-D05 Transfer (Tool, Analog Four / Analog Keys)</title>
     <link href="https://70b185.github.io/Aggregat/?p=a4-d05-transfer"/>
     <id>https://70b185.github.io/Aggregat/#project-a4-d05-transfer</id>
@@ -31,9 +39,9 @@
     <category term="update"/>
   </entry>
   <entry>
-    <title>Fold the notes of ten projects and list what nobody has read yet</title>
-    <link href="https://github.com/70b185/Aggregat/commit/1c8e6825ff8f224caf0ea580299571e22210fc19"/>
-    <id>https://70b185.github.io/Aggregat/#commit-1c8e6825ff8f</id>
+    <title>Fold the notes of ten projects and list what nobody has read yet (#66)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/2b2735a4fce3500fb742eabe4c5ea7a18d35e072"/>
+    <id>https://70b185.github.io/Aggregat/#commit-2b2735a4fce3</id>
     <updated>2026-12-28T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -445,12 +453,5 @@
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="project"/>
     <summary>Elekloader mods for the Digitone mk1: Dulcarnon (Euclidean and Turing sequencer) and BACT Macros.</summary>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-16: fold 15 changed repos, add 5 entries, I336-I341</title>
-    <link href="https://github.com/70b185/Aggregat/commit/4dc0a28401ad4191d697710c271d1d497b6f4b1c"/>
-    <id>https://70b185.github.io/Aggregat/#commit-4dc0a28401ad</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

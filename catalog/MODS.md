@@ -31,6 +31,7 @@ Added to the catalogue after 2026-12-21, newest first.
 | Mod | Device | What it does | Install via | Tested |
 |---|---|---|---|---|
 | **A4-D05 Mod** (miker-os) | Analog Four / Analog Keys | An Analog Four MKI firmware mod that plays, sequences and edits a Roland D-05 from the CV track, with its envelopes drawn on screen. | see repo | yes, on a unit (README: the patcher builds the hardware-tested firmware from the stock OS 1.56 file (read 2026-12-28)) |
+| **Analog Meat** (hillbillypolenta) | Analog Heat (MKI, MKII, +FX) | A firmware mod for the Analog Heat +FX that keeps the analog Heat circuit and swaps the other effects for a mastering chain. | your own build, sent with Elektron Transfer | yes, on a unit (README: it has run on one real Analog Heat +FX; the load figures were measured on that unit (read 2026-12-28)) |
 | **Threshold Slices 0.1.5-experimental** (jonathanwardle1992-beep) | Octatrack (MKI, MKII) | CREATE THRESHOLD SLICES in the audio editor's SLICE menu: chops the trim where the level rises, a slice starting about 2 ms before each hit above the threshold; a held note stays one slice | Modwerk (formerly Octamod) | yes, on a unit |
 | **dt2-base-expander (BASE-XPAND)** (tnecul) | Digitakt II | A shared base module for Digitakt II elekloader mods that gives them per-pattern storage and pattern lifecycle hooks. | elekloader | not stated (docs/VERIFICATION.md: built, linted and checked against TELOS; no separate hardware test of 0.2.0 yet, though the Advanced Sequencer image built on it is byte-identical to its hardware-tested 0.2.5 (read 2026-12-26)) |
 | **TURING 0.1.0-experimental** (paulsso) | Analog Rytm (MKI, MKII) | A 16-cell random loop per voice track for one sound parameter (tune on the pad scale, filter, decay); LCK draws cells again, repeats or inverts them; YES writes the loop into the pattern as p-locks and NO undoes it; behind LFO, pressed twice | Modwerk (formerly Octamod) | yes, on a unit |
@@ -466,8 +467,14 @@ Some entries bundle many mods or modules. These are the names their repos list; 
 
 ## Analog Heat (MKI, MKII, +FX)
 
-1 mods, 0 reported running on a unit; 0 of them ship with a platform, the others are projects of their own.
+2 mods, 1 reported running on a unit; 0 of them ship with a platform, the others are projects of their own.
 
+
+### Ran on a real unit
+
+| Mod | What it does | Install via | Needs OS | Tested | Updated | Links |
+|---|---|---|---|---|---|---|
+| **Analog Meat** <br>hillbillypolenta | TRANSIENTS, a transient shaper without a threshold; G-EQ, a four-band EQ, and a one-band DYNAMIC EQ; GLUE, a bus compressor, and SONIC MAX, an enhancer; WIDTH: stereo width in three bands; LIMITER: true-peak, with 0.5 to 2 ms look-ahead; SPECTRUM and LOUDNESS screens: third-octave bands, LUFS, true peak, loudness … | your own build, sent with Elektron Transfer | Analog Heat +FX OS 1.02 only (not MKI or … | yes, on a unit (README: it has run on one real Analog Heat +FX; the load figures were measured on that unit (read 2026-12-28)) | 2026-12-28 | [repo](https://github.com/hillbillypolenta/analog-meat) |
 
 ### Unverified leads
 

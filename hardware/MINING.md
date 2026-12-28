@@ -26,7 +26,7 @@ Ordered by expected value for an agent that builds mods. Tick off and fold the r
 - [~] Syntakt container: sections known (SyntHack, digikit f70); signing still conflict O1 (needs a file-level check, research map T5)
 
 ## Analog Heat
-- [x] (2026-11-02) The only public Heat firmware knowledge is the owner's +FX research (devices/analog-heat.md); the daily search finds no Heat firmware project. Original note: Candidate first steps: check whether the elektron-firmware-tool README/issues mention Heat results; search Elektronauts-adjacent communities and GitHub topics for "analog heat" firmware; ask the user whether they own Heat OS files to inspect.
+- [x] (2026-12-28) Analog Meat, the first public +FX mod, read: devices/analog-heat.md. Before that (2026-11-02): the only public Heat firmware knowledge is the owner's +FX research (devices/analog-heat.md); the daily search finds no Heat firmware project. Original note: Candidate first steps: check whether the elektron-firmware-tool README/issues mention Heat results; search Elektronauts-adjacent communities and GitHub topics for "analog heat" firmware; ask the user whether they own Heat OS files to inspect.
 
 ## Cross-checks
 - [x] altstrument.org device pages cross-checked (phase-2 import 2026-11-01 and the daily fingerprint check)

@@ -1,6 +1,6 @@
 # Analog Heat (MKI, MKII, +FX)
 
-Coverage: **official facts only. We found no community firmware mod and no reverse-engineering notes.**
+Coverage: **+FX: a second-hand OS 1.02 profile from two independent projects and one public mod, Analog Meat (2026-12-28). MKI and MKII: official facts only.**
 Projects/tools: [../../catalog/analog-heat.md](../../catalog/analog-heat.md)
 
 ## Official facts (elektron.se, read 2026-10-31)
@@ -63,7 +63,7 @@ elektron-firmware-tool, elekloader's codec and a ColdFire disassembler. Facts ma
   - SSI1 with eDMA channels 52 and 54. Channel 54 raises the interrupt (vector 174, priority 6).
   - Its handler (`0x400a3e84`) timestamps the block, counts it and raises a software interrupt (vector 191, priority 5, handler `0x400a3ee6`).
   - The software interrupt processes a 4 x 512-byte ring in SRAM.
-  - Hypothesis, not verified: 32 frames x 4 channels x 4 bytes = 1,500 blocks/s.
+  - 32 frames x 4 channels x 4 bytes = 1,500 blocks/s; Analog Meat describes the same block size and rate {analog-meat-1228}.
 - The MAIN OS contains a **factory console** (`#UPGRADE`, "READY FOR BOOTSTRAP", `#FULL_UPGRADE`, `#FACTORY_DUMP`, `#DUMP_CALIBRATION_BLOB`, `#ERASE_CALI...`). **Never touch it.** There is no copy of the bootstrap in the MAIN OS.
 - UI pages are built on first open and then reused. Title strings are copied at that point, so a live display needs a different path.
 
@@ -79,8 +79,57 @@ elektron-firmware-tool, elekloader's codec and a ColdFire disassembler. Facts ma
 - Toolchain: binutils 2.43.1 and gcc 14.2.0 built for `--with-cpu=54418`. A disassembler wraps QEMU's m68k tables, which cover ISA_A/A+/B and EMAC but are incomplete for ISA_C, so elekloader's decoder serves as a cross-check.
 
 **Open**
-- The flash budget for a larger MAIN OS, the real CPU reserve with all FX (a forum post claims 79 %), latency, the preset format, and the role of the FPGA.
-- Context: there is still no public Heat +FX firmware research, and Elektron ended firmware-mod discussion on Elektronauts on 2026-09-23. The owner has paused further firmware-internals work. Update 2026-11-03: a first public custom-firmware announcement for the +FX appeared on elektronmods.com ("Analog Heat FX+ MultiMode, Beta 0.1", screenshots only, no repo, features and unit test not stated); catalogued as a candidate. `[?]`
+- The flash budget for a larger MAIN OS and the role of the FPGA. (CPU load and the preset format: measured and described by Analog Meat, next section.)
+- Context (as of 2026-10-28; the first public research followed on 2026-12-28, next section): there was no public Heat +FX firmware research, and Elektron ended firmware-mod discussion on Elektronauts on 2026-09-23. The owner has paused further firmware-internals work. Update 2026-11-03: a first public custom-firmware announcement for the +FX appeared on elektronmods.com ("Analog Heat FX+ MultiMode, Beta 0.1", screenshots only, no repo, features and unit test not stated); catalogued as a candidate. `[?]`
+
+## Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) {analog-meat-1228}
+Source: hillbillypolenta's `docs/os102.md`, `docs/developing.md` and `build.py`: OS 1.02 read statically and run in digiemu; the mod ran on one unit. Lines the author marks as inferred are `[?]`. Same stock file as above.
+It agrees with the profile above on the load address, the audio interrupt (`0x400a3ee6`), the SRAM copies and the sections.
+
+**Hardware** `[doc]`
+- ColdFire V4 (MCF5441x) with EMAC, bus clock 132 MHz (measured); the core probably runs at 264 MHz `[?]`. DTIM0 (`0xfc07000c`) counts at the bus clock.
+- SPI flash: Winbond W25Q16JV, 2 MB: bootstrap up to `0x00ffff`, OS container from `0x010000`, OS storage from `0x1a0000` to the end.
+
+**Audio path** `[doc]`
+- 48 kHz, blocks of 32 stereo frames, 1,500 blocks a second. The audio interrupt (`0x400a3ee6-0x400a4df6`) runs the effects in the order the preset stores. Id 4 is the analog Heat stage: one loop (`0x400a45c2`) runs what comes before it, another (`0x400a46a0`) what comes after.
+- Effect dispatcher `0x40017a94` (id, params, audio, enabled) with 16-bit offsets from `0x40017abe`. Ids: 0 delay, 1 reverb, 2 chorus, 3 bits, 4 Heat, 5 compressor, 6 warble, 7 bass focus. **Effects that are off are still called and in stock cost nearly as much.**
+- Levels: a full-scale input reaches the effects at -20.8 dB re 2^31; the stock level bars are full at -18.06 dB. After the last effect come VOLUME (table `0x40113628`; 100 = 0 dB, 127 = +6.8 dB) and OUTPUT GAIN (`0x400a3c6c`, x1 to x16, saturating). Analog mode does not pass there.
+- The delay-line set-up at `0x400175f0` also sets MACSR to `0x20`; a mod that replaces the effects must keep that.
+- The OS glides parameter values over 16 ms and can stop just short of the target, so give 0 dB a small dead zone and round list values.
+
+**Tasks and traps for C code** `[doc]`
+- Task switch `0x40000410`, current task in `0x4160d0ac`. **It does not save the EMAC registers**, so code that uses them in a task must swap them itself.
+- The main task idles at `0x400a7e46`; one UI task handles keys (`0x4007f6be`), encoders (`0x4007f734`) and redraws 20 times a second.
+- OS functions return pointers in `d0`, while `m68k-linux-gnu-gcc` expects them in `a0`: declare such functions as returning an integer.
+- SysEx router `0x40071af6` (message, length, port; ports 2 and 4 are USB), send `0x4007351c`.
+
+**Presets and parameters** `[doc]`
+- Preset in RAM at `0x405f307c`: parameter words from +36, chain order at +268, on bits at +288. A stored preset is a 16-byte header (version at +8, checksum at +12 from `0x4004624c`) and 288 bytes; reader `0x40041f16`, writers `0x40040e8e` and `0x40040c34`. Bytes 48 and 49 are never written by stock.
+- **Stock presets do not say which effects they were made with.** Analog Meat marks its presets in bytes 48 and 49 and loads unmarked ones with the new effects off and at defaults. Any mod that reuses effect parameters needs such a guard.
+- 189 parameter descriptors of 152 bytes at `0x404d9db8`, made at boot; read a value with `0x400820b4`, write with `0x40081f56`; range 0 to `0x7f00`.
+
+**Screen** `[doc]`
+- 128 x 64, one bit a pixel, y from the bottom, stored column by column. Text `0x40068910`, box `0x40067cf6`, vertical line `0x400671a8`, picture `0x40068cb0`. Effect pages are built in `0x40088c00-0x4008a4c0`.
+
+**Room for code** `[doc]`
+- `0x4014479c-0x4017f11c` (240,000 bytes) is warble's noise recording: free once warble is replaced. The code of the replaced effects adds about 8 KB. Both lie below `0x40206000` (rule A27).
+- Delay memory, seen uncached: `0x46800000`, `0x46810000` (576 KB), `0x468a0000` (32 KB) and `0x46c00000` (4 MB), cleared at boot. That nothing else uses it is inferred `[?]`.
+
+**Load, measured on one unit** `[hw]`
+
+| Build | Average | Longest block |
+|---|---|---|
+| Stock OS 1.02 | 75.6 % | 80.8 % |
+| Five effects taken out (compressor and bass focus stay) | 36.9 % | 43.9 % |
+| Analog Meat, all effects set | 69.9 % | 76.4 % |
+| ... with its SPECTRUM screen open | 73.5 % | 79.2 % |
+
+- Stock effects on average: warble 9.4 %, reverb 7.6 %, chorus 5.6 %, bass focus 5.6 %, compressor 5.3 %, bits 5.0 %, delay 3.6 %. `[hw]`
+- The real cost was about 1.5 times what digiemu counts. `[hw]`
+
+**Install and recovery** `[doc]`
+- The startup menu takes MIDI IN (DIN) only, not USB. In it, MOD is OS UPGRADE, **HEAT erases all presets and FX is the factory reset**. If the transfer fails with a checksum error, use C6 with 50 ms between messages; one owner reported that this solved it.
+- The project advises practising the recovery with the stock file before the first modified one.
 
 ## Unknown / to do
 **+FX OS 1.02 now has a first profile (section above).** For MKI and MKII nothing is verified: CPU/DSP architecture, container specifics, signing, memory map. First step would be running elektron-firmware-tool on the user's own Heat OS files (not by an agent without the user's files).

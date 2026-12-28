@@ -231,6 +231,29 @@ Oddities that are in the manuals as extracted (possible misprints; a unit test w
 
 The Heat's first table is received on MIDI CH MAIN. For the FX blocks the manual puts the CC numbers on MIDI CH FX and the NRPN numbers on MIDI CH MAIN, which is why CC numbers repeat between the two tables. The appendix also lists the allowed values of selector parameters (circuit, filter mode, LFO waveform and mode); those are not transcribed here.
 
+### Analog Rytm MKII: where the manual's Appendix C is wrong or silent (OS 1.74, 2026-12-28) {iced-cream-faults-1228}
+
+Checked by turning encoders and sending messages in an emulator running the stock OS, first 1.73, then 1.74 with the same result. Nothing here was checked on a unit (not independently checked). Appendix C reads the same in the manuals for OS 1.72 and 1.74. `CC` and `NRPN` are written as above.
+
+- **SY DUAL VCO has no NRPN numbers.** CC 16-23 work both ways; its knobs send nothing in NRPN mode and ignore NRPN 1:0-1:127, apart from 1:103, which selects the machine. The manual leaves them blank without saying so. `[emu]`
+- **SY CHIP has NRPN numbers, in a different order from its CCs:** 1:0 LEV, 1:1 TUN, 1:2 DEC, 1:3 SPD, 1:4 OF2, 1:5 OF3, 1:6 OF4, 1:7 WAV. By CC, WAV is 19 and SPD to OF4 are 20-23. The manual leaves the NRPNs blank. `[emu]`
+- **SY RAW:** NRPN 1:0-1:7, in the same order as CC 16-23. Blank in the manual. `[emu]`
+- **HH LAB:** NRPN 1:0-1:7, in the same order as CC 16-23. The manual prints 1:3 three times. `[emu]`
+- **BD PLASTIC:** CC 21 is TYP, CC 22 TIC and CC 23 MOD. The manual prints other names there, which match BD SILKY. `[emu]`
+- **BD HARD:** CC 21 (NRPN 1:5) is SNP on the screen, not Sweep Depth. `[emu]`
+- **CB CLASSIC and CB METALLIC** also have PW1 on CC 20 (NRPN 1:4) and PW2 on CC 21 (NRPN 1:5). `[emu]`
+- **Trig probability** is NRPN 3:7 and has no CC. Not in the manual. `[emu]`
+- **The FX track's LFO** uses the track LFO's numbers, CC 102-109 and NRPN 1:32-1:39, received on the FX channel. Not in the manual. `[emu]`
+- **LFO depth:** the Rytm accepts CC 118 as the fine part of CC 109 but never sends it, and CC 109 alone sets the fine part to 0. `[emu]`
+- **Fine values need NRPN mode.** With PARAM OUTPUT on CC, a knob sends only the coarse value. On NRPN, these 30 can also send a fine value in CC 38:
+  - Tune, 1:1: all seven BD machines, all five SD machines, RS HARD, RS CLASSIC (T1), SY CHIP and SY RAW
+  - RS CLASSIC T2 (1:4), SD CLASSIC DET (1:3), SY RAW DET (1:4), BD FM FMT (1:7), SD FM FMT (1:3)
+  - HH LAB OSC1 (1:1) and OSC2-OSC6 (1:3-1:7)
+  - sample START (1:12), sample END (1:13) and LFO depth (1:39)
+
+  14 of the 30 were seen sending a fine value on 1.74; the others follow from the emulator's memory on 1.74 and recordings on 1.73. START and END sometimes move in whole steps only; why is not known. `[emu]`
+- **Not tested on 1.74:** the remaining machines (a static reading finds the same numbers as in 1.73, where they matched the manual), and track level, mute, solo, active scene and PERF 1-12.
+
 ## Where the official MIDI tables live (forum reports from before the manuals were read)
 - Digitakt (mk1) manual: **Appendix A** lists sound parameters with CC numbers; high-resolution control needs NRPN, which is **four CC messages** (CC 99 = NRPN MSB, CC 98 = NRPN LSB, CC 6 = data MSB, CC 38 = data LSB), the MSB/LSB per parameter come from the manual; "Receive CC/NRPN" must be enabled under SETTINGS > MIDI CONFIG > PORT CONFIG. Digitone (mk1): Appendix B (MIDI implementation), ratio offsets are in a table B.3, CC 70-77 drive the MIDI track's CC value parameters. A forum user reports that the Digitakt II manual lists no CC values for the Euclidean sequencer parameters and that some Euclidean NRPNs misbehaved before OS 1.10 ("Some NRPN parameters regarding the Euclidean sequencer didn't work as intended" is in the 1.10 notes). The Octatrack is said to be the only Elektron device that answers a CC request. Manuals are updated with every OS - always use the one for the OS in hand. `[?]` {elektronauts-dt2-sample-slot} {elektronauts-heat-midi} {elektron-dt2-notes}
 
@@ -246,3 +269,17 @@ Found by changing one thing at a time on a unit and comparing dumps; the project
 - **Some USB MIDI interfaces lose messages just after a clock byte** (I375): connect the interface's output to its own input and count first. `[hw]`
 - **Closing an input port can block in python-rtmidi 1.5.8 on macOS** while the unit sends a lot (I376). `[hw]`
 - **Windows: a stuck MIDI service looks like a dead unit.** If a port is missing or a program hangs when it opens one, look at the unit's screen and try another unit first. If the unit is fine, restart the Windows MIDI Service before you power cycle or reflash anything ([I377](../INCIDENTS.md#i377-windows-midi-service-got-stuck-and-healthy-units-looked-dead-analog-four-mkii-analog-rytm-mkii)) (not independently checked). `[hw]` {iced-cream-faults-1228}
+
+## How large a SysEx message may be (Analog Four MKII OS 1.56, Analog Rytm MKII OS 1.74, 2026-12-28) {iced-cream-faults-1228}
+
+Tested by sending messages to the stock OS's own receive code in an emulator, not on a unit (not independently checked). Sizes count every byte, F0 and F7 included, and are the same on both units.
+
+| Input | Largest accepted | First refused |
+|---|---|---|
+| USB | 65,536 bytes | 65,537 bytes |
+| MIDI DIN | 32,769 bytes | 32,770 bytes |
+
+- **Above the limit the whole message is dropped** with no reply and nothing on the screen. A small message sent right after it still arrives. DIN was tried up to 70,000 bytes. `[emu]`
+- **A very large USB message jams USB MIDI.** From 154,626 bytes in one message the OS runs out of receive buffers and takes in nothing more over USB MIDI; it was still stuck 50 s later. DIN MIDI and the panel kept working. Plugging USB in again did not clear it on the Rytm and was not tried on the Analog Four. A restart probably clears it, which was not tested. `[emu]`
+- **Weaker evidence for the Analog Four over DIN:** it never answers a long message there, so that limit was read from the message reaching the OS's MIDI code. `[emu]`
+- **For tools:** split larger data into several messages, and treat a missing reply as a possible size problem. `[?]`

@@ -39,7 +39,7 @@ As of 2026-12-28: 220 entries in the mods list (without unreachable repos, unver
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 12 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
-| [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 9 | version, install |
+| [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 10 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |
 | [Multitone (multi-boot kernel for Digitone II firmwares)](../p/multitone/) (`multitone`) | 9 | base OS, install |

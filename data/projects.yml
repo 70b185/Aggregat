@@ -14061,3 +14061,51 @@ projects:
     sources: ["state/NEW.md 2026-12-28", "README, CHANGELOG.md (2026-12-28)"]
     relations:
     - {type: same_project, id: a4-d05-mod, evidence: 'README: the companion app of the A4-D05 Mod, same author'}
+
+  - id: analog-meat
+    name: Analog Meat
+    summary: "A firmware mod for the Analog Heat +FX that keeps the analog Heat circuit and swaps the other effects for a mastering chain."
+    story: "Put the Heat last in line and let it finish the mix. EQ, glue compressor, transient shaper, stereo width and a true-peak limiter sit around the analog distortion, in any order you like, and the delay stays short enough to play live. The four-band EQ, the glue compressor and the enhancer are ceredmeat's, ported from FLEXMODS for the Digitakt. It is the first public mod we have found for this box."
+    highlights: ["four-band EQ, dynamic EQ and bus compressor", "transient shaper, three-band width and enhancer", "true-peak limiter to put at the end", "SPECTRUM and LOUDNESS screens while you hold YES or NO"]
+    figures: {"New effects": "7", "Meter screens": "2"}
+    good_to_know: "Delay, reverb, chorus, bits, warble, the stock compressor and bass focus are gone, and so are their settings in your presets. Back them up first. Recovery needs a DIN MIDI interface."
+    author: hillbillypolenta
+    kind: mod
+    devices: [analog-heat]
+    repo: https://github.com/hillbillypolenta/analog-meat
+    license: GPL-2.0-or-later
+    status: active
+    tested: unit
+    tested_note: "README: it has run on one real Analog Heat +FX; the load figures were measured on that unit (read 2026-12-28)"
+    base_os: "Analog Heat +FX OS 1.02 only (not MKI or MKII)"
+    version: "no release or tag; built from the source (2026-12-28)"
+    last_activity: "2026-12-28"
+    install: "your own build, sent with Elektron Transfer"
+    described: "2026-12-28"
+    notes: >
+      2026-12-28 (README, manual, os102, developing, installing, CREDITS): the first public repo we found with the whole
+      way to a Heat +FX mod: source, build script, tests, install and recovery guide, and notes on OS 1.02. Searched that
+      day: this catalogue, GitHub repos and code, GitLab projects, the elektronmods.com mod list and the web; the MultiMode
+      beta announced there on 2026-11-02 had no code in the copy of its thread we could read (2026-12-27). TRANSIENTS
+      replaces bits, G-EQ warble, GLUE the compressor, WIDTH bass focus, DYNAMIC EQ chorus, SONIC MAX delay and LIMITER
+      reverb. G-EQ, GLUE and SONIC MAX are ports from ceredmeat's FLEXMODS, whose multiply helpers all seven effects use; the load meter is a port of DigiHealth; the limiter, width,
+      transient shaper, dynamic EQ and meters were written for the project by Claude (CREDITS). Only the limiter and
+      SONIC MAX's PHASE add delay, 4.3 ms at most together. Load on the author's unit with everything set: 69.9 % on average,
+      76.4 % for the longest block (stock: 75.6 % and 80.8 %). The build script accepts only the stock file with the known
+      SHA-256, checks every byte it replaces and confirms that only the main OS changed; the repo holds no firmware.
+      Stored presets get a mark in two spare bytes, so stock presets load with the new effects off. A digiemu patch
+      for the +FX and a check script are included. Repo created 2026-12-27.
+    features:
+      - "TRANSIENTS, a transient shaper without a threshold"
+      - "G-EQ, a four-band EQ, and a one-band DYNAMIC EQ"
+      - "GLUE, a bus compressor, and SONIC MAX, an enhancer"
+      - "WIDTH: stereo width in three bands"
+      - "LIMITER: true-peak, with 0.5 to 2 ms look-ahead"
+      - "SPECTRUM and LOUDNESS screens: third-octave bands, LUFS, true peak, loudness range, correlation"
+      - "a load meter that a PC reads over USB"
+    sources: ["README, CREDITS.md, docs/manual.md, docs/installing.md, docs/developing.md, docs/os102.md, build.py (2026-12-28)"]
+    relations:
+    - {type: vendors, id: flexmods, evidence: 'CREDITS: G-EQ, GLUE and SONIC MAX are ported from FLEXMODS (ceredmeat)'}
+    - {type: vendors, id: digihealth, evidence: 'CREDITS: the load meter is ported from DigiHealth'}
+    - {type: uses_tool, id: digiemu, evidence: 'docs/developing.md: tools/check.py runs a build in digiemu, with a patch for the +FX'}
+    - {type: uses_tool, id: elektron-firmware-tool, evidence: 'README: build.py needs elektron-firmware-tool'}

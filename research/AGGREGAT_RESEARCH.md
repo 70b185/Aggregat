@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `82fdf3db45be` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `42eecaf08606` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,14 +49,14 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `82fdf3db45be` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `42eecaf08606` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
 | # | Goal | Where it stood | What would move it |
 |---|---|---|---|
 | G1 | **Every device has a recovery path somebody has actually used** | ✅ DN2, DT mk1, Octatrack, A4/Rytm MK1, DT2 (two projects: dt2-machine-lab on OS 1.16, I16/I44; digitakt-ii-research, I23; 1.17 still wanted), Syntakt (Modwerk I46, trig-seedr I184; both on units that still booted, a report from a unit that fails to boot is still wanted); documented for Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path. | T1; test H16 |
-| G2 | **An honest load/headroom measure per device** (rules A25, A34, A37) | ✅ DT2 (idle-task measure on a unit), DN2 (elekloader busy meter, with the "busy is not headroom" caveat). 🟢 DT mk1: Digi CMI's render meter (PIT0 timer) read about 85 % right after boot on OS 1.54, nearly all stock render (2026-11-12). ❓ Syntakt (two readings conflict, O3). ⬜ Heat +FX, Digitone mk1 voice CPU. | T4, T9, T10; tests H15, H17 |
+| G2 | **An honest load/headroom measure per device** (rules A25, A34, A37) | ✅ DT2 (idle-task measure on a unit), DN2 (elekloader busy meter, with the "busy is not headroom" caveat). 🟢 DT mk1: Digi CMI's render meter (PIT0 timer) read about 85 % right after boot on OS 1.54, nearly all stock render (2026-11-12). ❓ Syntakt (two readings conflict, O3). ✅ Heat +FX (Analog Meat's port of the DigiHealth meter on one unit, 2026-12-28). ⬜ Digitone mk1 voice CPU. | T4, T9; tests H15, H17 |
 | G3 | **Shared-silicon knowledge transfers between devices** | At least six phase-1 boxes use MCF5441x-family ColdFires (DT, DN, DT2, DN2, Syntakt, Heat +FX); DT2 and DN2 share the SHARC and 85 % of its functions. Many rules were found on one box and are only assumed for the others (e.g. A39 USB, A28 cache write-back). | T3, T12, T19; tests H7, H12-H15, H17 |
 | G4 | **Emulators you can trust for more than "it boots"** | ✅ known gaps: no memory stalls (device cycles ~2x emulator), no pipeline model, EMAC fractional-mode bugs in stock Unicorn. 🟢 CPU readings: analog-emu's unit timing comes within about 3.6 points of the Rytm MKII for 9 of 11 builds when the Overbridge stream is emulated too (elkbench, 2026-11-12). ❓ digikit: real-time DSP audio. | T14 |
 | G5 | **Mods that survive OS updates** | Every mod pins one OS version; address translation between versions was done ad hoc; since 2026-11-11 `scripts/anchor_translate.py` does it from two user-supplied images (T6, T8). Good news for DSP work: the SHARC sections are **byte-identical** between DT2 1.16 and 1.17 and between DN2 1.11 and 1.12 (digikit finding 53), so only the ColdFire side moves. | T6, T8 |
@@ -75,7 +75,6 @@ emulator, `doc` = read in code or documents.
 | T7 | Find the cause of the sticky "bitcrush until reboot" | Digitakt II | unit + custom engine | L |
 | T8 | Build an address-translation table DN2 1.11 <-> 1.12 from shared anchors (tool: [`scripts/anchor_translate.py`](https://github.com/70b185/Aggregat/blob/master/scripts/anchor_translate.py), 2026-11-11: you supply both images; it reports per address whether the translation is exact, bracketed, one-sided or ambiguous) | Digitone II | files | M |
 | T9 | Measure DN2 load with both meters (dnfw idle-task and elekloader dspbusy) in the same states, then calibrate a cost model (dn2mk2's instructions + 4 x L2 + 10 x DDR is a start) | Digitone II | unit | M |
-| T10 | Port a DMA-timer load probe (digihealth / A4 0011-style) to the Heat +FX and measure all FX on | Analog Heat +FX | unit | M |
 | T11 | Unpack the MKI and MKII OS files: sections, container, CPU (peripheral census), any DSP section | Analog Heat MKI/MKII | files | S |
 | T12 | Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. **Leads:** on the Rytm MKII, sample bit reduction is a command word sent to the external audio hardware, not PCM work on the ColdFire; and three bitstreams are exactly 54,664 bytes - Heat +FX section 1, A4 MKII section 1, and the Digitone mk1's (inside section 7, loaded by the second CPU) | Heat +FX, A4 MKII, DN mk1, Syntakt, DT2/DN2, Rytm | files | M |
 | T14 | Fix or document digikit's EMAC fractional-mode emulation against a unit measurement | DT2/DN2 (all ColdFire boxes) | unit + emulator | M |

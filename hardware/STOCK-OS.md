@@ -183,7 +183,7 @@ Only projects that existed before the release and moved to it. The date is the f
 
 | OS | File | SHA-256 | Pinned by | Sources |
 |---|---|---|---|---|
-| 1.02 (+FX) | `Analog-Heat+FX_OS1.02.syx` | `85abe773c9e2284cd1b2aaaf1f599ec0f800f56f4b34127214fe998f1a2cfe63` | 1: dn2-cfw | {dn2-cfw-firmware} |
+| 1.02 (+FX) | `Analog-Heat+FX_OS1.02.syx` | `85abe773c9e2284cd1b2aaaf1f599ec0f800f56f4b34127214fe998f1a2cfe63` | 2: analog-meat, dn2-cfw | {dn2-cfw-firmware}, {analog-meat-1228} |
 | 1.22 (MKII) | `Analog-Heat_MKII_OS1.22.syx` | `5401d6286a9a79366e6ed4bc0e1f9c849aa39c1c035360cccce2e7f78039a35d` | 1: dn2-cfw | {dn2-cfw-firmware} |
 | 1.22 (MKI) | `Analog-Heat_OS1.22.syx` | `4473055689e5982df49406a76e818c06dcf82d3831cfb86c587b97b88f33e109` | 1: dn2-cfw | {dn2-cfw-firmware} |
 

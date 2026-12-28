@@ -6,7 +6,7 @@
 - Elektronmods forum: read the per-device sections (Digitakt, Digitone, Syntakt, Analog Heat) and pages 2+ of long threads; the forum start page was not fetched.
 - Thread 25: project file extraction/compaction scripts (Model:Samples, DN2, DT2, Model:Cycles). Repo link unknown.
 - Thread 27: Elektron firmware download list.
-- Analog Heat MKI / MKII / +FX: search Elektronauts-adjacent sources, Reddit, GitHub topics for any community work (none found so far).
+- Analog Heat MKI / MKII / +FX: search Elektronauts-adjacent sources, Reddit, GitHub topics for any community work (found 2026-12-28: Analog Meat for the +FX; still nothing for MKI / MKII).
 - Syntakt: SY FM4 vs Syntakt MAX relationship, other Syntakt projects.
 - Digitone II and Digitakt II: other patchers besides Overtone, DigiRust and digitakt-ii-research.
 - ~~Real "last commit" dates~~ Done: `scripts/repo_meta.py` stores last push, stars and forks per repo in `state/repo_meta.json`; the check-updates workflow refreshes it.

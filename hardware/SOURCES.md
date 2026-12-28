@@ -812,3 +812,4 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | bengleg-1228 | bengleg/syntakt-project `DISCOVERY_LOG.md`, `HISTORY.md`, `STATE.md`, `docs/` (Syntakt OS 1.41, 2026-11-23; read 2026-12-28) | https://github.com/bengleg/syntakt-project |
 | syx-toolkit-1228 | emnyeca/digitone-syx-toolkit `docs/analysis/` (Japanese; Digitone II pattern dumps, 2026-06-05; read 2026-12-28) | https://github.com/emnyeca/digitone-syx-toolkit |
 | trigwire-1228 | vkorf/trigwire `docs/HARDWARE-LOG.md`, `docs/VERIFY.md` (Syntakt OS 1.42 on a unit, 2026-12-07; read 2026-12-28) | https://github.com/vkorf/trigwire |
+| analog-meat-1228 | hillbillypolenta/analog-meat `docs/os102.md`, `docs/developing.md`, `docs/installing.md`, `build.py` (Analog Heat +FX OS 1.02, 2026-12-28; read 2026-12-28) | https://github.com/hillbillypolenta/analog-meat |

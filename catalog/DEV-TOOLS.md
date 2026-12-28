@@ -4,7 +4,7 @@
 
 For people (and agents) who build mods: toolchains, emulators, firmware unpackers, protocol libraries and research write-ups. Pair this with [hardware/](../hardware/README.md), which collects the rules and device facts.
 
-Data last verified: 2026-12-27. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-28. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -16,6 +16,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 |---|---|---|---|---|---|
 | **Ghostbreak** (pmsorhaindo) | Octatrack (MKI, MKII) | A Python tool that writes Octatrack projects with generated drum breaks from your own one-shot samples. | - | main 2026-12-22: groove mining (measures timing, dynamics … | [repo](https://github.com/pmsorhaindo/ghostbreak) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) <br>_uses analog-emu_ | Analog Rytm (MKI, MKII), Analog Four / Analog Keys, Digitone (MKI) / Digitone Keys, Digitakt (MKI) | A local MCP server that gives AI agents shared tools for testing Elektron units and their emulators. | - | - | [repo](https://github.com/Iced-Cream/elkbench) |
+| **A4-D05 Transfer** (miker-os) <br>_same project as a4-d05-mod_ | Analog Four / Analog Keys | A terminal app that converts Roland D-05 and D-50 patches into Analog Four MKI Sounds and projects for the A4-D05 Mod. | - | v0.1.0-alpha.2 (2026-12-23) | [repo](https://github.com/miker-os/A4-D05-Transfer) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | Machinedrum (incl. UW), Monomachine, Analog Four / Analog Keys | Firmware for the MegaCommand MIDI controller: a sequencer and live performance system built around the Machinedrum. | - | 5.11 (tag, 2026-12-21): MDX bank selection matched, the … | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **elkflash** (Iced-Cream) <br>_cites elektroid; uses analog-emu_ | Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitakt II, Digitone II, Syntakt | A command-line flasher that sends an Elektron OS file to a unit over USB. | - | 0.7.0 (2026-11-13): on Windows, --wait tells a unit that … | [repo](https://github.com/Iced-Cream/elkflash) |
 | **mds-harness (Machinedrum user machine harness)** (bento909) <br>_uses mds-tools; builds on mds_ | Machinedrum (incl. UW) | A development harness that loads Machinedrum user machines into an emulator and plays them from a browser page. | - | - | [repo](https://github.com/bento909/mds-harness) |

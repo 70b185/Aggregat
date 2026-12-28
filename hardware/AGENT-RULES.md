@@ -303,6 +303,8 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A150. Copy a track's sound by storage index, each index once, through a parameter that belongs to the track's own machine, filter type or pages (DT2/DN2).** Several rows of the stock parameter table share one storage index with different ranges: on the Digitakt II index 48 is Key Tracking, Reverb FX Routing and a MIDI machine's CC16 value. A private module that linked tracks wrote through every row, so each value was cut to the smallest range and came back as a change ([I364](INCIDENTS.md#i364-linked-parameters-jumped-back-because-several-parameters-share-one-storage-index-private-mpe-module-digitakt-ii)). Compare the stored words, not the parameter codes. `[hw]` (symptom) / `[doc]` (static, cause) {own-findings-1227} (not independently checked)
 
+**A151. Check that every hook a patch enters starts on an instruction boundary of the stock code, and say so in the build check.** The A4-D05 Mod froze CV track playback on a misaligned hook (I365); compare each hook address with the disassembly of the stock file, not with a list copied from another OS version.
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

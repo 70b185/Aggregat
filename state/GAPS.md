@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-27: 218 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1165 of 1308 are filled (89 %); 120 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-28: 219 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1170 of 1314 are filled (89 %); 120 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 55 |
 | tested | 0 |
-| install | 58 |
+| install | 59 |
 | features | 0 |
 | licence | 24 |
 
@@ -27,8 +27,8 @@ As of 2026-12-27: 218 entries in the mods list (without unreachable repos, unver
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 35 | install |
 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 35 | install |
+| [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 34 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install, licence |
-| [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 33 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
@@ -96,6 +96,7 @@ As of 2026-12-27: 218 entries in the mods list (without unreachable repos, unver
 | [Supermodel REDUX](../p/supermodel-redux/) (`supermodel-redux`) | 1 | install |
 | [Syntakt Performance Mods (JOG page, PERFORM DJ filter)](../p/syntakt-performance-mods/) (`syntakt-performance-mods`) | 1 | install |
 | [x0x (808/909 kick machines)](../p/x0x/) (`x0x`) | 1 | install, licence |
+| [A4-D05 Mod](../p/a4-d05-mod/) (`a4-d05-mod`) | 0 | install |
 | [AERIA OS](../p/aeria-os/) (`aeria-os`) | 0 | install |
 | [BLAST (OPL2-style FM)](../p/blast/) (`blast`) | 0 | version |
 | [Cycles Engines](../p/cycles-engines/) (`cycles-engines`) | 0 | version, install, licence |

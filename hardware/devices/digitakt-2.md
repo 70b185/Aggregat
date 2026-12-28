@@ -511,5 +511,8 @@ Read once, not checked by a second reader.
 ## Room in the buddy heap for a 2 MiB module arena (DT2 1.17, DN2 1.12, ST 1.42, digikit finding 243, 2026-12-26) {digikit-1227}
 - **digikit's module arena could grow from 512 KiB (`524256`) to 2 MiB (`2097120`) with no allocation failing:** every operator new and free was traced from a cold boot through SAVE PROJECT AS, LOAD PROJECT, CREATE NEW, pattern copy and the +Drive browser (788 k events on DT2, 777 k on DN2, 65 k on the Syntakt) and replayed against the bigger arena. The largest load found was a DT2 old-format project load (blocks up to 14.5 MB). `[emu]` (no hardware)
 
+## Send amounts in a kit (digikit finding 244, 2026-12-27) {digikit-1228}
+- **A track's send amount is one byte (0-127), the high byte of a Sound halfword in each kit's RAM** (DT2 1.17: `Sound[69]` and `Sound[70]`). Pattern copy and paste copy the whole kit in RAM, so the amounts follow; finding 244 lists what kit load, clear and the other stock operations do. `[emu]` (one run, no second check)
+
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

@@ -528,6 +528,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock; fixed in octabam main
 - **Evidence:** `[doc]` {octabam-1223}
 
+### SB62. A recording still running into R1-R8 reads back as empty while another track is selected (Octatrack)
+- **Device and OS:** Octatrack MKII, OS 1.40C
+- **Area:** recorder buffers
+- **Symptom:** while a first-pass recording into RECORDING1 to RECORDING8 runs, the Audio Editor, SAVE THIS RECORDING and other tracks that play the buffer (GRANULAR, for example) see 0 frames, until the recording track is selected again.
+- **Trigger:** reading an active recorder buffer with UI_TRACK set to another track.
+- **Cause:** per octabam: the read routine at `0x40005f54` loads its recorder argument into `%a1` at `0x40005f5c` but indexes the recorder state at `0x80004f18` and `0x80004f1c` by UI_TRACK (`0x100b14cc`) at `0x40005f66`, so another track's empty state answers and the silent dummy page `0x40a955e0` is returned.
+- **Workaround:** octabam's REC CROSS-TRACK FIX, a 6-byte in-place change that indexes by the recorder number (`rec & 7`); or select the recording track before reading its buffer.
+- **Found by:** octabam (changelog.d/rec-crosstrack-fix.md, 2026-12-27)
+- **Status:** open in stock; fixed in octabam's main branch (no unit run stated)
+- **Evidence:** `[doc]` {octabam-1228}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)

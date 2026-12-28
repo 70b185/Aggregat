@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: A4-D05 Transfer (Tool, Analog Four / Analog Keys)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=a4-d05-transfer"/>
+    <id>https://70b185.github.io/Aggregat/#project-a4-d05-transfer</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A terminal app that converts Roland D-05 and D-50 patches into Analog Four MKI Sounds and projects for the A4-D05 Mod.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: A4-D05 Mod (Mod, Analog Four / Analog Keys)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=a4-d05-mod"/>
+    <id>https://70b185.github.io/Aggregat/#project-a4-d05-mod</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>An Analog Four MKI firmware mod that plays, sequences and edits a Roland D-05 from the CV track, with its envelopes drawn on screen.</summary>
+  </entry>
   <entry>
     <title>Daily update 2026-12-27</title>
     <link href="https://github.com/70b185/Aggregat/commit/e47a7c6c2f784f9a705525c752397a342a8d412a"/>
@@ -435,20 +451,6 @@
     <title>Incidents: check every not-stated fix against its source</title>
     <link href="https://github.com/70b185/Aggregat/commit/e09b03581b642e67857e24dffcbc8d2c1d9f5ae7"/>
     <id>https://70b185.github.io/Aggregat/#commit-e09b03581b64</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Audit 2026-W51: 12 confirmed, 3 differ, 0 not checked</title>
-    <link href="https://github.com/70b185/Aggregat/commit/7707e8880a07ddfe09705cd34c2db3717e677cce"/>
-    <id>https://70b185.github.io/Aggregat/#commit-7707e8880a07</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-14: fold 14 changed repos, add 1, ignore 2, I332-I334</title>
-    <link href="https://github.com/70b185/Aggregat/commit/025be97aa343698786ae9e45c49c3cba583d0adf"/>
-    <id>https://70b185.github.io/Aggregat/#commit-025be97aa343</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="update"/>
   </entry>

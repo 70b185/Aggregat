@@ -798,3 +798,6 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | dn2mk2-1227 | De-Pattern/dn2mk2-firmware `releases/v1.17-t1.md`, `releases/v1.19-t1.md` (Digitone II OS 1.11, 2026-12-25/26; read 2026-12-26/27) | https://github.com/De-Pattern/dn2mk2-firmware |
 | modwerk-1227 | repeat98/modwerk `changelog/2026-12-25-octatrack-fx2-delay-memory.md`, `changelog/2026-12-25-octatrack-effect-starts.md`, `docs/verification/2026-12-26-octatrack-base-0-8-12.md` (Octatrack OS 1.40C, 2026-12-26; read 2026-12-27) | https://github.com/repeat98/modwerk |
 | digikit-1227 | ElekLabs/digikit `docs/findings/243-module-arena-size.md` (DT2 1.17, DN2 1.12, ST 1.42, 2026-12-26; read 2026-12-27) | https://github.com/ElekLabs/digikit |
+| octabam-1228 | sambanks/octabam `changelog.d/rec-crosstrack-fix.md`, `changelog.d/rec-crosstrack-main.md` (Octatrack OS 1.40C, 2026-12-27; read 2026-12-28) | https://github.com/sambanks/octabam |
+| digikit-1228 | ElekLabs/digikit `docs/findings/244-send-amounts-stock-paths.md`, `245-stored-dsp-initialisation.md` (DT2 1.17, DN2 1.12, 2026-12-27; read 2026-12-28) | https://github.com/ElekLabs/digikit |
+| a4-d05-1228 | miker-os/A4-D05_mod `README.md`, `CHANGELOG.md`, `MANUAL.md` (Analog Four MKI OS 1.56, v0.1.0-alpha.2, 2026-12-23; read 2026-12-28) | https://github.com/miker-os/A4-D05_mod |

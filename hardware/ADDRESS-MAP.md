@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-27, research snapshot `604c9df767be`.
+Data checked 2026-12-28, research snapshot `604c9df767be`.
 
 ## Digitakt (MKI) (169 addresses)
 
@@ -2452,7 +2452,7 @@ Data checked 2026-12-27, research snapshot `604c9df767be`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 
-## Octatrack (MKI, MKII) (764 addresses)
+## Octatrack (MKI, MKII) (765 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2568,6 +2568,7 @@ Data checked 2026-12-27, research snapshot `604c9df767be`.
 | `0x40005178` | [?] [hw] [octatrack.md:165](../hardware/devices/octatrack.md#L165) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:333](../hardware/devices/octatrack.md#L333) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
 | `0x40005572` | [doc] [octatrack.md:619](../hardware/devices/octatrack.md#L619) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
 | `0x40005e8e` | [emu] [hw] [octatrack.md:671](../hardware/devices/octatrack.md#L671) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x40005f54` | [doc] [octatrack.md:775](../hardware/devices/octatrack.md#L775) Recorder buffers read by another track (OS 1.40C, octabam, 2026-12-27) |
 | `0x40005ff0` | [emu] [octatrack.md:305](../hardware/devices/octatrack.md#L305) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x40006820` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:489](../hardware/devices/octatrack.md#L489) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x400068e4` | [hw] [octatrack.md:559](../hardware/devices/octatrack.md#L559) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[doc] [octatrack.md:727](../hardware/devices/octatrack.md#L727) octabam v0.6.4: Part reads, the DELAY's cost, remix switch reads; Modwerk Keep (OS 1.40C, 2026-12-11) |

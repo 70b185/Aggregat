@@ -3687,6 +3687,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A150
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md#parameter-writes-lock-rows-and-shared-storage-indexes-dt2-117-dn2-111112-2026-12-27-own-findings-1227)
 
+### I365. CV track playback froze on entering a misaligned firmware hook (A4-D05 Mod, Analog Four MKI)
+- **Unit:** Analog Four MKI, OS 1.56, A4-D05 Mod v0.1.0-alpha, by 2026-12-23
+- **Seen:** CV/TRK6 sequencer playback could freeze.
+- **Cause:** a firmware hook the mod entered was misaligned; the changelog does not say more.
+- **Fix:** v0.1.0-alpha.2 fixes the hook entry.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[doc]` {a4-d05-1228}
+- **Rule:** A151
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

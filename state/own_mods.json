@@ -7,47 +7,47 @@
  },
  "digikit:modules/fx/digikit/ascend": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-14",
+  "updated": "2026-12-26",
   "published": "2026-11-28"
  },
  "digikit:modules/fx/digikit/freqshift": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "published": "2026-10-24"
  },
  "digikit:modules/lfo-shape/digikit/lfo_shapes_1": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "published": "2026-11-19"
  },
  "digikit:modules/machine/digikit/pluck": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-14",
+  "updated": "2026-12-27",
   "published": "2026-10-13"
  },
  "digikit:modules/machine/digikit/shot": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "published": "2026-11-02"
  },
  "digikit:modules/machine/fadedlimes/analog": {
   "first_seen": "2026-12-21",
-  "updated": "2026-11-21",
+  "updated": "2026-12-27",
   "published": "2026-10-21"
  },
  "digikit:modules/machine/fadedlimes/bd": {
   "first_seen": "2026-12-21",
-  "updated": "2026-11-21",
+  "updated": "2026-12-27",
   "published": "2026-10-22"
  },
  "digikit:modules/machine/fadedlimes/pd": {
   "first_seen": "2026-12-21",
-  "updated": "2026-11-21",
+  "updated": "2026-12-27",
   "published": "2026-10-21"
  },
  "digikit:modules/machine/tom/tb303": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-13",
+  "updated": "2026-12-27",
   "published": "2026-11-03"
  },
  "digikit:modules/tool/digikit/debug": {
@@ -57,7 +57,7 @@
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
@@ -67,7 +67,7 @@
  },
  "digikit:modules/tool/digikit/project-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "published": "2026-11-28"
  },
  "digikit:modules/tool/digikit/remote": {
@@ -77,7 +77,7 @@
  },
  "digikit:modules/tool/digikit/track-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "published": "2026-11-20"
  },
  "digikit:modules/tool/digikit/track-solo": {
@@ -87,12 +87,12 @@
  },
  "digikit:modules/tool/digikit/usb-fast": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "published": "2026-11-11"
  },
  "digikit:modules/tool/tools/bootscreen": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-16",
+  "updated": "2026-12-27",
   "published": "2026-11-08"
  },
  "digimod:mods/musical-wave": {
@@ -927,7 +927,7 @@
  },
  "modwerk:sdk/octatrack/modules/miniverb": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "published": "2026-10-01"
  },
  "modwerk:sdk/octatrack/modules/mute-modes": {
@@ -1012,7 +1012,7 @@
  },
  "modwerk:sdk/octatrack/modules/resonator": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "published": "2026-11-24"
  },
  "modwerk:sdk/octatrack/modules/ring-sc": {
@@ -1077,12 +1077,12 @@
  },
  "modwerk:sdk/octatrack/modules/smart-reload": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "published": "2026-11-29"
  },
  "modwerk:sdk/octatrack/modules/songbook": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "published": "2026-11-24"
  },
  "modwerk:sdk/octatrack/modules/stem-rec": {
@@ -1119,6 +1119,11 @@
   "first_seen": "2026-12-11",
   "updated": "2026-12-10",
   "published": "2026-11-29"
+ },
+ "modwerk:sdk/octatrack/modules/threshold-slices": {
+  "first_seen": "2026-12-28",
+  "updated": "2026-12-27",
+  "published": "2026-12-26"
  },
  "modwerk:sdk/octatrack/modules/tiempos": {
   "first_seen": "2026-12-13",

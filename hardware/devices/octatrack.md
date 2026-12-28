@@ -771,5 +771,8 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **All four FX2 slots of a DSP core (T1-T4 on core 1, T5-T8 on core 0) can hold a delay or reverb module in base 0.8.12;** before, delay memory ran out at three. A dear module can still run out of DSP time first. `[hw]` (RAM run on one MKII, not flashed) / `[doc]` (a fourth Dub Johnson not yet tried on a unit)
 - **Effects that a Part change, pattern change or project load brings in together now start one per frame:** by Modwerk's count, eight Vibratos or five Tuned Combs on T5-T8 starting in the same instant took more effect time than the frame has. `[doc]`
 
+## Recorder buffers read by another track (OS 1.40C, octabam, 2026-12-27) {octabam-1228}
+- **The stock recorder read routine (`0x40005f54`) indexes the recorder state by the selected track, not by the buffer asked for,** so a running R1-R8 recording reads back empty from another track ([SB62](../STOCK-BUGS.md)). `[doc]`
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

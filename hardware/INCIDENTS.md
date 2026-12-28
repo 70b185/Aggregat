@@ -3899,6 +3899,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause (caught in review):** rytm2_mods' documentation gives the reload key as NO + PLAY, so the remote-key plan pressed transport PLAY; the OS 1.74 manual says NO + PLAY MODE.
 - **Fix:** rerun with NO + PLAY MODE and narrow the screen check to the cursor row.
 - **Status:** passed in KBH8 (CONFLICTS S18).
+- **The markers (added 2026-12-28, read from the code):** they mark kits no pattern uses, and appear only after a background pass of about three minutes, so a freshly started emulator has none yet; leave that column out of a screen check ([analog-rytm.md](devices/analog-rytm.md#modwerk-rytm-modules-and-stock-behaviour-os-174-2026-11-10-modwerk-rytm-modtests)). `[doc]` {iced-cream-faults-1228}
 - **Fix checked:** unit
 - **Severity:** none
 - **Evidence:** `[hw]` {modwerk-rytm-modtests}
@@ -4529,5 +4530,16 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** unit
 - **Severity:** none
 - **Evidence:** `[hw]` {trigwire-1228}
+- **Rule:** C12
+- **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)
+### I377. Windows' MIDI service got stuck and healthy units looked dead (Analog Four MKII, Analog Rytm MKII)
+- **Unit:** Analog Four MKII, OS 1.56, and Analog Rytm MKII, OS 1.74, on one Windows PC, at least seven times from 2026-11-05 to 2026-12-23. In most cases a unit was connected through a Raspberry Pi running Sidecar
+- **Seen:** a unit's MIDI port disappeared, or a program hung while opening or closing a port, while the unit itself was fine. Other units on the same PC were affected too.
+- **Cause:** the Windows MIDI Service (`midisrv`) was stuck. Why is not known; several cases followed a unit leaving USB to restart, others came in the middle of an upload.
+- **Fix:** restarting the service as administrator (`Restart-Service midisrv`) worked three times; it closes every open MIDI port. The other times the old service process would not end and the restart failed. It came free when the process was stopped by force (worked once, failed once) or when the Pi's USB devices left the PC (twice). Once the Rytm also needed a power cycle before Windows listed it again.
+- **Status:** worked around
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {iced-cream-faults-1228} (not independently checked)
 - **Rule:** C12
 - **Fact:** [common/sysex-and-midi.md](common/sysex-and-midi.md)

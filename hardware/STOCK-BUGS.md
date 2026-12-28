@@ -571,7 +571,7 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Area:** OS update
 - **Symptom:** not seen; an image that decodes past 2 MiB would overrun the buffer.
 - **Trigger:** an update image larger than the fixed decode buffer.
-- **Cause:** a fixed buffer with no size check (elekloader's profile, static reading). Modwerk's MKI research names the buffer `0x40366570` (2 MiB; reported, still to be checked on a 1.74 image, H36) and notes that the startup menu's MIDI DIN recovery survives an overrun. {modwerk-1117}
+- **Cause:** a fixed buffer with no size check (elekloader's profile, static reading). Modwerk's MKI research names the buffer `0x40366570` (2 MiB; a second reading of the 1.74 image agrees and finds no size check, 2026-11-09 {iced-cream-faults-1228}; H36) and notes that the startup menu's MIDI DIN recovery survives an overrun. {modwerk-1117}
 - **Workaround:** keep an image at or below `0x1F0000` bytes (elekloader's limit).
 - **Test tip:** check the size in the build, as for SB3 on the Digitone II.
 - **Found by:** elekloader
@@ -669,6 +669,18 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** sidecar-mods (mods/0032-din-tx, 2026-12-23)
 - **Status:** open in stock; fixed in the Sidecar Rytm firmware 0.6.0 (emulator only)
 - **Evidence:** `[doc]` / `[emu]` {sidecar-mods-1225}
+
+### SB63. Pressing NO while DELETING... shows can crash the unit when the project delete finishes (Analog Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.74
+- **Area:** MANAGE PROJECTS, project delete
+- **Symptom:** the unit stops with an exception screen once the delete is done. The delete itself had succeeded.
+- **Trigger:** confirm a project delete, then press NO more than once while DELETING... is still on the screen.
+- **Cause (read from the code):** NO closes the popup although the delete is still running in the background, and further presses close the project list. When the delete finishes, stock reports back to the list that is no longer there.
+- **Workaround:** press nothing until the popup has gone and the project list is back. elekloader's core-ar2 holds the keys during such a popup from 0.32 on {elekloader-delete-1228}.
+- **Test tip:** a scripted test should wait for the project list on the screen, not for a fixed time; slower storage makes a fixed wait too short.
+- **Found by:** Iced-Cream (exception seen on a unit running a modified build, 2026-12-14; cause traced to stock code)
+- **Status:** open in stock by code reading; **not reproduced on the unmodified OS**. With the core-ar2 guard the popup stayed up through repeated NO presses on a unit (not independently checked)
+- **Evidence:** `[doc]` {iced-cream-faults-1228}
 
 ## Model:Cycles
 

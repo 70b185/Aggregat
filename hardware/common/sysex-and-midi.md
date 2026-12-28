@@ -245,3 +245,4 @@ Found by changing one thing at a time on a unit and comparing dumps; the project
 ## Check the test setup before the unit {digi-expression-1228} {trigwire-1228}
 - **Some USB MIDI interfaces lose messages just after a clock byte** (I375): connect the interface's output to its own input and count first. `[hw]`
 - **Closing an input port can block in python-rtmidi 1.5.8 on macOS** while the unit sends a lot (I376). `[hw]`
+- **Windows: a stuck MIDI service looks like a dead unit.** If a port is missing or a program hangs when it opens one, look at the unit's screen and try another unit first. If the unit is fine, restart the Windows MIDI Service before you power cycle or reflash anything ([I377](../INCIDENTS.md#i377-windows-midi-service-got-stuck-and-healthy-units-looked-dead-analog-four-mkii-analog-rytm-mkii)) (not independently checked). `[hw]` {iced-cream-faults-1228}

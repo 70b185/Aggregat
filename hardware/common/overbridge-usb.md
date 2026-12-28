@@ -57,4 +57,14 @@ Adaptive resampling with a DLL on both host and Overbridge side (credit to Fons 
 - Host-observed analog round trip: 5.3-6.0 ms (median 5.7 ms), including Linux scheduling and the analog loop.
 
 `[hw]`
+## Analog Four MKII and Analog Rytm MKII on Windows (2026-10-23) {iced-cream-behaviour-1228}
+Measured on one unit of each (not independently checked). The Analog Four ran OS 1.56. The Rytm ran OS 1.74 with a diagnostics mod, not the unmodified OS.
 
+| USB CONFIG | Product id, Analog Four / Rytm | What Windows offers |
+|---|---|---|
+| OVERBRIDGE | `0x0B47` / `0x0B48` | ASIO through Overbridge: Analog Four 8 in, 6 out; Rytm 12 in, 12 out |
+| USB AUDIO/MIDI | `0x1047` / `0x1048` | a class-compliant stereo input and output, main mix only |
+
+- The low byte stays the same in both modes, as on the Digitakt II. `[hw]`
+- **Round trip through the Overbridge ASIO driver** (48 kHz, buffer 128, test signal out and recorded back in): Analog Four 722 samples (15.0 ms), Rytm 751 samples (15.6 ms). `[hw]`
+- **USB AUDIO/MIDI** took about 58 ms through Windows' older MME interface. That is an upper bound, not the unit's own delay. `[hw]`

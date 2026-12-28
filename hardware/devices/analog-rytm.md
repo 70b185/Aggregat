@@ -495,3 +495,28 @@ RAM boots on the author's MKII (never flashed).
 
 ## core-ar2 0.37 events used by lfo-rnd 1.6 and velocity-humanise 1.3 (MKII OS 1.74, rytm2-mods v1.7, 2026-12-23) {rytm2-mods-1224}
 - **core-ar2 0.37 owns the param block and trig velocity sites** and offers them as `ev_param_block` and `ev_trig_vel`; mods that patched those sites themselves no longer link with it. lfo-rnd 1.6 (6 sites, was 7) and velocity-humanise 1.3 subscribe instead and were confirmed on a unit with core 0.40, flashed and from the +Drive. `[hw]`
+## What the pads send (MKII OS 1.74, analoghealth's pad tools) {analoghealth-pads}
+- **Each pad message is two bytes:** a header, with the kind in the high half and the pad in the low half (0 = BD to 11 = CB), then a value. Kind `A` is a strike with its raw force, `9` the pressure while held, `B` the release, `C` the pad's key (nonzero down, 0 up). `[hw]`
+- **From force to velocity:** nothing at the unit's stored threshold, rising with the force above it, and 127 from 63 counts above a threshold of 10. The threshold is kept in each unit, so read it instead of assuming 10. `[emu]`
+- **Pressure** goes out as poly aftertouch at half its value. `[emu]` A held pad sends a pressure message about every 1.5 ms, up to 300 in one press. `[hw]`
+- **Proof on a unit:** 30 s of playing was logged and sent back to the OS; all 3,192 messages came out byte for byte, within 1 ms of the original timing (2026-10-26). `[hw]`
+
+## Compressor, envelopes, LFO and machines (MrScruff's notes, MKII OS 1.73) {rytm-mods-src-1228}
+- **Compressor threshold:** THR moves one fixed curve along the level axis, 0.955 dB a step, at every ratio (Modwerk measured about 0.97 on its unit). `[hw]`
+- **Both sides get the same gain reduction,** and the louder side decides how much. Panning a loud voice hard therefore still ducks the other side. `[hw]`
+- **A slow attack also means less reduction,** not only later reduction; how much depends on the ratio and on the release. The HPF and HIT sidechain settings lose more of it than LPF. `[hw]`
+- **How far it goes:** drum patterns reached 41 dB of reduction. SEQ set to OFF is not a flat sidechain in these measurements: about 5.9 dB more at 50 Hz than at 1 kHz. `[hw]`
+- **Mod 0006's gain-reduction display is a model,** since the unit reports no reduction itself: in 60 random settings on patterns it had not been fitted to, it was 1.57 dB rms from the measured reduction. It is weakest with DIST symmetry away from 64. `[hw]`
+- **The filter and amp envelopes run in the voice hardware.** Each audio interrupt the CPU sends each voice a target and a rate, and the hardware moves the level. No envelope level exists in memory for a mod to reset. `[doc]`
+- **A new trig does not restart the amp attack** on a voice that still sounds: the level climbs on from where it is. SOUND SETTINGS' ENV RESET offers only OFF and FILTER, although the OS also holds texts for AMP and AMP+FILT; the menu, the setter and the audio code each refuse the amp choice. `[doc]`
+- **LFOs:** one routine in the audio interrupt runs the LFOs of all 13 tracks after the smoothing and the velocity and aftertouch routes. The modulated values are rebuilt every block, so an added modulation needs no undo. `[doc]`
+- **Six words of every stored sound are spare,** but a save on stock clears them, so a mod's settings kept there are lost once the sound is saved without the mod. `[doc]`
+- **Machines by circuit:** the BD, SD and RS/CP voices drive an analog circuit with two oscillators; the BT, LT and MT/HT voices a resonator struck by a digital pulse, with no circuit envelope; the hats and CY/CB voices a bank of six oscillators. CP CLASSIC, UT NOISE and UT IMPULSE are computed digitally and use only the voice's filter and amp. `[doc]`
+- **A machine that is not allowed on its track loads as DISABLE.** Stock checks this in the machine list, the setter, the sound pool and the kit load. `[doc]`
+- **UT IMPULSE:** its audio routine never reads HLD, SHP, REP or NUM. Nobody has listened for a difference. `[doc]`
+- **All analog controls leave in one frame per audio interrupt** (492 16-bit words, as on the MKI). Stock clears the envelope commands after each frame, so a command is sent once and a mod must write its own again when it wants it repeated. `[doc]`
+
+## Unsaved work and power-off (MKII OS 1.74, static reading, 2026-12) {iced-cream-behaviour-1228}
+- **Unsaved changes live in memory.** Each edit queues a small background job that updates a packed copy of the working project. No timer, SAVE PROJECT or LOAD PROJECT writes that copy to storage; stock writes it when power fails and when an OS upgrade starts. SAVE PROJECT writes the project's own slot, which is separate (not independently checked). `[doc]`
+- **A job still waiting when the power goes is lost,** so a mod that starves the background worker also makes the saved state older (not independently checked). `[doc]`
+- **The start-up check covers only the header** of the saved copy, not the project data. Whether a cut-short save can come back damaged is open (H79; the Digitone II's version is SB51) (not independently checked). `[doc]`

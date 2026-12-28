@@ -160,6 +160,15 @@ trace and an emulator watch of every SD command.
 ## USB input gain (MKII OS 1.56, core-a4mk2 0.16, 2026-12-15) {elekloader-1216}
 - **The Analog Four MKII multiplies the USB input by the coefficient that AUDIO ROUTING's USB TO MAIN [dB] picks (0, +6, +12, +18) and adds it to its outputs after the point where the Overbridge MAIN stream is taken,** with a 24-bit clamp after the sum. `[doc]`
 
+## Chords, voices and MIDI out (MKII OS 1.56, static reading, 2026-12-09) {iced-cream-behaviour-1228}
+Read from the code only; nothing here was tried on a unit (not independently checked).
+- **A step holds up to four notes.** They share one velocity, length, micro timing, trig condition and set of parameter locks. `[doc]`
+- **Only a track in the poly pool plays the whole chord.** A track outside POLY CONFIG's VOICES plays the first note only, and so does a chord in UNISON, which gives every pool voice to one note. `[doc]`
+- **Sharing the pool:** when several poly tracks trig together, each first gets its own voice, then the voices of tracks with nothing to play go round to the chords. A four-note chord is complete only if the other three voices are free of trigs at that moment; the later notes of the chord are the ones left out. `[doc]`
+- **Voice stealing:** a free voice goes first, otherwise the one allocated longest ago. One mode starts its search at the track's own voice, one goes round, and one takes back the voice that already played the same note. We match these to RESET, ROTATE and REASSIGN by the manual's order `[?]`. `[doc]`
+- **MIDI out** sends one note-on per chord note, in order, and all note-offs together, as note-on with velocity 0. `[doc]`
+- **Copy, paste and shift** carry the chord notes with the step. `[doc]`
+
 ## Open
 - Which analog quantity each calibration table trims (inferred from strings only).
 - TX slots 0-2, 6, 7 and RX 6/7 on the MKII.

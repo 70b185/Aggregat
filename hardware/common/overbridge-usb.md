@@ -1,4 +1,4 @@
-# Overbridge over USB (what Overwitch's README reveals) - the only deep source on Analog Heat +FX so far
+# Overbridge over USB (what Overwitch's README reveals)
 
 Source: dagargo/overwitch README (JACK clients for Overbridge 2 devices, GPL-3.0; protocol work based on Stefan Rehm's USB reverse engineering in `dtdump`), read 2026-10-31. It does **not** document the USB protocol in detail (no class, endpoint or control-request tables); the facts below are what it states. Second-hand; tags as in `../README.md`. Key: {overwitch-readme}.
 

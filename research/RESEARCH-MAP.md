@@ -115,7 +115,7 @@ table (unit, OS, what happened, evidence tag, link to the details).
 | # | Goal | Where it stands | What would move it |
 |---|---|---|---|
 | G1 | **Every device has a recovery path somebody has actually used** | ✅ DN2, DT mk1, Octatrack, A4/Rytm MK1, DT2 (two projects: dt2-machine-lab on OS 1.16, I16/I44; digitakt-ii-research, I23; 1.17 still wanted), Syntakt (Modwerk I46, trig-seedr I184; both on units that still booted, a report from a unit that fails to boot is still wanted); documented for Heat +FX (official). 🟢 Digitone mk1 (one report, OS 1.44). Every phase-1 device now has a used or official recovery path. | T1; test H16 |
-| G2 | **An honest load/headroom measure per device** (rules A25, A34, A37) | ✅ DT2 (idle-task measure on a unit), DN2 (elekloader busy meter, with the "busy is not headroom" caveat). 🟢 DT mk1: Digi CMI's render meter (PIT0 timer) read about 85 % right after boot on OS 1.54, nearly all stock render (2026-11-12). ❓ Syntakt (two readings conflict, O3). ⬜ Heat +FX, Digitone mk1 voice CPU. | T4, T9, T10; tests H15, H17 |
+| G2 | **An honest load/headroom measure per device** (rules A25, A34, A37) | ✅ DT2 (idle-task measure on a unit), DN2 (elekloader busy meter, with the "busy is not headroom" caveat). 🟢 DT mk1: Digi CMI's render meter (PIT0 timer) read about 85 % right after boot on OS 1.54, nearly all stock render (2026-11-12). ❓ Syntakt (two readings conflict, O3). ✅ Heat +FX (Analog Meat's port of the DigiHealth meter on one unit, 2026-12-28). ⬜ Digitone mk1 voice CPU. | T4, T9; tests H15, H17 |
 | G3 | **Shared-silicon knowledge transfers between devices** | At least six phase-1 boxes use MCF5441x-family ColdFires (DT, DN, DT2, DN2, Syntakt, Heat +FX); DT2 and DN2 share the SHARC and 85 % of its functions. Many rules were found on one box and are only assumed for the others (e.g. A39 USB, A28 cache write-back). | T3, T12, T19; tests H7, H12-H15, H17 |
 | G4 | **Emulators you can trust for more than "it boots"** | ✅ known gaps: no memory stalls (device cycles ~2x emulator), no pipeline model, EMAC fractional-mode bugs in stock Unicorn. 🟢 CPU readings: analog-emu's unit timing comes within about 3.6 points of the Rytm MKII for 9 of 11 builds when the Overbridge stream is emulated too (elkbench, 2026-11-12). ❓ digikit: real-time DSP audio. | T14 |
 | G5 | **Mods that survive OS updates** | Every mod pins one OS version; address translation between versions was done ad hoc; since 2026-11-11 `scripts/anchor_translate.py` does it from two user-supplied images (T6, T8). Good news for DSP work: the SHARC sections are **byte-identical** between DT2 1.16 and 1.17 and between DN2 1.11 and 1.12 (digikit finding 53), so only the ColdFire side moves. | T6, T8 |
@@ -216,11 +216,12 @@ table (unit, OS, what happened, evidence tag, link to the details).
 | +FX recovery | ✅ | Hold ACTIVE at power-on, **MOD** = OS UPGRADE, DIN (official); the bootstrap holds the menu. | - |
 | +FX CPU and audio | 🟡 | MCF5441x, **no DSP section**, audio on the ColdFire (SSI1, eDMA, a software interrupt) - static. | - |
 | +FX own code on a unit | 🟢 | A text change and a 42-byte hook in the audio software interrupt ran (70b185, test01/test02). Code must stay below `0x40206000` (A27). | - |
-| +FX persistence of hooks | ❓ | Whether the hook keeps running is open. | - |
-| +FX CPU reserve with all FX | ❓ | A forum post claims 79 %; not measured. | **T10** |
+| +FX persistence of hooks | 🟢 | Analog Meat replaces seven effects and hooks the main task; it ran on one unit (2026-12-28). | - |
+| +FX CPU reserve with all FX | ✅ | Measured on one unit by Analog Meat (2026-12-28): stock 75.6 % on average, 80.8 % for the longest block; a stock effect that is off costs nearly as much as one that is on. | [analog-heat.md](../hardware/devices/analog-heat.md) |
 | +FX FPGA role | ⬜ | Loaded by the OS; role unknown. Section size is 54,664 B, **the same size as the A4 MKII's FPGA section and the Digitone mk1's bitstream** - a lead, not a finding. | T12 |
-| +FX preset format, latency, flash budget | ⬜ | Not looked at. | - |
-| Community | 🟡 | First public +FX custom firmware announced on elektronmods.com ("MultiMode", beta 0.1, 2026-11-02; screenshots only, catalogued as a candidate). The repo owner's research is paused. Stock tests for the +FX: H1, H5, H18. | [HYPOTHESES.md](../hardware/HYPOTHESES.md) |
+| +FX preset format | 🟡 | Header, checksum, chain order and parameter words described by Analog Meat, static and emulator (2026-12-28). | [analog-heat.md](../hardware/devices/analog-heat.md) |
+| +FX latency, flash budget | ⬜ | Not looked at. | - |
+| Community | 🟢 | **Analog Meat** (2026-12-28) is the first public repo we found with the whole way to a +FX mod: source, build, tests, notes. Before it, a first custom firmware was announced on elektronmods.com ("MultiMode", beta 0.1, 2026-11-02; screenshots only, catalogued as a candidate). The repo owner's research is paused. Stock tests for the +FX: H1, H5, H18. | [HYPOTHESES.md](../hardware/HYPOTHESES.md) |
 
 ---
 
@@ -241,7 +242,7 @@ Pick one, check the status above, and go. **S** = an evening, **M** = a few sess
 | T7 | Find the cause of the sticky "bitcrush until reboot" | Digitakt II | unit + custom engine | L | A hidden state bug that any DT2 engine can trigger. |
 | T8 | Build an address-translation table DN2 1.11 <-> 1.12 from shared anchors (tool: [`scripts/anchor_translate.py`](../scripts/anchor_translate.py), 2026-11-11: you supply both images; it reports per address whether the translation is exact, bracketed, one-sided or ambiguous) | Digitone II | files | M | Lets dn2mk2 (1.11) and elekloader/dn2-cfw (1.12) share work (G5); settles O6. |
 | T9 | Measure DN2 load with both meters (dnfw idle-task and elekloader dspbusy) in the same states, then calibrate a cost model (dn2mk2's instructions + 4 x L2 + 10 x DDR is a start) | Digitone II | unit | M | Settles O15 and O12; predict cost before flashing (G2). |
-| T10 | Port a DMA-timer load probe (digihealth / A4 0011-style) to the Heat +FX and measure all FX on | Analog Heat +FX | unit | M | First budget for the only fresh platform in phase 1 (G2). |
+| T10 | ~~Port a DMA-timer load probe (digihealth / A4 0011-style) to the Heat +FX and measure all FX on~~ **done 2026-12-28** by Analog Meat on one unit; a second unit would confirm it | Analog Heat +FX | unit | M | First budget for the only fresh platform in phase 1 (G2). |
 | T11 | Unpack the MKI and MKII OS files: sections, container, CPU (peripheral census), any DSP section | Analog Heat MKI/MKII | files | S | Turns two ⬜ devices into mapped ones. Good first task. |
 | T12 | Compare FPGA bitstreams across devices (sizes, SHA-256, header) and the OS code that talks to them. **Leads:** on the Rytm MKII, sample bit reduction is a command word sent to the external audio hardware, not PCM work on the ColdFire; and three bitstreams are exactly 54,664 bytes - Heat +FX section 1, A4 MKII section 1, and the Digitone mk1's (inside section 7, loaded by the second CPU) | Heat +FX, A4 MKII, DN mk1, Syntakt, DT2/DN2, Rytm | files | M | First step on "what does the FPGA do" everywhere (G3). |
 | T13 | ~~Transcribe the official MIDI CC/NRPN tables from the manuals' appendices~~ **done 2026-11-11** for DT2 (OS 1.17 manual), DN2 (OS 1.12 manual) and Heat +FX (manual DOC10069enB): [sysex-and-midi.md](../hardware/common/sysex-and-midi.md#official-cc-and-nrpn-tables-transcribed-from-the-manuals-task-t13-2026-11-11). Remaining: a person comparing the transcription with the printed pages, and a unit test of the seven rows that look like misprints (duplicate numbers) | DT2, DN2, Heat +FX | PDF, then unit | S | Official numbers for every control tool (G6). |
@@ -259,7 +260,7 @@ Pick one, check the status above, and go. **S** = an evening, **M** = a few sess
 
 ### Where new findings are most likely
 
-- **Analog Heat (all three):** almost untouched. Every hour of careful static work (T11, T12) produces new facts.
+- **Analog Heat MKI and MKII:** untouched. Every hour of careful static work (T11, T12) produces new facts.
 - **Syntakt 1.42:** the current OS has no mods yet. T5 and T6 unlock it.
 - **Rules from other platforms:** the Octatrack and A4/Rytm communities found USB, cache and boot rules on the same ColdFire family (A38-A41). Checking them on the small boxes (T3) is cheap and high-value.
 - **DT2 <-> DN2:** the two share most of the SHARC code, but their research communities are separate. T19 connects them.

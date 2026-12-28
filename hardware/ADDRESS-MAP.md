@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-28, research snapshot `82fdf3db45be`.
+Data checked 2026-12-28, research snapshot `42eecaf08606`.
 
 ## Digitakt (MKI) (179 addresses)
 
@@ -2458,30 +2458,68 @@ Data checked 2026-12-28, research snapshot `82fdf3db45be`.
 | `0xfffffffd` | [doc] [syntakt.md:353](../hardware/devices/syntakt.md#L353) Synfact core 2.7-2.9: menus, keys, KitActive, wavetables, settings (OS 1.42, 2026-11-23/25) |
 | `0xffffffff` | [doc] [syntakt.md:295](../hardware/devices/syntakt.md#L295) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 
-## Analog Heat (MKI, MKII, +FX) (20 addresses)
+## Analog Heat (MKI, MKII, +FX) (58 addresses)
 
 | Address | Facts |
 |---|---|
+| `0x0000ffff` | [doc] [analog-heat.md:91](../hardware/devices/analog-heat.md#L91) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x00010000` | [doc] [analog-heat.md:91](../hardware/devices/analog-heat.md#L91) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x001a0000` | [doc] [analog-heat.md:91](../hardware/devices/analog-heat.md#L91) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x40000000` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:61](../hardware/devices/analog-heat.md#L61) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x40000400` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40000410` | [?] [doc] [analog-heat.md:101](../hardware/devices/analog-heat.md#L101) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x40001384` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x400175f0` | [?] [doc] [analog-heat.md:97](../hardware/devices/analog-heat.md#L97) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40017a94` | [?] [doc] [analog-heat.md:95](../hardware/devices/analog-heat.md#L95) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40017abe` | [?] [doc] [analog-heat.md:95](../hardware/devices/analog-heat.md#L95) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40040c34` | [?] [doc] [analog-heat.md:107](../hardware/devices/analog-heat.md#L107) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40040e8e` | [?] [doc] [analog-heat.md:107](../hardware/devices/analog-heat.md#L107) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40041f16` | [?] [doc] [analog-heat.md:107](../hardware/devices/analog-heat.md#L107) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4004624c` | [?] [doc] [analog-heat.md:107](../hardware/devices/analog-heat.md#L107) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400671a8` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40067cf6` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40068910` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40068cb0` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40071af6` | [doc] [analog-heat.md:104](../hardware/devices/analog-heat.md#L104) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4007351c` | [doc] [analog-heat.md:104](../hardware/devices/analog-heat.md#L104) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4007f6be` | [?] [doc] [analog-heat.md:102](../hardware/devices/analog-heat.md#L102) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4007f734` | [?] [doc] [analog-heat.md:102](../hardware/devices/analog-heat.md#L102) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40081f56` | [doc] [analog-heat.md:109](../hardware/devices/analog-heat.md#L109) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400820b4` | [doc] [analog-heat.md:109](../hardware/devices/analog-heat.md#L109) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40088c00` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4008a4c0` | [doc] [analog-heat.md:112](../hardware/devices/analog-heat.md#L112) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400a3c6c` | [?] [doc] [analog-heat.md:96](../hardware/devices/analog-heat.md#L96) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x400a3e84` | [doc] [hw] [analog-heat.md:62](../hardware/devices/analog-heat.md#L62) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x400a3ee6` | [doc] [hw] [analog-heat.md:62](../hardware/devices/analog-heat.md#L62) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x400a3ee6` | [doc] [hw] [analog-heat.md:62](../hardware/devices/analog-heat.md#L62) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[?] [doc] [analog-heat.md:94](../hardware/devices/analog-heat.md#L94) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400a45c2` | [?] [doc] [analog-heat.md:94](../hardware/devices/analog-heat.md#L94) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400a46a0` | [?] [doc] [analog-heat.md:94](../hardware/devices/analog-heat.md#L94) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400a4df6` | [?] [doc] [analog-heat.md:94](../hardware/devices/analog-heat.md#L94) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x400a7e46` | [?] [doc] [analog-heat.md:102](../hardware/devices/analog-heat.md#L102) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x40113628` | [?] [doc] [analog-heat.md:96](../hardware/devices/analog-heat.md#L96) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4014479c` | [?] [doc] [analog-heat.md:115](../hardware/devices/analog-heat.md#L115) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4017f11c` | [?] [doc] [analog-heat.md:115](../hardware/devices/analog-heat.md#L115) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x4019efbc` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x4019f7cf` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x40200000` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x402057c4` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:72](../hardware/devices/analog-heat.md#L72) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0x40206000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x40206000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[?] [doc] [analog-heat.md:115](../hardware/devices/analog-heat.md#L115) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x4020b4fc` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x402133f4` | [doc] [hw] [analog-heat.md:55](../hardware/devices/analog-heat.md#L55) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo)<br>[doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x404d9db8` | [doc] [analog-heat.md:109](../hardware/devices/analog-heat.md#L109) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x405f307c` | [?] [doc] [analog-heat.md:107](../hardware/devices/analog-heat.md#L107) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x4160d0ac` | [?] [doc] [analog-heat.md:101](../hardware/devices/analog-heat.md#L101) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x426383d0` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x44000000` | [doc] [hw] [analog-heat.md:54](../hardware/devices/analog-heat.md#L54) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
+| `0x46800000` | [?] [hw] [analog-heat.md:116](../hardware/devices/analog-heat.md#L116) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x46810000` | [?] [hw] [analog-heat.md:116](../hardware/devices/analog-heat.md#L116) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x468a0000` | [?] [hw] [analog-heat.md:116](../hardware/devices/analog-heat.md#L116) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
+| `0x46c00000` | [?] [hw] [analog-heat.md:116](../hardware/devices/analog-heat.md#L116) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 | `0x80000000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x80000400` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x80000ddc` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x80008000` | [doc] [hw] [analog-heat.md:56](../hardware/devices/analog-heat.md#L56) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
-| `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
+| `0xfc07000c` | [?] [analog-heat.md:90](../hardware/devices/analog-heat.md#L90) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 
 ## Octatrack (MKI, MKII) (765 addresses)
 
@@ -4111,6 +4149,7 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Device | Memory | OS | Kind | Range | Range |
 |---|---|---|---|---|---|
 | Analog Four / Analog Keys | MKII DDR | 1.56 | two users | elekloader (core-a4mk2 0.6+) `0x45650000-0x47c00000` | elekloader (core-a4 0.5 and older) `0x47be0000-0x47c00000` |
+| Analog Heat (MKI, MKII, +FX) | +FX main OS image | 1.02 | inside stock's own memory | stock `0x4014479c-0x4017f11c` | Analog Meat `0x4014479c-0x4017f11c` |
 | Analog Rytm (MKI, MKII) | MKI DDR | 1.74 | two users | Modwerk (MW02 canary) `0x47b00000-0x47f00000` | Modwerk (MKI base, core-ar2 0.7 at MKI addresses) `0x47be0000-0x47c00000` |
 | Analog Rytm (MKI, MKII) | MKI DDR | 1.74 | two users | elekloader `0x47be0000-0x47c00000` | Modwerk (MKI base, core-ar2 0.7 at MKI addresses) `0x47be0000-0x47c00000` |
 | Analog Rytm (MKI, MKII) | MKI DDR | 1.74 | two users | elekloader `0x47be0000-0x47c00000` | Modwerk (MW02 canary) `0x47b00000-0x47f00000` |

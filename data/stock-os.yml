@@ -278,8 +278,8 @@ devices:
         model: "+FX"
         file: Analog-Heat+FX_OS1.02.syx
         sha256: 85abe773c9e2284cd1b2aaaf1f599ec0f800f56f4b34127214fe998f1a2cfe63
-        sources: [dn2-cfw-firmware]
-        pinned_by: [dn2-cfw]
+        sources: [dn2-cfw-firmware, analog-meat-1228]
+        pinned_by: [analog-meat, dn2-cfw]
       - os: "1.22"
         model: "MKII"
         file: Analog-Heat_MKII_OS1.22.syx

@@ -202,7 +202,7 @@ def test_ram_tenancy_parsed(repo):
     rows = con.execute('SELECT device, start, "end", user FROM ram_tenancy').fetchall()
     con.close()
     assert len(rows) > 30
-    assert {r[0] for r in rows} == {"digitone-2", "digitakt-2", "model-cycles", "octatrack", "analog-rytm", "syntakt", "analog-four-keys", "digitone", "digitakt"}
+    assert {r[0] for r in rows} == {"digitone-2", "digitakt-2", "model-cycles", "octatrack", "analog-rytm", "syntakt", "analog-four-keys", "digitone", "digitakt", "analog-heat"}
     assert all(e is None or e > s for _, s, e, _ in rows)
     assert any(u == "elekloader" and s == 0x47F00000 for _, s, _, u in rows)
 
@@ -384,7 +384,7 @@ def test_mcp_check_ram(repo, monkeypatch):
     assert alias["range"] == res["range"] and alias["hits_stock"]
     # a row for '1.73/1.74' applies to 1.74
     assert aggregat_mcp.os_matches("1.73/1.74", "1.74") and not aggregat_mcp.os_matches("1.11", "1.12")
-    assert "nothing was checked" in aggregat_mcp.check_ram("Heat", ["0x40000000+4"])["note"]
+    assert "nothing was checked" in aggregat_mcp.check_ram("Monomachine", ["0x40000000+4"])["note"]
     with pytest.raises(ValueError):
         aggregat_mcp.check_ram("DN2", ["0x20-0x10"])
 

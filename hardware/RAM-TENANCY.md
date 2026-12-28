@@ -1,4 +1,4 @@
-# RAM tenancy: who uses which memory (Digitone II, Digitone mk1, Digitakt II, Model:Cycles, Octatrack, Analog Rytm, Syntakt)
+# RAM tenancy: who uses which memory (Digitone II, Digitone mk1, Digitakt II, Model:Cycles, Octatrack, Analog Rytm, Syntakt, Analog Heat +FX)
 
 Task T23 of the [research map](../research/RESEARCH-MAP.md), first full pass 2026-11-11. Every mod platform puts its code and
 data in RAM that stock leaves alone, and each picked its own addresses. This page lists every range we could find, so a
@@ -548,3 +548,13 @@ unit has exactly that.
 | `0x7e000` | `0x80000` | stock | working project, rewritten at boot | 1.42 | `[doc]` {digikit-1121} |
 | `0x80000` | `0x180000` | stock | 128 project slots of `0x2000` sectors; MmcFs refuses any sector from `0x180000` up | 1.42 | `[doc]` {digikit-1121} |
 | `0x200000` | `0x300000` | digikit | module store (512 MiB; header copy B at `0x2fffdd`, settings and selection records at the end); worked on one unit | 1.42 | `[hw]` (one unit) {digikit-1121} |
+
+## Analog Heat +FX main OS image (`analog-heat`)
+
+OS 1.02. Everything from `0x40206000` up to `0x426383d0` is cleared at boot (rule A27), so mods live inside the image.
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x4014479c` | `0x4017f11c` | stock | warble's noise recording, 240,000 bytes; needed as long as warble stays | 1.02 | `[doc]` {analog-meat-1228} |
+| `0x4014479c` | `0x4017f11c` | Analog Meat | code and tables of its effects, about 97 KB still free; warble is replaced | 1.02 | `[hw]` (one unit) {analog-meat-1228} |
+| `0x402057c4` | `0x40206000` | Analog Meat | load meter, in the zero run at the end of the image | 1.02 | `[hw]` (one unit) {analog-meat-1228} |

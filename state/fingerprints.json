@@ -334,6 +334,29 @@
    "COPYING*"
   ]
  },
+ "analog-meat": {
+  "checked": "2026-12-28 12:45 UTC",
+  "files": {
+   "CREDITS.md": "b17ea621c6bd",
+   "LICENSE": "d159169d1050",
+   "README.md": "b54a69e7108e",
+   "docs/developing.md": "6794ec4a00b3",
+   "docs/installing.md": "0bd3efa45947",
+   "docs/manual.md": "fda8210445e6",
+   "docs/os102.md": "57b4905cd412"
+  },
+  "head": "a357875d9c8f49f37ad2b090f4a7ec8a19e7f0f7",
+  "repo": "https://github.com/hillbillypolenta/analog-meat",
+  "seen": "2026-12-28 12:45 UTC",
+  "tags": [],
+  "watch": [
+   "*.md",
+   "*/mod.json",
+   "*.toml",
+   "LICENSE*",
+   "COPYING*"
+  ]
+ },
  "analog-rytm-agent-bridge": {
   "checked": "2026-11-01 23:12 UTC",
   "files": {

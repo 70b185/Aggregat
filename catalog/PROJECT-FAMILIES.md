@@ -817,7 +817,7 @@ flowchart LR
   n_a4_d05_transfer -- "same project as" --> n_a4_d05_mod
   %% evidence: README: the companion app of the A4-D05 Mod, same author
   n_analog_meat -- "vendors code from" --> n_flexmods
-  %% evidence: CREDITS: G-EQ, GLUE and SONIC MAX are ported from FLEXMODS
+  %% evidence: CREDITS: G-EQ, GLUE and SONIC MAX are ported from FLEXMODS (ceredmeat)
   n_analog_meat -- "vendors code from" --> n_digihealth
   %% evidence: CREDITS: the load meter is ported from DigiHealth
   classDef permissive fill:#d9f2e3,stroke:#2b7a4b,color:#10301e

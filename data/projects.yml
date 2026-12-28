@@ -11169,7 +11169,7 @@ projects:
     author: Iced-Cream
     kind: emulator
     devices: [analog-rytm, analog-four-keys]
-    repo: https://github.com/Iced-Cream/sidecar-emu
+    repo: https://github.com/Sidecar-Expander/sidecar-emu
     status: wip
     last_activity: "2026-11-26"
     license: "QEMU's licences (see repo)"
@@ -11193,7 +11193,8 @@ projects:
       firmware's device profile table; nothing of the Digitakt's firmware is in it and no Digitakt emulator stands behind
       it (a stub plays a sine on MAIN). The two-box gate now takes any pair of Rytm, A4 and Digitakt in both attach orders
       and can check the engine's slots and per-box voice requests (Rytm 8, A4 4, Digitakt 8).
-    sources: [state/NEW.md 2026-11-10, README, "README (2026-11-19)", "README (2026-11-22)", "README (2026-11-23)", "README (2026-11-27)"]
+      2026-12-28 (repository address): moved from Iced-Cream to the Sidecar-Expander organisation.
+    sources: [state/NEW.md 2026-11-10, README, "README (2026-11-19)", "README (2026-11-22)", "README (2026-11-23)", "README (2026-11-27)", "repository address (2026-12-28)"]
     relations:
     - {type: uses_tool, id: analog-emu, evidence: 'README: through the emulated Pi into analog-emu'}
     - {type: cites, id: sidecar-expander, evidence: 'README: emulates the Sidecar engine'}
@@ -13506,8 +13507,8 @@ projects:
     repo: https://github.com/Iced-Cream/rytm2-temposlice
     license: GPL-2.0-or-later
     status: wip
-    tested: not-stated
-    tested_note: "README and mod.json state no test on a unit or in an emulator; the repo runs host tests in CI (read 2026-12-19)"
+    tested: partly
+    tested_note: "Author's statement, 2026-12-28: 1.0 ran on a Rytm MKII, OS 1.74, on 2026-12-22, in a test of saved settings only (a sound keeps its TEMPO SLC setting when a mod is removed and put back); playback and the slice editor were checked on a unit with pre-release builds (2026-12-14 to 12-15). The repo itself states no unit test"
     base_os: "Analog Rytm MKII OS 1.74, core-ar2 0.34 or later and smpl-machines 0.6 or later"
     version: "1.0 (mod.json, 2026-12-18)"
     last_activity: "2026-12-18"
@@ -13525,7 +13526,7 @@ projects:
       - "PRINT writes the slices onto the track as locked trigs"
       - "varispeed: pitch and length follow the tempo"
       - "slicing at a EUCLIDEAN MODE track's pulses"
-    sources: ["state/NEW.md 2026-12-19", "README, mod.json, file list (2026-12-19)"]
+    sources: ["state/NEW.md 2026-12-19", "README, mod.json, file list (2026-12-19)", "author's statement (2026-12-28)"]
     relations:
     - {type: mod_for, id: elekloader, evidence: 'README: an elekloader mod; needs core-ar2 0.34 and smpl-machines 0.6'}
 
@@ -14109,3 +14110,22 @@ projects:
     - {type: vendors, id: digihealth, evidence: 'CREDITS: the load meter is ported from DigiHealth'}
     - {type: uses_tool, id: digiemu, evidence: 'docs/developing.md: tools/check.py runs a build in digiemu, with a patch for the +FX'}
     - {type: uses_tool, id: elektron-firmware-tool, evidence: 'README: build.py needs elektron-firmware-tool'}
+  # ================================================================ found 2026-12-28
+  - id: libdigitone
+    name: libdigitone
+    summary: "A Python library that reads Digitone sound settings from SysEx dumps."
+    story: "See the numbers behind a Digitone sound. The library reads a sound dump, or asks the connected Digitone for its current state, and hands the parameters to your own Python script. A notebook explains how the data is laid out."
+    good_to_know: "It only reads sounds. Patterns, and sending changed sounds back to the Digitone, are not supported."
+    author: d-huck
+    kind: library
+    devices: [digitone]
+    repo: https://github.com/d-huck/libdigitone
+    license: MIT
+    status: dormant
+    last_activity: "2020-01-13"
+    described: "2026-12-28"
+    notes: >
+      2026-12-28 (README): decodes sound data from Digitone SysEx dumps and from a live state request. The README calls it
+      not fully tested and names one known error: a negative LFO depth can read 0.01 off. It does not decode patterns or
+      other messages, and does not encode. Last push 2020-01-13.
+    sources: ["GitHub search (2026-12-28)", "README (2026-12-28)"]

@@ -14154,3 +14154,36 @@ projects:
       not fully tested and names one known error: a negative LFO depth can read 0.01 off. It does not decode patterns or
       other messages, and does not encode. Last push 2020-01-13.
     sources: ["GitHub search (2026-12-28)", "README (2026-12-28)"]
+
+  - id: dt-og-plus-plus
+    name: DT OG++
+    summary: "A modified OS for the original Digitakt with a Poly machine, round-robin slices, an 8-bit FM machine, portamento and a modulation matrix."
+    story: "More instrument in the first Digitakt. One Sound can play several notes at once, SLICE can pick its slices round-robin, and MIDI tracks can play the audio tracks without a cable. On top come chain recording, a small 8-bit FM synth, glide and legato on every audio track, and the mod wheel and breath controller wired to whatever you like."
+    highlights: ["Poly machine: one Sound plays several notes", "SLICE: RRBN picks slices round-robin", "MIDI tracks play the audio tracks, no cable", "CFOO, an 8-bit FM synth machine", "portamento, legato and a mod matrix"]
+    good_to_know: "You build it yourself from your own stock OS 1.54 file; the unit still reports OS 1.54 afterwards."
+    author: videomusik
+    kind: mod
+    devices: [digitakt]
+    repo: https://github.com/videomusik/dt_og_plus_plus
+    license: CC0-1.0
+    status: active
+    tested: partly
+    tested_note: "notes/hardware.md: the device accepts a tool-built image (confirmed on the test unit, OS 1.52A); a run of each feature on a unit is not stated (read 2026-12-29)"
+    base_os: "Digitakt mk1 OS 1.54 (developed); OS 1.52A on hold"
+    version: "0.2.5 (tag)"
+    last_activity: "2026-10-16"
+    notes: >
+      2026-12-29 (README, notes/hardware.md): builds a modified OS from the stock update file and refuses any other
+      input; OS 1.54 has every feature, the 1.52A build stops at SLICE: RRBN, the Poly machine and Virtual MIDI Loopback.
+      The hardware notes say one ColdFire MCF54415 at 250 MHz renders all eight voices with no DSP chip, the update file
+      carries only checksums, and spare processor time has not been measured. CC0. Found through the Digitakt Mod Index
+      (2026-12-29).
+    features:
+      - "Poly machine: one Sound plays several notes at once"
+      - "SLICE: RRBN, round-robin slice selection"
+      - "Virtual MIDI Loopback: MIDI tracks play the audio tracks"
+      - "Chain Recording"
+      - "CFOO, an 8-bit FM synth machine"
+      - "portamento and legato, velocity to filter envelope and key tracking on every audio track"
+      - "a modulation matrix for MOD WHEEL and BREATH CTRL"
+    sources: ["Digitakt Mod Index (dt-og page, 2026-12-29)", "README, notes/hardware.md (2026-12-29)"]

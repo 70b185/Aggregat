@@ -27,7 +27,7 @@ Data last verified: 2026-12-29
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
 | **rytm-mods-src** (MrScruff (published with permission by Iced-Cream)) | mod | - | 1.73 | - | 2026-11-29 | [repo](https://github.com/Iced-Cream/rytm-mods-src) |
-| **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-26 | [repo](https://github.com/Iced-Cream/sidecar-emu) |
+| **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-26 | [repo](https://github.com/Sidecar-Expander/sidecar-emu) |
 | **trig-seedr** (a1o1) | mod | - | v0.9.0; Analog Rytm MKII OS 1.74 … | v0.9.0 | 2026-11-24 | [repo](https://github.com/a1o1/trig-seedr) · [homepage](https://a1o1.github.io/trig-seedr/) |
 | **analoghealth** (Iced-Cream) | mod | - | Rytm MKII 1.74, A4 MKII 1.56 | v1.3 | 2026-11-19 | [repo](https://github.com/Iced-Cream/analoghealth) |
 | **LEDrum (Sidecar drum voice)** (amnmkkr) | mod | - | 0.1.0; Sidecar plugin API 3 | v0.1.0 | 2026-11-17 | [repo](https://github.com/amnmkkr/ledrum) |
@@ -824,15 +824,15 @@ _Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-
 
 Sidecar without the hardware. This emulator stands in for the Raspberry Pi and pretends that a Rytm is plugged into it, so developers can rehearse risky updates at their desk.
 
-[repo](https://github.com/Iced-Cream/sidecar-emu)
+[repo](https://github.com/Sidecar-Expander/sidecar-emu)
 
 <details><summary>Details and change log</summary>
 
-QEMU cut down to the Raspberry Pi 4B and the devices Sidecar's engine needs: boots the Sidecar engine image, answers over Ethernet, puts an Analog Rytm MKII stand-in on its USB-A side and gives its USB-C gadget a raw MIDI TCP port, so an OS upgrade or an elkbench run can go through the emulated Pi into analog-emu. A local experiment, not meant for QEMU upstream. 2026-11-19 (README): a usb-teensy device stands in for the Teensy 4.1 relay of the Sidecar firmware (its link protocol and the HalfKay bootloader, with fault options for flows that failed on the unit), behind an emulated high-speed USB hub, so a Teensy flash through the Pi can be rehearsed in the emulator. 2026-11-22 (README): an Analog Four MKII stand-in (usb-a4, USB id 1935:0b47, same link protocol as the Rytm stand-in: 256-byte blocks in for 8 channels, 200-byte blocks out for 6) makes a two-box Pi possible, with a gate script that boots, unplugs and replugs the Rytm and the A4 in both orders. The emulated Pi now has its SD card on EMMC2 as the real Pi 4. The Digitakt is not modelled. 2026-11-23 (README): several gate runs can share one host: stubs link over unix sockets in a private folder and forwarded ports fall back to free ones. 2026-11-27 (README): a Digitakt (mk1) stand-in, usb-digitakt (USB id 1935:0b2c), speaks the same link protocol with 368-byte blocks in for 12 channels (MAIN, tracks 1-8, INPUT) and 88-byte blocks out for 2, taken from the Sidecar firmware's device profile table; nothing of the Digitakt's firmware is in it and no Digitakt emulator stands behind it (a stub plays a sine on MAIN). The two-box gate now takes any pair of Rytm, A4 and Digitakt in both attach orders and can check the engine's slots and per-box voice requests (Rytm 8, A4 4, Digitakt 8).
+QEMU cut down to the Raspberry Pi 4B and the devices Sidecar's engine needs: boots the Sidecar engine image, answers over Ethernet, puts an Analog Rytm MKII stand-in on its USB-A side and gives its USB-C gadget a raw MIDI TCP port, so an OS upgrade or an elkbench run can go through the emulated Pi into analog-emu. A local experiment, not meant for QEMU upstream. 2026-11-19 (README): a usb-teensy device stands in for the Teensy 4.1 relay of the Sidecar firmware (its link protocol and the HalfKay bootloader, with fault options for flows that failed on the unit), behind an emulated high-speed USB hub, so a Teensy flash through the Pi can be rehearsed in the emulator. 2026-11-22 (README): an Analog Four MKII stand-in (usb-a4, USB id 1935:0b47, same link protocol as the Rytm stand-in: 256-byte blocks in for 8 channels, 200-byte blocks out for 6) makes a two-box Pi possible, with a gate script that boots, unplugs and replugs the Rytm and the A4 in both orders. The emulated Pi now has its SD card on EMMC2 as the real Pi 4. The Digitakt is not modelled. 2026-11-23 (README): several gate runs can share one host: stubs link over unix sockets in a private folder and forwarded ports fall back to free ones. 2026-11-27 (README): a Digitakt (mk1) stand-in, usb-digitakt (USB id 1935:0b2c), speaks the same link protocol with 368-byte blocks in for 12 channels (MAIN, tracks 1-8, INPUT) and 88-byte blocks out for 2, taken from the Sidecar firmware's device profile table; nothing of the Digitakt's firmware is in it and no Digitakt emulator stands behind it (a stub plays a sine on MAIN). The two-box gate now takes any pair of Rytm, A4 and Digitakt in both attach orders and can check the engine's slots and per-box voice requests (Rytm 8, A4 4, Digitakt 8). 2026-12-28 (repository address): moved from Iced-Cream to the Sidecar-Expander organisation.
 
 _Related: uses tool `analog-emu` (README: through the emulated Pi into analog-emu); cites `sidecar-expander` (README: emulates the Sidecar engine) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README (2026-11-19), README (2026-11-22), README (2026-11-23), README (2026-11-27)_
+_Sources: state/NEW.md 2026-11-10, README, README (2026-11-19), README (2026-11-22), README (2026-11-23), README (2026-11-27), repository address (2026-12-28)_
 
 </details>
 
@@ -1105,13 +1105,13 @@ Version: 1.0 (mod.json, 2026-12-18)
 
 Base OS: Analog Rytm MKII OS 1.74, core-ar2 0.34 or later and smpl-machines 0.6 or later
 
-Tests: README and mod.json state no test on a unit or in an emulator; the repo runs host tests in CI (read 2026-12-19)
+Tests: Author's statement, 2026-12-28: 1.0 ran on a Rytm MKII, OS 1.74, on 2026-12-22, in a test of saved settings only (a sound keeps its TEMPO SLC setting when a mod is removed and put back); playback and the slice editor were checked on a unit with pre-release builds (2026-12-14 to 12-15). The repo itself states no unit test
 
 2026-12-19 (README, mod.json, file list): an SMPL machine reached with TRK + SMPL that cuts a sample into up to 64 equal slices from its tempo and a division (1/1 to 1/32, triplets too). SLC and LEN are ordinary parameters, so they take locks, slides, scenes and the LFO. A full-screen slice editor has tempo detection and bar alignment, PRINT writes one locked trig per slice, and on a EUCLIDEAN MODE track the sample is cut at the pulses. Created 2026-12-18. Found by GitHub search 2026-12-19.
 
 _Related: mod for `elekloader` (README: an elekloader mod; needs core-ar2 0.34 and smpl-machines 0.6) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-19, README, mod.json, file list (2026-12-19)_
+_Sources: state/NEW.md 2026-12-19, README, mod.json, file list (2026-12-19), author's statement (2026-12-28)_
 
 </details>
 

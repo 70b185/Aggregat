@@ -63,6 +63,7 @@ Data last verified: 2026-12-29
 | **selache (SHARC+ toolchain)** (js216 (ElekLabs keeps a fork)) | tool | unverified entry | - | - | - | [repo](https://github.com/js216/selache) |
 | **SoundEdit (Audiofile Engineering)** (Audiofile Engineering) | tool | unverified entry | - | - | - | [homepage](https://audiofile.engineering/soundedit/) |
 | **TRIGWERK** (kozywav69) | mod | unverified entry | - | - | - | [repo](https://github.com/kozywav69/TRIGWERK-) |
+| **space 17.1 (spacejam/digikit)** (spacejam) | mod | unverified entry | - | - | - | [repo](https://github.com/spacejam/digikit) |
 
 ## Details
 
@@ -1534,5 +1535,19 @@ _Sources: altstrument soundedit.yaml (2026-12-07)_
 2026-12-25 (NEW.md triage): one commit on 2026-12-24 with an Apache-2.0 LICENSE and a README that reads only 'Firmware for the Digitakt 2'. List once it says what it does.
 
 _Sources: state/NEW.md 2026-12-25_
+
+</details>
+
+### space 17.1 (spacejam/digikit)
+
+**A digikit fork with a standalone PLAITS machine build for the Digitakt II OS 1.17.**
+
+[repo](https://github.com/spacejam/digikit)
+
+<details><summary>Details and change log</summary>
+
+2026-12-29 (found through the Digitakt Mod Index): a fork of ElekLabs/digikit with 5 commits of its own (2026-10-23) that add a PLAITS machine for DT2 1.17 (25 models, DX7 banks) and optimisation tooling; its README still says no patched image from the repo has been installed on a device. digikit's own Plaits may already carry this work: compare before listing.
+
+_Sources: Digitakt Mod Index (space-17-1 page, 2026-12-29), git log against ElekLabs/digikit (2026-12-29)_
 
 </details>

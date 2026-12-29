@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-29, research snapshot `42eecaf08606`.
+Data checked 2026-12-29, research snapshot `669ac47d6731`.
 
 ## Digitakt (MKI) (179 addresses)
 
@@ -3296,429 +3296,429 @@ Data checked 2026-12-29, research snapshot `42eecaf08606`.
 | Address | Facts |
 |---|---|
 | `0x00000000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0x00010000` | [hw] [analog-rytm.md:384](../hardware/devices/analog-rytm.md#L384) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:20](../hardware/devices/analog-rytm.md#L20) Flash and recovery |
-| `0x00014eb3` | [doc] [analog-rytm.md:295](../hardware/devices/analog-rytm.md#L295) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
-| `0x00014eb9` | [doc] [analog-rytm.md:296](../hardware/devices/analog-rytm.md#L296) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
+| `0x00010000` | [hw] [analog-rytm.md:386](../hardware/devices/analog-rytm.md#L386) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:20](../hardware/devices/analog-rytm.md#L20) Flash and recovery |
+| `0x00014eb3` | [doc] [analog-rytm.md:297](../hardware/devices/analog-rytm.md#L297) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
+| `0x00014eb9` | [doc] [analog-rytm.md:298](../hardware/devices/analog-rytm.md#L298) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
 | `0x0001fff8` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
 | `0x0001ffff` | [doc] [analog-rytm.md:65](../hardware/devices/analog-rytm.md#L65) 1.74) |
 | `0x00040000` | [doc] [analog-rytm.md:20](../hardware/devices/analog-rytm.md#L20) Flash and recovery<br>[doc] [analog-rytm.md:89](../hardware/devices/analog-rytm.md#L89) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
-| `0x000401bf` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x00040288` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x00040290` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x0007a000` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x0007c000` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x000401bf` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x00040288` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x00040290` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x0007a000` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x0007c000` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x0007ffff` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
 | `0x00080000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0x00098000` | [doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x00098000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x000ec074` | [doc] [analog-rytm.md:11](../hardware/devices/analog-rytm.md#L11) Platform (MKII, OS 1.74) |
-| `0x001c8b00` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x001f0000` | [doc] [analog-rytm.md:65](../hardware/devices/analog-rytm.md#L65) 1.74)<br>[?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x001c8b00` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x001f0000` | [doc] [analog-rytm.md:65](../hardware/devices/analog-rytm.md#L65) 1.74)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x001f2bb0` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
-| `0x001f9f32` | [emu] [analog-rytm.md:159](../hardware/devices/analog-rytm.md#L159) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x001f9f32` | [emu] [analog-rytm.md:160](../hardware/devices/analog-rytm.md#L160) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x00300000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
 | `0x00380000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
-| `0x003c8700` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x003c8700` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x00400000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
-| `0x00600000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x00608000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x00630000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x00658000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x00659000` | [doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x00780000` | [doc] [analog-rytm.md:263](../hardware/devices/analog-rytm.md#L263) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x00600000` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00608000` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00630000` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00658000` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00659000` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x00780000` | [doc] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x07020000` | [doc] [analog-rytm.md:10](../hardware/devices/analog-rytm.md#L10) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:87](../hardware/devices/analog-rytm.md#L87) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
-| `0x07ffffff` | [doc] [analog-rytm.md:250](../hardware/devices/analog-rytm.md#L250) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x0a23e000` | [doc] [analog-rytm.md:466](../hardware/devices/analog-rytm.md#L466) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11)<br>[doc] [analog-rytm.md:485](../hardware/devices/analog-rytm.md#L485) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x0f400000` | [doc] [analog-rytm.md:466](../hardware/devices/analog-rytm.md#L466) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11) |
-| `0x0fc00000` | [doc] [analog-rytm.md:471](../hardware/devices/analog-rytm.md#L471) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
-| `0x10000000` | [doc] [analog-rytm.md:471](../hardware/devices/analog-rytm.md#L471) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
-| `0x20000000` | [hw] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x20000110` | [doc] [analog-rytm.md:381](../hardware/devices/analog-rytm.md#L381) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x07ffffff` | [doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x0a23e000` | [doc] [analog-rytm.md:468](../hardware/devices/analog-rytm.md#L468) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11)<br>[doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x0f400000` | [doc] [analog-rytm.md:468](../hardware/devices/analog-rytm.md#L468) elekloader core-ar2 0.29: cold blobs on raw eMMC (MKII OS 1.74, 2026-12-11) |
+| `0x0fc00000` | [doc] [analog-rytm.md:473](../hardware/devices/analog-rytm.md#L473) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
+| `0x10000000` | [doc] [analog-rytm.md:473](../hardware/devices/analog-rytm.md#L473) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
+| `0x20000000` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x20000110` | [doc] [analog-rytm.md:383](../hardware/devices/analog-rytm.md#L383) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x3ff80008` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0x40000000` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [hw] [analog-rytm.md:148](../hardware/devices/analog-rytm.md#L148) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:250](../hardware/devices/analog-rytm.md#L250) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40000000` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [hw] [analog-rytm.md:149](../hardware/devices/analog-rytm.md#L149) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x40000400` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:64](../hardware/devices/analog-rytm.md#L64) 1.74)<br>[doc] [analog-rytm.md:95](../hardware/devices/analog-rytm.md#L95) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
-| `0x40000592` | [doc] [analog-rytm.md:264](../hardware/devices/analog-rytm.md#L264) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x400005d8` | [doc] [analog-rytm.md:264](../hardware/devices/analog-rytm.md#L264) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x400008c6` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x400013b2` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40001dea` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4000275a` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40002914` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x40002ab6` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40002c14` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40006cd8` | [emu] [hw] [analog-rytm.md:423](../hardware/devices/analog-rytm.md#L423) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
+| `0x40000592` | [doc] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400005d8` | [doc] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400008c6` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x400013b2` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40001dea` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4000275a` | [emu] [analog-rytm.md:203](../hardware/devices/analog-rytm.md#L203) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40002914` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x40002ab6` | [emu] [analog-rytm.md:203](../hardware/devices/analog-rytm.md#L203) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40002c14` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:203](../hardware/devices/analog-rytm.md#L203) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40006cd8` | [emu] [hw] [analog-rytm.md:425](../hardware/devices/analog-rytm.md#L425) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
 | `0x400071a6` | [emu] [analog-rytm.md:108](../hardware/devices/analog-rytm.md#L108) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10) |
-| `0x400075c8` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x40007602` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x40007644` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x40007a64` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x400081fe` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x40008442` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x40008646` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x400088de` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x4000914e` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x400075c8` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x40007602` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x40007644` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x40007a64` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x400081fe` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x40008442` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x40008646` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x400088de` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x4000914e` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x40009216` | [emu] [analog-rytm.md:108](../hardware/devices/analog-rytm.md#L108) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10) |
-| `0x40009384` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x400094de` | [doc] [analog-rytm.md:430](../hardware/devices/analog-rytm.md#L430) Modwerk Improved AMP 0.1.3 and BD ANALOG 0.2.3, PAD SCALE, the lock matrix (MKII OS 1.74, 2026-12-03/04) |
-| `0x4000cd36` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x4000e846` | [doc] [analog-rytm.md:277](../hardware/devices/analog-rytm.md#L277) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400118ee` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x40011ac0` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x40011d40` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x400122be` | [doc] [analog-rytm.md:380](../hardware/devices/analog-rytm.md#L380) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
-| `0x4002d0b4` | [doc] [analog-rytm.md:283](../hardware/devices/analog-rytm.md#L283) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x40032034` | [doc] [analog-rytm.md:487](../hardware/devices/analog-rytm.md#L487) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x4003355c` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x4003502c` | [doc] [analog-rytm.md:416](../hardware/devices/analog-rytm.md#L416) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x40036270` | [emu] [analog-rytm.md:207](../hardware/devices/analog-rytm.md#L207) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
-| `0x400376d4` | [doc] [emu] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x40037a56` | [hw] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x40037b9c` | [hw] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40037bea` | [hw] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x40037f6c` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40038500` | [emu] [analog-rytm.md:352](../hardware/devices/analog-rytm.md#L352) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x4003a0de` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4003a19c` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4003a240` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4003a544` | [emu] [analog-rytm.md:352](../hardware/devices/analog-rytm.md#L352) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x4003ab86` | [emu] [analog-rytm.md:320](../hardware/devices/analog-rytm.md#L320) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4003ab8c` | [emu] [analog-rytm.md:320](../hardware/devices/analog-rytm.md#L320) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4004dc14` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x4005180e` | [doc] [analog-rytm.md:416](../hardware/devices/analog-rytm.md#L416) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4006ce72` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4006f1fa` | [emu] [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40009384` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x400094de` | [doc] [analog-rytm.md:432](../hardware/devices/analog-rytm.md#L432) Modwerk Improved AMP 0.1.3 and BD ANALOG 0.2.3, PAD SCALE, the lock matrix (MKII OS 1.74, 2026-12-03/04) |
+| `0x4000cd36` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x4000e846` | [doc] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400118ee` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x40011ac0` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x40011d40` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x400122be` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
+| `0x4002d0b4` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x40032034` | [doc] [analog-rytm.md:489](../hardware/devices/analog-rytm.md#L489) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x4003355c` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x4003502c` | [doc] [analog-rytm.md:418](../hardware/devices/analog-rytm.md#L418) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x40036270` | [emu] [analog-rytm.md:208](../hardware/devices/analog-rytm.md#L208) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
+| `0x400376d4` | [doc] [emu] [analog-rytm.md:268](../hardware/devices/analog-rytm.md#L268) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x40037a56` | [hw] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x40037b9c` | [hw] [analog-rytm.md:190](../hardware/devices/analog-rytm.md#L190) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40037bea` | [hw] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x40037f6c` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40038500` | [emu] [analog-rytm.md:354](../hardware/devices/analog-rytm.md#L354) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4003a0de` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4003a19c` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4003a240` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4003a544` | [emu] [analog-rytm.md:354](../hardware/devices/analog-rytm.md#L354) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4003ab86` | [emu] [analog-rytm.md:322](../hardware/devices/analog-rytm.md#L322) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4003ab8c` | [emu] [analog-rytm.md:322](../hardware/devices/analog-rytm.md#L322) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4004dc14` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x4005180e` | [doc] [analog-rytm.md:418](../hardware/devices/analog-rytm.md#L418) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4006ce72` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4006f1fa` | [emu] [hw] [analog-rytm.md:187](../hardware/devices/analog-rytm.md#L187) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4007154c` | [doc] [analog-rytm.md:75](../hardware/devices/analog-rytm.md#L75) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x400727f2` | [doc] [analog-rytm.md:490](../hardware/devices/analog-rytm.md#L490) Stock menu rows and new core events (MKII OS 1.74, core-ar2 0.37, 2026-12-19) |
-| `0x400780e8` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4007e020` | [doc] [hw] [analog-rytm.md:148](../hardware/devices/analog-rytm.md#L148) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x40081944` | [hw] [analog-rytm.md:345](../hardware/devices/analog-rytm.md#L345) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
-| `0x40081c28` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40081dac` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40082184` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x400821f0` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4008232c` | [hw] [analog-rytm.md:345](../hardware/devices/analog-rytm.md#L345) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
-| `0x40082492` | [hw] [analog-rytm.md:345](../hardware/devices/analog-rytm.md#L345) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
-| `0x400824bc` | [emu] [analog-rytm.md:413](../hardware/devices/analog-rytm.md#L413) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x40082528` | [emu] [analog-rytm.md:413](../hardware/devices/analog-rytm.md#L413) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x40082fce` | [doc] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40083124` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x4008315a` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x40083dd8` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40085a18` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x4008c1c6` | [untagged] [analog-rytm.md:126](../hardware/devices/analog-rytm.md#L126) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74) |
-| `0x400912ac` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x40092436` | [doc] [analog-rytm.md:486](../hardware/devices/analog-rytm.md#L486) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x40092606` | [doc] [analog-rytm.md:486](../hardware/devices/analog-rytm.md#L486) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
-| `0x40095fc0` | [doc] [analog-rytm.md:443](../hardware/devices/analog-rytm.md#L443) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x40096a6c` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40096ac2` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40096af6` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40096b3e` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40099374` | [emu] [analog-rytm.md:462](../hardware/devices/analog-rytm.md#L462) elekloader core-ar2 0.28: mod fields on raw eMMC beside the project slot; Modwerk on the borrowed interrupt stack (MKII OS 1.74, 2026-12-10) |
-| `0x4009afa0` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4009b00c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4009bbe2` | [doc] [analog-rytm.md:295](../hardware/devices/analog-rytm.md#L295) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
-| `0x4009c0c4` | [doc] [analog-rytm.md:296](../hardware/devices/analog-rytm.md#L296) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
-| `0x4009da0e` | [doc] [analog-rytm.md:277](../hardware/devices/analog-rytm.md#L277) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4009df72` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x4009e39e` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x4009e790` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4009e7fc` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4009f404` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x400a005e` | [doc] [analog-rytm.md:123](../hardware/devices/analog-rytm.md#L123) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:292](../hardware/devices/analog-rytm.md#L292) elekloader core-ar2 0.17/0.18: knob flags, upgrade restart; TELOS (MKII OS 1.74, 2026-11-22) |
-| `0x400a0336` | [emu] [analog-rytm.md:137](../hardware/devices/analog-rytm.md#L137) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400a05aa` | [doc] [analog-rytm.md:443](../hardware/devices/analog-rytm.md#L443) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x400a0dac` | [emu] [hw] [analog-rytm.md:241](../hardware/devices/analog-rytm.md#L241) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x400a2c5a` | [hw] [analog-rytm.md:385](../hardware/devices/analog-rytm.md#L385) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x400a5236` | [emu] [hw] [analog-rytm.md:241](../hardware/devices/analog-rytm.md#L241) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x400a6de8` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400a7d04` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x400a7d70` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x400a86b4` | [hw] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400a88ea` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400a9dbe` | [hw] [analog-rytm.md:384](../hardware/devices/analog-rytm.md#L384) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x400a9e2a` | [hw] [analog-rytm.md:384](../hardware/devices/analog-rytm.md#L384) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x400ab73a` | [hw] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x400ab772` | [hw] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x400ac3b0` | [hw] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x400ac646` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400ac670` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400ac6dc` | [doc] [analog-rytm.md:399](../hardware/devices/analog-rytm.md#L399) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x400ac7ac` | [emu] [analog-rytm.md:352](../hardware/devices/analog-rytm.md#L352) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400ac86e` | [emu] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400acb66` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400acbd2` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400ae492` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400af6b6` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400af7ca` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400b2bfe` | [doc] [analog-rytm.md:163](../hardware/devices/analog-rytm.md#L163) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x400b5424` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400b6d6c` | [doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x400b6d94` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400b6dd8` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400b719a` | [doc] [analog-rytm.md:470](../hardware/devices/analog-rytm.md#L470) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
-| `0x400b730c` | [doc] [analog-rytm.md:470](../hardware/devices/analog-rytm.md#L470) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
-| `0x400b739c` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [analog-rytm.md:470](../hardware/devices/analog-rytm.md#L470) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
-| `0x400b786c` | [doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x400b8192` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400bd1ba` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400727f2` | [doc] [analog-rytm.md:492](../hardware/devices/analog-rytm.md#L492) Stock menu rows and new core events (MKII OS 1.74, core-ar2 0.37, 2026-12-19) |
+| `0x400780e8` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4007e020` | [doc] [hw] [analog-rytm.md:149](../hardware/devices/analog-rytm.md#L149) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x40081944` | [hw] [analog-rytm.md:347](../hardware/devices/analog-rytm.md#L347) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
+| `0x40081c28` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40081dac` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40082184` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x400821f0` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4008232c` | [hw] [analog-rytm.md:347](../hardware/devices/analog-rytm.md#L347) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
+| `0x40082492` | [hw] [analog-rytm.md:347](../hardware/devices/analog-rytm.md#L347) Light Taps: pad strikes and the panel driver (MKII OS 1.74, 2026-11-17/27) |
+| `0x400824bc` | [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x40082528` | [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x40082fce` | [doc] [analog-rytm.md:200](../hardware/devices/analog-rytm.md#L200) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40083124` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x4008315a` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x40083dd8` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40085a18` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x4008c1c6` | [untagged] [analog-rytm.md:127](../hardware/devices/analog-rytm.md#L127) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74) |
+| `0x400912ac` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40092436` | [doc] [analog-rytm.md:488](../hardware/devices/analog-rytm.md#L488) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x40092606` | [doc] [analog-rytm.md:488](../hardware/devices/analog-rytm.md#L488) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x40095fc0` | [doc] [analog-rytm.md:445](../hardware/devices/analog-rytm.md#L445) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x40096a6c` | [doc] [analog-rytm.md:249](../hardware/devices/analog-rytm.md#L249) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40096ac2` | [doc] [analog-rytm.md:249](../hardware/devices/analog-rytm.md#L249) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40096af6` | [doc] [analog-rytm.md:249](../hardware/devices/analog-rytm.md#L249) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40096b3e` | [?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40099374` | [emu] [analog-rytm.md:464](../hardware/devices/analog-rytm.md#L464) elekloader core-ar2 0.28: mod fields on raw eMMC beside the project slot; Modwerk on the borrowed interrupt stack (MKII OS 1.74, 2026-12-10) |
+| `0x4009afa0` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4009b00c` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4009bbe2` | [doc] [analog-rytm.md:297](../hardware/devices/analog-rytm.md#L297) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
+| `0x4009c0c4` | [doc] [analog-rytm.md:298](../hardware/devices/analog-rytm.md#L298) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
+| `0x4009da0e` | [doc] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4009df72` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x4009e39e` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x4009e790` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4009e7fc` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4009f404` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x400a005e` | [doc] [analog-rytm.md:124](../hardware/devices/analog-rytm.md#L124) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:294](../hardware/devices/analog-rytm.md#L294) elekloader core-ar2 0.17/0.18: knob flags, upgrade restart; TELOS (MKII OS 1.74, 2026-11-22) |
+| `0x400a0336` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400a05aa` | [doc] [analog-rytm.md:445](../hardware/devices/analog-rytm.md#L445) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x400a0dac` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x400a2c5a` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400a5236` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x400a6de8` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400a7d04` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:165](../hardware/devices/analog-rytm.md#L165) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x400a7d70` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:165](../hardware/devices/analog-rytm.md#L165) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x400a86b4` | [hw] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400a88ea` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400a9dbe` | [hw] [analog-rytm.md:386](../hardware/devices/analog-rytm.md#L386) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400a9e2a` | [hw] [analog-rytm.md:386](../hardware/devices/analog-rytm.md#L386) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400ab73a` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400ab772` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400ac3b0` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400ac646` | [emu] [analog-rytm.md:177](../hardware/devices/analog-rytm.md#L177) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400ac670` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400ac6dc` | [doc] [analog-rytm.md:401](../hardware/devices/analog-rytm.md#L401) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x400ac7ac` | [emu] [analog-rytm.md:354](../hardware/devices/analog-rytm.md#L354) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400ac86e` | [emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400acb66` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400acbd2` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400ae492` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400af6b6` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400af7ca` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400b2bfe` | [doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x400b5424` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400b6d6c` | [doc] [analog-rytm.md:165](../hardware/devices/analog-rytm.md#L165) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x400b6d94` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400b6dd8` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400b719a` | [doc] [analog-rytm.md:472](../hardware/devices/analog-rytm.md#L472) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
+| `0x400b730c` | [doc] [analog-rytm.md:472](../hardware/devices/analog-rytm.md#L472) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
+| `0x400b739c` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [analog-rytm.md:472](../hardware/devices/analog-rytm.md#L472) elekloader core-ar2 0.30/0.31: sample slots, the sound library store, routing holds (MKII OS 1.74, 2026-12-13) |
+| `0x400b786c` | [doc] [analog-rytm.md:165](../hardware/devices/analog-rytm.md#L165) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x400b8192` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400bd1ba` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x400bdc5e` | [doc] [analog-rytm.md:77](../hardware/devices/analog-rytm.md#L77) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x400bde1c` | [doc] [analog-rytm.md:77](../hardware/devices/analog-rytm.md#L77) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x400c0000` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c03d6` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c058c` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c05e2` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:352](../hardware/devices/analog-rytm.md#L352) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c0624` | [emu] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c0670` | [emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c070a` | [emu] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c0776` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c07f0` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c086a` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c0b18` | [emu] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c1d7a` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c2482` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:173](../hardware/devices/analog-rytm.md#L173) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c2620` | [emu] [analog-rytm.md:168](../hardware/devices/analog-rytm.md#L168) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x400c3342` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c3666` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c3874` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c396a` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c4754` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x400c9272` | [emu] [analog-rytm.md:281](../hardware/devices/analog-rytm.md#L281) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x400cb12a` | [doc] [analog-rytm.md:373](../hardware/devices/analog-rytm.md#L373) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
-| `0x400cb130` | [doc] [analog-rytm.md:373](../hardware/devices/analog-rytm.md#L373) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
-| `0x400d0a74` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x400d0afc` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x400d2004` | [emu] [analog-rytm.md:142](../hardware/devices/analog-rytm.md#L142) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400d20ee` | [emu] [analog-rytm.md:142](../hardware/devices/analog-rytm.md#L142) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400d253a` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400c0000` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c03d6` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c058c` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c05e2` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:354](../hardware/devices/analog-rytm.md#L354) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c0624` | [emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c0670` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c070a` | [emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c0776` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c07f0` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c086a` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c0b18` | [emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c1d7a` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c2482` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14)<br>[emu] [analog-rytm.md:174](../hardware/devices/analog-rytm.md#L174) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c2620` | [emu] [analog-rytm.md:169](../hardware/devices/analog-rytm.md#L169) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x400c3342` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c3666` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c3874` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c396a` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c4754` | [emu] [analog-rytm.md:355](../hardware/devices/analog-rytm.md#L355) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x400c9272` | [emu] [analog-rytm.md:283](../hardware/devices/analog-rytm.md#L283) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x400cb12a` | [doc] [analog-rytm.md:375](../hardware/devices/analog-rytm.md#L375) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
+| `0x400cb130` | [doc] [analog-rytm.md:375](../hardware/devices/analog-rytm.md#L375) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
+| `0x400d0a74` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400d0afc` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400d2004` | [emu] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400d20ee` | [emu] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400d253a` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
 | `0x400df664` | [doc] [analog-rytm.md:77](../hardware/devices/analog-rytm.md#L77) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x400e742e` | [emu] [hw] [analog-rytm.md:241](../hardware/devices/analog-rytm.md#L241) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x400fb56c` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x400fbbe8` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x400fedf4` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x40100966` | [doc] [analog-rytm.md:277](../hardware/devices/analog-rytm.md#L277) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x401009e0` | [doc] [analog-rytm.md:125](../hardware/devices/analog-rytm.md#L125) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:277](../hardware/devices/analog-rytm.md#L277) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x40107610` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x401078dc` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x40107914` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x40109940` | [doc] [analog-rytm.md:403](../hardware/devices/analog-rytm.md#L403) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x40109b14` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x40109bc2` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [emu] [analog-rytm.md:259](../hardware/devices/analog-rytm.md#L259) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x40109bd1` | [doc] [emu] [analog-rytm.md:259](../hardware/devices/analog-rytm.md#L259) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x40109bf0` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x400e742e` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x400fb56c` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x400fbbe8` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400fedf4` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x40100966` | [doc] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x401009e0` | [doc] [analog-rytm.md:126](../hardware/devices/analog-rytm.md#L126) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x40107610` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x401078dc` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x40107914` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x40109940` | [doc] [analog-rytm.md:405](../hardware/devices/analog-rytm.md#L405) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x40109b14` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x40109bc2` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [emu] [analog-rytm.md:261](../hardware/devices/analog-rytm.md#L261) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40109bd1` | [doc] [emu] [analog-rytm.md:261](../hardware/devices/analog-rytm.md#L261) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40109bf0` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
 | `0x40109c24` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10) |
-| `0x4010d0fc` | [hw] [analog-rytm.md:325](../hardware/devices/analog-rytm.md#L325) Improved FLTR: the filter's resonance word and TYP values (MKII OS 1.74, 2026-11-23) |
-| `0x4010d342` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x4010d3b2` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x4010d3da` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x4010d434` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4010da24` | [hw] [analog-rytm.md:422](../hardware/devices/analog-rytm.md#L422) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4010e6bc` | [hw] [analog-rytm.md:422](../hardware/devices/analog-rytm.md#L422) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4010e7c4` | [hw] [analog-rytm.md:422](../hardware/devices/analog-rytm.md#L422) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
-| `0x4010ea98` | [doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4010eb44` | [emu] [analog-rytm.md:321](../hardware/devices/analog-rytm.md#L321) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4010edc6` | [emu] [analog-rytm.md:321](../hardware/devices/analog-rytm.md#L321) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x40110a06` | [hw] [analog-rytm.md:150](../hardware/devices/analog-rytm.md#L150) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x4010d0fc` | [hw] [analog-rytm.md:327](../hardware/devices/analog-rytm.md#L327) Improved FLTR: the filter's resonance word and TYP values (MKII OS 1.74, 2026-11-23) |
+| `0x4010d342` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x4010d3b2` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x4010d3da` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x4010d434` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4010da24` | [hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4010e6bc` | [hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4010e7c4` | [hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
+| `0x4010ea98` | [doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4010eb44` | [emu] [analog-rytm.md:323](../hardware/devices/analog-rytm.md#L323) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4010edc6` | [emu] [analog-rytm.md:323](../hardware/devices/analog-rytm.md#L323) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x40110a06` | [hw] [analog-rytm.md:151](../hardware/devices/analog-rytm.md#L151) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
 | `0x401197f4` | [hw] [analog-rytm.md:78](../hardware/devices/analog-rytm.md#L78) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x4011aa4c` | [hw] [analog-rytm.md:78](../hardware/devices/analog-rytm.md#L78) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x4011aa7a` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4011bf44` | [emu] [analog-rytm.md:273](../hardware/devices/analog-rytm.md#L273) Modwerk: Improved SMPL 0.6.2/0.6.3, a loop follower that rests (MKII OS 1.74, 2026-11-20/21) |
-| `0x4011c1e0` | [doc] [analog-rytm.md:403](../hardware/devices/analog-rytm.md#L403) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x4011c58a` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4011c5e6` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4011c64c` | [doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011c6b8` | [emu] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011cb2e` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4011cb98` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x4011cbae` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011cc1a` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011ccda` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011cd46` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011cdf2` | [doc] [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011ce4c` | [doc] [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011cf5a` | [doc] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x4011da62` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011dace` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011ddbe` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4011de2a` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4011e4c2` | [doc] [hw] [analog-rytm.md:146](../hardware/devices/analog-rytm.md#L146) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x4011f3fa` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011f466` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x4011f59e` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4011f60a` | [doc] [hw] [analog-rytm.md:146](../hardware/devices/analog-rytm.md#L146) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4011f816` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x4011f882` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x4011fb56` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40120038` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x40120968` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x401209cc` | [hw] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x401209d4` | [doc] [emu] [analog-rytm.md:412](../hardware/devices/analog-rytm.md#L412) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x40120cfa` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x40120f0a` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x40120f54` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x40120fae` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40120fb4` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40120fc0` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x4012101a` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40121020` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40121134` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[doc] [analog-rytm.md:286](../hardware/devices/analog-rytm.md#L286) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [analog-rytm.md:403](../hardware/devices/analog-rytm.md#L403) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x40121208` | [emu] [analog-rytm.md:278](../hardware/devices/analog-rytm.md#L278) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4012129a` | [doc] [hw] [analog-rytm.md:146](../hardware/devices/analog-rytm.md#L146) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x401216c2` | [doc] [hw] [analog-rytm.md:146](../hardware/devices/analog-rytm.md#L146) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x40131b2e` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x4013f1c8` | [doc] [analog-rytm.md:163](../hardware/devices/analog-rytm.md#L163) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x40155738` | [hw] [analog-rytm.md:265](../hardware/devices/analog-rytm.md#L265) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x4017f83e` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401947e4` | [hw] [analog-rytm.md:256](../hardware/devices/analog-rytm.md#L256) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x401a7622` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x401b82f2` | [emu] [analog-rytm.md:281](../hardware/devices/analog-rytm.md#L281) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x401bf0fc` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bf100` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bf1d2` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bf3ac` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bf3b0` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bf482` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x401bfac4` | [doc] [analog-rytm.md:372](../hardware/devices/analog-rytm.md#L372) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
-| `0x401bfb2c` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401c03c8` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x401c03f8` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x401c0410` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x401c0418` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x401c04f8` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x401c5000` | [doc] [emu] [analog-rytm.md:171](../hardware/devices/analog-rytm.md#L171) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401c5b4c` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401c5be4` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401c5c7c` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401c5d24` | [emu] [analog-rytm.md:175](../hardware/devices/analog-rytm.md#L175) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
-| `0x401cbf84` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x401cccb4` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x401db6f8` | [emu] [hw] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x401e1394` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x401e146c` | [hw] [analog-rytm.md:450](../hardware/devices/analog-rytm.md#L450) Modwerk Sidechain Shaper: voices through the DAC, the COMP view's spare LED slot (MKII OS 1.74, 2026-12-05/06) |
-| `0x401e1b08` | [doc] [analog-rytm.md:373](../hardware/devices/analog-rytm.md#L373) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
-| `0x401e2bbc` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x401e2ef0` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x401e2efc` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x401e3170` | [emu] [analog-rytm.md:320](../hardware/devices/analog-rytm.md#L320) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x401e3420` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x401ee61c` | [doc] [emu] [analog-rytm.md:153](../hardware/devices/analog-rytm.md#L153) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x40200000` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x402310a8` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x40234f80` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
-| `0x4023502c` | [hw] [analog-rytm.md:442](../hardware/devices/analog-rytm.md#L442) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x4011aa7a` | [doc] [analog-rytm.md:249](../hardware/devices/analog-rytm.md#L249) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4011bf44` | [emu] [analog-rytm.md:275](../hardware/devices/analog-rytm.md#L275) Modwerk: Improved SMPL 0.6.2/0.6.3, a loop follower that rests (MKII OS 1.74, 2026-11-20/21) |
+| `0x4011c1e0` | [doc] [analog-rytm.md:405](../hardware/devices/analog-rytm.md#L405) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x4011c58a` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4011c5e6` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4011c64c` | [doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011c6b8` | [emu] [analog-rytm.md:281](../hardware/devices/analog-rytm.md#L281) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011cb2e` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4011cb98` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x4011cbae` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011cc1a` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011ccda` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011cd46` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011cdf2` | [doc] [emu] [analog-rytm.md:417](../hardware/devices/analog-rytm.md#L417) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011ce4c` | [doc] [emu] [analog-rytm.md:417](../hardware/devices/analog-rytm.md#L417) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011cf5a` | [doc] [analog-rytm.md:320](../hardware/devices/analog-rytm.md#L320) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x4011da62` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011dace` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011ddbe` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4011de2a` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4011e4c2` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x4011f3fa` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011f466` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4011f59e` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4011f60a` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4011f816` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4011f882` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4011fb56` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40120038` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x40120968` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x401209cc` | [hw] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x401209d4` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x40120cfa` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x40120f0a` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x40120f54` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x40120fae` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40120fb4` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40120fc0` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4012101a` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40121020` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40121134` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[doc] [analog-rytm.md:288](../hardware/devices/analog-rytm.md#L288) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [analog-rytm.md:405](../hardware/devices/analog-rytm.md#L405) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x40121208` | [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4012129a` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[hw] [analog-rytm.md:426](../hardware/devices/analog-rytm.md#L426) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x401216c2` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x40131b2e` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x4013f1c8` | [doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x40155738` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x4017f83e` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401947e4` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x401a7622` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x401b82f2` | [emu] [analog-rytm.md:283](../hardware/devices/analog-rytm.md#L283) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x401bf0fc` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bf100` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bf1d2` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bf3ac` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bf3b0` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bf482` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x401bfac4` | [doc] [analog-rytm.md:374](../hardware/devices/analog-rytm.md#L374) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
+| `0x401bfb2c` | [emu] [analog-rytm.md:177](../hardware/devices/analog-rytm.md#L177) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401c03c8` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x401c03f8` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x401c0410` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x401c0418` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x401c04f8` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x401c5000` | [doc] [emu] [analog-rytm.md:172](../hardware/devices/analog-rytm.md#L172) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401c5b4c` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401c5be4` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401c5c7c` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401c5d24` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
+| `0x401cbf84` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401cccb4` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401db6f8` | [emu] [hw] [analog-rytm.md:155](../hardware/devices/analog-rytm.md#L155) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x401e1394` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401e146c` | [hw] [analog-rytm.md:452](../hardware/devices/analog-rytm.md#L452) Modwerk Sidechain Shaper: voices through the DAC, the COMP view's spare LED slot (MKII OS 1.74, 2026-12-05/06) |
+| `0x401e1b08` | [doc] [analog-rytm.md:375](../hardware/devices/analog-rytm.md#L375) rytm-mods-src 0013 bus shaper: cost on the unit, fetch-bound code, spare parameter ids, caves from dead code (MKII OS 1.73, 2026-11-27/29) |
+| `0x401e2bbc` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401e2ef0` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x401e2efc` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x401e3170` | [emu] [analog-rytm.md:322](../hardware/devices/analog-rytm.md#L322) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x401e3420` | [emu] [analog-rytm.md:140](../hardware/devices/analog-rytm.md#L140) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x401ee61c` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x40200000` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x402310a8` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x40234f80` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x4023502c` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x402543d0` | [hw] [analog-rytm.md:59](../hardware/devices/analog-rytm.md#L59) 1.74) |
 | `0x40257d70` | [doc] [analog-rytm.md:77](../hardware/devices/analog-rytm.md#L77) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x40285b90` | [emu] [analog-rytm.md:462](../hardware/devices/analog-rytm.md#L462) elekloader core-ar2 0.28: mod fields on raw eMMC beside the project slot; Modwerk on the borrowed interrupt stack (MKII OS 1.74, 2026-12-10) |
-| `0x40287b68` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40287b6c` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x40287ffc` | [emu] [analog-rytm.md:341](../hardware/devices/analog-rytm.md#L341) trig-seedr TURING: the step clock and live rewrites (MKII OS 1.74, 2026-11-20/24) |
-| `0x40288028` | [emu] [hw] [analog-rytm.md:423](../hardware/devices/analog-rytm.md#L423) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x402882d8` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40288638` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4028a318` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x4028ab18` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40285b90` | [emu] [analog-rytm.md:464](../hardware/devices/analog-rytm.md#L464) elekloader core-ar2 0.28: mod fields on raw eMMC beside the project slot; Modwerk on the borrowed interrupt stack (MKII OS 1.74, 2026-12-10) |
+| `0x40287b68` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40287b6c` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x40287ffc` | [emu] [analog-rytm.md:343](../hardware/devices/analog-rytm.md#L343) trig-seedr TURING: the step clock and live rewrites (MKII OS 1.74, 2026-11-20/24) |
+| `0x40288028` | [emu] [hw] [analog-rytm.md:425](../hardware/devices/analog-rytm.md#L425) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x402882d8` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40288638` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4028a318` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x4028ab18` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4028c768` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
 | `0x4028c770` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
-| `0x40290428` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x40290788` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40290428` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40290788` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x40291138` | [doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x402a1b84` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
-| `0x402acd70` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x40366570` | [?] [analog-rytm.md:247](../hardware/devices/analog-rytm.md#L247) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
-| `0x403c8b00` | [hw] [analog-rytm.md:182](../hardware/devices/analog-rytm.md#L182) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x405c8c94` | [doc] [analog-rytm.md:295](../hardware/devices/analog-rytm.md#L295) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
-| `0x405c8cd0` | [doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x405c8cea` | [doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x405c8d24` | [doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x405c8de0` | [doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x405c8e10` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x405c8e84` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit)<br>[doc] [analog-rytm.md:388](../hardware/devices/analog-rytm.md#L388) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
-| `0x405c8f0f` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x405c8f10` | [emu] [analog-rytm.md:161](../hardware/devices/analog-rytm.md#L161) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x405c8f20` | [emu] [analog-rytm.md:159](../hardware/devices/analog-rytm.md#L159) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x407dd8e3` | [emu] [analog-rytm.md:340](../hardware/devices/analog-rytm.md#L340) trig-seedr TURING: the step clock and live rewrites (MKII OS 1.74, 2026-11-20/24) |
-| `0x412558e3` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x41329e70` | [doc] [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03)<br>[doc] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x413db244` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x413db254` | [doc] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x416a6aa4` | [doc] [emu] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x417e320c` | [emu] [analog-rytm.md:207](../hardware/devices/analog-rytm.md#L207) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
-| `0x417e32b8` | [emu] [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [analog-rytm.md:82](../hardware/devices/analog-rytm.md#L82) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
+| `0x402acd70` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x40366570` | [?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x403c8b00` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x405c8c94` | [doc] [analog-rytm.md:297](../hardware/devices/analog-rytm.md#L297) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
+| `0x405c8cd0` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x405c8cea` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x405c8d24` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x405c8de0` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x405c8e10` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x405c8e84` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit)<br>[doc] [analog-rytm.md:390](../hardware/devices/analog-rytm.md#L390) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x405c8f0f` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x405c8f10` | [emu] [analog-rytm.md:162](../hardware/devices/analog-rytm.md#L162) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x405c8f20` | [emu] [analog-rytm.md:160](../hardware/devices/analog-rytm.md#L160) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x407dd8e3` | [emu] [analog-rytm.md:342](../hardware/devices/analog-rytm.md#L342) trig-seedr TURING: the step clock and live rewrites (MKII OS 1.74, 2026-11-20/24) |
+| `0x412558e3` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x41329e70` | [doc] [emu] [analog-rytm.md:417](../hardware/devices/analog-rytm.md#L417) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03)<br>[doc] [analog-rytm.md:321](../hardware/devices/analog-rytm.md#L321) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x413db244` | [emu] [analog-rytm.md:203](../hardware/devices/analog-rytm.md#L203) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x413db254` | [doc] [analog-rytm.md:416](../hardware/devices/analog-rytm.md#L416) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x416a6aa4` | [doc] [emu] [analog-rytm.md:268](../hardware/devices/analog-rytm.md#L268) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x417e320c` | [emu] [analog-rytm.md:208](../hardware/devices/analog-rytm.md#L208) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
+| `0x417e32b8` | [emu] [hw] [analog-rytm.md:187](../hardware/devices/analog-rytm.md#L187) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[doc] [analog-rytm.md:82](../hardware/devices/analog-rytm.md#L82) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x417e381c` | [doc] [analog-rytm.md:75](../hardware/devices/analog-rytm.md#L75) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x418d1340` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x4193c024` | [doc] [analog-rytm.md:398](../hardware/devices/analog-rytm.md#L398) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x41942350` | [hw] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
-| `0x419a4888` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [analog-rytm.md:82](../hardware/devices/analog-rytm.md#L82) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x419ca110` | [doc] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x418d1340` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x4193c024` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x41942350` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x419a4888` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [analog-rytm.md:82](../hardware/devices/analog-rytm.md#L82) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
+| `0x419ca110` | [doc] [analog-rytm.md:321](../hardware/devices/analog-rytm.md#L321) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x41ad0000` | [hw] [analog-rytm.md:16](../hardware/devices/analog-rytm.md#L16) Platform (MKII, OS 1.74) |
 | `0x428a0000` | [doc] [analog-rytm.md:57](../hardware/devices/analog-rytm.md#L57) 1.74) |
-| `0x42ac5fb0` | [doc] [hw] [analog-rytm.md:132](../hardware/devices/analog-rytm.md#L132) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
-| `0x42f67a28` | [doc] [analog-rytm.md:394](../hardware/devices/analog-rytm.md#L394) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x42f9210c` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x42f92110` | [emu] [analog-rytm.md:198](../hardware/devices/analog-rytm.md#L198) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x479372e0` | [doc] [emu] [analog-rytm.md:251](../hardware/devices/analog-rytm.md#L251) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x47938000` | [doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47b00000` | [hw] [analog-rytm.md:270](../hardware/devices/analog-rytm.md#L270) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x47b10000` | [doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47b47440` | [doc] [emu] [analog-rytm.md:251](../hardware/devices/analog-rytm.md#L251) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47b47480` | [doc] [emu] [analog-rytm.md:251](../hardware/devices/analog-rytm.md#L251) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47b48000` | [hw] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47b50000` | [hw] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:393](../hardware/devices/analog-rytm.md#L393) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x47be0000` | [hw] [analog-rytm.md:66](../hardware/devices/analog-rytm.md#L66) 1.74)<br>[hw] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x47c00000` | [hw] [analog-rytm.md:66](../hardware/devices/analog-rytm.md#L66) 1.74)<br>[hw] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x47f00000` | [hw] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:270](../hardware/devices/analog-rytm.md#L270) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17)<br>[hw] [analog-rytm.md:393](../hardware/devices/analog-rytm.md#L393) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
-| `0x47ff0000` | [hw] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x47fff000` | [doc] [analog-rytm.md:125](../hardware/devices/analog-rytm.md#L125) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:330](../hardware/devices/analog-rytm.md#L330) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
-| `0x47ffffcc` | [doc] [emu] [analog-rytm.md:251](../hardware/devices/analog-rytm.md#L251) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x47ffffff` | [doc] [hw] [analog-rytm.md:148](../hardware/devices/analog-rytm.md#L148) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x48000000` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [emu] [analog-rytm.md:251](../hardware/devices/analog-rytm.md#L251) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:95](../hardware/devices/analog-rytm.md#L95) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72)<br>[doc] [analog-rytm.md:250](../hardware/devices/analog-rytm.md#L250) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x4b000000` | [doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x4b400000` | [doc] [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x42ac5fb0` | [doc] [hw] [analog-rytm.md:133](../hardware/devices/analog-rytm.md#L133) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
+| `0x42f67a28` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x42f9210c` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x42f92110` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x479372e0` | [doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x47938000` | [doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47b00000` | [hw] [analog-rytm.md:272](../hardware/devices/analog-rytm.md#L272) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x47b10000` | [doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47b47440` | [doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47b47480` | [doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47b48000` | [hw] [analog-rytm.md:254](../hardware/devices/analog-rytm.md#L254) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47b50000` | [hw] [analog-rytm.md:255](../hardware/devices/analog-rytm.md#L255) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:395](../hardware/devices/analog-rytm.md#L395) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x47be0000` | [hw] [analog-rytm.md:66](../hardware/devices/analog-rytm.md#L66) 1.74)<br>[hw] [analog-rytm.md:254](../hardware/devices/analog-rytm.md#L254) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:255](../hardware/devices/analog-rytm.md#L255) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x47c00000` | [hw] [analog-rytm.md:66](../hardware/devices/analog-rytm.md#L66) 1.74)<br>[hw] [analog-rytm.md:254](../hardware/devices/analog-rytm.md#L254) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:255](../hardware/devices/analog-rytm.md#L255) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x47f00000` | [hw] [analog-rytm.md:255](../hardware/devices/analog-rytm.md#L255) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[hw] [analog-rytm.md:272](../hardware/devices/analog-rytm.md#L272) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17)<br>[hw] [analog-rytm.md:395](../hardware/devices/analog-rytm.md#L395) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
+| `0x47ff0000` | [hw] [analog-rytm.md:254](../hardware/devices/analog-rytm.md#L254) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x47fff000` | [doc] [analog-rytm.md:126](../hardware/devices/analog-rytm.md#L126) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74)<br>[doc] [analog-rytm.md:332](../hardware/devices/analog-rytm.md#L332) elekloader core-ar2 0.20/0.21 and Sidecar 0.5.1.2 (MKII OS 1.74, 2026-11-24) |
+| `0x47ffffcc` | [doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x47ffffff` | [doc] [hw] [analog-rytm.md:149](../hardware/devices/analog-rytm.md#L149) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x48000000` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:95](../hardware/devices/analog-rytm.md#L95) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72)<br>[doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x4b000000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x4b400000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
-| `0x7fffffff` | [doc] [emu] [analog-rytm.md:259](../hardware/devices/analog-rytm.md#L259) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:250](../hardware/devices/analog-rytm.md#L250) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x7fffffff` | [doc] [emu] [analog-rytm.md:261](../hardware/devices/analog-rytm.md#L261) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x80000000` | [doc] [analog-rytm.md:10](../hardware/devices/analog-rytm.md#L10) Platform (MKII, OS 1.74) |
 | `0x80000590` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
-| `0x80005820` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x80005824` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x80005868` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x8000586c` | [doc] [emu] [analog-rytm.md:415](../hardware/devices/analog-rytm.md#L415) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x80005b30` | [emu] [analog-rytm.md:317](../hardware/devices/analog-rytm.md#L317) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x80005820` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x80005824` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x80005868` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x8000586c` | [doc] [emu] [analog-rytm.md:417](../hardware/devices/analog-rytm.md#L417) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x80005b30` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x800063c0` | [hw] [analog-rytm.md:78](../hardware/devices/analog-rytm.md#L78) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x800067b0` | [emu] [analog-rytm.md:200](../hardware/devices/analog-rytm.md#L200) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x800067b8` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x800067c4` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
-| `0x800067de` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x800067f8` | [emu] [analog-rytm.md:279](../hardware/devices/analog-rytm.md#L279) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x80006bf8` | [doc] [hw] [analog-rytm.md:146](../hardware/devices/analog-rytm.md#L146) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0x80007000` | [emu] [analog-rytm.md:278](../hardware/devices/analog-rytm.md#L278) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:316](../hardware/devices/analog-rytm.md#L316) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
-| `0x80007a44` | [hw] [analog-rytm.md:422](../hardware/devices/analog-rytm.md#L422) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
-| `0x80007b44` | [hw] [analog-rytm.md:407](../hardware/devices/analog-rytm.md#L407) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03)<br>[hw] [analog-rytm.md:422](../hardware/devices/analog-rytm.md#L422) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
-| `0x80007c44` | [hw] [analog-rytm.md:407](../hardware/devices/analog-rytm.md#L407) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x8000b334` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x8000cf34` | [doc] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x8000e508` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05)<br>[doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x8000e53c` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x8000e57c` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:163](../hardware/devices/analog-rytm.md#L163) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x8000e5b0` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x8000ea3c` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x8000ecac` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x8000ed74` | [emu] [analog-rytm.md:351](../hardware/devices/analog-rytm.md#L351) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
-| `0x8000ee84` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x8000eeec` | [doc] [emu] [analog-rytm.md:188](../hardware/devices/analog-rytm.md#L188) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
-| `0x8000f774` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[doc] [analog-rytm.md:163](../hardware/devices/analog-rytm.md#L163) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
-| `0x8000fb98` | [hw] [analog-rytm.md:408](../hardware/devices/analog-rytm.md#L408) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
-| `0x8000fce8` | [emu] [analog-rytm.md:196](../hardware/devices/analog-rytm.md#L196) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
-| `0x8000fd50` | [doc] [hw] [analog-rytm.md:132](../hardware/devices/analog-rytm.md#L132) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
-| `0x8000fe54` | [doc] [hw] [analog-rytm.md:132](../hardware/devices/analog-rytm.md#L132) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code)<br>[emu] [hw] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
-| `0xa40ce100` | [untagged] [analog-rytm.md:127](../hardware/devices/analog-rytm.md#L127) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74) |
+| `0x800067b0` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x800067b8` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x800067c4` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
+| `0x800067de` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x800067f8` | [emu] [analog-rytm.md:281](../hardware/devices/analog-rytm.md#L281) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x80006bf8` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x80007000` | [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x80007a44` | [hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
+| `0x80007b44` | [hw] [analog-rytm.md:409](../hardware/devices/analog-rytm.md#L409) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03)<br>[hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
+| `0x80007c44` | [hw] [analog-rytm.md:409](../hardware/devices/analog-rytm.md#L409) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x8000b334` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x8000cf34` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x8000e508` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
+| `0x8000e53c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000e57c` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x8000e5b0` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x8000ea3c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000ecac` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000ed74` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x8000ee84` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000eeec` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0x8000f774` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x8000fb98` | [hw] [analog-rytm.md:410](../hardware/devices/analog-rytm.md#L410) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x8000fce8` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000fd50` | [doc] [hw] [analog-rytm.md:133](../hardware/devices/analog-rytm.md#L133) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
+| `0x8000fe54` | [doc] [hw] [analog-rytm.md:133](../hardware/devices/analog-rytm.md#L133) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code)<br>[emu] [hw] [analog-rytm.md:155](../hardware/devices/analog-rytm.md#L155) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0xa40ce100` | [untagged] [analog-rytm.md:128](../hardware/devices/analog-rytm.md#L128) +Drive mods loaded at boot (elekloader drive-loader-ar2 0.4-0.6, core-ar2 0.12-0.14, OS 1.74) |
 | `0xa50ce100` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74) |
 | `0xb31407ff` | [doc] [analog-rytm.md:89](../hardware/devices/analog-rytm.md#L89) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
-| `0xc0def00d` | [hw] [analog-rytm.md:270](../hardware/devices/analog-rytm.md#L270) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0xc0def00d` | [hw] [analog-rytm.md:272](../hardware/devices/analog-rytm.md#L272) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0xec070004` | [doc] [analog-rytm.md:11](../hardware/devices/analog-rytm.md#L11) Platform (MKII, OS 1.74) |
 | `0xec07000c` | [doc] [analog-rytm.md:11](../hardware/devices/analog-rytm.md#L11) Platform (MKII, OS 1.74) |
-| `0xfc04401f` | [emu] [hw] [analog-rytm.md:303](../hardware/devices/analog-rytm.md#L303) Modwerk: EMAC pipeline, eDMA chains, delay lag, interrupt stack (MKII OS 1.74, 2026-11-22) |
+| `0xfc04401f` | [emu] [hw] [analog-rytm.md:305](../hardware/devices/analog-rytm.md#L305) Modwerk: EMAC pipeline, eDMA chains, delay lag, interrupt stack (MKII OS 1.74, 2026-11-22) |
 | `0xfc05c000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0xffffffff` | [hw] [analog-rytm.md:185](../hardware/devices/analog-rytm.md#L185) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0xffffffff` | [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 
 ## Analog Four / Analog Keys (71 addresses)
 

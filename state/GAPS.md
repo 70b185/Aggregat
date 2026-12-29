@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-29: 220 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1176 of 1320 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-29: 221 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1181 of 1326 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
 | version | 55 |
 | tested | 0 |
-| install | 59 |
+| install | 60 |
 | features | 0 |
 | licence | 24 |
 
@@ -63,6 +63,7 @@ As of 2026-12-29: 220 entries in the mods list (without unreachable repos, unver
 | [telos (elekloader OS)](../p/telos/) (`telos`) | 5 | install |
 | [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 5 | version, install |
 | [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | version, install |
+| [DT OG++](../p/dt-og-plus-plus/) (`dt-og-plus-plus`) | 4 | install |
 | [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | version, licence |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |

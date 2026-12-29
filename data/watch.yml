@@ -34,6 +34,10 @@ directories:
     watch:
       - "src/content/firmwares/elektron-*"
       - "src/content/devices/elektron-*"
+  - id: dir-digitakt-mod-index
+    repo: https://github.com/bassimatte/digitakt-mod-index
+    watch:
+      - "projects/*.html"
   - id: dir-lapin
     repo: https://github.com/Lapin/awesome-music-gear-firmware
     watch:

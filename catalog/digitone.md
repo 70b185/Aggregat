@@ -75,6 +75,7 @@ Data last verified: 2026-12-29
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
+| **libdigitone** (d-huck) | library | - | - | - | 2020-01-13 | [repo](https://github.com/d-huck/libdigitone) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **plock2sound** (AvroraPolnareff) | mod | repo unreachable | v1.0; 1.43 (Digitone mk1 and Keys) | - | - | [repo](https://github.com/AvroraPolnareff/plock2sound) · [forum](https://elektronmods.com/mods.php?id=29) |
@@ -2076,6 +2077,24 @@ Write a song as a text file and let the original Digitone play it. The script se
 2026-12-19 (README, file list): the computer is the sequencer: songs in TOML are streamed to the Digitone as MIDI notes and CC automation in real time, and nothing is written to the Digitone's patterns. It records the USB audio with PipeWire (per track as stems too), prints peak, RMS and a zero-crossing rate, and can compare one parameter at two values. The README measured the FX channel on MIDI channel 9. Python standard library only; no licence file. Created 2026-12-18. Found by GitHub search 2026-12-19. 2026-12-20 (README): new LLM-driven helpers design kits and write sequences a few bars at a time for approval by ear, and `extrapolate.py` writes new parts per track; songs can switch the Digitone to a pattern by program change (not yet confirmed on hardware: on 2026-12-18 the unit ignored program change, as PROG CH RECEIVE is off by default).
 
 _Sources: state/NEW.md 2026-12-19, README, file list (2026-12-19), README (read 2026-12-20)_
+
+</details>
+
+### libdigitone
+
+**A Python library that reads Digitone sound settings from SysEx dumps.**
+
+See the numbers behind a Digitone sound. The library reads a sound dump, or asks the connected Digitone for its current state, and hands the parameters to your own Python script. A notebook explains how the data is laid out.
+
+**Good to know:** It only reads sounds. Patterns, and sending changed sounds back to the Digitone, are not supported.
+
+[repo](https://github.com/d-huck/libdigitone)
+
+<details><summary>Details and change log</summary>
+
+2026-12-28 (README): decodes sound data from Digitone SysEx dumps and from a live state request. The README calls it not fully tested and names one known error: a negative LFO depth can read 0.01 off. It does not decode patterns or other messages, and does not encode. Last push 2020-01-13.
+
+_Sources: GitHub search (2026-12-28), README (2026-12-28)_
 
 </details>
 

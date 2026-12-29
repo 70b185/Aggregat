@@ -87,6 +87,7 @@ Data last verified: 2026-12-29
 | **TRIG pages** (digitaktplus) | mod | - | Digitakt mk1 OS 1.53 | - | 2026-10-17 | [repo](https://github.com/digitaktplus/trig-pages) |
 | **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) |
 | **digirequests (Digitakt request mods)** (sumedho) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) |
+| **DT OG++** (videomusik) | mod | - | 0.2.5; Digitakt mk1 OS 1.54 (developed); OS 1.52A on hold | 0.2.5 | 2026-10-16 | [repo](https://github.com/videomusik/dt_og_plus_plus) |
 | **digihealth** (pina (irpina)) | mod | - | v1.1.1; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
 | **Digineighbor (NEIGHBOR machine)** (pina (irpina)) | mod | - | 0.7; Digitakt mk1 1.53, 1.54 | v0.6 | 2026-10-09 | [repo](https://github.com/irpina/digineighbor) |
 | **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/) |
@@ -2903,6 +2904,36 @@ Tests: README: tested in the digiemu emulator with a test loop; no unit run stat
 _Related: mod for `elekloader` (README: load the .elemod with the others in elekloader; needs core 3.0 and machine-pages) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
 _Sources: state/NEW.md 2026-12-25, README, mod.json (2026-12-25), README, CHANGELOG.md (read 2026-12-29)_
+
+</details>
+
+### DT OG++
+
+**A modified OS for the original Digitakt with a Poly machine, round-robin slices, an 8-bit FM machine, portamento and a modulation matrix.**
+
+More instrument in the first Digitakt. One Sound can play several notes at once, SLICE can pick its slices round-robin, and MIDI tracks can play the audio tracks without a cable. On top come chain recording, a small 8-bit FM synth, glide and legato on every audio track, and the mod wheel and breath controller wired to whatever you like.
+
+- Poly machine: one Sound plays several notes
+- SLICE: RRBN picks slices round-robin
+- MIDI tracks play the audio tracks, no cable
+- CFOO, an 8-bit FM synth machine
+- portamento, legato and a mod matrix
+
+**Good to know:** You build it yourself from your own stock OS 1.54 file; the unit still reports OS 1.54 afterwards.
+
+[repo](https://github.com/videomusik/dt_og_plus_plus)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.2.5 (tag)
+
+Base OS: Digitakt mk1 OS 1.54 (developed); OS 1.52A on hold
+
+Tests: notes/hardware.md: the device accepts a tool-built image (confirmed on the test unit, OS 1.52A); a run of each feature on a unit is not stated (read 2026-12-29)
+
+2026-12-29 (README, notes/hardware.md): builds a modified OS from the stock update file and refuses any other input; OS 1.54 has every feature, the 1.52A build stops at SLICE: RRBN, the Poly machine and Virtual MIDI Loopback. The hardware notes say one ColdFire MCF54415 at 250 MHz renders all eight voices with no DSP chip, the update file carries only checksums, and spare processor time has not been measured. CC0. Found through the Digitakt Mod Index (2026-12-29).
+
+_Sources: Digitakt Mod Index (dt-og page, 2026-12-29), README, notes/hardware.md (2026-12-29)_
 
 </details>
 

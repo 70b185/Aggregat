@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `42eecaf08606` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `669ac47d6731` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `42eecaf08606` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `669ac47d6731` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -103,7 +103,7 @@ emulator, `doc` = read in code or documents.
 | H32 | G8 | With SILENCE TRACKS on, stock also pops at a Part-changing pattern change when a ringing track has no trig on the new pattern's step 0 (the hard kill `0x40006820`; I119). | Octatrack | OT DEMO, SILENCE TRACKS on: let a sample ring on T4, T5 or T7, change A05 -> A03 with CHAIN AFTER 2; listen for a pop; repeat with SILENCE TRACKS off. |
 | H33 | G8 | The brief "new settings on the old sound" heard at a FULL load (Clyps) is stock's single sound path per track, not the mod: a retriggered voice fades through a path that already carries the new Part. | Octatrack | Stock [PTN] + trig between two patterns on different Parts with clearly different settings on one track and a sample ringing up to the change; the same blip on stock settles it. |
 | H34 | G4 | On Analog Rytm MKII OS 1.74 the OS version field of a flashed build shows only on the boot screen; no GLOBAL menu shows it (trig-seedr's corrected check 1). | Analog Rytm MKII | Boot a stock 1.74 unit, look through GLOBAL > SYSTEM for an OS INFO entry; note what the boot screen shows. |
-| H36 | G1 | The Rytm MKI boot-flash writers lie at `0x40096A6C-0x40096B3E` and BOOTSTRAP UPGRADE ends at `0x4011AA7A` in OS 1.74; the upgrade buffer is `0x40366570` (2 MiB; SB21). | Analog Rytm MKI | Static: disassemble the stock MKI 1.74 image at those addresses and check the callers of the erase and program routines. No flashing needed. |
+| H36 | G1 | The Rytm MKI boot-flash writers lie at `0x40096A6C-0x40096B3E` and BOOTSTRAP UPGRADE ends at `0x4011AA7A` in OS 1.74; the upgrade buffer is `0x40366570` (2 MiB; SB21). | Analog Rytm MKI | Static: disassemble the stock MKI 1.74 image at those addresses and check the callers of the erase and program routines. No flashing needed. **Partly confirmed 2026-12-28** by a second static reading of 1.74 {iced-cream-faults-1228}: the two erase routines, the program routine and the buffer are as stated, and the routines are called only by the bootstrap upgrade, the OS store and the calibration save. Still open: the end address `0x4011AA7A`. |
 | H37 | G7 | The Digitakt II's stock USB MIDI transmit path (OS 1.17) waits indefinitely for buffer space when the host stops reading. | DT2 | Send a SysEx request whose reply is large, keep the port open but stop reading, and watch whether the UI and sequencer keep running. |
 | H40 | G7 | Octatrack stock LFO-design Invert maps v to -1 - v and Clear sets all steps to 0 and stepped. | Octatrack | Invert and clear a custom LFO on the unit, save, and read the Part's 16 values and interpolation mask. |
 | H41 | G7 | On stock DN2 OS 1.11 the chord MODEs' per-scale chord table is built in RAM at start-up from the five stock scale tables, with one row per SCALE value 0-34. | Digitone II | Dump the RAM table after boot in the emulator and on a unit (read-only), compare row count and content per scale. |
@@ -133,6 +133,8 @@ emulator, `doc` = read in code or documents.
 | H73 | G4 | The stall that digikit's emulator shows when a project is saved right after a large sample upload is an emulator effect and does not happen on a stock unit. | Digitakt II, Digitone II | Upload a large sample set (for example 64 MiB) with Transfer, then CREATE NEW and SAVE PROJECT AS; note whether the save finishes within 90 s. |
 | H75 | G7 | The stock OS takes an OS update much more slowly in USB AUDIO/MIDI mode than in USB MIDI mode. | Digitakt II, Digitone II | On a stock unit set USB CONFIG to USB MIDI, send the stock OS file with Transfer and time it from start to the end of the bar; then do the same in USB AUDIO/MIDI. Keep to the normal update rules (A2, A4). |
 | H77 | G7 | A stock Digitakt II (OS 1.17) sends pattern dumps with wrong bytes over USB MIDI when the computer reads slowly (SB61). | Digitakt II | On a stock unit request the same pattern dump 20 times over USB MIDI, once with the computer idle and once under heavy load; recompute each checksum (SB61 says how) and count the wrong ones. Note the computer, its system and the USB CONFIG mode. |
+| H78 | G7 | On stock Digitone OS 1.44, live-recording a new single note over a wide chord can leave the chord's old root on the step and lose the other notes, when the new note is so far away that one of the old chord's distances would leave the MIDI note range. | Digitone mk1 | On a throwaway project, put a chord with a very low root and a note five octaves above it on step 1. In LIVE RECORDING play one very high note alone as step 1 passes. Does the step hold the new note, or the old root alone? |
+| H79 | G7 | On the Analog Rytm MKII (OS 1.74) a power-fail save that is cut short can come back at the next start as a mix of new and old unsaved work, as described for the Digitone II (SB51), because the header is written first and only the header is checked. | Analog Rytm MKII | No safe stock test: do not cut power on purpose with work you want to keep. If a unit comes back from a power cut with mixed or damaged unsaved work, note the OS, what was edited last and what came back. |
 | H6 | G8 | The DT2's SHARC DDR above the sample pool window (`0x9d22b9c8` up to `0xa0000000`, about 46 MB) is never written by stock, as the DN2's tail `0x80531000-0xa0000000` is not. | DT2 | dnfw's method: fill the range with a pattern at boot, then scan it during heavy playback, pattern and kit changes, FX extremes, sample loads and a save. Expect a reserved top part for Capicola builds only. |
 | H7 | G3 | The DT2's ColdFire runs the same FreeRTOS layout as the DN2: higher priority numbers run first, prio 0 never runs, prio 1 is the idle loop; the main task's stack is barely used. | DT2 | With the USB probe: find the ready table and the running-task pointer, sample them 60 times. |
 | H8 | G8 | The DN2's digikit flash cave `0x402fb7a8` (2,136 B on 1.11) keeps its bytes through a cold boot, as the DT2's `0x403117c4` does. | DN2 | A canary in the cave, read back after a cold boot and after playback. Combine with H9. |

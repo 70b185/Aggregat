@@ -963,6 +963,19 @@
   "archived": false,
   "seen": "2026-12-29"
  },
+ "d-huck/libdigitone": {
+  "full_name": "d-huck/libdigitone",
+  "created": "2019-02-14",
+  "pushed": "2020-01-13",
+  "stars": 31,
+  "forks": 3,
+  "language": "Python",
+  "fork": false,
+  "license": "MIT",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-29"
+ },
  "dagargo/elektroid": {
   "full_name": "dagargo/elektroid",
   "created": "2019-09-25",
@@ -2058,20 +2071,6 @@
   "archived": false,
   "seen": "2026-12-29"
  },
- "iced-cream/sidecar-emu": {
-  "full_name": "Iced-Cream/sidecar-emu",
-  "created": "2026-11-05",
-  "pushed": "2026-12-10",
-  "stars": 1,
-  "forks": 0,
-  "language": "C",
-  "fork": false,
-  "license": "NOASSERTION",
-  "owner_type": "User",
-  "archived": false,
-  "seen": "2026-12-17",
-  "missing": true
- },
  "imaf6971/vladiktron-spoke": {
   "full_name": "imaf6971/vladiktron-spoke",
   "created": "2026-10-26",
@@ -2647,7 +2646,7 @@
  "k-x420/moduledrum": {
   "full_name": "K-X420/ModuleDrum",
   "created": "2026-10-06",
-  "pushed": "2026-12-25",
+  "pushed": "2026-12-29",
   "stars": 27,
   "forks": 0,
   "language": "C++",
@@ -3684,6 +3683,19 @@
   "archived": false,
   "seen": "2026-12-29"
  },
+ "sidecar-expander/sidecar-emu": {
+  "full_name": "Sidecar-Expander/sidecar-emu",
+  "created": "2026-11-05",
+  "pushed": "2026-12-10",
+  "stars": 1,
+  "forks": 0,
+  "language": "C",
+  "fork": false,
+  "license": "NOASSERTION",
+  "owner_type": "Organization",
+  "archived": false,
+  "seen": "2026-12-29"
+ },
  "simonjohansson/digitone-2-mod-hack": {
   "full_name": "simonjohansson/digitone-2-mod-hack",
   "created": "2026-10-25",
@@ -4188,6 +4200,19 @@
   "language": "C++",
   "fork": false,
   "license": "GPL-2.0",
+  "owner_type": "User",
+  "archived": false,
+  "seen": "2026-12-29"
+ },
+ "videomusik/dt_og_plus_plus": {
+  "full_name": "videomusik/dt_og_plus_plus",
+  "created": "2026-09-27",
+  "pushed": "2026-10-16",
+  "stars": 4,
+  "forks": 0,
+  "language": "Java",
+  "fork": false,
+  "license": "CC0-1.0",
   "owner_type": "User",
   "archived": false,
   "seen": "2026-12-29"

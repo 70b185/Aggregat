@@ -384,4 +384,3 @@ ignore:
   - sthunter/aion   # a SuperCollider synth and pattern player that also exports Digitakt samples; no firmware or mod (2026-12-28)
   - Iced-Cream/Aggregat   # a contributor's fork of this repository, used for pull requests (2026-12-29)
   - philmillman/altstrument   # the altstrument directory; watched as dir-altstrument in data/watch.yml, not a project (2026-12-29)
-  - bassimatte/digitakt-mod-index   # a directory site of Digitakt mods, not a project; PR 69 proposes it for README's related directories (2026-12-29)

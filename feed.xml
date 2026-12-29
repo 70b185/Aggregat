@@ -4,9 +4,46 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: libdigitone (Library, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=libdigitone"/>
+    <id>https://70b185.github.io/Aggregat/#project-libdigitone</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Python library that reads Digitone sound settings from SysEx dumps.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DT OG++ (Mod, Digitakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=dt-og-plus-plus"/>
+    <id>https://70b185.github.io/Aggregat/#project-dt-og-plus-plus</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A modified OS for the original Digitakt with a Poly machine, round-robin slices, an 8-bit FM machine, portamento and a modulation matrix.</summary>
+  </entry>
+  <entry>
+    <title>Daily update 2026-12-29</title>
+    <link href="https://github.com/70b185/Aggregat/commit/f62e47b07612598d30ce0423b3f76770c7815a71"/>
+    <id>https://70b185.github.io/Aggregat/#commit-f62e47b07612</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Rytm MKII, Analog Four MKII and Digitone: faults and limits (#71)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ce228a8acd1668adc8258a13099f65022d7a9681"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ce228a8acd16</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Catalogue: sidecar-emu address, TempoSlice test status, libdigitone (#70)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/5558aa73aa698218ef39273fd1cf31cc2dbe5afd"/>
+    <id>https://70b185.github.io/Aggregat/#commit-5558aa73aa69</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
   <entry>
     <title>New in the catalogue: Analog Meat (Mod, Analog Heat)</title>
     <link href="https://70b185.github.io/Aggregat/?p=analog-meat"/>
@@ -35,6 +72,13 @@
     <title>Daily update 2026-12-28</title>
     <link href="https://github.com/70b185/Aggregat/commit/ace57715057557f8b68c8720728ecd4189b474cb"/>
     <id>https://70b185.github.io/Aggregat/#commit-ace577150575</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Rytm MKII, Analog Four MKII and Digitone: how the units behave</title>
+    <link href="https://github.com/70b185/Aggregat/commit/a82c05cc38390e95d3917b210686f828dc7b9835"/>
+    <id>https://70b185.github.io/Aggregat/#commit-a82c05cc3839</id>
     <updated>2026-12-28T00:00:00Z</updated>
     <category term="update"/>
   </entry>
@@ -406,51 +450,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-bbe9d5eb7911</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-17: fold 16 changed repos, add 3 entries, I342-I345</title>
-    <link href="https://github.com/70b185/Aggregat/commit/aa0aa0a32aa192b19de64f674451e34cb376f0c0"/>
-    <id>https://70b185.github.io/Aggregat/#commit-aa0aa0a32aa1</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Rebuild after pull request 45 (digitakt-ii-research and synthack-os listings)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/9b73cb6577c09c12055773b8a109492035351b27"/>
-    <id>https://70b185.github.io/Aggregat/#commit-9b73cb6577c0</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: LYRA (Digitakt mk1 and Digitone mk1) (Mod, Digitakt, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=lyra-dt"/>
-    <id>https://70b185.github.io/Aggregat/#project-lyra-dt</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>LYRA is a drone machine for the Digitakt mk1, with Digitone mk1 ports, after SOMA's LYRA-4 and LYRA-8.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Elektron Mods (Slide Trigs, Scenes) (Mod, Digitakt, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=elektron-mods-water-feature"/>
-    <id>https://70b185.github.io/Aggregat/#project-elektron-mods-water-feature</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>Two elekloader mods by Taktone's author: Slide Trigs for the Digitakt mk1 and Taktone, and Scenes for Taktone.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: DN2 Patch Breeder (Tool, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=dn2-patch-breeder"/>
-    <id>https://70b185.github.io/Aggregat/#project-dn2-patch-breeder</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A browser tool that breeds Digitone II patches over Web MIDI: 16 variations of a parent, auditioned and mixed.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: digitakt-dtprj (Digitakt project reader) (Tool, Digitakt)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitakt-project-visualizer"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitakt-project-visualizer</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A read-only Python tool that shows how the songs in a Digitakt mk1 project file (.dtprj) are built.</summary>
   </entry>
 </feed>

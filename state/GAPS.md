@@ -36,7 +36,7 @@ As of 2026-12-29: 221 entries in the mods list (without unreachable repos, unver
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 14 | install |
 | [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 14 | install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 14 | version, install |
-| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 12 | install |
+| [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 13 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 10 | version, install |

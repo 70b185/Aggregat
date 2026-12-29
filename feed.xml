@@ -38,6 +38,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Watch the Digitakt Mod Index; add DT OG++ found there</title>
+    <link href="https://github.com/70b185/Aggregat/commit/5fb542604ffa12aa9790de96076b8fea554195a8"/>
+    <id>https://70b185.github.io/Aggregat/#commit-5fb542604ffa</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Catalogue: sidecar-emu address, TempoSlice test status, libdigitone (#70)</title>
     <link href="https://github.com/70b185/Aggregat/commit/5558aa73aa698218ef39273fd1cf31cc2dbe5afd"/>
     <id>https://70b185.github.io/Aggregat/#commit-5558aa73aa69</id>
@@ -443,12 +450,5 @@
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="project"/>
     <summary>DELAY+ opens up the Digitakt mk1's stock delay with a second page and makes track 15 its automation track.</summary>
-  </entry>
-  <entry>
-    <title>Update the Digitakt II and Syntakt MAX listings</title>
-    <link href="https://github.com/70b185/Aggregat/commit/bbe9d5eb79113ed28af6f9e562010efa372d3cd8"/>
-    <id>https://70b185.github.io/Aggregat/#commit-bbe9d5eb7911</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

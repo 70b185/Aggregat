@@ -191,6 +191,16 @@ removed on 2026-11-16).
 - **Order in the step fire:** the step is read, then its trig, condition, notes, velocity and locks; `0x400fdce0` takes a probability of 100 or more as "always" without using the random source. `[doc]`
 - Not run on a unit, says the project.
 
+## Chords: storage, live recording and MIDI out (OS 1.44, static reading, 2026-12-09) {iced-cream-behaviour-1228}
+Read from the code only; nothing here was tried on a unit (not independently checked).
+- **A step holds up to eight notes:** a root and seven distances from it. Velocity, length, micro timing, condition, sound lock and parameter locks are shared; only pitch is per note. `[doc]`
+- **Live recording builds a chord from held keys, not from a time window.** A note played while no other is held starts a new chord and replaces the one on that step; a note played while another is held joins it. A ninth note is dropped without a message. `[doc]`
+- **Whose values count:** the first note on a step sets velocity and micro timing, the last note released sets the length. `[doc]`
+- **Quantize changes only the micro timing.** A note goes to the nearer step whether live recording is quantized or not. `[doc]`
+- **Live recording a note clears that step's sound lock,** except where a multimap supplies a sound. `[doc]`
+- **MIDI tracks** send every chord note in order with the trig's velocity, and all note-offs together. `[doc]`
+- **Possible fault, not seen:** overdubbing a note far from a wide chord may keep the old root (H78). `[?]`
+
 ## Notes
 - digihealth 1.1 brings SYSTEM INFO only; FAST AUDIO is not ported to Digitone. {digihealth}
 - DigiSplash and DigiCandy support Digitone mk1 + Keys at OS 1.43. {digisplash} {digicandy}

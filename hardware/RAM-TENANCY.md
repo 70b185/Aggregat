@@ -404,10 +404,19 @@ MEMORY page does not show the loss.
 
 ## Analog Four MKII eMMC (`analog-four-keys`)
 
-Not RAM: byte offsets on the Analog Four MKII's eMMC, OS 1.56, from elekloader's documentation.
+Not RAM: byte offsets on the Analog Four MKII's eMMC, OS 1.56, from elekloader's documentation. The stock rows are a
+static reading of every read, write and trim found in the stock OS {iced-cream-behaviour-1228} (not independently checked). **A range without a
+stock row means "no stock use found", not "free":** nothing was read back from a unit, and mods may use it. No stock use
+was found from `0x20000000` up; the Analog Four has no sample file system there, unlike the Rytm.
 
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
+| `0x00000000` | `0x00000200` | stock | card header | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x00100000` | `0x00100400` | stock | sound table | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x00200000` | `0x00600000` | stock | sound library, 4,096 slots of 1 KiB | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x0f400000` | `0x0f5f8000` | stock | unsaved working state, copy A | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x0f800000` | `0x0f9f8000` | stock | unsaved working state, copy B | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x10000000` | `0x20000000` | stock | projects 1-128, 2 MiB each | 1.56 | `[doc]` {iced-cream-behaviour-1228} |
 | `0x30000000` | `0x351c2000` | elekloader (core-a4mk2 0.15) | cold blobs: 130 areas of the Rytm's layout, above the project slots' extension records | 1.56 | `[doc]` {elekloader-1214} |
 
 ## Analog Rytm MKI DDR (`analog-rytm`)
@@ -461,10 +470,21 @@ Not RAM: byte offsets on the Analog Four MKII's eMMC, OS 1.56, from elekloader's
 
 ## Analog Rytm MKII eMMC (`analog-rytm`)
 
-Not RAM: byte offsets on the Rytm MKII's eMMC, OS 1.74, from elekloader's documentation.
+Not RAM: byte offsets on the Rytm MKII's eMMC, OS 1.74, from elekloader's documentation. The stock rows are a static
+reading of every read, write and trim found in the stock OS {iced-cream-behaviour-1228} (not independently checked). **A range without a stock
+row means "no stock use found", not "free":** nothing was read back from a unit, and mods may use it. The card's size
+differs between units, so do not count on space after the +Drive.
 
 | start | end | user | use | OS | evidence |
 |---|---|---|---|---|---|
+| `0x00000000` | `0x00000200` | stock | card header | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x00100000` | `0x00100400` | stock | per-project flags | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x00200000` | `0x00600000` | stock | sound library, 4,096 slots of 1 KiB | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x0f400000` | `0x0f5ffbbb` | stock | unsaved working state, copy A | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x0f800000` | `0x0f9ffbbb` | stock | unsaved working state, copy B | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x10000000` | `0x20000000` | stock | projects 1-128, 2 MiB each | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x30000000` | `0x38000000` | stock | factory samples; read only, but needed for a factory reset | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
+| `0x38000000` | `0x7478a000` | stock | +Drive sample file system, as OS 1.74 formats it | 1.74 | `[doc]` {iced-cream-behaviour-1228} |
 | `0x00600000` | `0x00608000` | elekloader (drive-loader-ar2 0.21) | kept clear: the docs say a refused sound upload overruns into it | 1.74 | `[doc]` {elekloader-1218} |
 | `0x00608000` | `0x00659000` | elekloader (drive-loader-ar2 0.21) | the mods store's two directory copies (A at `0x00608000`, B at `0x00630000`, 320 sectors each) and a scratch sector at `0x00658000` | 1.74 | `[doc]` {elekloader-1218} |
 | `0x00659000` | `0x0a23e000` | elekloader (drive-loader-ar2 0.21) | the mods store's files (about 156 MiB), each one run of sectors from a 4 KB boundary; also TELOS 0.6's store | 1.74 | `[doc]` {elekloader-1218} {telos-1218} |

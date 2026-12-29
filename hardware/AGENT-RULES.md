@@ -309,6 +309,10 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A153. Keep heavy work off the audio frames that carry notes, and test the cost of those frames on their own.** On the DT2 and DN2 a frame that comes too late is dropped with the note-ons of every track, so other tracks lose notes, not the mod's. The emulator does not drop frames; set a cost limit for note frames in your tests ([I370](INCIDENTS.md#i370-a-chord-mod-made-other-tracks-lose-notes-digiglide-images-21-26-digitone-ii)). `[hw]` (symptom) / `[?]` (cause) {digiglide-1228}
 
+**A154. Scan every built DSP image for the instruction forms that are known to stop the DSP, and fail the build when one appears.** RIFT's STRATA carried a faulty instruction that could silence every track until a power cycle (I378); the project now checks each build for it. A scan of the binary catches what a code review of the source misses.
+
+**A155. When a unit does something the emulator's traces never show, record the unit's MIDI output before you change the code.** DigiArp MIDI played an unintended repeating sequence on a Digitone while the emulator's traces stayed exact (I379); without a capture from the unit, a fix cannot be told from a coincidence.
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

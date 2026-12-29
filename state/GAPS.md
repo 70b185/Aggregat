@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-28: 220 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1176 of 1320 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-29: 220 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1176 of 1320 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -121,4 +121,6 @@ As of 2026-12-28: 220 entries in the mods list (without unreachable repos, unver
 
 Entries with dated notes from 8 or more different days since their description was last compared with the project's own README (`described`; "never" when the field is missing). Read the README of the top three in each update run, from the top and not as a diff, and compare it with `summary`, `kind`, `brings`, `features` and `own_mods`; correct what differs and set `described` to the day (docs/UPDATING.md).
 
-None.
+| Entry | Days with notes since | Described |
+|---|---|---|
+| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 8 | 2026-12-21 |

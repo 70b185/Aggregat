@@ -56,6 +56,10 @@
   "docs/findings/s6-destinations.md",
   "docs/findings/s7-project-storage.md"
  ],
+ "digi-roll": [
+  "docs/browser-midi-verification.md",
+  "docs/digitakt-syntakt-mapping-handoff.md"
+ ],
  "digi-roll-studio": [
   "A4-MIXER-VALIDATION.md",
   "GLOBAL-MUTE-VALIDATION.md",
@@ -66,6 +70,11 @@
   "TONVERK-KIT-VALIDATION.md",
   "TONVERK-PROJECT-IMPORT-NOTES.md",
   "TONVERK-STATUS.md"
+ ],
+ "digiarp-midi": [
+  "HARDWARE_CONTROLS.md",
+  "KNOWN_ISSUES.md",
+  "TEST_RESULTS.md"
  ],
  "digiglide": [
   "notes/build_log.md",
@@ -247,6 +256,9 @@
   "docs/findings/243-module-arena-size.md",
   "docs/findings/244-send-amounts-stock-paths.md",
   "docs/findings/245-stored-dsp-initialisation.md",
+  "docs/findings/246-berry-spike.md",
+  "docs/findings/247-gen-lang-spike.md",
+  "docs/findings/248-script-vm-in-mantra.md",
   "docs/findings/25-digikit-safety.md",
   "docs/findings/26-rust-on-coldfire.md",
   "docs/findings/27-module-schema.md",
@@ -1063,6 +1075,7 @@
   "docs/verification/2026-12-23-rytm-turing-package.md",
   "docs/verification/2026-12-25-octatrack-base-0-8-11.md",
   "docs/verification/2026-12-26-octatrack-base-0-8-12.md",
+  "docs/verification/2026-12-28-octatrack-base-0-8-13.md",
   "sdk/analog-four-mkii/modules/euclid-notes/HARDWARE-TEST.md",
   "sdk/analog-four-mkii/modules/euclid-notes/INTEGRATION.md",
   "sdk/analog-four-mkii/modules/euclid-notes/TESTING.md",
@@ -1267,6 +1280,7 @@
   "sdk/octatrack/modules/poly8/TESTING.md",
   "sdk/octatrack/modules/poly8/upstream/STATUS.md",
   "sdk/octatrack/modules/previewvol/TESTING.md",
+  "sdk/octatrack/modules/push-pull/TESTING.md",
   "sdk/octatrack/modules/quantize-live-rec-toggle/TESTING.md",
   "sdk/octatrack/modules/quantizer/TESTING.md",
   "sdk/octatrack/modules/quick-fill-trig-condition/TESTING.md",
@@ -1334,9 +1348,12 @@
   "sdk/zoom/modules/dissolve/TESTING.md",
   "sdk/zoom/modules/droplets/TESTING.md",
   "sdk/zoom/modules/dustbox/TESTING.md",
+  "sdk/zoom/modules/ferric/TESTING.md",
+  "sdk/zoom/modules/flngr21/TESTING.md",
   "sdk/zoom/modules/flower/TESTING.md",
   "sdk/zoom/modules/galactic/TESTING.md",
   "sdk/zoom/modules/genloss/TESTING.md",
+  "sdk/zoom/modules/gloaming/TESTING.md",
   "sdk/zoom/modules/gyre/TESTING.md",
   "sdk/zoom/modules/horizon/TESTING.md",
   "sdk/zoom/modules/horizonl/TESTING.md",
@@ -1358,10 +1375,13 @@
   "sdk/zoom/modules/spiral/TESTING.md",
   "sdk/zoom/modules/spool/TESTING.md",
   "sdk/zoom/modules/stasis/TESTING.md",
+  "sdk/zoom/modules/sweepflt/TESTING.md",
   "sdk/zoom/modules/taffy/TESTING.md",
-  "sdk/zoom/modules/tonic/TESTING.md"
+  "sdk/zoom/modules/tonic/TESTING.md",
+  "sdk/zoom/modules/tres/TESTING.md"
  ],
  "octabam": [
+  "changelog.d/chords-note-setup.md",
   "changelog.d/machine-midi-notes.md",
   "changelog.d/shimmer-handover.md",
   "docs/contributing/FAILURE_MODES.md",
@@ -1403,6 +1423,7 @@
   "reference/handoffs/OT303_OCTABAM_SECTION_HANDOFF.md",
   "reference/handoffs/OT303_SCOPE.md",
   "reference/handoffs/RELOAD_CLYPS_PORT.md",
+  "reference/handoffs/SC_KEY_RANGE_SCOPE.md",
   "reference/kb/caves.md",
   "reference/kb/memory-map.md"
  ],

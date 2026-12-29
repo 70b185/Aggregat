@@ -801,6 +801,10 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | digikit-1227 | ElekLabs/digikit `docs/findings/243-module-arena-size.md` (DT2 1.17, DN2 1.12, ST 1.42, 2026-12-26; read 2026-12-27) | https://github.com/ElekLabs/digikit |
 | octabam-1228 | sambanks/octabam `changelog.d/rec-crosstrack-fix.md`, `changelog.d/rec-crosstrack-main.md` (Octatrack OS 1.40C, 2026-12-27; read 2026-12-28) | https://github.com/sambanks/octabam |
 | digikit-1228 | ElekLabs/digikit `docs/findings/244-send-amounts-stock-paths.md`, `245-stored-dsp-initialisation.md` (DT2 1.17, DN2 1.12, 2026-12-27; read 2026-12-28) | https://github.com/ElekLabs/digikit |
+| dn2-rift-1229 | De-Pattern/DN2-Rift `releases/v0.62-t18.md` (Digitone II OS 1.11, 2026-12-28; read 2026-12-29) | https://github.com/De-Pattern/DN2-Rift |
+| digiarp-1229 | aleks-karachevtsev/Digitone-MIDI-Arpeggiator `KNOWN_ISSUES.md`, `TEST_RESULTS.md`, `HARDWARE_CONTROLS.md` (Digitone OS 1.44; read 2026-12-29) | https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator |
+| digi-roll-1229 | zooloo303/digi-roll `docs/browser-midi-verification.md`, `docs/digitakt-syntakt-mapping-handoff.md` (Digitakt OS 1.52, Syntakt OS 1.40; read 2026-12-29) | https://github.com/zooloo303/digi-roll |
+| analog-meat-1229 | hillbillypolenta/analog-meat `docs/midi.md`, `docs/manual.md` (Analog Heat +FX OS 1.02, 2026-12-29; read 2026-12-29) | https://github.com/hillbillypolenta/analog-meat |
 | a4-d05-1228 | miker-os/A4-D05_mod `README.md`, `CHANGELOG.md`, `MANUAL.md` (Analog Four MKI OS 1.56, v0.1.0-alpha.2, 2026-12-23; read 2026-12-28) | https://github.com/miker-os/A4-D05_mod |
 | digi-expression-1228 | tekomelu/Digi-Expression `docs/RESEARCH-OS154.md`, `docs/HARDWARE-TESTS.md`, `module/midi-expression/TESTING.md`, `results/hardware/` (Digitakt mk1 OS 1.54, 2026-11-07; read 2026-12-28) | https://github.com/tekomelu/Digi-Expression |
 | digi-macro-1228 | toonst/digi_macro `docs/STATUS.md`, `docs/findings/s1-input.md` to `s7-project-storage.md` (DT2 1.17, DN2 1.12, 2026-11-05; read 2026-12-28) | https://github.com/toonst/digi_macro |

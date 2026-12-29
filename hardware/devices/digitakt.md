@@ -184,3 +184,7 @@ From Modwerk's playhead research; never checked on a unit.
 ## Pattern data (OS 1.54, static reading and digiemu, digipivi, 2026-12) {digipivi-1228}
 - **The active pattern** is at `*0x4199ec38`: 16 tracks of 911 bytes, then the parameter locks from `+0x38f0` (6,965 bytes a track; 108 bytes a step, s16 values, -1 = no lock). Track length is at `+0x388`, speed `+0x38b`, probability `+0x38c`. `[emu]`
 - **A lock trig is a full trig with its sound, filter and LFO switched off:** FUNC + grid press writes `0x6801`, a normal press `0x0281`. Code that tests bit 0 alone takes a lock trig for a note. `[emu]`
+
+## Pattern dumps captured from a unit (OS 1.52, digi-roll, 2026-12) {digi-roll-1229}
+- **The Digitakt mk1 reports product id 12 and dump family `0x0a`; a pattern payload is 27,648 bytes,** requested with `0x60` and answered with `0x50`. `[hw]`
+- **Single trig edits on track 1 step 1 change these payload bytes:** velocity at 196 (`ff`->`33`), pitch at 132 (`ff`->`3e`), length at 260 (`ff`->`1c`), microtiming at 324 (`00`->`01`). An earlier report of the trig word at bytes 4 and 5 was not confirmed by the new capture. `[hw]` (bytes) / `[?]` (meaning)

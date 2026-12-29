@@ -131,5 +131,8 @@ It agrees with the profile above on the load address, the audio interrupt (`0x40
 - The startup menu takes MIDI IN (DIN) only, not USB. In it, MOD is OS UPGRADE, **HEAT erases all presets and FX is the factory reset**. If the transfer fails with a checksum error, use C6 with 50 ms between messages; one owner reported that this solved it.
 - The project advises practising the recovery with the stock file before the first modified one.
 
+## MIDI numbers of Analog Meat's effects (OS 1.02, 2026-12-29) {analog-meat-1229}
+- **Each knob of Analog Meat's new effects takes over the CC and NRPN number of a stock setting** (PARAM INPUT on), so a controller map made for the stock effects moves something else on a modified unit. `[doc]`
+
 ## Unknown / to do
 **+FX OS 1.02 now has a first profile (section above).** For MKI and MKII nothing is verified: CPU/DSP architecture, container specifics, signing, memory map. First step would be running elektron-firmware-tool on the user's own Heat OS files (not by an agent without the user's files).

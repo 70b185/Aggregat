@@ -4,7 +4,7 @@
 
 Software for using and managing the devices - editors, sample and project managers, Overbridge audio, screen mirrors, control from a computer or an AI agent. **None of these change the firmware.**
 
-Data last verified: 2026-12-28. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-29. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [DEV-TOOLS.md](DEV-TOOLS.md) (development tools). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -13,7 +13,7 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 | Project | Kind | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|---|
 | **Octatrack Manager** (David Ferlay) <br>_builds on ot-tools-io_ | tool | Octatrack (MKI, MKII) | A desktop app to inspect and edit Octatrack projects, patterns, parts and sample pools on cards and backups. | - | v0.52.1 (tag, 2026-12-21): the Audio Pool page shows the … | [repo](https://github.com/davidferlay/octatrack-manager) · [homepage](https://davidferlay.github.io/octatrack-manager/) |
-| **Digitakt Pattern Editor (JUCE)** (mk3stn3r) <br>_port of elk-herd_ | editor | Digitakt (MKI) | A desktop pattern editor for the Digitakt that edits the step grid and sample locks over USB MIDI. | - | main 2026-12-27: four front ends on one engine (desktop … | [repo](https://github.com/mk3stn3r/digitaktEditor) |
+| **Digitakt Pattern Editor (JUCE)** (mk3stn3r) <br>_port of elk-herd_ | editor | Digitakt (MKI) | A desktop pattern editor for the Digitakt that edits the step grid and sample locks over USB MIDI. | - | main 2026-12-28: also builds on macOS (universal, hosts … | [repo](https://github.com/mk3stn3r/digitaktEditor) |
 | **sample-shepherd** (julesyoungberg) <br>_uses elektroid_ | tool | Digitakt II | A command-line tool that organises a sample library, exports it per instrument and syncs it to a sampler without breaking the projects on it. | - | - | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **DN2 Tools (dn2mk2 browser tools)** (De-Pattern) <br>_same project as dn2mk2_ | tool | Digitone II | Browser tools for the dn2mk2 Digitone II mod, such as sending samples to the mod's sampler over USB. | - | - | [repo](https://github.com/De-Pattern/dn2mk2) |
 | **digi-roll** (zooloo303) <br>_cites elk-herd_ | editor | Digitakt II, Digitone II | A browser piano roll that writes patterns to the Digitakt II and Digitone II over SysEx. | - | per-device OS-build allowlist (build numbers not listed on … | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |

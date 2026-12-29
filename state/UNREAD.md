@@ -2,14 +2,12 @@
 
 # Notes nobody here has read yet
 
-1131 of 2592 test logs, findings and status notes in the watched repos are not marked as read, in 91 projects; from 52 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
+1125 of 2603 test logs, findings and status notes in the watched repos are not marked as read, in 89 projects; from 50 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
 
 Not marked does not prove unread: before 2026-12-28 nobody kept this register, and it was started from the files our sources name and the files later change reports listed.
 
 | Project | Devices | Read | Unread | results / findings / status | Start with |
 |---|---|---|---|---|---|
-| [digi-roll](https://github.com/zooloo303/digi-roll) | digitakt-2, digitone-2 | 0 | 2 | 1 / 0 / 1 | `docs/browser-midi-verification.md`, `docs/digitakt-syntakt-mapping-handoff.md` |
-| [digiarp-midi](https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator) | digitone | 0 | 3 | 3 / 0 / 0 | `HARDWARE_CONTROLS.md`, `KNOWN_ISSUES.md`, `TEST_RESULTS.md` |
 | [vampire-manga-os](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) | digitakt, digitone | 0 | 3 | 1 / 2 / 0 | `KNOWN_ISSUES.md`, `Edit_Notes_EN.md`, `RELEASE_NOTES.md` |
 | [elektron-mods-rumorismo](https://github.com/rumorismo/Elektron-Mods) | digitone | 0 | 4 | 3 / 1 / 0 | `docs/EMU_TESTING.md`, `openspec/changes/archive/2026-10-26-release-method/specs/firmware-verification/spec.md`, `openspec/specs/firmware-verification/spec.md`, `docs/ARCHITECTURE.md` |
 | [octatrack-modules-radiohagen](https://github.com/radiohagen/octatrack-modules) | octatrack | 0 | 1 | 1 / 0 / 0 | `docs/VERIFICATION.md` |
@@ -48,5 +46,7 @@ Not marked does not prove unread: before 2026-12-28 nobody kept this register, a
 | [model909](https://github.com/DMDaudio/model909) | model-cycles, model-samples | 0 | 1 | 0 / 1 / 0 | `research/909-circuits.md` |
 | [octalab](https://github.com/nordseele/octalab) | octatrack | 0 | 1 | 0 / 1 / 0 | `docs/FINDINGS.md` |
 | [octalib](https://github.com/snugsound/OctaLib) | octatrack | 0 | 1 | 0 / 1 / 0 | `Research.md` |
+| [vladiktron-spoke](https://github.com/imaf6971/vladiktron-spoke) | model-cycles | 0 | 1 | 0 / 1 / 0 | `docs/PERFORMANCE_FINDINGS.md` |
+| [chord-keys](https://github.com/byNicoHeuser/Modded-Cycles) | model-cycles | 0 | 40 | 0 / 40 / 0 | `notes/01-ms-multi-output.md`, `notes/02-format-os-syx.md`, `notes/03-plateforme-coldfire.md`, `notes/04-usb-audio.md` |
 
-51 more projects follow: `python3 scripts/unread_notes.py --show ID`.
+49 more projects follow: `python3 scripts/unread_notes.py --show ID`.

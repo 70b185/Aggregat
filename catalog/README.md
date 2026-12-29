@@ -2,7 +2,7 @@
 
 # Index by device
 
-Data last verified: 2026-12-28. Repo fingerprints: see state/CHANGES.md
+Data last verified: 2026-12-29. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Data last verified: 2026-12-28. Repo fingerprints: see state/CHANGES.md
 | [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 5 | 1 | 1 |
 | [Octatrack (MKI, MKII)](octatrack.md) | 43 | 3 | 0 |
 | [Analog Rytm (MKI, MKII)](analog-rytm.md) | 41 | 2 | 0 |
-| [Analog Four / Analog Keys](analog-four-keys.md) | 26 | 1 | 0 |
+| [Analog Four / Analog Keys](analog-four-keys.md) | 26 | 2 | 0 |
 | [Model:Cycles](model-cycles.md) | 40 | 2 | 0 |
 | [Model:Samples](model-samples.md) | 18 | 2 | 0 |
 | [Machinedrum (incl. UW)](machinedrum.md) | 34 | 0 | 0 |

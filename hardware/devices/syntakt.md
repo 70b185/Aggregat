@@ -503,6 +503,10 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **The per-track Overbridge returns are taken before the track level,** so check a level on the main output. `[hw]`
 - **The external input's level is a kit setting** and starts at 0 in a new kit. `[hw]`
 
+## Pattern dumps captured from a unit (OS 1.40, digi-roll, 2026-12) {digi-roll-1229}
+- **A pattern dump is requested with `0x60` and answered with `0x50`;** the Syntakt reports product id 30 and dump family `0x16`, and a pattern payload is 31,744 bytes. 32 captures of pattern A01 from a Digitakt mk1 and a Syntakt passed checksum and count. `[hw]`
+- **Single trig edits on track 1 step 1 change these payload bytes:** velocity at 196 (`ff`->`5f`), pitch at 132 (`ff`->`3b`), length at 260, microtiming at 324 (`00`->`ff`); adding the trig changes bytes 4 and 5 (`00`->`03`, `00`->`81`). The units and signed scales are not established. `[hw]` (bytes) / `[?]` (meaning)
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

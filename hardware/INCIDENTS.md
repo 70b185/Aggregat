@@ -3795,6 +3795,29 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A7, A92
 - **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
 
+### I378. A STRATA note could stop the sound on every track until a power cycle (RIFT test build 0.62-t17, Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT v0.62-t17 (test build), 2026-12-27/28
+- **Seen:** a STRATA note could cut the sound on every track, or leave a constant tone, until the unit was switched off and on.
+- **Cause:** a faulty instruction in STRATA's DSP code, per the project.
+- **Fix:** v0.62-t18 corrects the instruction, and every build is now checked for that fault.
+- **Status:** fixed in code
+- **Fix checked:** open
+- **Note:** the release notes say nobody has tried the fix on a real Digitone yet, and do not say whether the fault was seen on a unit or in the emulator.
+- **Severity:** audio
+- **Evidence:** `[?]` {dn2-rift-1229}
+- **Rule:** A154
+
+### I379. One held key could play an unintended repeating sequence of pitches (DigiArp MIDI, Digitone mk1)
+- **Unit:** Digitone mk1, stock OS 1.44, DigiArp MIDI DA27 0.9-dev11, by 2026-12-28
+- **Seen:** with one key held, the transport stopped, RANGE 1 and zero offsets, the arpeggiator sometimes played a repeating sequence of different pitches.
+- **Cause:** open; the emulator's exact MIDI traces did not reproduce it.
+- **Fix:** none yet.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** function
+- **Evidence:** `[hw]` (seen on the unit) / `[emu]` (not reproduced) {digiarp-1229}
+- **Rule:** A155
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

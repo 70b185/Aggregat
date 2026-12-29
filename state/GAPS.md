@@ -34,8 +34,8 @@ As of 2026-12-28: 220 entries in the mods list (without unreachable repos, unver
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 14 | install |
+| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 14 | install |
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 14 | version, install |
-| [Modded Cycles Techno Edition](../p/modded-cycles-techno/) (`modded-cycles-techno`) | 13 | install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 12 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
 | [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |

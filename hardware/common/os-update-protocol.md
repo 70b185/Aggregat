@@ -52,6 +52,12 @@ with no panel key (DT2 patched 1,531,152 bytes = 24 erases/5,982 programs; DN2 p
 Compare the skill's practice (Start without auto-commit, End(1) after a pause, because the "complete" event can be lost on the first upload after boot):
 [`../devices/digitone-2-os111-firmware-map.md`](../devices/digitone-2-os111-firmware-map.md).
 
+## Largest Write on the Analog Four MKII, Analog Rytm MKII and Digitone {elkflash-1228}
+- **Ask the unit first:** the Query request `0x09` with the key `midi.rpc_file_chunk_size_max` answers 32,768, and `midi.sysex_size_max` answers 65,536, on an Analog Four MKII (OS 1.56) and an Analog Rytm MKII. `[hw]` {elkflash-1228} A Digitone mk1 gives the same two answers (2026-10-23) (not independently checked). `[hw]` {iced-cream-faults-1228}
+- **The 32,768 covers the whole decoded message,** 17 bytes of header and write fields included, so a Write holds at most **32,751 data bytes**. `[doc]` {elkflash-1228}
+- **One byte more is not refused.** In the emulated Rytm MKII (OS 1.74) a Write of 32,752 bytes was acknowledged as normal but wrote past the receive buffer into other memory; 32,751 did not. Not tried on a unit, and not checked on the other two. `[emu]` {elkflash-1228}
+- **Safe choice:** 30 KiB per Write, the largest multiple of 2 KiB within both limits, or 2 KiB when a unit reports no limits. elkflash 0.1.0 sent 32 KiB and was over the limit; use a later version. `[doc]` {elkflash-1228}
+
 ## The factory console's #UPGRADE is a different, unchecked path (DN2 1.11, dnfw `os-update-path.md`) {dn2-osupdate}
 In maintenance mode (entered with a power-on key combination), the service console's `#UPGRADE` / `#FULL_UPGRADE` take a bootstrap and then an OS over USB-CDC. It checks **only the ELE3 magic and the device type** (52), not the checksum or the HMAC, before it erases and writes from `0x80000`. `#FULL_UPGRADE` also writes the bootstrap. **Never script this path.** The normal path validates fully before any erase. `[doc]`
 

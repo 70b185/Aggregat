@@ -110,7 +110,8 @@ procedure, including finding new projects and merging research results, is in [`
 
 [Awesome Music Gear Firmware](https://github.com/Lapin/awesome-music-gear-firmware) (19 brands),
 [altstrument](https://altstrument.org) (structured directory of alternative firmware),
-[elektronmods.com](https://elektronmods.com) (community forum). Aggregat goes deeper on fewer devices: the current
+[elektronmods.com](https://elektronmods.com) (community forum), and
+[Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (Digitakt and Digitakt II catalog with feature filtering, a compatibility planner and build comparisons). Aggregat goes deeper on fewer devices: the current
 version and OS per project, and a hardware knowledge base for agents.
 
 ## Licence

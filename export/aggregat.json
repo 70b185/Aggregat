@@ -17,7 +17,7 @@
    "participants": 0,
    "incidents": 394,
    "stock_bugs": 70,
-   "addresses": 5030,
+   "addresses": 5036,
    "ram_tenancy": 343,
    "stock_os": 41,
    "os_support": 50
@@ -44197,13 +44197,13 @@
    "file": "hardware/devices/digitakt-2.md",
    "line": 581,
    "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
-   "text": "Retrig LEN comes from the table `0x401f07a8`, 2,700,000 units a step: 128 entries that rise to 128 steps, then 0 for INF. The first entry is 0.0625 steps in the image; the report named 0.125 as the shortest, and which one the menu offers first is not checked. Hits come while the time since the trig is below LEN, and a new trig of the track ends them. `[doc]` (static)",
-   "evidence": "doc",
+   "text": "Retrig LEN comes from the table `0x401f07a8`, 2,700,000 units a step: 128 entries that rise to 128 steps, then 0 for INF. Stock reads entry value + 1 at all five places that load the table (`0x4002e340`, `0x4002e436`, `0x4002e4f2`, `0x400d994e`, `0x4012ce66`), and a sixth starts at `0x401f07ac`. So value 0 is 0.125 steps, the default 14 is 1 step and 127 is INF; the first entry, 0.0625 steps, is not used by these places. Hits come while the time since the trig is below LEN, and a new trig of the track ends them. `[doc]` (static) The menu also shows .125 as the smallest value. `[emu]`",
+   "evidence": "doc,emu",
    "sources": "own-findings-1230",
    "devices": "digitakt-2",
-   "addresses": "0x401f07a8",
+   "addresses": "0x4002e340,0x4002e436,0x4002e4f2,0x400d994e,0x4012ce66,0x401f07a8,0x401f07ac",
    "id": 941,
-   "fid": "digitakt-2#3455314b",
+   "fid": "digitakt-2#2f2ca980",
    "basis": "private"
   },
   {
@@ -90101,14 +90101,74 @@
    "evidence": "doc"
   },
   {
-   "address": "0x401f07a8",
-   "value": 1075775400,
-   "fid": "digitakt-2#3455314b",
+   "address": "0x4002e340",
+   "value": 1073931072,
+   "fid": "digitakt-2#2f2ca980",
    "file": "hardware/devices/digitakt-2.md",
    "line": 581,
    "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
    "devices": "digitakt-2",
-   "evidence": "doc"
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x4002e436",
+   "value": 1073931318,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x4002e4f2",
+   "value": 1073931506,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x400d994e",
+   "value": 1074633038,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x4012ce66",
+   "value": 1074974310,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x401f07a8",
+   "value": 1075775400,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
+  },
+  {
+   "address": "0x401f07ac",
+   "value": 1075775404,
+   "fid": "digitakt-2#2f2ca980",
+   "file": "hardware/devices/digitakt-2.md",
+   "line": 581,
+   "section": "Digitakt II / Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30)",
+   "devices": "digitakt-2",
+   "evidence": "doc,emu"
   },
   {
    "address": "0x400d983a",

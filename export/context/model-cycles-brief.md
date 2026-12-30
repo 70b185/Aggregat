@@ -114,7 +114,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A129** When you start another firmware image from a running one, go through stock's soft reset, let stock's own waits finish first, and never let a failed boot leave the +Drive without its sector-0 magic. [hw]
 - **A130** A value a mod adds to a stock field must still read as a stock value wherever stock reads it, and a stock row you reuse may already hold old values in users' projects. [hw]
 - **A131** Before you store a machine control in a stock sound slot, check what stock itself does with that slot. [hw]
-- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [emu] [hw]
+- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [?] [emu] [hw]
 - **A133** A mod that keeps state per project must reset it on every stock route that replaces the project in RAM, not only on LOAD PROJECT. [doc] [hw]
 - **A134** Before you call a stock routine that another project's notes name, check in the emulator that it does what the name says with the arguments you pass, and read back what it changed. [hw]
 - **A135** Take stock's default values from a fresh project made by the same OS, and gate your table against it byte for byte. [hw]

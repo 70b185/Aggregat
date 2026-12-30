@@ -114,7 +114,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A129** When you start another firmware image from a running one, go through stock's soft reset, let stock's own waits finish first, and never let a failed boot leave the +Drive without its sector-0 magic. [hw]
 - **A130** A value a mod adds to a stock field must still read as a stock value wherever stock reads it, and a stock row you reuse may already hold old values in users' projects. [hw]
 - **A131** Before you store a machine control in a stock sound slot, check what stock itself does with that slot. [hw]
-- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [emu] [hw]
+- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [?] [emu] [hw]
 - **A133** A mod that keeps state per project must reset it on every stock route that replaces the project in RAM, not only on LOAD PROJECT. [doc] [hw]
 - **A134** Before you call a stock routine that another project's notes name, check in the emulator that it does what the name says with the arguments you pass, and read back what it changed. [hw]
 - **A135** Take stock's default values from a fresh project made by the same OS, and gate your table against it byte for byte. [hw]
@@ -162,6 +162,8 @@ Titles only. Full text in the full pack [syntakt.md](syntakt.md), or ask `rules_
 ## 4. Bugs in Elektron's own OS (check before you blame your mod)
 
 - **SB61** A pattern dump over USB MIDI can arrive with wrong bytes when the computer reads too slowly (Digitakt II) (Digitakt II, OS 1.17. The same two numbers are in the code …; open in stock; emulator only, not …). Workaround: on the host, check every dump's checksum and request the whole dump again when it is wrong; the length does not show the fault. The last five bytes are checksum (two 7-bit bytes, high first), count …
+- **SB69** FUNC + UP/DOWN pages only once in the sample browser (Digitakt II) (Digitakt II, OS 1.17; on this device since its first OS as …; open in stock; seen on a unit (not …). Workaround: press FUNC again before each page; without AUTO-PREVIEW the fault should not appear (not tried).
+- **SB70** The USB driver waits for the controller without a limit (Digitakt II, Digitone II, Syntakt, Digitakt mk1) (Digitakt II 1.17, Digitone II 1.12, Syntakt 1.42, Digitakt …; open in stock; on a unit the flush …). Workaround: a mod can limit the waits: use a few ms of a timer, not a number of passes (a million passes may take 40 to 150 ms, estimated), and count each limit that is reached, per wait.
 - **SB35** A Data API card write takes its length from the host and is bounded only by the card's end (Syntakt, OS 1.42 (the same eMMC write and erase code is in …; open in stock). Workaround: a host client must bound the size to the slot; digikit's card guard hooks both entries and refuses a request outside the stock area `[0, 0x180000)` (emulator-tested).
 - **SB47** A project LOAD can report failure while the new project is already live (Syntakt) (Syntakt, OS 1.42; emulator only, with an injected …). Workaround: a mod or tool must not read a LOAD failure as "nothing changed": read the live project's identity separately from the slot index and the stored file.
 - **SB53** MUTE stops sequencer trigs but not live notes (Syntakt) (Syntakt, OS 1.42; seen on a unit; behaviour, not stated …). Workaround: synfact's livemute-st (SETTINGS > LIVE MUTE) drops live note-ons on muted tracks and lets note-offs pass.

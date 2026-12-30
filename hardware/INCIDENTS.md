@@ -3874,6 +3874,54 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {own-findings-1230} (not independently checked)
 - **Rule:** A160
 
+### I391. A unit froze three times around USB (private test builds, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17 with private test builds, 2026-11-14, 11-15 and 11-16, a phone on USB each time
+- **Seen:** once the screen froze and USB was gone, once there was no sound and a computer did not see the unit, once it froze while the phone was plugged and unplugged. No crash record; the log was healthy and then ended. heavylight has seen the freeze on the stock OS too.
+- **Cause:** open. Stock's USB driver waits without a limit in several places (SB70); these waits are the suspects.
+- **Fix:** none proven. A later test build gave up each wait after 1,000,000 passes and counted: on 2026-11-17, in 772 s with 13 connects, 9 bus resets and 3 stops, both flush waits reached the limit at all 3 stops and the two waits of the bus reset once each. The unit did not freeze, the screen hung briefly. So the flush bits do stay set for a long time on a unit; it does not show that stock would wait forever, nor that this caused the three freezes.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` (cause `[?]`) {heavylight-notes-1230} (not independently checked)
+- **Rule:** A132
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I392. A frozen screen was a stopped DSP (private test build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17 with a private test build, 2026-10-29, the sequencer left running
+- **Seen:** everything froze and the sound was a stuck buffer. A read-only probe over USB MIDI still answered: the UI task had waited in a DSP call for 61 s, the DSP had never taken the request (`0x40965b70` still held its length), and its reply no longer changed.
+- **Cause:** the DSP had stopped before that call; why is open. The frozen screen was the consequence, because stock waits for the DSP's answer without a limit.
+- **Fix:** none for the DSP stop. In the emulator a watch gave the semaphore once with the stock routine (`0x4000155c`) after a second of silence from the DSP and refused further calls, and the UI came back.
+- **Status:** the freeze is explained, the DSP stop is open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` / `[emu]` (the watch) {heavylight-notes-1230} (not independently checked)
+- **Rule:** A29
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I393. Two DSP stops in code in L1 bank 2 (private test builds, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17 with private test builds, 2026-11-10
+- **Seen:** two builds stopped after 268 s and 101 s with an illegal-instruction trap, both times in the build's own code in bank 2 (`0x300000` to `0x31ffff`), below the cache. In the second case the instruction in memory was still right and the stacks had room.
+- **Cause:** open. Rule A156 (no code in L1 blocks 1 and 2 while the data caches are on) fits both stops; that is our reading. Stops also happened in builds with nothing in bank 2.
+- **Fix:** the next build had only data in bank 2 and held under the same playing.
+- **Status:** avoided
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` (cause `[?]`) {heavylight-notes-1230} (not independently checked)
+- **Rule:** A156
+- **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
+
+### I394. A constant tone at 1.5 kHz in the USB sound (private test build, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17 with a private test build, December 2026
+- **Seen:** a loud tone at 1.5 kHz and its multiples over USB, even in silence; the unit's own outputs were clean.
+- **Cause:** the build's DSP part wrote status values into words 672 to 676 of its reply. These are samples of the last frame of every block, and 48,000 / 32 = 1,500: a tone at exactly 1.5 kHz means that something is wrong once per block.
+- **Fix:** the overwritten samples are put back before they are sent; the tone was gone.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {own-findings-1230} (not independently checked)
+- **Rule:** A26
+- **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

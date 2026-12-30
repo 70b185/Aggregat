@@ -149,7 +149,7 @@ These figures are from the source and emulator runs, not from a unit. `[emu]`
   - Logical range `0x400-0x19000400`, 400 MiB, allocations rounded to 8 KiB.
   - The ColdFire's allocation records decide admission; no SHARC malloc is involved.
   - In the SHARC's view the pool is a window at DSP byte address `0x8422b9c8 + (offset - 0x400)`, ending at `0x9d22b9c8`. Capicola reserves the top 8 MiB.
-- **Recorder:** the main OS fetches recorder data in chunks of at most `0x800` bytes over **DSPI1** from a service whose physical owner (ColdFire, SHARC DDR or a third part) is not established. Staging buffers are at `0x4fe79340` / `0x4fe7a340`.
+- **Recorder:** the main OS fetches recorder data in chunks of at most `0x800` bytes over **DSPI1** from the SHARC's DDR; until 2026-12-30 the owner of the data was open here, the addresses are under "Notes, locks, parameters and the recorder's audio" below {heavylight-notes-1230}. Staging buffers are at `0x4fe79340` / `0x4fe7a340`.
 - **SHARC side:**
   - Sample-slot table at `0x257810 + slot*0x14`: 1,025 entries, slot `0x400` is the preview.
   - Voices at `0x2412cc + lane*0x1d8`, 32 lanes: `+0` PCM pointer, `+0x188` length, `+0x1b8` active.
@@ -627,6 +627,30 @@ Sections with this source ran on stock OS 1.17 in digikit's emulator (commit 5a3
 - **INT TO MAIN is the byte `0x800047a5`:** 0 off, 1 AUTO, 2 on. `[doc]` (static)
 - **In the SHARC the main mix passes `0x1c21d4` before the master compressor and `0x1c2211` behind it;** `0x1c3160` packs the channels for the computer (short-word addresses). `[emu]`
 - **Where the 206,480 instructions of an idle block go:** voices 109,266 (all 32, silent ones too; filter 19,456, overdrive 17,136, base/width 7,140), master compressor 16,589, reverb 14,562, chorus 14,393, unpacking the parameters 12,672, packing for USB 8,133, delay 5,426. Instructions, not cycles (C10). `[emu]`
+
+## USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) {heavylight-notes-1230}
+*Not independently checked: this section rests on unpublished notes only (heavylight's, and the owner's where the second key stands).*
+
+- **USB interrupts:** vector 209, level 6 (`0x40005e10`) is cable in and out; vector 191, level 5, the frame exchange with the DSP; vector 134, level 4 (`0x40006e9a`), setup, finished transfers, suspend and bus reset. `[doc]` (static)
+- **The USB driver waits without a limit in nine places** (SB70); the two waits for unsent MIDI bytes are described above on this page. `[doc]` (static) {own-findings-1230}
+- **A bus reset does not clear the count of unsent MIDI bytes** (`0x409659dc`; Digitone II 1.11 `0x4058e224`). If it was full, a task that sends MIDI waits until the next connect clears it. `[doc]` (static) / `[emu]` (Digitone II) {own-findings-1230}
+- **A double free that is probably harmless:** if the cable goes while a finished transfer is cleaned up (`0x40007036` to `0x40007082`), a descriptor is freed twice and the free list loops on itself; the next bus reset rebuilds the pool. A unit counted no such case. `[doc]` (static) / `[emu]` {own-findings-1230}
+- **A stopped DSP freezes the UI without an exception screen (I392).** The main processor's commands to the DSP (sample peaks, recorder and others, eleven places) go through `0x400124a0`, which sends and then takes the semaphore `0x40965b84` with `0x4000141a`, a wait with no limit. Only the transfer's own callbacks give it (`0x40012500` without an answer, `0x40012532` with one). The commands share the mutex `0x40965b74`. `[doc]` (static) {own-findings-1230}
+- **The link to the front panel carries about 15,900 bytes a second,** shared with the LEDs: UART8, 156,250 baud nominal (`0x400cca7c`), 158,654 in fact. A changed tile of 8 x 8 pixels costs 10 bytes, a frame one more, so about 52 changed tiles fit in a thirtieth of a second; the whole screen has 128. `[doc]` (static) {own-findings-1230}
+- **The panel sender `0x4000220c` (the same address on the Digitone II, Syntakt `0x40002550`) waits for room in its ring of 4,096 bytes in a loop without a pause** (`0x4000221c` to `0x40002256`). `[doc]` (static) {own-findings-1230}
+- **A page that changed 65 tiles in every frame took the main processor's idle time from 39 % to 0** and the redraws from 30 to about 25 a second; 52 tiles were fine (2026-11-19). Keep moving parts inside as few rows of tiles as you can; canvas y counts from the bottom. `[hw]`
+
+## Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) {heavylight-notes-1230}
+*Not independently checked: this section rests on unpublished notes only (heavylight's, and the owner's where the second key stands).*
+
+- **All notes go through one pair:** on `0x401200f2(track, note, velocity, source, 0, -1, ...)`, off `0x401204ec(track, note, source)`. Source is `0x40` for the unit's own keys, 8 / `0x10` and 2 / 4 for the two MIDI inputs (track channel / AUTO). `[doc]` (static) / `[emu]` {own-findings-1230}
+- **MIDI in:** the table `0x4021e67c` holds one handler a status nibble. The note router is `0x40120770`, for note off `0x4012066e`: notes 0 to 15 play the tracks at their own pitch, 12 to 127 play chromatically; the overlap 12 to 15 seems to depend on the channel. `[doc]` (static)
+- **A pattern's locks:** base = the store behind the sequence object's +44. The row a parameter uses on a track is the signed byte at base + 20,640 + 71 x track + slot, negative for none, at most 80 rows; a step's value is the halfword at base + 2 + 2 x (129 x row + step), `0xffff` for none. Write through the stock calls in [dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md). `[doc]` (static)
+- **Sound slot 70 is a trap:** no parameter uses it and it can hold a lock, but its value in a sound is gone after save and reboot. `[hw]`
+- **The parameter setter `0x4003be06(set, code, value, -, record, notify)` passes a change to the DSP only for a code that belongs to the track's machine.** Several codes share a slot, so the stored value can be right and the sound not follow (compare I364). `[hw]`
+- **Unused words in the main OS:** the generator of random names (`0x40118a1e`) picks from two tables of pointers sorted by length, with running counts at `0x4021d6c0` and `0x4021d710`. Limited to words of up to 9 letters it never reads the rest: 4.8 KB from `0x402b03b4` and 3.3 KB from `0x402b3884`, unchanged in RAM on a unit. `[doc]` (static) / `[hw]` {own-findings-1230}
+- **The recorder's audio lies in the DSP's DDR:** float32, 48 kHz, one channel behind the other, left at DSP byte address `0x82a001c8`, right at `0x836159c8`, at most 66.0 s, ending `0x400` below the sample pool. Its length in frames is the DSP word `0x256a50`, read by `0x400cd832`. Not run. `[doc]` (static)
+- **Calls that reach the recorder's audio:** `0x4001266a` peaks (command 3), `0x4001282e` up to `0x800` bytes as int16 (command 4), `0x4001288a` normalise in place to 0.99 (command 5). A stop goes through `0x400161fe`, the audio is final at `0x40016054`; saving (`0x40022fbe`, `0x40153c70`) reads it in pieces of 2 KB and writes int16. `[doc]` (static)
 
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

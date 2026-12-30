@@ -31,6 +31,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Supplement to the second delivery: 32 more routines on three devices, tempo, step and channel addresses</title>
+    <link href="https://github.com/70b185/Aggregat/commit/a0deb0b66d6eb1bf1d94c89538d7bd3c402cf50b"/>
+    <id>https://70b185.github.io/Aggregat/#commit-a0deb0b66d6e</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-30: Digiwerk 0.7.1, octabam v0.8.1, Bus Comp, I380-I383, Mashverk and Digitakt MCP</title>
     <link href="https://github.com/70b185/Aggregat/commit/093c67f5add36db1be122fa1342a430a779bf7ff"/>
     <id>https://70b185.github.io/Aggregat/#commit-093c67f5add3</id>
@@ -441,13 +448,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-0d66d6dcb011</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
-    <id>https://70b185.github.io/Aggregat/#project-cycles-studio</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Model:Cycles emulator and firmware development environment built on digiemu's ColdFire backend, for your own stock OS 1.13.</summary>
   </entry>
 </feed>

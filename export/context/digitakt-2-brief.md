@@ -114,7 +114,7 @@ Titles only; full text in [AGENT-RULES.md](https://github.com/70b185/Aggregat/bl
 - **A129** When you start another firmware image from a running one, go through stock's soft reset, let stock's own waits finish first, and never let a failed boot leave the +Drive without its sector-0 magic. [hw]
 - **A130** A value a mod adds to a stock field must still read as a stock value wherever stock reads it, and a stock row you reuse may already hold old values in users' projects. [hw]
 - **A131** Before you store a machine control in a stock sound slot, check what stock itself does with that slot. [hw]
-- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [emu] [hw]
+- **A132** Treat every stock wait on a hardware flag as one that may never end, and give your mod a way to notice it. [?] [emu] [hw]
 - **A133** A mod that keeps state per project must reset it on every stock route that replaces the project in RAM, not only on LOAD PROJECT. [doc] [hw]
 - **A134** Before you call a stock routine that another project's notes name, check in the emulator that it does what the name says with the arguments you pass, and read back what it changed. [hw]
 - **A135** Take stock's default values from a fresh project made by the same OS, and gate your table against it byte for byte. [hw]
@@ -183,12 +183,14 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 - **SB65** LIVE RECORDING loses some parameter locks while the track records a held note (Digitakt II) (Digitakt II, OS 1.17; no other device or version checked; open in stock; emulator only, not …). Workaround: none stated.
 - **SB67** MIDI clock and Program Change over USB are dropped while a dump goes out (Digitakt II) (Digitakt II, OS 1.17; no other device or version checked; open in stock; emulator only, not …). Workaround: take the clock from DIN during a dump; there none of 34 clocks was lost.
 - **SB68** A failed card read is reported as a success (Digitakt II) (Digitakt II, OS 1.17; no other device or version checked; open in stock; never seen on a unit; …). Workaround: put a checksum on your own data, and never write a file back only because a read gave nothing (rule A161).
+- **SB69** FUNC + UP/DOWN pages only once in the sample browser (Digitakt II) (Digitakt II, OS 1.17; on this device since its first OS as …; open in stock; seen on a unit (not …). Workaround: press FUNC again before each page; without AUTO-PREVIEW the fault should not appear (not tried).
+- **SB70** The USB driver waits for the controller without a limit (Digitakt II, Digitone II, Syntakt, Digitakt mk1) (Digitakt II 1.17, Digitone II 1.12, Syntakt 1.42, Digitakt …; open in stock; on a unit the flush …). Workaround: a mod can limit the waits: use a few ms of a timer, not a number of passes (a million passes may take 40 to 150 ms, estimated), and count each limit that is reached, per wait.
 - **SB20** Each USB controller reset leaks a timer slot (DT2/DN2, static reading) (Digitakt II OS 1.17, Digitone II OS 1.12; open, unconfirmed). Workaround: do not call the reset path repeatedly from a mod.
 - **SB35** A Data API card write takes its length from the host and is bounded only by the card's end (Syntakt, OS 1.42 (the same eMMC write and erase code is in …; open in stock). Workaround: a host client must bound the size to the slot; digikit's card guard hooks both entries and refuses a request outside the stock area `[0, 0x180000)` (emulator-tested).
 
 ## 5. What went wrong on real units
 
-43 incidents. The 16 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt-2.md](digitakt-2.md); or ask `list_incidents`.
+47 incidents. The 19 that kept a unit from starting, lost work or stopped a unit are listed, worst first. Full text in the full pack [digitakt-2.md](digitakt-2.md); or ask `list_incidents`.
 
 - **I15** [no-boot] A frequency shifter froze the unit at boot. Fix: `.NOCOMPRESS` around nested loops (later a fix in digikit's fork of the assembler); cache write-back before running copied code. With both, it ran on send and master on a unit, 2026-10-30. Fix checked: unit. Rules: A45,A28,A41.
 - **I16** [no-boot] A decoded section 7 over 1 MiB crashed the unit. Fix: keep the decoded section 7 under `0xfffff` bytes. Fix checked: none. Rules: A46.
@@ -206,7 +208,10 @@ Titles only. Full text in the full pack [digitakt-2.md](digitakt-2.md), or ask `
 - **I237** [crash] A conditional SHARC return froze a Digitakt II (Modwerk assembler, Morpha). Fix: the plain form, checked in the emulator; FOLD then passed on the unit with base 948be0c4. Fix checked: unit. Rules: A41.
 - **I334** [crash] NO on an empty MODULES page raised a controller exception (Modwerk Digitakt II development base). Fix: a later base lets NO leave an empty Modwerk menu. Fix checked: emulator. Rules: A83.
 - **I368** [crash] A patch in the loop all voices share silenced every machine and stopped the sequencer (private build, Digitakt II). Fix: patch only inside the replaced machine's own slot (STRETCH, short-word `0x1C6782` to `0x1C686E`, 472 bytes). Fix checked: not-stated. Rules: C4,D11.
-- [audio] 2 more: I333, I373
+- **I391** [crash] A unit froze three times around USB (private test builds, Digitakt II). Fix: none proven. A later test build gave up each wait after 1,000,000 passes and counted: on 2026-11-17, in 772 s with 13 connects, 9 bus resets and 3 stops, both flush waits reached the limit at all 3 … Fix checked: open. Rules: A132.
+- **I392** [crash] A frozen screen was a stopped DSP (private test build, Digitakt II). Fix: none for the DSP stop. In the emulator a watch gave the semaphore once with the stock routine (`0x4000155c`) after a second of silence from the DSP and refused further calls, and the UI came back. Fix checked: open. Rules: A29.
+- **I393** [crash] Two DSP stops in code in L1 bank 2 (private test builds, Digitakt II). Fix: the next build had only data in bank 2 and held under the same playing. Fix checked: unit. Rules: A156.
+- [audio] 3 more: I333, I373, I394
 - [function] 15 more: I23, I53, I70, I80, I93, I94, I106, I114, I150, I265, I351, I363, I364, I372, I384
 - [none] 10 more: I36, I41, I54, I362, I385, I386, I387, I388, I389, I390
 

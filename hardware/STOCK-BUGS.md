@@ -93,6 +93,30 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock; never seen on a unit; the code path was read again in the stock image for this list (not independently checked)
 - **Evidence:** `[doc]` (static) {own-findings-1230}
 
+### SB69. FUNC + UP/DOWN pages only once in the sample browser (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; on this device since its first OS as far as heavylight knows. The Digitakt mk1 keeps paging. The Digitone II 1.12 (`0x40112192`) and the Syntakt 1.42 (`0x400f55da`) have the same setter; whether a browser there clears it was not checked
+- **Area:** sample browser
+- **Symptom:** with FUNC held, the first UP or DOWN moves a page, every later one only a row, until FUNC is pressed again.
+- **Trigger:** AUTO-PREVIEW on (`0x4099d5d1`); every move then plays a preview.
+- **Cause:** paging needs FUNC in the key event and a byte in the view (+`0x1ad`, getter `0x40110814`, setter `0x4011081e`, asked at `0x40029a3a`). The press of FUNC sets the byte (`0x400299b4`), the routine that plays the preview clears it (`0x40026a56`), and FUNC's own repeats do not set it again. The calls were found again in the stock image.
+- **Workaround:** press FUNC again before each page; without AUTO-PREVIEW the fault should not appear (not tried).
+- **Test tip:** with AUTO-PREVIEW off the emulator always paged; switch it on before you test. With the byte kept at 1 it paged on every press.
+- **Found by:** heavylight (private notes, shared 2026-12-30)
+- **Status:** open in stock; seen on a unit (not independently checked)
+- **Evidence:** `[hw]` (symptom) / `[doc]` (static, cause) / `[emu]` {heavylight-notes-1230} {own-findings-1230}
+
+### SB70. The USB driver waits for the controller without a limit (Digitakt II, Digitone II, Syntakt, Digitakt mk1)
+- **Device and OS:** Digitakt II 1.17, Digitone II 1.12, Syntakt 1.42, Digitakt mk1 1.54 (the same instructions in all four stock images)
+- **Area:** USB: cable out, suspend, bus reset, change of USB CONFIG
+- **Symptom:** none proven. If a wait hangs at interrupt level 6 (cable out), everything should stop at once, sound too; at level 4 or in a task the sound goes on and screen and keys are dead. Neither leaves an exception screen. Three freezes of a unit around USB fit (I391).
+- **Trigger:** the controller or its PHY does not answer. The stop routine (`0x40005dcc`) clears the run bit first and flushes after that, which may be why a flush stays open.
+- **Cause:** loops with no way out. ENDPTFLUSH for EP1 OUT and IN: DT2 and DN2 `0x40004394`, `0x400043a0`, Syntakt `0x40004680`, `0x4000468c`, Digitakt mk1 `0x400045f0`, `0x400045fc`. ENDPTPRIME and ENDPTFLUSH at a bus reset: DT2 and DN2 `0x40006dda`, `0x40006dea`, Syntakt `0x400070c6`, `0x400070d6`, Digitakt mk1 `0x40006f84`, `0x40006f94`. The controller's reset bit: DT2 and DN2 `0x40006b6c`, `0x40006e1e`, `0x40007114`, Syntakt `0x40006e58`, `0x4000710a`, `0x40007400`, Digitakt mk1 `0x40006fc8`, `0x400072be`. A transfer descriptor to become idle: DT2 and DN2 `0x400056ec`, `0x40005792`, Syntakt `0x400059d8`, `0x40005a7e`, Digitakt mk1 `0x40005948`, `0x400059ee`.
+- **Workaround:** a mod can limit the waits: use a few ms of a timer, not a number of passes (a million passes may take 40 to 150 ms, estimated), and count each limit that is reached, per wait.
+- **Test tip:** plug and unplug, suspend and reset USB many times, with a phone too, and read the counters.
+- **Found by:** heavylight (private notes, shared 2026-12-30); 70b185 for the other three devices
+- **Status:** open in stock; on a unit the flush waits did last a million passes (I391) (not independently checked)
+- **Evidence:** `[doc]` (static) / `[hw]` (the counts) {heavylight-notes-1230} {own-findings-1230}
+
 ## Digitone II
 
 ### SB1. eMMC TRIM fails with TRIM ERROR on a busy card

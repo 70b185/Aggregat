@@ -17,12 +17,12 @@ As of 2026-12-30: 221 entries in the mods list (without unreachable repos, unver
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [digikit](../p/digikit/) (`digikit`) | 78 | version |
+| [digikit](../p/digikit/) (`digikit`) | 79 | version |
 | [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 75 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 40 | base OS, install, licence |
-| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 38 | install |
+| [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 39 | install |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 35 | install |
@@ -67,6 +67,7 @@ As of 2026-12-30: 221 entries in the mods list (without unreachable repos, unver
 | [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | version, licence |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
+| [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 3 | version |
 | [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |
 | [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 3 | version |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
@@ -75,7 +76,6 @@ As of 2026-12-30: 221 entries in the mods list (without unreachable repos, unver
 | [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 3 | install |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
-| [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 2 | version |
 | [DigiHalo](../p/digihalo/) (`digihalo`) | 2 | version |
 | [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
 | [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |

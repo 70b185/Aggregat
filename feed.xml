@@ -31,6 +31,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Digitakt II: how stock reads the retrig LEN table</title>
+    <link href="https://github.com/70b185/Aggregat/commit/bd5b41708a476eda7a2c58fa9d5ae471a8f0cb7d"/>
+    <id>https://70b185.github.io/Aggregat/#commit-bd5b41708a47</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Supplement to the second delivery: 32 more routines on three devices, tempo, step and channel addresses</title>
     <link href="https://github.com/70b185/Aggregat/commit/a0deb0b66d6eb1bf1d94c89538d7bd3c402cf50b"/>
     <id>https://70b185.github.io/Aggregat/#commit-a0deb0b66d6e</id>
@@ -441,12 +448,5 @@
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="project"/>
     <summary>A Linux tool that plays songs written as text files on an original Digitone over MIDI and records the result.</summary>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-19</title>
-    <link href="https://github.com/70b185/Aggregat/commit/957e681d0632573e8266829a44a53dba6e6cfd85"/>
-    <id>https://70b185.github.io/Aggregat/#commit-957e681d0632</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="update"/>
   </entry>
 </feed>

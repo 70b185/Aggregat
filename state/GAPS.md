@@ -17,7 +17,7 @@ As of 2026-12-30: 221 entries in the mods list (without unreachable repos, unver
 
 | Entry | Stars | Missing |
 |---|---|---|
-| [digikit](../p/digikit/) (`digikit`) | 77 | version |
+| [digikit](../p/digikit/) (`digikit`) | 78 | version |
 | [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 75 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 54 | install |

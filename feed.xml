@@ -38,6 +38,20 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Reword the source note of the read-only SysEx probe</title>
+    <link href="https://github.com/70b185/Aggregat/commit/78a9b5f15ec68b26148912589648094222d275e5"/>
+    <id>https://70b185.github.io/Aggregat/#commit-78a9b5f15ec6</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Findings shared by heavylight and the points held back so far: SB69, SB70, I391-I394</title>
+    <link href="https://github.com/70b185/Aggregat/commit/1aa2bde5146e79778f601062cd5ca3ae6403c7a2"/>
+    <id>https://70b185.github.io/Aggregat/#commit-1aa2bde5146e</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2026-12-30: Digiwerk 0.7.1, octabam v0.8.1, Bus Comp, I380-I383, Mashverk and Digitakt MCP</title>
     <link href="https://github.com/70b185/Aggregat/commit/093c67f5add36db1be122fa1342a430a779bf7ff"/>
     <id>https://70b185.github.io/Aggregat/#commit-093c67f5add3</id>
@@ -432,20 +446,6 @@
     <title>Daily update 2026-12-19</title>
     <link href="https://github.com/70b185/Aggregat/commit/957e681d0632573e8266829a44a53dba6e6cfd85"/>
     <id>https://70b185.github.io/Aggregat/#commit-957e681d0632</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Liveness check: let --update set `checked`, fix the false alarm</title>
-    <link href="https://github.com/70b185/Aggregat/commit/8423bb77eaed338985b8e143cb3bf87f5ae1da3f"/>
-    <id>https://70b185.github.io/Aggregat/#commit-8423bb77eaed</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Fold overtone v2.1</title>
-    <link href="https://github.com/70b185/Aggregat/commit/0d66d6dcb011bfa7589fde21ed8a58e601db94ef"/>
-    <id>https://70b185.github.io/Aggregat/#commit-0d66d6dcb011</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="update"/>
   </entry>

@@ -204,7 +204,7 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (1102 addresses)
+## Digitakt II (1108 addresses)
 
 | Address | Facts |
 |---|---|
@@ -488,6 +488,9 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x4002db6e` | [doc] [dt2-dn2-st-routines.md:15](../hardware/common/dt2-dn2-st-routines.md#L15) Live controllers and MIDI input |
 | `0x4002dd60` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
 | `0x4002dff4` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
+| `0x4002e340` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
+| `0x4002e436` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
+| `0x4002e4f2` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x4002e902` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4002e90c` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x4002e912` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
@@ -739,6 +742,7 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x400d94b8` | [doc] [dt2-dn2-st-routines.md:21](../hardware/common/dt2-dn2-st-routines.md#L21) Live controllers and MIDI input<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x400d9508` | [doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x400d983a` | [doc] [digitakt-2.md:583](../hardware/devices/digitakt-2.md#L583) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
+| `0x400d994e` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x400d998a` | [doc] [digitakt-2.md:583](../hardware/devices/digitakt-2.md#L583) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x400d9a6e` | [doc] [digitakt-2.md:583](../hardware/devices/digitakt-2.md#L583) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x400d9abc` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
@@ -878,6 +882,7 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x4012ca74` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4012ca82` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4012ca8a` | [doc] [digitakt-2.md:201](../hardware/devices/digitakt-2.md#L201) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
+| `0x4012ce66` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x4012d382` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4012d5ba` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4012d78e` | [doc] [digitakt-2.md:246](../hardware/devices/digitakt-2.md#L246) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -963,7 +968,8 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x401dbc6c` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401dbcf4` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401eda30` | [hw] [digitakt-2.md:369](../hardware/devices/digitakt-2.md#L369) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25)<br>[doc] [digitakt-2.md:334](../hardware/devices/digitakt-2.md#L334) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x401f07a8` | [doc] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
+| `0x401f07a8` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
+| `0x401f07ac` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x401f1b84` | [doc] [dt2-dn2-st-routines.md:85](../hardware/common/dt2-dn2-st-routines.md#L85) Pages and drawing |
 | `0x401f2ec8` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401f2f50` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |

@@ -445,5 +445,12 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **L1 `0x2e6fdc`-`0x2ec000` was all zero on a running unit for 20 s** and is named nowhere in the stock code, per the project. `[hw]`
 - **+Drive sectors `0x8c0000` to `0x2e19fff` (about 20 GB) are written by no stock path**, formatting and factory reset included, per the project; Digiwerk keeps its samples there. `[doc]`
 
+## Bend and the sound record next to the Digitakt II (DN2 1.12, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **The machine decides which word a pitch bend moves:** 25 and 31 on WAVETONE, 25 on FM DRUM and SWARMER. On FM TONE word 25 is the algorithm, so no word that can be locked exists for it. `[doc]` (static) / `[emu]`
+- **Fields of the sound record lie `0x3c` bytes behind those of the Digitakt II:** filter type `0xdf` (DT2 `0xa3`), bend depth `0xe4` (`0xa8`), legato `0x146` (`0x10a`). `[doc]` (static)
+- **Addresses of the same routines on DT2, DN2 and Syntakt:** [dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md). A dump over USB can very likely come out wrong here too (SB61). `[doc]` (static)
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

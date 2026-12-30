@@ -188,3 +188,11 @@ From Modwerk's playhead research; never checked on a unit.
 ## Pattern dumps captured from a unit (OS 1.52, digi-roll, 2026-12) {digi-roll-1229}
 - **The Digitakt mk1 reports product id 12 and dump family `0x0a`; a pattern payload is 27,648 bytes,** requested with `0x60` and answered with `0x50`. `[hw]`
 - **Single trig edits on track 1 step 1 change these payload bytes:** velocity at 196 (`ff`->`33`), pitch at 132 (`ff`->`3e`), length at 260 (`ff`->`1c`), microtiming at 324 (`00`->`01`). An earlier report of the trig word at bytes 4 and 5 was not confirmed by the new capture. `[hw]` (bytes) / `[?]` (meaning)
+
+## Trig keys, MIDI input and an unused jump (OS 1.54, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **Auto channel is at `0x4197c6fc`; the tracks' channels follow.** A track's parameter object comes from `0x4000d19c(project + 0xec, track)`, its class is `0x4017ee58`. `[emu]` (digiemu)
+- **A trig key plays and records a note through `0x40028b44(object, track, note, velocity, x)`** and ends it through `0x40028bfe(object, track, note)`. `[emu]` (digiemu)
+- **The MIDI task picks its handler at `0x400d4954` for DIN and at `0x400d49be` for USB.** `[emu]` (digiemu)
+- **Stock holds a finished but unused pattern change at the next step,** as on the Digitakt II: `0x40070492`, flag `0x4199ecfc` ([dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md)). A dump over USB can very likely come out wrong here too (SB61). `[doc]` (static)

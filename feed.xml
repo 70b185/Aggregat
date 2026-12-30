@@ -24,6 +24,27 @@
     <summary>An MCP server that lets an AI assistant read and prepare Digitakt patterns, samples and sets over USB MIDI.</summary>
   </entry>
   <entry>
+    <title>Second delivery of private findings (own-findings-1230): sequencer, pattern RAM, MIDI, +Drive, routine table; SB61 cause, SB64-SB68, I384-I390, A160-A162</title>
+    <link href="https://github.com/70b185/Aggregat/commit/d1983d89d549ae8ed69041edf71c8ca1ce3dc7fa"/>
+    <id>https://70b185.github.io/Aggregat/#commit-d1983d89d549</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Supplement to the second delivery: 32 more routines on three devices, tempo, step and channel addresses</title>
+    <link href="https://github.com/70b185/Aggregat/commit/a0deb0b66d6eb1bf1d94c89538d7bd3c402cf50b"/>
+    <id>https://70b185.github.io/Aggregat/#commit-a0deb0b66d6e</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
+    <title>Daily update 2026-12-30: Digiwerk 0.7.1, octabam v0.8.1, Bus Comp, I380-I383, Mashverk and Digitakt MCP</title>
+    <link href="https://github.com/70b185/Aggregat/commit/093c67f5add36db1be122fa1342a430a779bf7ff"/>
+    <id>https://70b185.github.io/Aggregat/#commit-093c67f5add3</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: libdigitone (Library, Digitone)</title>
     <link href="https://70b185.github.io/Aggregat/?p=libdigitone"/>
     <id>https://70b185.github.io/Aggregat/#project-libdigitone</id>
@@ -427,28 +448,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-0d66d6dcb011</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: Cycles Studio (Emulator, Model:Cycles)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=cycles-studio"/>
-    <id>https://70b185.github.io/Aggregat/#project-cycles-studio</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Model:Cycles emulator and firmware development environment built on digiemu's ColdFire backend, for your own stock OS 1.13.</summary>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-18</title>
-    <link href="https://github.com/70b185/Aggregat/commit/f3b9f603ef3e28689f15cfcadc69d7f795039838"/>
-    <id>https://70b185.github.io/Aggregat/#commit-f3b9f603ef3e</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: TPFM (Sidecar percussion voice) (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=tpfm-sidecar"/>
-    <id>https://70b185.github.io/Aggregat/#project-tpfm-sidecar</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>TPFM, a two-oscillator percussion voice for the Sidecar expander beside the Analog Rytm MKII.</summary>
   </entry>
 </feed>

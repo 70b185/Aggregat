@@ -2,7 +2,7 @@
 
 An address table for ports: DT2 1.17, DN2 1.12 and Syntakt 1.42 only (rule C1). The Digitone II column was found by comparing code with the addresses masked, and "new project" is a weak match there. A \* marks a Syntakt routine whose body differs: it was found by its callers and used in an emulator. "Not known" means that the report gives no address. Private builds that use these addresses ran in digikit's emulator on each device, none on a Digitone II or Syntakt unit. Source: {own-findings-1230}.
 
-On 2026-12-30 we looked every address up in the three stock images: the routines start with matching code, and every RAM address is named in its image. What the names say was not checked again for each one. *(not independently checked)*
+On 2026-12-30 we looked every address up in the three stock images: the routines start with matching code, and every RAM address is named in its image. What the names say was not checked again for each one. LIVE RECORDING is only true while the sequencer plays (it asks `0x400d688a` first). *(not independently checked)*
 
 ## Live controllers and MIDI input
 - **MIDI handler: CC:** DT2 `0x4011f5c4`, DN2 `0x40120f38`, Syntakt `0x40104258`\*. `[doc]` (static)
@@ -19,6 +19,15 @@ On 2026-12-30 we looked every address up in the three stock images: the routines
 - **Word a track: bend:** DT2 `0x8000f0c0`, DN2 `0x8000de40`, Syntakt `0x80004746`. `[doc]` (static)
 - **Bend as shown on the page:** DT2 `0x4099cb70`, DN2 `0x405cde64`, Syntakt `0x4060d3dc`. `[doc]` (static)
 - **Adds depth x source to the destinations of one source:** DT2 `0x400d94b8`, DN2 `0x400db340`, Syntakt `0x40097b24`. `[doc]` (static)
+- **MIDI: table of handlers:** DT2 `0x4021e67c`, DN2 `0x40208048`, Syntakt not known. `[doc]` (static)
+- **MIDI handler: note off:** DT2 `0x40120920`, DN2 `0x40121d8e`, Syntakt `0x401055ea`. `[doc]` (static)
+- **MIDI handler: note on:** DT2 `0x40120944`, DN2 `0x401222ea`, Syntakt `0x4010560e`. `[doc]` (static)
+- **MIDI channels of the tracks (longs):** DT2 `0x42936876`, DN2 `0x42432abd`, Syntakt `0x41b9e2ec`\*. `[doc]` (static)
+- **RECEIVE NOTES switch:** DT2 `0x429368ee`, DN2 `0x42432b35`, Syntakt `0x41b9e354`. `[doc]` (static)
+- **Note on for a track:** DT2 `0x401200f2`, DN2 `0x40121db2` (a weak match by its code, but the call of the unit's own keys goes there), Syntakt `0x40104dc6`\*. `[doc]` (static)
+- **Note off for a track:** DT2 `0x401204ec`, DN2 `0x40121b0a`, Syntakt `0x401051f0`. `[doc]` (static)
+- **The unit's own keys: call of note on:** DT2 `0x4005c660`, DN2 `0x4005771c`, Syntakt `0x4002d3ae`. `[doc]` (static)
+- **The unit's own keys: call of note off:** DT2 `0x4005c712`, DN2 `0x400577ce`, Syntakt `0x4002d460`. `[doc]` (static)
 
 ## Tracks, trigs, locks and parameters
 - **Parameter to lock number:** DT2 `0x400da03c`, DN2 `0x400dbe28`, Syntakt `0x400a5cc2`. `[doc]` (static)
@@ -31,6 +40,17 @@ On 2026-12-30 we looked every address up in the three stock images: the routines
 - **Reads a lock:** DT2 `0x40053c7a`, DN2 `0x4004eaa4`, Syntakt `0x4002740c`. `[doc]` (static)
 - **Pointer to the state of recording and held steps:** DT2 `0x44f370c0`, DN2 `0x446488c8`, Syntakt `0x444e23ec`. `[doc]` (static)
 - **Marks a held step as used:** DT2 `0x4005ab18`, DN2 `0x40055bc4`, Syntakt `0x400c2de0`. `[doc]` (static)
+- **The track that is shown:** DT2 `0x4004abb8`, DN2 `0x40046bfe`, Syntakt `0x4001ff74`. `[doc]` (static)
+- **Type of a track:** DT2 `0x40036266`, DN2 `0x4003134e`, Syntakt `0x4000f692`\*. `[doc]` (static)
+- **A track's parameter set:** DT2 `0x40036216`, DN2 `0x400312fe`, Syntakt `0x4000f5f2`\*. `[doc]` (static)
+- **Length of a track:** DT2 `0x40054a6c`, DN2 `0x4004f896`, Syntakt `0x40027f3a`. `[doc]` (static)
+- **Does a step have a trig:** DT2 `0x400542ca`, DN2 `0x4004f0f4`, Syntakt `0x4002787c`. `[doc]` (static)
+- **Does a step have a lock trig:** DT2 `0x40054326`, DN2 `0x4004f150`, Syntakt `0x400278d8`. `[doc]` (static)
+- **Write a lock:** DT2 `0x40054ad4`, DN2 `0x4004f8fe`, Syntakt `0x40027fa2`. `[doc]` (static)
+- **Clear a lock:** DT2 `0x40054b1a`, DN2 `0x4004f944`, Syntakt `0x40027fe8`. `[doc]` (static)
+- **The recorder's state object:** DT2 `0x401998c0`, DN2 `0x4018b2a4`, Syntakt `0x4016ea6e`. `[doc]` (static)
+- **Is LIVE RECORDING on:** DT2 `0x4005ad40`, DN2 `0x40055dec`, Syntakt not known. `[doc]` (static)
+- **Is GRID RECORDING on:** DT2 `0x4005ac1e`, DN2 `0x40055cca`, Syntakt not known. `[doc]` (static)
 
 ## Clock and transport
 - **Transport, first word:** DT2 `0x43164f94`, DN2 `0x42c5b918`, Syntakt `0x43bd83bc`. `[doc]` (static)
@@ -54,6 +74,10 @@ On 2026-12-30 we looked every address up in the three stock images: the routines
 - **Undo of paste and clear:** DT2 `0x400442f0`, DN2 `0x40040702`, Syntakt `0x4001ad70`. `[doc]` (static)
 - **Clear track:** DT2 `0x40057ff0`, DN2 `0x40053474`, Syntakt `0x4002bfb6`. `[doc]` (static)
 - **Undo of clear track:** DT2 `0x400573a0`, DN2 `0x40052824`, Syntakt `0x4002aede`. `[doc]` (static)
+- **The current pattern:** DT2 `0x400428ea`, DN2 `0x4003efa8`, Syntakt `0x40019000`. `[doc]` (static)
+- **A track in the current pattern:** DT2 `0x4003f304`, DN2 `0x4003b2ea`, Syntakt `0x40015fae`. `[doc]` (static)
+- **The pattern object:** DT2 `0x4019995c`, DN2 `0x4018ad00`, Syntakt `0x4016eb0a`. `[doc]` (static)
+- **The current pattern's number:** DT2 `0x400f55e8`, DN2 `0x400f6fc4`, Syntakt `0x400c2154`. `[doc]` (static)
 
 ## Pages and drawing
 - **Root object of the UI:** DT2 `0x44f37098`, DN2 `0x44648900`, Syntakt `0x444e2334`. `[doc]` (static)
@@ -69,6 +93,14 @@ On 2026-12-30 we looked every address up in the three stock images: the routines
 - **Draws the page title (a place inside the routine):** DT2 `0x40069696`, DN2 `0x40063f92`, Syntakt `0x40037e0c`. `[doc]` (static)
 - **Draws text:** DT2 `0x40113dc8`, DN2 `0x4011573c`, Syntakt `0x400f8bd0`. `[doc]` (static)
 - **Inverts a rectangle:** DT2 `0x401132c0`, DN2 `0x40114c34`, Syntakt `0x400f80c8`. `[doc]` (static)
+- **Class of the last view that is always there:** DT2 `0x40216f14`, DN2 `0x402008e8`, Syntakt `0x402374f0`. `[doc]` (static)
+- **Page dots:** DT2 `0x4006b02e`, DN2 `0x4006598a`, Syntakt `0x4003a1c2`. `[doc]` (static)
+- **Draw: fill:** DT2 `0x401131ae`, DN2 `0x40114b22`, Syntakt `0x400f7fb6`. `[doc]` (static)
+- **Draw: frame:** DT2 `0x40112e7c`, DN2 `0x401147f0`, Syntakt `0x400f7c84`. `[doc]` (static)
+- **File: open:** DT2 `0x40158902`, DN2 not known, Syntakt not known. `[doc]` (static)
+- **File: read:** DT2 `0x4015860a`, DN2 not known, Syntakt not known. `[doc]` (static)
+- **File: write:** DT2 `0x4015866a`, DN2 not known, Syntakt not known. `[doc]` (static)
+- **File: close:** DT2 `0x401588c0`, DN2 not known, Syntakt not known. `[doc]` (static)
 
 ## The unused "jump at the next step"
 - **The unused path for a pattern change at the next step** ([digitakt-2.md](../devices/digitakt-2.md)) starts at DT2 `0x400d7c70` (flag `0x431650e0`), DN2 `0x400d9abc` (`0x42c5ba64`), Syntakt `0x4008ca5a` (`0x43bd84e0`) and Digitakt mk1 1.54 `0x40070492` (`0x4199ecfc`). Each image names its flag exactly twice, in the test and in the clear, so stock never starts it. Tried on the DT2 only, in an emulator. `[doc]` (static)

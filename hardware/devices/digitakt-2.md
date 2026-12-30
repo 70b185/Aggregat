@@ -547,6 +547,8 @@ Sections with this source ran on stock OS 1.17 in digikit's emulator (commit 5a3
 - **The queued pattern is the long at `0x4293683a` (0 to 127), set at once.** Panel keys and Program Change both fill the queue at one place, `0x400d776c`. `[emu]` / `[doc]` (static)
 - **Tempo changes at the start of the new pattern;** the OS's own tempo word follows one clock after the sound. `0x4096683c` is 1 for the pattern's tempo and 0 for the global one. `[emu]`
 - **After a pause inside a step the step is counted at once,** and not a second time at its end. `[emu]`
+- **Tempo in use is at `0x402b67fc` (BPM x 120), the step in the pattern at `0x43164f98`,** which is already 0 one step before a change is heard; the step of a track is the byte `0x43165000` + track. `[emu]`
+- **MIDI channels (longs, -1 = none):** AUTO `0x42936872`, tracks from `0x42936876`, FX `0x429368b6`. `[emu]`
 - **MIDI CONFIG switches in RAM (longs):** CLOCK SEND `0x429368da`, TRANSPORT SEND `0x429368e2`, PROG CH SEND `0x429368ea`, CLOCK RECEIVE `0x429368d6`, TRANSPORT RECEIVE `0x429368de`. `0x402b6800` reads 3 with an external clock. `[emu]`
 - **The next trig of a track is queued one step ahead,** with condition, probability, FILL, micro timing, swing and locks already settled. The calls are `0x400d8200` (audio) and `0x400d821a` (MIDI), and both go on at `0x400d821e`; the answer 0 means no trig or a failed condition. At 120 BPM the lead is 125 ms at 1x, 62 ms at 2x and 5 ms at micro timing -23. `[emu]`
 - **The first step after PLAY or a pause comes from 16 events prepared while the sequencer stands,** at `0x44f37c94` + 108 x track; second long 0 = does not play. Code that watches only vector 121 misses them. `[emu]`
@@ -596,6 +598,7 @@ Sections with this source ran on stock OS 1.17 in digikit's emulator (commit 5a3
 *Not independently checked: this section rests on the owner's unpublished notes only.*
 
 - **The stock USB MIDI sender drops messages without a word** when none of its 32 descriptors is free (all USB MIDI shares them), while a dump goes out (SB67), and when the computer has not read for 50 ms. A mod that sends values has to keep them and send them again (I385). `[emu]`
+- **`0x409659d8` is 1 while the computer reads USB MIDI;** a timer callback (`0x400042ba`) clears it after 50 ms. Do not send from an interrupt while it is 0. `[doc]` (static) / `[emu]`
 - **The MIDI input task hands the UI task one event for every track a message reaches, and there are 16 places.** One fader that reaches eight tracks fills them with two messages. `[emu]`
 - **A MIDI track sends a parameter's base value again at the next trig without a lock,** but only for a value that is locked somewhere in the pattern. `[emu]`
 - **Mute by CC 94 (global) and CC 110 (pattern):** 0 is on, every other value is mute. `[emu]`

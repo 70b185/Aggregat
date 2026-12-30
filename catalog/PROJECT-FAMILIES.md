@@ -2,7 +2,7 @@
 
 # Project families
 
-Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-29. Edit the `relations:` field in `data/projects.yml`.
+Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-30. Edit the `relations:` field in `data/projects.yml`.
 
 | Relation | Meaning |
 |---|---|
@@ -54,6 +54,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **elektron-firmware-tool** (mischa85) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/mischa85/elektron-firmware-tool)
 - **elektron-model-tweaks** (drumkilla) - builds on **elektron-firmware-tool** (README: building scripts are based on elektron-firmware-tool); builds on **ms-multi-output** (README: based on ms-multi-output by Scott Metoyer). [repo](https://github.com/drumkilla/elektron-model-tweaks)
 - **GLIDE (Digitakt)** (ClaidArremer) - builds on **DIGISEQ (Digitakt)** (README: built and tested with the seq-events copy in digitakt-digiseq). [repo](https://github.com/ClaidArremer/digitakt-glide)
+- **Mashverk (Digitone II)** (Eshansky) - builds on **DN2 mk2 Mod (dn2mk2-firmware)** (README: an independent modification of DN2 mk2 mod by De-Pattern, from v1.09 LINK). [repo](https://github.com/Eshansky/Mashverk---Digitone-2-custom-firmware)
 - **Modded Cycles Techno Edition** (mbreilly (m_reilly)) - builds on **Modded Cycles** (README credits: build toolchain, per-track filter, machine list, MACRO and ACID ports); bundles **model909** (README credits: the 909 kick, toms, rim and clap from DMDaudio/model909); bundles **elektron-model-tweaks** (README credits: scrolling names and the mtlib toolkit); builds on **ms-multi-output** (README credits: the original 6-channel USB audio mod). [repo](https://github.com/mbreilly/Modded_cycles_techno_edition)
 - **Model-TG** (TinyGregAudio) - bundles **elektron-model-tweaks** (README: includes drumkilla's tweaks (latching mute, trig preview)). [repo](https://github.com/TinyGregAudio/Model-TG)
 - **model27** (durchgemacht, 18nelli18) - fork of **Modded Cycles** (own README: beta fork of Modded Cycles 1.55); bundles **elektron-model-tweaks** (README: includes drumkilla's tweaks (latching mute, trig preview)); bundles **Control All Config** (README: Modded-Cycles 1.55 plus the Control All Config mod); bundles **Cycles One-Shot** (README: the SAMPLE machine of Cycles One-Shot). [repo](https://github.com/durchgemacht/model27)
@@ -167,6 +168,13 @@ Devices: Digitakt II. [repo](https://github.com/tnecul/dt2-advanced-sequencer)
 - **Digitakt II advanced-sequencer patcher (EN9T)** (tnecul) - linked to **Advanced Sequencer (Digitakt II)** through another member of this family. [repo](https://github.com/tnecul/dt2-advanced-sequencer-patcher)
 - **dt2-base-expander (BASE-XPAND)** (tnecul) - same project as **Advanced Sequencer (Digitakt II)** (README: split out of Advanced Sequencer 0.2.6, same author). [repo](https://github.com/tnecul/dt2-base-expander)
 
+## digitakt-midi-mcp (feamster)
+
+Devices: Digitakt II. [repo](https://github.com/feamster/digitakt-midi-mcp)
+
+- **Digitakt MCP** (antown) - builds on **digitakt-digitone-mcp** (THIRD_PARTY_NOTICES.md: Jamie Dubs, Digitakt + Digitone MCP, MIT). [repo](https://github.com/antown/digitakt-mcp)
+- **digitakt-digitone-mcp** (jamiew) - builds on **digitakt-midi-mcp** (README: the project this one grew out of). [repo](https://github.com/jamiew/digitakt-digitone-mcp)
+
 ## elk-herd (mzero)
 
 Devices: Digitakt (MKI), Digitakt II. [repo](https://github.com/mzero/elk-herd)
@@ -219,12 +227,6 @@ Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitone II. [repo](htt
 
 - **analoghealth** (Iced-Cream) - port of **digihealth** (README: irpina's digihealth for the Digitakt mk1, ported to the Rytm MKII and Analog Four MKII). [repo](https://github.com/Iced-Cream/analoghealth)
 
-## digitakt-midi-mcp (feamster)
-
-Devices: Digitakt II. [repo](https://github.com/feamster/digitakt-midi-mcp)
-
-- **digitakt-digitone-mcp** (jamiew) - builds on **digitakt-midi-mcp** (README: the project this one grew out of). [repo](https://github.com/jamiew/digitakt-digitone-mcp)
-
 ## DIRECT JUMP (Digitakt) (ClaidArremer)
 
 Devices: Digitakt (MKI). [repo](https://github.com/ClaidArremer/digitakt-directjump)
@@ -273,7 +275,7 @@ Drawn by GitHub from the lineage relations (fork, copy, port, variant, builds on
 
 <!-- relation-graph:start - generated by scripts/build.py from data/projects.yml, do not edit by hand -->
 
-161 entries with 180 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
+163 entries with 183 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
 
 ```mermaid
 flowchart LR
@@ -295,6 +297,7 @@ flowchart LR
     n_dt2_advanced_sequencer_patcher["Digitakt II advanced-sequencer patcher<br/>GPL-2.0-or-later"]:::copyleft
     n_digitakt_ii_research["Digitakt II Sample Editing Pack, QoL an…<br/>MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit); qol/ (QoL runtime and builder) AGPL-3.0-or-later with digikit's NOTICE"]:::copyleft
     n_digitakt_sidecar_pi["Digitakt integrated sidecar<br/>not stated"]:::none
+    n_digitakt_mcp["Digitakt MCP<br/>MIT"]:::permissive
     n_digitakt_pattern_editor_juce["Digitakt Pattern Editor (JUCE)<br/>BSD-2-Clause"]:::permissive
     n_digitakt_midi_mcp["digitakt-midi-mcp<br/>not recorded"]:::none
     n_digitakt_reorder["digitakt-reorder<br/>MIT"]:::permissive
@@ -333,6 +336,7 @@ flowchart LR
     n_dn2_wishes["DN2 WISHES<br/>AGPL-3.0"]:::copyleft
     n_dn2_firmware_explore["dn2_firmware_explore<br/>AGPL-3.0-or-later"]:::copyleft
     n_gestalt_digitone["GESTALT (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
+    n_mashverk["Mashverk (Digitone II)<br/>AGPL-3.0-or-later"]:::copyleft
     n_mnm_fx_routing_dn2["Monomachine FX and routing for Digitone…<br/>AGPL-3.0"]:::copyleft
     n_overtone["Overtone<br/>AGPL-3.0-or-later"]:::copyleft
     n_pump_digitone["PUMP (Digitone)<br/>GPL"]:::copyleft
@@ -544,8 +548,14 @@ flowchart LR
   %% evidence: README: based on the Overbridge USB reverse engineering in dtdump
   n_dn2mk2 -- "builds on" --> n_dn2_firmware_explore
   %% evidence: docs/CHANGES-FROM-UPSTREAM: forked dnfw at 8c40698
+  n_mashverk -- "builds on" --> n_dn2mk2
+  %% evidence: README: an independent modification of DN2 mk2 mod by De-Pattern, from v1.09 LINK
   n_digi_roll_studio -- "vendors code from" --> n_elk_herd
   %% evidence: catalogue notes: protocol code ported from elk-herd
+  n_digitakt_mcp -- "builds on" --> n_digitakt_digitone_mcp
+  %% evidence: THIRD_PARTY_NOTICES.md: Jamie Dubs, Digitakt + Digitone MCP, MIT
+  n_digitakt_mcp -- "vendors code from" --> n_elk_herd
+  %% evidence: repo: LICENSE.elk-herd
   n_chopshop -- "vendors code from" --> n_elektron_firmware_tool
   %% evidence: README: built on elektron-firmware-tool compiled to WebAssembly
   n_chopshop -- "builds on" --> n_rytm1_mods

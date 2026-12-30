@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-29, research snapshot `669ac47d6731`.
+Data checked 2026-12-30, research snapshot `669ac47d6731`.
 
 ## Digitakt (MKI) (179 addresses)
 
@@ -958,7 +958,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0xfc0b0170` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[untagged] [digitakt-2-sharc-measured.md:51](../hardware/devices/digitakt-2-sharc-measured.md#L51) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 
-## Digitone (MKI) / Digitone Keys (84 addresses)
+## Digitone (MKI) / Digitone Keys (87 addresses)
 
 | Address | Facts |
 |---|---|
@@ -966,6 +966,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x0008c000` | [untagged] [digitone.md:45](../hardware/devices/digitone.md#L45) Caches at startup (digitone-arp-mod, OS 1.44, emulator trace and the NXP manual) |
 | `0x00140000` | [doc] [digitone.md:133](../hardware/devices/digitone.md#L133) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0x00180000` | [doc] [hw] [digitone.md:98](../hardware/devices/digitone.md#L98) telos store on the +Drive (elekloader telos 0.2, OS 1.43/1.44) |
+| `0x002a7514` | [hw] [digitone.md:209](../hardware/devices/digitone.md#L209) Project copy in RAM (Drum Mode 0.12, 2026-12-29) |
 | `0x00380000` | [doc] [hw] [digitone.md:98](../hardware/devices/digitone.md#L98) telos store on the +Drive (elekloader telos 0.2, OS 1.43/1.44) |
 | `0x003a4000` | [doc] [hw] [digitone.md:98](../hardware/devices/digitone.md#L98) telos store on the +Drive (elekloader telos 0.2, OS 1.43/1.44) |
 | `0x02000000` | [doc] [firmware-container.md:93](../hardware/common/firmware-container.md#L93) ELE3 container in detail (dnfw `docs/ele3-format.md`, read 2026-10-31) |
@@ -1022,6 +1023,8 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x40200000` | [doc] [memory-maps.md:94](../hardware/common/memory-maps.md#L94) Details per device |
 | `0x4028e000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device<br>[doc] [digitone.md:95](../hardware/devices/digitone.md#L95) Effect mods and the `bulk` area (altstrument 2026-10-31 lists five Digitone mk1 mods; elektronmods 19 Digitone entries) |
 | `0x40529244` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
+| `0x40555ee4` | [hw] [digitone.md:209](../hardware/devices/digitone.md#L209) Project copy in RAM (Drum Mode 0.12, 2026-12-29) |
+| `0x40555ff4` | [hw] [digitone.md:209](../hardware/devices/digitone.md#L209) Project copy in RAM (Drum Mode 0.12, 2026-12-29) |
 | `0x41368ce8` | [emu] [digitone.md:108](../hardware/devices/digitone.md#L108) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x4136c558` | [emu] [digitone.md:109](../hardware/devices/digitone.md#L109) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x4138f214` | [emu] [digitone.md:144](../hardware/devices/digitone.md#L144) kitbank 0.2.0: one kit per bank, project save and load sites (OS 1.44, 2026-11-20)<br>[emu] [digitone.md:189](../hardware/devices/digitone.md#L189) Pattern and kit storage: what is really free (OS 1.44, static reading and digiemu, digipivi, 2026-12) |
@@ -1047,7 +1050,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (780 addresses)
+## Digitone II (783 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1147,8 +1150,9 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x002e6080` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
 | `0x002e6400` | [emu] [digitone-2.md:206](../hardware/devices/digitone-2.md#L206) dn2mk2 v0.73-t1-v0.75 and RIFT v0.24-v0.26: a 1.12 port, P-I scratch in L1, FLEX and LEVEL (2026-11-25) |
 | `0x002e6950` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
+| `0x002e6fdc` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
 | `0x002e7000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x002ec000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x002ec000` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x002effff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x00300000` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x00308140` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
@@ -1191,6 +1195,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x007ff000` | [doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
 | `0x007fffff` | [doc] [digitone-2-internals.md:70](../hardware/devices/digitone-2-internals.md#L70) The three ColdFire <-> SHARC layers (dnfw `audio-dma.md`, `dsp-control-block.md`, lalzart cross-check) |
 | `0x00800000` | [hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory<br>[doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [toolchain-and-emulators.md:28](../hardware/common/toolchain-and-emulators.md#L28) Compilers and builders |
+| `0x008c0000` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
 | `0x00b80345` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x00b806f5` | [emu] [hw] [digitone-2.md:291](../hardware/devices/digitone-2.md#L291) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x00b80c39` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
@@ -1219,6 +1224,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x02df017f` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x02df0180` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x02df1000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
+| `0x02e19fff` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
 | `0x02e1a000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x08000000` | [doc] [memory-maps.md:35](../hardware/common/memory-maps.md#L35) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
 | `0x0af00622` | [doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
@@ -2521,7 +2527,7 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc07000c` | [?] [analog-heat.md:90](../hardware/devices/analog-heat.md#L90) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 
-## Octatrack (MKI, MKII) (765 addresses)
+## Octatrack (MKI, MKII) (769 addresses)
 
 | Address | Facts |
 |---|---|
@@ -3214,6 +3220,8 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x46c901b8` | [doc] [octatrack.md:577](../hardware/devices/octatrack.md#L577) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[?] [octatrack.md:542](../hardware/devices/octatrack.md#L542) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0x46c938c4` | [emu] [hw] [octatrack.md:545](../hardware/devices/octatrack.md#L545) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
 | `0x46c95000` | [hw] [octatrack.md:561](../hardware/devices/octatrack.md#L561) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:664](../hardware/devices/octatrack.md#L664) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x47502c10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
+| `0x47e6eb10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
 | `0x48000000` | [doc] [octatrack.md:637](../hardware/devices/octatrack.md#L637) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
 | `0x4ec95000` | [emu] [hw] [octatrack.md:664](../hardware/devices/octatrack.md#L664) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x4ec98000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
@@ -3221,6 +3229,8 @@ Data checked 2026-12-29, research snapshot `669ac47d6731`.
 | `0x4ecb8000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x4ecc8000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x4ecc9000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4f502c10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
+| `0x4fe6eb10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
 | `0x80000000` | [hw] [octatrack.md:144](../hardware/devices/octatrack.md#L144) octabam and octamax findings (2026-11-10)<br>[hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:294](../hardware/devices/octatrack.md#L294) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:106](../hardware/devices/octatrack.md#L106) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C)<br>[doc] [octatrack.md:115](../hardware/devices/octatrack.md#L115) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[doc] [octatrack.md:510](../hardware/devices/octatrack.md#L510) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x80000002` | [hw] [octatrack.md:145](../hardware/devices/octatrack.md#L145) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:592](../hardware/devices/octatrack.md#L592) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[doc] [octatrack.md:519](../hardware/devices/octatrack.md#L519) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x80000003` | [hw] [octatrack.md:145](../hardware/devices/octatrack.md#L145) octabam and octamax findings (2026-11-10)<br>[emu] [hw] [octatrack.md:364](../hardware/devices/octatrack.md#L364) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[hw] [octatrack.md:559](../hardware/devices/octatrack.md#L559) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:592](../hardware/devices/octatrack.md#L592) KYOTI: Part round trips, RELOAD and BLACKPYRAMIDS_303 finals (OS 1.40C, MKI, 2026-11-27/28)<br>[hw] [octatrack.md:646](../hardware/devices/octatrack.md#L646) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03)<br>[emu] [octatrack.md:440](../hardware/devices/octatrack.md#L440) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23)<br>[doc] [octatrack.md:727](../hardware/devices/octatrack.md#L727) octabam v0.6.4: Part reads, the DELAY's cost, remix switch reads; Modwerk Keep (OS 1.40C, 2026-12-11) |

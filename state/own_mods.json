@@ -22,12 +22,12 @@
  },
  "digikit:modules/machine/digikit/pluck": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "published": "2026-10-13"
  },
  "digikit:modules/machine/digikit/shot": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "published": "2026-11-02"
  },
  "digikit:modules/machine/fadedlimes/analog": {
@@ -52,17 +52,17 @@
  },
  "digikit:modules/tool/digikit/debug": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "published": "2026-11-01"
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "published": "2026-10-31"
  },
  "digikit:modules/tool/digikit/project-manager": {
@@ -92,7 +92,7 @@
  },
  "digikit:modules/tool/tools/bootscreen": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "published": "2026-11-08"
  },
  "digimod:mods/musical-wave": {
@@ -207,12 +207,12 @@
  },
  "elekloader:mods/drive-loader-a4mk2": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "published": "2026-11-17"
  },
  "elekloader:mods/drive-loader-ar2": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "published": "2026-11-10"
  },
  "elekloader:mods/dspbus-ot": {
@@ -297,7 +297,7 @@
  },
  "elekloader:mods/smpl-machines": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "published": "2026-11-19"
  },
  "elekloader:mods/trig-events-ot": {
@@ -792,7 +792,7 @@
  },
  "modwerk:sdk/octatrack/modules/bbd": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-12",
+  "updated": "2026-12-28",
   "published": "2026-10-15"
  },
  "modwerk:sdk/octatrack/modules/beat-slicer": {
@@ -805,6 +805,11 @@
   "updated": "2026-12-09",
   "published": "2026-12-04"
  },
+ "modwerk:sdk/octatrack/modules/bus-comp": {
+  "first_seen": "2026-12-30",
+  "updated": "2026-12-28",
+  "published": "2026-12-28"
+ },
  "modwerk:sdk/octatrack/modules/butter-fingers": {
   "first_seen": "2026-12-08",
   "updated": "2026-11-18",
@@ -812,7 +817,7 @@
  },
  "modwerk:sdk/octatrack/modules/cassettebox": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "published": "2026-12-06"
  },
  "modwerk:sdk/octatrack/modules/cc-map": {
@@ -827,7 +832,7 @@
  },
  "modwerk:sdk/octatrack/modules/defrost": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-02",
+  "updated": "2026-12-27",
   "published": "2026-12-01"
  },
  "modwerk:sdk/octatrack/modules/dejavu": {
@@ -852,12 +857,12 @@
  },
  "modwerk:sdk/octatrack/modules/everb": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-12",
+  "updated": "2026-12-26",
   "published": "2026-10-10"
  },
  "modwerk:sdk/octatrack/modules/fet76": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/flanger": {
@@ -867,7 +872,7 @@
  },
  "modwerk:sdk/octatrack/modules/fuzzbox": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "published": "2026-11-30"
  },
  "modwerk:sdk/octatrack/modules/glitchbox": {
@@ -882,7 +887,7 @@
  },
  "modwerk:sdk/octatrack/modules/grainbox": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-06",
+  "updated": "2026-12-28",
   "published": "2026-12-06"
  },
  "modwerk:sdk/octatrack/modules/kits": {
@@ -897,12 +902,12 @@
  },
  "modwerk:sdk/octatrack/modules/lofi2": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-12",
+  "updated": "2026-12-26",
   "published": "2026-10-21"
  },
  "modwerk:sdk/octatrack/modules/loopbox": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-05",
+  "updated": "2026-12-26",
   "published": "2026-12-02"
  },
  "modwerk:sdk/octatrack/modules/mackity": {
@@ -947,7 +952,7 @@
  },
  "modwerk:sdk/octatrack/modules/pattern-mute": {
   "first_seen": "2026-12-09",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/pattern-sample-locks": {
@@ -1022,7 +1027,7 @@
  },
  "modwerk:sdk/octatrack/modules/ringbank": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-30",
+  "updated": "2026-12-26",
   "published": "2026-11-30"
  },
  "modwerk:sdk/octatrack/modules/rlen-plen": {
@@ -1052,7 +1057,7 @@
  },
  "modwerk:sdk/octatrack/modules/shatter": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "published": "2026-12-07"
  },
  "modwerk:sdk/octatrack/modules/shred": {
@@ -1107,7 +1112,7 @@
  },
  "modwerk:sdk/octatrack/modules/tapehead": {
   "first_seen": "2026-12-13",
-  "updated": "2026-11-12",
+  "updated": "2026-12-26",
   "published": "2026-10-02"
  },
  "modwerk:sdk/octatrack/modules/temp-save": {
@@ -1122,7 +1127,7 @@
  },
  "modwerk:sdk/octatrack/modules/threshold-slices": {
   "first_seen": "2026-12-28",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "published": "2026-12-26"
  },
  "modwerk:sdk/octatrack/modules/tiempos": {
@@ -1137,7 +1142,7 @@
  },
  "modwerk:sdk/octatrack/modules/track-trig-mode": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/transient": {
@@ -1152,7 +1157,7 @@
  },
  "modwerk:sdk/octatrack/modules/tuned-comb": {
   "first_seen": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-26",
   "published": "2026-12-09"
  },
  "modwerk:sdk/octatrack/modules/tuner": {
@@ -1182,7 +1187,7 @@
  },
  "modwerk:sdk/octatrack/modules/verberation": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "published": "2026-12-08"
  },
  "modwerk:sdk/octatrack/modules/vibrato": {
@@ -1192,7 +1197,7 @@
  },
  "modwerk:sdk/octatrack/modules/void": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-04",
+  "updated": "2026-12-26",
   "published": "2026-12-02"
  },
  "synfact:mods/arp-st": {

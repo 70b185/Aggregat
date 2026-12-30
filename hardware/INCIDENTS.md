@@ -3818,6 +3818,51 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` (seen on the unit) / `[emu]` (not reproduced) {digiarp-1229}
 - **Rule:** A155
 
+### I380. A new reverb stopped the DSP, raised alarms or crackled until its code left the cache blocks (Digiwerk, Digitone II)
+- **Unit:** Digitone II, OS 1.11, Digiwerk test builds DW09, RV02 to RV05, MS02 and MS04, 2026-12-27 to 29
+- **Seen:** DW09 gave no sound and the sequencer did not run; RV03 stopped with code 0x501 (an illegal instruction) read back over USB; other builds raised the alarm tone, and MS04 played for a while and then crackled all over.
+- **Cause:** the reverb's hand-written DSP loops lay in L1 blocks 1 and 2, which hold the data caches; the SHARC manual forbids code there while the caches are on, and an instruction can be lost behind a cache miss.
+- **Fix:** the loops moved to L2 (MS05 and later); a check in the project's tools now refuses code in those blocks. Digiwerk 0.7.0 ships the fixed reverb.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Note:** the fixed reverb ran 421,712 blocks (281 s) on the unit with no sample different from the reference.
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {dn2-cfw-1230}
+- **Rule:** A156
+
+### I381. A Digitone hung at boot once right after flashing (Drum Mode 0.12.0, Digitone mk1)
+- **Unit:** Digitone mk1, Drum Mode build D120 (0.12.0), 2026-12-28/29
+- **Seen:** right after flashing, the Digitone stuck on boot, and some synth Sounds had changed; after a few power cycles it booted, and the fault did not come back.
+- **Cause:** open; the project parked the question.
+- **Fix:** none; 0.12.1 and 0.12.2 followed without the fault being seen again.
+- **Status:** open
+- **Fix checked:** none
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {drum-mode-1230}
+- **Rule:** A157
+
+### I382. Two of each added machine made the Octatrack sluggish, drift and crash (OCTABAM89, Octatrack MKI)
+- **Unit:** Octatrack MKI, a Kyoti studio build of OCTABAM89 with BLACKPYRAMIDS_303, 2026-12-29
+- **Seen:** with two of each added machine in a Part, the UI and sound got sluggish, timing drifted, it crackled and then crashed.
+- **Cause:** with MACHINES each client counts only its own kind, but the hooks allow two added machines over all kinds (MC_LIMIT = 2); that limit was not kept.
+- **Fix:** a per-Part limit that counts every added machine was asked for upstream (octabam#1641); not shipped yet.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {octatrack-kyoti-1230}
+- **Rule:** A158
+
+### I383. One added `rts` crashed the Octatrack (Modwerk base test twin)
+- **Unit:** Octatrack MKI, a Modwerk base test twin in the Kyoti fork, by 2026-12-29
+- **Seen:** the envelope-off twin crashed the unit.
+- **Cause:** an `rts` was added to `mw_envelope_sent`, a routine that is reached by a jmp detour, not by a call, so the return went to a wrong place.
+- **Fix:** the twin was dropped.
+- **Status:** fixed in code
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {octatrack-kyoti-1230}
+- **Rule:** A159
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

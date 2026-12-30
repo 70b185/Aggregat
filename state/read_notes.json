@@ -259,6 +259,7 @@
   "docs/findings/246-berry-spike.md",
   "docs/findings/247-gen-lang-spike.md",
   "docs/findings/248-script-vm-in-mantra.md",
+  "docs/findings/249-midi-word-patch.md",
   "docs/findings/25-digikit-safety.md",
   "docs/findings/26-rust-on-coldfire.md",
   "docs/findings/27-module-schema.md",
@@ -484,6 +485,8 @@
   "notes/MR01-morph-reverb.md",
   "notes/MR02-budget-reverb.md",
   "notes/MR03-eeem.md",
+  "notes/MR04-new-mrb.md",
+  "notes/MSM1-multi-sample-study.md",
   "notes/OB01-overbridge.md",
   "notes/PB01-findings.md",
   "notes/R1.15-web-patcher.md",
@@ -497,6 +500,10 @@
   "notes/SMP11-one-page.md",
   "notes/SMP12-digitakt-parity.md",
   "notes/SMP13-sampler-release.md",
+  "notes/SMP14-more-slots-study.md",
+  "notes/SMP15-library-and-project-slots.md",
+  "notes/SMP16-library-format-and-design.md",
+  "notes/SMP17-the-shared-part-of-the-drive.md",
   "notes/SMP2-large-pool-probe.md",
   "notes/SMP3-plus-drive-room.md",
   "notes/SMP4-fast-link-and-pool-format.md",
@@ -638,7 +645,8 @@
   "docs/research/storage/drive-storage-research.md",
   "docs/research/storage/drive-wipe-2026-11-27.md",
   "docs/research/storage/poweron-restore.md",
-  "docs/research/storage/project-pools-research.md"
+  "docs/research/storage/project-pools-research.md",
+  "notes/mdui/NOTE.md"
  ],
  "dn2mk2": [
   "docs/HANDOFF-2026-11-07-rec-trigs.md",
@@ -702,6 +710,12 @@
   "machines/sketch-module/contract/RESULTS.md",
   "machines/sketch-module/contract/state-matrix.md",
   "machines/track-scope/contract/RESULTS.md"
+ ],
+ "elektron-mods-rumorismo": [
+  "docs/ARCHITECTURE.md",
+  "docs/EMU_TESTING.md",
+  "openspec/changes/archive/2026-10-26-release-method/specs/firmware-verification/spec.md",
+  "openspec/specs/firmware-verification/spec.md"
  ],
  "elektron-mods-water-feature": [
   "TESTING.md"
@@ -1223,6 +1237,7 @@
   "sdk/octatrack/modules/beat-slicer/TESTING.md",
   "sdk/octatrack/modules/beat-slicer/evidence/hardware.md",
   "sdk/octatrack/modules/bounce/TESTING.md",
+  "sdk/octatrack/modules/bus-comp/TESTING.md",
   "sdk/octatrack/modules/butter-fingers/TESTING.md",
   "sdk/octatrack/modules/cassettebox/TESTING.md",
   "sdk/octatrack/modules/cc-map/TESTING.md",
@@ -1347,7 +1362,9 @@
   "sdk/zoom/modules/deform/TESTING.md",
   "sdk/zoom/modules/dissolve/TESTING.md",
   "sdk/zoom/modules/droplets/TESTING.md",
+  "sdk/zoom/modules/dusk24/TESTING.md",
   "sdk/zoom/modules/dustbox/TESTING.md",
+  "sdk/zoom/modules/fall910/TESTING.md",
   "sdk/zoom/modules/ferric/TESTING.md",
   "sdk/zoom/modules/flngr21/TESTING.md",
   "sdk/zoom/modules/flower/TESTING.md",
@@ -1376,7 +1393,9 @@
   "sdk/zoom/modules/spool/TESTING.md",
   "sdk/zoom/modules/stasis/TESTING.md",
   "sdk/zoom/modules/sweepflt/TESTING.md",
+  "sdk/zoom/modules/swirl77/TESTING.md",
   "sdk/zoom/modules/taffy/TESTING.md",
+  "sdk/zoom/modules/tide23/TESTING.md",
   "sdk/zoom/modules/tonic/TESTING.md",
   "sdk/zoom/modules/tres/TESTING.md"
  ],
@@ -1620,6 +1639,11 @@
  "trigwire": [
   "docs/HARDWARE-LOG.md",
   "docs/VERIFY.md"
+ ],
+ "vampire-manga-os": [
+  "Edit_Notes_EN.md",
+  "KNOWN_ISSUES.md",
+  "RELEASE_NOTES.md"
  ],
  "whiplash": [
   "docs/digitakt-ii/reference.md",

@@ -2,16 +2,16 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-29
+Data last verified: 2026-12-30
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-26 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
+| **ModuleDrum** (K-X420) | emulator | - | v1.6.3 | v1.6.3 | 2026-12-29 | [repo](https://github.com/K-X420/ModuleDrum) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-29 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
-| **ModuleDrum** (K-X420) | emulator | - | v1.6.1 | v1.6.1 | 2026-12-20 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [homepage](https://sd88me.github.io/mpc-vst-plugins/) |
 | **murdenihcam USR machines** (murdenihcam) | mod | - | MDX X.20 B | - | 2026-12-14 | [repo](https://github.com/murdenihcam/murdenihcam-usr-machines) |
 | **Machinedrum USR machines by Drelva** (Zzzzzpt) | mod | - | MDX X.20 C (Machinedrum SPS-1 MKII; no UW needed) | - | 2026-12-11 | [repo](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva) · [homepage](https://drelvaaudio.com/kits/machinedrum-usr/) |
@@ -400,7 +400,7 @@ The Machinedrum as a plugin, down to the chip. ModuleDrum runs the original engi
 
 <details><summary>Details and change log</summary>
 
-Version: v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27)
+Version: v1.6.3 (tag, 2026-12-29; v1.6.2 the same day): new download links to Elektron's stock files v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27)
 
 Tests: README: not yet compared side by side with the hardware (2026-11-28)
 
@@ -806,7 +806,7 @@ An app store for the Machinedrum. Browse a big library of user machines on your 
 
 <details><summary>Details and change log</summary>
 
-Version: 2026-12-25: 219 machines (the minimal build 45, with the EXP-G, EXP-T and EXP-U guides); a slot read that answers Busy is retried for up to 30 s main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20)
+Version: 2026-12-29: 221 machines (the minimal build 47) 2026-12-25: 219 machines (the minimal build 45, with the EXP-G, EXP-T and EXP-U guides); a slot read that answers Busy is retried for up to 30 s main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20)
 
 Base OS: Machinedrum running MDX X.20
 

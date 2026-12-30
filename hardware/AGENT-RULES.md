@@ -313,6 +313,14 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A155. When a unit does something the emulator's traces never show, record the unit's MIDI output before you change the code.** DigiArp MIDI played an unintended repeating sequence on a Digitone while the emulator's traces stayed exact (I379); without a capture from the unit, a fix cannot be told from a coincidence.
 
+**A156. On the SHARC, put no code in L1 blocks 1 and 2 while the data caches are on, and check every build for it.** Digiwerk's reverb stopped the DSP, raised alarms or crackled on a Digitone II until its loops moved to L2; the SHARC manual forbids code in those blocks (I380). `[hw]` {dn2-cfw-1230}
+
+**A157. After a boot hang right after flashing, write down the build, the Sounds that changed and how many power cycles it took, before you flash again.** A Digitone with Drum Mode D120 hung once and recovered by itself, so the cause stayed open (I381). `[hw]` {drum-mode-1230}
+
+**A158. When several clients share one hook limit, count against the shared limit, not each client's own.** OCTABAM89 let two of each added machine run while the hooks allow two in all, and the Octatrack crashed (I382). `[hw]` {octatrack-kyoti-1230}
+
+**A159. Never add a return to a routine you reach by a jump.** A Modwerk test twin added `rts` to a routine entered by a jmp detour, and the Octatrack crashed (I383). `[hw]` {octatrack-kyoti-1230}
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

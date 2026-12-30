@@ -774,5 +774,10 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 ## Recorder buffers read by another track (OS 1.40C, octabam, 2026-12-27) {octabam-1228}
 - **The stock recorder read routine (`0x40005f54`) indexes the recorder state by the selected track, not by the buffer asked for,** so a running R1-R8 recording reads back empty from another track ([SB62](../STOCK-BUGS.md)). `[doc]`
 
+## Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) {octabam-1230} {octatrack-kyoti-1230}
+- **Stock reserves `0x47502c10..0x47e6eb10` (9.42 MiB, uncached `0x4f502c10..0x4fe6eb10`) for the Echo Freeze DELAY rings of tracks 1-7;** octabam's DELAY RING RECLAIM takes them for other uses when only track 8 uses DELAY. `[doc]` {octabam-1230}
+- **Two added machines in all per Part is the hooks' limit (MC_LIMIT = 2);** more made an MKI sluggish and crash (I382). `[hw]` {octatrack-kyoti-1230}
+- **BLACKPYRAMIDS_303's DSP Y claim `$7a5-$feb` covered Output Matrix's Y `$c00-$cc0` on core 0** in review; stock-free Y has no room for both. `[doc]` {octatrack-kyoti-1230}
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

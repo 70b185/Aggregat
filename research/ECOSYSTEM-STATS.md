@@ -2,7 +2,7 @@
 
 # Ecosystem numbers
 
-Counted from the catalogue and the hardware registers, as of 2026-12-29. These are numbers about the whole collection that the device pages and lists do not show. They describe what the sources say, not our own tests. Where a number rests on a heuristic, the section says so.
+Counted from the catalogue and the hardware registers, as of 2026-12-30. These are numbers about the whole collection that the device pages and lists do not show. They describe what the sources say, not our own tests. Where a number rests on a heuristic, the section says so.
 
 ## New repositories per week
 
@@ -19,9 +19,9 @@ Catalogued repositories by the week GitHub says they were created (weeks start o
 | 2026-12-07 | 13 |
 | 2026-12-14 | 15 |
 | 2026-12-21 | 11 |
-| 2026-12-28 | 0 |
+| 2026-12-28 | 2 |
 
-Discovery lag for repositories created since 2026-10-31 (n = 137): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
+Discovery lag for repositories created since 2026-10-31 (n = 139): median 1 days, the slowest 31 days. A low count in the last full week is therefore not just a repo we have not found yet.
 
 ## Last push
 
@@ -29,13 +29,13 @@ Time since the last push to the repository, from GitHub. The `status` in the cat
 
 | last push | entries |
 |---|---|
-| up to 7 days | 54 |
-| 8-30 days | 79 |
-| 31-60 days | 99 |
-| more than 60 days | 115 |
+| up to 7 days | 51 |
+| 8-30 days | 77 |
+| 31-60 days | 103 |
+| more than 60 days | 118 |
 | no GitHub data | 34 |
 
-**Labelled active, beta or alpha, but no push for more than 45 days (83):** [rytm-rs / rytm-sys](../p/rytm-rs/) (active, 2024-12-07), [MDDT (Machinedrum Data Tool)](../p/mddt/) (active, 2026-01-04), [ot-tools-io](../p/ot-tools-io/) (active, 2026-05-01), [Say A! (MCL chromatic A tool)](../p/say-a/) (active, 2026-05-21), [sympakt](../p/sympakt/) (active, 2026-05-26), [digitakt-reorder](../p/digitakt-reorder/) (active, 2026-08-20), [Digi Battery](../p/digi-battery/) (active, 2026-08-21), [octa-bt-pt](../p/octa-bt-pt/) (active, 2026-08-23), [Model:Cycles Web Editor](../p/model-cycles-web-editor/) (active, 2026-08-25), [elk-herd](../p/elk-herd/) (active, 2026-08-26), [analog-rytm-agent-bridge](../p/analog-rytm-agent-bridge/) (active, 2026-09-04), [elektron-firmware-tool](../p/elektron-firmware-tool/) (active, 2026-09-08), [ms-multi-output](../p/ms-multi-output/) (active, 2026-09-19), [analog-rytm-mkii-research](../p/analog-rytm-mkii-research/) (active, 2026-09-25), [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (active, 2026-09-25), [Maschine MD-MM (mo0kid)](../p/maschine-md-mm-upstream/) (active, 2026-09-25), [OctaChainer 2](../p/octachainer2/) (active, 2026-09-25), [octemu](../p/octemu/) (active, 2026-09-26), [Maschine MD-MM](../p/maschine-md-mm/) (active, 2026-09-28), [rytm1_mods](../p/rytm1-mods/) (active, 2026-09-28), [Monomodule for Schwung](../p/schwung-monomodule/) (active, 2026-09-28), [CyclesBridge](../p/cyclesbridge/) (active, 2026-10-01), [Model-TG](../p/model-tg/) (active, 2026-10-02), [Octaplay](../p/octaplay/) (active, 2026-10-08), [plaits-on-models](../p/plaits-on-models/) (active, 2026-10-08), [Digineighbor (NEIGHBOR machine)](../p/digineighbor/) (alpha, 2026-10-09), [PassOS](../p/passos/) (active, 2026-10-09), [Monomodule](../p/monomodule/) (active, 2026-10-10), [SYXGRID v2](../p/syxgrid/) (active, 2026-10-11), [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (active, 2026-10-12), [Chopshop](../p/chopshop/) (active, 2026-10-13), [octa-panel](../p/octa-panel/) (active, 2026-10-13), [rytm-fw-re](../p/rytm-fw-re/) (active, 2026-10-13), [rytm-mods boot report](../p/rytm-mods-boot-report/) (active, 2026-10-13), [dt_song_mgmt](../p/dt-song-mgmt/) (active, 2026-10-14), [elektron-model-tweaks](../p/elektron-model-tweaks/) (active, 2026-10-15), [midisc](../p/midisc/) (active, 2026-10-15), [DT OG++](../p/dt-og-plus-plus/) (active, 2026-10-16), [MachineModule (desktop)](../p/machinemodule-desktop/) (active, 2026-10-16), [DigiHalo](../p/digihalo/) (beta, 2026-10-18), [DigiHoard](../p/digihoard/) (beta, 2026-10-18), [DigiReel](../p/digireel/) (beta, 2026-10-18), [DigiTide](../p/digitide/) (beta, 2026-10-18), [DigiTriad](../p/digitriad/) (beta, 2026-10-18), [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (active, 2026-10-18), [digiscreen](../p/digiscreen/) (active, 2026-10-19), [Kitbasher](../p/kitbasher/) (active, 2026-10-19), [machinedrum-kit](../p/machinedrum-kit/) (active, 2026-10-19), [1-Bit Editor](../p/1-bit-editor/) (active, 2026-10-20), [OctaDraw](../p/octadraw/) (active, 2026-10-21), [ems-octakit](../p/ems-octakit/) (active, 2026-10-22), [mdkit](../p/mdkit/) (active, 2026-10-22), [ModelDigi (Model D oscillators)](../p/modeldigi/) (active, 2026-10-22), [Cycles Mods](../p/cycles-mods-100demons/) (active, 2026-10-23), [Filter-FX (seven filter effects)](../p/filter-fx/) (active, 2026-10-24), [Frame Lab (keyframer-lab)](../p/keyframer-lab/) (active, 2026-10-28), [Modded Cycles](../p/modded-cycles/) (active, 2026-10-28), [digitakt-mods](../p/digitakt-mods-hillzeealex/) (active, 2026-10-29), [Vladiktron Spoke](../p/vladiktron-spoke/) (active, 2026-10-30), [Elek View (screen viewer in the browser)](../p/elek-view/) (active, 2026-11-02), [Chord Keys](../p/chord-keys/) (active, 2026-11-03), [BIAS (six-oscillator percussion machine)](../p/bias/) (active, 2026-11-04), [fsdsp56k](../p/fsdsp56k/) (active, 2026-11-04), [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (active, 2026-11-04), [MDS (Machine Dump Standard)](../p/mds/) (active, 2026-11-05), [mds-tools (MDS packer and certifier)](../p/mds-tools/) (active, 2026-11-05), [DBX-K2 (resonator kick for MDX)](../p/dbx-k2/) (active, 2026-11-06), [BLAST (OPL2-style FM)](../p/blast/) (active, 2026-11-07), [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (active, 2026-11-07), [DigiArp MIDI (DA27)](../p/digiarp-midi/) (beta, 2026-11-07), [digimod (Digitakt II mod builder)](../p/digimod/) (active, 2026-11-07), [Elektron Project Companion](../p/elektron-project-companion/) (active, 2026-11-07), [Elektron-Screen-Tool](../p/elektron-screen-tool/) (active, 2026-11-07), [FERAL (nine noisy models)](../p/feral/) (active, 2026-11-07), [PUNCH (OPL2-style FM percussion)](../p/punch/) (active, 2026-11-07), [MUTINY (modular sequencers for Digitone mk1)](../p/mutiny/) (active, 2026-11-08), [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (active, 2026-11-09), [Flex+ (FlexBus machine)](../p/flex-plus/) (active, 2026-11-10), [Mono Chorus CLAP](../p/mono-chorus-clap/) (active, 2026-11-10), [OCTAMAX](../p/octamax/) (active, 2026-11-11), [Cycles Mod Standard](../p/cycles-mod-standard/) (active, 2026-11-12), [elkflash](../p/elkflash/) (active, 2026-11-13), [OP-XY MNMD](../p/op-xy-mnmd/) (active, 2026-11-13).
+**Labelled active, beta or alpha, but no push for more than 45 days (84):** [rytm-rs / rytm-sys](../p/rytm-rs/) (active, 2024-12-07), [MDDT (Machinedrum Data Tool)](../p/mddt/) (active, 2026-01-04), [ot-tools-io](../p/ot-tools-io/) (active, 2026-05-01), [Say A! (MCL chromatic A tool)](../p/say-a/) (active, 2026-05-21), [sympakt](../p/sympakt/) (active, 2026-05-26), [digitakt-reorder](../p/digitakt-reorder/) (active, 2026-08-20), [Digi Battery](../p/digi-battery/) (active, 2026-08-21), [octa-bt-pt](../p/octa-bt-pt/) (active, 2026-08-23), [Model:Cycles Web Editor](../p/model-cycles-web-editor/) (active, 2026-08-25), [elk-herd](../p/elk-herd/) (active, 2026-08-26), [analog-rytm-agent-bridge](../p/analog-rytm-agent-bridge/) (active, 2026-09-04), [elektron-firmware-tool](../p/elektron-firmware-tool/) (active, 2026-09-08), [ms-multi-output](../p/ms-multi-output/) (active, 2026-09-19), [analog-rytm-mkii-research](../p/analog-rytm-mkii-research/) (active, 2026-09-25), [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (active, 2026-09-25), [Maschine MD-MM (mo0kid)](../p/maschine-md-mm-upstream/) (active, 2026-09-25), [OctaChainer 2](../p/octachainer2/) (active, 2026-09-25), [octemu](../p/octemu/) (active, 2026-09-26), [Maschine MD-MM](../p/maschine-md-mm/) (active, 2026-09-28), [rytm1_mods](../p/rytm1-mods/) (active, 2026-09-28), [Monomodule for Schwung](../p/schwung-monomodule/) (active, 2026-09-28), [CyclesBridge](../p/cyclesbridge/) (active, 2026-10-01), [Model-TG](../p/model-tg/) (active, 2026-10-02), [Octaplay](../p/octaplay/) (active, 2026-10-08), [plaits-on-models](../p/plaits-on-models/) (active, 2026-10-08), [Digineighbor (NEIGHBOR machine)](../p/digineighbor/) (alpha, 2026-10-09), [PassOS](../p/passos/) (active, 2026-10-09), [Monomodule](../p/monomodule/) (active, 2026-10-10), [SYXGRID v2](../p/syxgrid/) (active, 2026-10-11), [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (active, 2026-10-12), [Chopshop](../p/chopshop/) (active, 2026-10-13), [octa-panel](../p/octa-panel/) (active, 2026-10-13), [rytm-fw-re](../p/rytm-fw-re/) (active, 2026-10-13), [rytm-mods boot report](../p/rytm-mods-boot-report/) (active, 2026-10-13), [dt_song_mgmt](../p/dt-song-mgmt/) (active, 2026-10-14), [elektron-model-tweaks](../p/elektron-model-tweaks/) (active, 2026-10-15), [midisc](../p/midisc/) (active, 2026-10-15), [DT OG++](../p/dt-og-plus-plus/) (active, 2026-10-16), [MachineModule (desktop)](../p/machinemodule-desktop/) (active, 2026-10-16), [DigiHalo](../p/digihalo/) (beta, 2026-10-18), [DigiHoard](../p/digihoard/) (beta, 2026-10-18), [DigiReel](../p/digireel/) (beta, 2026-10-18), [DigiTide](../p/digitide/) (beta, 2026-10-18), [DigiTriad](../p/digitriad/) (beta, 2026-10-18), [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (active, 2026-10-18), [digiscreen](../p/digiscreen/) (active, 2026-10-19), [Kitbasher](../p/kitbasher/) (active, 2026-10-19), [machinedrum-kit](../p/machinedrum-kit/) (active, 2026-10-19), [1-Bit Editor](../p/1-bit-editor/) (active, 2026-10-20), [OctaDraw](../p/octadraw/) (active, 2026-10-21), [ems-octakit](../p/ems-octakit/) (active, 2026-10-22), [mdkit](../p/mdkit/) (active, 2026-10-22), [ModelDigi (Model D oscillators)](../p/modeldigi/) (active, 2026-10-22), [Cycles Mods](../p/cycles-mods-100demons/) (active, 2026-10-23), [Filter-FX (seven filter effects)](../p/filter-fx/) (active, 2026-10-24), [Frame Lab (keyframer-lab)](../p/keyframer-lab/) (active, 2026-10-28), [Modded Cycles](../p/modded-cycles/) (active, 2026-10-28), [digitakt-mods](../p/digitakt-mods-hillzeealex/) (active, 2026-10-29), [Vladiktron Spoke](../p/vladiktron-spoke/) (active, 2026-10-30), [Elek View (screen viewer in the browser)](../p/elek-view/) (active, 2026-11-02), [Chord Keys](../p/chord-keys/) (active, 2026-11-03), [BIAS (six-oscillator percussion machine)](../p/bias/) (active, 2026-11-04), [fsdsp56k](../p/fsdsp56k/) (active, 2026-11-04), [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (active, 2026-11-04), [MDS (Machine Dump Standard)](../p/mds/) (active, 2026-11-05), [mds-tools (MDS packer and certifier)](../p/mds-tools/) (active, 2026-11-05), [DBX-K2 (resonator kick for MDX)](../p/dbx-k2/) (active, 2026-11-06), [BLAST (OPL2-style FM)](../p/blast/) (active, 2026-11-07), [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (active, 2026-11-07), [DigiArp MIDI (DA27)](../p/digiarp-midi/) (beta, 2026-11-07), [digimod (Digitakt II mod builder)](../p/digimod/) (active, 2026-11-07), [Elektron Project Companion](../p/elektron-project-companion/) (active, 2026-11-07), [Elektron-Screen-Tool](../p/elektron-screen-tool/) (active, 2026-11-07), [FERAL (nine noisy models)](../p/feral/) (active, 2026-11-07), [PUNCH (OPL2-style FM percussion)](../p/punch/) (active, 2026-11-07), [MUTINY (modular sequencers for Digitone mk1)](../p/mutiny/) (active, 2026-11-08), [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (active, 2026-11-09), [Flex+ (FlexBus machine)](../p/flex-plus/) (active, 2026-11-10), [Mono Chorus CLAP](../p/mono-chorus-clap/) (active, 2026-11-10), [OCTAMAX](../p/octamax/) (active, 2026-11-11), [Cycles Mod Standard](../p/cycles-mod-standard/) (active, 2026-11-12), [elkflash](../p/elkflash/) (active, 2026-11-13), [OP-XY MNMD](../p/op-xy-mnmd/) (active, 2026-11-13), [Octatrick](../p/octatrick/) (active, 2026-11-14).
 
 ## Tests, incidents and recovery per device
 
@@ -45,11 +45,11 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | proven | 67 | 28 (42 %) | 9 | 11 | 19 | 12 | 4 | 5 | 1 | 1 | 1 |
 | Digitakt II | proven | 22 | 9 (41 %) | 5 | 2 | 4 | 36 | 11 | 4 | 4 | 7 | 4 |
-| Digitone (MKI) / Digitone Keys | reported | 54 | 28 (52 %) | 8 | 10 | 6 | 10 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 21 | 3 (14 %) | 8 | 3 | 5 | 87 | 14 | 33 | 4 | 5 | 15 |
+| Digitone (MKI) / Digitone Keys | reported | 54 | 28 (52 %) | 8 | 10 | 6 | 11 | 5 | 1 | 0 | 0 | 1 |
+| Digitone II | proven | 21 | 3 (14 %) | 8 | 3 | 5 | 88 | 15 | 33 | 4 | 5 | 15 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 30 | 12 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 2 | 1 (50 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 155 | 73 | 14 | 19 | 9 | 30 |
+| Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 157 | 73 | 14 | 19 | 10 | 31 |
 | Analog Rytm (MKI, MKII) | proven | 17 | 6 (35 %) | 6 | 2 | 2 | 33 | 13 | 5 | 4 | 2 | 5 |
 | Analog Four / Analog Keys | proven | 11 | 5 (45 %) | 1 | 2 | 1 | 5 | 2 | 0 | 0 | 2 | 1 |
 | Model:Cycles | documented | 23 | 11 (48 %) | 2 | 4 | 4 | 10 | 7 | 2 | 0 | 1 | 0 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 379 incidents: 139 unit, 74 emulator, 36 source, 29 not-stated, 59 open, 42 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 383 incidents: 140 unit, 74 emulator, 36 source, 30 not-stated, 60 open, 43 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -70,7 +70,7 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [octabam](../p/octabam/) | I146 I280 I321 I323 I329 I339 I340 I347 I356 | I58 I167 I188 I202 I203 I222 | I57 I110 I169 I170 I189 I231 I232 I249 |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 I337 I346 | I190 | I135 I227 I378 |
 | [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
-| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 I382 |
 | [Digi CMI](../p/digicmi/) | I81 I89 I91 I92 | - | I90 |
 | [digikit](../p/digikit/) | I53 I181 I351 | I114 I265 | - |
 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | - | - | I68 I286 I287 |
@@ -103,18 +103,18 @@ Waiting, but citing no catalogued repository: I136, I362, I363.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 379 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 383 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
 | [Modwerk (formerly Octamod)](../p/modwerk/) | 106 | 28 % |
 | [octabam](../p/octabam/) | 43 | 11 % |
-| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 28 | 7 % |
+| [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 30 | 8 % |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 27 | 7 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 22 | 6 % |
 | [Synfact](../p/synfact/) | 20 | 5 % |
 | [digikit](../p/digikit/) | 13 | 3 % |
-| [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | 7 | 2 % |
+| [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | 8 | 2 % |
 
 Platforms that mods are built for (`mod_for` relations), with the incidents that cite the platform itself. A platform with many mods and few incidents is a gap in what we have read, not proof that its mods are safe:
 
@@ -152,11 +152,11 @@ Rules confirmed by the most incidents:
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
 | A50 | 11 | Go through stock's own input paths; never post into its internal queues or overwrite state another core reads. |
 
-16 of 155 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
+16 of 159 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
 
 ## Licences
 
-81 of 370 entries with a repository (22 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
+81 of 372 entries with a repository (22 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (11); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
 | entry | relation | upstream without a licence |
 |---|---|---|
@@ -174,7 +174,7 @@ Rules confirmed by the most incidents:
 
 ## Attention and authorship
 
-GitHub stars over all entries: 5418; the ten most starred hold 46 %, 131 entries have none. 219 GitHub owners; the five with the most entries: claidarremer (22), irpina (18), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
+GitHub stars over all entries: 5424; the ten most starred hold 46 %, 132 entries have none. 221 GitHub owners; the five with the most entries: claidarremer (22), irpina (18), digialchemydsp (13), gdeo607 (8), ceredmeat (8).
 
 ## Audit
 

@@ -440,5 +440,10 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **The amp's release also cuts sound a machine makes after key-up:** at the stock value 24 it is 25 dB down after 0.2 s, at 100 about 1 dB. `[emu]`
 - **Its sounds sit at +Drive sectors `0x700000-0x702000`,** where dn2mk2 and RIFT keep their library ([O61](../CONFLICTS.md)). It writes only if the place is blank or its own. `[emu]`
 
+## SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) {dn2-cfw-1230}
+- **No code in L1 blocks 1 and 2 while the data caches are on** (SHARC manual, PRM 8-2): Digiwerk's reverb lost instructions there on the unit (I380). `[hw]`
+- **L1 `0x2e6fdc`-`0x2ec000` was all zero on a running unit for 20 s** and is named nowhere in the stock code, per the project. `[hw]`
+- **+Drive sectors `0x8c0000` to `0x2e19fff` (about 20 GB) are written by no stock path**, formatting and factory reset included, per the project; Digiwerk keeps its samples there. `[doc]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

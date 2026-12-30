@@ -204,3 +204,6 @@ Read from the code only; nothing here was tried on a unit (not independently che
 ## Notes
 - digihealth 1.1 brings SYSTEM INFO only; FAST AUDIO is not ported to Digitone. {digihealth}
 - DigiSplash and DigiCandy support Digitone mk1 + Keys at OS 1.43. {digisplash} {digicandy}
+
+## Project copy in RAM (Drum Mode 0.12, 2026-12-29) {drum-mode-1230}
+- **The stock project copy sits in RAM at `0x40555ff4`, with the settings head at `0x40555ee4`, `0x2a7514` bytes,** per the project; Drum Mode writes it raw to the +Drive. `[hw]`

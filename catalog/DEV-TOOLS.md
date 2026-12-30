@@ -4,7 +4,7 @@
 
 For people (and agents) who build mods: toolchains, emulators, firmware unpackers, protocol libraries and research write-ups. Pair this with [hardware/](../hardware/README.md), which collects the rules and device facts.
 
-Data last verified: 2026-12-29. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
+Data last verified: 2026-12-30. Generated from `data/projects.yml` (and unverified entries from `data/candidates.yml`). Newest activity first in each table; "Note" says only what we can check (repo gone or archived, entry not yet verified). Device pages with full notes: [INDEX.md](README.md).
 
 
 The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds), [MUSICIAN-TOOLS.md](MUSICIAN-TOOLS.md) (tools for musicians). Hardware knowledge for writing mods: [hardware/](../hardware/README.md).
@@ -38,8 +38,8 @@ The other lists: [MODS.md](MODS.md) (mods, including complete custom OS builds),
 | Project | Devices | What it is | Note | Version / OS | Links |
 |---|---|---|---|---|---|
 | **digikit** (Em D (ElekLabs)) <br>_cites elektron-firmware-tool; cites dt2-firmware-research_ | Digitakt II, Digitone II, Syntakt | An extensible platform for machines, effects and tools on the Digitakt II, Digitone II and Syntakt, with its own workbench app, emulator and SDK. | - | Digitakt II 1.17 / Digitone II 1.12 / Syntakt 1.42 (the … | [repo](https://github.com/ElekLabs/digikit) · [homepage](https://eleklabs.github.io/digikit/) |
+| **ModuleDrum** (K-X420) <br>_fork of monomodule; cites elektron-firmware-tool_ | Machinedrum (incl. UW) | A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library. | - | v1.6.3 (tag, 2026-12-29; v1.6.2 the same day): new … | [repo](https://github.com/K-X420/ModuleDrum) |
 | **Gearmulator MD/MM** (Joe Landers) | Machinedrum (incl. UW), Monomachine | A plug-in and standalone emulation of the Machinedrum and Monomachine that boots your own OS file. | - | main (2026-12-20): a RAM bridge that reads and writes the … | [repo](https://github.com/joelanders/gearmulator-md-mm) |
-| **ModuleDrum** (K-X420) <br>_fork of monomodule; cites elektron-firmware-tool_ | Machinedrum (incl. UW) | A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library. | - | v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view … | [repo](https://github.com/K-X420/ModuleDrum) |
 | **Machinemodule for MPC OS** (sd88me) <br>_uses gearmulator-md-mm; vendors code from moduledrum_ | Machinedrum (incl. UW) | The Machinedrum's DSP engine as a plug-in for Akai MPC and Force standalone devices. | - | v1.0.6 (tag, 2026-12-19): a Sounds mode tile and a Track … | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [homepage](https://sd88me.github.io/mpc-vst-plugins/) |
 | **Monomodule for MPC OS** (sd88me) <br>_port of monomodule_ | Monomachine | The Monomodule Monomachine engine as plug-ins for Akai MPC and Force standalone devices. | - | v1.0.5 (tag, 2026-12-19): a Sounds mode tile and a Track … | [repo](https://github.com/sd88me/mpc-vst-monomodule) |
 | **Cycles Studio** (barlasardic) <br>_builds on digiemu_ | Model:Cycles | A Model:Cycles emulator and firmware development environment built on digiemu's ColdFire backend, for your own stock OS 1.13. | - | main (2026-12-18), unreleased; phases P02 to P09 | [repo](https://github.com/barlasardic/cycles-studio) |

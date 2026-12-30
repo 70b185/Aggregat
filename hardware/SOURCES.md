@@ -805,6 +805,10 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | digiarp-1229 | aleks-karachevtsev/Digitone-MIDI-Arpeggiator `KNOWN_ISSUES.md`, `TEST_RESULTS.md`, `HARDWARE_CONTROLS.md` (Digitone OS 1.44; read 2026-12-29) | https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator |
 | digi-roll-1229 | zooloo303/digi-roll `docs/browser-midi-verification.md`, `docs/digitakt-syntakt-mapping-handoff.md` (Digitakt OS 1.52, Syntakt OS 1.40; read 2026-12-29) | https://github.com/zooloo303/digi-roll |
 | analog-meat-1229 | hillbillypolenta/analog-meat `docs/midi.md`, `docs/manual.md` (Analog Heat +FX OS 1.02, 2026-12-29; read 2026-12-29) | https://github.com/hillbillypolenta/analog-meat |
+| dn2-cfw-1230 | naturarum/dn2-cfw `notes/MR04`, `docs/release/digiwerk-0.7.0.md`, `digiwerk-0.7.1.md` (Digitone II OS 1.11, 2026-12-27 to 29; read 2026-12-30) | https://github.com/naturarum/dn2-cfw |
+| octabam-1230 | sambanks/octabam `modules/delay-ring-reclaim`, `.github/releases/v0.8.md`, `v0.8.1.md` (Octatrack OS 1.40C, 2026-12-29/30; read 2026-12-30) | https://github.com/sambanks/octabam |
+| octatrack-kyoti-1230 | Zac-Kyoti/octatrack-kyoti-fw `README.md`, `NOTES.md`, `FLASHING.md` (Octatrack MKI, 2026-12-29; read 2026-12-30) | https://github.com/Zac-Kyoti/octatrack-kyoti-fw |
+| drum-mode-1230 | morriess/Digitone-Drum-Mode `docs/debugging.md`, `docs/MANUAL.md` (Digitone, 0.12.0 to 0.12.2, 2026-12-29; read 2026-12-30) | https://github.com/morriess/Digitone-Drum-Mode |
 | a4-d05-1228 | miker-os/A4-D05_mod `README.md`, `CHANGELOG.md`, `MANUAL.md` (Analog Four MKI OS 1.56, v0.1.0-alpha.2, 2026-12-23; read 2026-12-28) | https://github.com/miker-os/A4-D05_mod |
 | digi-expression-1228 | tekomelu/Digi-Expression `docs/RESEARCH-OS154.md`, `docs/HARDWARE-TESTS.md`, `module/midi-expression/TESTING.md`, `results/hardware/` (Digitakt mk1 OS 1.54, 2026-11-07; read 2026-12-28) | https://github.com/tekomelu/Digi-Expression |
 | digi-macro-1228 | toonst/digi_macro `docs/STATUS.md`, `docs/findings/s1-input.md` to `s7-project-storage.md` (DT2 1.17, DN2 1.12, 2026-11-05; read 2026-12-28) | https://github.com/toonst/digi_macro |

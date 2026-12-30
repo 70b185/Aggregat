@@ -2,7 +2,7 @@
 
 # Analog Heat (MKI, MKII, +FX)
 
-Data last verified: 2026-12-29
+Data last verified: 2026-12-30
 
 > First public firmware mod found on 2026-12-28: Analog Meat, for the +FX on OS 1.02. None found for the MKI and MKII. Generic tooling covers all three: elektron-firmware-tool (firmware container), Elektroid (sample/SysEx manager) and Overwitch (Overbridge audio on Linux) list Analog Heat MKI/MKII/+FX. screendump names it as 'not implemented'. Neither the Lapin list nor altstrument.org has a firmware entry for it. Last official OS we saw on elektron.se: Analog Heat MKI/MKII OS 1.22 (2024-10-16); the +FX has its own OS (release notes last updated 2024-10-16) and MKII firmware is not interchangeable with +FX.
 

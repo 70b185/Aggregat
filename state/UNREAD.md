@@ -2,14 +2,12 @@
 
 # Notes nobody here has read yet
 
-1174 of 2652 test logs, findings and status notes in the watched repos are not marked as read, in 90 projects; from 51 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
+1167 of 2664 test logs, findings and status notes in the watched repos are not marked as read, in 88 projects; from 49 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
 
 Not marked does not prove unread: before 2026-12-28 nobody kept this register, and it was started from the files our sources name and the files later change reports listed.
 
 | Project | Devices | Read | Unread | results / findings / status | Start with |
 |---|---|---|---|---|---|
-| [vampire-manga-os](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) | digitakt, digitone | 0 | 3 | 1 / 2 / 0 | `KNOWN_ISSUES.md`, `Edit_Notes_EN.md`, `RELEASE_NOTES.md` |
-| [elektron-mods-rumorismo](https://github.com/rumorismo/Elektron-Mods) | digitone | 0 | 4 | 3 / 1 / 0 | `docs/EMU_TESTING.md`, `openspec/changes/archive/2026-10-26-release-method/specs/firmware-verification/spec.md`, `openspec/specs/firmware-verification/spec.md`, `docs/ARCHITECTURE.md` |
 | [dt-og-plus-plus](https://github.com/videomusik/dt_og_plus_plus) | digitakt | 0 | 49 | 2 / 46 / 1 | `notes/flash_recovery.md`, `notes/hardware.md`, `notes/analysis_method.md`, `notes/emulator.md` |
 | [octatrack-modules-radiohagen](https://github.com/radiohagen/octatrack-modules) | octatrack | 0 | 1 | 1 / 0 / 0 | `docs/VERIFICATION.md` |
 | [ot-mods-hteah](https://github.com/Hteah/ot-mods) | octatrack | 0 | 1 | 1 / 0 / 0 | `overlay/docs/contributing/TRAPS.md` |
@@ -48,5 +46,7 @@ Not marked does not prove unread: before 2026-12-28 nobody kept this register, a
 | [octalab](https://github.com/nordseele/octalab) | octatrack | 0 | 1 | 0 / 1 / 0 | `docs/FINDINGS.md` |
 | [octalib](https://github.com/snugsound/OctaLib) | octatrack | 0 | 1 | 0 / 1 / 0 | `Research.md` |
 | [vladiktron-spoke](https://github.com/imaf6971/vladiktron-spoke) | model-cycles | 0 | 1 | 0 / 1 / 0 | `docs/PERFORMANCE_FINDINGS.md` |
+| [chord-keys](https://github.com/byNicoHeuser/Modded-Cycles) | model-cycles | 0 | 40 | 0 / 40 / 0 | `notes/01-ms-multi-output.md`, `notes/02-format-os-syx.md`, `notes/03-plateforme-coldfire.md`, `notes/04-usb-audio.md` |
+| [digialchemy-gamepack-1](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) | digitone | 0 | 1 | 0 / 0 / 1 | `HANDOFF.md` |
 
-50 more projects follow: `python3 scripts/unread_notes.py --show ID`.
+48 more projects follow: `python3 scripts/unread_notes.py --show ID`.

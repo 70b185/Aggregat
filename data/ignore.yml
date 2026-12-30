@@ -384,3 +384,7 @@ ignore:
   - sthunter/aion   # a SuperCollider synth and pattern player that also exports Digitakt samples; no firmware or mod (2026-12-28)
   - Iced-Cream/Aggregat   # a contributor's fork of this repository, used for pull requests (2026-12-29)
   - philmillman/altstrument   # the altstrument directory; watched as dir-altstrument in data/watch.yml, not a project (2026-12-29)
+  - reuteste/schwung-movy-xd   # a groovebox for Schwung modules on Ableton Move; not an Elektron device (2026-12-30)
+  - reuteste/schwung-bitlock   # Elektron-style parameter locks for Bitwig on Ableton Move; not an Elektron device (2026-12-30)
+  - nerazin/mono-super   # a software synth modelled after the Monomachine; not a tool for the device itself (2026-12-30)
+  - bassimatte/digitakt-mod-index   # the Digitakt Mod Index; watched as dir-digitakt-mod-index in data/watch.yml, not a project (2026-12-30)

@@ -2,7 +2,7 @@
 
 # Gaps in the mods list
 
-As of 2026-12-29: 221 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1181 of 1326 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2026-12-30: 221 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1181 of 1326 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
@@ -30,7 +30,7 @@ As of 2026-12-29: 221 entries in the mods list (without unreachable repos, unver
 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 34 | install |
 | [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install, licence |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
-| [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 23 | version, install |
+| [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 24 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
 | [rytm1_mods](../p/rytm1-mods/) (`rytm1-mods`) | 16 | version |
 | [Kitbasher](../p/kitbasher/) (`kitbasher`) | 14 | install |
@@ -122,6 +122,4 @@ As of 2026-12-29: 221 entries in the mods list (without unreachable repos, unver
 
 Entries with dated notes from 8 or more different days since their description was last compared with the project's own README (`described`; "never" when the field is missing). Read the README of the top three in each update run, from the top and not as a diff, and compare it with `summary`, `kind`, `brings`, `features` and `own_mods`; correct what differs and set `described` to the day (docs/UPDATING.md).
 
-| Entry | Days with notes since | Described |
-|---|---|---|
-| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 8 | 2026-12-21 |
+None.

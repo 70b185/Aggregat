@@ -3863,6 +3863,17 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {octatrack-kyoti-1230}
 - **Rule:** A159
 
+### I384. A group of all 16 tracks stayed silent, 15 played (private MIDI module, Digitakt II)
+- **Unit:** Digitakt II, OS 1.17, a private MIDI module, 2026-12-28
+- **Seen:** a group of all 16 tracks made no sound; 15 tracks played.
+- **Cause:** the limit of 15 voices belongs to MPE, where one of the 16 channels is the manager. The module used it in every mode and refused the group as a whole.
+- **Fix:** the limit counts for MPE only. All 16 tracks play in the emulator; not confirmed on a unit.
+- **Status:** fixed in code
+- **Fix checked:** emulator
+- **Severity:** function
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {own-findings-1230} (not independently checked)
+- **Rule:** A160
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x
@@ -4295,6 +4306,77 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[emu]` {voyce-1228}
 - **Rule:** A19
 - **Fact:** [common/toolchain-and-emulators.md](common/toolchain-and-emulators.md)
+
+### I385. Values were lost although the test was green (private build, Digitakt II, found in the emulator)
+- **Unit:** none; a private Digitakt II build (OS 1.17), 2026-12-28
+- **Seen:** when the computer did not read for a moment, values the mod sent over USB MIDI were gone.
+- **Cause:** the sender looked for free places in 8 descriptors that belong to the clock; stock's MIDI sender uses 32 others. The test filled the same wrong 8, so it proved the mistake and not the firmware.
+- **Fix:** not stated in the report. A sender must look at the 32 descriptors stock uses, keep its values and send them again.
+- **Status:** found in the emulator; never reported from a unit
+- **Fix checked:** not-stated
+- **Severity:** none
+- **Evidence:** `[emu]` {own-findings-1230} (not independently checked)
+- **Rule:** C8
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I386. Orders were carried out twice, because a stock routine redrew before it returned (private build, Digitakt II, found in the emulator)
+- **Unit:** none; a private Digitakt II build (OS 1.17), 2026-12-28
+- **Seen:** a list of orders ran a second time.
+- **Cause:** one order called the stock routine that leaves the song (`0x4004b2da`). It redraws before it returns, the redraw called the mod's code again, and the whole list started once more.
+- **Fix:** a lock against a second entry.
+- **Status:** fixed in code; never reported from a unit
+- **Fix checked:** not-stated
+- **Severity:** none
+- **Evidence:** `[emu]` {own-findings-1230} (not independently checked)
+- **Rule:** A117
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I387. Recorded controller data was wiped and jittered at every SCALE but 1x (private build, Digitakt II, found in the emulator)
+- **Unit:** none; a private Digitakt II build (OS 1.17), 2026-12-26
+- **Seen:** recording wiped what it had just written, and playback flipped between two values (347 turns in 16 steps at 1/8x).
+- **Cause:** the code took a step as 6 ticks. At 3/4x and slower the position jumped back and forth inside the step, which looked like a new round of the pattern.
+- **Fix:** ticks a step come from stock's table (3, 4, 6, 8, 12, 24, 48) at every place that counts ticks.
+- **Status:** fixed in code; never reported from a unit
+- **Fix checked:** not-stated
+- **Severity:** none
+- **Evidence:** `[emu]` {own-findings-1230} (not independently checked)
+- **Rule:** A79
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I388. Linking sounds overwrote the kit of every pattern visited (private build, Digitakt II, found in review and in the emulator)
+- **Unit:** none; a private Digitakt II build (OS 1.17), 2026-12-26
+- **Seen:** tracks lost their sounds in every pattern that was opened. With LIVE RECORDING on, one such copy became up to about 400 parameter locks.
+- **Cause:** every pattern has a kit of its own, and the link copied one track's sound to the others after each load. The setter's fifth argument records, so the copy went into the recording too.
+- **Fix:** nothing is written into another pattern's kit before the user says yes, and the copy goes past the recorder.
+- **Status:** fixed in code; never reported from a unit
+- **Fix checked:** not-stated
+- **Severity:** none
+- **Evidence:** `[doc]` (static) / `[emu]` {own-findings-1230} (not independently checked)
+- **Rule:** A162
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I389. A failed read would have emptied a settings file (private build, Digitakt II, found in review)
+- **Unit:** none; a private Digitakt II build (OS 1.17), found in review on 2026-12-28
+- **Seen:** nothing on a unit.
+- **Cause:** the guard "the read failed, so do not write" could never act, because stock reports success after a failed card read (SB68).
+- **Fix:** not stated in the report; the lesson is a checksum on the data.
+- **Status:** found in review; never reported from a unit
+- **Fix checked:** not-stated
+- **Severity:** none
+- **Evidence:** `[doc]` (static) {own-findings-1230} (not independently checked)
+- **Rule:** A161
+- **Fact:** [devices/digitakt-2.md](devices/digitakt-2.md)
+
+### I390. A data block of odd length moved a routine to an odd address (private build, Digitakt II, found by a checker)
+- **Unit:** none; a private Digitakt II build (OS 1.17), 2026-12-29
+- **Seen:** nothing on a unit; the emulator ran the code.
+- **Cause:** a data block of odd length stood in front of a routine. The same fault froze a Digitakt II at boot in I61.
+- **Fix:** a checker over the finished image found it before anything was flashed; align the code after every data block.
+- **Status:** found before anything was flashed
+- **Fix checked:** source
+- **Severity:** none
+- **Evidence:** `[doc]` (static) {own-findings-1230} (not independently checked)
+- **Rule:** A42
 
 ## R. Recovery and transfer links
 

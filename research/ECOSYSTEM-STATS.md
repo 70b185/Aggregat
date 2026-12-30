@@ -44,7 +44,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | proven | 67 | 28 (42 %) | 9 | 11 | 19 | 12 | 4 | 5 | 1 | 1 | 1 |
-| Digitakt II | proven | 22 | 9 (41 %) | 5 | 2 | 4 | 36 | 11 | 4 | 4 | 7 | 4 |
+| Digitakt II | proven | 22 | 9 (41 %) | 5 | 2 | 4 | 43 | 11 | 5 | 5 | 12 | 4 |
 | Digitone (MKI) / Digitone Keys | reported | 54 | 28 (52 %) | 8 | 10 | 6 | 11 | 5 | 1 | 0 | 0 | 1 |
 | Digitone II | proven | 21 | 3 (14 %) | 8 | 3 | 5 | 88 | 15 | 33 | 4 | 5 | 15 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 30 | 12 | 8 | 4 | 2 | 1 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 383 incidents: 140 unit, 74 emulator, 36 source, 30 not-stated, 60 open, 43 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 390 incidents: 140 unit, 75 emulator, 37 source, 35 not-stated, 60 open, 43 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -99,15 +99,15 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [Sidecar / Expander](../p/sidecar-expander/) | - | I210 | - |
 | [telos (elekloader OS)](../p/telos/) | - | I117 | - |
 
-Waiting, but citing no catalogued repository: I136, I362, I363.
+Waiting, but citing no catalogued repository: I136, I362, I363, I384, I390.
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 383 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 390 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
-| [Modwerk (formerly Octamod)](../p/modwerk/) | 106 | 28 % |
+| [Modwerk (formerly Octamod)](../p/modwerk/) | 106 | 27 % |
 | [octabam](../p/octabam/) | 43 | 11 % |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | 30 | 8 % |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 27 | 7 % |
@@ -152,7 +152,7 @@ Rules confirmed by the most incidents:
 | A44 | 11 | A load governor acts on sustained load, never on one block that is already over. |
 | A50 | 11 | Go through stock's own input paths; never post into its internal queues or overwrite state another core reads. |
 
-16 of 159 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
+16 of 162 safety rules (section A of [AGENT-RULES.md](../hardware/AGENT-RULES.md)) have no incident behind them yet; they come from documentation or code reading. That does not make them weaker (several guard steps nobody may get wrong even once), but nobody has seen them fail on a unit: A4, A5, A10, A12, A13, A15, A17, A22, A24, A26, A27, A38, A68, A76, A115, A136.
 
 ## Licences
 
@@ -182,5 +182,5 @@ Statements read again against the source they cite ([AUDIT.md](../hardware/AUDIT
 
 - **Drawn at random:** 49 read: confirmed 42, differs 6, source gone 0, could not be checked 1. Of the 48 that could be compared, 88 % matched their source. A small sample: read it as a spot check, not as a rate for the whole collection.
 - **Picked because a script or a risk pointed at them:** 34 read: confirmed 27, differs 3, source gone 0, could not be checked 4. Of the 30 that could be compared, 90 % matched their source.
-- **Not independently checked** (only the maintainer's unpublished notes): 3 rules, 5 incidents and 79 facts; they are marked wherever they appear.
+- **Not independently checked** (only the maintainer's unpublished notes): 6 rules, 12 incidents and 219 facts; they are marked wherever they appear.
 - What the scripts found: [SOURCE-CHECK.md](../state/SOURCE-CHECK.md) and [CONTRADICTIONS.md](../state/CONTRADICTIONS.md).

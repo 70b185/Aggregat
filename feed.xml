@@ -24,6 +24,13 @@
     <summary>An MCP server that lets an AI assistant read and prepare Digitakt patterns, samples and sets over USB MIDI.</summary>
   </entry>
   <entry>
+    <title>Daily update 2026-12-30: Digiwerk 0.7.1, octabam v0.8.1, Bus Comp, I380-I383, Mashverk and Digitakt MCP</title>
+    <link href="https://github.com/70b185/Aggregat/commit/093c67f5add36db1be122fa1342a430a779bf7ff"/>
+    <id>https://70b185.github.io/Aggregat/#commit-093c67f5add3</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: libdigitone (Library, Digitone)</title>
     <link href="https://70b185.github.io/Aggregat/?p=libdigitone"/>
     <id>https://70b185.github.io/Aggregat/#project-libdigitone</id>
@@ -442,13 +449,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-f3b9f603ef3e</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: TPFM (Sidecar percussion voice) (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=tpfm-sidecar"/>
-    <id>https://70b185.github.io/Aggregat/#project-tpfm-sidecar</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>TPFM, a two-oscillator percussion voice for the Sidecar expander beside the Analog Rytm MKII.</summary>
   </entry>
 </feed>

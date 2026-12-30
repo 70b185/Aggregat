@@ -507,6 +507,13 @@ First digikit images flashed to a Syntakt (one unit, the maintainer's). Facts ma
 - **A pattern dump is requested with `0x60` and answered with `0x50`;** the Syntakt reports product id 30 and dump family `0x16`, and a pattern payload is 31,744 bytes. 32 captures of pattern A01 from a Digitakt mk1 and a Syntakt passed checksum and count. `[hw]`
 - **Single trig edits on track 1 step 1 change these payload bytes:** velocity at 196 (`ff`->`5f`), pitch at 132 (`ff`->`3b`), length at 260, microtiming at 324 (`00`->`ff`); adding the trig changes bytes 4 and 5 (`00`->`03`, `00`->`81`). The units and signed scales are not established. `[hw]` (bytes) / `[?]` (meaning)
 
+## Pitch bend and the routines shared with DT2 and DN2 (OS 1.42, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **Stock adds the pitch bend to the note for all 12 tracks before the analog and the digital voices part** (`0x400a4b66`). `[doc]` (static)
+- **A channel pressure message right after a pitch bend message is sometimes lost** (SB66). `[emu]`
+- **Addresses of the same routines on DT2, DN2 and Syntakt:** [dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md). A dump over USB can very likely come out wrong here too (SB61). `[doc]` (static)
+
 ## Gaps
 - **Signing:** the HMAC presence in 1.41 versus 1.42 is a conflict, see above.
 - **Free executable storage on CPU #2:** unresolved (machine-45 research).

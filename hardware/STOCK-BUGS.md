@@ -34,16 +34,64 @@ Devices: [Digitakt II](#digitakt-ii) · [Digitone II](#digitone-ii) · [Digitone
 SB20 (below, under Digitone II) concerns the Digitakt II too.
 
 ### SB61. A pattern dump over USB MIDI can arrive with wrong bytes when the computer reads too slowly (Digitakt II)
-- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Device and OS:** Digitakt II, OS 1.17. The same two numbers are in the code of Digitone II 1.12, Syntakt 1.42 and Digitakt mk1 1.54, so these very likely have the fault too; no dump was tried there
 - **Area:** USB MIDI send, SysEx dumps
 - **Symptom:** a pattern dump arrives with its full length and a normal end, but bytes inside it are wrong.
 - **Trigger:** the host fetches the dump more slowly than the OS queues it. In the emulator, with one piece fetched every 0.125 ms, all five dumps tried were wrong in many places; a repeat with the unmodified stock image gave two wrong dumps out of two.
-- **Cause:** the OS queues the dump in pieces of 192 USB bytes (144 SysEx bytes) and does not hold back when the queue is full: with 21 pieces waiting, the next one overwrites the start of the oldest, which spoils 45 SysEx bytes.
-- **Workaround:** on the host, check every dump's checksum and request the whole dump again when it is wrong; the length does not show the fault. The last five bytes are checksum (two 7-bit bytes, high first), count (the same; the number of packed data bytes plus these 5, modulo 16384) and `F7`; the checksum is the sum of all bytes from byte 10 (counted from 0) up to those five, modulo 16384 ([sysex-and-midi.md](common/sysex-and-midi.md)). A program with its own USB driver should also keep many reads waiting, about 32 of at least 512 bytes: each piece ends one read, and a pattern dump has 708 pieces. In firmware, changing one number was enough in a private test: all four dumps were then right in the emulator.
+- **Cause:** the OS queues the dump in pieces of 192 USB bytes (144 SysEx bytes) and does not hold back when the queue is full: with 21 pieces waiting, the next one overwrites the start of the oldest, which spoils 45 SysEx bytes. The reason is one number (reported 2026-12-30): the send ring wraps after 4,032 bytes, but the check before a write lets up to 4,091 bytes wait (`cmpi.l #0xffb` at `0x400047aa` on DT2 1.17 and DN2 1.12, `0x40004a96` on Syntakt 1.42, `0x40004a06` on Digitakt mk1 1.54). We found both numbers in all four stock images.
+- **Workaround:** on the host, check every dump's checksum and request the whole dump again when it is wrong; the length does not show the fault. The last five bytes are checksum (two 7-bit bytes, high first), count (the same; the number of packed data bytes plus these 5, modulo 16384) and `F7`; the checksum is the sum of all bytes from byte 10 (counted from 0) up to those five, modulo 16384 ([sysex-and-midi.md](common/sysex-and-midi.md)). A program with its own USB driver should also keep many reads waiting, about 32 of at least 512 bytes: each piece ends one read, and a pattern dump has 708 pieces. In firmware, `0xfbf` in place of `0xffb` (on the DT2 the long at `0x400047ac`) was enough in the emulator: four of four dumps were right in a private build, and two of two in an otherwise unchanged stock image, which before gave none of two.
 - **Test tip:** before you blame your dump parser or your mod for a damaged pattern, recompute the checksum of the raw dump.
-- **Found by:** 70b185 (private notes, reported 2026-12-27; stock OS in an emulator)
+- **Found by:** 70b185 (private notes, reported 2026-12-27, cause 2026-12-30; stock OS in an emulator)
 - **Status:** open in stock; emulator only, not checked on a unit (H77) (not independently checked)
-- **Evidence:** `[emu]` {own-findings-1227}
+- **Evidence:** `[emu]` (Digitakt II) / `[doc]` (static, cause and the other devices) {own-findings-1227} {own-findings-1230}
+
+### SB64. Pasting a pattern can leave an audio page open on a MIDI track (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Area:** pattern paste, pages
+- **Symptom:** the page of an audio track stays open and shows meaningless values.
+- **Trigger:** the selected track is an audio track, and in the pasted pattern it is a MIDI track.
+- **Cause:** not read; the paste does not change the page.
+- **Workaround:** press another page key.
+- **Test tip:** if a mod's page shows nonsense after a paste, repeat the paste on stock first.
+- **Found by:** 70b185 (private notes, reported 2026-12-30; stock OS in digikit's emulator)
+- **Status:** open in stock; emulator only, not checked on a unit (not independently checked)
+- **Evidence:** `[emu]` {own-findings-1230}
+
+### SB65. LIVE RECORDING loses some parameter locks while the track records a held note (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Area:** live recording
+- **Symptom:** a single control change or knob turn is not recorded.
+- **Trigger:** the track is recording a held note; it happens at some times in the step and not at others.
+- **Cause:** not found.
+- **Workaround:** none stated.
+- **Test tip:** a mod that records values should be compared with stock at the same time in the step.
+- **Found by:** 70b185 (private notes, reported 2026-12-30; stock OS in digikit's emulator)
+- **Status:** open in stock; emulator only, not checked on a unit (not independently checked)
+- **Evidence:** `[emu]` {own-findings-1230}
+
+### SB67. MIDI clock and Program Change over USB are dropped while a dump goes out (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Area:** USB MIDI send
+- **Symptom:** clock and Program Change messages are missing on USB while the dump runs.
+- **Trigger:** ask for a SysEx dump over USB while the sequencer plays with CLOCK SEND on.
+- **Cause:** all USB MIDI shares one sender with 32 descriptors, which drops messages without a word while a dump goes out, when no descriptor is free and when the computer has not read for 50 ms.
+- **Workaround:** take the clock from DIN during a dump; there none of 34 clocks was lost.
+- **Test tip:** a program that asks for dumps must not take the clock from the same USB port.
+- **Found by:** 70b185 (private notes, reported 2026-12-30; stock OS in digikit's emulator)
+- **Status:** open in stock; emulator only, not checked on a unit (not independently checked)
+- **Evidence:** `[emu]` {own-findings-1230}
+
+### SB68. A failed card read is reported as a success (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.17; no other device or version checked
+- **Area:** +Drive files
+- **Symptom:** a file read returns its full length, but the bytes are old or empty.
+- **Trigger:** the card fails to answer a block read.
+- **Cause:** the page loader `0x40155cd0` marks the page as valid before it reads, and drops the answer of the block read.
+- **Workaround:** put a checksum on your own data, and never write a file back only because a read gave nothing (rule A161).
+- **Test tip:** make the block read fail in the emulator and see what your code does with the bytes.
+- **Found by:** 70b185 (private notes, reported 2026-12-30; read in the stock code)
+- **Status:** open in stock; never seen on a unit; the code path was read again in the stock image for this list (not independently checked)
+- **Evidence:** `[doc]` (static) {own-findings-1230}
 
 ## Digitone II
 
@@ -794,6 +842,18 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** synfact (grain-st work, docs/MACHINE-REFERENCE.md, 2026-12)
 - **Status:** recorded on the owner's unit with stock and mod machines
 - **Evidence:** `[hw]` {synfact-1204}
+
+### SB66. A channel pressure message right after a pitch bend message is sometimes lost (Syntakt)
+- **Device and OS:** Syntakt, OS 1.42; no other device or version checked
+- **Area:** MIDI input
+- **Symptom:** the pressure value does not arrive.
+- **Trigger:** send pitch bend and channel pressure directly one after the other: 3 of 24, 2 of 24 and 4 of 40 tries failed.
+- **Cause:** not found. Whether a unit does it is not known.
+- **Workaround:** none stated.
+- **Test tip:** count lost messages on stock before you blame a MIDI mod.
+- **Found by:** 70b185 (private notes, reported 2026-12-30; stock OS in digikit's emulator)
+- **Status:** open in stock; emulator only, not checked on a unit (not independently checked)
+- **Evidence:** `[emu]` {own-findings-1230}
 
 ## Looks like a bug, is not
 

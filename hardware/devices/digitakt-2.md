@@ -445,10 +445,10 @@ Read once, not checked by a second reader.
 - **Sounds and kits carry a 32-bit tag mask per library file; the tag names are fixed tables in the OS, per device,** not read from the card (DT2 short names at `0x4099cbb0`, long at `0x4099cc30`; DN2 at `0x405c7a58` and `0x405c7adc`). Sounds are tagged on all three devices, kits on DT2 and DN2; samples and projects have no tags. `[doc]`
 - **Bank overlay keys:** TRIG 8 selects ALL and TRIG 9..16 banks A..H (`bank = key - 0x21`). FUNC + NO clears an active search on DT2 and DN2; the Syntakt has no such string. `[doc]`
 - **One shared LED write lights the step keys on every device:** 6 bytes with no PC-relative operand at DT2 `0x40070384`, DN2 `0x4006ad2a`, ST `0x4003f154`. The layer argument says why a key is lit (DT2: 2 and 3 a trig or lock, 1 past the track length, 4 an empty selected step). The playhead is written earlier in the frame and the setter keeps the first write to an LED. Read once from disassembly, not yet run. `[?]`
-- **Trig edits have no undo buffer.** DT2 sets a trig with `0x40059988(track, step, 1)` and clears with `0x40059ac0`; UNDO CLEAR and UNDO PASTE restore a one-slot clipboard of the whole track (track record 0x6a5 bytes, note pool 0x5d10, lock object 0x11400). The writes run in the UI task with no interrupt mask, while the tick interrupt reads the same arrays. What marks the project as changed was not found. `[?]`
+- **Trig edits have no undo buffer.** DT2 sets a trig with `0x40059988(track, step, 1)` and clears with `0x40059ac0`, which calls the first one with 0 (read in the stock image, 2026-12-30: it writes the third argument to flag bit 0 and clears `0x0800` to `0x4000`; `0x40059a00` puts a lock trig); UNDO CLEAR and UNDO PASTE restore a one-slot clipboard of the whole track (track record 0x6a5 bytes, note pool 0x5d10, lock object 0x11400). The writes run in the UI task with no interrupt mask, while the tick interrupt reads the same arrays. What marks the project as changed was not found. `[?]`
 
 ## Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) {digikit-1217}
-- **Locks, LFO destinations, sound and kit storage and the DSP frame all use the Sound-array index of a parameter, not its code.** The parameter table is at DT2 `0x4020f59c` (stride 0x3c, codes below 0x113), DN2 `0x400dbe28` (stride 0x3c, below 0x141), ST `0x400a5cc2` (stride 0x34, below 0x1f9). The live array has 71 words on the DT2, 101 on the DN2 and 71 per track on 13 tracks on the Syntakt. Static study. `[doc]`
+- **Locks, LFO destinations, sound and kit storage and the DSP frame all use the Sound-array index of a parameter, not its code.** The parameter table is at DT2 `0x4020f59c` (stride 0x3c, codes below 0x113), DN2 `0x401f83a4` (stride 0x3c, below 0x141), ST `0x4022d83c` (stride 0x34, below 0x1f9). Corrected 2026-12-30: for the DN2 and the Syntakt this line gave the address of the routine that turns a code into the index (DN2 `0x400dbe28`, ST `0x400a5cc2`, DT2 `0x400da03c`); each routine loads the table named here (read in the stock images). The live array has 71 words on the DT2, 101 on the DN2 and 71 per track on 13 tracks on the Syntakt. Static study. `[doc]`
 - **One stock encoder filter runs on all three devices** (159 instructions that differ only in call targets): `filter(blk, enc, delta, cfg, pushed)` at DT2 `0x40111cda`, DN2 `0x4011364e`, ST `0x400f6a96`. `[doc]`
 - **A key event's flags word (+0x10) is the same on all three:** bit 0 down, bit 1 FUNC held, bit 2 double (same key within 32 ticks), bit 3 repeat, bit 4 tap. `[doc]`
 - **All three screens are 128 x 64 and the firmware counts y up from the bottom** (screen row = 63 - y); text y is the baseline. The UI font is 6 rows high with bearing 1 (DT2 FontData `0x402a9be0`, DN2 `0x40294710`, ST `0x402aa114`); letters and digits are 3 pixels wide with 1 between characters, and the DT2 and DN2 width tables are byte-identical. `[doc]`
@@ -533,6 +533,97 @@ One person's notes, written with failures on a unit; addresses not checked by us
 - **STOP already prepares step 0:** the sequencer runs one more fire while stopped, and PLAY sends that event at once. A mod must treat a fire while stopped as the first note. `[emu]`
 - **Run state** at `0x43164f94`: 0 stopped, 1 playing, 2 paused. Scale and root are kept per pattern, not per track (`+121725`, `+121727`). `[emu]`
 - **Open:** whether an audio track follows the note a mod writes into the event (byte `+38`). Two emulator setups gave opposite results on the same day; MIDI tracks do follow it. `[?]`
+
+## Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+Sections with this source ran on stock OS 1.17 in digikit's emulator (commit 5a3b0a22f) unless a line says otherwise. On 2026-12-30 we looked up the main-OS addresses in the stock image: code addresses hold plausible code and RAM addresses are named in it, except `0x4293683e` and `0x41776ca8`, which stock reaches only through a base address.
+
+- **One MIDI clock is 900,000 time units (`0xdbba0`),** as on the Digitone II and the Rytm. The audio clock at `0x80004880` moves by 2 x BPM x 120 in each block of 32 frames, so a MIDI clock lasts 14,400,000 / (BPM x 120) frames. `[emu]`
+- **A trig sounds 6 blocks (4 ms) after its time,** at 30, 102, 120 and 217 BPM alike, on the grid of 32 frames; the clock byte `F8` leaves 3.3 to 4 ms before the sound. `[emu]`
+- **On a unit the sound came 4.9 ms after the MIDI clock,** and the hits of one track lay within -25 to +27 frames (one evening, 167 BPM). `[hw]`
+- **Swing is not in the MIDI clock:** it moves odd steps (counted from 0) by (swing - 50) / 50 of a step of that track (tried at 1x, 2x and 1/2x). `[emu]`
+- **Read the sequencer's position at the start of vector 121 (`0x400d7b92`), not at its end,** where step, tick and speed already belong to the next clock. Time of the next clock `0x43158f7c`; tick in the step `0x43164ff0` + track; speed `0x43165055` + track; `0x43158f84` is 0 on a whole clock. `[emu]`
+- **The pattern pointer `0x4316501c` changes one step before the change is heard.** Stock decides between change and repeat on tick 2 of the step before the last (`0x43165128` = 1) and sends the Program Change there, 2 x ticks a step - 2 clocks ahead, so 10 clocks at 1x. The Digitone II does the same ([digitone-2-internals.md](digitone-2-internals.md)). `[emu]` (1x, 2x, 1/2x, PER TRACK)
+- **The queued pattern is the long at `0x4293683a` (0 to 127), set at once.** Panel keys and Program Change both fill the queue at one place, `0x400d776c`. `[emu]` / `[doc]` (static)
+- **Tempo changes at the start of the new pattern;** the OS's own tempo word follows one clock after the sound. `0x4096683c` is 1 for the pattern's tempo and 0 for the global one. `[emu]`
+- **After a pause inside a step the step is counted at once,** and not a second time at its end. `[emu]`
+- **MIDI CONFIG switches in RAM (longs):** CLOCK SEND `0x429368da`, TRANSPORT SEND `0x429368e2`, PROG CH SEND `0x429368ea`, CLOCK RECEIVE `0x429368d6`, TRANSPORT RECEIVE `0x429368de`. `0x402b6800` reads 3 with an external clock. `[emu]`
+- **The next trig of a track is queued one step ahead,** with condition, probability, FILL, micro timing, swing and locks already settled. The calls are `0x400d8200` (audio) and `0x400d821a` (MIDI), and both go on at `0x400d821e`; the answer 0 means no trig or a failed condition. At 120 BPM the lead is 125 ms at 1x, 62 ms at 2x and 5 ms at micro timing -23. `[emu]`
+- **The first step after PLAY or a pause comes from 16 events prepared while the sequencer stands,** at `0x44f37c94` + 108 x track; second long 0 = does not play. Code that watches only vector 121 misses them. `[emu]`
+
+## A finished "jump at the next step" that stock never starts (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **Vector 121 holds a complete path for a pattern change at the next step,** from `0x400d7c70`, with a countdown in clocks at `0x431650dc`. It runs when the long `0x431650e0` is not 0. Stock only tests and clears that long and never sets it: the image names it twice, both times there. We counted the same in the stock images of four devices ([dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md)). `[doc]` (static)
+- **Its inputs:** pattern pointer `0x431650d0`, kit pointer `0x431650d4`, start `0x431650d8` (0 = go on at the same place, wrapped to the new length; anything else = from step 1). Started by hand it changed at the very next step, with 16 to 12 steps, with a track of 5 steps and at 2x. `[emu]`
+- **What the path leaves undone:** kit, tempo and mutes come one clock late (`0x400d7f7c`), all tracks go to the same step, and the old pattern's trigs for the next step are queued already and still sound. Take them out first with `0x4013a92c(time, 0x400d59e4, 0)`, as stock does at a pattern's end; the method is the one of the public directjump for the Digitone II. Set the queued pattern too, or stock changes back at the end. `[emu]` {dnfw-directjump}
+- **After such a jump the first trig plays its LST condition,** because LST counts as true while another pattern is queued; clear that state in time. `[emu]`
+
+## Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **Sizes at the pointer `0x4316501c`:** 121,740 bytes of pattern, then 21,876 bytes of kit; compared with a dump. `[emu]`
+- **Arrays in a track, one byte a step, 0xff = no lock:** +256 RTRG LEN, +384 RTRG RATE, +512 RTRG VFAD, +640 COND, +768 FILL (0 not FILL, 1 FILL), +896 PROB. `[emu]`
+- **Single fields in a track:** +1164 length, +1167 speed, +1168 PROB of the whole track, +1176 Euclid on, +1188 the Euclid pattern, one word a step (below 0: no trig). A Euclid track plays from those words, not from the flag words, as on the Rytm. `[emu]`
+- **Fields in the pattern:** +121712 mutes (16 bits), +121714 BPM x 120, +121716 length, +121718 CHANGE, +121720 swing - 50, +121721 is 1 for PER TRACK, +121722 speed, +121736 number. `[emu]`
+- **Bit 2 (`0x0004`) of a step's flag word blocks the trig,** as on the Digitakt mk1 (H70). `[doc]` (static)
+- **Micro timing:** the word at +76368 + 256 x track + 2 x step names a row of 6 bytes from +27216; the row's last byte is -23 to 23. `[emu]`
+- **Lock rows start at +`0x17e50`, `0x102` bytes each** (word, track, 128 values); the index, 71 bytes a track, lies 20,640 bytes behind that start. `[emu]`
+- **`0x401385e4` decides whether a trig plays, in the order FILL, PROB, COND, and stops at the first no.** `[doc]` (static)
+- **COND has 76 values in this order:** PRE, not PRE, NEI, not NEI, 1ST, not 1ST, LST, not LST, 1:2, 2:2, then 1:3 to 8:8, each followed by its opposite. As a byte in the pattern 4 is 1ST, 16 is 1:4 and 18 is 2:4. `[emu]`
+- **PRE and NEI ask for the whole result, not only for COND:** after a step whose own PROB failed, PRE is false. A step without FILL, PROB lock and COND leaves the memory alone. The PROB of the whole track is rolled before and does not count. On track 1 NEI looks at track 1 itself. `[emu]` / `[doc]` (static)
+- **LST is true as soon as another pattern is queued,** also in the middle of a round; one flag for all tracks (`0x44e66658`). In a song or chain it is true during the whole last pass. `[emu]`
+- **1ST and A:B count the rounds of the own track:** longs at `0x44e6669c` + 4 x track, one more at the start of the last step. RESET leaves them alone; another pattern, or STOP and PLAY, sets them to 0. `[emu]`
+- **FILL state:** held `0x44e66699`, running for a track `0x44e66689` + track, queued `0x44e66679` + track. `[doc]` (static)
+- **Retrig RATE has 17 values from 1/1 to 1/80;** at 1/N the hits are 16/N steps apart, counted at 1x, so the track's speed does not count. `[doc]` (static)
+- **Retrig LEN comes from the table `0x401f07a8`, 2,700,000 units a step:** 128 entries that rise to 128 steps, then 0 for INF. The first entry is 0.0625 steps in the image; the report named 0.125 as the shortest, and which one the menu offers first is not checked. Hits come while the time since the trig is below LEN, and a new trig of the track ends them. `[doc]` (static)
+- **Retrig VFAD:** velocity + 2 x VFAD x (time since the trig / LEN), kept in 0 to 127; with LEN at INF it does nothing. `[doc]` (static)
+- **At every retrig hit the amp envelope starts again;** LFO and filter envelope do so when LFO.T and FLT.T are on. Start `0x400d983a`, repeat `0x400d998a`, time and VFAD `0x400d9a6e`. `[doc]` (static)
+
+## Mutes, songs, projects and recording state (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **Global mutes are the long at `0x4293683e`** (settings `0x4293681a` + 36): bit 0 is track 1, 1 is mute; solo is the next long. The mask of the pattern, or of the song row, that counts for the sound is at `0x40966834`, for MIDI tracks at `0x44e3af70`. `[emu]`
+- **Stock routines, all called from the UI task:** global mute `0x4004df88`, mute in a pattern `0x4003fbd6`, mute in a song row `0x4004f01e`; choosing a pattern as a Program Change does: `0x4004af1a`, then `0x400d7712`. `[emu]`
+- **`0x4004b2da` leaves the song and redraws before it returns,** so code that hangs on the UI task is entered a second time in the middle (I386). `[emu]`
+- **Song object at the pointer `0x44e666dc`:** rows of 37 bytes with pattern +16, mutes +29 and length +31; number of rows +3679. The row counter `0x44e666e4` moves on when the next row is settled, not when it starts, so in the last clocks of a row its mutes are already those of the next one; a change there is stored but heard only the next time round. `[emu]`
+- **After a song is left, the row's mutes stay until the pattern ends.** `[emu]`
+- **The project's name (16 bytes at `0x41776ca8`) is new early in a load, the slot byte `0x4099d5c5` only at the very end;** wait for the slot. `[emu]`
+- **CLEAR PROJECT goes through `0x400f4ed6`, not through the project load and save routines,** and PASTE PROJECT and a project sent over USB pass them by as well. A mod that keeps data per project slot must empty it there too, or the new project gets the old data (rule A133). `[doc]` (static)
+- **State of the recording, bytes at the pointer `0x44f370c0`:** +`0x270` GRID, +`0x271` LIVE, +`0x272` STEP. Mute mode is open when +617 is 0 and the long +620 is 1; the long +744 is 0 for global and 1 for pattern mutes. `[emu]`
+
+## MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **The stock USB MIDI sender drops messages without a word** when none of its 32 descriptors is free (all USB MIDI shares them), while a dump goes out (SB67), and when the computer has not read for 50 ms. A mod that sends values has to keep them and send them again (I385). `[emu]`
+- **The MIDI input task hands the UI task one event for every track a message reaches, and there are 16 places.** One fader that reaches eight tracks fills them with two messages. `[emu]`
+- **A MIDI track sends a parameter's base value again at the next trig without a lock,** but only for a value that is locked somewhere in the pattern. `[emu]`
+- **Mute by CC 94 (global) and CC 110 (pattern):** 0 is on, every other value is mute. `[emu]`
+- **Each MIDI track has its own record in the kit,** at kit + 17862 + 246 x track: name +4, 71 words +20, on/off mask +162, 16 names of 5 characters +166. It stays when the track becomes an audio track and back. `[emu]`
+- **Only the words `0x00` to `0x40` of a MIDI track are saved** (table `0x40213658`, 65 entries); a value in `0x41` to `0x46` is gone after a save. `[doc]` (static)
+- **The LFOs of MIDI tracks give a new value about every 20.8 ms at 120 BPM,** some 48 a second, however fast the LFO is: fine for a slow sweep, coarse for a fast one. `[emu]`
+- **Muted MIDI tracks queue their trigs like the others;** code that reports trigs has to look at the mutes. `[emu]`
+- **Pressure, breath, mod wheel and bend are one word a track:** `0x8000f060`, `0x8000f080`, `0x8000f0a0`, `0x8000f0c0`. The setters and the Digitone II and Syntakt addresses are in [dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md). `[doc]` (static)
+- **The audio interrupt fills a new frame of all parameters, adds these sources in one call (`0x400d9508` at `0x4002e90c`), then the LFOs.** The frame is new in every block, so what a mod adds there never has to be undone. Added is depth x source / 32768, for up to four destinations a source (`0x400d94b8`). `[doc]` (static)
+- **Which parameters are locked on the step that sounds:** three longs a track at `0x47db461c`. Bend and the other sources move locked parameters too. `[doc]` (static) / `[emu]`
+
+## +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) {own-findings-1230}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **A failed card read is not reported (SB68):** the page loader `0x40155cd0` marks the page as valid and drops the answer of the block read (`0x4012e1b6`), so a file read returns the full length with old or empty bytes. We read the same in the stock image. `[doc]` (static)
+- **Two safety copies in one 32 KiB page fail together,** because one block read brings both; give each copy a page of its own (rule A161). `[doc]` (static)
+- **A file write says no (-1) only when no page is free or the file is too long.** `[doc]` (static)
+- **A list entry takes 20 to 24 encoder counts, however long the list is, small values 4 to 5;** a pressed encoder goes eight times as far. `[emu]`
+- **After a turn the value stands in place of the name for about 3.8 s;** a change of page has no picture in between. `[emu]`
+- **A mod page that takes events before stock never resets the idle counter:** after 300 s the display goes dark and stays dark while you turn knobs, after 3,600 s the screen saver starts. Call the reset (`0x40030b50`) yourself. `[emu]`
+- **When a key and an encoder arrive in the same pass, the key comes first.** `[emu]`
+- **The rows of SETTINGS act when YES or NO is released.** `[emu]`
+- **Trig key colours in stock:** with REC on a note trig is red, a lock trig yellow and the running step white; with REC off the running step is red and a track flashes white when it plays. `[emu]`
+- **COMPRESSOR ROUTING:** on its second page trig 4 flips bit 19 of the kit's long, without a light. The bit does nothing in stock, but a kit can carry it, so do not take it as unused. `[emu]`
+- **USB IN in the project settings: the value 1 passes stock's checks but gives no sound.** `[doc]` (static) / `[emu]`
+- **INT TO MAIN is the byte `0x800047a5`:** 0 off, 1 AUTO, 2 on. `[doc]` (static)
+- **In the SHARC the main mix passes `0x1c21d4` before the master compressor and `0x1c2211` behind it;** `0x1c3160` packs the channels for the computer (short-word addresses). `[emu]`
+- **Where the 206,480 instructions of an idle block go:** voices 109,266 (all 32, silent ones too; filter 19,456, overdrive 17,136, base/width 7,140), master compressor 16,589, reverb 14,562, chorus 14,393, unpacking the parameters 12,672, packing for USB 8,133, delay 5,426. Instructions, not cycles (C10). `[emu]`
 
 ## Gaps
 Memory map beyond the numbers above, DSP memory, machine API, parameter-table layout: not collected yet (see `../MINING.md`).

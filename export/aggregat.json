@@ -39673,13 +39673,13 @@
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
-   "text": "Read-only USB SysEx probe in MAIN OS (heavylight's dt2-keyframer, derived from irpina/digihealth via dn2_firmware_explore): `F0 00 20 3C 7D 00 <pack7> F7`. Commands: HELLO 1 (returns word 0) and PEEK 3 (address, up to 256 bytes). There is no write command. It hooks the SysEx router at `0x40120006` (router `0x4011ffda`, header `0x4021e5d2`, send `0x40121d2a`, USB port 2), and the router itself drops device id 0x7D. It fits in 532 bytes of a free 896-byte run in MAIN OS 1.17 (`0x402e4f64`, `0x402e609c`) and coexists with Deja Vu V5.1, Musical V4 and Zoom V11. It also went into an elekloader-built image. It is built with plain binutils (`m68k-linux-gnu-as -mcpu=5475`). Overbridge suspected of conflicting: keep the probe build separate. `[hw]`",
+   "text": "Read-only USB SysEx probe in MAIN OS (by heavylight, derived from irpina/digihealth via dn2_firmware_explore): `F0 00 20 3C 7D 00 <pack7> F7`. Commands: HELLO 1 (returns word 0) and PEEK 3 (address, up to 256 bytes). There is no write command. It hooks the SysEx router at `0x40120006` (router `0x4011ffda`, header `0x4021e5d2`, send `0x40121d2a`, USB port 2), and the router itself drops device id 0x7D. It fits in 532 bytes of a free 896-byte run in MAIN OS 1.17 (`0x402e4f64`, `0x402e609c`) and coexists with Deja Vu V5.1, Musical V4 and Zoom V11. It also went into an elekloader-built image. It is built with plain binutils (`m68k-linux-gnu-as -mcpu=5475`). Overbridge suspected of conflicting: keep the probe build separate. `[hw]`",
    "evidence": "hw",
    "sources": "own-dt2-notes",
    "devices": "digitakt-2",
    "addresses": "0x4011ffda,0x40120006,0x40121d2a,0x4021e5d2,0x402e4f64,0x402e609c",
    "id": 593,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "basis": "private"
   },
   {
@@ -82623,7 +82623,7 @@
   {
    "address": "0x4011ffda",
    "value": 1074921434,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
@@ -82633,7 +82633,7 @@
   {
    "address": "0x40120006",
    "value": 1074921478,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
@@ -82643,7 +82643,7 @@
   {
    "address": "0x40121d2a",
    "value": 1074928938,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
@@ -82653,7 +82653,7 @@
   {
    "address": "0x4021e5d2",
    "value": 1075963346,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
@@ -82663,7 +82663,7 @@
   {
    "address": "0x402e4f64",
    "value": 1076776804,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",
@@ -82673,7 +82673,7 @@
   {
    "address": "0x402e609c",
    "value": 1076781212,
-   "fid": "digitakt-2-sharc-measured#7e155dbf",
+   "fid": "digitakt-2-sharc-measured#92c00806",
    "file": "hardware/devices/digitakt-2-sharc-measured.md",
    "line": 81,
    "section": "Digitakt II (OS 1.17) - SHARC facts measured on a real unit / 8. Measuring on the unit without a debugger",

@@ -452,5 +452,10 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Fields of the sound record lie `0x3c` bytes behind those of the Digitakt II:** filter type `0xdf` (DT2 `0xa3`), bend depth `0xe4` (`0xa8`), legato `0x146` (`0x10a`). `[doc]` (static)
 - **Addresses of the same routines on DT2, DN2 and Syntakt:** [dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md). A dump over USB can very likely come out wrong here too (SB61). `[doc]` (static)
 
+## Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) {dn2-cfw-1231}
+- **Digiwerk 0.7.2 uses `0x46800000`-`0x47800000`:** sample store `0x46800000` to `0x476F0000`, parameter table `0x476F0000` to `0x47700000`, code and variables from `0x47700000`. 0.6.0 to 0.7.1 put a table at `0x47D00000`, inside Multitone 1.3.0's range. `[emu]`
+- **Stock takes an OS update over USB only, with start `0x50`, write `0x51` and end `0x52`;** after YES it writes the flash from the receive buffer and still takes messages (SB71). `[emu]`
+- **The restart after YES takes about 25 s on a unit.** `[hw]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

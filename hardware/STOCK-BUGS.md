@@ -252,6 +252,18 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** stalls seen on a unit; the mechanism shown in the emulator on stock's own code
 - **Evidence:** `[hw]` (stalls) / `[emu]` (mechanism) {dn2-wishes-1204}
 
+### SB71. A second update sent during the flash write corrupts the flash (Digitone II)
+- **Device and OS:** Digitone II 1.12
+- **Area:** OS update over USB SysEx (start `0x50`, write `0x51`, end `0x52`)
+- **Symptom:** in the emulator, a new update started after YES while the first was still being written left 817,688 of 1,984,560 bytes of the flash wrong. Whether a unit then fails to start is inferred.
+- **Trigger:** any sender, Elektron Transfer too, that starts another update after YES.
+- **Cause:** after YES the OS writes the flash out of the memory the file came into and goes on taking messages; the end message answers and closes the screen while the write continues.
+- **Workaround:** send nothing until the unit restarts by itself (about 25 s on a unit).
+- **Test tip:** none on a unit; the emulator's answers to ping, version, start and the first and last blocks match a unit's byte for byte.
+- **Found by:** naturarum (dn2-cfw, notes/FT01)
+- **Status:** open in stock
+- **Evidence:** `[emu]` {dn2-cfw-1231}
+
 ## Digitone mk1
 
 ### SB6. The stock restart does not wait for the +Drive or drain the panel link

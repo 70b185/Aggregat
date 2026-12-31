@@ -2,7 +2,7 @@
 
 # Project families
 
-Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-30. Edit the `relations:` field in `data/projects.yml`.
+Entries in the catalogue that belong together: forks, copies, ports to another device or format, the same mod built for two devices, and projects that build on another project. Use this to avoid counting the same work twice and to find the original. Each link names its evidence (GitHub's fork flag, or the project's own README). Data last verified: 2026-12-31. Edit the `relations:` field in `data/projects.yml`.
 
 | Relation | Meaning |
 |---|---|
@@ -53,12 +53,14 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **Elektron Model:Samples mods (Yan Hugman)** (YanHugman) - builds on **elektron-model-tweaks** (README credits: the mods build on drumkilla's elektron-model-tweaks); bundles **elektron-model-tweaks** (README (2026-11-29): ships drumkilla's modkit-0.5.elemod unchanged, needed by Song Chain). [repo](https://github.com/YanHugman/hugman-ms-mods)
 - **elektron-firmware-tool** (mischa85) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/mischa85/elektron-firmware-tool)
 - **elektron-model-tweaks** (drumkilla) - builds on **elektron-firmware-tool** (README: building scripts are based on elektron-firmware-tool); builds on **ms-multi-output** (README: based on ms-multi-output by Scott Metoyer). [repo](https://github.com/drumkilla/elektron-model-tweaks)
+- **FrankenDN2** (NiKoV35) - builds on **DN2 DT2 firmware research** (README: V1.4 carries the R028 base of armio/dn2-dt2-firmware-research). [repo](https://github.com/NiKoV35/FrankenDN2)
 - **GLIDE (Digitakt)** (ClaidArremer) - builds on **DIGISEQ (Digitakt)** (README: built and tested with the seq-events copy in digitakt-digiseq). [repo](https://github.com/ClaidArremer/digitakt-glide)
 - **Mashverk (Digitone II)** (Eshansky) - builds on **DN2 mk2 Mod (dn2mk2-firmware)** (README: an independent modification of DN2 mk2 mod by De-Pattern, from v1.09 LINK). [repo](https://github.com/Eshansky/Mashverk---Digitone-2-custom-firmware)
 - **Modded Cycles Techno Edition** (mbreilly (m_reilly)) - builds on **Modded Cycles** (README credits: build toolchain, per-track filter, machine list, MACRO and ACID ports); bundles **model909** (README credits: the 909 kick, toms, rim and clap from DMDaudio/model909); bundles **elektron-model-tweaks** (README credits: scrolling names and the mtlib toolkit); builds on **ms-multi-output** (README credits: the original 6-channel USB audio mod). [repo](https://github.com/mbreilly/Modded_cycles_techno_edition)
 - **Model-TG** (TinyGregAudio) - bundles **elektron-model-tweaks** (README: includes drumkilla's tweaks (latching mute, trig preview)). [repo](https://github.com/TinyGregAudio/Model-TG)
 - **model27** (durchgemacht, 18nelli18) - fork of **Modded Cycles** (own README: beta fork of Modded Cycles 1.55); bundles **elektron-model-tweaks** (README: includes drumkilla's tweaks (latching mute, trig preview)); bundles **Control All Config** (README: Modded-Cycles 1.55 plus the Control All Config mod); bundles **Cycles One-Shot** (README: the SAMPLE machine of Cycles One-Shot). [repo](https://github.com/durchgemacht/model27)
 - **model909** (DMDaudio) - builds on **Modded Cycles** (README: built on Modded-Cycles and Model-TG); builds on **Model-TG** (README: Model-TG is ticked with model909). [repo](https://github.com/DMDaudio/model909)
+- **model:re:cycles** (MarcAlx) - builds on **Modded Cycles Techno Edition** (altstrument and README: based on Modded Cycles Techno Edition). [repo](https://github.com/MarcAlx/model-re-cycles)
 - **Monomachine FX and routing for Digitone II (DN2mod fork)** (marky1389 (kittito)) - fork of **DN2 mk2 Mod (dn2mk2-firmware)** (README: unofficial fork of the DN2mod, shares the upstream history through v0.63). [repo](https://github.com/marky1389/mnm-fx-and-routing-fork)
 - **Motor:Cycles (rhythmic-noise firmware)** (nzimas) - bundles **Modded Cycles** (README: mods included from Modded-Cycles are part of Motor:Cycles). [repo](https://github.com/nzimas/motorcycles)
 - **ms-multi-output** (Scott Metoyer) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/scottmetoyer/ms-multi-output)
@@ -108,6 +110,7 @@ Devices: Machinedrum (incl. UW), Monomachine. [repo](https://github.com/joelande
 - **Maschine MD-MM** (sid366) - fork of **Maschine MD-MM (mo0kid)** (git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)). [repo](https://github.com/sid366/maschine-md-mm-combined)
 - **Maschine MD-MM (mo0kid)** (mo0kid) - fork of **Gearmulator MD/MM** (README: an independent fork of joelanders/gearmulator-md-mm). [repo](https://github.com/mo0kid/maschine-md-mm)
 - **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) - builds on **Gearmulator MD/MM** (README: grew out of joelanders' Machinedrum and Monomachine emulation). [repo](https://github.com/radekdymacz/mdmm)
+- **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) - builds on **Gearmulator MD/MM** (README: MDMM is based on gearmulator-md-mm by joelanders). [repo](https://github.com/inforlk/MDMM)
 - **MoDule (MD Drums)** (c0remusic) - builds on **Gearmulator MD/MM** (README: MD Drums came from gearmulator-md-mm); builds on **Machinemodule for MPC OS** (README: Machinemodule by sd88me, the Machinedrum engine without its OS). [repo](https://github.com/c0remusic/MModule)
 
 ## MDS (Machine Dump Standard) (Justin Mammarella)
@@ -275,7 +278,7 @@ Drawn by GitHub from the lineage relations (fork, copy, port, variant, builds on
 
 <!-- relation-graph:start - generated by scripts/build.py from data/projects.yml, do not edit by hand -->
 
-163 entries with 183 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
+166 entries with 186 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
 
 ```mermaid
 flowchart LR
@@ -335,6 +338,7 @@ flowchart LR
     n_dn2_tools_depattern["DN2 Tools (dn2mk2 browser tools)<br/>not stated"]:::none
     n_dn2_wishes["DN2 WISHES<br/>AGPL-3.0"]:::copyleft
     n_dn2_firmware_explore["dn2_firmware_explore<br/>AGPL-3.0-or-later"]:::copyleft
+    n_frankendn2["FrankenDN2<br/>AGPL-3.0"]:::copyleft
     n_gestalt_digitone["GESTALT (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_mashverk["Mashverk (Digitone II)<br/>AGPL-3.0-or-later"]:::copyleft
     n_mnm_fx_routing_dn2["Monomachine FX and routing for Digitone…<br/>AGPL-3.0"]:::copyleft
@@ -408,6 +412,7 @@ flowchart LR
     n_model_tg["Model-TG<br/>MIT"]:::permissive
     n_model27["model27<br/>MIT"]:::permissive
     n_model909["model909<br/>MIT"]:::permissive
+    n_model_re_cycles["model:re:cycles<br/>Apache-2.0"]:::permissive
     n_motorcycles["Motor:Cycles<br/>MIT"]:::permissive
     n_ms_multi_output["ms-multi-output<br/>MIT"]:::permissive
     n_plaits_on_models["plaits-on-models<br/>not recorded"]:::none
@@ -455,6 +460,7 @@ flowchart LR
     n_maschine_md_mm["Maschine MD-MM<br/>GPL-3.0"]:::copyleft
     n_maschine_md_mm_upstream["Maschine MD-MM (mo0kid)<br/>GPL-3.0"]:::copyleft
     n_mdmm["MDMM<br/>not recorded"]:::none
+    n_mdmm_inforlk["MDMM<br/>GPL-3.0"]:::copyleft
     n_modwerk["Modwerk (formerly Octamod)<br/>GPL-3.0-or-later by default; backend (since 2026-10-09) and owner workflows and tools (since 2026-10-25) Elastic-2.0; SDK modules keep their own licences (MIT, GPL-2.0-or-later, GPL-2.0-only and others); GitHub shows NOASSERTION"]:::copyleft
     n_overwitch["Overwitch<br/>GPL-3.0-or-later"]:::copyleft
     n_sidecar_expander["Sidecar | Expander<br/>GPL-2.0"]:::copyleft
@@ -548,6 +554,8 @@ flowchart LR
   %% evidence: README: based on the Overbridge USB reverse engineering in dtdump
   n_dn2mk2 -- "builds on" --> n_dn2_firmware_explore
   %% evidence: docs/CHANGES-FROM-UPSTREAM: forked dnfw at 8c40698
+  n_frankendn2 -- "builds on" --> n_dn2_dt2_firmware_research
+  %% evidence: README: V1.4 carries the R028 base of armio/dn2-dt2-firmware-research
   n_mashverk -- "builds on" --> n_dn2mk2
   %% evidence: README: an independent modification of DN2 mk2 mod by De-Pattern, from v1.09 LINK
   n_digi_roll_studio -- "vendors code from" --> n_elk_herd
@@ -562,6 +570,8 @@ flowchart LR
   %% evidence: README: built on gdeo607's rytm1_mods
   n_rytm1_mods -- "port of" --> n_rytm_mods_src
   %% evidence: README: port of the MKII project to the MK1
+  n_mdmm_inforlk -- "builds on" --> n_gearmulator_md_mm
+  %% evidence: README: MDMM is based on gearmulator-md-mm by joelanders
   n_mdmm -- "builds on" --> n_gearmulator_md_mm
   %% evidence: README: grew out of joelanders' Machinedrum and Monomachine emulation
   n_mds_tools -- "builds on" --> n_mds
@@ -764,6 +774,8 @@ flowchart LR
   %% evidence: README credits: scrolling names and the mtlib toolkit
   n_modded_cycles_techno -- "builds on" --> n_ms_multi_output
   %% evidence: README credits: the original 6-channel USB audio mod
+  n_model_re_cycles -- "builds on" --> n_modded_cycles_techno
+  %% evidence: altstrument and README: based on Modded Cycles Techno Edition
   n_md_webloader -- "bundles" --> n_murdenihcam_usr_machines
   %% evidence: CREDITS: 13 murdenihcam machines in the library
   n_octabam2elemod -- "vendors code from" --> n_octabam

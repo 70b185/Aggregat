@@ -388,3 +388,4 @@ ignore:
   - reuteste/schwung-bitlock   # Elektron-style parameter locks for Bitwig on Ableton Move; not an Elektron device (2026-12-30)
   - nerazin/mono-super   # a software synth modelled after the Monomachine; not a tool for the device itself (2026-12-30)
   - bassimatte/digitakt-mod-index   # the Digitakt Mod Index; watched as dir-digitakt-mod-index in data/watch.yml, not a project (2026-12-30)
+  - jaktoniejaktak/octatrack-kazmix-a1.31   # personal OctaBam/Modwerk builds for two named units, published as built images; not hardware-verified, nothing for others to build (2026-12-31)

@@ -2,12 +2,14 @@
 
 # Monomachine
 
-Data last verified: 2026-12-30
+Data last verified: 2026-12-31
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | - | v1.0.5 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
+| **ems-monomachine-firmware** (June Kiff (emuyia)) | mod | - | 26C31-dev; 1.32B | 26910-release | 2026-12-31 | [repo](https://github.com/emuyia/ems-monomachine-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **Monomodule for MPC OS** (sd88me) | emulator | - | v1.0.5 | v1.0.5 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-monomodule) |
@@ -15,7 +17,6 @@ Data last verified: 2026-12-30
 | **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
 | **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **Mono Chorus CLAP** (nerazin) | tool | - | 0.4.0 | - | 2026-11-10 | [repo](https://github.com/nerazin/mono-chorus-clap) |
-| **ems-monomachine-firmware** (June Kiff (emuyia)) | mod | - | 26B09-beta; 1.32B | 26910-release | 2026-11-09 | [repo](https://github.com/emuyia/ems-monomachine-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
 | **Monomachine Lab** (Jick238) | emulator | - | Monomachine OS 1.32B (user-supplied) | v0.1.4 | 2026-10-21 | [repo](https://github.com/Jick238/monomachine-lab) |
 | **Monomodule for Schwung** (legsmechanical) | emulator | - | - | v0.1.0-test.5 | 2026-09-28 | [repo](https://github.com/legsmechanical/schwung-monomodule) |
@@ -52,6 +53,33 @@ Tests: an emulator of the units; nothing in the repo reports a comparison agains
 Plug-in and standalone emulation of Machinedrum and Monomachine (Gearmulator fork) booting your own OS file. Licence: GPL-3.0-only; distribution: download. Listed by altstrument. Repo read 2026-11-18 (alpha.15 commit messages, mdblocklink.h): carries the Machinedrum OS 1.63 inter-DSP link at the DMA registers instead of clocking ESSI0 word by word; fixed two DSP56300 JIT bugs (cmpm, X/Y halves) that affected every earlier pin (I143). 2026-11-20 (altstrument, alpha.16 of 2026-11-19): fixes silent UW samples after reloading a project with a +Drive, and a Machinedrum that stayed silent after Create Blank +Drive (it now reboots by itself after the format). Emulation CPU use drops from about 38 to 23 % of the real-time budget (Machinedrum) and 65 to 50 % (Monomachine) in the maintainer's check on Apple silicon. 2026-12-08 (README, doc/md_mm_computer_keyboard.md, alpha.17): the front panel can be played from the computer keyboard with keys the user learns in Settings (none bound at first, so any layout works); on in the standalone apps, off by default in plug-ins; keys are saved in a plain-text file per machine. The hold handling comes from nerazin/gearmulator-md-mm-test.
 
 _Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/elektron/md/mdLib/mdblocklink.h (2026-11-18), altstrument alpha.16 notes (2026-11-20), README, doc/md_mm_computer_keyboard.md (2026-12-08), doc/md_mm_ram_fields.md (read 2026-12-20)_
+
+</details>
+
+### MDMM (Machinedrum and Monomachine plug-ins)
+
+**Windows plug-ins of the Gearmulator Machinedrum and Monomachine emulation with a pattern editor, a mixer and drawn panels.**
+
+The Gearmulator emulation of the Machinedrum and Monomachine, dressed up for the studio. These Windows plug-ins add a pattern editor, a mixer, an output per track, a kit library and patterns you drag out as MIDI, in light and dark panels.
+
+- pattern editor and mixer
+- an output for each track
+- kit library and patterns dragged out as MIDI
+- VST3, CLAP and standalone
+
+**Good to know:** Windows only. You need your own OS files, as with the original emulation.
+
+[repo](https://github.com/inforlk/MDMM)
+
+<details><summary>Details and change log</summary>
+
+Version: latest release on GitHub (by 2026-12-31); 1.0.0 to 1.0.4 were published as MDMM-Metcha
+
+2026-12-31 (README): based on joelanders' gearmulator-md-mm, itself based on Gearmulator; the emulation is theirs. Adds a pattern editor, mixer, drawn light and dark panels, an output per track, startup memory, kit library, MIDI drag-out of patterns, automatable knobs, CLAP and lower CPU use. Not the same project as radekdymacz/mdmm (entry mdmm). Found by GitHub search.
+
+_Related: builds on `gearmulator-md-mm` (README: MDMM is based on gearmulator-md-mm by joelanders) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: state/NEW.md 2026-12-31, README.md (read 2026-12-31)_
 
 </details>
 
@@ -103,7 +131,7 @@ The Monomachine is over twenty years old and just got trig conditions. This cust
 
 <details><summary>Details and change log</summary>
 
-Version: 26B09-beta (2026-11-09): ARP p-locks, trig conditions to 8:8 plus PRE/NEI, microtiming, multi-trig edit, page transpose, BBOX sample manager (SDS and a compressed format shared with compatible Machinedrum firmware), DPRO>SBOX machine
+Version: 26C31-dev (tag, 2026-12-31, a development build; no notes) 26B09-beta (2026-11-09): ARP p-locks, trig conditions to 8:8 plus PRE/NEI, microtiming, multi-trig edit, page transpose, BBOX sample manager (SDS and a compressed format shared with compatible Machinedrum firmware), DPRO>SBOX machine
 
 Base OS: 1.32B
 

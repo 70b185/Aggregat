@@ -196,3 +196,9 @@ From Modwerk's playhead research; never checked on a unit.
 - **A trig key plays and records a note through `0x40028b44(object, track, note, velocity, x)`** and ends it through `0x40028bfe(object, track, note)`. `[emu]` (digiemu)
 - **The MIDI task picks its handler at `0x400d4954` for DIN and at `0x400d49be` for USB.** `[emu]` (digiemu)
 - **Stock holds a finished but unused pattern change at the next step,** as on the Digitakt II: `0x40070492`, flag `0x4199ecfc` ([dt2-dn2-st-routines.md](../common/dt2-dn2-st-routines.md)). A dump over USB can very likely come out wrong here too (SB61). `[doc]` (static)
+
+## Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) {dt-og-1231}
+- **OS 1.54: `.bss` is `0x40253000..0x439d1000`, zeroed at boot; the main stack starts at `0x48000000`;** on 1.52A `.bss` ends at `0x439902a0`. `[doc]`
+- **RAM above `.bss` (`0x439d1000` up) is not cleared and survived an OS update on a unit** (I396). `[hw]`
+- **The startup-menu recovery takes DIN MIDI only, not USB,** about 5 to 10 minutes; after a boot-path fault the unit may first have to stay unplugged (I395). `[hw]`
+- **The raw NOR/DSPI flash driver of 1.52A sits at `0x400d7fc8..0x400d98f6`;** the project leaves it and the other update ranges unchanged. Where the startup menu's upgrade code lives is not traced. `[doc]`

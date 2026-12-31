@@ -327,6 +327,12 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A162. Never write into a kit or pattern only because it was loaded.** On the Digitakt II every pattern has its own kit; a private build that linked sounds after each load would have overwritten the sounds of every pattern the user opened, and with LIVE RECORDING on it wrote hundreds of locks ([I388](INCIDENTS.md#i388-linking-sounds-overwrote-the-kit-of-every-pattern-visited-private-build-digitakt-ii-found-in-review-and-in-the-emulator)). Ask the user first, and keep such a copy out of the recorder. `[emu]` {own-findings-1230} (not independently checked)
 
+**A163. A unit that will not turn on after a boot-path fault is not yet bricked: leave it unplugged for a while before you try the startup menu again.** A Digitakt mk1 stayed off after an exception screen until it had been unplugged, then the startup menu opened (I395). `[hw]` {dt-og-1231}
+
+**A164. RAM that the OS does not clear can survive an OS update: tie your marker to your build's layout, not only to your mod.** A Digitakt mk1 test image took an earlier build's data as its own after an update (I396). `[hw]` {dt-og-1231}
+
+**A165. While a stock update is being written, send nothing else to the unit, and never a second update.** In the Digitone II emulator, stock went on taking messages after YES and a second update left the flash a mixture (SB71). `[emu]` {dn2-cfw-1231}
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

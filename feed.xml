@@ -4,9 +4,41 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: Syntakt Workbench (pattern generator) (Tool, Syntakt)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=syntakt-workbench"/>
+    <id>https://70b185.github.io/Aggregat/#project-syntakt-workbench</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Tools that pull patterns and tracks out of Syntakt projects, blend them and send the results back to the unit over USB.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: model:re:cycles (Mod, Model:Cycles)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=model-re-cycles"/>
+    <id>https://70b185.github.io/Aggregat/#project-model-re-cycles</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Model:Cycles mod where you choose which of 43 machines go into your build, with an insert effect per track, a second LFO and an arpeggiator.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: MDMM (Machinedrum and Monomachine plug-ins) (Emulator, Machinedrum, Monomachine)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=mdmm-inforlk"/>
+    <id>https://70b185.github.io/Aggregat/#project-mdmm-inforlk</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>Windows plug-ins of the Gearmulator Machinedrum and Monomachine emulation with a pattern editor, a mixer and drawn panels.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: FrankenDN2 (Mod, Digitone II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=frankendn2"/>
+    <id>https://70b185.github.io/Aggregat/#project-frankendn2</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Digitone II mod that brings the Digitakt II's sample machines, a recorder and 42-channel USB audio, built from your own OS files.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: Mashverk (Digitone II) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=mashverk"/>
@@ -417,36 +449,5 @@
     <id>https://70b185.github.io/Aggregat/#commit-85d68695b56b</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: quasmod (Digitone II) (Mod, Digitone II)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=quasmod"/>
-    <id>https://70b185.github.io/Aggregat/#project-quasmod</id>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Digitone II firmware mod forked from DN2MK2-MNMFX that keeps the Digitakt II sample machines and adds stereo samples and faster loading.</summary>
-  </entry>
-  <entry>
-    <title>Daily update 2026-12-20</title>
-    <link href="https://github.com/70b185/Aggregat/commit/8a3fe71abc7f66789042fcdd2b2e04de4dcd5b6a"/>
-    <id>https://70b185.github.io/Aggregat/#commit-8a3fe71abc7f</id>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>New in the catalogue: TempoSlice (Analog Rytm MKII) (Mod, Analog Rytm)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=rytm2-temposlice"/>
-    <id>https://70b185.github.io/Aggregat/#project-rytm2-temposlice</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>An elekloader mod for the Analog Rytm MKII that adds TEMPO SLC, a sample machine that slices a sample on a tempo grid.</summary>
-  </entry>
-  <entry>
-    <title>New in the catalogue: digitone-harness (Tool, Digitone)</title>
-    <link href="https://70b185.github.io/Aggregat/?p=digitone-harness"/>
-    <id>https://70b185.github.io/Aggregat/#project-digitone-harness</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="project"/>
-    <summary>A Linux tool that plays songs written as text files on an original Digitone over MIDI and records the result.</summary>
   </entry>
 </feed>

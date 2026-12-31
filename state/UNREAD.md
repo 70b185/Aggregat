@@ -2,14 +2,13 @@
 
 # Notes nobody here has read yet
 
-1167 of 2664 test logs, findings and status notes in the watched repos are not marked as read, in 88 projects; from 49 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
+1172 of 2686 test logs, findings and status notes in the watched repos are not marked as read, in 89 projects; from 49 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
 
 Not marked does not prove unread: before 2026-12-28 nobody kept this register, and it was started from the files our sources name and the files later change reports listed.
 
 | Project | Devices | Read | Unread | results / findings / status | Start with |
 |---|---|---|---|---|---|
-| [dt-og-plus-plus](https://github.com/videomusik/dt_og_plus_plus) | digitakt | 0 | 49 | 2 / 46 / 1 | `notes/flash_recovery.md`, `notes/hardware.md`, `notes/analysis_method.md`, `notes/emulator.md` |
-| [octatrack-modules-radiohagen](https://github.com/radiohagen/octatrack-modules) | octatrack | 0 | 1 | 1 / 0 / 0 | `docs/VERIFICATION.md` |
+| [frankendn2](https://github.com/NiKoV35/FrankenDN2) | digitone-2 | 0 | 12 | 9 / 3 / 0 | `docs/releases/v1.0-hardware-protocol.md`, `docs/releases/v1.0-hardware-verdicts.md`, `docs/releases/v1.1-hardware-protocol.md`, `docs/releases/v1.2-hardware-protocol.md` |
 | [ot-mods-hteah](https://github.com/Hteah/ot-mods) | octatrack | 0 | 1 | 1 / 0 / 0 | `overlay/docs/contributing/TRAPS.md` |
 | [spokes](https://github.com/AveyCole/SPOKES) | model-cycles | 0 | 1 | 1 / 0 / 0 | `VALIDATION.md` |
 | [octaplay](https://github.com/devilfish707/Octaplay) | octatrack | 0 | 2 | 1 / 1 / 0 | `playmodes/TESTING.md`, `playmodes/INVESTIGATION.md` |
@@ -33,6 +32,7 @@ Not marked does not prove unread: before 2026-12-28 nobody kept this register, a
 | [modeldigi](https://github.com/simonjohansson/ModelDigi) | digitakt | 0 | 1 | 0 / 1 / 0 | `docs/architecture.md` |
 | [elektrob-1](https://github.com/simonjohansson/elektrob-1) | digitakt, digitone | 0 | 2 | 0 / 2 / 0 | `docs/architecture.md`, `docs/references.md` |
 | [filter-fx](https://github.com/DigiAlchemydsp/Filter-FX) | digitakt, digitone | 0 | 2 | 0 / 1 / 1 | `filter-fx-dn/RE_NOTES_DN.md`, `HANDOFF.md` |
+| [syntakt-workbench](https://github.com/bento909/syntakt-workbench) | syntakt | 0 | 2 | 0 / 1 / 1 | `re/FINDINGS.md`, `ROADMAP.md` |
 | [digitakt-sidecar-pi](https://github.com/soejrd/digitakt-sidecar) | digitakt | 0 | 4 | 0 / 2 / 2 | `docs/REFERENCES.md`, `docs/V01-remote-probe.md`, `PROGRESS.md`, `docs/R07-usb-coldfire-handoff.md` |
 | [mnm-fx-routing-dn2](https://github.com/marky1389/mnm-fx-and-routing-fork) | digitone-2 | 0 | 4 | 0 / 3 / 1 | `docs/memory-map.md`, `docs/v0637-bench-notes.md`, `research/mnmfx/chain_notes.md`, `docs/ROADMAP.md` |
 | [sympakt](https://github.com/sinedied/sympakt) | syntakt | 0 | 4 | 0 / 4 / 0 | `.agents/skills/image-gen/references/sample-prompts.md`, `.agents/skills/readme/references/examples.md`, `.agents/skills/skill-creator/references/output-patterns.md`, `.agents/skills/skill-creator/references/workflows.md` |
@@ -49,4 +49,4 @@ Not marked does not prove unread: before 2026-12-28 nobody kept this register, a
 | [chord-keys](https://github.com/byNicoHeuser/Modded-Cycles) | model-cycles | 0 | 40 | 0 / 40 / 0 | `notes/01-ms-multi-output.md`, `notes/02-format-os-syx.md`, `notes/03-plateforme-coldfire.md`, `notes/04-usb-audio.md` |
 | [digialchemy-gamepack-1](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) | digitone | 0 | 1 | 0 / 0 / 1 | `HANDOFF.md` |
 
-48 more projects follow: `python3 scripts/unread_notes.py --show ID`.
+49 more projects follow: `python3 scripts/unread_notes.py --show ID`.

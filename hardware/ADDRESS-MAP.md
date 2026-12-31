@@ -3,9 +3,9 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-30, research snapshot `6f43541566ea`.
+Data checked 2026-12-31, research snapshot `6f43541566ea`.
 
-## Digitakt (MKI) (194 addresses)
+## Digitakt (MKI) (199 addresses)
 
 | Address | Facts |
 |---|---|
@@ -132,6 +132,8 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x400d5c1c` | [emu] [digitakt.md:177](../hardware/devices/digitakt.md#L177) The live MIDI path in and out (OS 1.54, digiemu and one unit, Digi Expression, 2026-11-07) |
 | `0x400d6c80` | [emu] [digitakt.md:123](../hardware/devices/digitakt.md#L123) Modwerk CC Remap: the incoming-CC path (OS 1.54, Core 2.1, 2026-10-29 to 11-12) |
 | `0x400d7c70` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
+| `0x400d7fc8` | [doc] [digitakt.md:204](../hardware/devices/digitakt.md#L204) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
+| `0x400d98f6` | [doc] [digitakt.md:204](../hardware/devices/digitakt.md#L204) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x400d9abc` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
 | `0x400e096c` | [hw] [digitakt.md:91](../hardware/devices/digitakt.md#L91) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
 | `0x400e0b94` | [hw] [digitakt.md:91](../hardware/devices/digitakt.md#L91) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11)<br>[emu] [digitakt.md:123](../hardware/devices/digitakt.md#L123) Modwerk CC Remap: the incoming-CC path (OS 1.54, Core 2.1, 2026-10-29 to 11-12) |
@@ -151,6 +153,7 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x40200000` | [doc] [memory-maps.md:94](../hardware/common/memory-maps.md#L94) Details per device |
 | `0x4020db60` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x4020df10` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
+| `0x40253000` | [doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x4025ca40` | [emu] [digitakt.md:154](../hardware/devices/digitakt.md#L154) DT1 core 4.5 and TELOS 0.4 (OS 1.53/1.54, emulator, 2026-12-01)<br>[doc] [digitakt.md:17](../hardware/devices/digitakt.md#L17) Memory and code placement (core 2.x, elekloader) |
 | `0x4025da40` | [emu] [digitakt.md:154](../hardware/devices/digitakt.md#L154) DT1 core 4.5 and TELOS 0.4 (OS 1.53/1.54, emulator, 2026-12-01) |
 | `0x4028e000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
@@ -184,12 +187,14 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x42c5ba64` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
 | `0x431650e0` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
 | `0x43229e60` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
+| `0x439902a0` | [doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
+| `0x439d1000` | [hw] [digitakt.md:202](../hardware/devices/digitakt.md#L202) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30)<br>[doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x43bd84e0` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
 | `0x43eb0000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
 | `0x47bc0000` | [doc] [digitakt.md:16](../hardware/devices/digitakt.md#L16) Memory and code placement (core 2.x, elekloader) |
 | `0x47be0000` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x47c00000` | [doc] [digitakt.md:16](../hardware/devices/digitakt.md#L16) Memory and code placement (core 2.x, elekloader)<br>[doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
-| `0x48000000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
+| `0x48000000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device<br>[doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x80001a18` | [emu] [digitakt.md:25](../hardware/devices/digitakt.md#L25) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu)<br>[doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
@@ -1409,7 +1414,7 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (1023 addresses)
+## Digitone II (1025 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2312,14 +2317,16 @@ Data checked 2026-12-30, research snapshot `6f43541566ea`.
 | `0x467e8000` | [doc] [emu] [digitone-2-internals.md:201](../hardware/devices/digitone-2-internals.md#L201) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12) |
 | `0x467f0000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
 | `0x467fffff` | [doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
-| `0x46800000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-firmware-map.md:66](../hardware/devices/digitone-2-os111-firmware-map.md#L66) Build pipeline (`cfmod.py`, `dspblocks.py`, `zcache.py`)<br>[emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[emu] [digitone-2-internals.md:9](../hardware/devices/digitone-2-internals.md#L9) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
+| `0x46800000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-firmware-map.md:66](../hardware/devices/digitone-2-os111-firmware-map.md#L66) Build pipeline (`cfmod.py`, `dspblocks.py`, `zcache.py`)<br>[emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[emu] [digitone-2-internals.md:9](../hardware/devices/digitone-2-internals.md#L9) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch)<br>[emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
 | `0x46900000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
 | `0x46a00000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x46afc000` | [doc] [digitone-2-internals.md:328](../hardware/devices/digitone-2-internals.md#L328) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x46f00000` | [doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
+| `0x476f0000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) |
 | `0x476f8000` | [hw] [digitone-2.md:281](../hardware/devices/digitone-2.md#L281) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
-| `0x47800000` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
-| `0x47d00000` | [doc] [digitone-2.md:83](../hardware/devices/digitone-2.md#L83) Parameter table details (OS 1.12; dn2-cfw `docs/parameter-table-growth.md`) |
+| `0x47700000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) |
+| `0x47800000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
+| `0x47d00000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:83](../hardware/devices/digitone-2.md#L83) Parameter table details (OS 1.12; dn2-cfw `docs/parameter-table-growth.md`) |
 | `0x47e00000` | [doc] [hw] [digitone-2.md:63](../hardware/devices/digitone-2.md#L63) Architecture<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x47e075a4` | [doc] [hw] [digitone-2.md:63](../hardware/devices/digitone-2.md#L63) Architecture |
 | `0x47f00000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[emu] [digitone-2-internals.md:9](../hardware/devices/digitone-2-internals.md#L9) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |

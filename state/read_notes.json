@@ -66,6 +66,7 @@
   "RELEASE-NOTES-0.6.0.md",
   "RELEASE-NOTES-0.6.1.md",
   "RELEASE-NOTES-0.7.0.md",
+  "RELEASE-NOTES-0.7.1.md",
   "TONVERK-CONNECTION-VALIDATION.md",
   "TONVERK-KIT-VALIDATION.md",
   "TONVERK-PROJECT-IMPORT-NOTES.md",
@@ -89,6 +90,8 @@
   "docs/HARDWARE-CHECKS.md",
   "docs/TESTING.md",
   "docs/archive/HANDOVER.md",
+  "docs/design/architecture-review-layers.md",
+  "docs/design/architecture-review-structure.md",
   "docs/design/architecture-rules.md",
   "docs/findings/01-container-and-patching.md",
   "docs/findings/02-machines-and-parameters.md",
@@ -261,6 +264,9 @@
   "docs/findings/248-script-vm-in-mantra.md",
   "docs/findings/249-midi-word-patch.md",
   "docs/findings/25-digikit-safety.md",
+  "docs/findings/250-midi-learn-knob-probe.md",
+  "docs/findings/250-wander-in-mantra.md",
+  "docs/findings/251-view-led-claim.md",
   "docs/findings/26-rust-on-coldfire.md",
   "docs/findings/27-module-schema.md",
   "docs/findings/28-digikit-menu.md",
@@ -480,6 +486,8 @@
   "notes/DRV7-tube.md",
   "notes/DRV8-drive-2x.md",
   "notes/DRV9-fm-drum-fold.md",
+  "notes/FB01-foundation-build.md",
+  "notes/FT01-firmware-transfer.md",
   "notes/FUS1-fusion-study.md",
   "notes/JN1-one-build-study.md",
   "notes/MR01-morph-reverb.md",
@@ -662,6 +670,16 @@
  "dnx": [
   "docs/KNOWN-ISSUES.md",
   "docs/references.md"
+ ],
+ "dt-og-plus-plus": [
+  "notes/emulator.md",
+  "notes/flash_recovery.md",
+  "notes/hardware.md",
+  "os/1.52A/notes/emulator_runs.md",
+  "os/1.52A/notes/open_questions.md",
+  "os/1.52A/notes/update_moat.md",
+  "os/1.54/notes/compatibility.md",
+  "os/1.54/notes/memory_map.md"
  ],
  "dt2-advanced-sequencer": [
   "docs/VERIFICATION.md"
@@ -1448,6 +1466,9 @@
  ],
  "octatrack-manager": [
   "user-guide/docs/reference/keyboard-shortcuts.md"
+ ],
+ "octatrack-modules-radiohagen": [
+  "docs/VERIFICATION.md"
  ],
  "plock": [
   "HARDWARE-TEST.md"

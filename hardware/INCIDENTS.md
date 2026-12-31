@@ -3922,6 +3922,29 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A26
 - **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
 
+### I395. After a boot-path fault the Digitakt would not turn on until it stayed unplugged (dt_og_plus_plus, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.52A, a dt_og_plus_plus test build, by 2026-12-30
+- **Seen:** a fault in the boot path showed an exception screen and then left the unit refusing to turn on; switching it on twice in a row was not enough.
+- **Cause:** the modded build's boot-path fault; why the unit then stays off is not known.
+- **Fix:** leave the unit unplugged for a while, then the startup menu opens and stock goes back on over DIN MIDI (not USB).
+- **Status:** fixed in code
+- **Fix checked:** unit
+- **Note:** the project keeps the boot loader, the updater and the update path's ranges of the main OS unchanged in every build, so this route stays open.
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {dt-og-1231}
+- **Rule:** A163
+
+### I396. RAM kept its contents across an OS update, and a new build took the old build's data as its own (dt_og_plus_plus, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, dt_og_plus_plus test images, by 2026-12-30
+- **Seen:** after an OS update the RAM above the OS's `.bss` still held the earlier build's state; a test image accepted the earlier stage's marker and called its table 8 bytes off.
+- **Cause:** stock does not clear that RAM, and the marker did not tell the two builds' layouts apart.
+- **Fix:** the marker now follows the code's layout; until it is this build's own, the first key event, kit save or kit load clears the state and writes it.
+- **Status:** fixed in code
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {dt-og-1231}
+- **Rule:** A164
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

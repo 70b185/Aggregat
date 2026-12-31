@@ -2,14 +2,16 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2026-12-30
+Data last verified: 2026-12-31
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
+| **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | - | v1.0.5 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
+| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26C30-dev | 26C30-dev | 2026-12-30 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-30 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.6.3 | v1.6.3 | 2026-12-29 | [repo](https://github.com/K-X420/ModuleDrum) |
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-29 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **Machinemodule for MPC OS** (sd88me) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-machinedrum) · [homepage](https://sd88me.github.io/mpc-vst-plugins/) |
@@ -32,7 +34,6 @@ Data last verified: 2026-12-30
 | **machinedrum-kit** (Janne Heikkarainen) | research | - | Machinedrum SPS-1UW OS 1.63 (supplied by you) | - | 2026-10-19 | [repo](https://github.com/janne808/machinedrum-kit) |
 | **Machinedrum USR machines (RASP, KOOK, SMSH...)** (SamplesAndSnacks) | mod | - | Machinedrum with MDX X.20 | - | 2026-10-18 | [repo](https://github.com/SamplesAndSnacks/machinedrum-rasp) |
 | **MachineModule (desktop)** (AcidReff) | emulator | - | 0.4.6 | v0.4.6 | 2026-10-16 | [repo](https://github.com/AcidReff/MachineModule) |
-| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26A09-beta | 26A09-beta | 2026-10-09 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **MDS (Machine Dump Standard)** (Justin Mammarella) | library | - | MDS 1.1; MDX 2.0 (X.20 or later) | - | 2026-10-09 | [repo](https://github.com/jmamma/MDS) |
 | **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 B | - | 2026-10-09 | [repo](https://github.com/jmamma/MDX) |
 | **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
@@ -65,7 +66,7 @@ The Machinedrum with the sequencer of a modern Elektron. Tracks run at their own
 
 <details><summary>Details and change log</summary>
 
-Version: 26A09-beta (2026-10-09)
+Version: 26C30-dev (tag, 2026-12-30, a development build; no notes) 26A09-beta (2026-10-09)
 
 Custom Machinedrum OS (independent track lengths/speeds, trig conditions, microtiming, 128 kits, many MDX-derived fixes), patched in the browser from your OS file. Patcher only, no source. Licence: unspecified; distribution: patch-your-own. Listed by altstrument.
 
@@ -124,6 +125,33 @@ Tests: an emulator of the units; nothing in the repo reports a comparison agains
 Plug-in and standalone emulation of Machinedrum and Monomachine (Gearmulator fork) booting your own OS file. Licence: GPL-3.0-only; distribution: download. Listed by altstrument. Repo read 2026-11-18 (alpha.15 commit messages, mdblocklink.h): carries the Machinedrum OS 1.63 inter-DSP link at the DMA registers instead of clocking ESSI0 word by word; fixed two DSP56300 JIT bugs (cmpm, X/Y halves) that affected every earlier pin (I143). 2026-11-20 (altstrument, alpha.16 of 2026-11-19): fixes silent UW samples after reloading a project with a +Drive, and a Machinedrum that stayed silent after Create Blank +Drive (it now reboots by itself after the format). Emulation CPU use drops from about 38 to 23 % of the real-time budget (Machinedrum) and 65 to 50 % (Monomachine) in the maintainer's check on Apple silicon. 2026-12-08 (README, doc/md_mm_computer_keyboard.md, alpha.17): the front panel can be played from the computer keyboard with keys the user learns in Settings (none bound at first, so any layout works); on in the standalone apps, off by default in plug-ins; keys are saved in a plain-text file per machine. The hold handling comes from nerazin/gearmulator-md-mm-test.
 
 _Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/elektron/md/mdLib/mdblocklink.h (2026-11-18), altstrument alpha.16 notes (2026-11-20), README, doc/md_mm_computer_keyboard.md (2026-12-08), doc/md_mm_ram_fields.md (read 2026-12-20)_
+
+</details>
+
+### MDMM (Machinedrum and Monomachine plug-ins)
+
+**Windows plug-ins of the Gearmulator Machinedrum and Monomachine emulation with a pattern editor, a mixer and drawn panels.**
+
+The Gearmulator emulation of the Machinedrum and Monomachine, dressed up for the studio. These Windows plug-ins add a pattern editor, a mixer, an output per track, a kit library and patterns you drag out as MIDI, in light and dark panels.
+
+- pattern editor and mixer
+- an output for each track
+- kit library and patterns dragged out as MIDI
+- VST3, CLAP and standalone
+
+**Good to know:** Windows only. You need your own OS files, as with the original emulation.
+
+[repo](https://github.com/inforlk/MDMM)
+
+<details><summary>Details and change log</summary>
+
+Version: latest release on GitHub (by 2026-12-31); 1.0.0 to 1.0.4 were published as MDMM-Metcha
+
+2026-12-31 (README): based on joelanders' gearmulator-md-mm, itself based on Gearmulator; the emulation is theirs. Adds a pattern editor, mixer, drawn light and dark panels, an output per track, startup memory, kit library, MIDI drag-out of patterns, automatable knobs, CLAP and lower CPU use. Not the same project as radekdymacz/mdmm (entry mdmm). Found by GitHub search.
+
+_Related: builds on `gearmulator-md-mm` (README: MDMM is based on gearmulator-md-mm by joelanders) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: state/NEW.md 2026-12-31, README.md (read 2026-12-31)_
 
 </details>
 
@@ -806,7 +834,7 @@ An app store for the Machinedrum. Browse a big library of user machines on your 
 
 <details><summary>Details and change log</summary>
 
-Version: 2026-12-29: 221 machines (the minimal build 47) 2026-12-25: 219 machines (the minimal build 45, with the EXP-G, EXP-T and EXP-U guides); a slot read that answers Busy is retried for up to 30 s main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20)
+Version: 2026-12-30: 223 machines (the minimal build 49) 2026-12-29: 221 machines (the minimal build 47) 2026-12-25: 219 machines (the minimal build 45, with the EXP-G, EXP-T and EXP-U guides); a slot read that answers Busy is retried for up to 30 s main (2026-12-21): 217 machines; minimal's set now 43, with the RVB-D1/D2 pair adapted from the MIT dattorro-verb. Before: main (2026-12-20): 215 machines (minimal's set now 41, among them RVB-K and RVB-Y stereo reverbs that need no RAM slot); the loader checks each target slot again before sending and stops if the device refuses a slot in use (NAK 10). Before: main (2026-12-19): the library lists 213 MDX X.20 user machines by seven authors (bento909, dbx, drelva, jmamma, minimal, murdenihcam, waftlord) with source links pinned to exact revisions, plus WTB-03 and WTB-04 wavetables. Before: untagged (c0494d8, 2026-11-20)
 
 Base OS: Machinedrum running MDX X.20
 

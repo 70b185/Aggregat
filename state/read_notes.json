@@ -445,6 +445,8 @@
   "outputs/Digitone-E04-hardware-startup-incident.md"
  ],
  "digitone-drum-mode": [
+  "ROADMAP.md",
+  "docs/STATUS.md",
   "docs/debugging.md"
  ],
  "digitone-harness": [
@@ -752,6 +754,11 @@
  ],
  "flex-plus": [
   "RELEASE-NOTES.md"
+ ],
+ "frankendn2": [
+  "docs/releases/v1.0-hardware-verdicts.md",
+  "docs/releases/v1.0-notes.md",
+  "docs/releases/v1.5-hardware-protocol.md"
  ],
  "gearmulator-md-mm": [
   "doc/dsp_performance_history.md",
@@ -1371,6 +1378,7 @@
   "sdk/octatrack/modules/void/evidence/hardware.md",
   "sdk/octatrack/modules/void/evidence/qualification-fillin.md",
   "sdk/octatrack/modules/void/evidence/unit-results.md",
+  "sdk/octatrack/modules/xfader-cut/TESTING.md",
   "sdk/runtime/logging/TESTING.md",
   "sdk/zoom/modules/arrakis/TESTING.md",
   "sdk/zoom/modules/carillon/TESTING.md",
@@ -1419,6 +1427,7 @@
  ],
  "octabam": [
   "changelog.d/chords-note-setup.md",
+  "changelog.d/formprobe-engine.md",
   "changelog.d/machine-midi-notes.md",
   "changelog.d/shimmer-handover.md",
   "docs/contributing/FAILURE_MODES.md",
@@ -1469,6 +1478,9 @@
  ],
  "octatrack-modules-radiohagen": [
   "docs/VERIFICATION.md"
+ ],
+ "ot-mods-hteah": [
+  "overlay/docs/contributing/TRAPS.md"
  ],
  "plock": [
   "HARDWARE-TEST.md"

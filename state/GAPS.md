@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2026-12-31: 221 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1181 of 1326 are filled (89 %); 121 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1200 of 1350 are filled (89 %); 122 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
-| base OS | 6 |
+| base OS | 8 |
 | version | 55 |
 | tested | 0 |
-| install | 60 |
+| install | 63 |
 | features | 0 |
 | licence | 24 |
 
@@ -90,6 +90,7 @@ As of 2026-12-31: 221 entries in the mods list (without unreachable repos, unver
 | [FERAL (nine noisy models)](../p/feral/) (`feral`) | 1 | version |
 | [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (`machinedrum-rasp`) | 1 | version, install |
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
+| [model:re:cycles](../p/model-re-cycles/) (`model-re-cycles`) | 1 | install |
 | [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
 | [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install, licence |
 | [reslicer](../p/reslicer-digitakt/) (`reslicer-digitakt`) | 1 | version |
@@ -111,6 +112,8 @@ As of 2026-12-31: 221 entries in the mods list (without unreachable repos, unver
 | [Voyce (Digitone II singing voice machine)](../p/digivoice-voyce/) (`digivoice-voyce`) | 0 | install |
 | [DIRECT JUMP (Digitone)](../p/directjump-digitone/) (`directjump-digitone`) | 0 | version |
 | [Digitone MK1 Modding Project](../p/elektron-mods-rumorismo/) (`elektron-mods-rumorismo`) | 0 | version, install, licence |
+| [FrankenDN2](../p/frankendn2/) (`frankendn2`) | 0 | base OS, install |
+| [Mashverk (Digitone II)](../p/mashverk/) (`mashverk`) | 0 | base OS, install |
 | [Model:Samples battery base](../p/model-samples-battery-base/) (`model-samples-battery-base`) | 0 | base OS |
 | [OT MODS (Hteah)](../p/ot-mods-hteah/) (`ot-mods-hteah`) | 0 | version |
 | [PassOS](../p/passos/) (`passos`) | 0 | install |

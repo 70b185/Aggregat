@@ -333,6 +333,14 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A165. While a stock update is being written, send nothing else to the unit, and never a second update.** In the Digitone II emulator, stock went on taking messages after YES and a second update left the flash a mixture (SB71). `[emu]` {dn2-cfw-1231}
 
+**A166. Before you patch a table, find out whether the OS or the base copies it to RAM at boot, and patch the copy's source.** FrankenDN2's LFO count edits sat at the stock addresses of a table that had been copied to RAM, so nothing changed (I397). `[hw]` {frankendn2-0101}
+
+**A167. When a unit misbehaves after a rewrite that the emulator calls cheaper, take the rewrite out on the unit (A/B) before you trust the emulator.** A send-loop rewrite made a Digitone II's input meters lag while the emulator showed it 9 % cheaper (I398). `[hw]` {frankendn2-0101}
+
+**A168. When you replace a stock open path, do every reference count it does.** A grafted page opener on a Digitone II skipped one increment and crashed with DS0059 on project loads (I399). `[hw]` {frankendn2-0101}
+
+**A169. Before you place a detour, check that no stock branch lands inside its bytes.** An Octatrack detour covered an instruction that a MIDI branch enters mid-way, and the unit crashed (I400). `[hw]` {ot-mods-0101}
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

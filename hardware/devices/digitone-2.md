@@ -457,5 +457,9 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **Stock takes an OS update over USB only, with start `0x50`, write `0x51` and end `0x52`;** after YES it writes the flash from the receive buffer and still takes messages (SB71). `[emu]`
 - **The restart after YES takes about 25 s on a unit.** `[hw]`
 
+## FrankenDN2: the live parameter table and RAM use (OS 1.11, V1.5, 2026-12-31) {frankendn2-0101}
+- **The R028 base copies the live parameter table at boot:** 122,749 longwords from image `0x4033259c` to RAM `0x47a58000`; patches at the stock addresses miss it (I397). `[hw]`
+- **V1.5 keeps its LFO-wave state at `0x46740000` (8 KiB) and glyph tiles at `0x46750000`,** per the project. `[doc]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

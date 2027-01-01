@@ -2,19 +2,19 @@
 
 # Monomachine
 
-Data last verified: 2026-12-31
+Data last verified: 2027-01-01
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | - | v1.0.5 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
+| **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
+| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v1.0.0-rc5; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-12-31 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
 | **ems-monomachine-firmware** (June Kiff (emuyia)) | mod | - | 26C31-dev; 1.32B | 26910-release | 2026-12-31 | [repo](https://github.com/emuyia/ems-monomachine-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
-| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-21 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
+| **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-31 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **Monomodule for MPC OS** (sd88me) | emulator | - | v1.0.5 | v1.0.5 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-monomodule) |
 | **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
-| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v0.9.1; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-11-19 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
 | **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **Mono Chorus CLAP** (nerazin) | tool | - | 0.4.0 | - | 2026-11-10 | [repo](https://github.com/nerazin/mono-chorus-clap) |
 | **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
@@ -73,7 +73,7 @@ The Gearmulator emulation of the Machinedrum and Monomachine, dressed up for the
 
 <details><summary>Details and change log</summary>
 
-Version: latest release on GitHub (by 2026-12-31); 1.0.0 to 1.0.4 were published as MDMM-Metcha
+Version: v1.0.6 (tag, by 2027-01-01): sample loading, pattern and kit save and load, .syx import; the track outputs broken in 1.0.5 work again latest release on GitHub (by 2026-12-31); 1.0.0 to 1.0.4 were published as MDMM-Metcha
 
 2026-12-31 (README): based on joelanders' gearmulator-md-mm, itself based on Gearmulator; the emulation is theirs. Adds a pattern editor, mixer, drawn light and dark panels, an output per track, startup memory, kit library, MIDI drag-out of patterns, automatable knobs, CLAP and lower CPU use. Not the same project as radekdymacz/mdmm (entry mdmm). Found by GitHub search.
 
@@ -100,7 +100,7 @@ Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a s
 
 <details><summary>Details and change log</summary>
 
-Version: mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
+Version: mdmm-v1.0.0-rc5 (tag, by 2027-01-01): both editors play without a ROM on an engine of their own, the Machinedrum can run MDX X.14, about a third less CPU with a ROM; hardware MIDI stays beta until the 1.0 test list passes mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
 
 Base OS: Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you)
 
@@ -110,7 +110,7 @@ Desktop editors for Machinedrum and Monomachine that run the unit's own OS in an
 
 _Related: builds on `gearmulator-md-mm` (README: grew out of joelanders' Machinedrum and Monomachine emulation) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14)_
+_Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14), doc/release/v1.0.0-rc5.md, TEST-1.0.md, md_mm_ram_fields.md (read 2027-01-01)_
 
 </details>
 

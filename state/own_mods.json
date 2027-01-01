@@ -67,7 +67,7 @@
  },
  "digikit:modules/tool/digikit/project-manager": {
   "first_seen": "2026-12-08",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "published": "2026-11-28"
  },
  "digikit:modules/tool/digikit/remote": {
@@ -527,7 +527,7 @@
  },
  "modwerk:sdk/analog-rytm-mkii/modules/turing": {
   "first_seen": "2026-12-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "published": "2026-12-22"
  },
  "modwerk:sdk/analog-rytm-mkii/modules/velocity-humanise": {
@@ -1199,6 +1199,11 @@
   "first_seen": "2026-12-08",
   "updated": "2026-12-26",
   "published": "2026-12-02"
+ },
+ "modwerk:sdk/octatrack/modules/xfader-cut": {
+  "first_seen": "2027-01-01",
+  "updated": "2026-12-30",
+  "published": "2026-12-30"
  },
  "synfact:mods/arp-st": {
   "first_seen": "2026-12-08",

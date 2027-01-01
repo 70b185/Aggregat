@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2026-12-31, research snapshot `6f43541566ea`.
+Data checked 2027-01-01, research snapshot `6f43541566ea`.
 
 ## Digitakt (MKI) (199 addresses)
 
@@ -1414,7 +1414,7 @@ Data checked 2026-12-31, research snapshot `6f43541566ea`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (1025 addresses)
+## Digitone II (1029 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2191,6 +2191,7 @@ Data checked 2026-12-31, research snapshot `6f43541566ea`.
 | `0x40305000` | [untagged] [digitone-2-internals.md:7](../hardware/devices/digitone-2-internals.md#L7) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
 | `0x4030c980` | [untagged] [digitone-2-internals.md:7](../hardware/devices/digitone-2-internals.md#L7) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch) |
 | `0x40312000` | [hw] [memory-maps.md:36](../hardware/common/memory-maps.md#L36) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
+| `0x4033259c` | [hw] [digitone-2.md:461](../hardware/devices/digitone-2.md#L461) FrankenDN2: the live parameter table and RAM use (OS 1.11, V1.5, 2026-12-31) |
 | `0x40386e48` | [doc] [digitone-2.md:149](../hardware/devices/digitone-2.md#L149) Card concurrency, upload phases and task facts (digikit findings 133-135, DN2 1.12, 2026-11-16/17) |
 | `0x4038be9c` | [doc] [digitone-2.md:273](../hardware/devices/digitone-2.md#L273) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
 | `0x4038bec0` | [doc] [digitone-2.md:290](../hardware/devices/digitone-2.md#L290) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
@@ -2310,6 +2311,8 @@ Data checked 2026-12-31, research snapshot `6f43541566ea`.
 | `0x4670c000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
 | `0x46710000` | [emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x4671a000` | [emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
+| `0x46740000` | [doc] [digitone-2.md:462](../hardware/devices/digitone-2.md#L462) FrankenDN2: the live parameter table and RAM use (OS 1.11, V1.5, 2026-12-31) |
+| `0x46750000` | [doc] [digitone-2.md:462](../hardware/devices/digitone-2.md#L462) FrankenDN2: the live parameter table and RAM use (OS 1.11, V1.5, 2026-12-31) |
 | `0x46798000` | [emu] [digitone-2-internals.md:243](../hardware/devices/digitone-2-internals.md#L243) Frame send loop, MODS page and the ColdFire task switches (dnfw sendloop and MODS page, OS 1.11; digikit finding 132, OS 1.12) |
 | `0x467a8000` | [doc] [digitone-2.md:183](../hardware/devices/digitone-2.md#L183) RIFT v0.18/v0.19 and DN2 mk2 v0.70: frame budget, filter type 6, in-key edits (OS 1.11, 2026-11-22) |
 | `0x467b8000` | [doc] [digitone-2.md:183](../hardware/devices/digitone-2.md#L183) RIFT v0.18/v0.19 and DN2 mk2 v0.70: frame budget, filter type 6, in-key edits (OS 1.11, 2026-11-22) |
@@ -2326,6 +2329,7 @@ Data checked 2026-12-31, research snapshot `6f43541566ea`.
 | `0x476f8000` | [hw] [digitone-2.md:281](../hardware/devices/digitone-2.md#L281) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x47700000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) |
 | `0x47800000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
+| `0x47a58000` | [hw] [digitone-2.md:461](../hardware/devices/digitone-2.md#L461) FrankenDN2: the live parameter table and RAM use (OS 1.11, V1.5, 2026-12-31) |
 | `0x47d00000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:83](../hardware/devices/digitone-2.md#L83) Parameter table details (OS 1.12; dn2-cfw `docs/parameter-table-growth.md`) |
 | `0x47e00000` | [doc] [hw] [digitone-2.md:63](../hardware/devices/digitone-2.md#L63) Architecture<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x47e075a4` | [doc] [hw] [digitone-2.md:63](../hardware/devices/digitone-2.md#L63) Architecture |

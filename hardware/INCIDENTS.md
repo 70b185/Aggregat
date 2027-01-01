@@ -3945,6 +3945,62 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[hw]` {dt-og-1231}
 - **Rule:** A164
 
+### I397. New LFO waves did not show because the edits hit a table the OS had already copied away (FrankenDN2 V1.5, Digitone II)
+- **Unit:** Digitone II, OS 1.11, FrankenDN2 V1.5 (first image), 2026-12-31
+- **Seen:** the new wave's glyph drew, but the list of LFO shapes still ended at RAND.
+- **Cause:** the base copies the live parameter table at boot (122,749 longwords, image `0x4033259c` to RAM `0x47a58000`); the three count edits were made at the stock addresses, in the copy nobody reads any more.
+- **Fix:** the count bytes were patched in the table's source records that get copied; the fixed image was confirmed on the unit.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {frankendn2-0101}
+- **Rule:** A166
+
+### I398. A send-loop rewrite made the input meters lag and glitch (FrankenDN2 V1.0 to V1.1, Digitone II)
+- **Unit:** Digitone II, OS 1.11, FrankenDN2 V1.0 to V1.1
+- **Seen:** the recorder and track input meters lagged and glitched.
+- **Cause:** dnfw's `sendloop`, a 24-byte rewrite at `0x400CF912`; a hardware A/B pinned it, while the emulator showed the interrupt about 9 % cheaper with it. The mechanism is unknown (bus or memory timing is suspected).
+- **Fix:** V1.2 removed the rewrite.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` / `[emu]` (cheaper there) {frankendn2-0101}
+- **Rule:** A167
+
+### I399. A grafted page opener without the stock reference count gave DS0059 (FrankenDN2 V1.1c, Digitone II)
+- **Unit:** Digitone II, OS 1.11, FrankenDN2 V1.1c
+- **Seen:** error DS0059 when loading a new project, and on a page switch with a sample machine.
+- **Cause:** the added registration skipped the `+8` page-slot reference count that the stock open path increments at `0x4005E8BE`, so a freed object was used again. The emulator never showed the crash.
+- **Fix:** V1.1d adds the increment.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {frankendn2-0101}
+- **Rule:** A168
+
+### I400. MIDI TRACK to CHROMATIC crashed because a stock branch landed inside a detour (octabam-core, Octatrack MKII)
+- **Unit:** Octatrack MKII, octabam-core, 2026-10-15
+- **Seen:** MIDI TRACK set to CHROMATIC raised VEC 04 at `0x400bf10a`.
+- **Cause:** an eight-byte detour at `0x400449b8` replaced a push that a stock MIDI branch from `0x400449b6` enters at `0x400449be`; the detour's runtime replayed the push for audio, but the MIDI path bypassed it.
+- **Fix:** not stated in the note; reproduced under the project's emulator.
+- **Status:** fixed in code
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {ot-mods-0101}
+- **Rule:** A169
+
+### I401. After the restart that follows an update, machines could start on old tables (dn2mk2, Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 builds before v1.22-t1
+- **Seen:** right after an update the unit restarts without losing power, and PERC and Monomachine machines could then be silent, click or give a loud burst on each hit.
+- **Cause:** tables left in RAM by the previous build survived the restart (see also I396).
+- **Fix:** v1.22-t1 no longer starts machines on old tables; switching the unit off for a minute after flashing avoids it.
+- **Status:** fixed in code
+- **Fix checked:** open
+- **Note:** the release notes say the fix is not yet confirmed on a real unit.
+- **Severity:** audio
+- **Evidence:** `[?]` {dn2mk2-0101}
+- **Rule:** A164
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

@@ -779,5 +779,11 @@ Found while building KYOTI's RC1-RC3 images (VARISPEED VRG3, BLACKPYRAMIDS_303 f
 - **Two added machines in all per Part is the hooks' limit (MC_LIMIT = 2);** more made an MKI sluggish and crash (I382). `[hw]` {octatrack-kyoti-1230}
 - **BLACKPYRAMIDS_303's DSP Y claim `$7a5-$feb` covered Output Matrix's Y `$c00-$cc0` on core 0** in review; stock-free Y has no room for both. `[doc]` {octatrack-kyoti-1230}
 
+## Recorder taps, DSP payloads and scratch (OS 1.40C, xfader-cut and ot-mods, 2026-12) {modwerk-0101} {ot-mods-0101}
+- **The recorder and CUE take a track before its level:** with T1 as the recorder source, a crossfader cut of T1's level still records the take in full. `[hw]` {modwerk-0101}
+- **Stock DSP payload A serves tracks 5-8 and B tracks 1-4;** the 6,305-word curve bank is at `X:0x438` in A and `X:0x42b` in B, so a stock table address is right on one half of the tracks only. `[hw]` {ot-mods-0101}
+- **DSP scratch through r7 at `$00..$83` is per instance; from `$84` on it hangs the unit.** `[hw]` {ot-mods-0101}
+- **A `rep` in a payload blocks the host commands that arm DMA** (crackle, silent tracks, CPU RAM written out of place); neither stock payload uses one. `[hw]` {ot-mods-0101}
+
 ## Gaps
 NOR use above the OS image, the trig dispatch source, the MKI vs MKII hardware differences beyond the CPU marking.

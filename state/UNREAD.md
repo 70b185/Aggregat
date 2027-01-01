@@ -2,14 +2,13 @@
 
 # Notes nobody here has read yet
 
-1172 of 2686 test logs, findings and status notes in the watched repos are not marked as read, in 89 projects; from 49 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
+1170 of 2692 test logs, findings and status notes in the watched repos are not marked as read, in 89 projects; from 48 of them no note was read at all. An update run reads the first two projects of the list (docs/UPDATING.md), folds what is new and marks the files with `python3 scripts/unread_notes.py --read ID [GLOB ...]`.
 
 Not marked does not prove unread: before 2026-12-28 nobody kept this register, and it was started from the files our sources name and the files later change reports listed.
 
 | Project | Devices | Read | Unread | results / findings / status | Start with |
 |---|---|---|---|---|---|
-| [frankendn2](https://github.com/NiKoV35/FrankenDN2) | digitone-2 | 0 | 12 | 9 / 3 / 0 | `docs/releases/v1.0-hardware-protocol.md`, `docs/releases/v1.0-hardware-verdicts.md`, `docs/releases/v1.1-hardware-protocol.md`, `docs/releases/v1.2-hardware-protocol.md` |
-| [ot-mods-hteah](https://github.com/Hteah/ot-mods) | octatrack | 0 | 1 | 1 / 0 / 0 | `overlay/docs/contributing/TRAPS.md` |
+| [beatsync-dn2](https://github.com/Cartasiane/BeatSync) | digitone-2 | 0 | 1 | 1 / 0 / 0 | `VALIDATION.md` |
 | [spokes](https://github.com/AveyCole/SPOKES) | model-cycles | 0 | 1 | 1 / 0 / 0 | `VALIDATION.md` |
 | [octaplay](https://github.com/devilfish707/Octaplay) | octatrack | 0 | 2 | 1 / 1 / 0 | `playmodes/TESTING.md`, `playmodes/INVESTIGATION.md` |
 | [supersaw-ot](https://github.com/jokobol/SuperSAW-OT) | octatrack | 0 | 2 | 1 / 0 / 1 | `sources/V0.31/TESTING.md`, `JOURNAL.md` |
@@ -48,5 +47,6 @@ Not marked does not prove unread: before 2026-12-28 nobody kept this register, a
 | [vladiktron-spoke](https://github.com/imaf6971/vladiktron-spoke) | model-cycles | 0 | 1 | 0 / 1 / 0 | `docs/PERFORMANCE_FINDINGS.md` |
 | [chord-keys](https://github.com/byNicoHeuser/Modded-Cycles) | model-cycles | 0 | 40 | 0 / 40 / 0 | `notes/01-ms-multi-output.md`, `notes/02-format-os-syx.md`, `notes/03-plateforme-coldfire.md`, `notes/04-usb-audio.md` |
 | [digialchemy-gamepack-1](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) | digitone | 0 | 1 | 0 / 0 / 1 | `HANDOFF.md` |
+| [digisplash](https://github.com/DigiAlchemydsp/DigiSplash) | digitakt, digitone | 0 | 1 | 0 / 0 / 1 | `HANDOFF.md` |
 
 49 more projects follow: `python3 scripts/unread_notes.py --show ID`.

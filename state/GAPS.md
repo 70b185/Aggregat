@@ -45,13 +45,13 @@ As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unver
 | [Multitone (multi-boot kernel for Digitone II firmwares)](../p/multitone/) (`multitone`) | 9 | base OS, install |
 | [rytm-fw-re](../p/rytm-fw-re/) (`rytm-fw-re`) | 9 | licence |
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
-| [model27](../p/model27/) (`model27`) | 8 | install |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
 | [digigrain](../p/digigrain/) (`digigrain`) | 7 | version, licence |
 | [DigiRust](../p/digirust/) (`digirust`) | 7 | install |
 | [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
 | [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
+| [model27](../p/model27/) (`model27`) | 7 | install |
 | [murdenihcam USR machines](../p/murdenihcam-usr-machines/) (`murdenihcam-usr-machines`) | 7 | install |
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
 | [diginular](../p/diginular/) (`diginular`) | 6 | version |

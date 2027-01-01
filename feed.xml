@@ -16,6 +16,13 @@
     <summary>A digikit module that makes the Digitone II follow the tempo of music coming into its inputs.</summary>
   </entry>
   <entry>
+    <title>Daily update 2027-01-01: FrankenDN2 V1.5, RIFT t22, dn2mk2 v1.22-t1, MDMM rc5, I397-I401, BeatSync</title>
+    <link href="https://github.com/70b185/Aggregat/commit/9e4a355b4c57921980777db1e1aca7ef14f9648e"/>
+    <id>https://70b185.github.io/Aggregat/#commit-9e4a355b4c57</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: Syntakt Workbench (pattern generator) (Tool, Syntakt)</title>
     <link href="https://70b185.github.io/Aggregat/?p=syntakt-workbench"/>
     <id>https://70b185.github.io/Aggregat/#project-syntakt-workbench</id>
@@ -440,13 +447,6 @@
     <title>digikit as a platform; platform table without a ranking; a check for stale descriptions (#49)</title>
     <link href="https://github.com/70b185/Aggregat/commit/1b841f9a6efc245c4bc860a00ce8a1a5c5b1bcee"/>
     <id>https://70b185.github.io/Aggregat/#commit-1b841f9a6efc</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Link each project's current repo and homepage only (#60)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/050f90e96e5ae822a8ef240819d4e4e63e701ac1"/>
-    <id>https://70b185.github.io/Aggregat/#commit-050f90e96e5a</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

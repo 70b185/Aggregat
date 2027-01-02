@@ -74,14 +74,14 @@ Data last verified: 2027-01-02
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | Digitakt mk1 1.54 … | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
 | **digistring** (Alez22) | mod | - | v0.8.0; Digitakt mk1 OS 1.53 and 1.54 | v0.8.0 | 2026-10-29 | [repo](https://github.com/Alez22/digistring) |
-| **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
+| **digitakt-mods** (hillzeealex) | mod | - | v1.0; Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1; Digitakt mk1 OS 1.54; Digitone mk1 OS 1.44 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **DIGISNAKE (Digitakt)** (ClaidArremer) | mod | repo unreachable | Digitakt mk1 | - | 2026-10-27 | [repo](https://github.com/ClaidArremer/digitakt-digisnake) |
 | **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 … | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) |
 | **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
 | **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | 1.0; Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) |
 | **OB-1 (elektrob-1)** (simonjohansson) | mod | - | 0.6; Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
-| **ModelDigi (Model D oscillators)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.54 (FAST AUDIO on) | modeldigi-v0.1 | 2026-10-23 | [repo](https://github.com/simonjohansson/ModelDigi) |
+| **ModelDigi (Model D oscillators)** (simonjohansson) | mod | - | 0.1; Digitakt mk1 OS 1.54 (FAST AUDIO on) | modeldigi-v0.1 | 2026-10-23 | [repo](https://github.com/simonjohansson/ModelDigi) |
 | **digislicer** (pina (irpina)) | mod | - | 2.5; Digitakt mk1 OS 1.53 and 1.54 | v2.5 | 2026-10-20 | [repo](https://github.com/irpina/digislicer) |
 | **diginular** (Horhik) | mod | - | 0.10.0; Digitakt mk1 OS 1.54 | v0.10.0 | 2026-10-20 | [repo](https://github.com/Horhik/diginular) |
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
@@ -99,7 +99,7 @@ Data last verified: 2027-01-02
 | **Digidrum** (soejrd) | mod | repo unreachable | v0.4.1-alpha.1; Digitakt mk1 OS 1.53 | - | 2026-10-06 | [repo](https://github.com/soejrd/digidrum) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **rouletrro (Digitakt MK1 emulator in Rust)** (Ondrysak) | emulator | - | Digitakt OS 1.53 only | - | 2026-10-01 | [repo](https://github.com/Ondrysak/rouletrro) |
-| **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
+| **DigiSplash** (DigiAlchemydsp) | mod | - | v1.2; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **digitakt-reorder** (daguilarc) | tool | - | Digitakt mk1 OS 1.52A | - | 2026-08-19 | [repo](https://github.com/daguilarc/digitakt_reorder) |
@@ -566,7 +566,7 @@ Your Digi could greet you with something nicer than a logo. DigiSplash offers do
 
 <details><summary>Details and change log</summary>
 
-Version: v1.1 (2026-09-30)
+Version: v1.2
 
 Base OS: Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43
 
@@ -1484,6 +1484,8 @@ For anyone who finds the choice of mods overwhelming. This collection bundles ot
 
 <details><summary>Details and change log</summary>
 
+Version: v1.0 (tag)
+
 Base OS: Digitakt mk1 1.53/1.54, Digitakt II 1.17
 
 Tests: recipes/README.md: the packs passed elekloader's check against the stock OS, not a test on a unit; each mod was tested by its own author
@@ -2162,6 +2164,8 @@ Three big oscillators, a bit of drift and a mixer that likes to be pushed. Model
 [repo](https://github.com/simonjohansson/ModelDigi)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.1
 
 Base OS: Digitakt mk1 OS 1.54 (FAST AUDIO on)
 

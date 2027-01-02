@@ -325,14 +325,14 @@ flowchart LR
   end
   subgraph n_group_Digitone["Digitone"]
     n_digiarp_midi["DigiArp MIDI (DA27)<br/>GPL-2.0-or-later"]:::copyleft
-    n_digiseq_digitone["DIGISEQ (Digitone)<br/>GPL"]:::copyleft
+    n_digiseq_digitone["DIGISEQ (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_digisnake_digitone["DIGISNAKE (Digitone)<br/>GPL"]:::copyleft
     n_digisophie_dn["Digisophie-DN<br/>MIT"]:::permissive
     n_digitone_drum_mode["Digitone Drum Mode<br/>GPL-2.0-or-later"]:::copyleft
     n_digitone2_mods_vitel2["Digitone II mods (vitel2)<br/>GPL-2.0-or-later"]:::copyleft
     n_elektron_mods_rumorismo["Digitone MK1 Modding Project<br/>not recorded"]:::none
     n_dn2_cfw["Digiwerk (dn2-cfw)<br/>GPL-2.0-or-later"]:::copyleft
-    n_directjump_digitone["DIRECT JUMP (Digitone)<br/>GPL"]:::copyleft
+    n_directjump_digitone["DIRECT JUMP (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_dn2_dt2_firmware_research["DN2 DT2 firmware research<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2mk2["DN2 mk2 Mod (dn2mk2-firmware)<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2_tools_depattern["DN2 Tools (dn2mk2 browser tools)<br/>not stated"]:::none
@@ -373,7 +373,7 @@ flowchart LR
     n_octa_bt_pt["octa-bt-pt<br/>MIT"]:::permissive
     n_octa_panel["octa-panel<br/>MIT"]:::permissive
     n_octabam["octabam<br/>MIT"]:::permissive
-    n_octabam2elemod["octabam2elemod<br/>not recorded"]:::none
+    n_octabam2elemod["octabam2elemod<br/>MIT for its own work; each module keeps its own"]:::permissive
     n_octalab["octalab<br/>CC BY-NC-SA 4.0 (text, docs, images; versions before 2026-09-27 MIT)"]:::permissive
     n_octamax["OCTAMAX<br/>not stated"]:::none
     n_octatrack_octaseq["OCTASEQ<br/>GPL-3.0"]:::copyleft
@@ -402,12 +402,12 @@ flowchart LR
     n_bias["BIAS<br/>MIT"]:::permissive
     n_chord_keys["Chord Keys<br/>not stated"]:::none
     n_cycles_control_all_config["Control All Config<br/>not recorded"]:::none
-    n_cycles_engines["Cycles Engines<br/>not recorded"]:::none
+    n_cycles_engines["Cycles Engines<br/>MIT"]:::permissive
     n_cycles_mod_standard["Cycles Mod Standard<br/>MIT"]:::permissive
     n_cycles_one_shot["Cycles One-Shot<br/>not recorded"]:::none
     n_cycles_studio["Cycles Studio<br/>GPL-2.0-or-later"]:::copyleft
     n_ms_mods_yanhugman["Elektron Model:Samples mods<br/>MIT"]:::permissive
-    n_elektron_model_tweaks["elektron-model-tweaks<br/>not recorded"]:::none
+    n_elektron_model_tweaks["elektron-model-tweaks<br/>MIT"]:::permissive
     n_modded_cycles["Modded Cycles<br/>MIT"]:::permissive
     n_modded_cycles_techno["Modded Cycles Techno Edition<br/>MIT (firmware side); plug-in AGPL-3.0 (JUCE)"]:::copyleft
     n_model_tg["Model-TG<br/>MIT"]:::permissive
@@ -416,7 +416,7 @@ flowchart LR
     n_model_re_cycles["model:re:cycles<br/>Apache-2.0"]:::permissive
     n_motorcycles["Motor:Cycles<br/>MIT"]:::permissive
     n_ms_multi_output["ms-multi-output<br/>MIT"]:::permissive
-    n_plaits_on_models["plaits-on-models<br/>not recorded"]:::none
+    n_plaits_on_models["plaits-on-models<br/>MIT"]:::permissive
     n_spokes["SPOKES<br/>MIT"]:::permissive
     n_supermodel_edition["Supermodel Edition<br/>not stated"]:::none
     n_vladiktron_spoke["Vladiktron Spoke<br/>GPL-2.0"]:::copyleft

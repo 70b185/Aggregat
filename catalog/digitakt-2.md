@@ -13,7 +13,7 @@ Data last verified: 2027-01-02
 | **sample-shepherd** (julesyoungberg) | tool | - | - | - | 2027-01-01 | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **digi-roll-studio** (zooloo303) | editor | - | v0.7.1; hardware-verified 2026-11-23: Digitakt II 1.17 | v0.7.1 | 2026-12-30 | [repo](https://github.com/zooloo303/digi-roll-studio) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
-| **digi-roll** (zooloo303) | editor | - | writes only on Digitakt II build 0070 | v1.0.0 | 2026-12-26 | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
+| **digi-roll** (zooloo303) | editor | - | v1.0.0; writes only on Digitakt II build 0070 | v1.0.0 | 2026-12-26 | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
 | **Advanced Sequencer (Digitakt II)** (tnecul) | mod | - | 0.2.6-experimental; Digitakt II OS 1.17 with elekloader core-dt2 1.2 | v0.2.6-experimental | 2026-12-25 | [repo](https://github.com/tnecul/dt2-advanced-sequencer) |
 | **dt2-base-expander (BASE-XPAND)** (tnecul) | mod | - | 0.2.0; Digitakt II OS 1.17, through elekloader core-dt2 1.2 | v0.2.0 | 2026-12-25 | [repo](https://github.com/tnecul/dt2-base-expander) |
 | **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | - | v0.8.0; stock Digitakt II | v0.8.0 | 2026-12-23 | [repo](https://github.com/sasha-ilatovskii/greipr) |
@@ -38,10 +38,10 @@ Data last verified: 2027-01-02
 | **digimod (Digitakt II mod builder)** (endlea) | loader | - | 0.2.0; Digitakt II OS 1.16 | 0.2.0 | 2026-11-07 | [repo](https://github.com/endlea/digimod) |
 | **Elektron Project Companion** (Claptom-music) | tool | - | Beta 0.1 | - | 2026-11-07 | [repo](https://github.com/Claptom-music/elektron-project-companion) |
 | **macro-mode (digi_macro)** (toonst) | mod | - | Digitakt II OS 1.17 or Digitone II OS 1.12 … | - | 2026-11-05 | [repo](https://github.com/toonst/digi_macro) |
-| **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) | mod | - | Digitakt II OS 1.17 only | v1.0.0 | 2026-11-04 | [repo](https://github.com/Lucioic/mezclando) · [homepage](https://lucioic.github.io/mezclando/) |
+| **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) | mod | - | 1.0.0; Digitakt II OS 1.17 only | v1.0.0 | 2026-11-04 | [repo](https://github.com/Lucioic/mezclando) · [homepage](https://lucioic.github.io/mezclando/) |
 | **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
-| **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
+| **digitakt-mods** (hillzeealex) | mod | - | v1.0; Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
 | **Frame Lab (keyframer-lab)** (heavylight-industries) | tool | - | - | - | 2026-10-27 | [repo](https://github.com/heavylight-industries/keyframer-lab) |
 | **coldfire-rs** (FirestormAudio) | tool | - | embassy-mcf5441x 0.3; not firmware-specific … | mcf5441x-pac-v0.1.0 | 2026-10-25 | [repo](https://github.com/FirestormAudio/coldfire-rs) |
 | **Elektron Emu** (xerydian) | emulator | - | Digitakt II OS 1.16 … | - | 2026-10-17 | [repo](https://github.com/xerydian/elektron-emu) |
@@ -356,6 +356,8 @@ A piano roll for boxes that never had one. Draw your melody in the browser and s
 [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/)
 
 <details><summary>Details and change log</summary>
+
+Version: v1.0.0 (tag)
 
 Base OS: writes only on Digitakt II build 0070 (1.15B) and Digitone II build 0049 (1.10D); other builds are read-only
 
@@ -959,6 +961,8 @@ For anyone who finds the choice of mods overwhelming. This collection bundles ot
 
 <details><summary>Details and change log</summary>
 
+Version: v1.0 (tag)
+
 Base OS: Digitakt mk1 1.53/1.54, Digitakt II 1.17
 
 Tests: recipes/README.md: the packs passed elekloader's check against the stock OS, not a test on a unit; each mod was tested by its own author
@@ -1171,6 +1175,8 @@ Mix two patterns like two records. Mezclando puts a second pattern next to the o
 [repo](https://github.com/Lucioic/mezclando) · [homepage](https://lucioic.github.io/mezclando/)
 
 <details><summary>Details and change log</summary>
+
+Version: 1.0.0
 
 Base OS: Digitakt II OS 1.17 only
 

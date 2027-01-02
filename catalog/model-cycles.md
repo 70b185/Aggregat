@@ -23,10 +23,10 @@ Data last verified: 2027-01-02
 | **Supermodel REDUX** (AveyCole) | mod | - | V942; Model:Cycles OS 1.13 | v963 | 2026-11-17 | [repo](https://github.com/AveyCole/Supermodel-REDUX) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **Cycles Mod Standard** (durchgemacht) | research | - | draft 0.9; Model:Cycles OS 1.13 | - | 2026-11-12 | [repo](https://github.com/durchgemacht/cycles-mod-standard) |
-| **CyclesEmu (Model:Cycles engine as plug-ins)** (Jackherz) | tool | - | - | v1.0 | 2026-11-10 | [repo](https://github.com/Jackherz/model-cycles-plugin) |
+| **CyclesEmu (Model:Cycles engine as plug-ins)** (Jackherz) | tool | - | 1.0 | v1.0 | 2026-11-10 | [repo](https://github.com/Jackherz/model-cycles-plugin) |
 | **FERAL (nine noisy models)** (100demons) | mod | - | 9.0; Model:Cycles OS 1.13 | v9.0 | 2026-11-07 | [repo](https://github.com/100demons/feral) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
 | **BLAST (OPL2-style FM)** (100demons) | mod | - | 3.0; Model:Cycles OS 1.13 | v3.0 | 2026-11-07 | [repo](https://github.com/100demons/blast) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
-| **PUNCH (OPL2-style FM percussion)** (100demons) | mod | - | Model:Cycles OS 1.13 | v1.0 | 2026-11-07 | [repo](https://github.com/100demons/punch) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
+| **PUNCH (OPL2-style FM percussion)** (100demons) | mod | - | v1.0; Model:Cycles OS 1.13 | v1.0 | 2026-11-07 | [repo](https://github.com/100demons/punch) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
 | **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-11-05 | [repo](https://github.com/elekloader/digiemu) |
 | **BIAS (six-oscillator percussion machine)** (100demons) | mod | - | 2.0; Model:Cycles OS 1.13 | - | 2026-11-03 | [repo](https://github.com/100demons/bias) · [homepage](https://100demons.github.io/cycles-engines/flasher/) |
 | **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
@@ -34,7 +34,7 @@ Data last verified: 2027-01-02
 | **Vladiktron Spoke** (imaf6971) | emulator | - | v0.1.0; 1.13 | v0.1.0 | 2026-10-30 | [repo](https://github.com/imaf6971/vladiktron-spoke) |
 | **Cycles Engines** (100demons) | loader | - | Model:Cycles OS 1.13 only | phase-5 | 2026-10-30 | [repo](https://github.com/100demons/cycles-engines) |
 | **model909** (DMDaudio) | mod | - | v1.0; Model:Cycles OS 1.13 | v1.0 | 2026-10-28 | [repo](https://github.com/DMDaudio/model909) |
-| **Cycles Mods** (100demons) | mod | - | Model:Cycles OS 1.13 | v0.5.0 | 2026-10-22 | [repo](https://github.com/100demons/cycles-mods) |
+| **Cycles Mods** (100demons) | mod | - | v0.5.0; Model:Cycles OS 1.13 | v0.5.0 | 2026-10-22 | [repo](https://github.com/100demons/cycles-mods) |
 | **1-Bit Editor** (durchgemacht) | tool | - | - | v0.1 | 2026-10-21 | [repo](https://github.com/durchgemacht/1-Bit-Editor) · [homepage](https://durchgemacht.github.io/1-Bit-Editor/) |
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **Modded Cycles** (18nelli18, Modded-Cycles contributors) | mod | - | Release 2.0; 1.13 | etude-optimisation-os-2026-10-18 | 2026-10-19 | [repo](https://github.com/18nelli18/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
@@ -737,6 +737,8 @@ Weird little engines for the Model:Cycles. BLAM speaks the language of old sound
 
 <details><summary>Details and change log</summary>
 
+Version: v0.5.0 (tag)
+
 Base OS: Model:Cycles OS 1.13
 
 Tests: README: a status per engine (tested, emulated, experimental); some engines tested on a Model:Cycles (read 2026-11-11)
@@ -1065,6 +1067,8 @@ Percussion from the sound card era. PUNCH packs twelve FM drums with a proper DO
 
 <details><summary>Details and change log</summary>
 
+Version: v1.0 (2026-11-07)
+
 Base OS: Model:Cycles OS 1.13
 
 Tests: README: a voice-loop test in the source tree; tested on a real Model:Cycles: not yet (read 2026-11-11)
@@ -1092,6 +1096,8 @@ The Model:Cycles' sound engine as a plugin for the Mac. Choose the whole box wit
 [repo](https://github.com/Jackherz/model-cycles-plugin)
 
 <details><summary>Details and change log</summary>
+
+Version: 1.0
 
 Unofficial macOS plug-ins (AU, VST3, standalone) that run the Model:Cycles' own sound engine: the parts of the firmware that render audio are translated ahead of time from ColdFire code to C, from the user's own firmware (nothing included or derived in the repo). CyclesEmu (eight tracks with machines, LFOs, filter, mixer, delay and reverb), CyclesVoice (one sound, up to eight voices) and CyclesFX (the delay and reverb). The translated render matches the digiemu emulator bit for bit on captured blocks; eight tracks take about 11 % of one M1 Pro core. A personal research project.
 

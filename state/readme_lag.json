@@ -4,15 +4,20 @@
   "readme": "2026-10-21",
   "after": 0,
   "total": 10,
+  "licence": "MIT",
+  "version": "0.1",
   "manifests": [],
   "read": "2027-01-02",
-  "read_total": 10
+  "read_total": 10,
+  "fields_ok": [
+   "newest version 0.1, entry unreleased (CHANGELOG); latest commit 2026-10-21"
+  ]
  },
  "4plock": {
-  "head": "2026-12-22",
-  "readme": "2026-12-22",
+  "head": "2027-01-02",
+  "readme": "2027-01-02",
   "after": 0,
-  "total": 50,
+  "total": 51,
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 50
@@ -22,6 +27,7 @@
   "readme": "2026-12-23",
   "after": 0,
   "total": 8,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -31,6 +37,7 @@
   "readme": "2026-12-23",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -40,6 +47,7 @@
   "readme": "2026-10-28",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -58,6 +66,7 @@
   "readme": "2026-11-16",
   "after": 0,
   "total": 3,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -67,6 +76,7 @@
   "readme": "2026-11-16",
   "after": 0,
   "total": 3,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -76,6 +86,7 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 17,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 17
@@ -94,6 +105,7 @@
   "readme": "2026-12-12",
   "after": 0,
   "total": 2,
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -103,6 +115,7 @@
   "readme": "2026-10-31",
   "after": 1,
   "total": 41,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 41
@@ -112,6 +125,7 @@
   "readme": "2026-12-29",
   "after": 1,
   "total": 11,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 11
@@ -121,6 +135,7 @@
   "readme": "2026-09-02",
   "after": 0,
   "total": 82,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 82
@@ -139,6 +154,8 @@
   "readme": "2026-11-19",
   "after": 41,
   "total": 112,
+  "licence": "GPL-2",
+  "version": "1.3",
   "manifests": [
    "a4"
   ],
@@ -150,6 +167,8 @@
   "readme": "2026-12-22",
   "after": 0,
   "total": 7,
+  "licence": "AGPL-3",
+  "version": "0.3.0",
   "manifests": [
    "modules/fx/tak/autodigieq"
   ],
@@ -161,6 +180,8 @@
   "readme": "2026-12-31",
   "after": 2,
   "total": 3,
+  "licence": "AGPL-3",
+  "version": "0.8.2",
   "manifests": [
    "modules/tool/tak/beatsync"
   ],
@@ -172,6 +193,7 @@
   "readme": "2026-11-03",
   "after": 0,
   "total": 3,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -181,6 +203,8 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
+  "version": "3.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -190,6 +214,8 @@
   "readme": "2026-11-01",
   "after": 0,
   "total": 38,
+  "licence": "MIT",
+  "version": "0.3.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 38
@@ -199,6 +225,8 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 6,
+  "licence": "GPL-3",
+  "version": "1.0.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -208,6 +236,7 @@
   "readme": "2026-10-13",
   "after": 0,
   "total": 24,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 24
@@ -235,6 +264,8 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.6a",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -244,6 +275,7 @@
   "readme": "2026-10-30",
   "after": 5,
   "total": 36,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 36
@@ -253,6 +285,7 @@
   "readme": "2026-11-12",
   "after": 0,
   "total": 19,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 19
@@ -262,6 +295,8 @@
   "readme": "2026-10-22",
   "after": 1,
   "total": 10,
+  "licence": "MIT",
+  "version": "0.5.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -271,6 +306,7 @@
   "readme": "2026-12-18",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -280,6 +316,7 @@
   "readme": "2026-10-01",
   "after": 0,
   "total": 19,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 19
@@ -289,6 +326,7 @@
   "readme": "2026-11-10",
   "after": 0,
   "total": 56,
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 56
@@ -298,6 +336,7 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 7,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -307,6 +346,7 @@
   "readme": "2026-11-06",
   "after": 0,
   "total": 7,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -316,6 +356,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 15,
+  "licence": "GPL-2",
+  "version": "0.31",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 15
@@ -325,6 +367,7 @@
   "readme": "2026-06-26",
   "after": 0,
   "total": 4,
+  "licence": "CC0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -334,6 +377,7 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 84,
+  "licence": "GPL-3",
   "manifests": [
    "module/midi-expression"
   ],
@@ -345,6 +389,7 @@
   "readme": "2026-11-05",
   "after": 0,
   "total": 55,
+  "licence": "GPL-2",
   "manifests": [
    "mods/dn2",
    "mods/dt2"
@@ -357,6 +402,7 @@
   "readme": "2026-09-08",
   "after": 4,
   "total": 62,
+  "version": "1.0.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 62
@@ -366,6 +412,8 @@
   "readme": "2026-12-30",
   "after": 0,
   "total": 180,
+  "licence": "GPL-3",
+  "version": "0.7.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 180
@@ -375,6 +423,7 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 84,
+  "licence": "MIT",
   "manifests": [
    "mods/digi101",
    "mods/digieq",
@@ -394,6 +443,7 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 12,
+  "licence": "AGPL-3",
   "manifests": [
    "machines-dt2",
    "sdk-dt2"
@@ -406,6 +456,8 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "0.6.1",
   "manifests": [
    "mod"
   ],
@@ -417,6 +469,7 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 3,
+  "licence": "GPL-3",
   "manifests": [
    "dsp/machines/lxr",
    "mod"
@@ -429,6 +482,8 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 3,
+  "licence": "AGPL-3",
+  "version": "0.5.1",
   "manifests": [
    "mod"
   ],
@@ -440,6 +495,7 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 2,
+  "licence": "MIT",
   "manifests": [
    "dsp/machines/sophie",
    "mod"
@@ -452,6 +508,7 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 2,
+  "licence": "MIT",
   "manifests": [
    "dsp/machines/string",
    "mod"
@@ -464,6 +521,8 @@
   "readme": "2026-10-14",
   "after": 0,
   "total": 8,
+  "licence": "GPL-2",
+  "version": "0.21",
   "manifests": [
    "mods/digidoom"
   ],
@@ -475,6 +534,8 @@
   "readme": "2026-11-23",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [
    "digiarcade"
   ],
@@ -495,6 +556,8 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 15,
+  "licence": "GPL-2",
+  "version": "0.9-dev11",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 15
@@ -504,6 +567,8 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -513,6 +578,8 @@
   "readme": "2026-09-30",
   "after": 1,
   "total": 8,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -522,6 +589,8 @@
   "readme": "2026-11-05",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -531,6 +600,8 @@
   "readme": "2026-11-15",
   "after": 0,
   "total": 49,
+  "licence": "MIT",
+  "version": "0.42",
   "manifests": [
    "mods/digicmi"
   ],
@@ -541,28 +612,10 @@
   "head": "2027-01-02",
   "readme": "2027-01-02",
   "after": 0,
-  "total": 22,
-  "manifests": [
-   "vendor/modules/fx/digikit/freqshift",
-   "vendor/modules/lfo-shape/digikit/lfo_shapes_1",
-   "vendor/modules/machine/digikit/pluck",
-   "vendor/modules/machine/digikit/shot",
-   "vendor/modules/machine/fadedlimes/analog",
-   "vendor/modules/machine/fadedlimes/bd",
-   "vendor/modules/machine/fadedlimes/pd",
-   "vendor/modules/machine/tkt/fm-drum",
-   "vendor/modules/machine/tkt/fm-tone",
-   "vendor/modules/machine/tkt/swarmer",
-   "vendor/modules/machine/tkt/wavetone",
-   "vendor/modules/machine/tkt/xfade",
-   "vendor/modules/machine/tom/tb303",
-   "vendor/modules/tool/digikit/debug",
-   "vendor/modules/tool/digikit/probe",
-   "vendor/modules/tool/digikit/remote",
-   "vendor/modules/tool/digikit/track-manager",
-   "vendor/modules/tool/digikit/usb-fast",
-   "vendor/modules/tool/tools/bootscreen"
-  ],
+  "total": 23,
+  "licence": "AGPL-3",
+  "version": "0.1.4",
+  "manifests": [],
   "read": "2027-01-02",
   "read_total": 22
  },
@@ -571,6 +624,8 @@
   "readme": "2026-11-05",
   "after": 2,
   "total": 32,
+  "licence": "GPL-2",
+  "version": "0.4.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 32
@@ -580,6 +635,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "1.0.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -589,6 +646,8 @@
   "readme": "2026-10-24",
   "after": 0,
   "total": 43,
+  "licence": "GPL",
+  "version": "1.3",
   "manifests": [
    "digifilter-dn",
    "digifilter-dt"
@@ -601,6 +660,7 @@
   "readme": "2026-11-21",
   "after": 2,
   "total": 26,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 26
@@ -621,6 +681,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -630,6 +692,8 @@
   "readme": "2026-11-06",
   "after": 0,
   "total": 9,
+  "licence": "GPL-2",
+  "version": "1.1.1",
   "manifests": [
    "dn1",
    "dn2"
@@ -642,6 +706,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -651,6 +717,7 @@
   "readme": "2026-12-27",
   "after": 1352,
   "total": 12851,
+  "licence": "AGPL-3",
   "manifests": [
    "modules/fx/digikit/ascend",
    "modules/fx/digikit/freqshift",
@@ -682,6 +749,8 @@
   "readme": "2026-11-05",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -691,6 +760,8 @@
   "readme": "2026-11-05",
   "after": 3,
   "total": 4,
+  "licence": "MIT",
+  "version": "0.2.0",
   "manifests": [
    "mods/musical-wave",
    "mods/oneshot-zoom",
@@ -706,6 +777,8 @@
   "readme": "2026-10-08",
   "after": 0,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "0.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -715,6 +788,8 @@
   "readme": "2026-10-20",
   "after": 0,
   "total": 5,
+  "licence": "GPL-2",
+  "version": "0.10.0",
   "manifests": [
    "src"
   ],
@@ -726,6 +801,8 @@
   "readme": "2026-11-05",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -735,6 +812,8 @@
   "readme": null,
   "after": 0,
   "total": 187,
+  "licence": "GPL-2",
+  "version": "0.13",
   "manifests": [
    "mods/bactmacro",
    "mods/dulcarnon",
@@ -751,6 +830,7 @@
   "readme": "2026-10-25",
   "after": 0,
   "total": 10,
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -760,6 +840,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -769,6 +851,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -778,6 +862,7 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 5,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -787,6 +872,8 @@
   "readme": "2026-10-04",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
+  "version": "0.3.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -796,6 +883,8 @@
   "readme": "2026-11-27",
   "after": 3,
   "total": 25,
+  "licence": "MIT",
+  "version": "1.6.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 25
@@ -805,6 +894,7 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -814,6 +904,8 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -823,6 +915,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 7,
+  "licence": "GPL-3",
+  "version": "0.13",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -832,6 +926,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 6,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -841,6 +937,8 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 12,
+  "licence": "GPL-2",
+  "version": "2.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -850,6 +948,8 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -859,6 +959,8 @@
   "readme": "2026-10-26",
   "after": 0,
   "total": 34,
+  "licence": "MIT",
+  "version": "1.2.0",
   "manifests": [
    "diagnostics/digihealth",
    "digisophie-dn"
@@ -871,6 +973,8 @@
   "readme": "2026-10-12",
   "after": 0,
   "total": 21,
+  "licence": "GPL-2",
+  "version": "1.2",
   "manifests": [
    "digitone1/mods/aba-bootanim",
    "digitone1/mods/beep-bootanim",
@@ -940,6 +1044,8 @@
   "readme": "2026-10-29",
   "after": 0,
   "total": 19,
+  "licence": "MIT",
+  "version": "0.8.0",
   "manifests": [
    "variants/fast"
   ],
@@ -951,6 +1057,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 5,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -960,6 +1068,8 @@
   "readme": "2026-10-07",
   "after": 0,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "1.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -969,6 +1079,8 @@
   "readme": "2026-12-13",
   "after": 3,
   "total": 93,
+  "licence": "MIT",
+  "version": "0.6.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 93
@@ -978,6 +1090,8 @@
   "readme": "2026-11-16",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -987,6 +1101,7 @@
   "readme": "2026-12-17",
   "after": 0,
   "total": 30,
+  "licence": "MIT",
   "manifests": [
    "all-in-one/source/catalog/modules/machines/plaits",
    "all-in-one/source/catalog/modules/machines/plaits-48k",
@@ -1010,6 +1125,7 @@
   "readme": "2026-09-25",
   "after": 0,
   "total": 2,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1019,6 +1135,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 15,
+  "licence": "GPL-2",
+  "version": "1.2",
   "manifests": [
    "digitakt-ledcolors"
   ],
@@ -1030,6 +1148,7 @@
   "readme": "2026-12-30",
   "after": 0,
   "total": 4,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -1048,6 +1167,7 @@
   "readme": "2026-12-06",
   "after": 1,
   "total": 2,
+  "version": "1.5.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1057,6 +1177,7 @@
   "readme": "2026-10-29",
   "after": 0,
   "total": 16,
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 16
@@ -1066,6 +1187,7 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 11,
+  "licence": "GPL",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 11
@@ -1075,6 +1197,7 @@
   "readme": "2026-12-15",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -1084,6 +1207,7 @@
   "readme": "2026-08-19",
   "after": 0,
   "total": 7,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -1093,6 +1217,7 @@
   "readme": "2026-12-20",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1102,6 +1227,7 @@
   "readme": "2026-12-12",
   "after": 1,
   "total": 3,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -1123,6 +1249,7 @@
   "readme": "2026-12-12",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -1132,6 +1259,8 @@
   "readme": "2026-12-24",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -1141,6 +1270,8 @@
   "readme": "2026-12-28",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
+  "version": "0.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1150,6 +1281,8 @@
   "readme": "2026-10-05",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [
    "perform-direct",
    "perform-levels"
@@ -1162,6 +1295,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -1171,6 +1306,7 @@
   "readme": "2026-10-27",
   "after": 3,
   "total": 74,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 74
@@ -1180,6 +1316,7 @@
   "readme": "2026-12-20",
   "after": 0,
   "total": 6,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -1198,6 +1335,8 @@
   "readme": "2026-12-31",
   "after": 0,
   "total": 116,
+  "licence": "GPL-2",
+  "version": "0.12.2",
   "manifests": [
    "modwerk/module",
    "src"
@@ -1219,6 +1358,7 @@
   "readme": "2026-12-01",
   "after": 0,
   "total": 108,
+  "version": "0.2.0",
   "manifests": [
    "src"
   ],
@@ -1230,6 +1370,7 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 6,
+  "licence": "GPL-2",
   "manifests": [
    "mod"
   ],
@@ -1241,6 +1382,7 @@
   "readme": "2026-05-28",
   "after": 17,
   "total": 45,
+  "version": "0.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 45
@@ -1250,6 +1392,7 @@
   "readme": "2026-11-18",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
   "manifests": [
    "mods/blocks",
    "mods/lfo-preset-shuffle",
@@ -1264,6 +1407,8 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -1273,6 +1418,7 @@
   "readme": "2026-12-23",
   "after": 0,
   "total": 3,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -1282,6 +1428,8 @@
   "readme": "2026-11-17",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1291,6 +1439,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -1300,6 +1450,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 12,
+  "licence": "GPL-2",
+  "version": "1.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -1309,6 +1461,8 @@
   "readme": "2026-12-30",
   "after": 0,
   "total": 75,
+  "licence": "GPL-2",
+  "version": "0.7.2",
   "manifests": [
    "scripts/ba02/arp-modes-dn2",
    "scripts/ba02/boot-mark-dn2",
@@ -1324,6 +1478,7 @@
   "readme": "2026-11-11",
   "after": 0,
   "total": 19,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 19
@@ -1333,6 +1488,7 @@
   "readme": "2026-12-02",
   "after": 5,
   "total": 1774,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1774
@@ -1342,6 +1498,8 @@
   "readme": "2026-12-20",
   "after": 1,
   "total": 11,
+  "licence": "MIT",
+  "version": "1.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 11
@@ -1351,6 +1509,8 @@
   "readme": "2026-12-31",
   "after": 3,
   "total": 1144,
+  "licence": "AGPL-3",
+  "version": "0.61",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1144
@@ -1369,13 +1529,9 @@
   "readme": "2026-12-23",
   "after": 5,
   "total": 2206,
-  "manifests": [
-   "src/dnfw/lampise/vendor/digikit/modules/digikit/pluck",
-   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/analog",
-   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/bd",
-   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/pd",
-   "src/dnfw/lampise/vendor/terrain-dn2/modules/em/terreno"
-  ],
+  "licence": "AGPL-3",
+  "version": "2.1.0",
+  "manifests": [],
   "read": "2027-01-02",
   "read_total": 2206
  },
@@ -1384,6 +1540,8 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 2432,
+  "licence": "AGPL-3",
+  "version": "1.16",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2432
@@ -1393,6 +1551,7 @@
   "readme": "2026-10-15",
   "after": 84,
   "total": 707,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 707
@@ -1402,6 +1561,7 @@
   "readme": "2026-12-09",
   "after": 0,
   "total": 12,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -1411,6 +1571,8 @@
   "readme": "2026-11-02",
   "after": 0,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "1.0.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -1420,6 +1582,8 @@
   "readme": "2026-11-19",
   "after": 0,
   "total": 53,
+  "licence": "MIT",
+  "version": "1.2.1",
   "manifests": [
    "src"
   ],
@@ -1431,6 +1595,8 @@
   "readme": "2026-10-15",
   "after": 2,
   "total": 66,
+  "licence": "CC0",
+  "version": "0.2.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 66
@@ -1458,6 +1624,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 8,
+  "licence": "GPL-2",
+  "version": "0.2.6-experimental",
   "manifests": [
    "mods/advanced-sequencer"
   ],
@@ -1469,6 +1637,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.2.0",
   "manifests": [
    "mods/dt2-base-expander"
   ],
@@ -1480,6 +1650,7 @@
   "readme": "2026-09-15",
   "after": 0,
   "total": 4,
+  "licence": "CC0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -1504,6 +1675,7 @@
   "readme": "2024-09-20",
   "after": 0,
   "total": 30,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 30
@@ -1513,6 +1685,7 @@
   "readme": "2026-11-02",
   "after": 4,
   "total": 12,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -1522,6 +1695,8 @@
   "readme": "2026-12-01",
   "after": 84,
   "total": 413,
+  "licence": "GPL-2",
+  "version": "0.12.1",
   "manifests": [
    "mods/amp-ar2",
    "mods/core-a4mk2",
@@ -1573,6 +1748,7 @@
   "readme": "2026-02-17",
   "after": 10,
   "total": 12,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -1594,6 +1770,8 @@
   "readme": "2026-11-14",
   "after": 13,
   "total": 2542,
+  "licence": "GPL-3",
+  "version": "3.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2542
@@ -1612,6 +1790,7 @@
   "readme": "2026-09-08",
   "after": 2,
   "total": 6,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -1621,6 +1800,8 @@
   "readme": "2026-10-15",
   "after": 0,
   "total": 9,
+  "licence": "MIT",
+  "version": "2.1.0",
   "manifests": [
    "elekloader/core-source/core-mc",
    "elekloader/core-source/core-ms"
@@ -1657,6 +1838,7 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 31,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 31
@@ -1666,6 +1848,7 @@
   "readme": "2026-11-04",
   "after": 7,
   "total": 39,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 39
@@ -1684,6 +1867,7 @@
   "readme": "2026-12-22",
   "after": 0,
   "total": 267,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 267
@@ -1693,6 +1877,7 @@
   "readme": "2026-11-13",
   "after": 2,
   "total": 30,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 30
@@ -1720,6 +1905,7 @@
   "readme": "2026-09-18",
   "after": 1,
   "total": 22,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 22
@@ -1738,6 +1924,8 @@
   "readme": "2026-12-04",
   "after": 0,
   "total": 9,
+  "licence": "GPL-2",
+  "version": "1.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 9
@@ -1747,6 +1935,8 @@
   "readme": "2026-11-08",
   "after": 0,
   "total": 30,
+  "licence": "GPL-2",
+  "version": "0.2.0",
   "manifests": [
    "mods/eucplus-dt2"
   ],
@@ -1767,6 +1957,8 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
+  "version": "9.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -1776,6 +1968,8 @@
   "readme": "2026-10-24",
   "after": 0,
   "total": 5,
+  "licence": "GPL-2",
+  "version": "1.2",
   "manifests": [
    "filter-fx-dn"
   ],
@@ -1787,6 +1981,8 @@
   "readme": "2026-11-02",
   "after": 0,
   "total": 4,
+  "licence": "GPL",
+  "version": "1.0",
   "manifests": [
    "filterplus-dn",
    "filterplus-dt"
@@ -1799,6 +1995,8 @@
   "readme": "2026-11-10",
   "after": 0,
   "total": 6,
+  "licence": "GPL-2",
+  "version": "1.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -1808,6 +2006,8 @@
   "readme": "2026-12-09",
   "after": 0,
   "total": 15,
+  "licence": "GPL-2",
+  "version": "1.5.4",
   "manifests": [
    "mods/ctrlall",
    "mods/dash",
@@ -1846,6 +2046,7 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 138,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 138
@@ -1855,6 +2056,7 @@
   "readme": "2026-11-05",
   "after": 0,
   "total": 100,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 100
@@ -1864,15 +2066,22 @@
   "readme": "2026-12-02",
   "after": 21,
   "total": 4000,
+  "licence": "GPL-3",
+  "version": "2.2.9",
   "manifests": [],
   "read": "2027-01-02",
-  "read_total": 4000
+  "read_total": 4000,
+  "fields_ok": [
+   "newest version 2.2.9, entry mdmm-v0.1.0-alpha.18 (tag, 2026-12-20): a pattern board over"
+  ]
  },
  "gestalt-digitakt": {
   "head": "2026-11-27",
   "readme": "2026-11-27",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -1882,6 +2091,8 @@
   "readme": "2026-11-13",
   "after": 0,
   "total": 9,
+  "licence": "GPL-2",
+  "version": "5.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 9
@@ -1891,6 +2102,8 @@
   "readme": "2026-09-28",
   "after": 1,
   "total": 8,
+  "licence": "Apache",
+  "version": "0.0.7",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -1900,6 +2113,7 @@
   "readme": "2026-12-22",
   "after": 13,
   "total": 157,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 157
@@ -1909,6 +2123,8 @@
   "readme": "2026-11-14",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -1918,6 +2134,8 @@
   "readme": "2026-12-23",
   "after": 2,
   "total": 19,
+  "licence": "MIT",
+  "version": "0.8.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 19
@@ -1927,6 +2145,7 @@
   "readme": "2026-10-27",
   "after": 0,
   "total": 25,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 25
@@ -1936,6 +2155,7 @@
   "readme": "2026-10-14",
   "after": 6,
   "total": 132,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 132
@@ -1945,6 +2165,7 @@
   "readme": "2026-09-12",
   "after": 17,
   "total": 46,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 46
@@ -1954,6 +2175,8 @@
   "readme": "2026-11-17",
   "after": 0,
   "total": 1,
+  "licence": "GPL-3",
+  "version": "0.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -1963,6 +2186,7 @@
   "readme": "2023-11-29",
   "after": 15,
   "total": 55,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 55
@@ -1972,6 +2196,7 @@
   "readme": "2019-02-13",
   "after": 9,
   "total": 108,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 108
@@ -1981,6 +2206,8 @@
   "readme": "2026-11-16",
   "after": 2,
   "total": 6,
+  "licence": "GPL-2",
+  "version": "0.5",
   "manifests": [
    "digitone/lyra-dn",
    "digitone/lyra-fm"
@@ -1993,6 +2220,7 @@
   "readme": "2026-10-17",
   "after": 0,
   "total": 36,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 36
@@ -2002,6 +2230,7 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 4,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -2011,6 +2240,7 @@
   "readme": "2026-12-11",
   "after": 3,
   "total": 8,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -2020,6 +2250,8 @@
   "readme": "2026-10-16",
   "after": 0,
   "total": 8,
+  "licence": "AGPL-3",
+  "version": "0.4.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -2029,6 +2261,8 @@
   "readme": "2026-11-17",
   "after": 2,
   "total": 243,
+  "licence": "AGPL-3",
+  "version": "1.0.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 243
@@ -2038,6 +2272,7 @@
   "readme": "2026-09-28",
   "after": 0,
   "total": 3158,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3158
@@ -2047,6 +2282,8 @@
   "readme": "2026-09-25",
   "after": 1,
   "total": 3150,
+  "licence": "GPL-3",
+  "version": "0.1.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3150
@@ -2056,6 +2293,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.8",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2065,6 +2304,7 @@
   "readme": "2026-12-30",
   "after": 0,
   "total": 1,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2074,6 +2314,8 @@
   "readme": "2026-11-27",
   "after": 20,
   "total": 6265,
+  "licence": "BSD",
+  "version": "5.11",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6265
@@ -2083,6 +2325,7 @@
   "readme": "2026-11-25",
   "after": 0,
   "total": 1,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2101,15 +2344,20 @@
   "readme": "2026-01-03",
   "after": 6,
   "total": 12,
+  "licence": "Apache",
+  "version": "1.0.0",
   "manifests": [],
   "read": "2027-01-02",
-  "read_total": 12
+  "read_total": 12,
+  "fields_ok": []
  },
  "mdkit": {
   "head": "2026-10-22",
   "readme": "2026-10-22",
   "after": 0,
   "total": 8,
+  "licence": "CC0",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -2119,6 +2367,8 @@
   "readme": "2026-12-31",
   "after": 111,
   "total": 5311,
+  "licence": "GPL-3",
+  "version": "2.2.9",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5311
@@ -2128,6 +2378,8 @@
   "readme": "2026-12-31",
   "after": 1,
   "total": 4094,
+  "licence": "GPL-3",
+  "version": "1.0.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4094
@@ -2146,6 +2398,7 @@
   "readme": "2026-11-13",
   "after": 0,
   "total": 6,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -2155,6 +2408,7 @@
   "readme": "2026-11-03",
   "after": 1,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2173,6 +2427,8 @@
   "readme": "2026-11-04",
   "after": 0,
   "total": 3,
+  "licence": "GPL-3",
+  "version": "1.0.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -2182,6 +2438,8 @@
   "readme": "2026-11-18",
   "after": 1,
   "total": 2,
+  "licence": "GPL-3",
+  "version": "1.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2191,6 +2449,7 @@
   "readme": "2026-10-15",
   "after": 0,
   "total": 22,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 22
@@ -2218,6 +2477,7 @@
   "readme": "2026-10-17",
   "after": 79,
   "total": 2006,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2006
@@ -2227,6 +2487,8 @@
   "readme": "2026-12-14",
   "after": 0,
   "total": 2079,
+  "licence": "AGPL-3",
+  "version": "0.648",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2079
@@ -2236,6 +2498,7 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 278,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 278
@@ -2245,6 +2508,8 @@
   "readme": "2026-12-15",
   "after": 0,
   "total": 98,
+  "licence": "AGPL",
+  "version": "1.24",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 98
@@ -2281,6 +2546,8 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 90,
+  "licence": "Apache",
+  "version": "1.2.0b",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 90
@@ -2290,6 +2557,7 @@
   "readme": "2026-11-06",
   "after": 0,
   "total": 1,
+  "version": "0.6.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2299,6 +2567,8 @@
   "readme": "2026-10-02",
   "after": 7,
   "total": 13,
+  "licence": "MIT",
+  "version": "1.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 13
@@ -2308,6 +2578,7 @@
   "readme": "2026-11-19",
   "after": 2,
   "total": 519,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 519
@@ -2317,6 +2588,7 @@
   "readme": "2026-10-28",
   "after": 1,
   "total": 10,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -2326,6 +2598,8 @@
   "readme": "2026-10-22",
   "after": 7,
   "total": 67,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [
    "machines/digitakt"
   ],
@@ -2337,6 +2611,8 @@
   "readme": "2026-12-29",
   "after": 1,
   "total": 178,
+  "licence": "AGPL-3",
+  "version": "1.6.3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 178
@@ -2483,7 +2759,58 @@
    "sdk/zoom/modules/tres"
   ],
   "read": "2027-01-02",
-  "read_total": 10135
+  "read_total": 10135,
+  "read_manifests": [
+   "sdk/drafts/digidice",
+   "sdk/machines/analog-four-mkii/elekloader/core-a4",
+   "sdk/machines/analog-rytm-mkii/elekloader/core-ar2",
+   "sdk/machines/digitakt-ii/elekloader/core-dt2",
+   "sdk/machines/model-cycles/elekloader/core-mc",
+   "sdk/zoom/modules/arrakis",
+   "sdk/zoom/modules/carillon",
+   "sdk/zoom/modules/chimera",
+   "sdk/zoom/modules/chopdly",
+   "sdk/zoom/modules/corrupt",
+   "sdk/zoom/modules/deform",
+   "sdk/zoom/modules/dissolve",
+   "sdk/zoom/modules/droplets",
+   "sdk/zoom/modules/dusk24",
+   "sdk/zoom/modules/dustbox",
+   "sdk/zoom/modules/fall910",
+   "sdk/zoom/modules/ferric",
+   "sdk/zoom/modules/flngr21",
+   "sdk/zoom/modules/flower",
+   "sdk/zoom/modules/galactic",
+   "sdk/zoom/modules/genloss",
+   "sdk/zoom/modules/gloaming",
+   "sdk/zoom/modules/gyre",
+   "sdk/zoom/modules/horizon",
+   "sdk/zoom/modules/horizonl",
+   "sdk/zoom/modules/howl",
+   "sdk/zoom/modules/hydra",
+   "sdk/zoom/modules/klang",
+   "sdk/zoom/modules/loop",
+   "sdk/zoom/modules/mangle",
+   "sdk/zoom/modules/microloom",
+   "sdk/zoom/modules/oxide",
+   "sdk/zoom/modules/rewire",
+   "sdk/zoom/modules/ring",
+   "sdk/zoom/modules/rooms",
+   "sdk/zoom/modules/scope",
+   "sdk/zoom/modules/scorch",
+   "sdk/zoom/modules/shatter",
+   "sdk/zoom/modules/skull",
+   "sdk/zoom/modules/spectrum",
+   "sdk/zoom/modules/spiral",
+   "sdk/zoom/modules/spool",
+   "sdk/zoom/modules/stasis",
+   "sdk/zoom/modules/sweepflt",
+   "sdk/zoom/modules/swirl77",
+   "sdk/zoom/modules/taffy",
+   "sdk/zoom/modules/tide23",
+   "sdk/zoom/modules/tonic",
+   "sdk/zoom/modules/tres"
+  ]
  },
  "mono-chorus-clap": {
   "head": "2026-11-10",
@@ -2499,6 +2826,8 @@
   "readme": "2026-10-21",
   "after": 0,
   "total": 3,
+  "licence": "AGPL",
+  "version": "0.1.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -2508,6 +2837,7 @@
   "readme": "2026-10-10",
   "after": 0,
   "total": 7,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -2517,6 +2847,8 @@
   "readme": "2026-11-01",
   "after": 7,
   "total": 108,
+  "licence": "AGPL-3",
+  "version": "1.0.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 108
@@ -2526,6 +2858,7 @@
   "readme": "2026-10-13",
   "after": 9,
   "total": 21,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 21
@@ -2535,6 +2868,8 @@
   "readme": "2026-12-17",
   "after": 0,
   "total": 67,
+  "licence": "GPL-3",
+  "version": "1.4.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 67
@@ -2544,6 +2879,8 @@
   "readme": "2026-12-08",
   "after": 0,
   "total": 54,
+  "licence": "MIT",
+  "version": "1.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 54
@@ -2553,6 +2890,7 @@
   "readme": "2026-09-19",
   "after": 0,
   "total": 8,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 8
@@ -2562,6 +2900,7 @@
   "readme": "2026-11-21",
   "after": 0,
   "total": 41,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 41
@@ -2571,6 +2910,7 @@
   "readme": "2026-12-07",
   "after": 0,
   "total": 26,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 26
@@ -2580,6 +2920,8 @@
   "readme": "2027-01-02",
   "after": 1,
   "total": 255,
+  "licence": "AGPL-3",
+  "version": "1.3.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 255
@@ -2589,6 +2931,7 @@
   "readme": "2026-12-14",
   "after": 2,
   "total": 80,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 80
@@ -2598,6 +2941,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 6,
+  "licence": "GPL-2",
+  "version": "0.7",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -2607,6 +2952,8 @@
   "readme": "2026-11-08",
   "after": 1,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "0.2.1",
   "manifests": [
    "mods/mutiny"
   ],
@@ -2618,6 +2965,8 @@
   "readme": "2026-11-19",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.7",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2627,6 +2976,7 @@
   "readme": "2026-08-22",
   "after": 1,
   "total": 4,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -2636,6 +2986,7 @@
   "readme": "2026-10-13",
   "after": 0,
   "total": 1026,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1026
@@ -2645,6 +2996,8 @@
   "readme": "2026-11-26",
   "after": 737,
   "total": 4865,
+  "licence": "MIT",
+  "version": "0.8.3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4865
@@ -2654,6 +3007,8 @@
   "readme": "2026-12-05",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -2663,6 +3018,8 @@
   "readme": "2026-08-04",
   "after": 1,
   "total": 94,
+  "licence": "GPL-3",
+  "version": "2.0.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 94
@@ -2672,6 +3029,8 @@
   "readme": "2026-10-21",
   "after": 0,
   "total": 12,
+  "licence": "GPL-3",
+  "version": "0.13",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -2690,6 +3049,7 @@
   "readme": "2024-12-08",
   "after": 22,
   "total": 34,
+  "version": "0.1.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 34
@@ -2717,6 +3077,7 @@
   "readme": "2026-10-07",
   "after": 18,
   "total": 29,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 29
@@ -2735,6 +3096,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2753,6 +3115,8 @@
   "readme": "2026-10-12",
   "after": 146,
   "total": 1167,
+  "licence": "GPL-3",
+  "version": "0.52.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1167
@@ -2762,6 +3126,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2771,6 +3136,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2780,6 +3146,7 @@
   "readme": "2026-10-26",
   "after": 13,
   "total": 44,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 44
@@ -2789,6 +3156,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2798,6 +3166,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2807,6 +3176,8 @@
   "readme": "2026-11-25",
   "after": 0,
   "total": 85,
+  "licence": "MIT",
+  "version": "0.9.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 85
@@ -2816,6 +3187,7 @@
   "readme": "2026-11-14",
   "after": 0,
   "total": 14,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 14
@@ -2825,6 +3197,7 @@
   "readme": "2026-09-22",
   "after": 1,
   "total": 7,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -2834,6 +3207,8 @@
   "readme": "2026-11-13",
   "after": 0,
   "total": 156,
+  "licence": "MIT",
+  "version": "1.3.6",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 156
@@ -2843,6 +3218,8 @@
   "readme": "2026-12-05",
   "after": 0,
   "total": 6,
+  "licence": "GPL-3",
+  "version": "0.1.9",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -2852,6 +3229,7 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 4,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4
@@ -2861,6 +3239,7 @@
   "readme": "2026-02-01",
   "after": 5,
   "total": 120,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 120
@@ -2870,6 +3249,7 @@
   "readme": "2026-10-22",
   "after": 0,
   "total": 11,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 11
@@ -2879,6 +3259,8 @@
   "readme": "2027-01-01",
   "after": 0,
   "total": 40,
+  "licence": "AGPL-3",
+  "version": "2.5",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 40
@@ -2888,6 +3270,8 @@
   "readme": "2026-11-20",
   "after": 9,
   "total": 703,
+  "licence": "GPL-3",
+  "version": "2.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 703
@@ -2897,6 +3281,8 @@
   "readme": "2026-09-28",
   "after": 0,
   "total": 1423,
+  "licence": "MIT",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1423
@@ -2906,6 +3292,7 @@
   "readme": "2026-10-08",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -2915,6 +3302,8 @@
   "readme": "2026-11-22",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -2924,6 +3313,7 @@
   "readme": "2026-12-08",
   "after": 0,
   "total": 1,
+  "version": "1.1.0",
   "manifests": [
    "source/playplus-ultra-1.1.0-eco"
   ],
@@ -2935,15 +3325,21 @@
   "readme": "2026-12-10",
   "after": 1,
   "total": 146,
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
-  "read_total": 146
+  "read_total": 146,
+  "fields_ok": [
+   "newest version 1.0, entry main @ 821fc79 (2026-12-20), no releases; bank editor, Claud"
+  ]
  },
  "pump-digitakt": {
   "head": "2026-11-27",
   "readme": "2026-11-27",
   "after": 0,
   "total": 5,
+  "licence": "GPL-2",
+  "version": "1.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -2953,6 +3349,8 @@
   "readme": "2026-12-10",
   "after": 0,
   "total": 10,
+  "licence": "GPL-2",
+  "version": "2.12",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -2962,6 +3360,8 @@
   "readme": "2026-11-07",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2971,6 +3371,7 @@
   "readme": "2026-12-22",
   "after": 29,
   "total": 2370,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2370
@@ -2980,6 +3381,7 @@
   "readme": "2026-10-29",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -2989,6 +3391,7 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 20,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 20
@@ -2998,6 +3401,8 @@
   "readme": "2026-10-21",
   "after": 1,
   "total": 62,
+  "licence": "GPL-2",
+  "version": "2.0o",
   "manifests": [
    "mods/digicrush",
    "mods/digictl",
@@ -3043,6 +3448,7 @@
   "readme": "2026-10-18",
   "after": 0,
   "total": 2,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -3052,6 +3458,7 @@
   "readme": "2026-10-13",
   "after": 0,
   "total": 6,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 6
@@ -3061,6 +3468,7 @@
   "readme": "2026-11-29",
   "after": 0,
   "total": 10,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -3070,6 +3478,7 @@
   "readme": "2024-11-19",
   "after": 3,
   "total": 62,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 62
@@ -3079,6 +3488,7 @@
   "readme": "2026-12-21",
   "after": 1,
   "total": 33,
+  "licence": "GPL-2",
   "manifests": [
    "module/track-swing"
   ],
@@ -3099,6 +3509,8 @@
   "readme": "2026-12-23",
   "after": 0,
   "total": 46,
+  "licence": "GPL-2",
+  "version": "1.7",
   "manifests": [
    "comp-preview",
    "ctrl-all",
@@ -3123,6 +3535,8 @@
   "readme": "2026-12-18",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -3141,6 +3555,7 @@
   "readme": "2026-12-31",
   "after": 0,
   "total": 118,
+  "licence": "GPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 118
@@ -3159,6 +3574,8 @@
   "readme": "2026-10-31",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "1.0a",
   "manifests": [
    "machines/digitakt",
    "machines/digitone"
@@ -3171,6 +3588,7 @@
   "readme": "2026-09-25",
   "after": 5,
   "total": 38,
+  "licence": "AGPL-3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 38
@@ -3180,6 +3598,7 @@
   "readme": "2026-09-19",
   "after": 0,
   "total": 14,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 14
@@ -3189,6 +3608,8 @@
   "readme": "2026-11-10",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.3",
   "manifests": [
    "mod"
   ],
@@ -3200,6 +3621,7 @@
   "readme": "2026-11-29",
   "after": 3,
   "total": 35,
+  "licence": "GPL-2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 35
@@ -3209,6 +3631,8 @@
   "readme": "2026-12-27",
   "after": 5,
   "total": 279,
+  "licence": "GPL-2",
+  "version": "0.2.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 279
@@ -3218,6 +3642,7 @@
   "readme": "2026-11-20",
   "after": 9,
   "total": 24,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 24
@@ -3227,6 +3652,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 147,
+  "licence": "GPL-2",
+  "version": "0.12",
   "manifests": [
    "a4/mod"
   ],
@@ -3247,6 +3674,7 @@
   "readme": "2026-12-10",
   "after": 23,
   "total": 69,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 69
@@ -3256,6 +3684,8 @@
   "readme": "2026-11-30",
   "after": 0,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -3292,6 +3722,7 @@
   "readme": "2026-10-15",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -3301,6 +3732,7 @@
   "readme": "2026-05-26",
   "after": 0,
   "total": 81,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 81
@@ -3310,6 +3742,8 @@
   "readme": "2026-11-17",
   "after": 0,
   "total": 18,
+  "licence": "MIT",
+  "version": "0.2",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 18
@@ -3319,6 +3753,7 @@
   "readme": "2026-12-23",
   "after": 3,
   "total": 582,
+  "licence": "GPL-2",
   "manifests": [
    "mods/arp-st",
    "mods/chain-fast-st",
@@ -3353,13 +3788,17 @@
    "mods/wavetable-st"
   ],
   "read": "2027-01-02",
-  "read_total": 582
+  "read_total": 582,
+  "read_manifests": [
+   "mods/system-info-smz-st"
+  ]
  },
  "synpat": {
   "head": "2026-11-25",
   "readme": "2026-11-25",
   "after": 3,
   "total": 15,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 15
@@ -3369,6 +3808,7 @@
   "readme": "2026-10-20",
   "after": 0,
   "total": 10,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 10
@@ -3378,6 +3818,7 @@
   "readme": "2026-12-13",
   "after": 0,
   "total": 3,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -3387,6 +3828,7 @@
   "readme": "2026-11-17",
   "after": 0,
   "total": 12,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 12
@@ -3396,11 +3838,16 @@
   "readme": "2026-11-23",
   "after": 2,
   "total": 18,
+  "licence": "MIT",
+  "version": "0.1",
   "manifests": [
    "mods/hello-sdk"
   ],
   "read": "2027-01-02",
-  "read_total": 18
+  "read_total": 18,
+  "fields_ok": [
+   "newest version 0.1, entry v2o (tested baseline, untagged, 2026-11-23); v2l the known-g"
+  ]
  },
  "syntakt-workbench": {
   "head": "2026-12-30",
@@ -3416,6 +3863,7 @@
   "readme": "2026-10-10",
   "after": 0,
   "total": 66,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 66
@@ -3425,6 +3873,8 @@
   "readme": "2026-10-19",
   "after": 0,
   "total": 95,
+  "licence": "MIT",
+  "version": "0.9.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 95
@@ -3434,6 +3884,8 @@
   "readme": "2026-10-11",
   "after": 0,
   "total": 13,
+  "licence": "AGPL-3",
+  "version": "2.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 13
@@ -3443,6 +3895,8 @@
   "readme": "2026-11-20",
   "after": 2,
   "total": 13,
+  "licence": "GPL-2",
+  "version": "0.14",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 13
@@ -3452,6 +3906,7 @@
   "readme": "2026-10-15",
   "after": 1,
   "total": 15,
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 15
@@ -3461,6 +3916,8 @@
   "readme": "2026-12-22",
   "after": 0,
   "total": 2,
+  "licence": "GPL-3",
+  "version": "1.6.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -3470,9 +3927,8 @@
   "readme": "2027-01-02",
   "after": 0,
   "total": 45,
-  "manifests": [
-   "taktone-extended/internal/prototype/sophie-secondary-v4/upstream"
-  ],
+  "licence": "MIT",
+  "manifests": [],
   "read": "2027-01-02",
   "read_total": 45
  },
@@ -3481,6 +3937,8 @@
   "readme": "2026-12-30",
   "after": 0,
   "total": 68,
+  "licence": "GPL-2",
+  "version": "0.8",
   "manifests": [
    "a4mk2",
    "ar2",
@@ -3511,6 +3969,7 @@
   "readme": "2026-11-16",
   "after": 0,
   "total": 10,
+  "licence": "AGPL-3",
   "manifests": [
    "modules/arpmodes",
    "modules/arpscale",
@@ -3532,6 +3991,8 @@
   "readme": "2026-11-14",
   "after": 0,
   "total": 45,
+  "licence": "GPL-2",
+  "version": "4.3b",
   "manifests": [
    "DIGITAKT PORT/digi1_mods-main/mods/digichain",
    "DIGITAKT PORT/digi1_mods-main/mods/digieq",
@@ -3551,6 +4012,8 @@
   "readme": "2026-12-16",
   "after": 0,
   "total": 1,
+  "licence": "MIT",
+  "version": "2.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -3560,6 +4023,8 @@
   "readme": "2026-10-23",
   "after": 0,
   "total": 7,
+  "licence": "MIT",
+  "version": "0.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 7
@@ -3569,6 +4034,8 @@
   "readme": "2026-11-18",
   "after": 1,
   "total": 2,
+  "licence": "GPL-2",
+  "version": "0.6.3",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 2
@@ -3578,6 +4045,8 @@
   "readme": "2026-10-16",
   "after": 0,
   "total": 1,
+  "licence": "GPL-2",
+  "version": "0.1",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 1
@@ -3587,6 +4056,8 @@
   "readme": "2026-11-24",
   "after": 0,
   "total": 231,
+  "licence": "GPL-2",
+  "version": "0.9.0",
   "manifests": [
    "mods/canary-st",
    "mods/devtest-st",
@@ -3604,6 +4075,8 @@
   "readme": "2026-12-08",
   "after": 0,
   "total": 5,
+  "licence": "MIT",
+  "version": "0.2.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 5
@@ -3613,6 +4086,8 @@
   "readme": "2026-11-23",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -3631,6 +4106,8 @@
   "readme": "2026-12-25",
   "after": 0,
   "total": 16,
+  "licence": "GPL-2",
+  "version": "0.30",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 16
@@ -3640,6 +4117,8 @@
   "readme": "2026-11-23",
   "after": 0,
   "total": 3,
+  "licence": "GPL-2",
+  "version": "0.4",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 3
@@ -3649,6 +4128,8 @@
   "readme": "2026-10-30",
   "after": 0,
   "total": 76,
+  "licence": "GPL-2",
+  "version": "0.1.0",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 76
@@ -3658,6 +4139,7 @@
   "readme": "2026-11-19",
   "after": 0,
   "total": 94,
+  "licence": "MIT",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 94
@@ -3689,6 +4171,8 @@
   "readme": "2026-11-23",
   "after": 0,
   "total": 4,
+  "licence": "GPL-2",
+  "version": "0.7",
   "manifests": [],
   "read": "2027-01-02",
   "read_total": 4

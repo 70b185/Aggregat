@@ -28,7 +28,7 @@ Data last verified: 2027-01-02
 | **DBX-K2 (resonator kick for MDX)** (MonCalamari) | mod | - | kick2-v0.9; Machinedrum MKI/MKII running MDX X.20 | kick2-v0.9 | 2026-11-06 | [repo](https://github.com/MonCalamari/DBX-K2) |
 | **fsdsp56k** (smoothdeveloper) | tool | - | MDX X.20 for running packed machines on hardware | - | 2026-11-05 | [repo](https://github.com/smoothdeveloper/fsdsp56k) · [homepage](https://smoothdeveloper.github.io/fsdsp56k/) |
 | **mds-tools (MDS packer and certifier)** (Justin Mammarella) | tool | - | MDX 2.0 USR machines (Machinedrum MKI and MKII) | - | 2026-11-03 | [repo](https://github.com/jmamma/mds-tools) |
-| **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
+| **BSP Machinedrum** (ABarracu87) | tool | - | 0.3.5 | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
 | **MoDule (MD Drums)** (c0remusic) | emulator | - | - | module-v0.1.2 | 2026-10-29 | [repo](https://github.com/c0remusic/MModule) |
 | **mdkit** (soejrd) | library | - | 1.0 | v1.0 | 2026-10-22 | [repo](https://github.com/soejrd/mdkit) |
 | **Kitbasher** (etcetc000) | mod | - | 1.63 / X.14 / 26A09 beta | - | 2026-10-19 | [repo](https://github.com/etcetc000/kitbasher) · [homepage](https://kitbasher.xyz) |
@@ -616,6 +616,8 @@ Knobs for a virtual classic. This tool turns an Arturia BeatStep Pro into a fron
 [repo](https://github.com/ABarracu87/bsp-machinedrum)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.3.5
 
 Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum/Monomachine plug-ins, talking to the plug-ins through their MCP servers. MIT.
 

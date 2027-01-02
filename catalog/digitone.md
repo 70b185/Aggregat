@@ -46,7 +46,7 @@ Data last verified: 2027-01-02
 | **ARP MENU (Digitone mk1)** (irpina) | mod | - | 0.1; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.1 | 2026-11-05 | [repo](https://github.com/irpina/digiarpmenu) |
 | **CTRL+ / USER CFG (Digitone mk1)** (DigiAlchemydsp) | mod | - | usercfg 0.6a; Digitone mk1 / Keys OS 1.44; core-dn1 4.0 | v0.6a | 2026-11-04 | [repo](https://github.com/DigiAlchemydsp/CTRL-PLUS) |
 | **Filter+ (13 filter types)** (DigiAlchemydsp) | mod | - | 1.0; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.0 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS) |
-| **DRUM+ (FM drum machine for Digitone mk1)** (DigiAlchemydsp) | mod | - | 1.0; Digitone mk1 / Keys OS 1.44 | v1.0.1 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/DRUM-PLUS) |
+| **DRUM+ (FM drum machine for Digitone mk1)** (DigiAlchemydsp) | mod | - | 1.0.1; Digitone mk1 / Keys OS 1.44 | v1.0.1 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/DRUM-PLUS) |
 | **PUMP (Digitone)** (ClaidArremer) | mod | - | 2.12; Digitone mk1 / Keys OS 1.44 | - | 2026-11-02 | [repo](https://github.com/ClaidArremer/digitone-pump) |
 | **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b; Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | Digitakt mk1 1.54 … | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
@@ -74,7 +74,7 @@ Data last verified: 2027-01-02
 | **Digisophie-DN (SOPHIE for the Digitone)** (x2k77m1 (port); soejrd (Digisophie)) | mod | repo unreachable | 0.1h; Digitone mk1 / Keys OS 1.43 and 1.44 | 0.1h | 2026-10-14 | [repo](https://github.com/x2k77m1/digisophie-dn) |
 | **digitables** (pina (irpina)) | mod | - | 1.4; Digitone mk1 OS 1.43 and 1.44 | v1.3 | 2026-10-07 | [repo](https://github.com/irpina/digitables) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
-| **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
+| **DigiSplash** (DigiAlchemydsp) | mod | - | v1.2; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
 | **dtdump** (droelfdroelf) | tool | repo archived | - | - | 2024-09-20 | [repo](https://github.com/droelfdroelf/dtdump) |
@@ -427,7 +427,7 @@ The Digitone's FM voice makes a fine drum synth if you treat it as the spark and
 
 <details><summary>Details and change log</summary>
 
-Version: 1.0 (2026-11-02)
+Version: 1.0.1
 
 Base OS: Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and machines companion 0.2)
 
@@ -455,7 +455,7 @@ Your Digi could greet you with something nicer than a logo. DigiSplash offers do
 
 <details><summary>Details and change log</summary>
 
-Version: v1.1 (2026-09-30)
+Version: v1.2
 
 Base OS: Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43
 

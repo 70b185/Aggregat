@@ -2,9 +2,20 @@
 
 # Where the README is behind the project
 
-2 entries whose project has moved on since its README last changed; 0 of 346 measured entries were never compared with more than the README. An update run reads the first two (docs/UPDATING.md, "Look deeper than the README") and marks them: `python3 scripts/readme_lag.py --read ID`.
+0 entries whose project has moved on since its README last changed; 0 of 346 measured entries were never compared with more than the README. An update run reads the first two (docs/UPDATING.md, "Look deeper than the README") and marks them: `python3 scripts/readme_lag.py --read ID`.
 
 | Entry | README last changed | Project last changed | Commits beyond it | Mod folders without a row | Looked deeper |
 |---|---|---|---|---|---|
-| [Modwerk (formerly Octamod)](../p/modwerk/) (`modwerk`) | 2026-11-25 | 2027-01-02 | 0 | `sdk/drafts/digidice`, `sdk/machines/analog-four-mkii/elekloader/core-a4`, `sdk/machines/analog-rytm-mkii/elekloader/core-ar2`, `sdk/machines/digitakt-ii/elekloader/core-dt2`, `sdk/machines/model-cycles/elekloader/core-mc` and 44 more | 2027-01-02 |
-| [Synfact](../p/synfact/) (`synfact`) | 2026-12-23 | 2026-12-28 | 0 | `mods/system-info-smz-st` | 2027-01-02 |
+
+## Whose turn it is
+
+2 projects changed a little since they were last looked at as a whole, the longest unread first. When the table above has fewer than two, the next come from here.
+
+- [4Plock (Analog Four MKII pattern viewer)](../p/4plock/) (`4plock`): read 2027-01-02, 1 commits since
+- [DigiDuo (Digitakt II)](../p/digiduo/) (`digiduo`): read 2027-01-02, 1 commits since
+
+## Fields that differ from the project's own files
+
+Correct the entry. When the entry is right, `python3 scripts/readme_lag.py --right ID` keeps the line away until the file changes.
+
+None.

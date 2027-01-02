@@ -21,7 +21,7 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 75 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 56 | install |
-| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 40 | install, licence |
+| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 41 | install, licence |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 38 | install |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 35 | install |

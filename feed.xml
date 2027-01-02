@@ -52,6 +52,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Rules against drift between the database and the projects</title>
+    <link href="https://github.com/70b185/Aggregat/commit/42dce927d56a0f045918ad05f7dcfaa82164387d"/>
+    <id>https://70b185.github.io/Aggregat/#commit-42dce927d56a</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2027-01-02: FrankenDN2 V1.6, Multitone 1.3.0, octabam v0.8.2, Output Trim, I402-I405, DigiDuo and PHASER</title>
     <link href="https://github.com/70b185/Aggregat/commit/3c90256d21b46056fa26bea2cc63d985681ea94e"/>
     <id>https://70b185.github.io/Aggregat/#commit-3c90256d21b4</id>
@@ -442,13 +449,6 @@
     <title>Daily update 2026-12-22</title>
     <link href="https://github.com/70b185/Aggregat/commit/de270053e2d5744b922f654a462a7e2f0b58fc01"/>
     <id>https://70b185.github.io/Aggregat/#commit-de270053e2d5</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Tone down digikit's description (#58)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/dbbc762fcd15921b0bd401ecc0f9841bad1be7f7"/>
-    <id>https://70b185.github.io/Aggregat/#commit-dbbc762fcd15</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

@@ -895,6 +895,7 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 
 These trip tests but are hardware or design, not defects:
 - **Monomachine 1.32B: MIDI Stop is a pause**, and LOAD SONG is silently ignored until the panel's STOP is pressed ([machinedrum-monomachine.md](devices/machinedrum-monomachine.md)).
+- **Digitakt II 1.17: PLAY can do nothing after a MIDI Continue without a clock.** With CLOCK RECEIVE and TRANSPORT RECEIVE on, a Continue (`FB`) and no clock (`F8`) leave the sequencer standing; a MIDI Stop (`FC`) or several presses of PLAY and STOP free it. It may be waiting for the external clock by design. Emulator only, open on a unit; check for it before you blame your own mod ([digitakt-2.md](devices/digitakt-2.md)). `[emu]` {own-findings-0102} (not independently checked)
 - **Memory is not cleared at power-on:** DSP DDR on the Digitone II can hold a NaN that silences a feedback path
   ([I8](INCIDENTS.md#i8-power-on-ddr-holds-garbage-often-a-nan)); the Rytm's mod regions are not cleared either.
   Initialise everything you read.

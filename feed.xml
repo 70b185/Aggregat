@@ -24,6 +24,13 @@
     <summary>A Digitakt II firmware, derived from digikit, that adds four Digitone II synth machines built from your own OS files.</summary>
   </entry>
   <entry>
+    <title>Daily update 2027-01-02: FrankenDN2 V1.6, Multitone 1.3.0, octabam v0.8.2, Output Trim, I402-I405, DigiDuo and PHASER</title>
+    <link href="https://github.com/70b185/Aggregat/commit/3c90256d21b46056fa26bea2cc63d985681ea94e"/>
+    <id>https://70b185.github.io/Aggregat/#commit-3c90256d21b4</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>New in the catalogue: BeatSync (Digitone II) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=beatsync-dn2"/>
     <id>https://70b185.github.io/Aggregat/#project-beatsync-dn2</id>
@@ -442,13 +449,6 @@
     <title>Compare every followed repo with its description (#50)</title>
     <link href="https://github.com/70b185/Aggregat/commit/4249388c640d390ab388f0629e939abaa0128d0d"/>
     <id>https://70b185.github.io/Aggregat/#commit-4249388c640d</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
-    <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

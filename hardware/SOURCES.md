@@ -815,6 +815,10 @@ Read on 2026-10-31 unless noted. "README" means the repo's front page as rendere
 | dn2mk2-0101 | De-Pattern/dn2mk2-firmware `releases/v1.22-t1.md` (Digitone II OS 1.11, 2026-12-31; read 2027-01-01) | https://github.com/De-Pattern/dn2mk2-firmware |
 | ot-mods-0101 | Hteah/ot-mods `overlay/docs/contributing/TRAPS.md` (Octatrack MKI and MKII; read 2027-01-01) | https://github.com/Hteah/ot-mods |
 | modwerk-0101 | repeat98/modwerk `sdk/octatrack/modules/xfader-cut/README.md`, `TESTING.md` (Octatrack, 2026-12-31; read 2027-01-01) | https://github.com/repeat98/modwerk |
+| multitone-0102 | w0ts/multitone `releases/v1.3.0.md`, `spec/fast-transfer.md`, `spec/sample-library.md` (Digitone II OS 1.12, 2026-12-31; read 2027-01-02) | https://github.com/w0ts/multitone |
+| modwerk-0102 | repeat98/modwerk `sdk/analog-rytm-mkii/modules/output-trim/TESTING.md`, `docs/verification/2026-12-30-output-trim-package.md` (Analog Rytm MKII OS 1.74; read 2027-01-02) | https://github.com/repeat98/modwerk |
+| kyoti-0102 | Zac-Kyoti/octatrack-kyoti-fw `NOTES.md` (Octatrack MKI, OS 1.40C, 2026-12-31; read 2027-01-02) | https://github.com/Zac-Kyoti/octatrack-kyoti-fw |
+| frankendn2-0102 | NiKoV35/FrankenDN2 `docs/releases/v1.6-hardware-protocol.md` (Digitone II OS 1.11, 2027-01-01; read 2027-01-02) | https://github.com/NiKoV35/FrankenDN2 |
 | a4-d05-1228 | miker-os/A4-D05_mod `README.md`, `CHANGELOG.md`, `MANUAL.md` (Analog Four MKI OS 1.56, v0.1.0-alpha.2, 2026-12-23; read 2026-12-28) | https://github.com/miker-os/A4-D05_mod |
 | digi-expression-1228 | tekomelu/Digi-Expression `docs/RESEARCH-OS154.md`, `docs/HARDWARE-TESTS.md`, `module/midi-expression/TESTING.md`, `results/hardware/` (Digitakt mk1 OS 1.54, 2026-11-07; read 2026-12-28) | https://github.com/tekomelu/Digi-Expression |
 | digi-macro-1228 | toonst/digi_macro `docs/STATUS.md`, `docs/findings/s1-input.md` to `s7-project-storage.md` (DT2 1.17, DN2 1.12, 2026-11-05; read 2026-12-28) | https://github.com/toonst/digi_macro |

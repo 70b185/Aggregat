@@ -461,5 +461,9 @@ Full list, shared with the DT2, in [digitakt-2.md](digitakt-2.md#card-concurrenc
 - **The R028 base copies the live parameter table at boot:** 122,749 longwords from image `0x4033259c` to RAM `0x47a58000`; patches at the stock addresses miss it (I397). `[hw]`
 - **V1.5 keeps its LFO-wave state at `0x46740000` (8 KiB) and glyph tiles at `0x46750000`,** per the project. `[doc]`
 
+## Shared +Drive areas of the Multitone kit (OS 1.12, Multitone 1.3.0, 2027-01) {multitone-0102}
+- **The shared sample library starts at sector `0x700000`,** with extensions at `0x6F0000` and `0x6FF800`; the analysis header `DN2Y` is at `0x5F0000`. `[doc]`
+- **Stock 1.12's saver zeroes a sound's link,** so machine types that stock does not know are lost on save. `[emu]`
+
 ## Gaps
 `docs/flashing.md`, `docs/mainos-image.md`, `docs/parameter-table-growth.md`, dn2mk2 `docs/SAFETY.md`, and the skill's "hardware rules the emulators cannot check" are the next reads (see `../MINING.md`).

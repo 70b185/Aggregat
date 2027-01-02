@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2027-01-01, research snapshot `6f43541566ea`.
+Data checked 2027-01-02, research snapshot `6f43541566ea`.
 
 ## Digitakt (MKI) (199 addresses)
 
@@ -1414,7 +1414,7 @@ Data checked 2027-01-01, research snapshot `6f43541566ea`.
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (1029 addresses)
+## Digitone II (1031 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1539,6 +1539,7 @@ Data checked 2027-01-01, research snapshot `6f43541566ea`.
 | `0x005d8000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x005ee7ff` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x005ee800` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
+| `0x005f0000` | [doc] [digitone-2.md:465](../hardware/devices/digitone-2.md#L465) Shared +Drive areas of the Multitone kit (OS 1.12, Multitone 1.3.0, 2027-01) |
 | `0x005ffd00` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x005fffff` | [doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x00600000` | [doc] [digitone-2-machines-sampler-sharc.md:35](../hardware/devices/digitone-2-machines-sampler-sharc.md#L35) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31) |
@@ -1548,12 +1549,13 @@ Data checked 2027-01-01, research snapshot `6f43541566ea`.
 | `0x006e04ff` | [doc] [digitone-2-internals.md:305](../hardware/devices/digitone-2-internals.md#L305) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19)<br>[doc] [digitone-2-internals.md:328](../hardware/devices/digitone-2-internals.md#L328) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x006e0600` | [doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x006ee5ff` | [doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
-| `0x006f0000` | [doc] [digitone-2-internals.md:305](../hardware/devices/digitone-2-internals.md#L305) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19)<br>[doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
+| `0x006f0000` | [doc] [digitone-2-internals.md:305](../hardware/devices/digitone-2-internals.md#L305) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19)<br>[doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21)<br>[doc] [digitone-2.md:465](../hardware/devices/digitone-2.md#L465) Shared +Drive areas of the Multitone kit (OS 1.12, Multitone 1.3.0, 2027-01) |
 | `0x006f0700` | [doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x006f0800` | [doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x006fefff` | [doc] [digitone-2-internals.md:327](../hardware/devices/digitone-2-internals.md#L327) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x006ff000` | [hw] [digitone-2-machines-sampler-sharc.md:37](../hardware/devices/digitone-2-machines-sampler-sharc.md#L37) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31) |
-| `0x00700000` | [emu] [digitone-2.md:441](../hardware/devices/digitone-2.md#L441) Voyce on the unit: singers, load, the card (DN2 1.11, 2026-12-20/22)<br>[doc] [digitone-2-machines-sampler-sharc.md:35](../hardware/devices/digitone-2-machines-sampler-sharc.md#L35) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31) |
+| `0x006ff800` | [doc] [digitone-2.md:465](../hardware/devices/digitone-2.md#L465) Shared +Drive areas of the Multitone kit (OS 1.12, Multitone 1.3.0, 2027-01) |
+| `0x00700000` | [emu] [digitone-2.md:441](../hardware/devices/digitone-2.md#L441) Voyce on the unit: singers, load, the card (DN2 1.11, 2026-12-20/22)<br>[doc] [digitone-2-machines-sampler-sharc.md:35](../hardware/devices/digitone-2-machines-sampler-sharc.md#L35) C. dn2mk2 sampler and +Drive layout (OS 1.11; most numbers are version-specific, v0.13-v0.31)<br>[doc] [digitone-2.md:465](../hardware/devices/digitone-2.md#L465) Shared +Drive areas of the Multitone kit (OS 1.12, Multitone 1.3.0, 2027-01) |
 | `0x00702000` | [emu] [digitone-2.md:441](../hardware/devices/digitone-2.md#L441) Voyce on the unit: singers, load, the card (DN2 1.11, 2026-12-20/22) |
 | `0x007fe000` | [doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
 | `0x007ff000` | [doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
@@ -4158,7 +4160,7 @@ Data checked 2027-01-01, research snapshot `6f43541566ea`.
 | `0xfc0b0140` | [doc] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0xfff80000` | [hw] [octatrack.md:151](../hardware/devices/octatrack.md#L151) octabam findings (2026-11-11) |
 
-## Analog Rytm (MKI, MKII) (424 addresses)
+## Analog Rytm (MKI, MKII) (425 addresses)
 
 | Address | Facts |
 |---|---|
@@ -4565,6 +4567,7 @@ Data checked 2027-01-01, research snapshot `6f43541566ea`.
 | `0x8000cf34` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x8000e508` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x8000e53c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000e578` | [doc] [analog-rytm.md:529](../hardware/devices/analog-rytm.md#L529) Output levels (OS 1.74, Modwerk Output Trim, 2026-12-30) |
 | `0x8000e57c` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x8000e5b0` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x8000ea3c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |

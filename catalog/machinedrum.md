@@ -2,17 +2,17 @@
 
 # Machinedrum (incl. UW)
 
-Data last verified: 2027-01-01
+Data last verified: 2027-01-02
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26C30-dev | 26C30-dev | 2026-12-31 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
+| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v1.0.0-rc6; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2027-01-01 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
+| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2027-01-01 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
+| **ems-machinedrum-firmware** (June Kiff (emuyia)) | mod | - | 26C31-dev | 26C31-dev | 2026-12-31 | [repo](https://github.com/emuyia/ems-machinedrum-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
-| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v1.0.0-rc5; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2026-12-31 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
 | **MDX** (Justin Mammarella, Yatao Li) | mod | - | X.20 F | - | 2026-12-31 | [repo](https://github.com/jmamma/MDX) |
-| **Machinedrum WebLoader (MDX user machines)** (gerdtanck) | tool | - | Machinedrum running MDX X.20 | - | 2026-12-31 | [repo](https://github.com/gerdtanck/WebLoader) · [homepage](https://minimal3734.github.io/WebLoader/) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-31 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **ModuleDrum** (K-X420) | emulator | - | v1.6.3 | v1.6.3 | 2026-12-29 | [repo](https://github.com/K-X420/ModuleDrum) |
 | **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
@@ -66,7 +66,7 @@ The Machinedrum with the sequencer of a modern Elektron. Tracks run at their own
 
 <details><summary>Details and change log</summary>
 
-Version: 26C30-dev (2026-12-30): a second LFO, more trig conditions, MDS custom machines and a BRIDGE link to the Monomachine; from this version only the Machinedrum MKII with +Drive is supported; a hidden boot menu with MIDI UPGRADE, and a failed upgrade returns to the installed firmware 26C30-dev (tag, 2026-12-30, a development build; no notes) 26A09-beta (2026-10-09)
+Version: 26C31-dev (2026-12-31): fixes to copy, paste and clear on a custom machine's SYNTHESIS page, custom machines start with the DSP registers MDS describes 26C30-dev (2026-12-30): a second LFO, more trig conditions, MDS custom machines and a BRIDGE link to the Monomachine; from this version only the Machinedrum MKII with +Drive is supported; a hidden boot menu with MIDI UPGRADE, and a failed upgrade returns to the installed firmware 26C30-dev (tag, 2026-12-30, a development build; no notes) 26A09-beta (2026-10-09)
 
 Custom Machinedrum OS (independent track lengths/speeds, trig conditions, microtiming, 128 kits, many MDX-derived fixes), patched in the browser from your OS file. Patcher only, no source. Licence: unspecified; distribution: patch-your-own. Listed by altstrument.
 
@@ -226,7 +226,7 @@ Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a s
 
 <details><summary>Details and change log</summary>
 
-Version: mdmm-v1.0.0-rc5 (tag, by 2027-01-01): both editors play without a ROM on an engine of their own, the Machinedrum can run MDX X.14, about a third less CPU with a ROM; hardware MIDI stays beta until the 1.0 test list passes mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
+Version: mdmm-v1.0.0-rc6 (tag, by 2027-01-02): two sounds on every Monomachine track and 168 presets on the editor's own engine, Undo while recording, WAV export; going back to 0.9.1 or RC5 can lose a +Drive project or kits mdmm-v1.0.0-rc5 (tag, by 2027-01-01): both editors play without a ROM on an engine of their own, the Machinedrum can run MDX X.14, about a third less CPU with a ROM; hardware MIDI stays beta until the 1.0 test list passes mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
 
 Base OS: Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you)
 

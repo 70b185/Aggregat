@@ -522,3 +522,8 @@ RAM boots on the author's MKII (never flashed).
 - **Unsaved changes live in memory.** Each edit queues a small background job that updates a packed copy of the working project. No timer, SAVE PROJECT or LOAD PROJECT writes that copy to storage; stock writes it when power fails and when an OS upgrade starts. SAVE PROJECT writes the project's own slot, which is separate (not independently checked). `[doc]`
 - **A job still waiting when the power goes is lost,** so a mod that starves the background worker also makes the saved state older (not independently checked). `[doc]`
 - **The start-up check covers only the header** of the saved copy, not the project data. Whether a cut-short save can come back damaged is open (H79; the Digitone II's version is SB51) (not independently checked). `[doc]`
+
+## Output levels (OS 1.74, Modwerk Output Trim, 2026-12-30) {modwerk-0102}
+- **The analog output level follows its level word to the power 1.0705:** a -12 dB word gave -12.85 dB. `[hw]`
+- **The converter words carry level words sent four blocks earlier.** `[hw]`
+- **Stock has an audio hold at `0x8000e578`;** which user actions start it is not known. `[doc]`

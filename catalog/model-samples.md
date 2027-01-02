@@ -2,13 +2,13 @@
 
 # Model:Samples
 
-Data last verified: 2027-01-01
+Data last verified: 2027-01-02
 
 > Phase 2: catalogue imported from altstrument on 2026-11-01 (metadata only); no hardware notes yet.
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2026-12-30 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
 | **Modded Cycles Techno Edition** (mbreilly (m_reilly)) | mod | - | v1.24; Model:Cycles OS 1.13 | v1.24 | 2026-12-15 | [repo](https://github.com/mbreilly/Modded_cycles_techno_edition) |
 | **Elektron Model:Samples mods (Yan Hugman)** (YanHugman) | mod | - | v1.5; Model:Samples OS 1.13 only … | v1.5 | 2026-12-08 | [repo](https://github.com/YanHugman/hugman-ms-mods) |

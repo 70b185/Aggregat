@@ -2,14 +2,14 @@
 
 # Gaps in the mods list
 
-As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1200 of 1350 are filled (89 %); 122 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1210 of 1362 are filled (89 %); 122 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 8 |
 | version | 55 |
 | tested | 0 |
-| install | 63 |
+| install | 65 |
 | features | 0 |
 | licence | 24 |
 
@@ -20,7 +20,7 @@ As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unver
 | [digikit](../p/digikit/) (`digikit`) | 80 | version |
 | [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 75 | install, licence |
-| [Overtone](../p/overtone/) (`overtone`) | 55 | install |
+| [Overtone](../p/overtone/) (`overtone`) | 56 | install |
 | [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 40 | base OS, install, licence |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 38 | install |
 | [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
@@ -68,6 +68,7 @@ As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unver
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
 | [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 3 | version |
+| [DigiDuo (Digitakt II)](../p/digiduo/) (`digiduo`) | 3 | install |
 | [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |
 | [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 3 | version |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
@@ -109,6 +110,7 @@ As of 2027-01-01: 225 entries in the mods list (without unreachable repos, unver
 | [Digitakt integrated sidecar](../p/digitakt-sidecar-pi/) (`digitakt-sidecar-pi`) | 0 | version |
 | [digitone-2-mod-hack](../p/digitone-2-mod-hack/) (`digitone-2-mod-hack`) | 0 | version |
 | [Digitone arp modifications](../p/digitone-arp-mod/) (`digitone-arp-mod`) | 0 | version, install, licence |
+| [PHASER (Digitone mk1)](../p/digitone-phaser/) (`digitone-phaser`) | 0 | install |
 | [Voyce (Digitone II singing voice machine)](../p/digivoice-voyce/) (`digivoice-voyce`) | 0 | install |
 | [DIRECT JUMP (Digitone)](../p/directjump-digitone/) (`directjump-digitone`) | 0 | version |
 | [Digitone MK1 Modding Project](../p/elektron-mods-rumorismo/) (`elektron-mods-rumorismo`) | 0 | version, install, licence |

@@ -27,7 +27,7 @@
  },
  "digikit:modules/machine/digikit/shot": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "published": "2026-11-02"
  },
  "digikit:modules/machine/fadedlimes/analog": {
@@ -57,12 +57,12 @@
  },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "published": "2026-12-13"
  },
  "digikit:modules/tool/digikit/probe": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2027-01-02",
   "published": "2026-10-31"
  },
  "digikit:modules/tool/digikit/project-manager": {
@@ -137,7 +137,7 @@
  },
  "elekloader:mods/core-ar2": {
   "first_seen": "2026-12-13",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "published": "2026-10-13"
  },
  "elekloader:mods/core-dn1": {
@@ -469,6 +469,11 @@
   "first_seen": "2026-12-08",
   "updated": "2026-12-03",
   "published": "2026-11-27"
+ },
+ "modwerk:sdk/analog-rytm-mkii/modules/output-trim": {
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-01",
+  "published": "2026-12-30"
  },
  "modwerk:sdk/analog-rytm-mkii/modules/phaser": {
   "first_seen": "2026-12-08",
@@ -1202,7 +1207,7 @@
  },
  "modwerk:sdk/octatrack/modules/xfader-cut": {
   "first_seen": "2027-01-01",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "published": "2026-12-30"
  },
  "synfact:mods/arp-st": {

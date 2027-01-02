@@ -4001,6 +4001,50 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Evidence:** `[?]` {dn2mk2-0101}
 - **Rule:** A164
 
+### I402. A restart asked for from the computer left USB dead until a power cycle (Multitone, Digitone II)
+- **Unit:** Digitone II, OS 1.12 with Multitone before 1.3.0, by 2026-12-31
+- **Seen:** after a restart requested over USB, USB stayed dead in 9 of 71 restarts until the unit was switched off and on.
+- **Cause:** the old restart did not leave USB cleanly first.
+- **Fix:** Multitone 1.3.0 shuts USB down cleanly before the restart; none of 276 restarts failed on the unit.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {multitone-0102}
+- **Rule:** A170
+
+### I403. Sending drums through a new path made them late against their effects (Output Trim, Analog Rytm MKII)
+- **Unit:** Analog Rytm MKII, OS 1.74, Modwerk Output Trim build XX04, 2026-12
+- **Seen:** MAIN changed by up to 9.2 dB in a third of an octave near 200 Hz.
+- **Cause:** the build sent the drums through another stage, 2.58 ms late, while their effect returns were not delayed, so the two combined out of time.
+- **Fix:** build XX05 holds the returns back as long (0.5 dB at most left).
+- **Status:** fixed in code
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {modwerk-0102}
+- **Rule:** A171
+
+### I404. Pasting a source page gave a track another machine's knob values (OCTABAM90, Octatrack MKI)
+- **Unit:** Octatrack MKI, OCTABAM90 test image, 2026-12-31
+- **Seen:** a WAVE page pasted onto a FLEX track gave it WAVE's knob values, with no machine limit.
+- **Cause:** the stock SRC page copy (`0x40026314`) and store (`0x40027e4c`) never carried an added machine's mark, per the project's reading.
+- **Fix:** OCTABAM92; octabam v0.8.2 carries the fix.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {kyoti-0102}
+- **Rule:** A172
+
+### I405. Switching from a sample machine to a native one left blank parameters (FrankenDN2 before V1.6, Digitone II)
+- **Unit:** Digitone II, OS 1.11, FrankenDN2 V1.0 to V1.5
+- **Seen:** after switching a track from a sample machine to a native one, the parameter pages were blank until a page round trip.
+- **Cause:** the base's graft replaces the stock machine-setter change path, so the old machine menu stayed current and the parameters were never read again.
+- **Fix:** V1.6's switchfix; two earlier tries fixed the content but broke the menu, the third passed on the unit.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {frankendn2-0102}
+- **Rule:** A173
+
 ## E. Emulator or toolchain disagreed with the unit
 
 ### I36. The emulator undercounted DSP time by 2x to 12x

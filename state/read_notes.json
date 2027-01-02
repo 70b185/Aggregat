@@ -40,6 +40,9 @@
  "autodigieq": [
   "VALIDATION.md"
  ],
+ "beatsync-dn2": [
+  "VALIDATION.md"
+ ],
  "digi-expression": [
   "docs/HARDWARE-TESTS.md",
   "docs/RESEARCH-OS154.md",
@@ -267,6 +270,10 @@
   "docs/findings/250-midi-learn-knob-probe.md",
   "docs/findings/250-wander-in-mantra.md",
   "docs/findings/251-view-led-claim.md",
+  "docs/findings/252-card-reads-while-playing.md",
+  "docs/findings/253-stock-knob-choice-feel.md",
+  "docs/findings/257-dsp-link-diagnostics-on-usb-returns.md",
+  "docs/findings/258-sound-replaced-signal.md",
   "docs/findings/26-rust-on-coldfire.md",
   "docs/findings/27-module-schema.md",
   "docs/findings/28-digikit-menu.md",
@@ -758,7 +765,8 @@
  "frankendn2": [
   "docs/releases/v1.0-hardware-verdicts.md",
   "docs/releases/v1.0-notes.md",
-  "docs/releases/v1.5-hardware-protocol.md"
+  "docs/releases/v1.5-hardware-protocol.md",
+  "docs/releases/v1.6-hardware-protocol.md"
  ],
  "gearmulator-md-mm": [
   "doc/dsp_performance_history.md",
@@ -1115,6 +1123,7 @@
   "docs/verification/2026-12-25-octatrack-base-0-8-11.md",
   "docs/verification/2026-12-26-octatrack-base-0-8-12.md",
   "docs/verification/2026-12-28-octatrack-base-0-8-13.md",
+  "docs/verification/2026-12-30-output-trim-package.md",
   "sdk/analog-four-mkii/modules/euclid-notes/HARDWARE-TEST.md",
   "sdk/analog-four-mkii/modules/euclid-notes/INTEGRATION.md",
   "sdk/analog-four-mkii/modules/euclid-notes/TESTING.md",
@@ -1145,6 +1154,7 @@
   "sdk/analog-rytm-mkii/modules/midi-feedback/TESTING.md",
   "sdk/analog-rytm-mkii/modules/midi-mute/TESTING.md",
   "sdk/analog-rytm-mkii/modules/mono-synth/TESTING.md",
+  "sdk/analog-rytm-mkii/modules/output-trim/TESTING.md",
   "sdk/analog-rytm-mkii/modules/phaser/TESTING.md",
   "sdk/analog-rytm-mkii/modules/quick-fill-trig-condition/TESTING.md",
   "sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign/TESTING.md",
@@ -1425,6 +1435,9 @@
   "sdk/zoom/modules/tonic/TESTING.md",
   "sdk/zoom/modules/tres/TESTING.md"
  ],
+ "multitone": [
+  "spec/sample-analysis.md"
+ ],
  "octabam": [
   "changelog.d/chords-note-setup.md",
   "changelog.d/formprobe-engine.md",
@@ -1570,6 +1583,9 @@
  "soundlab-a4-dg": [
   "ROADMAP.md",
   "docs/TECHNICAL_NOTES.md"
+ ],
+ "spokes": [
+  "VALIDATION.md"
  ],
  "supermodel-edition": [
   "notes/223-sidechain-live-mute.md",

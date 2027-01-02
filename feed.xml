@@ -4,9 +4,25 @@
   <link href="https://70b185.github.io/Aggregat/"/>
   <link rel="self" href="https://70b185.github.io/Aggregat/feed.xml"/>
   <id>https://70b185.github.io/Aggregat/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Aggregat</name></author>
   <rights>CC0 1.0; linked projects keep their own licences</rights>
+  <entry>
+    <title>New in the catalogue: PHASER (Digitone mk1) (Mod, Digitone)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digitone-phaser"/>
+    <id>https://70b185.github.io/Aggregat/#project-digitone-phaser</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Digitone mk1 mod that puts a 1 to 12 stage stereo phaser in place of the chorus send effect.</summary>
+  </entry>
+  <entry>
+    <title>New in the catalogue: DigiDuo (Digitakt II) (Mod, Digitakt II)</title>
+    <link href="https://70b185.github.io/Aggregat/?p=digiduo"/>
+    <id>https://70b185.github.io/Aggregat/#project-digiduo</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="project"/>
+    <summary>A Digitakt II firmware, derived from digikit, that adds four Digitone II synth machines built from your own OS files.</summary>
+  </entry>
   <entry>
     <title>New in the catalogue: BeatSync (Digitone II) (Mod, Digitone II)</title>
     <link href="https://70b185.github.io/Aggregat/?p=beatsync-dn2"/>
@@ -433,20 +449,6 @@
     <title>Audit 2026-W52: 13 confirmed, 2 differ, 0 not checked (#48)</title>
     <link href="https://github.com/70b185/Aggregat/commit/2ba624fb04744ce26497efd1895c81fecbbc3ebe"/>
     <id>https://70b185.github.io/Aggregat/#commit-2ba624fb0474</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Describe digikit as the platform its author describes (#57)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/27de961a7b06d63d4367fa621001cacb1a680cd3"/>
-    <id>https://70b185.github.io/Aggregat/#commit-27de961a7b06</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>digikit as a platform; platform table without a ranking; a check for stale descriptions (#49)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/1b841f9a6efc245c4bc860a00ce8a1a5c5b1bcee"/>
-    <id>https://70b185.github.io/Aggregat/#commit-1b841f9a6efc</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

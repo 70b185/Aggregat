@@ -341,6 +341,14 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A169. Before you place a detour, check that no stock branch lands inside its bytes.** An Octatrack detour covered an instruction that a MIDI branch enters mid-way, and the unit crashed (I400). `[hw]` {ot-mods-0101}
 
+**A170. Before a software restart, shut USB down cleanly, and count restarts on the unit.** A Digitone II left USB dead after 9 of 71 restarts asked for over USB until Multitone stopped USB first (I402). `[hw]` {multitone-0102}
+
+**A171. When you move audio into another processing stage, delay everything that is mixed with it by the same time.** Output Trim sent a Rytm's drums 2.58 ms late against their effect returns and MAIN changed by up to 9.2 dB (I403). `[hw]` {modwerk-0102}
+
+**A172. When a mod adds a kind of data to a page, check that the stock copy, paste and store paths carry it.** On an Octatrack a page paste moved knob values without the added machine's mark (I404). `[hw]` {kyoti-0102}
+
+**A173. When a graft replaces a stock change path, do everything the stock path did after it, such as making the new page current and reading its values again.** FrankenDN2 left blank pages after a machine switch until V1.6 (I405). `[hw]` {frankendn2-0102}
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.

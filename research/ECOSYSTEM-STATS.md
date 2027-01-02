@@ -44,9 +44,9 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | device | recovery | mods | unit-tested | partly | emulator | not stated | incidents | fix on a unit | emulator | source | not stated | open |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | proven | 67 | 28 (42 %) | 9 | 11 | 19 | 14 | 5 | 5 | 1 | 2 | 1 |
-| Digitakt II | proven | 23 | 9 (39 %) | 5 | 2 | 5 | 47 | 13 | 5 | 5 | 12 | 6 |
+| Digitakt II | proven | 23 | 9 (39 %) | 5 | 2 | 5 | 48 | 13 | 6 | 5 | 12 | 6 |
 | Digitone (MKI) / Digitone Keys | reported | 55 | 29 (53 %) | 8 | 10 | 6 | 11 | 5 | 1 | 0 | 0 | 1 |
-| Digitone II | proven | 24 | 4 (17 %) | 8 | 4 | 6 | 94 | 20 | 33 | 4 | 5 | 16 |
+| Digitone II | proven | 24 | 4 (17 %) | 8 | 4 | 6 | 95 | 20 | 34 | 4 | 5 | 16 |
 | Syntakt | proven | 9 | 4 (44 %) | 4 | 1 | 0 | 30 | 12 | 8 | 4 | 2 | 1 |
 | Analog Heat (MKI, MKII, +FX) | documented | 2 | 1 (50 %) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Octatrack (MKI, MKII) | proven | 27 | 16 (59 %) | 5 | 0 | 4 | 159 | 74 | 14 | 19 | 11 | 31 |
@@ -57,7 +57,7 @@ Mods: entries in the mods list, by what their authors say about tests (`tested`)
 | Machinedrum (incl. UW) | documented | 8 | 3 (38 %) | 1 | 0 | 4 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Monomachine | documented | 1 | 0 (0 %) | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 0 |
 
-All 405 incidents: 150 unit, 75 emulator, 37 source, 37 not-stated, 63 open, 43 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
+All 406 incidents: 150 unit, 76 emulator, 37 source, 37 not-stated, 63 open, 43 none. Incident counts follow how much a project writes down, not how risky a device is (see who the knowledge comes from, below).
 
 ## Fixes waiting for a unit
 
@@ -71,8 +71,8 @@ A standing task of the daily update (docs/UPDATING.md): incidents whose fix has 
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | I161 I216 I228 I252 I253 I260 I261 I266 I276 I307 I316 I328 I337 I346 | I190 | I135 I227 I378 |
 | [Synfact](../p/synfact/) | I50 I115 I196 I197 I212 I213 I275 | I62 I145 I226 I288 | - |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) | I123 I174 I224 I280 | I124 | I166 I318 I382 |
+| [digikit](../p/digikit/) | I53 I181 I351 I406 | I114 I265 | - |
 | [Digi CMI](../p/digicmi/) | I81 I89 I91 I92 | - | I90 |
-| [digikit](../p/digikit/) | I53 I181 I351 | I114 I265 | - |
 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | - | - | I68 I286 I287 |
 | [DN2 WISHES](../p/dn2-wishes/) | I294 I355 | - | I293 |
 | [dt2-machine-lab](../p/dt2-machine-lab/) | I93 | - | I18 I94 |
@@ -103,7 +103,7 @@ Waiting, but citing no catalogued repository: I136, I362, I363, I384, I390, I391
 
 ## Who the knowledge comes from
 
-Projects whose sources are cited by the most of the 405 incidents (one incident can cite several):
+Projects whose sources are cited by the most of the 406 incidents (one incident can cite several):
 
 | project | incidents citing it | share |
 |---|---|---|
@@ -113,7 +113,7 @@ Projects whose sources are cited by the most of the 405 incidents (one incident 
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) | 28 | 7 % |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) | 22 | 5 % |
 | [Synfact](../p/synfact/) | 20 | 5 % |
-| [digikit](../p/digikit/) | 13 | 3 % |
+| [digikit](../p/digikit/) | 14 | 3 % |
 | [Digiwerk (dn2-cfw)](../p/dn2-cfw/) | 8 | 2 % |
 
 Platforms that mods are built for (`mod_for` relations), with the incidents that cite the platform itself. A platform with many mods and few incidents is a gap in what we have read, not proof that its mods are safe:

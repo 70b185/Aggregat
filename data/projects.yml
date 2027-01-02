@@ -2602,8 +2602,8 @@ projects:
       2027-01-01 (docs/design/update-without-flash.md, snapshots): digikit is now a small flashed core and a system package on the card,
       so a new flash is needed only when the core changes (shown in the emulator only); a new snapshots module keeps 16 snapshots per project.
       2027-01-02 (findings 252, 257, 258): in the emulator, images built since 2026-10-18 put diagnostic words of core/dsp-link into
-      the Overbridge reverb and chorus returns, a buzz at 1.5 kHz near full scale where stock is silent (not yet heard on a unit; a new
-      flash is needed); two tasks reading the card at once spoiled 46 of 3,400 reads (emulator).
+      the Overbridge reverb and chorus returns, a buzz at 1.5 kHz near full scale where stock is silent (I406; the same mistake as I394,
+      rule A26). Fixed on main on 2027-01-01, a new flash is needed; the buzz was not yet heard on a unit. Two tasks reading the card at once spoiled 46 of 3,400 reads (emulator).
     latest_seen: >
       altstrument (2026-10-31): main @ 283bb90, untagged, described as patch toolchain AND run-time module system plus emulator; AGPL-3.0-or-later. Its device-side tools (dkupload, dklog) belong to that module system.
       2026-11-08 (PR #321, finding 117): loadable boot screens. A `.dkbs` file (1-bit 128x64 frames at 30 ticks/s,

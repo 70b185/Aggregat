@@ -36,6 +36,26 @@ Verdicts:
 
 A note may add where the passage was found when it is not the file the source key names.
 
+## Entries read field by field
+
+Since 2027-01-02 the list also names three entries of `data/projects.yml`, drawn at random. Read the project as
+[docs/UPDATING.md](../docs/UPDATING.md#look-deeper-than-the-readme) says (small: whole; large: README, manifests, changelog and the
+newest 50 commits), compare every field that `python3 scripts/cited_by.py ID` prints, correct it, and write one row. "Wrong" counts
+fields that say something else than the project, "empty" fields the project could fill. The cause is one of:
+
+- `not compared`: it stood in a text we had read, and nobody compared this field with it.
+- `moved on`: it was right, the project changed, and we did not go back.
+- `misread`: we read the right place and wrote something else, or said it more firmly than the source.
+- `never filled`: the field was empty from the start.
+
+The same cause in most rows of two weeks in a row means that a rule or a script is missing: propose it in the report.
+For comparison, the full re-read of 2027-01-02 changed 638 fields in 253 of 346 entries, about 1.8 an entry.
+
+| Date | Entry | Fields compared | Wrong | Empty | Cause | Note |
+|---|---|---|---|---|---|---|
+
+## Statements
+
 Up to 2026-12-21 the 15 items were a random sample of facts and incidents. Statements that rest only on unpublished notes
 are not drawn, because no reader can compare them; they carry the words "not independently checked" instead.
 

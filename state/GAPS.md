@@ -2,16 +2,16 @@
 
 # Gaps in the mods list
 
-As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1249 of 1362 are filled (92 %); 145 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1258 of 1362 are filled (92 %); 150 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
 | base OS | 6 |
-| version | 29 |
+| version | 24 |
 | tested | 0 |
 | install | 63 |
 | features | 0 |
-| licence | 15 |
+| licence | 11 |
 
 ## Entries with gaps, most starred first
 
@@ -27,7 +27,7 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [Synfact](../p/synfact/) (`synfact`) | 35 | install |
 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 35 | install |
 | [Digitakt II Sample Editing Pack, QoL and All-in-One](../p/digitakt-ii-research/) (`digitakt-ii-research`) | 34 | install |
-| [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install, licence |
+| [elektron-model-tweaks](../p/elektron-model-tweaks/) (`elektron-model-tweaks`) | 34 | install |
 | [Supermodel Edition](../p/supermodel-edition/) (`supermodel-edition`) | 27 | install |
 | [ms-multi-output](../p/ms-multi-output/) (`ms-multi-output`) | 24 | version, install |
 | [OT Kyoti FW](../p/octatrack-kyoti-fw/) (`octatrack-kyoti-fw`) | 21 | licence |
@@ -53,29 +53,25 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
 | [OType](../p/otype/) (`otype`) | 5 | install |
-| [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install, licence |
+| [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install |
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) (`rytm-mk1-mods-hugz202`) | 5 | version, install |
 | [telos (elekloader OS)](../p/telos/) (`telos`) | 5 | install |
 | [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 5 | install |
-| [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | version, install |
+| [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | install |
 | [DT OG++](../p/dt-og-plus-plus/) (`dt-og-plus-plus`) | 4 | install |
 | [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | licence |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
 | [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 3 | version |
 | [DigiDuo (Digitakt II)](../p/digiduo/) (`digiduo`) | 3 | install |
-| [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 3 | version |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
 | [model909](../p/model909/) (`model909`) | 3 | install |
-| [octabam2elemod (octabam modules as elekloader mods)](../p/octabam2elemod/) (`octabam2elemod`) | 3 | licence |
 | [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 3 | install |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
 | [DigiSplash-II](../p/digisplash-ii/) (`digisplash-ii`) | 1 | install, licence |
-| [digitakt-mods](../p/digitakt-mods-hillzeealex/) (`digitakt-mods-hillzeealex`) | 1 | version |
 | [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (`machinedrum-rasp`) | 1 | version, install |
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
 | [model:re:cycles](../p/model-re-cycles/) (`model-re-cycles`) | 1 | install |
-| [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
 | [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install |
 | [Sidecar (Digitakt mod)](../p/sidecar-digitakt/) (`sidecar-digitakt`) | 1 | install |
 | [Supermodel REDUX](../p/supermodel-redux/) (`supermodel-redux`) | 1 | install |
@@ -83,7 +79,7 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [x0x (808/909 kick machines)](../p/x0x/) (`x0x`) | 1 | install |
 | [A4-D05 Mod](../p/a4-d05-mod/) (`a4-d05-mod`) | 0 | install |
 | [AERIA OS](../p/aeria-os/) (`aeria-os`) | 0 | install |
-| [Cycles Engines](../p/cycles-engines/) (`cycles-engines`) | 0 | version, install, licence |
+| [Cycles Engines](../p/cycles-engines/) (`cycles-engines`) | 0 | version, install |
 | [digirequests (Digitakt request mods)](../p/digirequests/) (`digirequests`) | 0 | version |
 | [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (`digitakt-ii-splash-screens`) | 0 | version, install |
 | [Digitakt integrated sidecar](../p/digitakt-sidecar-pi/) (`digitakt-sidecar-pi`) | 0 | version |
@@ -97,7 +93,6 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [Model:Samples battery base](../p/model-samples-battery-base/) (`model-samples-battery-base`) | 0 | base OS |
 | [OT MODS (Hteah)](../p/ot-mods-hteah/) (`ot-mods-hteah`) | 0 | version |
 | [PassOS](../p/passos/) (`passos`) | 0 | install |
-| [PUNCH (OPL2-style FM percussion)](../p/punch/) (`punch`) | 0 | version |
 | [SY FM4](../p/sy-fm4/) (`sy-fm4`) | 0 | install |
 
 ## Descriptions to read again

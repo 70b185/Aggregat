@@ -18,8 +18,8 @@ Data last verified: 2027-01-02
 | **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **Mono Chorus CLAP** (nerazin) | tool | - | 0.4.0 | - | 2026-11-10 | [repo](https://github.com/nerazin/mono-chorus-clap) |
-| **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
-| **Monomachine Lab** (Jick238) | emulator | - | Monomachine OS 1.32B (user-supplied) | v0.1.4 | 2026-10-21 | [repo](https://github.com/Jick238/monomachine-lab) |
+| **BSP Machinedrum** (ABarracu87) | tool | - | 0.3.5 | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
+| **Monomachine Lab** (Jick238) | emulator | - | 0.1.4; Monomachine OS 1.32B (user-supplied) | v0.1.4 | 2026-10-21 | [repo](https://github.com/Jick238/monomachine-lab) |
 | **Monomodule** (shnolk) | emulator | - | 1.0.1; Monomachine OS 1.32B (supplied by you) | release | 2026-10-10 | [repo](https://github.com/shnolk/monomodule) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Monomodule for Schwung** (legsmechanical) | emulator | - | - | v0.1.0-test.5 | 2026-09-28 | [repo](https://github.com/legsmechanical/schwung-monomodule) |
@@ -361,6 +361,8 @@ Knobs for a virtual classic. This tool turns an Arturia BeatStep Pro into a fron
 
 <details><summary>Details and change log</summary>
 
+Version: 0.3.5
+
 Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum/Monomachine plug-ins, talking to the plug-ins through their MCP servers. MIT.
 
 _Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
@@ -383,6 +385,8 @@ One track of the Monomachine under the microscope. The plugin runs its original 
 [repo](https://github.com/Jick238/monomachine-lab)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.1.4 (changelog, 2026-08-27)
 
 Base OS: Monomachine OS 1.32B (user-supplied)
 

@@ -161,7 +161,7 @@ Rules confirmed by the most incidents:
 
 ## Licences
 
-67 of 379 entries with a repository (18 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (6); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
+63 of 379 entries with a repository (17 %) state no licence that we or GitHub could read. Without one, nobody else may copy or change the code. Entries that fork, port, copy, vendor or build on such a project (6); the relation's evidence says how much they take, and some had the author's consent. Not legal advice; see rule section B:
 
 | entry | relation | upstream without a licence |
 |---|---|---|

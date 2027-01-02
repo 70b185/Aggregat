@@ -21,7 +21,7 @@ Data last verified: 2027-01-02
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
 | **DigiRust** (nzimas) | mod | - | v1.6.0; Digitone II OS 1.12 (internal version stays 1.12) | v1.6.0 | 2026-12-29 | [repo](https://github.com/nzimas/digirust) |
 | **DN2 WISHES** (w0ts) | mod | - | v2.1.0; Digitone II OS 1.12 … | v2.1.0 | 2026-12-29 | [repo](https://github.com/w0ts/dn2-wishes) |
-| **digi-roll** (zooloo303) | editor | - | writes only on Digitakt II build 0070 | v1.0.0 | 2026-12-26 | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
+| **digi-roll** (zooloo303) | editor | - | v1.0.0; writes only on Digitakt II build 0070 | v1.0.0 | 2026-12-26 | [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/) |
 | **quasmod (Digitone II)** (eugene-nhd) | mod | - | 1.0-t20; Digitone II OS 1.11 (your own OS files, not included) | - | 2026-12-24 | [repo](https://github.com/eugene-nhd/quasmod) |
 | **DN2 Patch Breeder** (McTower2) | tool | - | 1.1.0 | 1.1.0 | 2026-12-23 | [repo](https://github.com/McTower2/DN2-Patch-Breeder) |
 | **Voyce (Digitone II singing voice machine)** (shhimhuntingrabbits) | mod | - | Digitone II OS 1.11 … | - | 2026-12-23 | [repo](https://github.com/shhimhuntingrabbits/digivoice-voyce) |
@@ -51,7 +51,7 @@ Data last verified: 2027-01-02
 | **SYXGRID v2** (xrcstrecords) | editor | - | v2.4; Digitone II OS 1.10E, 1.11 and 1.12 projects; stock firmware | v2.4 | 2026-10-11 | [repo](https://github.com/xrcstrecords/syxgrid-digitone-ii) · [homepage](https://syxgrid.xrcst.com) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
-| **digitone-syx-toolkit** (emnyeca) | tool | - | - | v0.1.0 | 2026-06-05 | [repo](https://github.com/emnyeca/digitone-syx-toolkit) |
+| **digitone-syx-toolkit** (emnyeca) | tool | - | v0.1.0 | v0.1.0 | 2026-06-05 | [repo](https://github.com/emnyeca/digitone-syx-toolkit) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **Digitone 2 Pattern Manager** (morukutsu) | tool | - | - | - | - | [homepage](https://digitone2.morukutsu.fr/) |
@@ -369,6 +369,8 @@ A piano roll for boxes that never had one. Draw your melody in the browser and s
 [repo](https://github.com/zooloo303/digi-roll) · [homepage](https://zooloo303.github.io/digi-roll/)
 
 <details><summary>Details and change log</summary>
+
+Version: v1.0.0 (tag)
 
 Base OS: writes only on Digitakt II build 0070 (1.15B) and Digitone II build 0049 (1.10D); other builds are read-only
 
@@ -742,6 +744,8 @@ Write Digitone II patterns with a Python script. The tool captures and compares 
 [repo](https://github.com/emnyeca/digitone-syx-toolkit)
 
 <details><summary>Details and change log</summary>
+
+Version: v0.1.0 (tag)
 
 Python CLI (+ Tkinter GUI) to capture, replay, diff and hex-view SysEx, and to generate Digitone II PATTERN .syx from an empty template. README (Japanese) says Digitone II only. Hardware-validated: pattern-wide mode, tracks 1-8, steps 1-128, normal trigs, pitch, velocity, length (inherit/explicit/INF), tempo/speed/total steps, import/send. Not supported: chords, track-default rewriting, condition/probability/micro timing/retrig, non-destructive editing. Length encoding per README: inherit = 0xFF, explicit INF = 0x7F, finite 0x00..0x7E. 47 commits, licence not shown. 2026-12-28 (analysis documents): the trig record, its micro timing byte and chords as several records; the per-track length and speed fields were not yet checked on a unit.
 

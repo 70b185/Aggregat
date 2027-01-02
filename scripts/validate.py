@@ -198,6 +198,11 @@ def check_stock_os(devices, ids, known):
                     err(f"{where}: ported {s['ported']!r} is not YYYY-MM-DD")
 
 
+# Fields every entry first seen since this day must fill. A third of the 638 corrections of 2027-01-02 filled an empty field.
+COMPLETE_SINCE = "2027-01-03"
+COMPLETE = {True: ("version", "base_os", "tested", "license", "features", "good_to_know", "described"), False: ("version", "license", "features", "described")}
+
+
 def main(sync=False):
     devices = {d["slug"] for d in load_yaml("data/devices.yml")["devices"]}
     proj = load_yaml("data/projects.yml")
@@ -206,6 +211,7 @@ def main(sync=False):
     check_schema(cand, "data/candidates.yml", relaxed=("sources", "story"))   # candidates are unverified by definition
     entries = [(p, "data/projects.yml") for p in proj["projects"] or []] + [(p, "data/candidates.yml") for p in cand["projects"] or []]
     ids = {}
+    first_seen = json.loads((ROOT / "state" / "first_seen.json").read_text(encoding="utf-8"))
     for p, rel in entries:
         if p["id"] in ids:
             err(f"{rel}: duplicate id {p['id']} (also in {ids[p['id']]})")
@@ -238,6 +244,10 @@ def main(sync=False):
             warn(f"{rel} [{p['id']}]: no devices; it will not show under any device filter")
         if rel == "data/projects.yml" and p["kind"] in ("mod", "loader") and not p.get("tested") and not p.get("own_mods"):
             err(f"{rel} [{p['id']}]: a {p['kind']} needs `tested` (unit | partly | emulator | not-stated)")
+        if rel == "data/projects.yml" and first_seen.get(p["id"], "9") >= COMPLETE_SINCE and p.get("status") not in ("unreachable", "request"):
+            for f in COMPLETE[p["kind"] in ("mod", "loader")]:
+                if not p.get(f):
+                    err(f"{rel} [{p['id']}]: a new entry needs `{f}`; when the project does not say, write that (docs/UPDATING.md, \"Rules against drift\")")
         for f in ("story", "good_to_know"):
             if re.search(r"\d{4}-\d{2}-\d{2}|0x[0-9a-fA-F]{4}|https?://", str(p.get(f) or "")):
                 err(f"{rel} [{p['id']}]: {f} holds a date, an address or a link; those belong in notes and links (docs/ENTRY-TEMPLATE.md)")

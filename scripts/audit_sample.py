@@ -14,6 +14,7 @@ The 15 places are filled in this order (at most so many from each group; what st
   1  facts about recovery, flashing, the bootstrap or free memory
   2+ random, from everything else. Only these say how good the collection is as a whole, so their note in AUDIT.md starts
      with "(random)" and research/ECOSYSTEM-STATS.md counts them apart.
+Then three entries of data/projects.yml, drawn at random, to compare field by field with the project itself (--entries 0: none).
 Drawn with a seed (the ISO week), so the same week gives the same list for everybody. Left out: items with a row in
 hardware/AUDIT.md (a fact's id changes with its text, so a changed fact comes back) and items that rest only on
 unpublished notes, which nobody else can read.
@@ -33,6 +34,7 @@ import tempfile
 
 import contradictions
 import items as kb
+import readme_lag
 
 DANGER = re.compile(r"bootstrap|bootloader|\bbrick|recovery|updater|erase[sd]?\b|\bfree (RAM|memory|space)|\bis free\b|\bunused by stock|flash_cave", re.I)
 ORDER = ("no-boot", "data-loss", "crash")
@@ -85,11 +87,20 @@ def draw(everything, seed, total=15):
     return out, len(fresh)
 
 
+def draw_entries(seed, n):
+    """n entries of data/projects.yml to read field by field; those with a row in the entries table of AUDIT.md come last."""
+    ids = sorted(p["id"] for p in readme_lag.entries())
+    random.Random("entries " + seed).shuffle(ids)
+    done = set(re.findall(r"^\| \d{4}-\d\d-\d\d \| entry `([^`]+)`", kb.LOG.read_text(encoding="utf-8"), re.M))
+    return sorted(ids, key=lambda i: i in done)[:n]
+
+
 def main():
     week = "{}-W{:02d}".format(*dt.date.today().isocalendar()[:2])
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--total", type=int, default=15)
     ap.add_argument("--seed", default=week, help="default: the ISO week, so one week gives one list")
+    ap.add_argument("--entries", type=int, default=3, help="project entries to compare field by field")
     ap.add_argument("--passages", action="store_true")
     ap.add_argument("--cache", default=os.path.join(tempfile.gettempdir(), "aggregat-sources"))
     a = ap.parse_args()
@@ -108,6 +119,11 @@ def main():
         print(f"- `{i['id']}` [{i['evidence'] or 'untagged'}] {i['file']}:{i['line']}" + (f" ({why})" if why else ""))
         if not a.passages:
             print(f"  - {cut(i['text'], 600)}\n  - sources: " + "; ".join(f"{k} {urls.get(k, '?')}" for k in i["keys"][:6]))
+    print("\n## Entries: every field against the project itself\n\nOne row each in the table \"Entries read field by field\" of hardware/AUDIT.md; "
+          "`python3 scripts/cited_by.py ID` prints the fields.\n")
+    projects = {p["id"]: p for p in readme_lag.entries()}
+    for i in draw_entries(a.seed, a.entries):
+        print(f"- `{i}` {projects[i]['repo']} (last compared {projects[i].get('described') or 'never'})")
     if a.passages:
         import check_sources
         print("\n# Passages\n")

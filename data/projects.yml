@@ -1803,7 +1803,7 @@ projects:
     tested: unit
     tested_note: "shop: tested on hardware, stable"
     base_os: "Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0 and machines companion 0.2)"
-    version: "1.0 (2026-11-02)"
+    version: "1.0.1"
     last_activity: "2026-11-02"
     described: "2027-01-02"
     notes: >
@@ -1835,7 +1835,7 @@ projects:
     tested: unit
     tested_note: "shop: 3-day hardware stress test on Digitakt mk1 and Digitone mk1"
     base_os: "Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43"
-    version: "v1.1 (2026-09-30)"
+    version: "v1.2"
     last_activity: 2026-09-30
     described: "2027-01-02"
     notes: >
@@ -2752,7 +2752,7 @@ projects:
       homepage: https://zooloo303.github.io/digi-roll/
     status: active
     base_os: "writes only on Digitakt II build 0070 (1.15B) and Digitone II build 0049 (1.10D); other builds are read-only"
-    version: null
+    version: "v1.0.0 (tag)"
     last_activity: "2026-12-26"
     described: "2027-01-02"
     notes: >
@@ -3936,7 +3936,7 @@ projects:
     repo: https://github.com/emnyeca/digitone-syx-toolkit
     status: wip
     base_os: null
-    version: null
+    version: "v0.1.0 (tag)"
     last_activity: "2026-06-05"
     described: "2027-01-02"
     notes: >
@@ -5322,6 +5322,7 @@ projects:
     figures: {"Engines": "11"}
     author: DMDaudio
     kind: mod
+    license: "MIT"
     devices:
     - model-cycles
     - model-samples
@@ -5464,6 +5465,7 @@ projects:
     story: "Small fixes you feel every day: latching mutes, trig preview, scrolling names and a USB channel per track. The Model:Samples goes further, with stereo samples, time-stretch, sample editing, amp attack and ducking."
     author: drumkilla
     kind: mod
+    license: "MIT"
     devices:
     - model-samples
     - model-cycles
@@ -7171,7 +7173,7 @@ projects:
     devices:
     - digitone
     repo: https://github.com/ClaidArremer/digitone-digiseq
-    license: "GPL"
+    license: "GPL-2.0-or-later"
     status: wip
     tested: unit
     tested_note: "README: designed and tested on a Digitone mk1, OS 1.44 (read 2026-11-11)"
@@ -7312,7 +7314,7 @@ projects:
     devices:
     - digitone
     repo: https://github.com/ClaidArremer/digitone-directjump
-    license: "GPL"
+    license: "GPL-2.0-or-later"
     status: wip
     tested: unit
     tested_note: "README: designed and tested on a Digitone mk1, OS 1.44, linked and played with other mods (read 2026-11-11)"
@@ -7689,6 +7691,7 @@ projects:
     kind: mod
     packs: true
     list: mods
+    version: "v1.0 (tag)"
     devices:
     - digitakt
     - digitakt-2
@@ -8300,6 +8303,7 @@ projects:
     story: "Weird little engines for the Model:Cycles. BLAM speaks the language of old sound cards, BLAST does tonal FM, Feral makes noise in nine ways and LiXR hits like a broken drum machine. Take one or all."
     author: 100demons
     kind: mod
+    version: "v0.5.0 (tag)"
     devices:
     - model-cycles
     repo: https://github.com/100demons/cycles-mods
@@ -8538,6 +8542,7 @@ projects:
     author: 100demons
     kind: loader
     brings: [web-builder]
+    license: "MIT"
     devices:
     - model-cycles
     repo: https://github.com/100demons/cycles-engines
@@ -9125,6 +9130,7 @@ projects:
     author: ABarracu87
     kind: tool
     list: musician
+    version: "0.3.5"
     devices:
     - machinedrum
     - monomachine
@@ -9448,6 +9454,8 @@ projects:
     good_to_know: "You need the Monomachine OS file."
     author: Jick238
     kind: emulator
+    license: "AGPL-3.0"
+    version: "0.1.4 (changelog, 2026-08-27)"
     devices:
     - monomachine
     repo: https://github.com/Jick238/monomachine-lab
@@ -10372,6 +10380,7 @@ projects:
     author: Lucioic (Oicul)
     kind: mod
     devices: [digitakt-2]
+    version: "1.0.0"
     repo: https://github.com/Lucioic/mezclando
     links:
       homepage: https://lucioic.github.io/mezclando/
@@ -11531,6 +11540,7 @@ projects:
     author: 100demons
     kind: mod
     devices: [model-cycles]
+    version: "v1.0 (2026-11-07)"
     repo: https://github.com/100demons/punch
     links:
       homepage: https://100demons.github.io/cycles-engines/flasher/
@@ -11617,6 +11627,7 @@ projects:
     author: irpina
     kind: mod
     devices: [octatrack]
+    license: "MIT for its own work; each module keeps its own"
     repo: https://github.com/irpina/octabam2elemod
     status: active
     tested: partly
@@ -11727,6 +11738,7 @@ projects:
     author: simonjohansson
     kind: mod
     devices: [digitakt]
+    version: "0.1"
     repo: https://github.com/simonjohansson/ModelDigi
     status: active
     tested: unit
@@ -11818,6 +11830,7 @@ projects:
     kind: tool
     list: musician
     devices: [model-cycles]
+    version: "1.0"
     repo: https://github.com/Jackherz/model-cycles-plugin
     status: wip
     last_activity: "2026-11-10"
@@ -11909,7 +11922,7 @@ projects:
     repo: https://github.com/Iced-Cream/elkbench
     status: active
     last_activity: "2026-12-23"
-    license: "GPL"
+    license: "GPL-2.0-or-later"
     described: "2027-01-02"
     good_to_know: "Digitakt support has not been tried on a real unit."
     tested: unit

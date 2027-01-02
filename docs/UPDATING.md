@@ -32,7 +32,9 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
 2. If it says "Nothing to do" -> go straight to step 5.
 3. For each `changed` entry: `python3 scripts/check_updates.py --only <id> --diff` and read just that diff.
    - new tag -> update `version` / `last_activity` in `data/projects.yml`
-   - changed README/docs -> fold only the changed facts into `data/` and `hardware/` (with source key and date)
+   - changed README/docs -> fold only the changed facts into `data/` and `hardware/` (with source key and date), and run
+     `python3 scripts/cited_by.py <id>`: every statement it prints that the change overtakes is corrected in the same run
+     ([Rules against drift](#rules-against-drift), 1)
    - a note you add starts with its date, as `YYYY-MM-DD (what you read): what changed.` The first sentence should stand
      alone in plain words: the weekly draft (`state/WEEKLY.md`) quotes it
    - the project became something else (a new name, another device, a tool that turned into a loader) -> rewrite its
@@ -84,12 +86,39 @@ When two places disagree, the code and the newest dated note win over the README
 commits after its last change, and mods in the repo that `own_mods` does not name. Every project was read this way once on
 2027-01-02. To keep it so, each daily run does this after the changed repos:
 1. `python3 scripts/readme_lag.py --fetch` (about half a minute; it reads names and dates only).
-2. Read the **first two projects** of the list as above, with one Sonnet subagent per project and the brief for notes below. Compare
-   the findings with the entry and with every incident, stock bug, rule and fact that cites the project.
+2. Correct the fields of its last list, then read the **first two projects** as above (from the table, then from "Whose turn it is"), with one Sonnet subagent per project and the brief for notes below. Compare
+   the findings with everything `python3 scripts/cited_by.py ID` prints: the entry and every statement that cites the project.
 3. `python3 scripts/readme_lag.py --read ID ..` takes them off the list; they return when 40 more commits have gone by.
 
 Say in `sources` what was read, not just "README". Small projects need minutes for this: a repo with one README and one
 source file is read whole. For a large one, hand the reading to Sonnet subagents as in "Who reads and who decides".
+
+## Rules against drift
+The full re-read of 2027-01-02 compared all 346 repositories with the database. It changed 638 fields in 253 entries and 84
+statements in `hardware/`. Two thirds of the field changes stood in the READMEs themselves, so old READMEs were the smaller
+problem. These were the causes, and each has its rule:
+
+1. **We noted the news and did not go back to what we had written.** Most of the 84 had been right once: "not yet on a unit", "fixed, not
+   released", "needs core 2.4". *When a project changes, go back to what we wrote:* for every changed project run
+   `python3 scripts/cited_by.py ID` beside its diff and compare each statement it prints, those that age first. For a large
+   project use `--words` with the modules, functions and addresses of the diff. Correct the statement itself; a new note beside an old
+   claim is not a correction. The run's report says for how many projects this was done.
+2. **We read a text and compared only part of the entry with it.** Versions, licences, test states and limits stood there and
+   differed. *Whoever opens a project's README compares all fields that `cited_by.py` prints*, not only the one the change is about,
+   and sets `described`.
+3. **Fields stayed empty.** About a third of the changes filled one, most often the catch (`good_to_know`), the test state and the version.
+   *A new entry is complete or says what the project leaves open.* `validate.py` refuses an entry first seen since 2027-01-03
+   without `version`, `base_os`, `tested`, `license`, `features`, `good_to_know` and `described` (a tool or editor needs
+   `version`, `license`, `features` and `described`).
+4. **Files knew it better.** `state/README-LAG.md` compares licence and version with the licence file, the manifest and the tags.
+   *Its last list is empty after every run*: correct the entry, or confirm it with `readme_lag.py --right ID`.
+5. **Nobody's turn.** A project that changes a little and often never reached a limit. The same page now names whose turn it is, so
+   *two projects are read as a whole every day*, and each comes round.
+6. **Statements that age gave no date.** *Write "not yet", "open", "only" and "newest" with the version or day it held for*: "not on a unit
+   as of 0.6 (2026-12-30)". An evidence tag and an OS version cover only what the source covers: a test on 1.12 is not one on 1.11.
+
+The weekly audit reads three random entries field by field and records the cause of each difference, which shows whether these
+rules work ([`hardware/AUDIT.md`](../hardware/AUDIT.md#entries-read-field-by-field)).
 
 ## Gaps and the weekly audit
 - **Summary, every new entry:** each entry in `data/projects.yml` and `data/candidates.yml` needs a `summary`: one

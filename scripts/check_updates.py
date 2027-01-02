@@ -74,6 +74,24 @@ def fixes_waiting():
         con.close()
 
 
+def hanging(ids):
+    """{project id: (statements that cite it, how many of them are likely to age)}; empty when the database is missing."""
+    try:
+        import cited_by
+        import items as kb
+        con = kb.connect()
+        everything, urls, whole = kb.load(con), kb.source_urls(con), cited_by.blocks()
+        names = {r["id"]: (r["repo"] or "", r["name"]) for r in con.execute("SELECT id, repo, name FROM projects")}
+        out = {}
+        for i in ids:
+            if i in names:
+                rows = cited_by.citing(everything, urls, i, *names[i])
+                out[i] = (len(rows), sum(cited_by.ages(r, whole.get(r["id"], r["text"])) for r in rows))
+        return out
+    except Exception:
+        return {}
+
+
 def git(*args, cwd=None, timeout=180):
     r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, timeout=timeout,
                        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
@@ -281,6 +299,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     waiting = fixes_waiting()
     by = {s: [r for r in results if r["status"] == s] for s in ("changed", "code-only", "new", "error", "empty", "unchanged")}
+    cited = hanging([r["id"] for r in by["changed"]])
     lines = [f"# Change report {now}", "",
              f"changed {len(by['changed'])} | code-only {len(by['code-only'])} | new {len(by['new'])} | "
              f"errors {len(by['error'])} | empty {len(by['empty'])} | unchanged {len(by['unchanged'])} | back online {len(back)}", ""]
@@ -293,6 +312,9 @@ def main():
         if waiting.get(r["id"]):
             lines.append("  - fixes waiting for a unit (does this change confirm one?): "
                          + ", ".join(f"{i} {c}" for i, c in waiting[r["id"]]))
+        if cited.get(r["id"], (0, 0))[0]:
+            n, old = cited[r["id"]]
+            lines.append(f"  - {n} statements cite it, {old} of a kind that ages: compare them with the change (python3 scripts/cited_by.py {r['id']})")
     if by["code-only"]:
         lines.append("- code-only (HEAD moved, no watched file or tag changed): " + ", ".join(r["id"] for r in by["code-only"]))
     if by["new"]:

@@ -31,6 +31,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>Full re-read of all 346 repositories: entries, incidents, bugs, rules and facts</title>
+    <link href="https://github.com/70b185/Aggregat/commit/ba9a26a61dbeefa9c7d9ce4c45e42cefb9635373"/>
+    <id>https://70b185.github.io/Aggregat/#commit-ba9a26a61dbe</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Link digikit's Overbridge buzz with I394 and rule A26 (I406)</title>
     <link href="https://github.com/70b185/Aggregat/commit/8982e678ba89d19566bc5712d5161a0de5680395"/>
     <id>https://70b185.github.io/Aggregat/#commit-8982e678ba89</id>
@@ -442,13 +449,6 @@
     <title>Tone down digikit's description (#58)</title>
     <link href="https://github.com/70b185/Aggregat/commit/dbbc762fcd15921b0bd401ecc0f9841bad1be7f7"/>
     <id>https://70b185.github.io/Aggregat/#commit-dbbc762fcd15</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Count a platform's mods by author; show telos with elekloader (#52)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/b684ac9d45615df9bd446f13a577a7d74bd43643"/>
-    <id>https://70b185.github.io/Aggregat/#commit-b684ac9d4561</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

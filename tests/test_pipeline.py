@@ -471,7 +471,9 @@ def test_audit_sample_and_totals(repo):
     """One seed gives one sample, audited items are left out, and the numbers page counts the log's rows."""
     a = subprocess.run([PY, str(repo / "scripts" / "audit_sample.py"), "--seed", "t"], capture_output=True, text=True, check=True).stdout
     b = subprocess.run([PY, str(repo / "scripts" / "audit_sample.py"), "--seed", "t"], capture_output=True, text=True, check=True).stdout
-    assert a == b and a.count("\n- `") == 15
+    assert a == b
+    a, entries = a.split("\n## Entries")
+    assert a.count("\n- `") == 15 and entries.count("\n- `") == 3
     assert "\n## Rules\n" in a and "\n## Incidents that stopped a unit or lost data\n" in a and "\n## Random\n" in a
     log = (repo / "hardware" / "AUDIT.md").read_text(encoding="utf-8")
     done = re.findall(r"^\| \d{4}-\d{2}-\d{2} \| `?([^|`]+?)`? \|", log, re.M)
@@ -760,3 +762,26 @@ def test_marking_notes_as_read(tmp_path, monkeypatch):
     monkeypatch.setattr(u, "REGISTER", tmp_path / "read.json")
     assert u.mark("p", ["TESTING.md", "src/main.c"]) == 1 and u.mark("p", ["TESTING.md"]) == 0
     assert u.load(u.REGISTER) == {"p": ["TESTING.md"]}
+
+
+def test_cited_by_finds_statements_that_age():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import cited_by
+    assert cited_by.ages({}, "The fix is not yet on a unit.")
+    assert cited_by.ages({}, "- **Status:** fixed\n- **Fix checked:** emulator")
+    assert not cited_by.ages({}, "The routine at `0x40012345` writes the note word.")
+    items = [{"id": "a", "keys": ["foo-1201"], "title": "", "text": "x"}, {"id": "b", "keys": ["bar"], "title": "", "text": "x"},
+             {"id": "c", "keys": [], "title": "", "text": "The mod foo-mod crashed."}]
+    urls = {"foo-1201": "https://github.com/me/foo/blob/HEAD/a.md", "bar": "https://github.com/me/bar"}
+    assert [i["id"] for i in cited_by.citing(items, urls, "foo-mod", "https://github.com/me/foo")] == ["a", "c"]
+
+
+def test_readme_lag_compares_version_and_licence():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import readme_lag as r
+    assert r.differs({"license": "MIT", "version": "v1.2 (2026-12-01)"}, {"licence": "MIT", "version": "1.2"}) == []
+    assert r.differs({"license": "GPL-2.0-or-later", "version": "2.0"}, {"licence": "GPL-2", "version": "1.9"}) == []
+    assert len(r.differs({"license": "MIT", "version": "1.2"}, {"licence": "GPL-3", "version": "1.10"})) == 2
+    assert len(r.differs({}, {"licence": "MIT", "version": "0.1"})) == 2
+    rec = {"manifests": ["mods/a", "mods/b", "mods/c"], "read_manifests": ["mods/b"]}
+    assert r.unlisted({"own_mods": [{"path": "mods/a"}]}, rec) == ["mods/c"]

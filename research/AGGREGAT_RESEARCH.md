@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `d7d045145b43` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `d895a6f28d6e` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `d7d045145b43` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `d895a6f28d6e` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -135,6 +135,7 @@ emulator, `doc` = read in code or documents.
 | H77 | G7 | A stock Digitakt II (OS 1.17) sends pattern dumps with wrong bytes over USB MIDI when the computer reads slowly (SB61); Digitone II 1.12, Syntakt 1.42 and Digitakt mk1 1.54 very likely do the same. | Digitakt II, Digitone II, Syntakt, Digitakt mk1 | On a stock unit request the same pattern dump 20 times over USB MIDI, once with the computer idle and once under heavy load; recompute each checksum (SB61 says how) and count the wrong ones. Note the computer, its system and the USB CONFIG mode. |
 | H78 | G7 | On stock Digitone OS 1.44, live-recording a new single note over a wide chord can leave the chord's old root on the step and lose the other notes, when the new note is so far away that one of the old chord's distances would leave the MIDI note range. | Digitone mk1 | On a throwaway project, put a chord with a very low root and a note five octaves above it on step 1. In LIVE RECORDING play one very high note alone as step 1 passes. Does the step hold the new note, or the old root alone? |
 | H79 | G7 | On the Analog Rytm MKII (OS 1.74) a power-fail save that is cut short can come back at the next start as a mix of new and old unsaved work, as described for the Digitone II (SB51), because the header is written first and only the header is checked. | Analog Rytm MKII | No safe stock test: do not cut power on purpose with work you want to keep. If a unit comes back from a power cut with mixed or damaged unsaved work, note the OS, what was edited last and what came back. |
+| H80 | G7 | A stock Digitakt II (OS 1.17) that gets a MIDI Continue and no MIDI clock does not start with PLAY until a MIDI Stop arrives or PLAY and STOP have been pressed several times. | Digitakt II | On a stock unit with CLOCK RECEIVE and TRANSPORT RECEIVE on, send one `FB` and no `F8`, then press PLAY. Does it start, and after how many presses? Send `FC` and press PLAY again. Repeat with TRANSPORT RECEIVE off. |
 | H6 | G8 | The DT2's SHARC DDR above the sample pool window (`0x9d22b9c8` up to `0xa0000000`, about 46 MB) is never written by stock, as the DN2's tail `0x80531000-0xa0000000` is not. | DT2 | dnfw's method: fill the range with a pattern at boot, then scan it during heavy playback, pattern and kit changes, FX extremes, sample loads and a save. Expect a reserved top part for Capicola builds only. |
 | H7 | G3 | The DT2's ColdFire runs the same FreeRTOS layout as the DN2: higher priority numbers run first, prio 0 never runs, prio 1 is the idle loop; the main task's stack is barely used. | DT2 | With the USB probe: find the ready table and the running-task pointer, sample them 60 times. |
 | H8 | G8 | The DN2's digikit flash cave `0x402fb7a8` (2,136 B on 1.11) keeps its bytes through a cold boot, as the DT2's `0x403117c4` does. | DN2 | A canary in the cave, read back after a cold boot and after playback. Combine with H9. |

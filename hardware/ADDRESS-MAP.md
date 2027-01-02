@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2027-01-02, research snapshot `d7d045145b43`.
+Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 
 ## Digitakt (MKI) (199 addresses)
 
@@ -248,8 +248,8 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x001c18a6` | [emu] [digitakt-2.md:228](../hardware/devices/digitakt-2.md#L228) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
 | `0x001c18a9` | [emu] [digitakt-2.md:228](../hardware/devices/digitakt-2.md#L228) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
 | `0x001c207b` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x001c21d4` | [emu] [digitakt-2.md:628](../hardware/devices/digitakt-2.md#L628) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
-| `0x001c2211` | [emu] [digitakt-2.md:628](../hardware/devices/digitakt-2.md#L628) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x001c21d4` | [emu] [digitakt-2.md:635](../hardware/devices/digitakt-2.md#L635) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x001c2211` | [emu] [digitakt-2.md:635](../hardware/devices/digitakt-2.md#L635) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x001c24e9` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c26df` | [doc] [digitakt-2.md:374](../hardware/devices/digitakt-2.md#L374) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x001c2731` | [doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
@@ -258,7 +258,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x001c307a` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
 | `0x001c3083` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
 | `0x001c3090` | [emu] [digitakt-2.md:228](../hardware/devices/digitakt-2.md#L228) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
-| `0x001c3160` | [emu] [digitakt-2.md:628](../hardware/devices/digitakt-2.md#L628) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x001c3160` | [emu] [digitakt-2.md:635](../hardware/devices/digitakt-2.md#L635) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x001c3f6a` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x001c4ecf` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x001c642a` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
@@ -300,7 +300,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x00255990` | [doc] [digitakt-2.md:374](../hardware/devices/digitakt-2.md#L374) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x002567a0` | [doc] [digitakt-2.md:286](../hardware/devices/digitakt-2.md#L286) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x002567c0` | [doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
-| `0x00256a50` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x00256a50` | [doc] [digitakt-2.md:659](../hardware/devices/digitakt-2.md#L659) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x002577c4` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x00257810` | [emu] [digitakt-2.md:153](../hardware/devices/digitakt-2.md#L153) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [digitakt-2-sharc-measured.md:60](../hardware/devices/digitakt-2-sharc-measured.md#L60) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x00257e6c` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
@@ -379,7 +379,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4000055e` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x400012c8` | [doc] [digitakt-2.md:310](../hardware/devices/digitakt-2.md#L310) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x40001398` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x4000141a` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17)<br>[doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x4000141a` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17)<br>[doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x4000148c` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x400014fc` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4000155c` | [?] [doc] [digitakt-2.md:248](../hardware/devices/digitakt-2.md#L248) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -390,14 +390,14 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x40001928` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40001a10` | [doc] [digitakt-2.md:257](../hardware/devices/digitakt-2.md#L257) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40001cbe` | [doc] [digitakt-2.md:257](../hardware/devices/digitakt-2.md#L257) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x4000220c` | [doc] [digitakt-2.md:640](../hardware/devices/digitakt-2.md#L640) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x4000221c` | [doc] [digitakt-2.md:640](../hardware/devices/digitakt-2.md#L640) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40002256` | [doc] [digitakt-2.md:640](../hardware/devices/digitakt-2.md#L640) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40002550` | [doc] [digitakt-2.md:640](../hardware/devices/digitakt-2.md#L640) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x4000220c` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x4000221c` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40002256` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40002550` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x40003ca6` | [doc] [digitakt-2.md:28](../hardware/devices/digitakt-2.md#L28) Bootstrap/recovery facts |
 | `0x40004054` | [doc] [digitakt-2.md:213](../hardware/devices/digitakt-2.md#L213) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x400040a6` | [doc] [digitakt-2.md:213](../hardware/devices/digitakt-2.md#L213) USB take-over failures and card speed (digikit, 2026-11-13) |
-| `0x400042ba` | [doc] [emu] [digitakt-2.md:601](../hardware/devices/digitakt-2.md#L601) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x400042ba` | [doc] [emu] [digitakt-2.md:608](../hardware/devices/digitakt-2.md#L608) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x4000434a` | [doc] [digitakt-2.md:237](../hardware/devices/digitakt-2.md#L237) USB MIDI callbacks and Shot's cost (digikit handover, 2026-11-15) |
 | `0x40004668` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40004678` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
@@ -412,7 +412,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x40005878` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x400059aa` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40005a86` | [doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
-| `0x40005e10` | [doc] [digitakt-2.md:634](../hardware/devices/digitakt-2.md#L634) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40005e10` | [doc] [digitakt-2.md:641](../hardware/devices/digitakt-2.md#L641) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x40005e14` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x40005f30` | [doc] [digitakt-2.md:325](../hardware/devices/digitakt-2.md#L325) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40005ff6` | [doc] [digitakt-2.md:325](../hardware/devices/digitakt-2.md#L325) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -424,22 +424,22 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x40006d2c` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x40006dba` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40006e4c` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
-| `0x40006e9a` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28)<br>[doc] [digitakt-2.md:634](../hardware/devices/digitakt-2.md#L634) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40007036` | [doc] [emu] [digitakt-2.md:637](../hardware/devices/digitakt-2.md#L637) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40007082` | [doc] [emu] [digitakt-2.md:637](../hardware/devices/digitakt-2.md#L637) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40006e9a` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28)<br>[doc] [digitakt-2.md:641](../hardware/devices/digitakt-2.md#L641) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40007036` | [doc] [emu] [digitakt-2.md:644](../hardware/devices/digitakt-2.md#L644) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40007082` | [doc] [emu] [digitakt-2.md:644](../hardware/devices/digitakt-2.md#L644) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x40007104` | [doc] [digitakt-2.md:211](../hardware/devices/digitakt-2.md#L211) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4000f5f2` | [doc] [dt2-dn2-st-routines.md:45](../hardware/common/dt2-dn2-st-routines.md#L45) Tracks, trigs, locks and parameters |
 | `0x4000f692` | [doc] [dt2-dn2-st-routines.md:44](../hardware/common/dt2-dn2-st-routines.md#L44) Tracks, trigs, locks and parameters |
 | `0x40011e74` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
-| `0x400124a0` | [doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40012500` | [doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40012532` | [doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x4001266a` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13)<br>[doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x4001282e` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13)<br>[doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x4001288a` | [doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x400124a0` | [doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40012500` | [doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40012532` | [doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x4001266a` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13)<br>[doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4001282e` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13)<br>[doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4001288a` | [doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x40015fae` | [doc] [dt2-dn2-st-routines.md:78](../hardware/common/dt2-dn2-st-routines.md#L78) Project, pattern, clipboard |
-| `0x40016054` | [doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x400161fe` | [doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x40016054` | [doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x400161fe` | [doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x40016b9e` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40018458` | [doc] [dt2-dn2-st-routines.md:66](../hardware/common/dt2-dn2-st-routines.md#L66) Project, pattern, clipboard |
 | `0x40018464` | [doc] [dt2-dn2-st-routines.md:67](../hardware/common/dt2-dn2-st-routines.md#L67) Project, pattern, clipboard |
@@ -456,7 +456,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x40020960` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40022a10` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x40022d8e` | [doc] [dt2-dn2-st-routines.md:37](../hardware/common/dt2-dn2-st-routines.md#L37) Tracks, trigs, locks and parameters |
-| `0x40022fbe` | [doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x40022fbe` | [doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x400248ae` | [doc] [dt2-dn2-st-routines.md:35](../hardware/common/dt2-dn2-st-routines.md#L35) Tracks, trigs, locks and parameters |
 | `0x40024b08` | [doc] [dt2-dn2-st-routines.md:34](../hardware/common/dt2-dn2-st-routines.md#L34) Tracks, trigs, locks and parameters |
 | `0x400253d0` | [doc] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it |
@@ -497,7 +497,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4002e436` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x4002e4f2` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x4002e902` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x4002e90c` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x4002e90c` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:617](../hardware/devices/digitakt-2.md#L617) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x4002e912` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x4002ec18` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4002ecd8` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
@@ -511,7 +511,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4002f1cc` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002f1f6` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x400308e0` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17) |
-| `0x40030b50` | [emu] [digitakt-2.md:621](../hardware/devices/digitakt-2.md#L621) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30)<br>[doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x40030b50` | [emu] [digitakt-2.md:628](../hardware/devices/digitakt-2.md#L628) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30)<br>[doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40030bd0` | [doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40030e1e` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x40030e66` | [doc] [digitakt-2.md:168](../hardware/devices/digitakt-2.md#L168) DN2 1.12, 2026-11-10) |
@@ -538,7 +538,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4003a768` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4003b2ea` | [doc] [dt2-dn2-st-routines.md:78](../hardware/common/dt2-dn2-st-routines.md#L78) Project, pattern, clipboard |
 | `0x4003b570` | [doc] [digitakt-2.md:503](../hardware/devices/digitakt-2.md#L503) Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) |
-| `0x4003be06` | [hw] [digitakt-2.md:650](../hardware/devices/digitakt-2.md#L650) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4003be06` | [hw] [digitakt-2.md:657](../hardware/devices/digitakt-2.md#L657) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4003ceee` | [emu] [digitakt-2.md:506](../hardware/devices/digitakt-2.md#L506) Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) |
 | `0x4003e40e` | [doc] [dt2-dn2-st-routines.md:66](../hardware/common/dt2-dn2-st-routines.md#L66) Project, pattern, clipboard<br>[doc] [digitakt-2.md:168](../hardware/devices/digitakt-2.md#L168) DN2 1.12, 2026-11-10) |
 | `0x4003e41a` | [doc] [dt2-dn2-st-routines.md:67](../hardware/common/dt2-dn2-st-routines.md#L67) Project, pattern, clipboard |
@@ -707,13 +707,13 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x400caff0` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03)<br>[?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x400cc7ce` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x400cc9c8` | [doc] [digitakt-2.md:310](../hardware/devices/digitakt-2.md#L310) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
-| `0x400cca7c` | [doc] [digitakt-2.md:639](../hardware/devices/digitakt-2.md#L639) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x400cca7c` | [doc] [digitakt-2.md:646](../hardware/devices/digitakt-2.md#L646) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x400cccbe` | [doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x400ccd6c` | [doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x400cd0d8` | [emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19) |
 | `0x400cd20c` | [doc] [hw] [firmware-container.md:34](../hardware/common/firmware-container.md#L34) Sections |
 | `0x400cd5f2` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x400cd832` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x400cd832` | [doc] [digitakt-2.md:659](../hardware/devices/digitakt-2.md#L659) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x400cec02` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x400d1448` | [doc] [digitakt-2.md:130](../hardware/devices/digitakt-2.md#L130) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
 | `0x400d1502` | [doc] [digitakt-2.md:383](../hardware/devices/digitakt-2.md#L383) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
@@ -744,8 +744,8 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x400d821a` | [emu] [digitakt-2.md:553](../hardware/devices/digitakt-2.md#L553) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) |
 | `0x400d821e` | [emu] [digitakt-2.md:553](../hardware/devices/digitakt-2.md#L553) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) |
 | `0x400d82f8` | [emu] [hw] [digitakt-2.md:173](../hardware/devices/digitakt-2.md#L173) DN2 1.12, 2026-11-10) |
-| `0x400d94b8` | [doc] [dt2-dn2-st-routines.md:21](../hardware/common/dt2-dn2-st-routines.md#L21) Live controllers and MIDI input<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
-| `0x400d9508` | [doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:610](../hardware/devices/digitakt-2.md#L610) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x400d94b8` | [doc] [dt2-dn2-st-routines.md:21](../hardware/common/dt2-dn2-st-routines.md#L21) Live controllers and MIDI input<br>[doc] [digitakt-2.md:617](../hardware/devices/digitakt-2.md#L617) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x400d9508` | [doc] [digitakt-2.md:306](../hardware/devices/digitakt-2.md#L306) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:617](../hardware/devices/digitakt-2.md#L617) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x400d983a` | [doc] [digitakt-2.md:583](../hardware/devices/digitakt-2.md#L583) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x400d994e` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x400d998a` | [doc] [digitakt-2.md:583](../hardware/devices/digitakt-2.md#L583) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
@@ -829,7 +829,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x40117ac2` | [doc] [digitakt-2.md:322](../hardware/devices/digitakt-2.md#L322) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40117c70` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17)<br>[doc] [digitakt-2.md:322](../hardware/devices/digitakt-2.md#L322) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40118260` | [doc] [digitakt-2.md:322](../hardware/devices/digitakt-2.md#L322) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x40118a1e` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x40118a1e` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x401196c4` | [doc] [digitakt-2.md:428](../hardware/devices/digitakt-2.md#L428) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4011a022` | [doc] [digitakt-2.md:266](../hardware/devices/digitakt-2.md#L266) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4011b06e` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -860,10 +860,10 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4011ff0c` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.12) `[doc]` |
 | `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
 | `0x40120006` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
-| `0x401200f2` | [doc] [emu] [digitakt-2.md:646](../hardware/devices/digitakt-2.md#L646) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:27](../hardware/common/dt2-dn2-st-routines.md#L27) Live controllers and MIDI input |
-| `0x401204ec` | [doc] [emu] [digitakt-2.md:646](../hardware/devices/digitakt-2.md#L646) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:28](../hardware/common/dt2-dn2-st-routines.md#L28) Live controllers and MIDI input |
-| `0x4012066e` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x40120770` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x401200f2` | [doc] [emu] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:27](../hardware/common/dt2-dn2-st-routines.md#L27) Live controllers and MIDI input |
+| `0x401204ec` | [doc] [emu] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:28](../hardware/common/dt2-dn2-st-routines.md#L28) Live controllers and MIDI input |
+| `0x4012066e` | [doc] [digitakt-2.md:654](../hardware/devices/digitakt-2.md#L654) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x40120770` | [doc] [digitakt-2.md:654](../hardware/devices/digitakt-2.md#L654) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x40120920` | [doc] [dt2-dn2-st-routines.md:23](../hardware/common/dt2-dn2-st-routines.md#L23) Live controllers and MIDI input |
 | `0x40120944` | [doc] [dt2-dn2-st-routines.md:24](../hardware/common/dt2-dn2-st-routines.md#L24) Live controllers and MIDI input |
 | `0x40120f38` | [doc] [dt2-dn2-st-routines.md:8](../hardware/common/dt2-dn2-st-routines.md#L8) Live controllers and MIDI input |
@@ -893,7 +893,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4012d78e` | [doc] [digitakt-2.md:246](../hardware/devices/digitakt-2.md#L246) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x4012ddd6` | [doc] [digitakt-2.md:324](../hardware/devices/digitakt-2.md#L324) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x4012e0ce` | [doc] [digitakt-2.md:324](../hardware/devices/digitakt-2.md#L324) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4012e1b6` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13)<br>[doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x4012e1b6` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13)<br>[doc] [digitakt-2.md:623](../hardware/devices/digitakt-2.md#L623) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x4012e1ca` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4012e1d8` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0x4012e39c` | [doc] [digitakt-2.md:216](../hardware/devices/digitakt-2.md#L216) USB take-over failures and card speed (digikit, 2026-11-13)<br>[doc] [digitakt-2.md:324](../hardware/devices/digitakt-2.md#L324) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -925,14 +925,14 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4013a98c` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x4013aa66` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x4013ac54` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0x40153c70` | [doc] [digitakt-2.md:176](../hardware/devices/digitakt-2.md#L176) +Drive file writes from mod code (digikit finding 120, DT2 1.17)<br>[doc] [digitakt-2.md:653](../hardware/devices/digitakt-2.md#L653) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x40153c70` | [doc] [digitakt-2.md:176](../hardware/devices/digitakt-2.md#L176) +Drive file writes from mod code (digikit finding 120, DT2 1.17)<br>[doc] [digitakt-2.md:660](../hardware/devices/digitakt-2.md#L660) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x40153cfa` | [emu] [digitakt-2.md:434](../hardware/devices/digitakt-2.md#L434) Sample identity and the sequencer step path (DT2 1.17, 2026-12-10/11) |
 | `0x40153d36` | [emu] [digitakt-2.md:434](../hardware/devices/digitakt-2.md#L434) Sample identity and the sequencer step path (DT2 1.17, 2026-12-10/11) |
 | `0x40154634` | [emu] [digitakt-2.md:187](../hardware/devices/digitakt-2.md#L187) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x4015463a` | [emu] [digitakt-2.md:187](../hardware/devices/digitakt-2.md#L187) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40155974` | [doc] [digitakt-2.md:250](../hardware/devices/digitakt-2.md#L250) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40155c34` | [doc] [digitakt-2.md:219](../hardware/devices/digitakt-2.md#L219) USB take-over failures and card speed (digikit, 2026-11-13) |
-| `0x40155cd0` | [doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x40155cd0` | [doc] [digitakt-2.md:623](../hardware/devices/digitakt-2.md#L623) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x40155f84` | [doc] [digitakt-2.md:250](../hardware/devices/digitakt-2.md#L250) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40156f6c` | [doc] [digitakt-2.md:176](../hardware/devices/digitakt-2.md#L176) +Drive file writes from mod code (digikit finding 120, DT2 1.17) |
 | `0x40157078` | [doc] [digitakt-2.md:176](../hardware/devices/digitakt-2.md#L176) +Drive file writes from mod code (digikit finding 120, DT2 1.17) |
@@ -999,16 +999,16 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4020f0ea` | [doc] [digitakt-2.md:416](../hardware/devices/digitakt-2.md#L416) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x4020f59c` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:438](../hardware/devices/digitakt-2.md#L438) Modwerk's insert and send effects: FX page, parameter rows, block budget (OS 1.17, 2026-12-10..12)<br>[doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17)<br>[doc] [digitakt-2.md:507](../hardware/devices/digitakt-2.md#L507) Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) |
 | `0x40211a68` | [doc] [digitakt-2.md:335](../hardware/devices/digitakt-2.md#L335) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x40213658` | [doc] [digitakt-2.md:606](../hardware/devices/digitakt-2.md#L606) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x40213658` | [doc] [digitakt-2.md:613](../hardware/devices/digitakt-2.md#L613) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x40216f14` | [doc] [dt2-dn2-st-routines.md:96](../hardware/common/dt2-dn2-st-routines.md#L96) Pages and drawing |
 | `0x40217310` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4021a4ac` | [doc] [dt2-dn2-st-routines.md:86](../hardware/common/dt2-dn2-st-routines.md#L86) Pages and drawing |
 | `0x4021cd50` | [emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
-| `0x4021d6c0` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x4021d710` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4021d6c0` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4021d710` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4021dfd8` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x4021e5d2` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
-| `0x4021e67c` | [doc] [dt2-dn2-st-routines.md:22](../hardware/common/dt2-dn2-st-routines.md#L22) Live controllers and MIDI input<br>[doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x4021e67c` | [doc] [dt2-dn2-st-routines.md:22](../hardware/common/dt2-dn2-st-routines.md#L22) Live controllers and MIDI input<br>[doc] [digitakt-2.md:654](../hardware/devices/digitakt-2.md#L654) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4022231c` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x402227d4` | [doc] [digitakt-2.md:287](../hardware/devices/digitakt-2.md#L287) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:331](../hardware/devices/digitakt-2.md#L331) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x4022d83c` | [doc] [digitakt-2.md:451](../hardware/devices/digitakt-2.md#L451) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
@@ -1026,8 +1026,8 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x402a764c` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x402a9be0` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:454](../hardware/devices/digitakt-2.md#L454) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x402aa114` | [doc] [digitakt-2.md:454](../hardware/devices/digitakt-2.md#L454) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
-| `0x402b03b4` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x402b3884` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x402b03b4` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x402b3884` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x402b406c` | [emu] [digitakt-2.md:65](../hardware/devices/digitakt-2.md#L65) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:142](../hardware/devices/digitakt-2.md#L142) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x402b45ac` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x402b4a24` | [doc] [memory-maps.md:23](../hardware/common/memory-maps.md#L23) Digitone II, digikit finding 08 and 59) |
@@ -1046,7 +1046,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x4039beac` | [?] [digitakt-2.md:255](../hardware/devices/digitakt-2.md#L255) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x403a0eac` | [doc] [digitakt-2.md:415](../hardware/devices/digitakt-2.md#L415) digikit extensibility facts: task priorities, table readers, permit table (DT2 1.17, static, 2026-12-03) |
 | `0x40400000` | [doc] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4058e224` | [doc] [emu] [digitakt-2.md:636](../hardware/devices/digitakt-2.md#L636) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x4058e224` | [doc] [emu] [digitakt-2.md:643](../hardware/devices/digitakt-2.md#L643) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x4058f218` | [doc] [digitakt-2.md:237](../hardware/devices/digitakt-2.md#L237) USB MIDI callbacks and Shot's cost (digikit handover, 2026-11-15) |
 | `0x4058f21c` | [doc] [digitakt-2.md:237](../hardware/devices/digitakt-2.md#L237) USB MIDI callbacks and Shot's cost (digikit handover, 2026-11-15) |
 | `0x4058f280` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
@@ -1065,13 +1065,13 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x409659c8` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x409659d0` | [doc] [digitakt-2.md:237](../hardware/devices/digitakt-2.md#L237) USB MIDI callbacks and Shot's cost (digikit handover, 2026-11-15) |
 | `0x409659d4` | [doc] [digitakt-2.md:237](../hardware/devices/digitakt-2.md#L237) USB MIDI callbacks and Shot's cost (digikit handover, 2026-11-15) |
-| `0x409659d8` | [doc] [emu] [digitakt-2.md:601](../hardware/devices/digitakt-2.md#L601) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
-| `0x409659dc` | [doc] [emu] [digitakt-2.md:636](../hardware/devices/digitakt-2.md#L636) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x409659d8` | [doc] [emu] [digitakt-2.md:608](../hardware/devices/digitakt-2.md#L608) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x409659dc` | [doc] [emu] [digitakt-2.md:643](../hardware/devices/digitakt-2.md#L643) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x40965a38` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40965a40` | [doc] [digitakt-2.md:199](../hardware/devices/digitakt-2.md#L199) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
 | `0x40965b1c` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
-| `0x40965b74` | [doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
-| `0x40965b84` | [doc] [digitakt-2.md:638](../hardware/devices/digitakt-2.md#L638) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40965b74` | [doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
+| `0x40965b84` | [doc] [digitakt-2.md:645](../hardware/devices/digitakt-2.md#L645) USB interrupts, the wait for the DSP, the panel link (DT2 1.17, 2026-12-30) |
 | `0x40966834` | [emu] [digitakt-2.md:588](../hardware/devices/digitakt-2.md#L588) Mutes, songs, projects and recording state (DT2 1.17, 2026-12-30) |
 | `0x4096683c` | [emu] [digitakt-2.md:548](../hardware/devices/digitakt-2.md#L548) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) |
 | `0x40966ee8` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -1205,7 +1205,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x47db4198` | [doc] [digitakt-2.md:325](../hardware/devices/digitakt-2.md#L325) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x47db4310` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x47db4560` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
-| `0x47db461c` | [doc] [emu] [digitakt-2.md:611](../hardware/devices/digitakt-2.md#L611) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x47db461c` | [doc] [emu] [digitakt-2.md:618](../hardware/devices/digitakt-2.md#L618) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x47de3cac` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x47e28470` | [emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
 | `0x47e80000` | [emu] [digitakt-2.md:411](../hardware/devices/digitakt-2.md#L411) digikit's boot check detail, TELOS 0.4 (DT2 1.17, emulator, 2026-12-01/02) |
@@ -1250,7 +1250,7 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x80004712` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input |
 | `0x8000472c` | [doc] [dt2-dn2-st-routines.md:18](../hardware/common/dt2-dn2-st-routines.md#L18) Live controllers and MIDI input |
 | `0x80004746` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input |
-| `0x800047a5` | [doc] [digitakt-2.md:627](../hardware/devices/digitakt-2.md#L627) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
+| `0x800047a5` | [doc] [digitakt-2.md:634](../hardware/devices/digitakt-2.md#L634) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x80004880` | [emu] [digitakt-2.md:541](../hardware/devices/digitakt-2.md#L541) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:62](../hardware/common/dt2-dn2-st-routines.md#L62) Clock and transport |
 | `0x8000488c` | [hw] [digitakt-2-sharc-measured.md:34](../hardware/devices/digitakt-2-sharc-measured.md#L34) 4. The ColdFire <-> SHARC reply record<br>[doc] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it |
 | `0x800048a8` | [doc] [digitakt-2-sharc-measured.md:36](../hardware/devices/digitakt-2-sharc-measured.md#L36) 4. The ColdFire <-> SHARC reply record |
@@ -1265,10 +1265,10 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x8000de00` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input |
 | `0x8000de20` | [doc] [dt2-dn2-st-routines.md:18](../hardware/common/dt2-dn2-st-routines.md#L18) Live controllers and MIDI input |
 | `0x8000de40` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input |
-| `0x8000f060` | [doc] [dt2-dn2-st-routines.md:16](../hardware/common/dt2-dn2-st-routines.md#L16) Live controllers and MIDI input<br>[doc] [digitakt-2.md:609](../hardware/devices/digitakt-2.md#L609) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
-| `0x8000f080` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input<br>[doc] [digitakt-2.md:609](../hardware/devices/digitakt-2.md#L609) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
-| `0x8000f0a0` | [doc] [dt2-dn2-st-routines.md:18](../hardware/common/dt2-dn2-st-routines.md#L18) Live controllers and MIDI input<br>[doc] [digitakt-2.md:609](../hardware/devices/digitakt-2.md#L609) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
-| `0x8000f0c0` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input<br>[doc] [digitakt-2.md:609](../hardware/devices/digitakt-2.md#L609) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x8000f060` | [doc] [dt2-dn2-st-routines.md:16](../hardware/common/dt2-dn2-st-routines.md#L16) Live controllers and MIDI input<br>[doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x8000f080` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input<br>[doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x8000f0a0` | [doc] [dt2-dn2-st-routines.md:18](../hardware/common/dt2-dn2-st-routines.md#L18) Live controllers and MIDI input<br>[doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x8000f0c0` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input<br>[doc] [digitakt-2.md:616](../hardware/devices/digitakt-2.md#L616) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
 | `0x8000f100` | [doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
 | `0x80010000` | [doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
 | `0x8005912c` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono) |
@@ -1282,8 +1282,8 @@ Data checked 2027-01-02, research snapshot `d7d045145b43`.
 | `0x8055c874` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x80a00000` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x82a00000` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
-| `0x82a001c8` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x836159c8` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x82a001c8` | [doc] [digitakt-2.md:659](../hardware/devices/digitakt-2.md#L659) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
+| `0x836159c8` | [doc] [digitakt-2.md:659](../hardware/devices/digitakt-2.md#L659) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x8422b9c8` | [emu] [digitakt-2.md:148](../hardware/devices/digitakt-2.md#L148) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices<br>[untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x8c000000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18)<br>[?] [digitakt-2.md:391](../hardware/devices/digitakt-2.md#L391) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x8c00000f` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |

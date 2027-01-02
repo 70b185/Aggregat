@@ -24,6 +24,13 @@
     <summary>A Digitakt II firmware, derived from digikit, that adds four Digitone II synth machines built from your own OS files.</summary>
   </entry>
   <entry>
+    <title>Link digikit's Overbridge buzz with I394 and rule A26 (I406)</title>
+    <link href="https://github.com/70b185/Aggregat/commit/8982e678ba89d19566bc5712d5161a0de5680395"/>
+    <id>https://70b185.github.io/Aggregat/#commit-8982e678ba89</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2027-01-02: FrankenDN2 V1.6, Multitone 1.3.0, octabam v0.8.2, Output Trim, I402-I405, DigiDuo and PHASER</title>
     <link href="https://github.com/70b185/Aggregat/commit/3c90256d21b46056fa26bea2cc63d985681ea94e"/>
     <id>https://70b185.github.io/Aggregat/#commit-3c90256d21b4</id>
@@ -442,13 +449,6 @@
     <title>Rewrite every project page for people, with a template for new entries (#56)</title>
     <link href="https://github.com/70b185/Aggregat/commit/5e6641001661f39668a027faa3311c6d5e4745b0"/>
     <id>https://70b185.github.io/Aggregat/#commit-5e6641001661</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Compare every followed repo with its description (#50)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/4249388c640d390ab388f0629e939abaa0128d0d"/>
-    <id>https://70b185.github.io/Aggregat/#commit-4249388c640d</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

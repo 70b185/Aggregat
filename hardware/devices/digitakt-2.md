@@ -594,6 +594,13 @@ Sections with this source ran on stock OS 1.17 in digikit's emulator (commit 5a3
 - **CLEAR PROJECT goes through `0x400f4ed6`, not through the project load and save routines,** and PASTE PROJECT and a project sent over USB pass them by as well. A mod that keeps data per project slot must empty it there too, or the new project gets the old data (rule A133). `[doc]` (static)
 - **State of the recording, bytes at the pointer `0x44f370c0`:** +`0x270` GRID, +`0x271` LIVE, +`0x272` STEP. Mute mode is open when +617 is 0 and the long +620 is 1; the long +744 is 0 for global and 1 for pattern mutes. `[emu]`
 
+## MIDI Continue without a clock (DT2 1.17, 2027-01-02) {own-findings-0102}
+*Not independently checked: this section rests on the owner's unpublished notes only.*
+
+- **After a MIDI Continue (`FB`) with no MIDI clock (`F8`), the sequencer's clock stands still and PLAY and STOP do not start it at first** (stock OS, no mod, CLOCK RECEIVE and TRANSPORT RECEIVE on). Seen with three scripts: Continue while playing, Continue while stopped, and a long run of random input. Not seen on a unit yet. `[emu]`
+- **It goes again after a MIDI Stop (`FC`), or after several presses of PLAY and STOP;** the first PLAY after that starts late. `[emu]`
+- **An app or sequencer that sends `FB` should also send `F8`, or send `FC` when it stops.** Waiting for an external clock may be intended, so this is listed as a quirk and not as a stock bug ([STOCK-BUGS.md](../STOCK-BUGS.md#looks-like-a-bug-is-not)). Open: the same on a unit, and whether TRANSPORT RECEIVE off avoids it (H80). `[?]`
+
 ## MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) {own-findings-1230}
 *Not independently checked: this section rests on the owner's unpublished notes only.*
 

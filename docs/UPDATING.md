@@ -66,6 +66,22 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
 5. Every run, also on a quiet day: "[Notes nobody has read yet](#notes-nobody-has-read-yet-every-run)" below, the first
    two projects of the list, read by Sonnet subagents.
 
+## Look deeper than the README
+A README is often out of date, in both directions: it misses what was added last week and still promises what was taken out.
+The owner's rule of 2027-01-02: whenever a project is described, checked or updated, look at the project itself too.
+Read in this order and stop when the sources agree and nothing is open:
+1. **The project's website**, every page a visitor can reach, above all the list of mods, the install page and the help.
+   If the host is blocked, the site's source is often in the repo (`apps/web`, `docs`, `site`).
+2. **The code's own list of what there is**: module folders and manifests (`module.toml`, `mod.json`), with names, authors,
+   devices and one-line summaries. Compare it with `own_mods` or `features` row by row.
+3. **The README of each module** and the test logs: what ran on a unit, what only in an emulator.
+4. **The newest 50 or so commits, the changelog and the releases**: what was added, renamed or removed since the README last
+   changed (`git log -1 -- README.md` gives that day).
+
+When two places disagree, the code and the newest dated note win over the README, and the entry's `notes` say what differed.
+Say in `sources` what was read, not just "README". Small projects need minutes for this: a repo with one README and one
+source file is read whole. For a large one, hand the reading to Sonnet subagents as in "Who reads and who decides".
+
 ## Gaps and the weekly audit
 - **Summary, every new entry:** each entry in `data/projects.yml` and `data/candidates.yml` needs a `summary`: one
   sentence of at most 160 characters, in our own words, that says what the project is to somebody who has never heard
@@ -81,11 +97,11 @@ Goal: find out **what changed** without reading every repo again. Most runs shou
   automatically.
 - **Gaps, every update run:** [`state/GAPS.md`](../state/GAPS.md) lists the mods that lack a field a reader needs before
   installing (base OS, version, tested, install, features, licence), most starred first. Close five from the top in
-  each run by reading the project's README again. When the README does not say, write that down (`tested: not-stated`,
+  each run by reading the project again, [not only its README](#look-deeper-than-the-readme). When the project does not say, write that down (`tested: not-stated`,
   `license: not stated`, or a sentence in `notes`); never guess a value.
 - **Descriptions, every update run:** the second table of [`state/GAPS.md`](../state/GAPS.md) lists entries with dated
   notes from eight or more days since their description was last compared with the project's README (`described`).
-  Read the README of the top three from the top, compare it with `summary`, `story`, `highlights`,
+  Read the top three as ["Look deeper than the README"](#look-deeper-than-the-readme) says, compare what you find with `summary`, `story`, `highlights`,
   `good_to_know`, `kind`, `brings`, `features` and `own_mods`, correct what differs and set `described` to the day, also when nothing differed.
 - **Loaders and platforms:** the table in `catalog/MODS.md` and the tiles on the website are in alphabetical order
   and show the mods that install through a platform in two counts, by its own author and by others, and `brings`.

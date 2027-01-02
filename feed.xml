@@ -24,6 +24,13 @@
     <summary>A Digitakt II firmware, derived from digikit, that adds four Digitone II synth machines built from your own OS files.</summary>
   </entry>
   <entry>
+    <title>MIDI Continue without a clock on the Digitakt II: quirk note and hypothesis H80</title>
+    <link href="https://github.com/70b185/Aggregat/commit/d6920ba764fc02a7bd289bf6779d070b74fc5844"/>
+    <id>https://70b185.github.io/Aggregat/#commit-d6920ba764fc</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Link digikit's Overbridge buzz with I394 and rule A26 (I406)</title>
     <link href="https://github.com/70b185/Aggregat/commit/8982e678ba89d19566bc5712d5161a0de5680395"/>
     <id>https://70b185.github.io/Aggregat/#commit-8982e678ba89</id>
@@ -442,13 +449,6 @@
     <title>Show midisc-patcher on midisc's card, not as a loader (#54)</title>
     <link href="https://github.com/70b185/Aggregat/commit/793bc30af04867d3ad9c827e8876019149487d14"/>
     <id>https://70b185.github.io/Aggregat/#commit-793bc30af048</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Rewrite every project page for people, with a template for new entries (#56)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/5e6641001661f39668a027faa3311c6d5e4745b0"/>
-    <id>https://70b185.github.io/Aggregat/#commit-5e6641001661</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

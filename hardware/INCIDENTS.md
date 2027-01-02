@@ -3913,7 +3913,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 ### I394. A constant tone at 1.5 kHz in the USB sound (private test build, Digitakt II)
 - **Unit:** Digitakt II, OS 1.17 with a private test build, December 2026
 - **Seen:** a loud tone at 1.5 kHz and its multiples over USB, even in silence; the unit's own outputs were clean.
-- **Cause:** the build's DSP part wrote status values into words 672 to 676 of its reply. These are samples of the last frame of every block, and 48,000 / 32 = 1,500: a tone at exactly 1.5 kHz means that something is wrong once per block.
+- **Cause:** the build's DSP part wrote status values into words 672 to 676 of its reply. These are samples of the last frame of every block, and 48,000 / 32 = 1,500: a tone at exactly 1.5 kHz means that something is wrong once per block. digikit made the same mistake with other words ([I406](#i406-diagnostic-words-in-the-reply-record-buzz-on-the-overbridge-effect-returns-digikit-digitakt-ii-and-digitone-ii-found-in-the-emulator)).
 - **Fix:** the overwritten samples are put back before they are sent; the tone was gone.
 - **Status:** fixed
 - **Fix checked:** unit
@@ -4548,6 +4548,19 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** none
 - **Evidence:** `[doc]` (static) {own-findings-1230} (not independently checked)
 - **Rule:** A42
+
+### I406. Diagnostic words in the reply record buzz on the Overbridge effect returns (digikit, Digitakt II and Digitone II, found in the emulator)
+- **Unit:** none yet; digikit images for Digitakt II OS 1.17 and Digitone II OS 1.12 built from 2026-10-18 on, before the fix of 2027-01-01
+- **Seen:** with no note playing, the Overbridge returns reverb right and chorus left and right carry a buzz at 1.5 kHz, peaks up to 0 dBFS, where stock is silent. In USB AUDIO/MIDI mode these bytes are not sent (static reading).
+- **Cause:** `core/dsp-link` wrote diagnostic words into bytes `+0x44` to `+0x4b` of the slot rows 1 to 16 in every block: 32 words between 45 and 361 of the reply, which are audio (rule A26). A comment in its source took these bytes for unread. It is the same mistake as in [I394](#i394-a-constant-tone-at-15-khz-in-the-usb-sound-private-test-build-digitakt-ii), where words 672 to 676 were written: words 674 and 675 there are the same two places of a row, in row 31.
+- **Second fault, same source:** on the Digitakt II the image also wrote reply word 2 in every block (since 2026-12-16), which is stock's preview position, so the cursor stood still in the sampler's trim screen.
+- **Fix:** only two bytes, `+0x1a` and `+0x1b`, are still written in every block; all other values go out only while asked for, in the lowest byte of samples (at most -90 dBFS). The fix is in the flashed core: a unit with an older digikit image needs a new flash.
+- **Status:** fixed in code; the buzz was never reported from a unit
+- **Fix checked:** emulator
+- **Severity:** none
+- **Evidence:** `[emu]` {digikit-f257}
+- **Rule:** A26
+- **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
 
 ## R. Recovery and transfer links
 

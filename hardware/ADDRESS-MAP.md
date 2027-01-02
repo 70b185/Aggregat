@@ -3,7 +3,7 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2027-01-02, research snapshot `6f43541566ea`.
+Data checked 2027-01-02, research snapshot `d7d045145b43`.
 
 ## Digitakt (MKI) (199 addresses)
 
@@ -222,7 +222,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x00016000` | [doc] [digitakt-2.md:352](../hardware/devices/digitakt-2.md#L352) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
 | `0x00017000` | [doc] [digitakt-2.md:352](../hardware/devices/digitakt-2.md#L352) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
 | `0x00017e50` | [emu] [digitakt-2.md:573](../hardware/devices/digitakt-2.md#L573) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
-| `0x00019200` | [untagged] [digitakt-2-sharc-measured.md:53](../hardware/devices/digitakt-2-sharc-measured.md#L53) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x00019200` | [untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x0001cef0` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x0001db60` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x0001db8c` | [doc] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
@@ -253,10 +253,10 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x001c24e9` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c26df` | [doc] [digitakt-2.md:374](../hardware/devices/digitakt-2.md#L374) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x001c2731` | [doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
-| `0x001c3038` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x001c3044` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x001c307a` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x001c3083` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x001c3038` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x001c3044` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x001c307a` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x001c3083` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
 | `0x001c3090` | [emu] [digitakt-2.md:228](../hardware/devices/digitakt-2.md#L228) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
 | `0x001c3160` | [emu] [digitakt-2.md:628](../hardware/devices/digitakt-2.md#L628) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30) |
 | `0x001c3f6a` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
@@ -266,12 +266,12 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x001c66d8` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c6782` | [doc] [digitakt-2.md:520](../hardware/devices/digitakt-2.md#L520) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
 | `0x001c686e` | [doc] [digitakt-2.md:520](../hardware/devices/digitakt-2.md#L520) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
-| `0x001c6af1` | [emu] [digitakt-2-sharc-measured.md:46](../hardware/devices/digitakt-2-sharc-measured.md#L46) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x001c6af1` | [emu] [digitakt-2-sharc-measured.md:48](../hardware/devices/digitakt-2-sharc-measured.md#L48) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
 | `0x001c6b00` | [doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25)<br>[doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x001c6c0d` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x001c6c13` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[doc] [digitakt-2.md:374](../hardware/devices/digitakt-2.md#L374) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x001c74cd` | [doc] [digitakt-2.md:204](../hardware/devices/digitakt-2.md#L204) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12)<br>[doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x001c7750` | [doc] [emu] [digitakt-2-sharc-measured.md:93](../hardware/devices/digitakt-2-sharc-measured.md#L93) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x001c7750` | [doc] [emu] [digitakt-2-sharc-measured.md:95](../hardware/devices/digitakt-2-sharc-measured.md#L95) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
 | `0x001c7775` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x001c80f2` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x001c9d6b` | [doc] [digitakt-2.md:204](../hardware/devices/digitakt-2.md#L204) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
@@ -289,23 +289,23 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x001cdefb` | [emu] [digitakt-2-dsp-optimizing.md:136](../hardware/devices/digitakt-2-dsp-optimizing.md#L136) The stock DSP computes silent voices (stock OS 1.17, digikit's emulator, reported 2026-12-27) |
 | `0x00224601` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x002404b0` | [doc] [digitakt-2-dsp-optimizing.md:99](../hardware/devices/digitakt-2-dsp-optimizing.md#L99) 7. How a stock DSP interrupt saves registers, and what module code must never write (digikit findings 130, DT2 1.17 and DN2 1.12) |
-| `0x002412cc` | [emu] [digitakt-2-sharc-measured.md:47](../hardware/devices/digitakt-2-sharc-measured.md#L47) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[emu] [digitakt-2.md:153](../hardware/devices/digitakt-2.md#L153) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
+| `0x002412cc` | [emu] [digitakt-2-sharc-measured.md:49](../hardware/devices/digitakt-2-sharc-measured.md#L49) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[emu] [digitakt-2.md:153](../hardware/devices/digitakt-2.md#L153) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x0024e8cc` | [doc] [digitakt-2.md:396](../hardware/devices/digitakt-2.md#L396) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30) |
-| `0x002506ec` | [hw] [digitakt-2-sharc-measured.md:49](../hardware/devices/digitakt-2-sharc-measured.md#L49) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
-| `0x00252d3c` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x00252d50` | [emu] [digitakt-2-sharc-measured.md:47](../hardware/devices/digitakt-2-sharc-measured.md#L47) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x002506ec` | [hw] [digitakt-2-sharc-measured.md:51](../hardware/devices/digitakt-2-sharc-measured.md#L51) 5. STRETCH machine contract (measured in the emulator, used on the unit)<br>[doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
+| `0x00252d3c` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x00252d50` | [emu] [digitakt-2-sharc-measured.md:49](../hardware/devices/digitakt-2-sharc-measured.md#L49) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
 | `0x00252df8` | [emu] [digitakt-2.md:228](../hardware/devices/digitakt-2.md#L228) Pre-send render hook proposal (Modwerk, OS 1.17, emulator) |
-| `0x002558dc` | [hw] [digitakt-2-sharc-measured.md:49](../hardware/devices/digitakt-2-sharc-measured.md#L49) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
-| `0x00255970` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record<br>[doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
+| `0x002558dc` | [hw] [digitakt-2-sharc-measured.md:51](../hardware/devices/digitakt-2-sharc-measured.md#L51) 5. STRETCH machine contract (measured in the emulator, used on the unit) |
+| `0x00255970` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record<br>[doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x00255990` | [doc] [digitakt-2.md:374](../hardware/devices/digitakt-2.md#L374) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x002567a0` | [doc] [digitakt-2.md:286](../hardware/devices/digitakt-2.md#L286) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20)<br>[?] [doc] [digitakt-2.md:302](../hardware/devices/digitakt-2.md#L302) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x002567c0` | [doc] [emu] [digitakt-2.md:368](../hardware/devices/digitakt-2.md#L368) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x00256a50` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x002577c4` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
-| `0x00257810` | [emu] [digitakt-2.md:153](../hardware/devices/digitakt-2.md#L153) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [digitakt-2-sharc-measured.md:58](../hardware/devices/digitakt-2-sharc-measured.md#L58) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
-| `0x00257e6c` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x0025c48c` | [doc] [emu] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
-| `0x0025f780` | [doc] [emu] [digitakt-2-sharc-measured.md:93](../hardware/devices/digitakt-2-sharc-measured.md#L93) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x00257810` | [emu] [digitakt-2.md:153](../hardware/devices/digitakt-2.md#L153) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [digitakt-2-sharc-measured.md:60](../hardware/devices/digitakt-2-sharc-measured.md#L60) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x00257e6c` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x0025c48c` | [doc] [emu] [digitakt-2-sharc-measured.md:45](../hardware/devices/digitakt-2-sharc-measured.md#L45) 4. The ColdFire <-> SHARC reply record |
+| `0x0025f780` | [doc] [emu] [digitakt-2-sharc-measured.md:95](../hardware/devices/digitakt-2-sharc-measured.md#L95) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
 | `0x0025f7b0` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x00261ca4` | [hw] [digitakt-2-sharc-measured.md:34](../hardware/devices/digitakt-2-sharc-measured.md#L34) 4. The ColdFire <-> SHARC reply record |
 | `0x00266220` | [hw] [digitakt-2-sharc-measured.md:34](../hardware/devices/digitakt-2-sharc-measured.md#L34) 4. The ColdFire <-> SHARC reply record<br>[hw] [digitakt-2-sharc-measured.md:35](../hardware/devices/digitakt-2-sharc-measured.md#L35) 4. The ColdFire <-> SHARC reply record<br>[doc] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it |
@@ -319,8 +319,8 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x002ca3f4` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x002ca414` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x002e0800` | [doc] [digitakt-2.md:523](../hardware/devices/digitakt-2.md#L523) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
-| `0x002e8000` | [doc] [hw] [digitakt-2-sharc-measured.md:89](../hardware/devices/digitakt-2-sharc-measured.md#L89) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
-| `0x002ec000` | [doc] [hw] [digitakt-2-sharc-measured.md:89](../hardware/devices/digitakt-2-sharc-measured.md#L89) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x002e8000` | [doc] [hw] [digitakt-2-sharc-measured.md:91](../hardware/devices/digitakt-2-sharc-measured.md#L91) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x002ec000` | [doc] [hw] [digitakt-2-sharc-measured.md:91](../hardware/devices/digitakt-2-sharc-measured.md#L91) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
 | `0x00300000` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x0030339c` | [doc] [digitakt-2.md:523](../hardware/devices/digitakt-2.md#L523) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
 | `0x0030539c` | [doc] [digitakt-2.md:523](../hardware/devices/digitakt-2.md#L523) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
@@ -356,19 +356,19 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x07674700` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x19000400` | [emu] [digitakt-2.md:148](../hardware/devices/digitakt-2.md#L148) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x20000000` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
-| `0x2001ab7c` | [hw] [digitakt-2-sharc-measured.md:62](../hardware/devices/digitakt-2-sharc-measured.md#L62) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x20088000` | [hw] [digitakt-2-sharc-measured.md:90](../hardware/devices/digitakt-2-sharc-measured.md#L90) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x2001ab7c` | [hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x20088000` | [hw] [digitakt-2-sharc-measured.md:92](../hardware/devices/digitakt-2-sharc-measured.md#L92) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
 | `0x2008823c` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
 | `0x20088400` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200a0000` | [hw] [digitakt-2-sharc-measured.md:90](../hardware/devices/digitakt-2-sharc-measured.md#L90) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
+| `0x200a0000` | [hw] [digitakt-2-sharc-measured.md:92](../hardware/devices/digitakt-2-sharc-measured.md#L92) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
 | `0x200b0000` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200f5a74` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:62](../hardware/devices/digitakt-2-sharc-measured.md#L62) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:398](../hardware/devices/digitakt-2.md#L398) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200fa000` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:62](../hardware/devices/digitakt-2-sharc-measured.md#L62) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200fe000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:62](../hardware/devices/digitakt-2-sharc-measured.md#L62) 6. Memory rules learned the hard way |
-| `0x20100000` | [hw] [digitakt-2-sharc-measured.md:62](../hardware/devices/digitakt-2-sharc-measured.md#L62) 6. Memory rules learned the hard way |
+| `0x200f5a74` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:398](../hardware/devices/digitakt-2.md#L398) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200fa000` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200fe000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
+| `0x20100000` | [hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
 | `0x28240000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x283a0000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
-| `0x30ffe000` | [untagged] [digitakt-2-sharc-measured.md:53](../hardware/devices/digitakt-2-sharc-measured.md#L53) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x30ffe000` | [untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x40000000` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitakt-2.md:330](../hardware/devices/digitakt-2.md#L330) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x400002fc` | [doc] [digitakt-2.md:332](../hardware/devices/digitakt-2.md#L332) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x40000400` | [doc] [digitakt-2.md:315](../hardware/devices/digitakt-2.md#L315) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -460,21 +460,21 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x400248ae` | [doc] [dt2-dn2-st-routines.md:35](../hardware/common/dt2-dn2-st-routines.md#L35) Tracks, trigs, locks and parameters |
 | `0x40024b08` | [doc] [dt2-dn2-st-routines.md:34](../hardware/common/dt2-dn2-st-routines.md#L34) Tracks, trigs, locks and parameters |
 | `0x400253d0` | [doc] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it |
-| `0x4002540c` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002540c` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x40025bf6` | [doc] [dt2-dn2-st-routines.md:12](../hardware/common/dt2-dn2-st-routines.md#L12) Live controllers and MIDI input |
 | `0x40025c34` | [doc] [dt2-dn2-st-routines.md:13](../hardware/common/dt2-dn2-st-routines.md#L13) Live controllers and MIDI input |
 | `0x40025c66` | [doc] [dt2-dn2-st-routines.md:14](../hardware/common/dt2-dn2-st-routines.md#L14) Live controllers and MIDI input |
 | `0x40025ca4` | [doc] [dt2-dn2-st-routines.md:15](../hardware/common/dt2-dn2-st-routines.md#L15) Live controllers and MIDI input |
-| `0x40025e8a` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x40025e8a` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002740c` | [doc] [dt2-dn2-st-routines.md:40](../hardware/common/dt2-dn2-st-routines.md#L40) Tracks, trigs, locks and parameters |
-| `0x400277ac` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x400277ac` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002787c` | [doc] [dt2-dn2-st-routines.md:47](../hardware/common/dt2-dn2-st-routines.md#L47) Tracks, trigs, locks and parameters |
 | `0x400278d8` | [doc] [dt2-dn2-st-routines.md:48](../hardware/common/dt2-dn2-st-routines.md#L48) Tracks, trigs, locks and parameters |
-| `0x4002795a` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x40027978` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x40027a08` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x40027a10` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x40027a34` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002795a` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x40027978` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a08` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a10` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x40027a34` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x40027f3a` | [doc] [dt2-dn2-st-routines.md:46](../hardware/common/dt2-dn2-st-routines.md#L46) Tracks, trigs, locks and parameters |
 | `0x40027fa2` | [doc] [dt2-dn2-st-routines.md:49](../hardware/common/dt2-dn2-st-routines.md#L49) Tracks, trigs, locks and parameters |
 | `0x40027fe8` | [doc] [dt2-dn2-st-routines.md:50](../hardware/common/dt2-dn2-st-routines.md#L50) Tracks, trigs, locks and parameters |
@@ -483,7 +483,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x4002aede` | [doc] [dt2-dn2-st-routines.md:76](../hardware/common/dt2-dn2-st-routines.md#L76) Project, pattern, clipboard |
 | `0x4002bfb6` | [doc] [dt2-dn2-st-routines.md:75](../hardware/common/dt2-dn2-st-routines.md#L75) Project, pattern, clipboard |
 | `0x4002d36c` | [doc] [dt2-dn2-sharc-crosscheck.md:28](../hardware/common/dt2-dn2-sharc-crosscheck.md#L28) 3. Firmware-level, one device only: check before relying on it<br>[doc] [digitakt-2-sharc-measured.md:36](../hardware/devices/digitakt-2-sharc-measured.md#L36) 4. The ColdFire <-> SHARC reply record |
-| `0x4002d3a8` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002d3a8` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002d3ae` | [doc] [dt2-dn2-st-routines.md:29](../hardware/common/dt2-dn2-st-routines.md#L29) Live controllers and MIDI input |
 | `0x4002d460` | [doc] [dt2-dn2-st-routines.md:30](../hardware/common/dt2-dn2-st-routines.md#L30) Live controllers and MIDI input |
 | `0x4002d4f2` | [doc] [digitakt-2.md:332](../hardware/devices/digitakt-2.md#L332) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
@@ -491,7 +491,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x4002dafe` | [doc] [dt2-dn2-st-routines.md:13](../hardware/common/dt2-dn2-st-routines.md#L13) Live controllers and MIDI input |
 | `0x4002db30` | [doc] [dt2-dn2-st-routines.md:14](../hardware/common/dt2-dn2-st-routines.md#L14) Live controllers and MIDI input |
 | `0x4002db6e` | [doc] [dt2-dn2-st-routines.md:15](../hardware/common/dt2-dn2-st-routines.md#L15) Live controllers and MIDI input |
-| `0x4002dd60` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002dd60` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002dff4` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x4002e340` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x4002e436` | [doc] [emu] [digitakt-2.md:581](../hardware/devices/digitakt-2.md#L581) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
@@ -502,14 +502,14 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x4002ec18` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4002ecd8` | [doc] [digitakt-2.md:263](../hardware/devices/digitakt-2.md#L263) digikit findings: MANUAL SLICE tests, menu font, DSP slot stubs (DT2 1.17, 2026-11-18) |
 | `0x4002ed34` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x4002ef90` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x4002f0dc` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x4002f108` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x4002f148` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002ef90` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f0dc` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f108` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f148` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x4002f17e` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
-| `0x4002f1b8` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x4002f1cc` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
-| `0x4002f1f6` | [doc] [digitakt-2-sharc-measured.md:41](../hardware/devices/digitakt-2-sharc-measured.md#L41) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f1b8` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f1cc` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
+| `0x4002f1f6` | [doc] [digitakt-2-sharc-measured.md:43](../hardware/devices/digitakt-2-sharc-measured.md#L43) 4. The ColdFire <-> SHARC reply record |
 | `0x400308e0` | [doc] [digitakt-2.md:195](../hardware/devices/digitakt-2.md#L195) UI surfaces for mods (digikit finding 122, DT2 1.17) |
 | `0x40030b50` | [emu] [digitakt-2.md:621](../hardware/devices/digitakt-2.md#L621) +Drive reads, screen, encoders, routing, the idle DSP block (DT2 1.17, 2026-12-30)<br>[doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40030bd0` | [doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -858,8 +858,8 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x4011fc8c` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.12) `[doc]` |
 | `0x4011fecc` | [doc] [emu] [digitakt-2.md:477](../hardware/devices/digitakt-2.md#L477) Swallowed key releases and stock DSP load (DT2 1.17, DN2 1.12, digikit, 2026-12-21/22) |
 | `0x4011ff0c` | [emu] [sysex-and-midi.md:135](../hardware/common/sysex-and-midi.md#L135) DN2 1.12) `[doc]` |
-| `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger |
-| `0x40120006` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
+| `0x4011ffda` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
+| `0x40120006` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19) |
 | `0x401200f2` | [doc] [emu] [digitakt-2.md:646](../hardware/devices/digitakt-2.md#L646) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:27](../hardware/common/dt2-dn2-st-routines.md#L27) Live controllers and MIDI input |
 | `0x401204ec` | [doc] [emu] [digitakt-2.md:646](../hardware/devices/digitakt-2.md#L646) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30)<br>[doc] [dt2-dn2-st-routines.md:28](../hardware/common/dt2-dn2-st-routines.md#L28) Live controllers and MIDI input |
 | `0x4012066e` | [doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
@@ -873,7 +873,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x40121b0a` | [doc] [dt2-dn2-st-routines.md:28](../hardware/common/dt2-dn2-st-routines.md#L28) Live controllers and MIDI input |
 | `0x40121c2c` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x40121c74` | [doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
-| `0x40121d2a` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
+| `0x40121d2a` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger<br>[doc] [digitakt-2.md:309](../hardware/devices/digitakt-2.md#L309) elekloader core-dt2 1.1 and 1.2: frame values, key LEDs, TELOS sites (DT2 1.17, 2026-11-19)<br>[doc] [digitakt-2.md:379](../hardware/devices/digitakt-2.md#L379) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x40121d8e` | [doc] [dt2-dn2-st-routines.md:23](../hardware/common/dt2-dn2-st-routines.md#L23) Live controllers and MIDI input |
 | `0x40121db2` | [doc] [dt2-dn2-st-routines.md:27](../hardware/common/dt2-dn2-st-routines.md#L27) Live controllers and MIDI input |
 | `0x401222ea` | [doc] [dt2-dn2-st-routines.md:24](../hardware/common/dt2-dn2-st-routines.md#L24) Live controllers and MIDI input |
@@ -1007,7 +1007,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x4021d6c0` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4021d710` | [doc] [hw] [digitakt-2.md:651](../hardware/devices/digitakt-2.md#L651) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4021dfd8` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
-| `0x4021e5d2` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger |
+| `0x4021e5d2` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
 | `0x4021e67c` | [doc] [dt2-dn2-st-routines.md:22](../hardware/common/dt2-dn2-st-routines.md#L22) Live controllers and MIDI input<br>[doc] [digitakt-2.md:647](../hardware/devices/digitakt-2.md#L647) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4022231c` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x402227d4` | [doc] [digitakt-2.md:287](../hardware/devices/digitakt-2.md#L287) digikit findings 147-149: play state, filter type, LFO paths (DT2 1.17, static, 2026-11-18)<br>[doc] [digitakt-2.md:331](../hardware/devices/digitakt-2.md#L331) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
@@ -1034,8 +1034,8 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x402b62c8` | [emu] [digitakt-2.md:58](../hardware/devices/digitakt-2.md#L58) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator) |
 | `0x402b67fc` | [emu] [digitakt-2.md:550](../hardware/devices/digitakt-2.md#L550) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) |
 | `0x402b6800` | [emu] [digitakt-2.md:552](../hardware/devices/digitakt-2.md#L552) Sequencer clock, pattern change and queued trigs (DT2 1.17, 2026-12-30) |
-| `0x402e4f64` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger |
-| `0x402e609c` | [hw] [digitakt-2-sharc-measured.md:81](../hardware/devices/digitakt-2-sharc-measured.md#L81) 8. Measuring on the unit without a debugger |
+| `0x402e4f64` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
+| `0x402e609c` | [hw] [digitakt-2-sharc-measured.md:83](../hardware/devices/digitakt-2-sharc-measured.md#L83) 8. Measuring on the unit without a debugger |
 | `0x402fd000` | [doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x403117c4` | [emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
 | `0x40312000` | [hw] [memory-maps.md:36](../hardware/common/memory-maps.md#L36) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[emu] [digitakt-2.md:66](../hardware/devices/digitakt-2.md#L66) ColdFire facts from digitakt-ii-research's research notes (DT2 **1.16**, emulator)<br>[emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
@@ -1274,7 +1274,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x8005912c` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono) |
 | `0x8040801b` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x80459388` | [doc] [dt2-dn2-limits-and-audio-chain.md:75](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L75) 5. The DT2 audio chain per block (planar floats, 32 L then 32 R; voice blocks mono) |
-| `0x8045b3c0` | [hw] [digitakt-2-sharc-measured.md:63](../hardware/devices/digitakt-2-sharc-measured.md#L63) 6. Memory rules learned the hard way |
+| `0x8045b3c0` | [hw] [digitakt-2-sharc-measured.md:65](../hardware/devices/digitakt-2-sharc-measured.md#L65) 6. Memory rules learned the hard way |
 | `0x8045c3c0` | [doc] [digitakt-2.md:301](../hardware/devices/digitakt-2.md#L301) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x80531000` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x8055c840` | [doc] [digitakt-2.md:336](../hardware/devices/digitakt-2.md#L336) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22)<br>[doc] [digitakt-2.md:520](../hardware/devices/digitakt-2.md#L520) A knowledge base's failures and its SHARC reading (DT2 1.17, 2026-10-05/07) |
@@ -1284,7 +1284,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0x82a00000` | [untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices |
 | `0x82a001c8` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x836159c8` | [doc] [digitakt-2.md:652](../hardware/devices/digitakt-2.md#L652) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
-| `0x8422b9c8` | [emu] [digitakt-2.md:148](../hardware/devices/digitakt-2.md#L148) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices<br>[untagged] [digitakt-2-sharc-measured.md:53](../hardware/devices/digitakt-2-sharc-measured.md#L53) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0x8422b9c8` | [emu] [digitakt-2.md:148](../hardware/devices/digitakt-2.md#L148) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:36](../hardware/common/dt2-dn2-sharc-crosscheck.md#L36) 4. Different on the two devices<br>[untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x8c000000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18)<br>[?] [digitakt-2.md:391](../hardware/devices/digitakt-2.md#L391) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
 | `0x8c00000f` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x8c000010` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
@@ -1320,7 +1320,7 @@ Data checked 2027-01-02, research snapshot `6f43541566ea`.
 | `0xfc090000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 | `0xfc0b0170` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
-| `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[untagged] [digitakt-2-sharc-measured.md:53](../hardware/devices/digitakt-2-sharc-measured.md#L53) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
+| `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 
 ## Digitone (MKI) / Digitone Keys (87 addresses)
 

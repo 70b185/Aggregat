@@ -22,7 +22,7 @@ results by hand, with credit to this project. Taking part is voluntary and can s
 
 | | |
 |---|---|
-| Aggregat state | research map reviewed 2026-11-03, snapshot `6f43541566ea` |
+| Aggregat state | research map reviewed 2026-11-03, snapshot `d7d045145b43` |
 | Copied on | <date you copied it> |
 
 ## What we work on
@@ -49,7 +49,7 @@ emulator, `doc` = read in code or documents.
 
 ---
 
-# Copied state: Aggregat research, snapshot `6f43541566ea` (research map reviewed 2026-11-03)
+# Copied state: Aggregat research, snapshot `d7d045145b43` (research map reviewed 2026-11-03)
 
 ## Goals (copied from Aggregat)
 
@@ -142,7 +142,7 @@ emulator, `doc` = read in code or documents.
 | H10 | G8 | DN2 L2 `0x200918c0-0x200c2000` is not written by stock in normal use (O19). | DN2 | A canary or a write watch over the range during playback, pattern changes and a save (T24). |
 | H11 | G8 | DN2 RAM `0x46700000-0x46701300` is written by stock only when a +Drive transfer is over 60,672 bytes (S17: project save and load reach it). | DN2 | A canary at `0x46700000`, read back after loading a large sample or project from +Drive. |
 | H12 | G3 | Direct hook writes may race reply publication on a DN2. Digikit measured 3,995 of 4,000 zero diagnostic words on a DT2; its own diagnostic clears overwrote the previous block's record in the DN2 emulator. Silicon DMA timing remains unmeasured. | DN2 | Compare a hook's direct counter writes with static-word publication at block tail, both in reply word 2 (words 7-678 are audio, A26, and digikit's word 25 is one of them), without clearing prior reply records; count arrivals on the ColdFire side. |
-| H76 | G3 | The last eight words of the DT2's reply record (679-686) can carry a mod's status word on some block or from some write site; on the DN2 the same words (`+0xa9c..+0xabc`) are called unused by stock. Words 7-678 are audio and are out (A26). | DT2, DN2 | A probe build: write a counter to each of the eight words at the block tail, read all of them on the ColdFire for 1,000 blocks, stopped and playing, and count which arrive. |
+| H76 | G3 | The last eight words of the DT2's reply record (679-686) can carry a mod's status word on some block or from some write site; on the DN2 the same words (`+0xa9c..+0xabc`) are called unused by stock. Words 7-678 are audio and are out (A26). | DT2, DN2 | A probe build: write a counter to each of the eight words and to bytes `+0x1a` and `+0x1b` at the block tail, read all of them on the ColdFire for 1,000 blocks, stopped and playing, and count which arrive. |
 | H28 | G4 | On a project load, `write_live_project` (DT2 `0x400df95a`) and `fx_array.load` (`0x400daf54`) run in the project-load task (stack `0x4039beac` + `0x4000`), not in the UI task (stack `0x4096775c` + `0x28000`); finding 135 shows reachability only. | DT2 (DN2 at its own addresses) | PC probe at those addresses logging A7 and SR while a project loads; A7 in the first range = project task. |
 | H62 | G2 | A stock Analog Rytm MKII (OS 1.74) spends CPU on silence until a power cycle: from a slot's first SYN trig the render calls that slot's machine every block whether it sounds or not (no idle test at `0x40121208`), and delay and reverb once used never decay to exact zero and run at full cost with every send at 0. STOP, a kit load or a project load do not clear it. | Analog Rytm | Read the render load with a probe at boot, after triggering all eight voices once, after one delay and reverb use, after STOP and after a kit reload. Does it stay up until a power cycle? |
 | H63 | G4 | The stock Digitone mk1 (OS 1.44) bank select swallows the release of the trig key used to pick a bank, as digiemu shows; Drum Mode 0.9.2 works around it with a 1.5 s timeout. | Digitone mk1 | With a key-event logger build, press BANK + trig 9 and release: does a release event arrive? If it does, it is a digiemu artefact. |

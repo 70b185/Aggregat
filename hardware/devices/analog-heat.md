@@ -136,3 +136,7 @@ It agrees with the profile above on the load address, the audio interrupt (`0x40
 
 ## Unknown / to do
 **+FX OS 1.02 now has a first profile (section above).** For MKI and MKII nothing is verified: CPU/DSP architecture, container specifics, signing, memory map. First step would be running elektron-firmware-tool on the user's own Heat OS files (not by an agent without the user's files).
+
+## Findings from the full re-read of all projects (2027-01-02)
+- **Analog Heat +FX, OS 1.02:** Never change the bootstrap or raise its version: a higher bootstrap version makes the unit rewrite its bootstrap, which can't be undone. `[doc]` {analog-meat-s0102}
+- **Analog Heat +FX, OS 1.02:** Stock drops a CC value that falls outside a parameter's range, so CC 127 on a knob that ends between two steps is ignored. `[doc]` {analog-meat-s0102}

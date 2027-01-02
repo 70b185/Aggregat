@@ -79,6 +79,15 @@ Read in this order and stop when the sources agree and nothing is open:
    changed (`git log -1 -- README.md` gives that day).
 
 When two places disagree, the code and the newest dated note win over the README, and the entry's `notes` say what differed.
+
+**Which projects need it.** [`state/README-LAG.md`](../state/README-LAG.md) lists the projects that moved on without their README:
+commits after its last change, and mods in the repo that `own_mods` does not name. Every project was read this way once on
+2027-01-02. To keep it so, each daily run does this after the changed repos:
+1. `python3 scripts/readme_lag.py --fetch` (about half a minute; it reads names and dates only).
+2. Read the **first two projects** of the list as above, with one Sonnet subagent per project and the brief for notes below. Compare
+   the findings with the entry and with every incident, stock bug, rule and fact that cites the project.
+3. `python3 scripts/readme_lag.py --read ID ..` takes them off the list; they return when 40 more commits have gone by.
+
 Say in `sources` what was read, not just "README". Small projects need minutes for this: a repo with one README and one
 source file is read whole. For a large one, hand the reading to Sonnet subagents as in "Who reads and who decides".
 

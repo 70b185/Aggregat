@@ -360,10 +360,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** projects with SP TWINSHOT samples crashed at boot.
 - **Cause:** mod code at `0x46000000`, memory stock uses for those samples.
 - **Fix:** v0.8.1 unpacks the mod code into a 64 KB block that a hook at the end of heap init (`0x4010358E`) reserves first.
+- **Update 2027-01-02:** the fork karigardarsson/Synthack-OS still links its mod code at `0x46000000` on its main branch. {synthack-os-s0102}
 - **Status:** fixed.
 - **Fix checked:** not-stated
 - **Severity:** crash
-- **Evidence:** `[hw]` {synthack-docs}
+- **Evidence:** `[hw]` {synthack-docs} {synthack-os-s0102}
 - **Rule:** D11
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
 
@@ -732,10 +733,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** EFES locked three times on Digiwerk 0.4 (twice in a short session, once after about 50 minutes; no sound on PLAY, the synths silent), always on USB MULTI/MIDI. EEES, the spring alone, stopped the sound for good one or two minutes after a pattern stop and in OS UPGRADE. A build with a -240 dB floor in the spring was silent from power-on. CFTE without the spring ran an hour and 30 minutes on the same USB mode without a lock.
 - **Cause:** not found. An offline search ruled out illegal instructions and accesses, parity, FP exceptions, the stack, Elektron's code, timing in digikit's coupled emulator, and digikit's SHARC+ silicon rules (checked on every build, no hit). The one lead: the spring's output is exactly 0 from 1.4 s into FX kill and 78 s after a stop, as at both unit stops [inferred].
 - **Fix:** the spring is shelved; its six builds stay withdrawn. The author stopped blind device tests. The next test build (EEEM, a light morphing reverb in the reverb slot) sends the stock DSP's idle parks to a fault tone whose pitch names the fault (1500 Hz illegal instruction, 3000 Hz parity, 6000 Hz emulation or default handler, 1500 + 6000 Hz abort or stack check; a ~750 Hz buzz or silence is a hang).
-- **Status:** open; the spring stays shelved. The EEEM test build (with the MRB morphing reverb in its place) ran 15 minutes on the unit without a fault (2026-11-17) {dn2-cfw-1122}.
+- **Update 2027-01-02:** Digiwerk 0.7.0 (2026-12-29) brought a hand-written version of the spring back. It is not known what stopped the old one. {dn2-cfw-s0102}
+- **Status:** open for the old builds, which stay withdrawn; the rewritten spring ships since 0.7.0
 - **Fix checked:** open
 - **Severity:** audio
-- **Evidence:** `[hw]` {dn2-cfw-sp02} {dn2-cfw-mr03}
+- **Evidence:** `[hw]` {dn2-cfw-sp02} {dn2-cfw-mr03} {dn2-cfw-s0102}
 - **Rule:** A16
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
@@ -1241,10 +1243,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** on the MIDI side Clyps showed and loaded the audio tracks.
 - **Cause (read from the code):** the "MIDI tracks shown" flag `0x80000012` is a long; a byte read returns its high byte, always 0. The emulator gate passed because its fixture project loaded with the audio tracks shown. RELOAD_FROM_PROJECT's `rl3_arm_n` has the same byte read (reported, status not stated).
 - **Fix:** read as a long (CLYP7); a gate scenario on a project that loads with the MIDI tracks shown.
-- **Status:** fixed in Clyps; open in RELOAD_FROM_PROJECT as far as the source says. CLYP7 was never flashed; its fix is shown by the new gate scenario M in the emulator (`CLYPS_SCOPE.md`, `NOTES.md`) {kyoti-clyps-scope} (checked 2026-12-14).
+- **Status:** fixed in Clyps and in RELOAD_FROM_PROJECT (it reads a long since 2026-10-25). CLYP7 was never flashed; the gate shows its fix in the emulator {kyoti-clyps-scope}.
 - **Fix checked:** emulator
 - **Severity:** function
-- **Evidence:** `[hw]` {kyoti-clyps-scope}
+- **Evidence:** `[hw]` {kyoti-clyps-scope} {octatrack-kyoti-fw-s0102}
 - **Rule:** D13
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-v18-clyps-and-direct-jump-v73-os-140c-2026-11-1316-kyoti-1117-kyoti-clyps-scope)
 
@@ -1718,10 +1720,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a BLKPYRAMD (the 303 voice) chosen from the machine chooser often made no sound; switching to NEIGHBOR or THRU and back once or twice woke it.
 - **Cause (shown in the emulator):** the 303 is stored as FLEX, so FLEX to BLKPYRAMD is FLEX to FLEX for stock, and stock's machine commit re-stages a track's live machine bytes only for PICKUP; otherwise they follow at the track's next trig after a real machine change, or at a Part apply. The voice played FLEX's live values (VOL = FLEX's TSTR byte: OFF gives silence). The project's checks seeded the bytes before PLAY, so none caught it. The same was in V1.8BC FINAL.
 - **Fix:** after a machine commit on the current Part, call stock's seed when the stored machine is FLEX and set the track's Part pair to `0xff`, but not while the track still carries the old Part's note. `KY18BC RC2` passed every item on the unit, 2026-11-20.
-- **Status:** fixed in RC2 (not yet promoted; waits for RC3). On the author's MKI every RC2 item passed except a new blip at the machine switch (`NOTES.md`, 2026-11-20) {octatrack-kyoti-fw-1121} (checked 2026-12-14).
+- **Status:** fixed; choosing the machine was confirmed on the unit again in the V1.9BC test images
 - **Fix checked:** unit
 - **Severity:** audio
-- **Evidence:** `[hw]` {octatrack-kyoti-fw-1121}
+- **Evidence:** `[hw]` {octatrack-kyoti-fw-1121} {octatrack-kyoti-fw-s0102}
 - **Rule:** A85
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
 
@@ -1742,10 +1744,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** switching a track with samples between BLKPYRAMD and FLEX, STATIC or NEIGHBOR played a bit of the FLEX or STATIC sample at the switch, often a very short fast loop.
 - **Cause (shown in the emulator):** the 303 rides on a hidden stock FLEX voice. After the switch the frame's renderer for the track stays the 303's until the track's next trig, and it handed the hidden voice to stock's sample renderer, which played it for about 300 ms. Present since V1.8BC FINAL.
 - **Fix:** while a track that was a 303 waits for its trig (also when it yields at a cued Part switch), render stock's idle record instead. RC3 carries it.
-- **Status:** fixed in the emulator; RC3 not yet flashed
-- **Fix checked:** emulator
+- **Status:** fixed; confirmed on the unit in the V1.9BC test images
+- **Fix checked:** unit
 - **Severity:** audio
-- **Evidence:** `[hw]` symptom, `[emu]` fix {octatrack-kyoti-fw-1121}
+- **Evidence:** `[hw]` symptom, `[emu]` fix {octatrack-kyoti-fw-1121} {octatrack-kyoti-fw-s0102}
 - **Rule:** A85
 - **Fact:** [devices/octatrack.md](devices/octatrack.md#kyoti-release-candidates-spare-part-bytes-machine-switches-live-erase-on-midi-os-140c-2026-111920-octatrack-kyoti-fw-1121)
 
@@ -1850,11 +1852,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a FLEX take of a single track played about 12 dB louder than its source at GAIN 0; with every level at 127, recorded through a DAW over USB, a take matched its source at GAIN -12.
 - **Cause (from the project's notes):** v0.63 built +24 dB into such takes because GAIN +24 had matched a take to its source by ear on the owner's unit; that number had been judged on another firmware, not on the mod build that shipped it.
 - **Fix:** v0.65 builds in +12 dB (`TRK_HW_DB` 12); users who set FLEX tracks to GAIN -12 are told to set them back to 0. RIFT v0.13-v0.14 ported the +24 and still ship it.
-- **Status:** fixed in dn2mk2 v0.65 (gated in the emulator; the tester's measurement is the hardware evidence). Open in RIFT. MAIN and IN takes got their own +12 dB in v0.66, which the owner thinks may still be short; not yet measured.
+- **Status:** fixed in dn2mk2 v0.65 and in RIFT v0.21, which took over dn2mk2's later levels
 - **Fix checked:** unit
 - **Severity:** audio
 - **Later (2026-11-22):** disputed. dn2mk2 v0.68 goes back to +24 dB for track takes and also builds +24 dB into MAIN and IN takes, after the owner measured on v0.67 (pattern volume 100, compressor off) that +12 needed 12 dB more. That contradicts the tester's measurement (all levels 127, recorded through a DAW over USB); RIFT v0.13-v0.17 ship +24 dB for track takes, the same as dn2mk2 again, and +12 dB for MAIN and IN. See [O48](CONFLICTS.md). `[hw]` (both measurements) {dn2mk2-1122} {dn2-rift-1122}
-- **Evidence:** `[hw]` (tester's measurement) {dn2mk2-1121}
+- **Evidence:** `[hw]` (tester's measurement) {dn2mk2-1121} {dn2-rift-s0102}
 - **Rule:** G8
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md)
 
@@ -2007,10 +2009,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** after a pattern change a 477-498 Âµs frame was followed by an entry 147-162 Âµs late, and the DSP stopped; a power cycle was needed.
 - **Cause (measured on the unit):** an entry that comes too late breaks the DSP frame exchange for good.
 - **Fix:** base 0.8 holds an entry 80-190 Âµs late until it is 190 Âµs late, so the DSP skips one frame (a click) instead of stopping; with the 122 % render ceiling 20 switches ran on. Entries later than 190 Âµs cannot be held. A tester's MKI on 0.7.12 froze its UI after a 513 Âµs frame and an entry 172 Âµs late; not reproduced on an MKII, open.
-- **Status:** fixed in base 0.8 (unit runs); the MKI case is open.
+- **Update 2027-01-02:** in a later comparison on an MKII (2026-12-23), entries forced about 100 Âµs late still stopped the DSP with the 190 Âµs hold in place: 6 stops in 172 entries. {modwerk-s0102}
+- **Status:** mitigated, not solved; the MKI case is open
 - **Fix checked:** unit
 - **Severity:** crash
-- **Evidence:** `[hw]` {modwerk-1124}
+- **Evidence:** `[hw]` {modwerk-1124} {modwerk-s0102}
 - **Rule:** A65
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
 
@@ -2055,10 +2058,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** files copied off the card over USB DISK MODE had their first 4 bytes at a 64 KB boundary replaced by `0f f8 00 00` on about 2 % of blocks; the file on the card was intact.
 - **Cause:** stock's unused USB-MIDI buffers (packets at `0x4ecc8000`, receive at `0x4ecc9000`) lie inside the mass-storage read buffer that starts at `0x4ecb8000`; the module had brought those dormant buffers into use, so clock packets landed in data being sent to the host.
 - **Fix:** USB MIDI pauses while the host holds the medium (medium word `0x460bb422`).
-- **Status:** fixed in source; not flashed.
-- **Fix checked:** source
+- **Status:** fixed; measured on an MKII. The image before the fix had 79 of 3,306 blocks wrong, the fixed one none.
+- **Fix checked:** unit
 - **Severity:** data-loss
-- **Evidence:** `[doc]` {octabam-1125}
+- **Evidence:** `[hw]` {octabam-1125} {octabam-s0102}
 - **Update 2026-11-30:** Modwerk's base 0.8.4 holds USB MIDI while DISK MODE is open; on an MKII twin a 20 s card mount on a Mac kept the link up and stock left DISK MODE by itself after the eject. {modwerk-1130}
 - **Rule:** A92
 - **Fact:** [devices/octatrack.md](devices/octatrack.md)
@@ -2191,10 +2194,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** after saving a pattern and changing a drum's note, a reload (FUNC + NO or RELOAD FROM PROJ) gave Drum Mode off or another pattern's newest kit instead of the saved notes.
 - **Cause (from the project's notes):** a pattern keeps only its kit's number in the mod's project block, and kits were edited in place, shared and freed, so the kit a saved pattern pointed to could change or be reused after the save. Core also reported the reload before the stock's own checks, and 0.10 let go of the kits at once, so even a reload the stock refused ("Prj must be re-saved!") lost the pattern's kit.
 - **Fix:** 0.11.0 pins the kits of the last 8 saved pattern tracks (never edited in place: an edit makes a copy; the oldest pin goes with `PINS FULL`), cuts the kit limit from 10 to 8 to make room, and swaps the kits only once the pattern has been read back. A 0.10 project's ninth and tenth kit are dropped.
-- **Status:** fixed in 0.11.0, emulator only (test_reload, 7 checks); to be checked on the unit.
-- **Fix checked:** emulator
+- **Status:** fixed in 0.11.0; confirmed on the author's unit with 0.11.1 and 0.11.2 (2026-12-28)
+- **Fix checked:** unit
 - **Severity:** function
-- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {drum-mode-1126}
+- **Evidence:** `[hw]` (symptom) / `[emu]` (fix) {drum-mode-1126} {digitone-drum-mode-s0102}
 - **Rule:** A95
 - **Fact:** [devices/digitone.md](devices/digitone.md)
 
@@ -2266,10 +2269,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** after the first YES on a kit row neither the armed row's question nor the OS message popup appeared, so a LOAD or SAVE looked as if it had no confirmation.
 - **Cause:** the stock Menu does not repaint after a row's action, and the OS message popup (`0x400c347c`) is drawn behind an open menu.
 - **Fix:** 0.2.2 sets the view's dirty flag (`0x400ffe22`, view +0x38) when a row is armed, answered or cancelled and asks the next tick for one redraw; 0.2.4 asks in the OS's own ConfirmWindow (as CLEAR TRACK SOUND? does) instead. 0.2.3-0.2.5 not yet on a unit.
-- **Status:** fixed in 0.2.2 on the unit; later versions host and Unicorn tests only.
+- **Status:** fixed on the unit; 0.2.0 to 0.2.5 and 0.3.1 were tried there
 - **Fix checked:** unit
 - **Severity:** function
-- **Evidence:** `[hw]` {synfact-1126}
+- **Evidence:** `[hw]` {synfact-1126} {synfact-s0102}
 - **Rule:** A99
 - **Fact:** [devices/syntakt.md](devices/syntakt.md)
 
@@ -3191,10 +3194,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** BLKPYRAMD on one track ran with up to seven DJ EQs in the FX slots; the eighth stopped the sequencer while the UI kept running, and only a restart recovered. On the standalone BP image the same scene had only crackled on core 0 and been clean on core 1 (author, 2026-11-17).
 - **Cause (emulator cost model):** the sidechain compressor's always-on per-core work added about 45 modelled cycles a sample in V1.8BC; BP plus eight DJ EQs already sat at the edge, and those 45 cycles pushed both cores over (core 1 stops between 3,896 and 3,941, core 0 between 3,572 and 3,617 in KYOTI's model). The ColdFire frame was the same with 0, 7 or 8 DJ EQs. Why it now stops instead of crackling is not explained.
 - **Fix:** partial. Test image BC_SCIDLE3 (2026-12-08) skips the sidechain's per-core work while no compressor is keyed (the gated form renders bit for bit like the final in the emulator) and trims BP's voice by bit-exact changes. On the author's unit BP on core 1 then ran beside eight DJ EQs; on core 0 seven work and the eighth (or DARK in its place) still stops the sequencer. Once, after a core 0 stop that recovered without a power cycle, turning a compressor's KEY stopped it again; KYOTI reads this as the unit's state after the first overload (no DSP reset on recovery), not the gate, and asked for a repeat from a power cycle. Re-measured with BP's voice always rendering, core 0's edge sits near 3,780 modelled cycles, so a reliable fit needs a lighter voice (a "lite" voice with a 2x ladder is built, emulator only). The image is set aside as a candidate, not promoted.
-- **Status:** open (core 1 fixed in a test image; core 0 still stops)
-- **Fix checked:** open
+- **Status:** fixed with a lighter voice: on the unit it ran beside eight DJ EQs on either core (V1.9BC, 2026-12-11). The separate heavy studio voice still has a limit on core 0.
+- **Fix checked:** unit
 - **Severity:** crash
-- **Evidence:** `[hw]` (symptom, BC_SCIDLE3 result) / `[emu]` (cause, KYOTI's cost model) {kyoti-1208} {kyoti-1209}
+- **Evidence:** `[hw]` (symptom, BC_SCIDLE3 result) / `[emu]` (cause, KYOTI's cost model) {kyoti-1208} {kyoti-1209} {octatrack-kyoti-fw-s0102}
 - **Rule:** A65
 
 ### I320. A beat-repeat effect changed its pattern after STOP and PLAY, and its gate clicked (Modwerk Scat Johnson 0.1.1-0.1.2, Octatrack MKII)
@@ -3213,10 +3216,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** when all four Part slots of a bank held unsaved edits and a fifth Kit was played, KITS moved the edits into its edit pool; after the next project load or power-up that Kit came back as saved and the edits were gone.
 - **Cause:** the edit pool lived only in RAM; it was cleared at a project load and never written to the card, while the slots' own unsaved edits survive a load as stock's do.
 - **Fix:** the pool is written to `kitsedit.work` beside `kits.work` (16-byte header `KTED` with version, record size and CRC-32, then only the entries in use) when it changes and on SAVE PROJECT, with a `kitsedit.strd` copy for RELOAD; it is read back after an accepted `kits.work`. A file with another record size (a remix with MIDI SCENES and one without) is refused and only the pooled edits are lost. Emulator checks poolsave, poolboot and poolpower.
-- **Status:** fixed in source (not yet released; not stated on a unit)
+- **Status:** fixed in a release; a run on a unit is not stated
 - **Fix checked:** emulator
 - **Severity:** data-loss
-- **Evidence:** `[doc]` {octabam-1209}
+- **Evidence:** `[doc]` {octabam-1209} {octabam-s0102}
 - **Rule:** A95
 
 ### I322. Loud clicks on every track at a pattern change to another Part with module machines (Modwerk Octatrack base 0.8.5, Octatrack)
@@ -3235,10 +3238,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** (1) in a bank whose four Part slots KITS had lost track of, a pattern change loaded no Kit and played whatever the slots held, on every switch; clearing a Kit or reloading a bank from its file could bring a bank there. (2) A Kit saved on an older image (VERBERATION's knobs moved on 2026-11-29) could reach the engine with a page byte outside its parameter's range.
 - **Cause:** (1) KITS never overwrites a slot it cannot match to a Kit, so with all four slots unknown there was nowhere to load. (2) Stock's Part validator (`0x40002318`) clamps every page byte of a Part it loads, but KITS copied a Kit from its library into a slot without it; the clamped resident slot then no longer equalled the Kit, so it never counted as free either.
 - **Fix:** when no slot is free, KITS first recognises a slot that still holds a Kit byte for byte; failing that it saves one slot as a new Kit named `RESCUED` and loads the Kit asked for. Every Kit runs through stock's validator after the project load, and each Kit or edit-pool entry again before it is copied into a slot. Gates `verify_kits` adopt, rescue, clearfree and clamp.
-- **Status:** fixed in source (not yet released; not stated on a unit)
+- **Status:** fixed in a release; a run on a unit is not stated
 - **Fix checked:** emulator
 - **Severity:** function
-- **Evidence:** `[doc]` {octabam-1210}
+- **Evidence:** `[doc]` {octabam-1210} {octabam-s0102}
 - **Rule:** A60
 
 ### I324. Holding a track for solo silenced MAIN with MASTER TRACK on (Modwerk Track Solo 0.2.5, Octatrack)
@@ -3290,10 +3293,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with MSTR DRIVE on LONGHAND, a buzz on every sound, even with the master overdrive knob at 0.
 - **Cause:** v0.53 to v0.55 kept the drive's glide words past the end of the sample scratch, on the recorder's staged block; with audio on the inputs the glide started from that audio every block.
 - **Fix:** v0.56 gives the words their own place (`SM.MDRV`); the runner checks that a block with the stage full of audio equals one with it empty. LONGHAND itself is replaced by TAPE in v0.56.
+- **Update 2027-01-02:** the owner flashed v0.56 and reported the buzz gone. {dn2-rift-s0102}
 - **Status:** fixed in a release (v0.56, emulator-gated)
-- **Fix checked:** emulator
+- **Fix checked:** unit
 - **Severity:** audio
-- **Evidence:** `[hw]` (symptom) / `[doc]` (cause) {dn2-rift-1211}
+- **Evidence:** `[hw]` (symptom) / `[doc]` (cause) {dn2-rift-1211} {dn2-rift-s0102}
 - **Rule:** A142
 
 ### I329. A switch to another image stopped on the boot screen, and the next power-on refused it with HASH (octabam REMIX SWITCH, Octatrack)
@@ -3334,10 +3338,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** setting up a PERFORM macro (MODULATION SETUP) crashed the unit with an EXCEPTION screen; two reports.
 - **Cause:** unknown; not reproduced in the emulator with any machine.
 - **Fix:** none; v1.02 (2026-12-14) switches PERFORM off until the crash is found: its key combination does nothing of the mod's and macros change no sound, while saved macros are kept. {dn2mk2-1215}
-- **Status:** worked around
+- **Update 2027-01-02:** v1.14 switched PERFORM back on with its setup page hardened, and v1.15 fixed a crash path in it (I353). Whether that was the cause is not proven. {dn2mk2-s0102}
+- **Status:** PERFORM is back since v1.14; no confirmation from a unit
 - **Fix checked:** none
 - **Severity:** crash
-- **Evidence:** `[hw]` {dn2mk2-1214}
+- **Evidence:** `[hw]` {dn2mk2-1214} {dn2mk2-s0102}
 - **Rule:** C11
 
 ### I333. Two effect trials stalled the DSP and Undo did not bring it back (Modwerk Digitakt II development base)
@@ -3543,10 +3548,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** SAMPLING opened the stock Sampling page and the screen stayed black.
 - **Cause:** stock's Project constructor (`0x40044e28`) never writes Project+0xd4, the recorder state, and stock's buddy allocator never zeroes; stock only works because its boot gives the Project a block untouched since the power-on clear. The runtime's heap claims moved the Project onto a block stock's decompressor had freed dirty, so the state read `0x00520204` and the page draw (`0x40021de0`, states 0-4 only) drew nothing.
 - **Fix:** the runtime hooks operator new's exit (`0x4011e954`, offset `0x1ca`) and zeroes the requested size of every block once it claims memory.
+- **Update 2027-01-02:** on one Digitakt II the same package showed a black page without the hook and the RECORDER page with it. Nothing was recorded in that test. {digikit-s0102}
 - **Status:** fixed in source
-- **Fix checked:** emulator
+- **Fix checked:** unit
 - **Severity:** function
-- **Evidence:** `[emu]` {digikit-1220}
+- **Evidence:** `[emu]` {digikit-1220} {digikit-s0102}
 - **Rule:** C11
 
 ### I352. FASCIA was silent after flashing until the Digitone was powered off and on (RIFT v0.62 test builds, Digitone II)
@@ -3622,10 +3628,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** after a flash, an upload of about 250 KB of services and modules and a software restart, nothing answered over USB for at least 3 minutes; the sequencer picture stayed, keys did nothing and the output gave noise. A short power-off with USB still connected gave a black screen and noise; unplugged for 30 s, it started normally. Other restarts worked.
 - **Cause:** open. Four emulator scenarios did not reproduce it. The stock image has no watchdog, so any hang is permanent, and no stock software reset stops the codec, audio DMA, peer CPU, display, panel or USB first.
 - **Fix:** none yet.
+- **Update 2027-01-02:** two mitigations were added: a note that lets the next boot log whether the reset took effect, and a wait of up to 500 ms for the card before a reset. The cause is still open. {digikit-s0102}
 - **Status:** open
 - **Fix checked:** none
 - **Severity:** crash
-- **Evidence:** `[hw]` (symptom) {digikit-1224}
+- **Evidence:** `[hw]` (symptom) {digikit-1224} {digikit-s0102}
 - **Rule:** C11
 
 ### I359. An Octatrack froze at 100 % CPU with a large Modwerk set (Modwerk, Octatrack)
@@ -3751,11 +3758,12 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with DigiGlide on for one track, the bass and drums of other tracks lost notes; with it off the pattern was complete.
 - **Cause (from emulator counts, not timed on the unit):** the mod did its chord work on the audio frames that carry note-ons: up to 66,160 code bytes on such a frame. A frame that comes too late is dropped with the note-ons of every track.
 - **Fix:** image 28 works out a chord on the next frame without note-ons and reads one parameter per block; the worst note frame fell to 20,272. Image 30 also avoids frames with note-offs.
-- **Status:** fixed in the emulator; no unit result of the fix found in the log
-- **Fix checked:** emulator
+- **Update 2027-01-02:** with the fixed code on the unit (image 32) the author still lost sounds. Images 33 and 34, which spread the work further, were reported better; the manual still names running out of time as a limit. {digiglide-s0102}
+- **Status:** better on the unit, not closed
+- **Fix checked:** unit
 - **Note:** the emulator never drops a late frame, so all notes came through there. The frame budget is 667 microseconds; stock already uses about 64 % by the author's estimate.
 - **Severity:** audio
-- **Evidence:** `[hw]` (symptom) / `[emu]` (cost) / `[?]` (cause) {digiglide-1228}
+- **Evidence:** `[hw]` (symptom) / `[emu]` (cost) / `[?]` (cause) {digiglide-1228} {digiglide-s0102}
 - **Rule:** A34, A153
 - **Fact:** [devices/digitone-2.md](devices/digitone-2.md)
 
@@ -3800,11 +3808,12 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a STRATA note could cut the sound on every track, or leave a constant tone, until the unit was switched off and on.
 - **Cause:** a faulty instruction in STRATA's DSP code, per the project.
 - **Fix:** v0.62-t18 corrects the instruction, and every build is now checked for that fault.
+- **Update 2027-01-02:** the project now names the fault: a right shift beside a memory move was assembled without the sign of its count. The DSP refuses this form and the emulator does not check it. {dn2-rift-s0102}
 - **Status:** fixed in code
 - **Fix checked:** open
 - **Note:** the release notes say nobody has tried the fix on a real Digitone yet, and do not say whether the fault was seen on a unit or in the emulator.
 - **Severity:** audio
-- **Evidence:** `[?]` {dn2-rift-1229}
+- **Evidence:** `[?]` {dn2-rift-1229} {dn2-rift-s0102}
 - **Rule:** A154
 
 ### I379. One held key could play an unintended repeating sequence of pitches (DigiArp MIDI, Digitone mk1)
@@ -3819,7 +3828,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Rule:** A155
 
 ### I380. A new reverb stopped the DSP, raised alarms or crackled until its code left the cache blocks (Digiwerk, Digitone II)
-- **Unit:** Digitone II, OS 1.11, Digiwerk test builds DW09, RV02 to RV05, MS02 and MS04, 2026-12-27 to 29
+- **Unit:** Digitone II, OS 1.12, Digiwerk test builds DW09, RV02 to RV05, MS02 and MS04, 2026-12-27 to 29
 - **Seen:** DW09 gave no sound and the sequencer did not run; RV03 stopped with code 0x501 (an illegal instruction) read back over USB; other builds raised the alarm tone, and MS04 played for a while and then crackled all over.
 - **Cause:** the reverb's hand-written DSP loops lay in L1 blocks 1 and 2, which hold the data caches; the SHARC manual forbids code there while the caches are on, and an instruction can be lost behind a cache miss.
 - **Fix:** the loops moved to L2 (MS05 and later); a check in the project's tools now refuses code in those blocks. Digiwerk 0.7.0 ships the fixed reverb.
@@ -3827,7 +3836,7 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Fix checked:** unit
 - **Note:** the fixed reverb ran 421,712 blocks (281 s) on the unit with no sample different from the reference.
 - **Severity:** no-boot
-- **Evidence:** `[hw]` {dn2-cfw-1230}
+- **Evidence:** `[hw]` {dn2-cfw-1230} {dn2-cfw-s0102}
 - **Rule:** A156
 
 ### I381. A Digitone hung at boot once right after flashing (Drum Mode 0.12.0, Digitone mk1)
@@ -3846,10 +3855,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** with two of each added machine in a Part, the UI and sound got sluggish, timing drifted, it crackled and then crashed.
 - **Cause:** with MACHINES each client counts only its own kind, but the hooks allow two added machines over all kinds (MC_LIMIT = 2); that limit was not kept.
 - **Fix:** a per-Part limit that counts every added machine was asked for upstream (octabam#1641); not shipped yet.
-- **Status:** open
-- **Fix checked:** open
+- **Status:** fixed upstream (octabam#1652, merged 2027-01-01): on the MKI a third machine was refused in the list, in SRC SETUP and at TRACK PASTE
+- **Fix checked:** unit
 - **Severity:** crash
-- **Evidence:** `[hw]` {octatrack-kyoti-1230}
+- **Evidence:** `[hw]` {octatrack-kyoti-1230} {octatrack-kyoti-fw-s0102}
 - **Rule:** A158
 
 ### I383. One added `rts` crashed the Octatrack (Modwerk base test twin)
@@ -3983,10 +3992,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** MIDI TRACK set to CHROMATIC raised VEC 04 at `0x400bf10a`.
 - **Cause:** an eight-byte detour at `0x400449b8` replaced a push that a stock MIDI branch from `0x400449b6` enters at `0x400449be`; the detour's runtime replayed the push for audio, but the MIDI path bypassed it.
 - **Fix:** not stated in the note; reproduced under the project's emulator.
+- **Update 2027-01-02:** the fix is a six-byte jump over the audio load only, which leaves the shared push in place; a gate selects CHROMATIC for audio and MIDI on both models. {ot-mods-hteah-s0102}
 - **Status:** fixed in code
-- **Fix checked:** not-stated
+- **Fix checked:** emulator
 - **Severity:** crash
-- **Evidence:** `[hw]` {ot-mods-0101}
+- **Evidence:** `[hw]` {ot-mods-0101} {ot-mods-hteah-s0102}
 - **Rule:** A169
 
 ### I401. After the restart that follows an update, machines could start on old tables (dn2mk2, Digitone II)
@@ -4028,10 +4038,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a WAVE page pasted onto a FLEX track gave it WAVE's knob values, with no machine limit.
 - **Cause:** the stock SRC page copy (`0x40026314`) and store (`0x40027e4c`) never carried an added machine's mark, per the project's reading.
 - **Fix:** OCTABAM92; octabam v0.8.2 carries the fix.
+- **Update 2027-01-02:** the form merged upstream (octabam#1655) also resets AMP and LFO as for a new machine; its own test image was not flashed. {octatrack-kyoti-fw-s0102}
 - **Status:** fixed in a release
 - **Fix checked:** unit
 - **Severity:** function
-- **Evidence:** `[hw]` {kyoti-0102}
+- **Evidence:** `[hw]` {kyoti-0102} {octatrack-kyoti-fw-s0102}
 - **Rule:** A172
 
 ### I405. Switching from a sample machine to a native one left blank parameters (FrankenDN2 before V1.6, Digitone II)
@@ -4044,6 +4055,608 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Severity:** function
 - **Evidence:** `[hw]` {frankendn2-0102}
 - **Rule:** A173
+
+### I407. A module that was never written crashed the first flash of TX machines v4 (Analog Rytm MK1)
+- **Unit:** Analog Rytm MK1, hugz202's TX machines v4, 2026-10-11
+- **Seen:** exception screen, vector 11 at PC `0x003c0000`, with garbled names.
+- **Cause:** stub sections had no claim in the build's registry, so they were never written, while patches pointed into them. The check passed because nothing looked where a patch points.
+- **Fix:** the build refuses sections without a claim and patches that point into unwritten space.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {rytm-mk1-mods-hugz202-s0102}
+- **Rule:** A6
+
+### I408. The screen of an Analog Four froze once with the Sidecar attached
+- **Unit:** Analog Four MKII, OS 1.56, Sidecar 0.4.0's A4 mod
+- **Seen:** audio and sequencer went on, the screen and keys stopped; ten tries did not bring it back.
+- **Cause:** unknown.
+- **Fix:** none; a power cycle clears it.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {sidecar-expander-s0102}
+
+### I409. A Sidecar restarted after about a hundred USB disconnects
+- **Unit:** Raspberry Pi 5 and 4 with an Analog Rytm, Sidecar before 0.6.0
+- **Seen:** the Pi restarted after about 70 to 135 disconnects of the Rytm on a Pi 5.
+- **Cause:** not stated in the release notes we read.
+- **Fix:** 0.6.0; checked with 1,200 automatic disconnects and cables pulled by hand.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {sidecar-expander-s0102}
+
+### I410. Screen and keys stopped while the delay played on (DELAY+, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, DELAY+ up to 0.23, user reports
+- **Seen:** with a lot running, screen and keys stopped for good while the delay kept sounding.
+- **Cause:** per the author, the audio render took all of the CPU, so the UI task never ran.
+- **Fix:** 0.24 cut the cost; 0.27 drops AGE and RESO when the UI tick stops.
+- **Status:** fixed in code; a check on a unit is not stated
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[doc]` {delayplus-dt-s0102}
+- **Rule:** A34
+
+### I411. A mono synth overran the stack of whatever task it interrupted (Digi Mono, Digitakt mk1)
+- **Unit:** Digitakt mk1, Digi Mono with MACRO, builds up to 0.20
+- **Seen:** random crashes: exception vector 4 at `0x00080000`, a dark screen with a held tone, or a freeze.
+- **Cause:** the audio render is a level-5 interrupt and runs on the interrupted task's stack. One engine needed about 1.9 KB.
+- **Fix:** 0.21 gives the render 4 KB of its own; 1.0 then played without a freeze on a unit.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {digi1-mods-s0102}
+- **Rule:** A174
+
+### I412. A long label froze the Digitakt when a knob was turned (Digi CMI, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, Digi CMI before 0.11 on machine-pages
+- **Seen:** the unit froze at the turn of a knob; the emulator showed nothing.
+- **Cause:** a label of 20 characters overran machine-pages' 16-byte pop-up buffer.
+- **Fix:** 0.11 keeps these labels to 15 characters.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {digicmi-s0102}
+
+### I413. A GRAIN track came back with the wrong sample after the power was cut (diginular, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.54, diginular before 0.9.0 on machine-pages 1.2
+- **Seen:** wrong sample and wrong knob values after the next start.
+- **Cause:** stock writes knob turns straight into the power-off copy at its own offsets, which breaks the packed record machine-pages keeps there. Other machines with extra values may have the same fault.
+- **Fix:** 0.9.0 packs the record again on every tick.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {diginular-s0102}
+
+### I414. Two granular tracks froze the Digitakt mk1 (diginular 0.1.0)
+- **Unit:** Digitakt mk1, OS 1.54, diginular 0.1.0
+- **Seen:** two tracks took the CPU to 100 % and the UI froze, STOP included.
+- **Cause:** the render had no limit.
+- **Fix:** 0.2.0 gives the render a time budget, measured with a DMA timer.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {diginular-s0102}
+- **Rule:** A34
+
+### I415. An audio analysis in the UI task froze the screen (digirta test build, Digitakt mk1)
+- **Unit:** Digitakt mk1, OS 1.53, digirta test build R001
+- **Seen:** the UI froze.
+- **Cause:** a filter bank ran on every sample in the UI task, which only gets the time the audio render leaves.
+- **Fix:** the analysis now looks at short excerpts.
+- **Status:** fixed in code
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {digirta-s0102}
+- **Rule:** A34
+
+### I416. Dense LFO movement froze a Digitakt that plays a Raspberry Pi voice (digitakt-sidecar-pi)
+- **Unit:** Digitakt mk1, OS 1.54 patched, with a Pi 4B
+- **Seen:** the unit stopped answering, all its counters at once. With the LFO's destination on NONE it runs on.
+- **Cause:** open; the trigger is the USB traffic sent for every change.
+- **Fix:** one fix was flashed and did not help.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {digitakt-sidecar-pi-s0102}
+
+### I417. A malformed +Drive write took the Analog Four's SysEx down (digi-roll-studio probes)
+- **Unit:** Analog Four MKI, 2026-08-29
+- **Seen:** after a write request (`0x58`) it could not read, the unit answered no SysEx at all, not even the device request. It took four power cycles over the tests.
+- **Cause:** the unit's SysEx API does not survive a body it cannot parse.
+- **Fix:** use the layout Transfer sends: file handle, offset, CRC and length before the data.
+- **Status:** understood; a power cycle brings the unit back
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {digi-roll-studio-s0102}
+
+### I418. One lost take made every project save fail (Sketchbook, Digitakt II)
+- **Unit:** Digitakt II, OS 1.16, a Flex recorder build of dt2-machine-lab
+- **Seen:** QUICK SAVE and SAVE PROJECT AS ended with ERROR.
+- **Cause:** the project pointed at a take in RAM that was gone after a restart, and stock aborts the whole save.
+- **Fix:** such references are kept as missing samples; SAVE PROJECT AS then worked on the unit (2026-10-19).
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {dt2-machine-lab-s0102}
+
+### I419. A recorder refused to arm because its checks described one emulator run (Sketchbook, Digitakt II)
+- **Unit:** Digitakt II, OS 1.16
+- **Seen:** the recorder refused to start, with REF CLOCK 0.
+- **Cause:** its checks wanted both transport flags at 1 and compared twelve pattern bytes with one emulator project.
+- **Fix:** it uses stock's own play test and checks only master length, mode and scale.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {dt2-machine-lab-s0102}
+
+### I420. Drum Mode was off after a power cycle although it had been saved (Digitone mk1)
+- **Unit:** Digitone mk1, OS 1.44, Drum Mode 0.11.0
+- **Seen:** after power-on Drum Mode was off and its notes were the defaults.
+- **Cause:** the unit starts from a copy of the project written at power-off, and the mod's data never reached that copy.
+- **Fix:** 0.11.1 writes into the copy too.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {digitone-drum-mode-s0102}
+
+### I421. A write during the boot report wiped the remembered firmware (Multitone kit before 1.3.0)
+- **Unit:** Digitone II, OS 1.12
+- **Seen:** the +Drive root held zeros and the picked firmware was forgotten.
+- **Cause:** the boot report and the SysEx receiver shared one sector buffer.
+- **Fix:** 1.3.0; repeated in the emulator first.
+- **Status:** fixed in a release
+- **Fix checked:** emulator
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {multitone-s0102}
+
+### I422. Multitone hung at power-on when the buttons answered late (Digitone II)
+- **Unit:** Digitone II, OS 1.12, Multitone 1.3.0 and older
+- **Seen:** Multitone did not load and the unit hung; off and on again helped.
+- **Cause:** the panel did not answer in time.
+- **Fix:** 1.3.1 loads anyway.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** no-boot
+- **Evidence:** `[doc]` {multitone-s0102}
+
+### I423. Insert effects appeared in a project that never had them (DN2 WISHES)
+- **Unit:** Digitone II, OS 1.12, builds before 2026-12-05
+- **Seen:** effects came back after restarts on a clean project.
+- **Cause:** the mod loaded its own working copy at every power-on, whichever project stock restored.
+- **Fix:** each record names its project and is loaded only for it.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** function
+- **Evidence:** `[hw]` {dn2-wishes-s0102}
+
+### I424. A first start with one mod erased another mod's data on the +Drive (DN2 WISHES, dn2mk2)
+- **Unit:** Digitone II, OS 1.12, WISHES 2.0.1 and older on a +Drive used with dn2mk2
+- **Seen:** every dn2mk2 project lost its microtuning and the sample lists of banks B to D.
+- **Cause:** not stated in the text we read.
+- **Fix:** 2.1.0; what an older build erased is lost.
+- **Status:** fixed in code
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {dn2-wishes-s0102}
+- **Rule:** A175
+
+### I425. RIFT could record over samples that dn2mk2 had stored (Digitone II)
+- **Unit:** Digitone II, OS 1.11, RIFT before v0.62-t17 on a +Drive shared with dn2mk2
+- **Seen:** possible loss of samples when a unit moves between the two mods; no case is named.
+- **Cause:** RIFT did not see banks B, C and D, nor the second half of a stereo sample.
+- **Fix:** t17 finds these banks at power-on and leaves them alone.
+- **Status:** fixed in a test build
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {dn2-rift-s0102}
+- **Rule:** A175
+
+### I426. Every knob turn on a held trig dropped the screen back (FrankenDN2 V1.1 to V1.3)
+- **Unit:** Digitone II, OS 1.11
+- **Seen:** with a trig held for a parameter lock, each encoder move brought the normal display back. The locks were still recorded.
+- **Cause:** a fix of the mod cleared the busy byte at owner +0x268, which stock uses to decide whether to show the locked value.
+- **Fix:** V1.4 takes that fix back.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {frankendn2-s0102}
+
+### I427. A guard against late frames silenced a track (LFO4 1.0.5, Digitone II)
+- **Unit:** Digitone II, OS 1.11, a tester's unit
+- **Seen:** one track fell silent in a busy fast pattern while the others played.
+- **Cause:** the guard held back a late frame to the DSP and carried over only the note-on and note-off masks; the rest of the frame was lost.
+- **Fix:** 1.0.7 removes the guard; the same build without it was clean.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {dn2-firmware-explore-s0102}
+
+### I428. The track wheel lagged after a busy pattern (Kitbasher private build, Machinedrum)
+- **Unit:** Machinedrum, private build on X.14
+- **Seen:** the track wheel and the display lagged.
+- **Cause:** a wrapper in flash sat in front of a routine called about 20,000 times a second.
+- **Fix:** after the first call the real target is written back into the call sites.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {kitbasher-s0102}
+- **Rule:** D16
+
+### I429. A sample player was silent because its pitch knob was second (SMP-PL, Machinedrum)
+- **Unit:** Machinedrum MKII, MDX X.20, a user machine
+- **Seen:** no sound on the unit.
+- **Cause:** the pitch parameter was second and read at the trig.
+- **Fix:** pitch first, read in RENDER.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {machinedrum-usr-drelva-s0102}
+
+### I430. One wrong mute-group byte stalled the Machinedrum for seconds (Machinedrum kit)
+- **Unit:** Machinedrum, a build based on X.13
+- **Seen:** incoming notes were not served for seconds at a time.
+- **Cause:** a mute-group byte of 0x74 made each trig of its track damage another track's DSP counter (stock does not check it, see the Machinedrum section of STOCK-BUGS).
+- **Fix:** all 32 group bytes set to none with the per-track commands.
+- **Status:** understood
+- **Fix checked:** unit
+- **Severity:** function
+- **Evidence:** `[hw]` {machinedrum-kit-s0102}
+
+### I431. Changing pattern during play could crash a Model:Cycles (Techno Edition before v1.22)
+- **Unit:** Model:Cycles, OS 1.13, user photos
+- **Seen:** an EXCEPTION screen on a change of pattern, kit or project.
+- **Cause:** the code of an added machine that still played was swapped out of fast memory.
+- **Fix:** v1.22 leaves a playing machine in place and reloads the code after every swap.
+- **Status:** fixed in code
+- **Fix checked:** emulator
+- **Severity:** crash
+- **Evidence:** `[hw]` {modded-cycles-techno-s0102}
+
+### I432. Model:Cycles builds hung at the start once the payload grew (Motor:Cycles)
+- **Unit:** Model:Cycles, OS 1.13
+- **Seen:** the start screen stayed.
+- **Cause:** the boot payload with its trampoline reached past about `0x401d0000` in the image. Bytes there that nothing reads did no harm.
+- **Fix:** keep the payload below that address.
+- **Status:** understood
+- **Fix checked:** unit
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {motorcycles-s0102}
+
+### I433. Old projects switched a distortion on and the USB sound dropped (Motor:Cycles before RC11)
+- **Unit:** Model:Cycles, OS 1.13
+- **Seen:** distortion came on by itself, overloaded the audio and the USB connection dropped.
+- **Cause:** the mod kept settings in spare bytes of the sound, and older projects held random values there.
+- **Fix:** RC11.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** audio
+- **Evidence:** `[doc]` {motorcycles-s0102}
+
+### I434. Moving screen code made the audio stutter (Motor:Cycles)
+- **Unit:** Model:Cycles, OS 1.13
+- **Seen:** playback stuttered on the unit.
+- **Cause:** moving the UI code shifted the audio routines to other addresses.
+- **Fix:** the release was withdrawn and rebuilt with the audio code where it was.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {motorcycles-s0102}
+
+### I435. A build that was faster in the emulator was slower on the unit (SuperModel 2.73 and 2.74)
+- **Unit:** Model:Cycles, OS 1.13, private builds
+- **Seen:** clicks and slowdowns, worse than before.
+- **Cause:** not known; the emulator had called the builds sample-exact and lighter.
+- **Fix:** rejected.
+- **Status:** open
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {supermodel-edition-s0102}
+- **Rule:** A167
+
+### I436. A mod's own USB DISK MODE damaged a CF card (octemu USB audio, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** the PRESETS folder and Sets came back as entries of zero bytes.
+- **Cause:** the mod called stock's attach routine while the unit still had the card mounted. Stock unmounts first.
+- **Fix:** unmount the card before the attach.
+- **Status:** understood
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {octemu-s0102}
+- **Rule:** A176
+
+### I437. Loaded samples overwrote mod code in the FLEX heap (octemu USB audio, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** vector 4 in the frame interrupt after a project change.
+- **Cause:** the code sat at the bottom of the FLEX sample heap. Changing the start constants is not enough, because the heap is set up before.
+- **Fix:** move the heap's base cursor up.
+- **Status:** understood
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {octemu-s0102}
+- **Rule:** A43
+
+### I438. Switching on a USB input endpoint crashed an Octatrack twice (octemu USB audio)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** two crashes on a real unit.
+- **Cause:** the endpoint's queue head was not cleared, so the controller followed the garbage left there at power-on.
+- **Fix:** clear the queue head first.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {octemu-s0102}
+- **Rule:** A177
+
+### I439. A wait or a second heavy insert wedged the Octatrack (DISTORX)
+- **Unit:** Octatrack MKI, OS 1.40C
+- **Seen:** the unit stood still until a power cycle.
+- **Cause:** the insert moved too far in core 1's frame: waits of 10 and 12 steps of 256 cycles were too long.
+- **Fix:** 8 steps were enough to cure the noise the wait was for (next incident).
+- **Status:** understood
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {acidtrack-modules-s0102}
+
+### I440. Bursts of junk on track 1 with a sample playing (DISTORX, Octatrack)
+- **Unit:** Octatrack MKI, OS 1.40C
+- **Seen:** short blocks of 16 wrong samples, on T1 only.
+- **Cause:** inferred: an insert that ends late in core 1's frame copies its block while the main CPU reads T1 back.
+- **Fix:** a lighter insert.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {acidtrack-modules-s0102}
+
+### I441. A grown code stub froze the logo screen (OCTAMAX, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** the unit stayed on the logo although every test of the single stubs had passed.
+- **Cause:** one stub grew and a detour typed in by hand still jumped to the old address.
+- **Fix:** targets come from the symbol table and are checked in the finished image.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** no-boot
+- **Evidence:** `[hw]` {octamax-s0102}
+- **Rule:** A6
+
+### I442. A return address kept in one global slot crashed the unit (OCTAMAX, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** vector 0B while a scene key was held and a track level turned.
+- **Cause:** the hook was entered a second time before the first had returned, and the saved address was overwritten.
+- **Fix:** not stated; such a hook must save its return address per call.
+- **Status:** understood
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {octamax-s0102}
+
+### I443. Filters ran away on the unit when the low cut came in (MOCKTRON, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** the DSP master stage ran away; neither emulator showed it.
+- **Cause:** direct-form biquads did not stay stable on the chip.
+- **Fix:** one-pole filters with 48-bit state.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {octatrack-mocktron-s0102}
+- **Rule:** A178
+
+### I444. A low cut under 85 Hz silenced the Octatrack (MOCKTRON)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** silence on the unit, sound in both emulators.
+- **Cause:** a filter coefficient below 2^-7.
+- **Fix:** the coefficient is sent 32 times larger and scaled back on the DSP.
+- **Status:** fixed
+- **Fix checked:** unit
+- **Severity:** audio
+- **Evidence:** `[hw]` {octatrack-mocktron-s0102}
+- **Rule:** A178
+
+### I445. Parameter locks landed in the wrong place (OCTASEQ builds 34 to 36, Octatrack)
+- **Unit:** Octatrack, OS 1.40C; whether it was seen on a unit is not stated
+- **Seen:** every lock on a held trig went into the step before, or into the trig masks and track settings.
+- **Cause:** a guard added to the lock writer used the offset 0x3b in place of 0x59.
+- **Fix:** build 37.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {octatrack-octaseq-s0102}
+
+### I446. A crash while editing a filter with two CPU supersaws (radiohagen modules, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C
+- **Seen:** an exception screen.
+- **Cause:** not found; the emulator does not repeat it.
+- **Fix:** none.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {octatrack-modules-radiohagen-s0102}
+
+### I447. A silent hang after 5 to 20 minutes (TrackPatterns 0.1.0, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, two test images
+- **Seen:** the unit hung on the main screen with a pattern chosen per track.
+- **Cause:** not found; an image without the trig lights was made to narrow it down.
+- **Fix:** none.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {trackpatterns-s0102}
+
+### I448. Four-in, four-out USB audio kept restarting on a Mac (octabam usb-io test build, Octatrack MKI)
+- **Unit:** Octatrack MKI with macOS
+- **Seen:** the Mac stopped and started the device hundreds of times and the sound was chopped; the stream ran at about half speed.
+- **Cause:** not established.
+- **Fix:** none stated.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** audio
+- **Evidence:** `[hw]` {octalab-s0102}
+
+### I449. A patcher's history names a bricked Octatrack (midisc 1.40MIDISC8.2)
+- **Unit:** Octatrack, OS 1.40C; only a commit message tells it
+- **Seen:** "hardware brick" with the build that sent CHAN T1-T8 elsewhere. How the unit was brought back is not stated.
+- **Cause:** not stated.
+- **Fix:** the route was switched off and the page later went back to 8.1.
+- **Status:** withdrawn
+- **Fix checked:** not-stated
+- **Severity:** no-boot
+- **Evidence:** `[doc]` {midisc-patcher-s0102}
+
+### I450. A take could be replaced by a sample that was still loading (dn2mk2 up to v1.20-t1, Digitone II)
+- **Unit:** Digitone II, OS 1.11; a case on a unit is not named
+- **Seen:** a recording saved while LOAD TO PROJECT was copying could be lost, and the screen still said SAVED.
+- **Cause:** both used the same slot.
+- **Fix:** v1.21-t1 never lets them share one.
+- **Status:** fixed in a test build
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {dn2mk2-s0102}
+
+### I451. CONTROL ALL from a mod's page changed the wrong knobs on other tracks (dn2mk2, RIFT; Digitone II)
+- **Unit:** Digitone II, OS 1.11, dn2mk2 up to v1.17-t1, RIFT up to v0.62-t13
+- **Seen:** holding TRK and turning a knob set odd values on tracks with another machine, FM Tone tracks could show ERR on RATIO B, and the saved project kept it.
+- **Cause:** the page's slot numbers mean something else on a track with another machine.
+- **Fix:** dn2mk2 v1.19-t1 and RIFT t16 follow each track's own machine; RIFT also resets the spoiled values on load.
+- **Status:** fixed in test builds
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {dn2mk2-s0102} {dn2-rift-s0102}
+- **Rule:** A179
+
+### I452. A new stereo file played in mono until a restart (dn2mk2 v1.17-t1, Digitone II)
+- **Unit:** Digitone II, OS 1.11, a tester's unit
+- **Seen:** one file in mono.
+- **Cause:** not found.
+- **Fix:** none.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** audio
+- **Evidence:** `[doc]` {dn2mk2-s0102}
+
+### I453. Some spoken consonants never reached their vowel (dn2mk2 before v1.16, Digitone II)
+- **Unit:** Digitone II, OS 1.11
+- **Seen:** some VO-6 notes stayed silent.
+- **Cause:** voices were switched off after 32 silent blocks, and these sounds start 41 to 68 blocks after the strike.
+- **Fix:** 128 blocks for a note that has not been heard yet.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** audio
+- **Evidence:** `[doc]` {dn2mk2-s0102}
+
+### I454. An encoder turn on an empty FX page crashed the unit (first KYOTI image, Octatrack MKI)
+- **Unit:** Octatrack MKI, OS 1.40C, KYOTI V1.0
+- **Seen:** crash on an FX page set to NONE, and on the PLAYBACK or LFO page of the master track.
+- **Cause:** code and data lay in the tail of a stock page description that the page drawing reads.
+- **Fix:** V1.1 was flashed and no longer crashed.
+- **Status:** fixed in a release
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {octatrack-kyoti-fw-s0102}
+- **Rule:** A43
+
+### I455. Two measuring builds crashed about 35 seconds into a USB take (KYOTI, Octatrack)
+- **Unit:** Octatrack, OS 1.40C, Modwerk base, 303 voice with timing probes
+- **Seen:** the stock UI tick task went on at a wrong address.
+- **Cause:** suspected, not proven: too little stack, because the frame interrupt runs on the interrupted task's stack.
+- **Fix:** none stated.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {octatrack-kyoti-fw-s0102}
+- **Rule:** A174
+
+### I456. A module loader that held interrupts off stopped the DSPs (Modwerk, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk base
+- **Seen:** about one install in ten stopped the DSPs.
+- **Cause:** the loader held the frame interrupt (level 5) off for up to 760 Âµs. Holds of 100 to 200 Âµs did no harm, 300 Âµs stopped the frames.
+- **Fix:** keep each hold under about 200 Âµs.
+- **Status:** understood
+- **Fix checked:** unit
+- **Severity:** crash
+- **Evidence:** `[hw]` {modwerk-s0102}
+- **Rule:** A180
+
+### I457. The unit ran a removed module's code (Modwerk, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C, Modwerk base
+- **Seen:** a crash some time after a machine module was removed.
+- **Cause:** stock copies a track's renderer from the type table (`0x400d6434`) into per-track slots (`0x400d61f0`, then `0x400d61d0`); putting the table back leaves the slots on freed code.
+- **Fix:** clear the slots as well.
+- **Status:** understood
+- **Fix checked:** not-stated
+- **Severity:** crash
+- **Evidence:** `[hw]` {modwerk-s0102}
+
+### I458. Leaving USB DISK MODE on the unit while a Mac held the card froze it (Modwerk Songbook, octabam-bus; Octatrack)
+- **Unit:** Octatrack, OS 1.40C; an MKI with Modwerk base 0.8.5, and twice a unit with octabam-bus
+- **Seen:** the whole unit froze, on the MKI at the next card access.
+- **Cause:** on the MKI stock's mass-storage reply waited for the host (PC `0x4001d078`); for octabam the cause is open.
+- **Fix:** eject the card on the computer first, then leave DISK MODE.
+- **Status:** open; the way round is known
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {modwerk-s0102} {octabam-s0102}
+- **Rule:** A181
+
+### I459. Changing the buffer size in the DAW froze the Octatrack (octabam USB audio)
+- **Unit:** Octatrack MKI, OS 1.40C, octabam
+- **Seen:** USB stopped answering and the unit stood still until a power cycle.
+- **Cause:** open; the host sent two interface changes 40 ms apart while the unit was its open input.
+- **Fix:** do not change buffer size or sample rate while the unit is the open input.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {octabam-s0102}
+
+### I460. The DSP stopped with USB audio, MIDI clock and a program change together (octabam CX OSC, Octatrack MKII)
+- **Unit:** Octatrack MKII, OS 1.40C
+- **Seen:** the DSP's frame loop stopped.
+- **Cause:** too much work in the frame, as the project reads it.
+- **Fix:** the module was made lighter and is back in the releases; the recipe that showed the fault was not run again.
+- **Status:** fixed in code
+- **Fix checked:** open
+- **Severity:** crash
+- **Evidence:** `[hw]` {octabam-s0102}
+
+### I461. Knob turns on a step with a sample lock were stored as hidden locks (octabam PLOCKS P2, Octatrack)
+- **Unit:** Octatrack, OS 1.40C; a case on a unit is not named
+- **Seen:** stray locks on page 2.
+- **Cause:** the sample-lock pop-up was taken for the FX SETUP window.
+- **Fix:** fixed; clear the locks of steps locked before.
+- **Status:** fixed in a release
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[doc]` {octabam-s0102}
+
+### I462. A burst of mixed-up samples soon after a USB stream opens (octabam USB audio, Octatrack)
+- **Unit:** Octatrack, OS 1.40C
+- **Seen:** most streams have one burst 0.5 to 1.5 s after the start and are clean after it.
+- **Cause:** open.
+- **Fix:** drop the first two seconds of a take, or keep the stream open.
+- **Status:** open
+- **Fix checked:** open
+- **Severity:** audio
+- **Evidence:** `[hw]` {octabam-s0102}
+
+### I463. 128-step tracks were saved as their first half twice over (Synfact prototypes, Syntakt)
+- **Unit:** Syntakt, OS 1.42
+- **Seen:** steps 65 to 128 were written as steps 1 to 64.
+- **Cause:** every save runs all 128 patterns through a routine (`0x400ae3b0`) that calls the encoder by a call of its own, past the calls the mod watched.
+- **Fix:** prototype 0.21.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {synfact-s0102}
+- **Rule:** A182
+
+### I464. The screen swapped a track's halves in the middle of a save (Synfact prototypes, Syntakt)
+- **Unit:** Syntakt, OS 1.42
+- **Seen:** parameter locks of both halves were mixed in the saved file.
+- **Cause:** the save runs in the project manager's task, not in the UI task.
+- **Fix:** prototype 0.23 swaps only under the state lock and never during a guarded call.
+- **Status:** fixed
+- **Fix checked:** not-stated
+- **Severity:** data-loss
+- **Evidence:** `[hw]` {synfact-s0102}
+- **Rule:** A182
 
 ## E. Emulator or toolchain disagreed with the unit
 
@@ -4173,10 +4786,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** right after boot the unit stopped with an illegal-instruction exception.
 - **Cause (per the 2.6.1 note):** two new routines were placed in `.bss` instead of the code section, so the unit jumped into zero-filled memory. The emulator executed the zeros as no-ops and booted.
 - **Fix:** the routines are code again in 2.6.1. The README says not to flash a 2.4, 2.5 or 2.6 build; Digi2MacroOSC and Digi2ElixirPotionsDRUM still name core 2.4.
+- **Update 2027-01-02:** both mods have since moved to core-dt2 1.3 with machines-dt2. {digi2digiseq-s0102}
 - **Status:** fixed in 2.6.1.
-- **Fix checked:** not-stated
+- **Fix checked:** unit
 - **Severity:** no-boot
-- **Evidence:** `[hw]` {digi2core}
+- **Evidence:** `[hw]` {digi2core} {digi2digiseq-s0102}
 - **Rule:** A42, C10
 - **Fact:** [AGENT-RULES.md](AGENT-RULES.md)
 
@@ -4185,10 +4799,10 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** on testers' units BOUNCE recorded nothing, or recorded and never played back.
 - **Cause:** unknown. The gate never ran the ColdFire and the DSP together. Per the v0.48 notes the recorder trigs fired and takes were made, but the track never played its buffer.
 - **Fix:** BOUNCE removed from the menu in v0.47 and its code removed in v0.48 (old projects load, the track silent). v0.48 adds a coupled emulator that runs both processors one audio block at a time (faithful in order and content, not in timing margins) and the first gate step on it; FLEX, the replacement, is to be tested from recording to playback on it.
-- **Status:** open (FLEX not built yet, 2026-11-11).
+- **Status:** BOUNCE removed; its replacement FLEX shipped in v0.49 (2026-11-11). Why BOUNCE failed is unknown.
 - **Fix checked:** open
 - **Severity:** function
-- **Evidence:** `[hw]` {dn2mk2-v046} {dn2mk2-v047} {dn2mk2-v048}
+- **Evidence:** `[hw]` {dn2mk2-v046} {dn2mk2-v047} {dn2mk2-v048} {dn2mk2-s0102}
 - **Rule:** C4, C2
 - **Fact:** [devices/digitone-2-internals.md](devices/digitone-2-internals.md#dn2mk2-findings-v045-v048-os-111-2026-11-11)
 
@@ -4555,10 +5169,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Cause:** `core/dsp-link` wrote diagnostic words into bytes `+0x44` to `+0x4b` of the slot rows 1 to 16 in every block: 32 words between 45 and 361 of the reply, which are audio (rule A26). A comment in its source took these bytes for unread. It is the same mistake as in [I394](#i394-a-constant-tone-at-15-khz-in-the-usb-sound-private-test-build-digitakt-ii), where words 672 to 676 were written: words 674 and 675 there are the same two places of a row, in row 31.
 - **Second fault, same source:** on the Digitakt II the image also wrote reply word 2 in every block (since 2026-12-16), which is stock's preview position, so the cursor stood still in the sampler's trim screen.
 - **Fix:** only two bytes, `+0x1a` and `+0x1b`, are still written in every block; all other values go out only while asked for, in the lowest byte of samples (at most -90 dBFS). The fix is in the flashed core: a unit with an older digikit image needs a new flash.
+- **Update 2027-01-02:** DigiDuo, built on digikit, had DSP diagnostics in the Overbridge audio too and moved them out in 0.1.4 (emulator). {digiduo-s0102}
 - **Status:** fixed in code; the buzz was never reported from a unit
 - **Fix checked:** emulator
 - **Severity:** none
-- **Evidence:** `[emu]` {digikit-f257}
+- **Evidence:** `[emu]` {digikit-f257} {digiduo-s0102}
 - **Rule:** A26
 - **Fact:** [devices/digitakt-2-sharc-measured.md](devices/digitakt-2-sharc-measured.md)
 
@@ -4593,10 +5208,11 @@ Groups: [S. Stock firmware bugs and limits](#s-stock-firmware-bugs-and-limits) Â
 - **Seen:** a build hung on the logo; stock 1.44 restored over the startup menu and DIN.
 - **Cause:** the build.
 - **Fix:** startup menu; not EMPTY RESET or FACTORY RESET.
+- **Update 2027-01-02:** likely cause: five `MOVE.L #imm,abs.L` stores in the early copier and ready flag. ColdFire excludes this form and the emulator takes it (rule A42). Not proven, no fault address was captured. {digitone-arp-mod-s0102}
 - **Status:** recovered.
 - **Fix checked:** none
 - **Severity:** no-boot
-- **Evidence:** `[hw]` {dn1-arpmod-e04}
+- **Evidence:** `[hw]` {dn1-arpmod-e04} {digitone-arp-mod-s0102}
 - **Rule:** A2, A36
 - **Fact:** [common/recovery.md](common/recovery.md)
 

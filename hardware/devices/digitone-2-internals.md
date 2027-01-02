@@ -134,7 +134,7 @@ The older files in that project's archive came from an archive.org item and pass
 - The emulator drops keys for modded files because digikit identifies the panel layout by SHA-256; plain Unicorn gets EMAC fractional mode wrong. `[doc]` {dn2-cfw-handoff}
 
 ## Known unknowns recorded by the authors
-- dn2-cfw: Overbridge shows "incompatible OS version" with its builds (open as of 2026-10-22); Space Echo merged with the 3-band compressor stopped the DSP on the unit (parked); whether a project saved on a grown parameter table loads on stock is untested. `[hw]` {dn2-cfw-roadmap}
+- dn2-cfw: Overbridge shows "incompatible OS version" with its builds (open as of 2026-10-22); Space Echo merged with the 3-band compressor stopped the DSP on the unit (parked); whether a project saved on a grown parameter table loads on stock is untested. `[hw]` {dn2-cfw-roadmap} Update 2027-01-02: the Overbridge refusal was fixed on 2026-10-22 and seen working on the unit. `[hw]` {dn2-cfw-s0102}
 - digikit: real-time DSP audio in the emulator is **[O]**; the DT2 "Rung C" halt was later traced to same-DAG stores the ISA excludes (finding 49, a build without them played on a unit; rule A33). `[doc]` {digikit-findings}
 - DigiRust (Digitone II OS 1.12, MIT): browser patcher in a worker plus a macOS app (ad-hoc signed, needs APFS/HFS+ for hard links); generators for Patch, Kit, Pattern and Phrase with defaults Density 30 % and Brutality 35 %, "Control All" macros, a live drone latch and Perform Kit restoration; output `Digitone_II_OS1.12_DigiRust.syx`; the developer reports it runs on a real unit without issues, "not a safety guarantee". `[doc]` {digirust-readme} {digirust-features}
 
@@ -273,7 +273,7 @@ dnfw's own mod allocations above BSS: LFO4 tick state `0x46700000` (12,288 B), b
 - **Click on a rank switch:** CELESTE switched its rank in and out at once and clicked (a tester, CELST 0 <-> 2); v0.5 fades it over 8 blocks. `[hw]` (tester) / `[emu]` (fix)
 
 ## SYN page draw method (TERRAIN v63e, OS 1.12, 2026-11-16) {terrain-dn2-1117}
-- **The stock SYN pages draw through one vtable slot:** TERRAIN's page module (pagine 3.15.0) writes its own draw routine into the SYN page vtable at +8 (the module's comment gives `0x40018118` on OS 1.12 for that slot's draw; the write goes through the anchor `em.syn.vtable`, so check which of the two the address names), so its animated MOD GRAPHICS also run on the stock machines' SYN pages. `[doc]`
+- **The stock SYN pages draw through one vtable slot:** TERRAIN's page module (pagine 3.15.0) writes its own draw routine into the SYN page vtable at +8 (the module's comment gives `0x40018118` on OS 1.12 for that slot's draw; the write goes through the anchor `em.syn.vtable`, so check which of the two the address names), so its animated MOD GRAPHICS also run on the stock machines' SYN pages. `[doc]` Update 2027-01-02: the module's comment settles it: `0x40018118` is the stock SYN draw routine, and the vtable (`0x401d49a8` on 1.11) points to it at +8. `[doc]` {terrain-dn2-s0102}
 
 ## digikit findings 147-149 on DN2 1.12 (static, 2026-11-18) {digikit-1119}
 - **Play state:** u32 words `0x42c5b918` and `0x42c5b994` (0 stopped, 1 playing, 2 paused), ORed by the firmware's test at `0x400d86c0`. `[doc]`

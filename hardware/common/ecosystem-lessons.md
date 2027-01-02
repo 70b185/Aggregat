@@ -41,3 +41,6 @@ Modwerk badges every module with its hardware test status (31 modules across thr
 
 ## Project files (elektronmods thread 25, 2026-10-01)
 Elektron `*.prj` project files are renamed ZIPs containing a custom-compressed file named after the project, a `manifest.json` and a `samples` folder for boxes whose projects include samples; the compression is LZ4 (per xrcstrecords, matching DNX). Scripts `dx2_decompress.py` / `dx2_compress.py` / `verify_roundtrip.py` convert `.dn2proj`/`.dt2proj` to a decompressed `.bin` and back; the author says it worked on Digitone II, Digitakt II, Model:Samples and Model:Cycles, that offsets can then be edited directly, and that the comm app pulls projects without samples. Code was shared as a zip on a file host (not a repo). `[doc]` {em-project-scripts}
+
+## Findings from the full re-read of all projects (2027-01-02)
+- **Digitakt, Digitakt II, Digitone, Digitone II (power input):** With a 3S battery pack wired behind the power switch, the Digi boxes run normally down to 10.8 V (range 10.8 to 12.2 V). The author reports that a Syntakt draws too much for one pack to power it together with a second box. `[doc]` {digi-battery-s0102}

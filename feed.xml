@@ -38,6 +38,13 @@
     <category term="update"/>
   </entry>
   <entry>
+    <title>digikit's entry checked against its site, manifests and docs; rule to look deeper than the README</title>
+    <link href="https://github.com/70b185/Aggregat/commit/7ca464f1677ef7adc173641570964716a8bac275"/>
+    <id>https://70b185.github.io/Aggregat/#commit-7ca464f1677e</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="update"/>
+  </entry>
+  <entry>
     <title>Daily update 2027-01-02: FrankenDN2 V1.6, Multitone 1.3.0, octabam v0.8.2, Output Trim, I402-I405, DigiDuo and PHASER</title>
     <link href="https://github.com/70b185/Aggregat/commit/3c90256d21b46056fa26bea2cc63d985681ea94e"/>
     <id>https://70b185.github.io/Aggregat/#commit-3c90256d21b4</id>
@@ -73,7 +80,7 @@
     <id>https://70b185.github.io/Aggregat/#project-model-re-cycles</id>
     <updated>2026-12-31T00:00:00Z</updated>
     <category term="project"/>
-    <summary>A Model:Cycles mod where you choose which of 43 machines go into your build, with an insert effect per track, a second LFO and an arpeggiator.</summary>
+    <summary>A Model:Cycles mod where you choose which of 44 machines go into your build, with an insert effect per track, a second LFO and an arpeggiator.</summary>
   </entry>
   <entry>
     <title>New in the catalogue: MDMM (Machinedrum and Monomachine plug-ins) (Emulator, Machinedrum, Monomachine)</title>
@@ -442,13 +449,6 @@
     <title>Count a platform's mods by author; show telos with elekloader (#52)</title>
     <link href="https://github.com/70b185/Aggregat/commit/b684ac9d45615df9bd446f13a577a7d74bd43643"/>
     <id>https://70b185.github.io/Aggregat/#commit-b684ac9d4561</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="update"/>
-  </entry>
-  <entry>
-    <title>Show midisc-patcher on midisc's card, not as a loader (#54)</title>
-    <link href="https://github.com/70b185/Aggregat/commit/793bc30af04867d3ad9c827e8876019149487d14"/>
-    <id>https://70b185.github.io/Aggregat/#commit-793bc30af048</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="update"/>
   </entry>

@@ -10,6 +10,7 @@ Data last verified: 2027-01-02
 |---|---|---|---|---|---|---|
 | **Analog Meat** (hillbillypolenta) | mod | - | Analog Heat +FX OS 1.02 only (not MKI or MKII) | - | 2026-12-29 | [repo](https://github.com/hillbillypolenta/analog-meat) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
+| **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **Elek View (screen viewer in the browser)** (BlueSGL) | tool | - | - | - | 2026-11-02 | [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
@@ -35,7 +36,7 @@ Base OS: any (generic .syx unpack/repack with checksum verification)
 
 C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
 
-_Sources: forum mod list (mods.php?id=7), forum thread 8_
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
 
 </details>
 
@@ -63,8 +64,10 @@ Your device's small screen, large in a browser tab. Useful for streams, tutorial
 
 - nothing to install or flash
 - seen working on Digitakt II, Model:Cycles and Analog Heat MKII
+- several device screens side by side
+- copy or save a screenshot
 
-**Good to know:** No other program may use the device's MIDI port at the same time.
+**Good to know:** No other program may use the device's MIDI port at the same time. Live screen requests can disturb incoming MIDI clock and cause sync jitter.
 
 [repo](https://github.com/BlueSGL/Elek_View) · [homepage](https://bluesgl.github.io/Elek_View/)
 
@@ -76,7 +79,7 @@ Shows a device's screen in the browser over Web MIDI, using the stock RPC screen
 
 _Related: port of `screendump` (README: a .html implementation of jakobbak/screendump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elektronmods.com thread 93, README, index.html_
+_Sources: elektronmods.com thread 93, README, index.html, index.html (read 2027-01-02)_
 
 </details>
 
@@ -100,7 +103,7 @@ Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and 
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
 
-_Sources: GitHub README, lapin-list_
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
 
 </details>
 
@@ -128,7 +131,34 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18), README.md (read 2027-01-02)_
+
+</details>
+
+### elkflash
+
+**A command-line flasher that sends an Elektron OS file to a unit over USB.**
+
+Update your Elektron from the command line. elkflash sends the OS file over USB, which mod authors who flash many times a day will appreciate.
+
+- sends stock or modded OS files
+- flashed on Analog Four MKII, Rytm MKII and Digitone units
+- accepts more Elektron boxes, not yet flashed with it
+- refuses files whose bootstrap is not stock
+
+**Good to know:** The Analog Four MKII can hang on its restart after a flash. Switch it off and on by hand; do not flash again.
+
+[repo](https://github.com/Iced-Cream/elkflash)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle
+
+Command-line flasher that sends an Elektron OS .syx over USB with the MIDI RPC OS-upgrade commands (as Transfer and Elektroid do). MIT. Found by GitHub search 2026-11-02; README start read. 2026-11-02: the first Ping on a new port is retried up to 3 times (3 s each) before giving up, before anything is written. 2026-11-13 (README 0.7): stock Analog Four MKII 1.56 can hang on its own restart after writing the new OS (twice in about 30 flashes; SB23, I103): power-cycle it by hand, do not reflash.
+
+_Related: cites `elektroid` (catalogue notes: uses the MIDI RPC OS-upgrade commands as Elektroid does); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-11-13), README.md, CONTRIBUTING.md (read 2027-01-02)_
 
 </details>
 
@@ -157,11 +187,11 @@ Base OS: Analog Heat +FX OS 1.02 only (not MKI or MKII)
 
 Tests: README: it has run on one real Analog Heat +FX; the load figures were measured on that unit (read 2026-12-28)
 
-2026-12-28 (README, manual, os102, developing, installing, CREDITS): the first public repo we found with the whole way to a Heat +FX mod: source, build script, tests, install and recovery guide, and notes on OS 1.02. Searched that day: this catalogue, GitHub repos and code, GitLab projects, the elektronmods.com mod list and the web; the MultiMode beta announced there on 2026-11-02 had no code in the copy of its thread we could read (2026-12-27). TRANSIENTS replaces bits, G-EQ warble, GLUE the compressor, WIDTH bass focus, DYNAMIC EQ chorus, SONIC MAX delay and LIMITER reverb. G-EQ, GLUE and SONIC MAX are ports from ceredmeat's FLEXMODS, whose multiply helpers all seven effects use; the load meter is a port of DigiHealth; the limiter, width, transient shaper, dynamic EQ and meters were written for the project by Claude (CREDITS). Only the limiter and SONIC MAX's PHASE add delay, 4.3 ms at most together. Load on the author's unit with everything set: 69.9 % on average, 76.4 % for the longest block (stock: 75.6 % and 80.8 %). The build script accepts only the stock file with the known SHA-256, checks every byte it replaces and confirms that only the main OS changed; the repo holds no firmware. Stored presets get a mark in two spare bytes, so stock presets load with the new effects off. A digiemu patch for the +FX and a check script are included. Repo created 2026-12-27. 2026-12-29 (docs/midi.md, manual): every knob of the new effects has a CC and an NRPN number (PARAM INPUT must be on); each took over the number of a stock setting, so a controller map made for the stock effects now moves something else.
+2026-12-28 (README, manual, os102, developing, installing, CREDITS): the first public repo we found with the whole way to a Heat +FX mod: source, build script, tests, install and recovery guide, and notes on OS 1.02. Searched that day: this catalogue, GitHub repos and code, GitLab projects, the elektronmods.com mod list and the web; the MultiMode beta announced there on 2026-11-02 had no code in the copy of its thread we could read (2026-12-27). TRANSIENTS replaces bits, G-EQ warble, GLUE the compressor, WIDTH bass focus, DYNAMIC EQ chorus, SONIC MAX delay and LIMITER reverb. G-EQ, GLUE and SONIC MAX are ports from ceredmeat's FLEXMODS, whose multiply helpers all seven effects use; the load meter is a port of DigiHealth; the limiter, width, transient shaper, dynamic EQ and meters were written for the project by Claude (CREDITS). Only the limiter and SONIC MAX's PHASE add delay, 4.3 ms at most together. Load on the author's unit with everything set: 69.9 % on average, 76.4 % for the longest block (stock: 75.6 % and 80.8 %). The build script accepts only the stock file with the known SHA-256, checks every byte it replaces and confirms that only the main OS changed; the repo holds no firmware. Stored presets get a mark in two spare bytes, so stock presets load with the new effects off. A digiemu patch for the +FX and a check script are included. Repo created 2026-12-27. 2026-12-29 (docs/midi.md, manual): every knob of the new effects has a CC and an NRPN number (PARAM INPUT must be on); each took over the number of a stock setting, so a controller map made for the stock effects now moves something else. 2026-12-29 (README): a web builder makes the same file in the browser from the user's stock OS 1.02 and refuses a result whose hash differs from the tested build; Overbridge sees the box but none of its features really work.
 
 _Related: vendors `flexmods` (CREDITS: G-EQ, GLUE and SONIC MAX are ported from FLEXMODS (ceredmeat)); vendors `digihealth` (CREDITS: the load meter is ported from DigiHealth); uses tool `digiemu` (docs/developing.md: tools/check.py runs a build in digiemu, with a patch for the +FX); uses tool `elektron-firmware-tool` (README: build.py needs elektron-firmware-tool) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: README, CREDITS.md, docs/manual.md, docs/installing.md, docs/developing.md, docs/os102.md, build.py (2026-12-28), docs/midi.md, docs/manual.md (read 2026-12-29)_
+_Sources: README, CREDITS.md, docs/manual.md, docs/installing.md, docs/developing.md, docs/os102.md, build.py (2026-12-28), docs/midi.md, docs/manual.md (read 2026-12-29), README.md (read 2027-01-02)_
 
 </details>
 

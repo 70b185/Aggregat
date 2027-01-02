@@ -2,16 +2,16 @@
 
 # Gaps in the mods list
 
-As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1210 of 1362 are filled (89 %); 122 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
+As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unverified candidates and requests), six fields each that a reader needs before installing. 1249 of 1362 are filled (92 %); 145 entries are complete. An update run closes a few from the top each day by reading the project's README again; when the README does not say, write that into the field or the notes (docs/UPDATING.md).
 
 | Field | Missing in |
 |---|---|
-| base OS | 8 |
-| version | 55 |
+| base OS | 6 |
+| version | 29 |
 | tested | 0 |
-| install | 65 |
+| install | 63 |
 | features | 0 |
-| licence | 24 |
+| licence | 15 |
 
 ## Entries with gaps, most starred first
 
@@ -21,9 +21,8 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [MDX](../p/mdx/) (`mdx`) | 76 | base OS, install, licence |
 | [ems-monomachine-firmware](../p/ems-monomachine-firmware/) (`ems-monomachine-firmware`) | 75 | install, licence |
 | [Overtone](../p/overtone/) (`overtone`) | 56 | install |
-| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 40 | base OS, install, licence |
+| [ems-machinedrum-firmware](../p/ems-machinedrum-firmware/) (`ems-machinedrum-firmware`) | 40 | install, licence |
 | [DN2 mk2 Mod (dn2mk2-firmware)](../p/dn2mk2/) (`dn2mk2`) | 38 | install |
-| [digi1_mods](../p/digi1-mods/) (`digi1-mods`) | 36 | licence |
 | [SyntHack OS (upstream)](../p/synthack-os-upstream/) (`synthack-os-upstream`) | 36 | install |
 | [Synfact](../p/synfact/) (`synfact`) | 35 | install |
 | [Syntakt MAX (Synthack-OS fork)](../p/synthack-os/) (`synthack-os`) | 35 | install |
@@ -38,7 +37,7 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [syntakt-firmware-workbench](../p/syntakt-firmware-workbench/) (`syntakt-firmware-workbench`) | 14 | version, install |
 | [RIFT (second Digitone II firmware)](../p/dn2-rift/) (`dn2-rift`) | 13 | install |
 | [octa-bt-pt](../p/octa-bt-pt/) (`octa-bt-pt`) | 12 | version, install |
-| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | base OS, install, licence |
+| [Vampire Manga OS](../p/vampire-manga-os/) (`vampire-manga-os`) | 11 | install |
 | [Analog Four / Keys MK1 OS 1.56 mods](../p/a4-mk1-mods/) (`a4-mk1-mods`) | 10 | version, install |
 | [DN2 DT2 firmware research](../p/dn2-dt2-firmware-research/) (`dn2-dt2-firmware-research`) | 9 | install |
 | [Motor:Cycles (rhythmic-noise firmware)](../p/motorcycles/) (`motorcycles`) | 9 | install |
@@ -47,29 +46,23 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [taktone](../p/taktone/) (`taktone`) | 9 | version |
 | [Chopshop](../p/chopshop/) (`chopshop`) | 7 | version, install |
 | [Digi Battery](../p/digi-battery/) (`digi-battery`) | 7 | base OS, version |
-| [digigrain](../p/digigrain/) (`digigrain`) | 7 | version, licence |
 | [DigiRust](../p/digirust/) (`digirust`) | 7 | install |
-| [Filter-FX (seven filter effects)](../p/filter-fx/) (`filter-fx`) | 7 | licence |
-| [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, install, licence |
+| [Elektron-Model-Machinedrum](../p/model-machinedrum/) (`model-machinedrum`) | 7 | version, licence |
 | [model27](../p/model27/) (`model27`) | 7 | install |
 | [murdenihcam USR machines](../p/murdenihcam-usr-machines/) (`murdenihcam-usr-machines`) | 7 | install |
 | [SynCrackd](../p/syncrackd/) (`syncrackd`) | 7 | install |
-| [diginular](../p/diginular/) (`diginular`) | 6 | version |
 | [digimod (Digitakt II mod builder)](../p/digimod/) (`digimod`) | 5 | install |
-| [Octaplay](../p/octaplay/) (`octaplay`) | 5 | version |
-| [OType](../p/otype/) (`otype`) | 5 | version, install |
+| [OType](../p/otype/) (`otype`) | 5 | install |
 | [plaits-on-models](../p/plaits-on-models/) (`plaits-on-models`) | 5 | version, install, licence |
 | [Analog Rytm MK1 OS 1.74 mods](../p/rytm-mk1-mods-hugz202/) (`rytm-mk1-mods-hugz202`) | 5 | version, install |
 | [telos (elekloader OS)](../p/telos/) (`telos`) | 5 | install |
-| [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 5 | version, install |
+| [TERRAIN for Digitone II](../p/terrain-dn2/) (`terrain-dn2`) | 5 | install |
 | [Cycles Mods](../p/cycles-mods-100demons/) (`cycles-mods-100demons`) | 4 | version, install |
 | [DT OG++](../p/dt-og-plus-plus/) (`dt-og-plus-plus`) | 4 | install |
-| [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | version, licence |
+| [OB-1 (elektrob-1)](../p/elektrob-1/) (`elektrob-1`) | 4 | licence |
 | [aCiDtRacK modules](../p/acidtrack-modules/) (`acidtrack-modules`) | 3 | version, install |
-| [BIAS (six-oscillator percussion machine)](../p/bias/) (`bias`) | 3 | version |
 | [macro-mode (digi_macro)](../p/digi-macro/) (`digi-macro`) | 3 | version |
 | [DigiDuo (Digitakt II)](../p/digiduo/) (`digiduo`) | 3 | install |
-| [DigiPools](../p/digipools/) (`digipools`) | 3 | version, licence |
 | [Mezclando (transition mode for Digitakt II)](../p/mezclando/) (`mezclando`) | 3 | version |
 | [midisc (1.40MSC)](../p/midisc-sambanks/) (`midisc-sambanks`) | 3 | version, install, licence |
 | [model909](../p/model909/) (`model909`) | 3 | install |
@@ -77,42 +70,27 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [quasmod (Digitone II)](../p/quasmod/) (`quasmod`) | 3 | install |
 | [SPOKES](../p/spokes/) (`spokes`) | 3 | install |
 | [Chord Keys](../p/chord-keys/) (`chord-keys`) | 2 | install |
-| [DigiHalo](../p/digihalo/) (`digihalo`) | 2 | version |
-| [DigiReel](../p/digireel/) (`digireel`) | 2 | version |
-| [DigiTriad](../p/digitriad/) (`digitriad`) | 2 | version |
-| [DIRECT JUMP (Digitakt)](../p/directjump-digitakt/) (`directjump-digitakt`) | 2 | version |
-| [takt1ccname (MIDI CC naming)](../p/takt1ccname/) (`takt1ccname`) | 2 | version, licence |
-| [DBX-DR (dark drone for MDX)](../p/dbx-dr/) (`dbx-dr`) | 1 | version |
-| [DigiHoard](../p/digihoard/) (`digihoard`) | 1 | version |
-| [DigiSplash-II](../p/digisplash-ii/) (`digisplash-ii`) | 1 | version, install, licence |
+| [DigiSplash-II](../p/digisplash-ii/) (`digisplash-ii`) | 1 | install, licence |
 | [digitakt-mods](../p/digitakt-mods-hillzeealex/) (`digitakt-mods-hillzeealex`) | 1 | version |
-| [DigiTide](../p/digitide/) (`digitide`) | 1 | version |
-| [ems-octakit](../p/ems-octakit/) (`ems-octakit`) | 1 | version, install, licence |
-| [FERAL (nine noisy models)](../p/feral/) (`feral`) | 1 | version |
 | [Machinedrum USR machines (RASP, KOOK, SMSH...)](../p/machinedrum-rasp/) (`machinedrum-rasp`) | 1 | version, install |
 | [midisc-patcher](../p/midisc-patcher/) (`midisc-patcher`) | 1 | install |
 | [model:re:cycles](../p/model-re-cycles/) (`model-re-cycles`) | 1 | install |
 | [ModelDigi (Model D oscillators)](../p/modeldigi/) (`modeldigi`) | 1 | version |
-| [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install, licence |
-| [reslicer](../p/reslicer-digitakt/) (`reslicer-digitakt`) | 1 | version |
+| [Octatrack modules (MIDI Scales, Loopback, Follow, Harmony)](../p/octatrack-modules-radiohagen/) (`octatrack-modules-radiohagen`) | 1 | version, install |
 | [Sidecar (Digitakt mod)](../p/sidecar-digitakt/) (`sidecar-digitakt`) | 1 | install |
 | [Supermodel REDUX](../p/supermodel-redux/) (`supermodel-redux`) | 1 | install |
 | [Syntakt Performance Mods (JOG page, PERFORM DJ filter)](../p/syntakt-performance-mods/) (`syntakt-performance-mods`) | 1 | install |
-| [x0x (808/909 kick machines)](../p/x0x/) (`x0x`) | 1 | install, licence |
+| [x0x (808/909 kick machines)](../p/x0x/) (`x0x`) | 1 | install |
 | [A4-D05 Mod](../p/a4-d05-mod/) (`a4-d05-mod`) | 0 | install |
 | [AERIA OS](../p/aeria-os/) (`aeria-os`) | 0 | install |
-| [BLAST (OPL2-style FM)](../p/blast/) (`blast`) | 0 | version |
 | [Cycles Engines](../p/cycles-engines/) (`cycles-engines`) | 0 | version, install, licence |
-| [DigiAlchemy GamePack Vol.1](../p/digialchemy-gamepack-1/) (`digialchemy-gamepack-1`) | 0 | version |
 | [digirequests (Digitakt request mods)](../p/digirequests/) (`digirequests`) | 0 | version |
-| [SEND FX (Digitone mk1)](../p/digisendfx/) (`digisendfx`) | 0 | version |
 | [Digitakt II splash screens](../p/digitakt-ii-splash-screens/) (`digitakt-ii-splash-screens`) | 0 | version, install |
 | [Digitakt integrated sidecar](../p/digitakt-sidecar-pi/) (`digitakt-sidecar-pi`) | 0 | version |
 | [digitone-2-mod-hack](../p/digitone-2-mod-hack/) (`digitone-2-mod-hack`) | 0 | version |
-| [Digitone arp modifications](../p/digitone-arp-mod/) (`digitone-arp-mod`) | 0 | version, install, licence |
+| [Digitone arp modifications](../p/digitone-arp-mod/) (`digitone-arp-mod`) | 0 | install, licence |
 | [PHASER (Digitone mk1)](../p/digitone-phaser/) (`digitone-phaser`) | 0 | install |
 | [Voyce (Digitone II singing voice machine)](../p/digivoice-voyce/) (`digivoice-voyce`) | 0 | install |
-| [DIRECT JUMP (Digitone)](../p/directjump-digitone/) (`directjump-digitone`) | 0 | version |
 | [Digitone MK1 Modding Project](../p/elektron-mods-rumorismo/) (`elektron-mods-rumorismo`) | 0 | version, install, licence |
 | [FrankenDN2](../p/frankendn2/) (`frankendn2`) | 0 | base OS, install |
 | [Mashverk (Digitone II)](../p/mashverk/) (`mashverk`) | 0 | base OS, install |
@@ -121,7 +99,6 @@ As of 2027-01-02: 227 entries in the mods list (without unreachable repos, unver
 | [PassOS](../p/passos/) (`passos`) | 0 | install |
 | [PUNCH (OPL2-style FM percussion)](../p/punch/) (`punch`) | 0 | version |
 | [SY FM4](../p/sy-fm4/) (`sy-fm4`) | 0 | install |
-| [TRIG pages](../p/trig-pages/) (`trig-pages`) | 0 | version |
 
 ## Descriptions to read again
 

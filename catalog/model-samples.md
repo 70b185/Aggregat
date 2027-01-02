@@ -8,21 +8,26 @@ Data last verified: 2027-01-02
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **elekloader** (pina (irpina)) | loader | - | core-ar2 0.42; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **sample-shepherd** (julesyoungberg) | tool | - | - | - | 2027-01-01 | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
 | **Modded Cycles Techno Edition** (mbreilly (m_reilly)) | mod | - | v1.24; Model:Cycles OS 1.13 | v1.24 | 2026-12-15 | [repo](https://github.com/mbreilly/Modded_cycles_techno_edition) |
 | **Elektron Model:Samples mods (Yan Hugman)** (YanHugman) | mod | - | v1.5; Model:Samples OS 1.13 only … | v1.5 | 2026-12-08 | [repo](https://github.com/YanHugman/hugman-ms-mods) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
 | **ms-vis (Model:Samples visualizer)** (kirillrybin) | tool | - | - | - | 2026-11-21 | [repo](https://github.com/kirillrybin/ms-vis) · [homepage](https://kirillrybin.github.io/ms-vis/) |
+| **model27** (durchgemacht, 18nelli18) | mod | - | release 0.76; 1.13 | - | 2026-11-19 | [repo](https://github.com/durchgemacht/model27) · [homepage](https://durchgemacht.github.io/model27/flasher/) |
+| **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **Model:Samples battery base** (malthelm) | research | - | v0.6.0 experimental CAD release | v0.6.0 | 2026-11-06 | [repo](https://github.com/malthelm/model-samples-battery-base) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-11-05 | [repo](https://github.com/elekloader/digiemu) |
 | **model909** (DMDaudio) | mod | - | v1.0; Model:Cycles OS 1.13 | v1.0 | 2026-10-28 | [repo](https://github.com/DMDaudio/model909) |
 | **1-Bit Editor** (durchgemacht) | tool | - | - | v0.1 | 2026-10-21 | [repo](https://github.com/durchgemacht/1-Bit-Editor) · [homepage](https://durchgemacht.github.io/1-Bit-Editor/) |
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **Modded Cycles** (18nelli18, Modded-Cycles contributors) | mod | - | Release 2.0; 1.13 | etude-optimisation-os-2026-10-18 | 2026-10-19 | [repo](https://github.com/18nelli18/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/) |
-| **elektron-model-tweaks** (drumkilla) | mod | - | v2.1.0; 1.13 | v2.1.0 | 2026-10-11 | [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
+| **elektron-model-tweaks** (drumkilla) | mod | - | v2.2.0; 1.13 | v2.1.0 | 2026-10-15 | [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
+| **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **plaits-on-models** (DMDaudio) | mod | - | 1.13 | - | - | [repo](https://github.com/DMDaudio/plaits-on-models) |
 | **ms-multi-output** (Scott Metoyer) | mod | - | 1.13 | - | - | [repo](https://github.com/scottmetoyer/ms-multi-output) |
 | **ElekPrep Transfer** (unknown) | tool | - | ElekPrep v0.1 | - | - | [homepage](https://elekprep-transfer.vercel.app/) |
@@ -42,13 +47,13 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 - everything is built locally from your own OS file
 - installs like a normal OS update
 
-**Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
+**Good to know:** Digitakt II, Digitone II, Analog Four MKII and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
 [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
-Version: drive-loader-ar2 0.24 (main, 2026-12-22): +Drive mods can bring machines into hidden slots the flashed build leaves, kept in /mods/.store; fields placed only on request (smpl-machines 0.8 keeps a tempo per sample slot this way). Before: core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10
+Version: core-ar2 0.42 (main, 2027-01-01): cheaper parameter reads and trigs. Main also has drive-loader-ar2 0.30, drive-loader-a4mk2 0.16, core-a4mk2 0.18 and smpl-machines 0.9 (2026-12-30): returned pointers reach mods built with either gcc, the Drive Loader update from older versions is fixed, and mod data carries over between built-in and +Drive loading. Newest release listed in docs/CORES.md: v0.12.1.
 
 Base OS: Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed
 
@@ -60,7 +65,28 @@ _Latest seen (2026-10-31, secondary directories): altstrument.org and the repo (
 
 _Related: vendors `modwerk` (mods/sendbus-ar2, voices-ar2 and amp-ar2 READMEs: Modwerk Rytm base code on core-ar2 (2026-12-01)); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30)_
+_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30), README.md, mods/core/pointers.h (read 2027-01-02)_
+
+</details>
+
+### elektron-firmware-tool
+
+**A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.**
+
+Before anybody can mod a firmware, somebody has to open the box. This small command-line tool does that: it takes an Elektron OS file apart and puts it back together so the device accepts it. You will rarely need it yourself, but many projects in this catalogue build on it.
+
+- unpacks and repacks OS files
+- covers the Digi boxes, Syntakt and all Analog Heat versions
+
+[repo](https://github.com/mischa85/elektron-firmware-tool)
+
+<details><summary>Details and change log</summary>
+
+Base OS: any (generic .syx unpack/repack with checksum verification)
+
+C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
+
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
 
 </details>
 
@@ -71,8 +97,11 @@ _Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md,
 Try a mod before it goes anywhere near your hardware. digiemu runs the real operating system of the mk1 Digi boxes and the Model:Cycles and Model:Samples on your computer, screen and buttons included. It is where most elekloader mods take their first steps.
 
 - runs your own OS file, stock or modded
+- checks a custom build before you flash it
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
+
+**Good to know:** Bring your own OS file. The Windows app is unsigned, and playing a firmware in the Mac app has not been tried on a Mac yet.
 
 [repo](https://github.com/elekloader/digiemu)
 
@@ -82,13 +111,37 @@ Version: v0.4.1 (2026-10-09)
 
 Base OS: your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)
 
-2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
+2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue. 2027-01-02 (README): a signed and notarized Apple silicon app is on the Releases page; the old note about a Mac release without a link is out of date.
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-09); elektronmods: Windows and Apple silicon; covers Digitakt, Digitone (mk1), Model:Cycles, Model:Samples._
 
 _Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 20, README (2026-12-21)_
+_Sources: forum thread 20, README (2026-12-21), README.md (read 2027-01-02)_
+
+</details>
+
+### Elektroid
+
+**A sample and SysEx manager for many Elektron devices.**
+
+The free alternative to Elektron Transfer, and a favourite on Linux. Elektroid moves samples and presets between your computer and nearly every Elektron box, from the Monomachine to the Digitakt II.
+
+- manages samples and SysEx data
+- covers a very wide range of Elektron devices
+- works with stock firmware
+
+[repo](https://github.com/dagargo/elektroid)
+
+<details><summary>Details and change log</summary>
+
+Version: 3.4 (2026-08-22)
+
+Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and +FX, Digitakt I and II, Digitone I/II/Keys, Syntakt (also Analog Four/Rytm/Keys, Model:Cycles/Samples, Monomachine MKII). GPL-3.0, 2,506 commits, 425 stars. No version/date visible.
+
+_Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
+
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
 
 </details>
 
@@ -109,7 +162,7 @@ Version: main @ 2faefb1 (2026-10-19), untagged
 
 Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
 
-_Sources: altstrument tools page, README (2026-12-21)_
+_Sources: altstrument tools page, README (2026-12-21), README.md, NOTES.md (read 2027-01-02)_
 
 </details>
 
@@ -149,7 +202,7 @@ The little FM box, all grown up. This community OS gives the Model:Cycles a samp
 
 **4** LFOs per track · **546 BPM** Top tempo
 
-**Good to know:** You also need a Syntakt OS file for its engines. On the Model:Samples it is experimental.
+**Good to know:** You also need a Syntakt OS file for its engines. The combined OS is marked experimental: most features ran on a unit one by one, but not yet all together.
 
 [repo](https://github.com/18nelli18/Modded-Cycles) · [homepage](https://18nelli18.github.io/Modded-Cycles/)
 
@@ -159,13 +212,44 @@ Version: Release 2.0 (2026-10-19)
 
 Base OS: 1.13
 
-Tests: README: the feature table marks features as tested (read 2026-11-11)
+Tests: README: most features were tested on a Model:Cycles on their own, but the combined 2.0 OS has not run on a unit; the OS is marked experimental (read 2027-01-02)
 
-One community OS for Model:Cycles 1.13, built in a browser from your own files (needs a Syntakt 1.41/1.42 file for its engines): sampler, Syntakt engines, Braids and Open303 machines, extra LFOs, arp, 6-ch USB audio. Experimental on Model:Samples. Licence: MIT; distribution: browser-installer. Listed by altstrument; repo not read by us yet.
+One community OS for Model:Cycles 1.13, built in a browser from your own files (needs a Syntakt 1.41/1.42 file for its engines): sampler, Syntakt engines, Braids and Open303 machines, extra LFOs, arp, 6-ch USB audio. Experimental on Model:Samples. Licence: MIT; distribution: browser-installer. Listed by altstrument; repo not read by us yet. 2027-01-02: since 2.0 there is one OS instead of a mod picker; Chord Keys, the per-track filter and the optimised OS are left out of it. A mods-on-Model:Samples install was tested on a real unit by a contributor on 2026-10-11 (notes/57).
 
 _Related: cites `elektron-firmware-tool` (README credits); cites `elektroid` (README credits: the Elektron Transfer update protocol behind fast USB flashing); bundles `model-tg` (README: Model-TG's Sampler as the 7th machine); bundles `elektron-model-tweaks` (README: includes drumkilla's tweaks (latching mute, trig preview)); bundles `ms-multi-output` (README: 6-channel audio after scottmetoyer/ms-multi-output); cites `octamax` (README credits: reverse-engineering method); cites `octa-bt-pt` (README credits: reverse-engineering and patching) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11), README, install and licence (2026-12-09)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README, install and licence (2026-12-09), README.md, docs/flasher/app.js (read 2027-01-02)_
+
+</details>
+
+### model27
+
+**A fork of Modded Cycles whose browser builder lets you combine added machines and checks that they fit together.**
+
+Modded Cycles as a menu. Choose the machines you want in the browser and the builder checks that they get along: seven stacked saws, wave terrain, formant pulses or chords from your own wavetables. Perform Kit keeps your sound in place while the patterns change.
+
+- SOLID, CHIPS, MAXSAW, TERRA and VOSIM machines
+- CHORD+ plays chords of a key with one finger
+- SAMPLE machine with preview in the browser
+- Perform Kit across pattern changes
+
+**Good to know:** Keep a separate project for each set of machines. Stock OS can freeze on a project that uses added ones.
+
+[repo](https://github.com/durchgemacht/model27) · [homepage](https://durchgemacht.github.io/model27/flasher/)
+
+<details><summary>Details and change log</summary>
+
+Version: release 0.76 (beta; 2026-11-19): CHORD Tables becomes CHORD+ and adds Chord Joy (chords of a major key on the TRIG keys), tested on a unit; release 0.75 (21 cards; 2026-11-18): VOSIM, a port of Braids' VOSIM oscillator with formant tracking, tested on a unit; 0.74: the way back to the official Model:Samples firmware is no longer experimental; 0.73: the flasher resends once after a USB timeout; release 0.72 (2026-11-17): TERRA
+
+Base OS: 1.13
+
+Tests: SOLID with every other card ran on a Model:Cycles 2026-11-11 (six SOLID tracks about 60 % CPU, peaks 75 %) and was flashed from the web page the same day; SAMPLE 0.16 and 0.17 flashed with every card from the command line and from the page on 2026-11-12/13; Perform Kit ran on a unit alone and with every card and was flashed from the page on 2026-11-14 (pattern chains and FUNC + PLAY inside the mode not tried); the 0.64 pictures ran on a unit from the command line only; CHIPS ran on a Model:Cycles from the command line on 2026-11-15/16 and was flashed with every card from a locally served page on 2026-11-16 (its CPU load on the unit not measured); release 0.66 flashed from the live page 2026-11-15 and fixed held previews (I113); MAXSAW ran on a Model:Cycles from the command line and was flashed with every card (release 0.69) from a locally served page on 2026-11-16; TERRA ran on a Model:Cycles from the command line with the CPU page on 2026-11-17 (six tracks CPU 67 %, peak 80 %) and was flashed with every card (release 0.72) from a locally served page the same day; Chord Joy (CHORD+, release 0.76) ran on a Model:Cycles from the command line in a build with every card on 2026-11-19, after a fix found in its first unit test
+
+Repo was offline 2026-11-07 to 11-09 (check_updates 2026-11-08); public again on 2026-11-09 (altstrument and SPOKES change reports; README read 2026-11-10). Beta fork of Modded Cycles 1.55 with a short mod list in the browser picker. Licence: MIT; distribution: browser-installer. Listed by altstrument. 2026-11-02: a web Manager keeps one Model:Cycles project per firmware: it backs up the current project, flashes the other firmware over USB and restores that firmware's project (notes/77). 2026-11-15 (README, notes/81): Perform Kit (SETTINGS + PATTERN) keeps the six track sounds, levels and delay/reverb values across pattern changes, after the Digitakt II's PERFORM KIT mode; nothing is kept unless the pattern is saved. The README no longer offers the web Manager: it advises one project per set of machine cards, since a project belongs to the firmware it was made on (on the official OS a project that names an added machine can freeze the MACHINES page). 2026-11-16 (README 0.68, notes/83, notes/60): CHIPS is model27's own fixed-point rewrite of Plaits' chiptune oscillators (MIT); Plaits' trigger arpeggio is replaced by an arpeggio inside each note. A CHIPS square costs about a third of TONE's instructions a block. One-Shot is pinned at v0.18. A note and its immediate note-off in one batch left previews held with GATE on (I113). 2026-11-17 (README 0.69, notes/84, REGISTRY, PROVENANCE): MAXSAW is model27's own code (MIT) built from the numbers and formulas in Adam Szabo's KTH 2010 thesis, no code taken; the Syntakt's SY SWARM uses the same detune curve. MAXSAW costs about half of TONE's instructions a block (Sub off). The web Manager is linked from the site again. SAMPLE stays at One-Shot 0.18. 2026-11-18 (README 0.72, notes/85, notes/57 section 7, BUILD.md, REGISTRY, PROVENANCE): TERRA is model27's fixed-point rewrite of Plaits' wave terrain engine (MIT); Plaits' wavetable data (about 50 KB) are copied unchanged. To fit them the builder learnt "far tables": large read-only tables placed in the variables' room above the code window. Six TERRA tracks showed CPU 67 %, peak 80 % on a unit; TERRA 0.2 stops clicks at trigs through the stock VCA (I144). The flasher now asks which device you own; the Samples OS tab and flasher/?samples are gone. The flasher refuses an OS file with more than 16,270 SysEx packets. 2026-11-19 (README, CHANGELOG, MAKING-MODS, notes/86, 63, 57, 37): release 0.75 adds VOSIM (Braids' integer steps kept, MIT) with SWEEP formant tracking and a CONTOUR window; the dispatcher tables now hold eight machines, so all six added machines and CHORD Tables can be ticked together, and a full build ran on a unit. The normal return from the Cycles OS to the Samples OS worked on a real Model:Samples (2026-11-18). A tester's Model:Samples stalled at 0-1 % on the first USB send with every flasher of this protocol, the second always worked; 0.73 resends once (I156). Packaging rules moved to MAKING-MODS.md; CHANGELOG.md is new. 2026-11-20 (notes/87, CHANGELOG, README 0.76, BUILD.md, REGISTRY, PROVENANCE): release 0.76 renames CHORD Tables to CHORD+ and adds Chord Joy, model27's own code (the idea from Chord Keys, none of its code): MACHINES + PUNCH turns it on per sound; TRIG 1-7 play the degrees of a major key, each with its chord on SHAPE, TRIG 8 the root an octave up; TRIG 9-16 with a degree held change the chord's colour until released; with REC + PLAY the chords are recorded with a SHAPE lock. It sits in CHORD Tables' package because two packages that extend the same stock machine cannot be composed. The first unit test heard each new chord start on the old one and slide over; the cause was the OS's per-block parameter smoothing, and the fixed build passed on a Model:Cycles the same day.
+
+_Related: fork of `modded-cycles` (own README: beta fork of Modded Cycles 1.55); cites `digiemu` (README credits digiemu); cites `elektroid` (README credits: the Elektron Transfer update protocol behind fast USB flashing); bundles `elektron-model-tweaks` (README: includes drumkilla's tweaks (latching mute, trig preview)); cites `octamax` (README credits: reverse-engineering method); cites `octa-bt-pt` (README credits: reverse-engineering and patching); cites `model-tg` (README: its CPU page built as Model-TG's System page); cites `ms-multi-output` (README credits: the original 6-channel USB mod); bundles `cycles-control-all-config` (README: Modded-Cycles 1.55 plus the Control All Config mod); bundles `cycles-one-shot` (README: the SAMPLE machine of Cycles One-Shot) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-11-12), README, notes/60 section 24 (2026-11-13), README, notes/60 (2026-11-13), README 0.65, notes/81, REGISTRY (2026-11-15), README 0.68, notes/83, notes/60, REGISTRY, PROVENANCE (2026-11-16), README 0.69, notes/84, REGISTRY, PROVENANCE, BUILD.md (2026-11-17), README 0.72, notes/85, notes/57, BUILD.md, REGISTRY, PROVENANCE (2026-11-18), README 0.75, CHANGELOG, MAKING-MODS, notes/86, 63, 57, 37 (2026-11-19), README 0.76, CHANGELOG, notes/87, BUILD.md, REGISTRY, PROVENANCE (2026-11-20), CHANGELOG.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -186,31 +270,27 @@ Eleven engines from Mutable Instruments' Plaits squeezed into the smallest Elekt
 
 Base OS: 1.13
 
-Plaits engines in fixed point as a Model:Cycles machine; emulator only so far. Licence: MIT; distribution: source-only. Listed by altstrument.
+Plaits engines in fixed point as a Model:Cycles machine; emulator only so far. Licence: MIT; distribution: source-only. Listed by altstrument. 2026-10-08: the earlier Sampler-mode build installs and boots on a Model:Samples (sound not reported); the PLAITS machine itself is still emulator only.
 
 _Related: builds on `digi1-mods` (README: the base is MACRO from gdeo607/digi1_mods); builds on `modded-cycles` (README: clone the Modded-Cycles fork with the PLAITS files) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README (2026-12-21), docs/progress.md (read 2027-01-02)_
 
 </details>
 
 ### elektron-model-tweaks
 
-**Tweaks for the Model:Samples and Model:Cycles: latching mute, trig preview, 16-channel USB audio and stereo samples.**
+**Mods for the Model:Samples and Model:Cycles: latching mute, trig preview, 16-channel USB audio, stereo samples and time-stretch.**
 
-Small fixes you feel every day. Mutes latch, trigs can be heard while the sequencer is stopped, long names scroll, and each track gets its own channels over USB. The Model:Samples even learns stereo.
+Small fixes you feel every day: latching mutes, trig preview, scrolling names and a USB channel per track. The Model:Samples goes further, with stereo samples, time-stretch, sample editing, amp attack and ducking.
 
-- latching mute
-- trig preview while stopped
-- scrolling sound names
-- 16-channel USB audio
-- stereo samples on the Model:Samples
+**Good to know:** Back up first. Several stereo samples at once can max out the CPU and make the Model:Samples stop responding.
 
 [repo](https://github.com/drumkilla/elektron-model-tweaks) · [homepage](https://drumkilla.github.io/elektron-model-tweaks/flasher/)
 
 <details><summary>Details and change log</summary>
 
-Version: v2.1.0 (2026-10-11)
+Version: v2.2.0 (2026-10-13)
 
 Base OS: 1.13
 
@@ -220,7 +300,7 @@ Web flasher and CLI tweaks for Model:Samples and Model:Cycles 1.13 (16-ch USB au
 
 _Related: vendors `elekloader` (README: linked by elekloader's linker, an unchanged copy in elekloader/); builds on `elektron-firmware-tool` (README: building scripts are based on elektron-firmware-tool); cites `digihealth` (README: based on 18nelli's research and the FAST AUDIO of digihealth); builds on `ms-multi-output` (README: based on ms-multi-output by Scott Metoyer) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), CHANGELOG.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -250,6 +330,33 @@ _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
 </details>
 
+### elkflash
+
+**A command-line flasher that sends an Elektron OS file to a unit over USB.**
+
+Update your Elektron from the command line. elkflash sends the OS file over USB, which mod authors who flash many times a day will appreciate.
+
+- sends stock or modded OS files
+- flashed on Analog Four MKII, Rytm MKII and Digitone units
+- accepts more Elektron boxes, not yet flashed with it
+- refuses files whose bootstrap is not stock
+
+**Good to know:** The Analog Four MKII can hang on its restart after a flash. Switch it off and on by hand; do not flash again.
+
+[repo](https://github.com/Iced-Cream/elkflash)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle
+
+Command-line flasher that sends an Elektron OS .syx over USB with the MIDI RPC OS-upgrade commands (as Transfer and Elektroid do). MIT. Found by GitHub search 2026-11-02; README start read. 2026-11-02: the first Ping on a new port is retried up to 3 times (3 s each) before giving up, before anything is written. 2026-11-13 (README 0.7): stock Analog Four MKII 1.56 can hang on its own restart after writing the new OS (twice in about 30 flashes; SB23, I103): power-cycle it by hand, do not reflash.
+
+_Related: cites `elektroid` (catalogue notes: uses the MIDI RPC OS-upgrade commands as Elektroid does); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-11-13), README.md, CONTRIBUTING.md (read 2027-01-02)_
+
+</details>
+
 ### model909
 
 **Replaces the six stock Model:Cycles machines with circuit-modelled TR-909 voices, with 808 and 606 voices in the current version.**
@@ -260,7 +367,7 @@ Six Model:Cycles machines step aside for a TR-909. The voices are modelled after
 - TR-808 and TR-606 voices on the SHAPE knob (main branch)
 - hats and cymbals from your own WAV files
 
-**Good to know:** Hats and cymbals need WAV files of your own. The 808 and 606 voices are still experimental.
+**Good to know:** Hats and cymbals need WAV files of your own. The 808 and 606 voices are experimental and their web flasher is not public yet. It does not combine with MACRO, ACID or the Syntakt engines.
 
 [repo](https://github.com/DMDaudio/model909)
 
@@ -276,7 +383,7 @@ Replaces the six stock machines with circuit-modelled TR-909 voices (integer mod
 
 _Related: builds on `modded-cycles` (README: built on Modded-Cycles and Model-TG); builds on `model-tg` (README: Model-TG is ticked with model909) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -392,6 +499,31 @@ _Sources: GitHub search 2026-11-06, README, README (2026-11-11), README, CHANGEL
 
 </details>
 
+### sample-shepherd
+
+**A command-line tool that organises a sample library, exports it per instrument and syncs it to a sampler without breaking the projects on it.**
+
+Thirty thousand samples and no idea what is where? sample-shepherd sorts your library, puts the right selection on the sampler and never deletes a sound that one of your projects still needs.
+
+- sorts and exports a sample library
+- syncs it to the device
+- backs up projects first
+- copies new recordings off the device and sorts them
+
+**Good to know:** Used with a Digitakt II only so far. A desktop app is in the works.
+
+[repo](https://github.com/julesyoungberg/sample-shepherd)
+
+<details><summary>Details and change log</summary>
+
+Organises a sample library (through Fourier Samples), exports it per device profile and syncs it to a sampler without breaking the projects on it: backs up projects, works out which samples they use, plans uploads and deletions and carries them out resumably; never deletes a sample a project uses. Elektron devices through elektroid-cli; used only with a Digitakt II so far (about 30,000 samples over a USB link measured at about 77 KB/s). Licence not stated. Found by GitHub search 2026-11-07. 2026-11-10: the CLI reports sync progress as JSON events and stops a sync cleanly between files, for a planned desktop app. 2026-11-11: `plan-edit` turns rows of a sync plan off or on by id. 2026-11-12: `library index` writes a read-only SQLite index of a library (path, category, duration, format, hash) for the desktop app's browser. 2026-11-13: library index --ratings fills each file's rating (keep, drop, misfiled) from Fourier's review file, read only. 2026-11-17 (app/README.md, docs): the desktop app's first piece exists in app/: a SvelteKit front end with a style sheet page; the Tauri shell and the CLI sidecar come next. Nothing new on the device side. 2026-11-18 (docs/cli): `library ls` lists the indexed samples (with --json, one row event per sample for the app). Nothing new on the device side. 2026-11-19 (docs, app/README): the app's first Library screen (folder tree, sample table, filters) reads a recorded library ls run. Nothing new on the device side. 2026-11-20 (app/README, docs): the Library screen adds a "terrain" (folders as bands sized by sample count); the CLI refuses a --db that is not a library index. Nothing new on the device side. 2026-11-21 (app/README, docs/cli): `export check --json` reports every issue a render would hit on the device (too many files in a folder, folders too deep, wrong rate or bit depth, Elektron names over 32 characters) as rows, and the app gains an Export check screen (shown with a digitakt_2_50_3 profile run). Nothing new on the device side. 2026-11-22 (app/README, CLAUDE.md, desktop plan): the desktop app now has its Tauri shell (a native window around the screens, still reading recorded runs; the CLI sidecar comes next). Nothing new on the device side. 2026-11-23 (README, docs/fourier-patches): profiles digitakt_2_50_5 and generic_folder_5 sort up to five folder levels (a crowded group splits once more); not yet tried on a Digitakt. The project now carries 11 patches to the Fourier sorter. 2026-11-24 (app README, desktop plan): the desktop app gains a Sync plan screen (the plan's totals and two flows sized by bytes, export into the device and what's on the device to its fate; clicking a band filters the rows), fed by a recorded run until the sidecar exists. 2026-11-25: the desktop app gains a Device screen with a +Drive map (each sample sized by bytes, used and deleted ones marked), fed by the new `device listing --json` rows; free space waits for `device info` capacity. 2026-11-26 (docs/cli, app README): `device info` now reports each storage's size, used and free bytes (+Drive and RAM) from `elektroid-cli df`, rounded by Elektroid to four significant digits, also as `--json` storage rows; the Device screen adds a space strip from it. 2026-11-28 (app README, desktop plan): the desktop shell's Library screen now shows live data from the command-line tool; nothing new on the device side. 2026-11-29 (app README, desktop plan): the desktop app can now ship the command-line tool inside it (a PyInstaller folder of about 40 MB, built on each OS), so it no longer needs the tool on PATH; nothing new on the device side. 2026-12-02 (app/README, work log): the desktop app reads the Device screen through the CLI and gains a Setup screen that lists the helper tools the CLI needs, with path and version. 2026-12-02 (app/README): a Sync screen shows a recorded sync run (progress, bytes, time left, resume note); running sync from the app and Stop/Resume come next. Nothing new on the device side. 2026-12-04 (app README, docs/cli): `device listing --json` streams a progress event per folder read, shown live on the desktop Device screen; stopping a running command from the shell is not built yet. Nothing new on the device side. 2026-12-05 (docs/cli, desktop plan): when the app has to kill a stuck CLI, the elektroid-cli it started inherits the per-device lock and keeps it until its current file is done, so no other sample-shepherd command reaches the device meanwhile; it still cannot see Elektron Transfer or an elektroid-cli started by hand. 2026-12-06: also uploads WAVs into the empty slots of a Korg Volca Sample 2 through elektroid-cli (volca ls, volca upload; not an Elektron device). Only the Digitakt II has been used with real hardware. 2026-12-07 (README, LICENSE, docs): licence GPL-3.0-or-later (LICENSE added; the Fourier patches stay Apache-2.0); an optional ingest extra (stem separation, analysis, fingerprints) stays out of the desktop app because it brings GPL and AGPL code; an agent skill teaches the CLI with dry runs first and deletes only with the user's OK. 2026-12-18 (app README, desktop-app plan): an Organize screen for sorting samples before they go to the device. 2026-12-19 (app README): a Settings screen (theme, config paths read-only, shortcuts). 2026-12-20 (CLI docs, desktop-app plan): work on running the organize build from the app; no device-side change. 2026-12-23 (app/README.md, daily notes): the desktop app's Plan screen can turn single sync rows off and on. 2026-12-24 (docs/cli/commands.md, app/README.md): export kits builds 16-slot genre kits for a Digitakt's tracks; export song-kits picks the sounds closest to the hits of reference songs; a library index in SQLite; native folder pickers. 2026-12-25 (docs/app/library.md): a first app guide page on finding a sample in the Library. 2026-12-26 (docs/app/organize.md): an app guide page on sorting the library with Organize. 2026-12-27 (docs/app/export.md): an app guide page on checking a render with Export check. 2026-12-28 (docs/app/plan.md, CLI reference): an app guide page on planning a library and an updated CLI reference. 2026-12-29 (docs/app/device.md): an app guide page on the device view.
+
+_Related: uses tool `elektroid` (README: Elektron devices through elektroid-cli) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-07, README, app/README.md (2026-11-17), docs, app/README.md (2026-11-19), app/README.md (2026-11-20), app/README.md, docs/cli (2026-11-21), app/README.md, desktop plan (2026-11-22), README, docs/fourier-patches (2026-11-23), app/README.md, desktop plan (2026-11-24), app/README.md, docs/cli, desktop plan (2026-11-25), docs/cli, app/README.md (2026-11-26), README, docs/cli: sizes in KiB/MiB/GiB, about 75 KiB/s on the Digitakt II (2026-11-27), app README, desktop plan (2026-11-28), app/README.md (2026-12-02), app/README.md (2026-12-03), app/README.md, docs/cli/commands.md (2026-12-03; read 2026-12-04), docs/cli/commands.md, docs/desktop-app-plan.md (2026-12-05; read 2026-12-06), README, docs/cli (2026-12-06; read 2026-12-07), README, LICENSE, docs/cli/ingest.md, skills/sample-shepherd/SKILL.md (2026-12-07; read 2026-12-08), docs/cli/commands.md (read 2026-12-16): a stopped library index keeps the files read and drops rows of files that are gone, docs/cli/commands.md (read 2026-12-17), app/README.md, docs/desktop-app-plan.md (read 2026-12-18), README (2026-12-21), docs/cli/recordings.md, README.md (read 2027-01-02)_
+
+</details>
+
 ### Model:Samples battery base
 
 **An open-hardware, 3D-printable battery base for the Model:Samples, with CAD files and a build guide.**
@@ -429,7 +561,7 @@ Flash once, then collect mods like cartridges. TELOS puts a small store on your 
 - safe start after a crash
 - projects remember their mods on several devices
 
-**Good to know:** Only mods made for this kind of loading work. The newest versions had not run on a unit under the TELOS name when we read them.
+**Good to know:** Only mods made for this kind of loading work. The Digitone mk1, Analog Four and Rytm ports have run on real units; the Digitakt, Digitone II, Model and Octatrack ports only in emulators.
 
 [repo](https://github.com/elekloader/telos)
 
@@ -445,7 +577,7 @@ An elekloader build that is flashed once and then links more mods at every boot 
 
 _Related: builds on `elekloader` (README: part of elekloader; built as an elekloader mod with core-dn1 and its +Drive boot linker) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31)_
+_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31), README.md, a4mk2/README.md (read 2027-01-02)_
 
 </details>
 
@@ -467,7 +599,7 @@ A light show for the Model:Samples. Every kick, snare and knob turn moves the pi
 
 An audio-reactive visualizer in one HTML page (Three.js and Web MIDI) that follows the Model:Samples' notes, CCs, clock and program changes; presets, projector mode and video recording. Nothing is sent to the device. Found by GitHub search 2026-11-16. 2026-11-18 (README): out of the box a Model:Samples sent only the MIDI clock over USB in the author's tests; the visualizer needs CLK OUT and PCH OUT on, OUT TO = M+U and FILTER > ENCS = I+E in the CONFIG menu. 2026-11-22 (README): a Snare flash slider sets or turns off the snare's picture inversion (for photosensitive viewers), and checkboxes choose which MIDI channels' encoder CCs move the visuals, because the Model:Samples sends encoder turns on the selected track's channel. Nothing new on the device side.
 
-_Sources: state/NEW.md 2026-11-16, README (2026-11-16), README (2026-11-18), README (2026-11-22)_
+_Sources: state/NEW.md 2026-11-16, README (2026-11-16), README (2026-11-18), README (2026-11-22), README.md (read 2027-01-02)_
 
 </details>
 
@@ -497,7 +629,7 @@ A small utility mod written once against elekloader's standard events (std1) tha
 
 _Related: mod for `elekloader` (README: a mod for elekloader, built on its std1 cores) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01)_
+_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01), README.md (read 2027-01-02)_
 
 </details>
 
@@ -525,7 +657,7 @@ Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not re
 
 Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28), README.md (read 2027-01-02)_
 
 </details>
 

@@ -8,31 +8,35 @@ Data last verified: 2027-01-02
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **elekloader** (pina (irpina)) | loader | - | core-ar2 0.42; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
 | **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2027-01-01 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-31 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
 | **digi-roll-studio** (zooloo303) | editor | - | v0.7.1; hardware-verified 2026-11-23: Digitakt II 1.17 | v0.7.1 | 2026-12-30 | [repo](https://github.com/zooloo303/digi-roll-studio) |
 | **Sidecar | Expander** (trigcondition) | mod | - | Sidecar 0.6.2; Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-30 | [repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
-| **Sidecar | Expander: Rytm mods** (trigcondition) | mod | - | Rytm firmware 0.6.0; Analog Rytm MKII OS 1.74 | v0.6.0 | 2026-12-25 | [repo](https://github.com/trigcondition/sidecar-mods) |
+| **Sidecar | Expander: Rytm mods** (trigcondition) | mod | - | Rytm firmware 0.6.0; Analog Rytm MKII OS 1.74 only | v0.6.0 | 2026-12-25 | [repo](https://github.com/trigcondition/sidecar-mods) |
+| **analoghealth** (Iced-Cream) | mod | - | Rytm MKII 1.74, A4 MKII 1.56 | v1.3 | 2026-12-23 | [repo](https://github.com/Iced-Cream/analoghealth) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-12-23 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **A4-D05 Mod** (miker-os) | mod | - | v0.1.0-alpha.2; Analog Four MKI OS 1.56 | v0.1.0-alpha.2 | 2026-12-23 | [repo](https://github.com/miker-os/A4-D05_mod) |
 | **A4-D05 Transfer** (miker-os) | tool | - | v0.1.0-alpha.2; Analog Four MKI with the A4-D05 Mod; Python 3.14 | v0.1.0-alpha.2 | 2026-12-23 | [repo](https://github.com/miker-os/A4-D05-Transfer) |
 | **4Plock (Analog Four MKII pattern viewer)** (plentyofnames) | tool | - | - | - | 2026-12-22 | [repo](https://github.com/plentyofnames/4plock) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
+| **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-30 | [repo](https://github.com/Sidecar-Expander/sidecar-emu) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
-| **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-26 | [repo](https://github.com/Sidecar-Expander/sidecar-emu) |
+| **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **Elektron SoundLab (Analog Four and Digitone)** (Jickssa) | tool | - | 3.1 | - | 2026-11-20 | [repo](https://github.com/Jickssa/SoundLab-A4-DG) |
-| **analoghealth** (Iced-Cream) | mod | - | Rytm MKII 1.74, A4 MKII 1.56 | v1.3 | 2026-11-19 | [repo](https://github.com/Iced-Cream/analoghealth) |
 | **a4mk1-arplocks (ARP page p-locks)** (ClaidArremer) | mod | - | Analog Four MK1 OS 1.56 only (not MKII or Analog Keys) | - | 2026-11-16 | [repo](https://github.com/ClaidArremer/a4mk1-arplocks) |
 | **a4mk1-mpe (MPE for the Analog Four MK1)** (ClaidArremer) | mod | - | Analog Four MK1 OS 1.56 only (not MKII or Analog Keys) | - | 2026-11-16 | [repo](https://github.com/ClaidArremer/a4mk1-mpe) |
-| **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
+| **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
+| **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73 and 1.74 … | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **Analog Four / Keys MK1 OS 1.56 mods** (hugz202) | mod | - | Analog Four / Analog Keys MK1, OS 1.56 only (not MKII) | - | 2026-10-28 | [repo](https://github.com/hugz202/AE-analog-four-mods) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **RytmRandomizer** (buzzijose-hub) | tool | - | Analog Rytm MK2 and Analog Four MK2 | - | 2026-09-28 | [repo](https://github.com/buzzijose-hub/rytmrandomizer) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
-| **Analog Four sound SysEx cheatsheet** (kimasendorf) | research | - | - | - | 2020-12-01 | [repo](https://github.com/kimasendorf/elektron-analog-four-sound-sysex) |
+| **Analog Four sound SysEx cheatsheet** (kimasendorf) | research | - | Analog Four OS 1.40A | - | 2020-12-01 | [repo](https://github.com/kimasendorf/elektron-analog-four-sound-sysex) |
+| **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 | **Chopshop** (Jesus Triana (bandersong)) | mod | - | 1.73 (Rytm), 1.56 (Keys); not 1.74 | - | - | [repo](https://github.com/bandersong/chopshop) · [homepage](https://chopshop-synth.pages.dev/) |
 | **A4 MK1 flanger (ClaidArremer)** (ClaidArremer) | mod | unverified entry | - | - | - | [repo](https://github.com/ClaidArremer/a4mk1-flanger) |
 | **A4-analog-four-modZiFkR** (Jickssa) | mod | unverified entry | - | - | - | [repo](https://github.com/Jickssa/A4-analog-four-modZiFkR) |
@@ -50,13 +54,13 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 - everything is built locally from your own OS file
 - installs like a normal OS update
 
-**Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
+**Good to know:** Digitakt II, Digitone II, Analog Four MKII and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
 [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
-Version: drive-loader-ar2 0.24 (main, 2026-12-22): +Drive mods can bring machines into hidden slots the flashed build leaves, kept in /mods/.store; fields placed only on request (smpl-machines 0.8 keeps a tempo per sample slot this way). Before: core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10
+Version: core-ar2 0.42 (main, 2027-01-01): cheaper parameter reads and trigs. Main also has drive-loader-ar2 0.30, drive-loader-a4mk2 0.16, core-a4mk2 0.18 and smpl-machines 0.9 (2026-12-30): returned pointers reach mods built with either gcc, the Drive Loader update from older versions is fixed, and mod data carries over between built-in and +Drive loading. Newest release listed in docs/CORES.md: v0.12.1.
 
 Base OS: Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed
 
@@ -68,7 +72,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument.org and the repo (
 
 _Related: vendors `modwerk` (mods/sendbus-ar2, voices-ar2 and amp-ar2 READMEs: Modwerk Rytm base code on core-ar2 (2026-12-01)); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30)_
+_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30), README.md, mods/core/pointers.h (read 2027-01-02)_
 
 </details>
 
@@ -103,6 +107,51 @@ _Sources: gearnews, dubspot, forum thread 36, changelog (2026-11-11), module REA
 
 </details>
 
+### elektron-firmware-tool
+
+**A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.**
+
+Before anybody can mod a firmware, somebody has to open the box. This small command-line tool does that: it takes an Elektron OS file apart and puts it back together so the device accepts it. You will rarely need it yourself, but many projects in this catalogue build on it.
+
+- unpacks and repacks OS files
+- covers the Digi boxes, Syntakt and all Analog Heat versions
+
+[repo](https://github.com/mischa85/elektron-firmware-tool)
+
+<details><summary>Details and change log</summary>
+
+Base OS: any (generic .syx unpack/repack with checksum verification)
+
+C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
+
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
+
+</details>
+
+### Elektroid
+
+**A sample and SysEx manager for many Elektron devices.**
+
+The free alternative to Elektron Transfer, and a favourite on Linux. Elektroid moves samples and presets between your computer and nearly every Elektron box, from the Monomachine to the Digitakt II.
+
+- manages samples and SysEx data
+- covers a very wide range of Elektron devices
+- works with stock firmware
+
+[repo](https://github.com/dagargo/elektroid)
+
+<details><summary>Details and change log</summary>
+
+Version: 3.4 (2026-08-22)
+
+Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and +FX, Digitakt I and II, Digitone I/II/Keys, Syntakt (also Analog Four/Rytm/Keys, Model:Cycles/Samples, Monomachine MKII). GPL-3.0, 2,506 commits, 425 stars. No version/date visible.
+
+_Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
+
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
+
+</details>
+
 ### Overwitch
 
 **Multitrack Overbridge audio on Linux for all Overbridge 2 devices, as JACK clients.**
@@ -127,13 +176,13 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18), README.md (read 2027-01-02)_
 
 </details>
 
 ### digi-roll-studio
 
-**A desktop sequencer in Rust for the Digitakt II, Digitone II and Analog Four, with piano roll, drum grid and kit builder.**
+**A desktop sequencer for Digitakt II, Digitone II, Analog Four, Syntakt and Tonverk, with piano roll, drum grid and kit builder.**
 
 The desktop big brother of digi-roll. Draw melodies in a piano roll, tap drums into a step grid and assemble kits by browsing and auditioning presets, all written straight to the machine. Before it overwrites a pattern, it makes a backup and checks the result.
 
@@ -141,7 +190,7 @@ The desktop big brother of digi-roll. Draw melodies in a piano roll, tap drums i
 - Kit Builder with preset browser and audition
 - makes a backup before it writes and checks the result
 
-**Good to know:** The Syntakt is read-only for patterns. The author recommends trying it on a throwaway project first.
+**Good to know:** Beta software that writes to your boxes, so start on a spare project. It writes patterns only on OS builds it has verified, and never writes back to a Tonverk.
 
 [repo](https://github.com/zooloo303/digi-roll-studio)
 
@@ -149,15 +198,15 @@ The desktop big brother of digi-roll. Draw melodies in a piano roll, tap drums i
 
 Version: v0.7.1 (tag, 2026-12-30): fixes Tonverk ProjectV19 imports (A01-H16, velocities, swing, conditional trigs) and adds pattern selection v0.7.0 (tag, 2026-12-26): sequences a Tonverk beside the other devices (tracks 1-8, patterns up to 256 steps, Subtracks, fills and conditional trigs, import of saved Tonverk projects), mix control from Studio, MIDI song import across pattern banks build 0.6.1.9 (2026-12-11): Analog Four mixer checked on a unit; global and pattern mutes on Digitone II and Syntakt measured on units. Before: v0.6.1 (tag, 2026-11-23; v0.6.0 the same day)
 
-Base OS: hardware-verified 2026-11-23: Digitakt II 1.17 (0082), Digitone II 1.12 (0062), Analog Four MKI 1.56 (0204): track 1 of A16 written, read back in full and restored byte for byte on each; older verified builds (DT2 1.16, DN2 1.11, A4 1.55D) stay enabled, unknown builds are read-only; the numbers in parentheses are the OS build numbers the units report
+Base OS: hardware-verified 2026-11-23: Digitakt II 1.17 (0082), Digitone II 1.12 (0062), Analog Four MKI 1.56 (0204); Syntakt pattern writes on OS 1.40 (0082) only, 1.42 not allowed; older verified builds stay enabled, unknown builds are read-only
 
-Tests: pattern write and readback on real units (2026-11-23); Kit Builder audition and revert not yet accepted on units; Drum Steps checked offline and in the full app only (release notes 0.6.0/0.6.1, read 2026-11-24)
+Tests: pattern write and readback on real units (2026-11-23); v0.7.0 hardware checks covered Tonverk and the Digitone II and Analog Four mixer, Digitakt II and Syntakt had software tests only
 
-Native Rust desktop sequencer for Digitakt II, Digitone II and Analog Four, built from digi-roll. Writes to hardware: README recommends throwaway projects. Safe-write ceremony of five rules (re-read and back up the destination pattern first, OS build on an allowlist, user confirmation, change only needed bytes, read back and byte-compare). Gen-2 dump protocol (digis) vs gen-1 (Analog Four). +Drive file-write commands 0x57/0x58/0x59 hardware-verified for a single chunk only, not called by the app (writes above 16 KiB refused); 0x5A/0x5B/0x5C (move/copy/delete) not implemented. Protocol code ported from elk-herd (BSD-2, (c) mzero). Fixtures: 34 real .syx dumps. 124 commits, GPL-3.0-or-later. Not firmware modding. Windows/Linux write testing incomplete. 2026-11-24 (v0.6.0/v0.6.1): Drum Steps, a 16-step grid editor beside the piano roll (paint, erase, velocity drag, per-track playheads); Kit Builder (K), a track grid and preset browser with filters, revert per track or for all auditioned tracks, a recovery backup kept even when verification fails; A4 writes keep the destination pattern's kit and refuse a blank pattern whose kit reference is unset (I201). A contributed Syntakt p-lock map (OS 1.42) is merged but enables no Syntakt writes. Saving a whole kit to the +Drive is planned for DN2 only. 2026-12-09 (README): a working mixer reads level, pan and pattern mute from a Digitone II or Syntakt; on the Digitone II it writes them as CCs (level 95, pan 89, pattern mute 110) and verifies by reading back; the Syntakt stays read-only. 2026-12-12 (README, docs 2026-12-11): mute and level offsets for the A4, DN2 and Syntakt are on the device pages. A Tonverk kit builder was added too; Tonverk is out of scope here. 2026-12-27 (v0.7.0 notes): adds the Tonverk; Tonverk is not a device in this catalogue yet, so it is not in `devices`. 2026-12-31 (TONVERK-STATUS.md, RELEASE-NOTES-0.7.1.md): checked against saves from a Tonverk: velocity sits in the upper seven bits of the velocity byte, swing is stored once per pattern; files copied over USB Disk Mode can hold wrong bytes, so the project advises an SD card reader; writing back to the Tonverk stays off.
+Native Rust desktop sequencer for Digitakt II, Digitone II and Analog Four, built from digi-roll. Writes to hardware: README recommends throwaway projects. Safe-write ceremony of five rules (re-read and back up the destination pattern first, OS build on an allowlist, user confirmation, change only needed bytes, read back and byte-compare). Gen-2 dump protocol (digis) vs gen-1 (Analog Four). +Drive file-write commands 0x57/0x58/0x59 hardware-verified for a single chunk only, not called by the app (writes above 16 KiB refused); 0x5A/0x5B/0x5C (move/copy/delete) not implemented. Protocol code ported from elk-herd (BSD-2, (c) mzero). Fixtures: 34 real .syx dumps. 124 commits, GPL-3.0-or-later. Not firmware modding. Windows/Linux write testing incomplete. 2026-11-24 (v0.6.0/v0.6.1): Drum Steps, a 16-step grid editor beside the piano roll (paint, erase, velocity drag, per-track playheads); Kit Builder (K), a track grid and preset browser with filters, revert per track or for all auditioned tracks, a recovery backup kept even when verification fails; A4 writes keep the destination pattern's kit and refuse a blank pattern whose kit reference is unset (I201). A contributed Syntakt p-lock map (OS 1.42) is merged but enables no Syntakt writes. Saving a whole kit to the +Drive is planned for DN2 only. 2026-12-09 (README): a working mixer reads level, pan and pattern mute from a Digitone II or Syntakt; on the Digitone II it writes them as CCs (level 95, pan 89, pattern mute 110) and verifies by reading back; the Syntakt stays read-only. 2026-12-12 (README, docs 2026-12-11): mute and level offsets for the A4, DN2 and Syntakt are on the device pages. A Tonverk kit builder was added too; Tonverk is out of scope here. 2026-12-27 (v0.7.0 notes): adds the Tonverk; Tonverk is not a device in this catalogue yet, so it is not in `devices`. 2026-12-31 (TONVERK-STATUS.md, RELEASE-NOTES-0.7.1.md): checked against saves from a Tonverk: velocity sits in the upper seven bits of the velocity byte, swing is stored once per pattern; files copied over USB Disk Mode can hold wrong bytes, so the project advises an SD card reader; writing back to the Tonverk stays off. 2026-12-26 (README): Syntakt patterns are fetched and written on OS 1.40 (build 0082); this replaces the earlier 'Syntakt stays read-only'.
 
 _Related: vendors `elk-herd` (catalogue notes: protocol code ported from elk-herd) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, search 2026-10-31, tags v0.6.0/v0.6.1, README, PLAN, release notes, KIT-SAVE-WORK-PACKAGE, fixture and dump notes (2026-11-24), README (2026-12-09; read 2026-12-10), README and device docs, build 0.6.1.9 (2026-12-11; read 2026-12-12), RELEASE-NOTES-0.7.0.md (read 2026-12-27), RELEASE-NOTES-0.7.1.md, TONVERK-STATUS.md (read 2026-12-31)_
+_Sources: GitHub README, search 2026-10-31, tags v0.6.0/v0.6.1, README, PLAN, release notes, KIT-SAVE-WORK-PACKAGE, fixture and dump notes (2026-11-24), README (2026-12-09; read 2026-12-10), README and device docs, build 0.6.1.9 (2026-12-11; read 2026-12-12), RELEASE-NOTES-0.7.0.md (read 2026-12-27), RELEASE-NOTES-0.7.1.md, TONVERK-STATUS.md (read 2026-12-31), README.md (read 2027-01-02)_
 
 </details>
 
@@ -171,7 +220,7 @@ Two gifts for analog fans. On the Rytm, CHOP slices a sample and lets each step 
 - Rytm: sample focus and per-track low and high cuts
 - Analog Keys: chord memory and joystick random
 
-**Good to know:** Rytm OS 1.73 and Analog Keys only, not OS 1.74 and not the Analog Four.
+**Good to know:** For the Analog Rytm and Analog Keys, not the Analog Four, each on the exact OS the builder names. No Rytm MKII build has run on a unit yet.
 
 [repo](https://github.com/bandersong/chopshop) · [homepage](https://chopshop-synth.pages.dev/)
 
@@ -179,13 +228,13 @@ Two gifts for analog fans. On the Rytm, CHOP slices a sample and lets each step 
 
 Base OS: 1.73 (Rytm), 1.56 (Keys); not 1.74
 
-Tests: README: classic CHOP and step-lock worked on an MK1 unit; Control, Sample Focus and the Keys parts not reported on a unit (read 2026-11-11)
+Tests: README: on an MK1, classic CHOP + step-lock worked and Sample Focus + SMP CUT was used in a live jam; on an Analog Keys, Control, chord memory and chord + JOY RANDOM worked; no MKII build has run on a unit; going back to stock over a mod build not tried. The START_HERE page for the Keys, which says nothing ran on one, is older (read 2027-01-02)
 
 Browser builder for Rytm MK1/MKII OS 1.73 (CHOP with step locks, sample focus, per-track cuts) and Analog Keys OS 1.56 (chord memory, joystick random). Not OS 1.74, not Analog Four. Licence: GPL-3.0-or-later; distribution: browser-installer. Listed by altstrument. Replaces the author's earlier ARChop (CHOP mode for the Rytm MK1), which the elektronmods list marks as deprecated (2026-11-18).
 
 _Related: vendors `elektron-firmware-tool` (README: built on elektron-firmware-tool compiled to WebAssembly); builds on `rytm1-mods` (README: built on gdeo607's rytm1_mods) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -211,29 +260,30 @@ Base OS: Analog Rytm MK2 and Analog Four MK2
 
 Performance cockpit for the Analog Rytm MK2 and Analog Four MK2 over SysEx: sees the devices at once, transmits nothing until armed, builds and checks kits from recipes against a reference dump. PolyForm Noncommercial 1.0.0 (not an open-source licence). Python 3.11+. Found by GitHub code search 2026-11-03.
 
-_Sources: GitHub code search 2026-11-03, README_
+_Sources: GitHub code search 2026-11-03, README, docs/STATUS.md (read 2027-01-02)_
 
 </details>
 
 ### analog-emu (rytm-emu)
 
-**An emulator for the Analog Rytm, Analog Four and Keys and the Syntakt that boots your own OS file, for testing mods.**
+**An emulator for the Analog Rytm, Analog Four/Keys, Syntakt and Digitakt mk1 that boots your own OS file, for testing mods.**
 
-A test bench for the analog family. The emulator boots the real OS of the Rytm, Analog Four or Syntakt on your computer, so mod authors can check their work before the hardware gets involved.
+A test bench for several Elektron boxes. The emulator boots the real OS of the Rytm, Analog Four, Syntakt or first Digitakt on your computer, so mod authors can check their work before the hardware gets involved.
 
-- Analog Rytm, Analog Four and Keys, Syntakt
+- Analog Rytm, Analog Four and Keys, Syntakt, Digitakt mk1
 - runs your own OS file
 - the Syntakt's analog tracks are modelled
+- tries OS upgrades and power cuts on emulated flash
 
 [repo](https://github.com/trigcondition/analog-emu)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42
+Base OS: Rytm MKII 1.73 and 1.74, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42; Digitakt mk1 1.53 and 1.54
 
 Emulator for Analog Rytm, Analog Four/Keys and the Syntakt that boots your own OS file (Syntakt: main screen, digital tracks and modelled analog tracks sound), for testing mods. MIT. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -247,6 +297,8 @@ Put your Elektron's screen on stream. The tool shows it live and smoothly in a w
 - Digitakt, Digitakt II, Analog Four and Rytm
 - works with stock firmware
 
+**Good to know:** The Analog Four and Rytm are supported in their MKII versions. The Octatrack works only on a modded unit; on the other listed boxes no firmware change is needed.
+
 [repo](https://github.com/Fadedlimes/elektron-screen-tool)
 
 <details><summary>Details and change log</summary>
@@ -255,7 +307,34 @@ The instrument's screen live in a terminal or window at 30 fps for OBS capture; 
 
 _Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21), README.md (read 2027-01-02)_
+
+</details>
+
+### elkflash
+
+**A command-line flasher that sends an Elektron OS file to a unit over USB.**
+
+Update your Elektron from the command line. elkflash sends the OS file over USB, which mod authors who flash many times a day will appreciate.
+
+- sends stock or modded OS files
+- flashed on Analog Four MKII, Rytm MKII and Digitone units
+- accepts more Elektron boxes, not yet flashed with it
+- refuses files whose bootstrap is not stock
+
+**Good to know:** The Analog Four MKII can hang on its restart after a flash. Switch it off and on by hand; do not flash again.
+
+[repo](https://github.com/Iced-Cream/elkflash)
+
+<details><summary>Details and change log</summary>
+
+Version: 0.7.0 (2026-11-13): on Windows, --wait tells a unit that stalls on its restart after a flash from the USB node alone (exit code 5), and usb-cycle watches a hand power cycle
+
+Command-line flasher that sends an Elektron OS .syx over USB with the MIDI RPC OS-upgrade commands (as Transfer and Elektroid do). MIT. Found by GitHub search 2026-11-02; README start read. 2026-11-02: the first Ping on a new port is retried up to 3 times (3 s each) before giving up, before anything is written. 2026-11-13 (README 0.7): stock Analog Four MKII 1.56 can hang on its own restart after writing the new OS (twice in about 30 flashes; SB23, I103): power-cycle it by hand, do not reflash.
+
+_Related: cites `elektroid` (catalogue notes: uses the MIDI RPC OS-upgrade commands as Elektroid does); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, README (2026-11-13), README.md, CONTRIBUTING.md (read 2027-01-02)_
 
 </details>
 
@@ -267,7 +346,7 @@ How hard is your Rytm working? analoghealth shows processor load and free memory
 
 - processor load and free memory on screen
 - DSP savings that can be switched on per project (Rytm)
-- remote key presses over USB, for testing
+- remote keys and encoders over USB, for testing
 
 [repo](https://github.com/Iced-Cream/analoghealth)
 
@@ -283,7 +362,7 @@ digihealth's SYSTEM INFO and REMOTE KEYS ported to the analog machines. GPL. Fou
 
 _Related: mod for `elekloader` (README: an elekloader mod); port of `digihealth` (README: irpina's digihealth for the Digitakt mk1, ported to the Rytm MKII and Analog Four MKII); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-20)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-20), README.md, mod.json, tools/testplan.py (read 2027-01-02)_
 
 </details>
 
@@ -309,13 +388,13 @@ The first public firmware mod we found for the Analog Four, and it goes for the 
 
 Base OS: Analog Four / Analog Keys MK1, OS 1.56 only (not MKII)
 
-Tests: README: the 1.56 port's placement checked in emulator sessions; no unit result stated (read 2026-11-11)
+Tests: README: on OS 1.56 the release builds run on an Analog Four MK1 and the listed mods were played on it; every mod.toml says hardware-verified
 
 Build pipeline that patches the user's own A4/AK MK1 OS 1.56 file with small ColdFire routines. Mods include a scale lock, 303-style slides, kit persistence for the extra settings, a per-track digital path with drive, a digital wave/chord oscillator in place of noise, a random track generator and a resonance limit. Has its own flashing/recovery and hazards docs. The first public firmware mod for the Analog Four found. MIT.
 
 _Related: uses tool `elektron-firmware-tool` (README: it unpacks and repacks the OS) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -340,13 +419,37 @@ Version: Sidecar 0.6.2 (2026-12-27, Pi only, the Rytm firmware stays 0.6.0): a s
 
 Base OS: Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)
 
-Tests: Pi 0.5.3 with Rytm firmware 0.5.3 is the tested pair (README, KNOWN-ISSUES, 2026-12-03); Pi 0.5.3 with Rytm 0.5.2 is not hardware-tested; most feature marks stay "in testing". Pi 0.5.2 with Rytm firmware 0.5.2 is the tested pair (the Rytm side has run on the maintainer's unit since 2026-11-26, I251); Pi 0.5.2 with Rytm 0.5.1.1 or 0.5.0 is not hardware-tested; most feature marks stay in testing (README, what-works-now, 2026-11-28)
+Tests: 0.6.0 was tried on one Rytm with a Pi 5 (2026-12-23): FX OFFLOAD, slower knobs, BANK menu edits, samples added during play; LFO 2, paired sends, the spectrum view and the scene locks on the send effects (apart from one removal) were not. Pi 0.6.2 with Rytm 0.6.0 belong together; of its fixes only the safer web page was tried on hardware. The A4 route ran on a real A4 with Sidecar 0.4.0; Digitakt is emulator only.
 
-A Raspberry Pi 4B/5 on the Rytm's USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The Teensy variant is frozen. GPL-2.0. On 2026-11-09, Analog Four MKII support since 0.4.0 (A4 firmware a4-v0.12, OS 1.56); 0.4.3 caps the Rytm screen redraws after users saw a sluggish Rytm at 20-40 redraws a second. 2026-11-13: a card config editor on the documentation site writes the Pi's config.txt and cmdline.txt in the browser. 2026-11-15 (INSTALL-PI): from Sidecar 0.5.0 a release is to ship a starter zip that fills one FAT32 card with the boot files, a new web app (in a hidden folder), every user machine and effect, starter content and demo samples; without the web-app folder the Pi serves the classic page. 2026-11-16 (README, RELEASE-NOTES 0.5.0, KNOWN-ISSUES, docs): 0.5.0 drops the OS 1.73 build; the Pi 5 is now the recommended board (2 GB minimum, 4 GB recommended); MORPH, the looper and sidechain moved to 0.5.1. The 0.5.0 features are marked in testing on their pages. The voices clipped at the stock Rytm's track ceiling in 0.4.x and now play 9 dB lower. Do not combine with newer elekloader cores: they store their settings in the bytes Sidecar uses. 2026-11-18 (README, RELEASE-NOTES 0.5.1, docs): 0.5.1 updates only the Pi, from the web page (a .scu file, a trial boot, automatic return to 0.5.0 if it does not come back). MORPH, the looper, sidechain and a new WAVETABLE moved again, to 0.5.2. A catalog in the web page installs community user machines from a public registry (trigcondition/sidecar-machines): native code, no sandbox, not tested by Sidecar. A USB host that vanished mid-traffic on the Pi's USB-C port halted the Pi in 0.5.0; 0.5.1 recovers. 2026-11-22 (docs: troubleshooting, web UI, start here): the docs for the coming 0.5.2 add a Lag now button that writes a marker into the Sidecar's black box log when the Rytm feels slow while the Sidecar is attached, and a procedure for sending that log (about the last 1.5 to 3 hours, in two files under /.rytm). 0.5.1 is still the current release. 2026-11-23 (README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs install-pi, patch-and-flash, start-here, upgrading, what-works-now): Sidecar 0.5.1.1 (2026-11-22) is a fixes release. The Pi update works alone, also with the Rytm on firmware 0.5.0; the optional Rytm firmware 0.5.1.1 (OS 1.74 only) stops stock Rytm samples playing under Sidecar machines (I195) and fixes the SMPL key. A 0.5.0 or 0.5.1 Pi cannot compare a four-part version, so the first update needs "Install it anyway". New: black box download with secrets masked, catalog audio previews, a Lag now marker. MORPH, the looper, sidechain and WAVETABLE stay in 0.5.2. 2026-11-25: 0.5.1.2 (I210): /status gains hellos and capsKnown; updating from 0.5.0 or 0.5.1 still needs Install it anyway once. MORPH, the looper, sidechain, MIDI learn rows and WAVETABLE are due in 0.5.2. 2026-11-28 (README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, INSTALL-PI, PATCHER, docs): 0.5.2 needs the Pi update first, then the Rytm's two .elemod files or the patcher build for OS 1.74. WAVETABLE in old projects sounds different (WARP above 14 maps to the new warps, chords are gone, P13-P16 are new parameters). Sidechain DUCK on a Rytm track or AUDIO IN needs Overbridge mode; PUMP keys off a track's MIDI trigs. Scenes are saved per kit on the Pi's card, never in the Rytm's kit or pattern. The elekloader builder pin moved to 2bcafa1. 2026-12-04 (README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER): update the Pi first, then the Rytm's two .elemod files or patcher build rel0-5-3-os1.74. The PRE fix changes the sound of PRE-routed Sidecar send FX and of USB outputs 2/3 (no longer polarity-inverted against the Rytm), so mixes balanced by ear may need a new listen. Known: LOOP:BAL and LOOP:LEV still listed but do nothing; LFOs show OFF after a rollback; the CHOP audition ignores GATE. 2026-12-06 (docs roadmap, 2026-12-05): 0.6.0 is being built as "a lean Rytm": a lighter Rytm firmware (less work per audio block, same sound bit for bit), a load meter on the web page, the Pi taking over sample playback and later the Rytm's delay and reverb, Sidecar LFOs in the Rytm's LFO menu, and a fix for samples uploaded or recorded while the Sidecar runs showing EMPTY SLOT on a SAMPLER track until a restart. Other Elektron boxes (Digitakt mk1, Digitone, Digitakt II, Digitone II, Octatrack) are now listed as research, where the roadmap earlier said they were not planned. 2026-12-21 (new getting-started/analog-four.md): the Analog Four MKII route on one page: OS 1.56 with the a4-sa12 build (unchanged since Sidecar 0.4.0) and Sidecar 0.5.3 on the Pi; 0.4.0 is the version run with an A4 on hardware, 0.5.3 passed the A4 test set in the emulator; machines are about 9 dB quieter since 0.5.0. 2026-12-27 (README): a new front page for musicians; no new release.
+A Raspberry Pi 4B/5 on the Rytm's USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The Teensy variant is frozen. GPL-2.0. On 2026-11-09, Analog Four MKII support since 0.4.0 (A4 firmware a4-v0.12, OS 1.56); 0.4.3 caps the Rytm screen redraws after users saw a sluggish Rytm at 20-40 redraws a second. 2026-11-13: a card config editor on the documentation site writes the Pi's config.txt and cmdline.txt in the browser. 2026-11-15 (INSTALL-PI): from Sidecar 0.5.0 a release is to ship a starter zip that fills one FAT32 card with the boot files, a new web app (in a hidden folder), every user machine and effect, starter content and demo samples; without the web-app folder the Pi serves the classic page. 2026-11-16 (README, RELEASE-NOTES 0.5.0, KNOWN-ISSUES, docs): 0.5.0 drops the OS 1.73 build; the Pi 5 is now the recommended board (2 GB minimum, 4 GB recommended); MORPH, the looper and sidechain moved to 0.5.1. The 0.5.0 features are marked in testing on their pages. The voices clipped at the stock Rytm's track ceiling in 0.4.x and now play 9 dB lower. Do not combine with newer elekloader cores: they store their settings in the bytes Sidecar uses. 2026-11-18 (README, RELEASE-NOTES 0.5.1, docs): 0.5.1 updates only the Pi, from the web page (a .scu file, a trial boot, automatic return to 0.5.0 if it does not come back). MORPH, the looper, sidechain and a new WAVETABLE moved again, to 0.5.2. A catalog in the web page installs community user machines from a public registry (trigcondition/sidecar-machines): native code, no sandbox, not tested by Sidecar. A USB host that vanished mid-traffic on the Pi's USB-C port halted the Pi in 0.5.0; 0.5.1 recovers. 2026-11-22 (docs: troubleshooting, web UI, start here): the docs for the coming 0.5.2 add a Lag now button that writes a marker into the Sidecar's black box log when the Rytm feels slow while the Sidecar is attached, and a procedure for sending that log (about the last 1.5 to 3 hours, in two files under /.rytm). 0.5.1 is still the current release. 2026-11-23 (README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs install-pi, patch-and-flash, start-here, upgrading, what-works-now): Sidecar 0.5.1.1 (2026-11-22) is a fixes release. The Pi update works alone, also with the Rytm on firmware 0.5.0; the optional Rytm firmware 0.5.1.1 (OS 1.74 only) stops stock Rytm samples playing under Sidecar machines (I195) and fixes the SMPL key. A 0.5.0 or 0.5.1 Pi cannot compare a four-part version, so the first update needs "Install it anyway". New: black box download with secrets masked, catalog audio previews, a Lag now marker. MORPH, the looper, sidechain and WAVETABLE stay in 0.5.2. 2026-11-25: 0.5.1.2 (I210): /status gains hellos and capsKnown; updating from 0.5.0 or 0.5.1 still needs Install it anyway once. MORPH, the looper, sidechain, MIDI learn rows and WAVETABLE are due in 0.5.2. 2026-11-28 (README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, INSTALL-PI, PATCHER, docs): 0.5.2 needs the Pi update first, then the Rytm's two .elemod files or the patcher build for OS 1.74. WAVETABLE in old projects sounds different (WARP above 14 maps to the new warps, chords are gone, P13-P16 are new parameters). Sidechain DUCK on a Rytm track or AUDIO IN needs Overbridge mode; PUMP keys off a track's MIDI trigs. Scenes are saved per kit on the Pi's card, never in the Rytm's kit or pattern. The elekloader builder pin moved to 2bcafa1. 2026-12-04 (README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER): update the Pi first, then the Rytm's two .elemod files or patcher build rel0-5-3-os1.74. The PRE fix changes the sound of PRE-routed Sidecar send FX and of USB outputs 2/3 (no longer polarity-inverted against the Rytm), so mixes balanced by ear may need a new listen. Known: LOOP:BAL and LOOP:LEV still listed but do nothing; LFOs show OFF after a rollback; the CHOP audition ignores GATE. 2026-12-06 (docs roadmap, 2026-12-05): 0.6.0 is being built as "a lean Rytm": a lighter Rytm firmware (less work per audio block, same sound bit for bit), a load meter on the web page, the Pi taking over sample playback and later the Rytm's delay and reverb, Sidecar LFOs in the Rytm's LFO menu, and a fix for samples uploaded or recorded while the Sidecar runs showing EMPTY SLOT on a SAMPLER track until a restart. Other Elektron boxes (Digitakt mk1, Digitone, Digitakt II, Digitone II, Octatrack) are now listed as research, where the roadmap earlier said they were not planned. 2026-12-21 (new getting-started/analog-four.md): the Analog Four MKII route on one page: OS 1.56 with the a4-sa12 build (unchanged since Sidecar 0.4.0) and Sidecar 0.5.3 on the Pi; 0.4.0 is the version run with an A4 on hardware, 0.5.3 passed the A4 test set in the emulator; machines are about 9 dB quieter since 0.5.0. 2026-12-27 (README): a new front page for musicians; no new release. 2026-12-30: the web patcher has a separate page for unreleased test builds: Sidecar 0.7.0 test version 5 for the Rytm and an Analog Four test version (a4-sa17), for testers only.
 
 _Related: mod for `elekloader` (README: the Rytm firmware part is an elekloader module); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, INSTALL-PI (2026-11-15), README, RELEASE-NOTES, docs (2026-11-16), README, RELEASE-NOTES 0.5.1, docs (2026-11-18), docs troubleshooting, web-ui (2026-11-22), README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs (2026-11-23), README, RELEASE-NOTES 0.5.1.2, install and upgrade docs (2026-11-25), README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, PATCHER, docs insert-fx, morph, what-works-now (2026-11-28), README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER, docs (2026-12-03; read 2026-12-04), docs roadmap (2026-12-05; read 2026-12-06), src/content/docs/getting-started/analog-four.md (read 2026-12-21), RELEASE-NOTES.md, KNOWN-ISSUES.md, docs 0.5 (read 2026-12-25), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-26), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-28)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, INSTALL-PI (2026-11-15), README, RELEASE-NOTES, docs (2026-11-16), README, RELEASE-NOTES 0.5.1, docs (2026-11-18), docs troubleshooting, web-ui (2026-11-22), README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs (2026-11-23), README, RELEASE-NOTES 0.5.1.2, install and upgrade docs (2026-11-25), README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, PATCHER, docs insert-fx, morph, what-works-now (2026-11-28), README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER, docs (2026-12-03; read 2026-12-04), docs roadmap (2026-12-05; read 2026-12-06), src/content/docs/getting-started/analog-four.md (read 2026-12-21), RELEASE-NOTES.md, KNOWN-ISSUES.md, docs 0.5 (read 2026-12-25), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-26), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-28), RELEASE-NOTES.md, README.md, public/patcher/builds.json (read 2027-01-02)_
+
+</details>
+
+### C7
+
+**A desktop app that controls the Machinedrum and Monomachine over SysEx and MIDI, with a DAW bridge plug-in.**
+
+A full editor for two machines from the time before Overbridge. C7 opens kits, sounds, patterns, songs and samples of the Machinedrum and Monomachine on the desktop, and its bridge plugin brings DAW automation.
+
+- edits kits, patterns, songs and samples
+- DAW automation through a bridge plugin
+- backs up and restores, and sends firmware updates
+
+**Good to know:** Built around the Machinedrum and Monomachine; support for the other machines is partial.
+
+[repo](https://github.com/sata1000000/C7)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.0.0 (tag, 2026-11-24): out of beta
+
+Desktop app controlling the Machinedrum and Monomachine over SysEx/MIDI (kits, sounds, patterns, songs, samples) with a DAW bridge plug-in for automation. GPL-3.0. 2026-11-25: v1.0.0 (2026-11-24) ends the beta; the warning that .c7 files made in the beta may not work afterwards is gone.
+
+_Sources: GitHub search 2026-11-02, README, README, tag v1.0.0 (2026-11-25), README.md (read 2027-01-02)_
 
 </details>
 
@@ -380,9 +483,11 @@ A cheat sheet for the curious: which byte in an Analog Four sound does what. Use
 
 <details><summary>Details and change log</summary>
 
+Base OS: Analog Four OS 1.40A
+
 Tables of the A4 sound SysEx bytes, from reverse engineering.
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, elektron-analog-four-sound-sysex.md (read 2027-01-02)_
 
 </details>
 
@@ -396,7 +501,7 @@ The other half of Sidecar. The Raspberry Pi makes the sound, and this patched op
 - built from your own OS file
 - a version for the Analog Four MKII
 
-**Good to know:** Do not combine it with newer elekloader cores unless the project says so; the build refuses overlaps.
+**Good to know:** Use the core file from the same release: it is elekloader's core with the project's own patches. Projects saved with a track on a Sidecar machine show it as DISABLE on the stock OS.
 
 [repo](https://github.com/trigcondition/sidecar-mods)
 
@@ -404,7 +509,7 @@ The other half of Sidecar. The Raspberry Pi makes the sound, and this patched op
 
 Version: Rytm firmware 0.6.0 (tag v0.6.0, 2026-12-24; with Sidecar 0.6.0): on elekloader core-ar2 0.23, one module rytm-sidecar-0.6.0-os1.74.elemod; FX OFFLOAD's Rytm side, LFO 2, SEND FX 1 and 2 as lockable fields with scene locks and PERF, a fix of stock's DIN MIDI OUT (SB60), a load meter and an I-cache half lock. Before: Rytm firmware 0.5.3 (tag v0.5.3 on a24720d, 2026-12-03; with Sidecar 0.5.3): a lag fix for heavy projects (per-block hooks run only when they have work, the stock sample player skips idle stock voices, the send-FX report compares only marked tracks); silence until a Sidecar host speaks (10 s after port-up, then a hello beacon every 30 s); a guard on stock's USB request queue (SB50). One .elemod with core 0.1, OS 1.74 only. Before: Rytm firmware 0.5.2 (tag v0.5.2, 2026-11-27, with Sidecar 0.5.2): the Rytm side of MORPH (scene morph in the audio interrupt, scene edit on stock pages, a knob press clears a scene lock), new locks the save would drop refused with stock's LOCK MEM FULL!, full send-FX names and pages for user effects, WAVETABLE labels, a re-hello; one .elemod with core 0.1, OS 1.74 only. Earlier: Rytm firmware 0.5.1.1 (tag v0.5.1.1, 2026-11-22, with Sidecar 0.5.1.1): 0.5.0 plus the stock sample player skipped under Sidecar machines and the SMPL key fix; OS 1.74 only, with elekloader core 0.1 (unchanged); earlier 0.5.0 (2026-11-16), 0.4.4 (2026-11-10)
 
-Base OS: Analog Rytm MKII OS 1.74 (0.5.0 has no 1.73 build; the tree still builds 1.73); Analog Four MKII (a4/)
+Base OS: Analog Rytm MKII OS 1.74 only (no 1.73 build since 0.5.0, and the tree no longer builds one); Analog Four MKII OS 1.56 (a4/)
 
 Tests: 0.5.3: full emulator suites (known exceptions: stock's UP+RECORD/UP+PLAY clash pair and three timing checks), 9 of 9 flash rehearsals in all four directions; it ran on a real Rytm with Pi 0.5.3, heavy projects tried with and without a Sidecar attached; the gate, idle-skip and quiet sections are marked emulator only (docs/ELEKLOADER.md, 2026-12-02). 0.5.2: full emulator suites, 447 of 447 sample-skip checks and 9 of 9 flash rehearsals; it has run on a real Rytm since 2026-11-26 with Pi 0.5.2, where an rc3 scene-edit gesture misfired on a Sidecar machine's SRC view (I251, fixed in rc4); new sections are still marked emulator only (docs/ELEKLOADER.md, 2026-11-28). Earlier: the 0.5.0 .syx, byte for byte, has run on a real Rytm since 2026-11-13; 4,011 emulator checks and 9 of 9 flash rehearsals; each new mod section is still marked emulator only (README and design notes, read 2026-11-16)
 
@@ -412,7 +517,7 @@ The source of the Analog Rytm MKII OS mods that Sidecar | Expander needs: patch 
 
 _Related: same project `sidecar-expander` (README: the Rytm mods that Sidecar | Expander uses); mod for `elekloader` (README: one elekloader module per OS) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README (2026-11-11), README, ELEKLOADER.md, design notes, re/os (v0.5.0, 2026-11-16), README, ELEKLOADER.md, 0021-ext and 0026-remote-ui design notes, registry, re/os (v0.5.1.1, 2026-11-23), tag v0.5.2, README, CONTRIBUTING, AGENTS.md, ELEKLOADER, design notes 0021-0029, re/os 1.73/1.74, registry/allocations.toml (2026-11-28), README, ELEKLOADER.md, design notes, registry (2026-12-03), README, mods/0032-din-tx/design.md, docs/HAZARDS.md (read 2026-12-25)_
+_Sources: state/NEW.md 2026-11-10, README, README (2026-11-11), README, ELEKLOADER.md, design notes, re/os (v0.5.0, 2026-11-16), README, ELEKLOADER.md, 0021-ext and 0026-remote-ui design notes, registry, re/os (v0.5.1.1, 2026-11-23), tag v0.5.2, README, CONTRIBUTING, AGENTS.md, ELEKLOADER, design notes 0021-0029, re/os 1.73/1.74, registry/allocations.toml (2026-11-28), README, ELEKLOADER.md, design notes, registry (2026-12-03), README, mods/0032-din-tx/design.md, docs/HAZARDS.md (read 2026-12-25), README.md, docs/ELEKLOADER.md (read 2027-01-02)_
 
 </details>
 
@@ -426,6 +531,8 @@ A test lab for AI agents. elkbench lets coding assistants try a mod on an emulat
 - one agent per unit at a time
 - screenshots and audio checks
 
+**Good to know:** Digitakt support has not been tried on a real unit.
+
 [repo](https://github.com/Iced-Cream/elkbench)
 
 <details><summary>Details and change log</summary>
@@ -434,15 +541,15 @@ One local MCP server per PC that gives AI agent sessions the same tools for test
 
 _Related: uses tool `analog-emu` (README: emulator first; sidecar-emu reaches analog-emu through it) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24)_
+_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24), README.md (read 2027-01-02)_
 
 </details>
 
 ### sidecar-emu (Sidecar emulator)
 
-**An emulator of the Raspberry Pi that runs the Sidecar engine, with a stand-in for the Analog Rytm MKII.**
+**An emulator of the Raspberry Pi that runs the Sidecar engine, with stand-ins for the Analog Rytm, Analog Four and Digitakt.**
 
-Sidecar without the hardware. This emulator stands in for the Raspberry Pi and pretends that a Rytm is plugged into it, so developers can rehearse risky updates at their desk.
+Sidecar without the hardware. This emulator stands in for the Raspberry Pi and pretends that Elektron machines are plugged into it, so developers can rehearse risky updates and two-box setups at their desk.
 
 [repo](https://github.com/Sidecar-Expander/sidecar-emu)
 
@@ -452,7 +559,7 @@ QEMU cut down to the Raspberry Pi 4B and the devices Sidecar's engine needs: boo
 
 _Related: uses tool `analog-emu` (README: through the emulated Pi into analog-emu); cites `sidecar-expander` (README: emulates the Sidecar engine) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README (2026-11-19), README (2026-11-22), README (2026-11-23), README (2026-11-27), repository address (2026-12-28)_
+_Sources: state/NEW.md 2026-11-10, README, README (2026-11-19), README (2026-11-22), README (2026-11-23), README (2026-11-27), repository address (2026-12-28), README.md, sidecar/run-sidecar.sh (read 2027-01-02)_
 
 </details>
 
@@ -474,9 +581,9 @@ The legendary partner of the Machinedrum. MCL turns the MegaCommand controller i
 
 Version: 5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26)
 
-Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower.
+Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower. 2026-12-31 (Changelog): MCL 5.11 asks for Machinedrum MDX X.20E and also works with X.20 F; the unreleased 5.12 imports the newer pattern format that X.20 F writes when a pattern has its own master length in steps.
 
-_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21)_
+_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21), Changelog (read 2027-01-02)_
 
 </details>
 
@@ -491,7 +598,7 @@ Flash once, then collect mods like cartridges. TELOS puts a small store on your 
 - safe start after a crash
 - projects remember their mods on several devices
 
-**Good to know:** Only mods made for this kind of loading work. The newest versions had not run on a unit under the TELOS name when we read them.
+**Good to know:** Only mods made for this kind of loading work. The Digitone mk1, Analog Four and Rytm ports have run on real units; the Digitakt, Digitone II, Model and Octatrack ports only in emulators.
 
 [repo](https://github.com/elekloader/telos)
 
@@ -507,7 +614,7 @@ An elekloader build that is flashed once and then links more mods at every boot 
 
 _Related: builds on `elekloader` (README: part of elekloader; built as an elekloader mod with core-dn1 and its +Drive boot linker) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31)_
+_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31), README.md, a4mk2/README.md (read 2027-01-02)_
 
 </details>
 
@@ -626,7 +733,7 @@ A small utility mod written once against elekloader's standard events (std1) tha
 
 _Related: mod for `elekloader` (README: a mod for elekloader, built on its std1 cores) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01)_
+_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01), README.md (read 2027-01-02)_
 
 </details>
 
@@ -654,7 +761,7 @@ Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not re
 
 Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28), README.md (read 2027-01-02)_
 
 </details>
 

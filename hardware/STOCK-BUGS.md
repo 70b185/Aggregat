@@ -117,6 +117,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock; on a unit the flush waits did last a million passes (I391) (not independently checked)
 - **Evidence:** `[doc]` (static) / `[hw]` (the counts) {heavylight-notes-1230} {own-findings-1230}
 
+### SB77. Random numbers run the same way after every start (Digitakt II)
+- **Device and OS:** Digitakt II, OS 1.16
+- **Area:** random generator
+- **Symptom:** stock draws the same sequence on every boot, so the second boot animation is practically never seen. The same is read for the Digitakt mk1 (1.53) and the Digitone mk1 (1.43).
+- **Trigger:** every start.
+- **Cause:** the generator (`0x401521C4`, state at `0x4099D688`) is never seeded.
+- **Workaround:** a splash-screen mod mixes in a DMA timer; the first draw after the start stays nearly fixed.
+- **Found by:** digitakt-ii-splash-screens
+- **Status:** open in stock
+- **Evidence:** `[hw]` {digitakt-ii-splash-screens-s0102}
+
 ## Digitone II
 
 ### SB1. eMMC TRIM fails with TRIM ERROR on a busy card
@@ -180,8 +191,9 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Workaround:** fixed by the `lfolength` mod (dn2_firmware_explore; supersedes `lfohold`); confirmed on hardware on an audio track (2026-10-09), MIDI tracks in the emulator.
 - **Test tip:** do not judge an LFO mod by ONE/HALF behaviour without comparing stock.
 - **Found by:** dn2_firmware_explore (seen on a unit)
+- **Update 2027-01-02:** OS 1.12 carries the same code (read, not tried on a unit). {dn2-firmware-explore-s0102}
 - **Status:** open in stock; fixed by a mod
-- **Evidence:** `[hw]` {dn2-firmware-explore}
+- **Evidence:** `[hw]` {dn2-firmware-explore} {dn2-firmware-explore-s0102}
 
 ### SB20. Each USB controller reset leaks a timer slot (DT2/DN2, static reading)
 - **Device and OS:** Digitakt II OS 1.17, Digitone II OS 1.12
@@ -203,8 +215,9 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Cause:** not described; the fix patches the lane update `0x40137770` and the LFO send loop's destination check `0x4012a340`.
 - **Workaround:** tap the track's trig key, or place a note trig; fixed by vitel2's MIDI LFO run mod (which also stops the CCs while the transport is stopped).
 - **Found by:** vitel2/digitone2-mods (README)
+- **Update 2027-01-02:** vitel2's source gives the cause: after a new project, and in projects loaded after it, the MIDI tracks' LFO lanes keep their stopped flags (lane +36 and +38, at `0x44640498` + 120 x track + 40 x lane). Only a note on the track clears them. {digitone2-mods-vitel2-s0102}
 - **Status:** open in stock; unconfirmed by us (H53)
-- **Evidence:** `[doc]` {dn2-mods-vitel2}
+- **Evidence:** `[doc]` {dn2-mods-vitel2} {digitone2-mods-vitel2-s0102}
 
 ### SB43. MACHINE SEL can put the cursor on the wrong row after a SYN/FLTR page change (Digitone II)
 - **Device and OS:** Digitone II, OS 1.12
@@ -264,6 +277,28 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock
 - **Evidence:** `[emu]` {dn2-cfw-1231}
 
+### SB79. Asking for a pattern dump during play costs a note (Digitone II)
+- **Device and OS:** Digitone II, OS 1.11
+- **Area:** SysEx dumps
+- **Symptom:** one note is missing per request.
+- **Trigger:** a pattern dump request while the sequencer plays.
+- **Cause:** the unit builds the dump on sequencer time.
+- **Workaround:** ask while the unit is stopped.
+- **Found by:** syxgrid
+- **Status:** open in stock
+- **Evidence:** `[hw]` {syxgrid-s0102}
+
+### SB80. One late audio block distorts everything until the next start (Digitone II)
+- **Device and OS:** Digitone II, OS 1.11 and 1.12
+- **Area:** audio processor
+- **Symptom:** all outputs stay distorted with a seam in every block, and load figures double.
+- **Trigger:** one DSP block over its time; seen with mods.
+- **Cause:** the audio task flips its codec bank flag (DM `0x268a38`) once per run instead of taking it from the DMA.
+- **Workaround:** stay within the block time; a restart clears it.
+- **Found by:** digitone-2-modding-skill
+- **Status:** open in stock
+- **Evidence:** `[hw]` {digitone-2-modding-skill-s0102}
+
 ## Digitone mk1
 
 ### SB6. The stock restart does not wait for the +Drive or drain the panel link
@@ -277,6 +312,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** elekloader (read from stock code)
 - **Status:** open in stock; worked around by a core
 - **Evidence:** `[doc]` {elekloader-core-dn1}
+
+### SB78. A file request without its closing zero freezes the unit (Digitone mk1)
+- **Device and OS:** Digitone mk1
+- **Area:** SysEx +Drive access
+- **Symptom:** the unit froze three times without a reply; only a power cycle helped and unsaved work was lost.
+- **Trigger:** the file-open request `0x54` with a path that does not end in a zero byte.
+- **Cause:** not stated.
+- **Workaround:** end every path with a zero byte.
+- **Found by:** dnx
+- **Status:** open in stock
+- **Evidence:** `[hw]` {dnx-s0102}
 
 ## Octatrack
 
@@ -623,6 +669,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock; fixed in octabam's main branch (no unit run stated)
 - **Evidence:** `[doc]` {octabam-1228}
 
+### SB82. A large burst of MIDI output hangs the unit (Octatrack)
+- **Device and OS:** Octatrack, OS 1.40C
+- **Area:** MIDI output
+- **Symptom:** the unit hangs; a controller that got hundreds of messages a second locked up.
+- **Trigger:** more than the 4 KB ring holds, sent at once by a mod through stock's sender.
+- **Cause:** the sender waits for room with interrupts masked, and only an interrupt empties the ring.
+- **Workaround:** send in small portions; elekloader's core has a paced send.
+- **Found by:** elekloader
+- **Status:** open in stock
+- **Evidence:** `[doc]` {elekloader-s0102}
+
 ## Analog Rytm
 
 ### SB18. Edits to hidden FX words overwrite the delay's saved TIME (latent)
@@ -751,8 +808,9 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Cause:** per sidecar-mods: messages leave a 4096-byte ring at `0x4b809000` by eDMA channel 37; real-time bytes go via the UART9 interrupt (`0x4000175e`). When they are out, the interrupt trusts the channel's DONE bit (`0x400017fa`): if the DMA interrupt (`0x400018da`, same level, served later) has not booked the transfer yet, the books run ahead of the wire and a writer waits in a loop with no time-out (`0x40001dfa..0x40001e34`), which is the UI task at STOP STOP; if DONE is left from the previous transfer, the waiting transfer is dropped. State words at `0x413da65c..0x413da67c`.
 - **Workaround:** sidecar-mods 0032-din-tx tells the cases apart by the channel's source address (TCD 37 SADDR `0xfc0454a0`); or keep clock and transport off DIN.
 - **Found by:** sidecar-mods (mods/0032-din-tx, 2026-12-23)
+- **Update 2027-01-02:** one unit froze at a STOP with these settings; that this fault was the reason is inferred. With the fix, about 27 double STOPs on that unit brought no freeze, which the project calls no proof. {sidecar-expander-s0102}
 - **Status:** open in stock; fixed in the Sidecar Rytm firmware 0.6.0 (emulator only)
-- **Evidence:** `[doc]` / `[emu]` {sidecar-mods-1225}
+- **Evidence:** `[doc]` / `[emu]` {sidecar-mods-1225} {sidecar-expander-s0102}
 
 ### SB63. Pressing NO while DELETING... shows can crash the unit when the project delete finishes (Analog Rytm MKII)
 - **Device and OS:** Analog Rytm MKII, OS 1.74
@@ -765,6 +823,39 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** Iced-Cream (exception seen on a unit running a modified build, 2026-12-14; cause traced to stock code)
 - **Status:** open in stock by code reading; **not reproduced on the unmodified OS**. With the core-ar2 guard the popup stayed up through repeated NO presses on a unit (not independently checked)
 - **Evidence:** `[doc]` {iced-cream-faults-1228}
+
+### SB72. The top bar shows a tempo such as 132.0 as 131.10 (Analog Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.73
+- **Area:** display
+- **Symptom:** the top bar shows BPM:131.10 while the TEMPO pop-up reads 132.0.
+- **Trigger:** tempos whose tenths round up to 10.
+- **Cause:** the tenths are rounded to 10 and not carried (tempo word `0x40287c9c` in 1/120 BPM, drawing code from `0x400c8490`).
+- **Workaround:** read the tempo in the pop-up.
+- **Found by:** MrScruff (rytm-mods-src)
+- **Status:** open in stock
+- **Evidence:** `[hw]` {rytm-mods-src-s0102}
+
+### SB73. MIDI clock out runs 0.2 % fast (Analog Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.73
+- **Area:** MIDI clock
+- **Symptom:** at 132.0 the clock out measured 132.26 BPM over 529 ticks, with ticks in bursts.
+- **Trigger:** clock send.
+- **Cause:** open.
+- **Workaround:** none known.
+- **Found by:** MrScruff (rytm-mods-src)
+- **Status:** open in stock
+- **Evidence:** `[hw]` {rytm-mods-src-s0102}
+
+### SB74. SAVE PROJECT AS offers a name with the tail of the old one (Analog Rytm MKII)
+- **Device and OS:** Analog Rytm MKII, OS 1.74
+- **Area:** project names
+- **Symptom:** SAVE PROJECT AS offers a mixed name such as PRESETSJECT.
+- **Trigger:** load a project whose name is shorter than NEW PROJECT.
+- **Cause:** the load at `0x4000cda2` copies the name without clearing the 16-byte field first, as the other callers do.
+- **Workaround:** type the name anew.
+- **Found by:** sn1c (rytm-track-swing)
+- **Status:** open in stock
+- **Evidence:** `[emu]` {rytm-track-swing-s0102}
 
 ## Model:Cycles
 
@@ -806,6 +897,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Status:** open in stock; fixed by a custom firmware
 - **Evidence:** `[doc]` {ems-fw}
 
+### SB85. A status request during a waveform dump hangs the machine (Monomachine)
+- **Device and OS:** Monomachine, OS 1.32B
+- **Area:** SysEx
+- **Symptom:** in the emulator the machine hung for good, with interrupts off. Not tried on a unit.
+- **Trigger:** a status request (0x70) while a DigiPRO waveform dump (0x5D) is being sent.
+- **Cause:** not stated.
+- **Workaround:** send nothing until the dump is in.
+- **Found by:** mdmm
+- **Status:** open in stock
+- **Evidence:** `[emu]` {mdmm-s0102}
+
 ## Analog Four
 
 ### SB23. The MKII can hang on its own restart after writing a new OS
@@ -831,6 +933,17 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** mdmm (B-133)
 - **Status:** open; seen on the unmodified OS in the emulator, a real unit "very likely" the same but not tried.
 - **Evidence:** `[emu]` {mdmm-091}
+
+### SB75. INIT NEW brings an old project's data back (Analog Four MKII)
+- **Device and OS:** Analog Four MKII
+- **Area:** projects
+- **Symptom:** the new project holds the kit, sounds and patterns of a project that was once in the slot; only name and tempo are new.
+- **Trigger:** INIT NEW on a slot that ever held a project, however it was cleared.
+- **Cause:** not stated.
+- **Workaround:** use CREATE NEW, which starts empty.
+- **Found by:** elkbench
+- **Status:** open in stock
+- **Evidence:** `[doc]` {elkbench-s0102}
 
 ## Syntakt
 
@@ -890,6 +1003,54 @@ SB20 (below, under Digitone II) concerns the Digitakt II too.
 - **Found by:** 70b185 (private notes, reported 2026-12-30; stock OS in digikit's emulator)
 - **Status:** open in stock; emulator only, not checked on a unit (not independently checked)
 - **Evidence:** `[emu]` {own-findings-1230}
+
+## Digitakt mk1
+
+### SB76. A note-off and a note-on in the same tick leave a voice droning (Digitakt mk1)
+- **Device and OS:** Digitakt mk1, seen with OS 1.52A; the project carries the same fix for 1.54
+- **Area:** audio voices
+- **Symptom:** a voice plays on for good while the unit counts it as free; CC 120 stops it.
+- **Trigger:** a note-off and a note-on on one voice in one tick. It was seen with a modded loopback that sends such bursts.
+- **Cause:** the clean-up at the end of the audio tick spares voices triggered again after an expired LEN, but not after a note-off.
+- **Workaround:** fixed in DT OG++.
+- **Found by:** dt-og-plus-plus
+- **Status:** open in stock
+- **Evidence:** `[hw]` {dt-og-plus-plus-s0102}
+
+### SB81. A screenshot request can answer with blank pictures from then on (Digitakt 1.53)
+- **Device and OS:** Digitakt 1.53, Digitone 1.43 and 1.44, Model:Cycles and Model:Samples 1.13
+- **Area:** screenshots over SysEx
+- **Symptom:** read from the code, never seen: later screenshots come back blank, and a late copy writes 1 KB into a freed buffer.
+- **Trigger:** the screen copy finishes before the handler waits for it.
+- **Cause:** the semaphore stays posted.
+- **Workaround:** none known.
+- **Found by:** Iced-Cream (digiscreen)
+- **Status:** open in stock
+- **Evidence:** `[doc]` {digiscreen-s0102}
+
+## Machinedrum
+
+### SB83. Group bytes in a kit are used without a check (Machinedrum SPS-1UW)
+- **Device and OS:** Machinedrum SPS-1UW, OS 1.63 (seen on a build based on X.13)
+- **Area:** kits
+- **Symptom:** trigs write outside their table into the running system's memory.
+- **Trigger:** a kit received over SysEx whose trig-group or mute-group bytes lie between 0x10 and 0xFE.
+- **Cause:** two readers reject only 0xFF, and the receive stores the bytes as they come.
+- **Workaround:** check these 32 bytes before sending a kit.
+- **Found by:** machinedrum-kit
+- **Status:** open in stock
+- **Evidence:** `[doc]` {machinedrum-kit-s0102}
+
+### SB84. CTR-8P forgets its destinations on copy and paste (Machinedrum)
+- **Device and OS:** Machinedrum, stock OS (version not stated)
+- **Area:** copy and paste
+- **Symptom:** the destinations are gone.
+- **Trigger:** a track, a machine or an LFO is copied and pasted, or an LFO is cleared.
+- **Cause:** not stated.
+- **Workaround:** fixed in em's firmware 26C31.
+- **Found by:** ems-machinedrum-firmware
+- **Status:** open in stock
+- **Evidence:** `[doc]` {ems-machinedrum-firmware-s0102}
 
 ## Looks like a bug, is not
 

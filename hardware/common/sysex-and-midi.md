@@ -37,7 +37,7 @@ Compared: libanalogrytm (Analog Rytm, 2014) against digi-roll's protocol notes (
   - Rytm: dumps `0x52` kit, `0x53` sound, `0x54` pattern, `0x55` song, `0x56` settings, `0x57` global; `0x58-0x5D` the same objects from the unsaved work buffer; requests `0x62-0x6D` the same way.
   - Digitakt / Digitakt II / Digitone II: `0x50` pattern plus kit in one message, `0x51` pattern, `0x52` kit, `0x53` sound, `0x54` project settings; requests `0x60-0x64`, and `0x6F` asks for the whole project.
   - So `0x54` is a Rytm pattern but a DT2/DN2 project-settings message. syxgrid's guess "`0x53` = kit" for the DN2 (graded D, unknown) is a sound dump by digi-roll's table. `[doc]` {libanalogrytm-sysex} {digi-roll-protocol} {syxgrid-map}
-- **The index byte on receive:** a DN2 stores a received pattern in the slot armed on the device, not in the index the message carries (syxgrid, on a unit). libanalogrytm does not say what a Rytm does with it. `[hw]` {syxgrid-map}
+- **The index byte on receive:** a DN2 stores a received pattern in the slot armed on the device, not in the index the message carries (syxgrid, on a unit). libanalogrytm does not say what a Rytm does with it. `[hw]` {syxgrid-map} Update 2027-01-02: this holds while SYSEX RECEIVE waits. With no receive menu open, a DN2 stores a pattern with kit in the slot that byte 9 names, in RAM until saved. `[emu]` {syxgrid-s0102}
 - **Device byte in dumps:** Rytm (libanalogrytm's era, MKI) `0x07`; Digitakt `0x0A`; Digitakt II `0x14`; Digitone II `0x15`. A DN2 answered only `0x15` in a sweep and ignored `0x0B-0x0E`, `0x14` and `0x16`. The same bytes appear in the OS files ([`firmware-container.md`](firmware-container.md)). `[doc]` {libanalogrytm-sysex} {digi-roll-protocol}
 
 **Three different device ids.** They are easy to mix up, and the same number means different devices in different namespaces:
@@ -67,7 +67,7 @@ Compared: libanalogrytm (Analog Rytm, 2014) against digi-roll's protocol notes (
 ## Digitone II pattern dump: hardware-confirmed offsets (syxgrid's map v1.13.0, CC BY 4.0, facts restated) {syxgrid-map}
 syxgrid grades 45 mappings A (hardware-confirmed) to D (unknown). The 23 level-A facts are listed here, plus the message frame (level B, marked); read the source for B/C/D and the evidence. `[hw]`
 - **Message:** product byte `0x15`, message type `0x50` (pattern). A pattern dump is 114,118 bytes. The body from raw byte 10 to 114113 is 7-bit packed (one control byte per 7 payload bytes); "decoded" offsets below are into the unpacked payload. syxgrid grades the product byte, the message type and the packed range B: proven on its fixture dumps, not checked against the unit (checked 2026-12-21). `[doc]` {syxgrid-map}
-- **Slot:** raw byte 9 is the slot the device dumped from (0 = A01 ... 127 = H16), **not a destination**. A received pattern is stored in the slot **armed on the device**, advancing by one per pattern.
+- **Slot:** raw byte 9 is the slot the device dumped from (0 = A01 ... 127 = H16), **not a destination**. A received pattern is stored in the slot **armed on the device**, advancing by one per pattern. Update 2027-01-02: with no receive menu open, byte 9 is the destination on a DN2. `[emu]` {syxgrid-s0102}
 - **Step states:** at decoded `4 + 1187*(track-1) + 2*(step-1)`, two bytes per step, 16 tracks x 128 steps.
   - Odd-step trig `03 81`, even-step trig `03 91`. `03 90` / `03 80` (bit 0 clear) is not an occupied step.
   - First byte `0x78` = trigless trig (parameter automation, no note).
@@ -156,8 +156,8 @@ Commands `0x57/0x58/0x59` (file write) verified on hardware for a single chunk a
 
 ## Operating notes
 - Digitone II must be in SYSEX RECEIVE mode to accept a pattern; it lands in the slot selected on the device; queued patterns land consecutively; raise the gap (ms) if large dumps lose trigs. `[doc]` {syxgrid}
-- Web MIDI needs Chromium over HTTPS/localhost; Chrome/Edge 152 break SysEx receive on macOS (sending works). `[doc]` {syxgrid}
-- NRPN groups (Digitakt II, MCP project): MSB 1 = track/trig/source/filter/amp, MSB 2 = FX, MSB 3 = trig note/velocity/length. Sample select is NRPN MSB 1 / LSB 3 per one forum user, who found that sample-slot control by NRPN looked broken and that a separate "sample slot" + "bank" CC pair may be the real route. `[?]` {digitakt-midi-mcp} {elektronauts-dt2-sample-slot}
+- Web MIDI needs Chromium over HTTPS/localhost; Chrome/Edge 152 break SysEx receive on macOS (sending works). `[doc]` {syxgrid} Update 2027-01-02: Chromium 153 receives SysEx on macOS again. `[doc]` {syxgrid-s0102}
+- NRPN groups (Digitakt II, MCP project): MSB 1 = track/trig/source/filter/amp, MSB 2 = FX, MSB 3 = trig note/velocity/length. Sample select is NRPN MSB 1 / LSB 3 per one forum user, who found that sample-slot control by NRPN looked broken and that a separate "sample slot" + "bank" CC pair may be the real route. `[?]` {digitakt-midi-mcp} {elektronauts-dt2-sample-slot} Update 2027-01-02: greipr agrees. On the DT2, NRPN 1/3 can send the same value for neighbouring samples; the slot is CC 19 or NRPN 1/8, the bank CC 24 or NRPN 1/9. The Digitakt mk1 uses NRPN 1/3 without this fault. `[doc]` {greipr-s0102}
 - External sequencing: the Digitakt needed MIDI Start + clock pulses + Stop to play when externally controlled (MCP project note). `[doc]` {digitakt-midi-mcp}
 - Sample swapping via CC happens on the **next** trigger, not on a trigger that sends the CC (forum report). `[?]` {elektronauts-dt2-sample-slot}
 - Overbridge (USB multitrack audio + parameter control) is proprietary; Overwitch reimplements the audio side on Linux for Overbridge-2 devices incl. Analog Heat. {overwitch}
@@ -287,3 +287,9 @@ Tested by sending messages to the stock OS's own receive code in an emulator, no
 - **A very large USB message jams USB MIDI.** From 154,626 bytes in one message the OS runs out of receive buffers and takes in nothing more over USB MIDI; it was still stuck 50 s later. DIN MIDI and the panel kept working. Plugging USB in again did not clear it on the Rytm and was not tried on the Analog Four. A restart probably clears it, which was not tested. `[emu]`
 - **Weaker evidence for the Analog Four over DIN:** it never answers a long message there, so that limit was read from the message reaching the OS's MIDI code. `[emu]`
 - **For tools:** split larger data into several messages, and treat a missing reply as a possible size problem. `[?]`
+
+## Findings from the full re-read of all projects (2027-01-02)
+- **mk1 Digi and Model boxes:** While the device answers a screenshot request, incoming MIDI (DIN and USB) is queued, about 12 ms per request in the emulator; it matters when polling during play. `[emu]` {digiscreen-s0102}
+- **Windows SysEx clients (Syntakt 1.40A dumps):** A whole-project dump captured with a stock Windows MIDI utility had 666 inserted bytes above 0x7F; Windows hands long SysEx over in small buffers. Dump single patterns and check length and checksum. `[hw]` {digitakt-to-syntakt-s0102}
+- **Windows clients (python-rtmidi):** python-rtmidi on Windows delivers only the first 1,024 bytes of a long SysEx and mido then drops it silently, which looks like a device that sends nothing. `[hw]` {digitakt-to-syntakt-s0102}
+- **Elektron devices with the screen request (stock OS):** Elek View warns that requesting screenshots over MIDI, alone or in a row as a live view, can disturb time-critical data such as received MIDI clock and cause sync jitter. No measurement is given. `[doc]` {elek-view-s0102}

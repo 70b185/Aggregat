@@ -3,9 +3,9 @@
 
 Every address that a fact names, per device, in address order. One line per address; the facts that name it follow, best evidence first. Two facts at the same address with different claims are worth a look: they may be a conflict (add it to [CONFLICTS.md](CONFLICTS.md)) or a RAM range two projects both use (rule area G8 in the [research map](../research/RESEARCH-MAP.md)). Addresses differ between OS versions; the fact text says which.
 
-Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
+Data checked 2027-01-02, research snapshot `3ec4e84f914a`.
 
-## Digitakt (MKI) (199 addresses)
+## Digitakt (MKI) (219 addresses)
 
 | Address | Facts |
 |---|---|
@@ -30,6 +30,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400028c6` | [emu] [digitakt.md:179](../hardware/devices/digitakt.md#L179) The live MIDI path in and out (OS 1.54, digiemu and one unit, Digi Expression, 2026-11-07) |
 | `0x40003d90` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
 | `0x40003f5e` | [doc] [digitakt.md:173](../hardware/devices/digitakt.md#L173) USB AUDIO/MIDI stream and the Overbridge block (OS 1.54, USB MULTI, 2026-12-24) |
+| `0x40004404` | [doc] [digitakt.md:234](../hardware/devices/digitakt.md#L234) Findings from the full re-read of all projects (2027-01-02) |
+| `0x40004990` | [doc] [digitakt.md:234](../hardware/devices/digitakt.md#L234) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400099b6` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
 | `0x4000a770` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
 | `0x4000a7d6` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
@@ -39,6 +41,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4000f534` | [doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
 | `0x4000fe10` | [emu] [digitakt.md:124](../hardware/devices/digitakt.md#L124) Modwerk CC Remap: the incoming-CC path (OS 1.54, Core 2.1, 2026-10-29 to 11-12) |
 | `0x40010b62` | [emu] [digitakt.md:124](../hardware/devices/digitakt.md#L124) Modwerk CC Remap: the incoming-CC path (OS 1.54, Core 2.1, 2026-10-29 to 11-12) |
+| `0x40010d50` | [doc] [digitakt.md:218](../hardware/devices/digitakt.md#L218) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40013ee4` | [doc] [digitakt.md:144](../hardware/devices/digitakt.md#L144) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x400158d2` | [doc] [digitakt.md:77](../hardware/devices/digitakt.md#L77) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x400158ec` | [doc] [digitakt.md:77](../hardware/devices/digitakt.md#L77) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
@@ -64,6 +67,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400583fc` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
 | `0x40058800` | [doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
 | `0x400601f0` | [doc] [digitakt.md:87](../hardware/devices/digitakt.md#L87) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
+| `0x4006c2fa` | [doc] [digitakt.md:216](../hardware/devices/digitakt.md#L216) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4006e816` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4006e8fe` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4006f4be` | [emu] [digitakt.md:141](../hardware/devices/digitakt.md#L141) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
@@ -88,13 +92,14 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40070492` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step"<br>[doc] [digitakt.md:198](../hardware/devices/digitakt.md#L198) Trig keys, MIDI input and an unused jump (OS 1.54, 2026-12-30) |
 | `0x40070a98` | [?] [digitakt.md:159](../hardware/devices/digitakt.md#L159) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x40070ba0` | [?] [digitakt.md:159](../hardware/devices/digitakt.md#L159) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
-| `0x400716c0` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12)<br>[doc] [digitakt.md:18](../hardware/devices/digitakt.md#L18) Memory and code placement (core 2.x, elekloader) |
+| `0x400716c0` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12)<br>[doc] [digitakt.md:18](../hardware/devices/digitakt.md#L18) Memory and code placement (core 2.x, elekloader)<br>[doc] [digitakt.md:226](../hardware/devices/digitakt.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400721e6` | [doc] [digitakt.md:78](../hardware/devices/digitakt.md#L78) elekloader core 4.1-4.3 and compatibility (2026-11-10)<br>[doc] [digitakt.md:83](../hardware/devices/digitakt.md#L83) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x40073304` | [emu] [digitakt.md:101](../hardware/devices/digitakt.md#L101) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x400741d8` | [emu] [digitakt.md:86](../hardware/devices/digitakt.md#L86) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x4007425e` | [emu] [digitakt.md:86](../hardware/devices/digitakt.md#L86) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x4007472a` | [emu] [digitakt.md:86](../hardware/devices/digitakt.md#L86) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x40074c60` | [emu] [digitakt.md:102](../hardware/devices/digitakt.md#L102) Digi CMI on the unit (OS 1.54, 2026-11-12) |
+| `0x40074df2` | [doc] [digitakt.md:227](../hardware/devices/digitakt.md#L227) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400758b8` | [emu] [digitakt.md:105](../hardware/devices/digitakt.md#L105) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x40075ea2` | [emu] [digitakt.md:105](../hardware/devices/digitakt.md#L105) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x40075eac` | [emu] [digitakt.md:105](../hardware/devices/digitakt.md#L105) Digi CMI on the unit (OS 1.54, 2026-11-12) |
@@ -106,14 +111,20 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4007629a` | [doc] [digitakt.md:18](../hardware/devices/digitakt.md#L18) Memory and code placement (core 2.x, elekloader) |
 | `0x400763b4` | [doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x40077428` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12)<br>[doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
+| `0x40077490` | [doc] [digitakt.md:226](../hardware/devices/digitakt.md#L226) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400777ca` | [doc] [digitakt.md:226](../hardware/devices/digitakt.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40077eb2` | [doc] [digitakt.md:93](../hardware/devices/digitakt.md#L93) Modwerk Digi Perform (OS 1.53/1.54, 2026-11-11) |
+| `0x40078040` | [doc] [digitakt.md:226](../hardware/devices/digitakt.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400784c8` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12)<br>[doc] [digitakt.md:20](../hardware/devices/digitakt.md#L20) Memory and code placement (core 2.x, elekloader) |
 | `0x400784e0` | [emu] [digitakt.md:86](../hardware/devices/digitakt.md#L86) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x40079cc2` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x40079d22` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x40079f86` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
 | `0x4007a300` | [doc] [digitakt.md:81](../hardware/devices/digitakt.md#L81) elekloader core 4.1-4.3 and compatibility (2026-11-10) |
+| `0x4007a4ce` | [doc] [digitakt.md:220](../hardware/devices/digitakt.md#L220) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4007a6a6` | [doc] [digitakt.md:220](../hardware/devices/digitakt.md#L220) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4008ca5a` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
+| `0x40090e82` | [doc] [digitakt.md:216](../hardware/devices/digitakt.md#L216) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40092890` | [doc] [digitakt.md:145](../hardware/devices/digitakt.md#L145) seq-events, Ctrl All, Kit A/B, Real Units, GESTALT: step fire, lock setter, kit reload, compressor words (OS 1.53/1.54, 2026-11-27) |
 | `0x4009e928` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
 | `0x400c9a3a` | [doc] [digitakt.md:111](../hardware/devices/digitakt.md#L111) LED colours mod on the unit (OS 1.54, 2026-11-16) |
@@ -179,14 +190,21 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4199ed0b` | [?] [digitakt.md:161](../hardware/devices/digitakt.md#L161) The playhead: per-track sequencer arrays (OS 1.54, static reading and digiemu, 2026-12-06) |
 | `0x4199ed64` | [doc] [emu] [digitakt.md:100](../hardware/devices/digitakt.md#L100) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 | `0x4199ef54` | [emu] [digitakt.md:101](../hardware/devices/digitakt.md#L101) Digi CMI on the unit (OS 1.54, 2026-11-12) |
+| `0x4199f114` | [emu] [digitakt.md:223](../hardware/devices/digitakt.md#L223) Findings from the full re-read of all projects (2027-01-02) |
 | `0x421f9b90` | [doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x421fa2fc` | [doc] [digitakt.md:87](../hardware/devices/digitakt.md#L87) Stock compressor, read by Synfact (OS 1.54, 2026-11-20) |
 | `0x421fab90` | [doc] [digitakt.md:133](../hardware/devices/digitakt.md#L133) T9-KeyScale: addresses for an OS 1.53 port (OS 1.54, 2026-11-20) |
 | `0x421fb410` | [doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x4237df90` | [doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
+| `0x4237ef90` | [emu] [digitakt.md:223](../hardware/devices/digitakt.md#L223) Findings from the full re-read of all projects (2027-01-02) |
+| `0x42380000` | [emu] [digitakt.md:223](../hardware/devices/digitakt.md#L223) Findings from the full re-read of all projects (2027-01-02) |
+| `0x42480000` | [emu] [digitakt.md:223](../hardware/devices/digitakt.md#L223) Findings from the full re-read of all projects (2027-01-02) |
 | `0x42c5ba64` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
 | `0x431650e0` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
+| `0x431b8000` | [doc] [digitakt.md:221](../hardware/devices/digitakt.md#L221) Findings from the full re-read of all projects (2027-01-02) |
 | `0x43229e60` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
+| `0x4357ffff` | [doc] [digitakt.md:221](../hardware/devices/digitakt.md#L221) Findings from the full re-read of all projects (2027-01-02) |
+| `0x43580000` | [doc] [digitakt.md:221](../hardware/devices/digitakt.md#L221) Findings from the full re-read of all projects (2027-01-02) |
 | `0x439902a0` | [doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x439d1000` | [hw] [digitakt.md:202](../hardware/devices/digitakt.md#L202) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30)<br>[doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
 | `0x43bd84e0` | [doc] [dt2-dn2-st-routines.md:106](../hardware/common/dt2-dn2-st-routines.md#L106) The unused "jump at the next step" |
@@ -195,9 +213,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x47be0000` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x47c00000` | [doc] [digitakt.md:16](../hardware/devices/digitakt.md#L16) Memory and code placement (core 2.x, elekloader)<br>[doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x48000000` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device<br>[doc] [digitakt.md:201](../hardware/devices/digitakt.md#L201) Memory map and recovery (OS 1.52A and 1.54, dt_og_plus_plus, 2026-12-30) |
+| `0x4ba8f080` | [hw] [digitakt.md:214](../hardware/devices/digitakt.md#L214) Findings from the full re-read of all projects (2027-01-02) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
-| `0x80001a18` | [emu] [digitakt.md:25](../hardware/devices/digitakt.md#L25) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu)<br>[doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
+| `0x80001000` | [hw] [digitakt.md:214](../hardware/devices/digitakt.md#L214) Findings from the full re-read of all projects (2027-01-02) |
+| `0x80001a18` | [emu] [digitakt.md:25](../hardware/devices/digitakt.md#L25) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu)<br>[doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu)<br>[doc] [digitakt.md:226](../hardware/devices/digitakt.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0x800032c4` | [doc] [digitakt.md:30](../hardware/devices/digitakt.md#L30) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x80003360` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
 | `0x80008000` | [doc] [digitakt.md:24](../hardware/devices/digitakt.md#L24) Render path, injection point and key tables (digigrain's platform skills, OS 1.53, Ghidra plus digiemu) |
@@ -209,7 +229,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xfc07000c` | [doc] [digitakt.md:13](../hardware/devices/digitakt.md#L13) Where the audio runs (Digiwerk prior-art survey, 2026-10) |
 | `0xfc080004` | [emu] [hw] [digitakt.md:97](../hardware/devices/digitakt.md#L97) Digi CMI on the unit (OS 1.54, 2026-11-12) |
 
-## Digitakt II (1108 addresses)
+## Digitakt II (1137 addresses)
 
 | Address | Facts |
 |---|---|
@@ -218,13 +238,16 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x00011400` | [?] [digitakt-2.md:448](../hardware/devices/digitakt-2.md#L448) Stock side panels, tag masks, the step keys' LED write and trig edits (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 204 and 205, 2026-12-15/16) |
 | `0x00014010` | [doc] [digitakt-2.md:250](../hardware/devices/digitakt-2.md#L250) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x00015acc` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
-| `0x00015c00` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
+| `0x00015c00` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17)<br>[doc] [digitakt-2.md:686](../hardware/devices/digitakt-2.md#L686) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00016000` | [doc] [digitakt-2.md:352](../hardware/devices/digitakt-2.md#L352) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
 | `0x00017000` | [doc] [digitakt-2.md:352](../hardware/devices/digitakt-2.md#L352) digikit device data: rows, value classes, kit sectors, hook contexts (OS 1.17, static, 2026-11-25) |
 | `0x00017e50` | [emu] [digitakt-2.md:573](../hardware/devices/digitakt-2.md#L573) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x00019200` | [untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 | `0x0001cef0` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x0001db60` | [doc] [hw] [digitakt-2.md:184](../hardware/devices/digitakt-2.md#L184) Project and kit storage (digikit finding 121, DT2 1.17) |
+| `0x0001db74` | [doc] [digitakt-2.md:684](../hardware/devices/digitakt-2.md#L684) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0001db79` | [doc] [digitakt-2.md:684](../hardware/devices/digitakt-2.md#L684) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0001db7a` | [doc] [digitakt-2.md:684](../hardware/devices/digitakt-2.md#L684) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0001db8c` | [doc] [digitakt-2.md:183](../hardware/devices/digitakt-2.md#L183) Project and kit storage (digikit finding 121, DT2 1.17) |
 | `0x00020000` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x00028000` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
@@ -337,6 +360,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x007ff000` | [emu] [digitakt-2.md:529](../hardware/devices/digitakt-2.md#L529) Macro mode's readings: keys, LEDs, frame values (DT2 1.17, DN2 1.12, 2026-11) |
 | `0x007ff001` | [emu] [digitakt-2.md:529](../hardware/devices/digitakt-2.md#L529) Macro mode's readings: keys, LEDs, frame values (DT2 1.17, DN2 1.12, 2026-11) |
 | `0x00800000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [toolchain-and-emulators.md:28](../hardware/common/toolchain-and-emulators.md#L28) Compilers and builders |
+| `0x00ae0200` | [doc] [digitakt-2.md:686](../hardware/devices/digitakt-2.md#L686) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00b80000` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x00b81368` | [doc] [digitakt-2-dsp-optimizing.md:119](../hardware/devices/digitakt-2-dsp-optimizing.md#L119) What the stock SHARC kernels look like (digikit finding 72, DT2 1.17 and DN2 1.12, static) |
 | `0x00b85af7` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
@@ -344,6 +368,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x00b86014` | [doc] [digitakt-2-sharc-measured.md:24](../hardware/devices/digitakt-2-sharc-measured.md#L24) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x00b863ca` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
 | `0x00b863df` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
+| `0x00c3ee00` | [doc] [digitakt-2.md:686](../hardware/devices/digitakt-2.md#L686) Findings from the full re-read of all projects (2027-01-02) |
+| `0x00dcd400` | [doc] [digitakt-2.md:686](../hardware/devices/digitakt-2.md#L686) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00dd9604` | [doc] [digitakt-2.md:299](../hardware/devices/digitakt-2.md#L299) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x00ffffff` | [doc] [toolchain-and-emulators.md:28](../hardware/common/toolchain-and-emulators.md#L28) Compilers and builders |
 | `0x01000000` | [doc] [digitakt-2.md:219](../hardware/devices/digitakt-2.md#L219) USB take-over failures and card speed (digikit, 2026-11-13) |
@@ -356,14 +382,15 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x07674700` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
 | `0x19000400` | [emu] [digitakt-2.md:148](../hardware/devices/digitakt-2.md#L148) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator) |
 | `0x20000000` | [hw] [digitakt-2-sharc-measured.md:25](../hardware/devices/digitakt-2-sharc-measured.md#L25) 2. FreeRTOS on the DT2 SHARC (static, confirmed by a task-switch hook on the unit) |
-| `0x2001ab7c` | [hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x2001ab7c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
 | `0x20088000` | [hw] [digitakt-2-sharc-measured.md:92](../hardware/devices/digitakt-2-sharc-measured.md#L92) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
-| `0x2008823c` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x20088400` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x2008823c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x20088400` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
 | `0x200a0000` | [hw] [digitakt-2-sharc-measured.md:92](../hardware/devices/digitakt-2-sharc-measured.md#L92) 8b. L1 banks 1 and 2, the audio task, memory reads (DT2 1.17, 2026-12-30) |
-| `0x200b0000` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200f5a74` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:398](../hardware/devices/digitakt-2.md#L398) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x200fa000` | [hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200b0000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200bee00` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200f5a74` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way<br>[doc] [hw] [digitakt-2.md:398](../hardware/devices/digitakt-2.md#L398) Digi2 machines on elekloader core-dt2 1.3; digikit heap claim and menu rows (DT2 1.17, 2026-11-24/30)<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory |
+| `0x200fa000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [memory-maps.md:91](../hardware/common/memory-maps.md#L91) Digitakt II: who uses which memory and hook site (compared across six projects, 2026-11-02)<br>[hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
 | `0x200fe000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
 | `0x20100000` | [hw] [digitakt-2-sharc-measured.md:64](../hardware/devices/digitakt-2-sharc-measured.md#L64) 6. Memory rules learned the hard way |
 | `0x28240000` | [hw] [digitakt-2-dsp-optimizing.md:80](../hardware/devices/digitakt-2-dsp-optimizing.md#L80) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01) |
@@ -453,6 +480,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4001fa0e` | [doc] [dt2-dn2-st-routines.md:72](../hardware/common/dt2-dn2-st-routines.md#L72) Project, pattern, clipboard |
 | `0x4001ff74` | [doc] [dt2-dn2-st-routines.md:43](../hardware/common/dt2-dn2-st-routines.md#L43) Tracks, trigs, locks and parameters |
 | `0x40020172` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
+| `0x40020388` | [hw] [digitakt-2.md:683](../hardware/devices/digitakt-2.md#L683) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40020960` | [doc] [digitakt-2.md:190](../hardware/devices/digitakt-2.md#L190) Projects, sample rows and the recorder (dt2-machine-lab Sketch, OS 1.16 and 1.17, 2026-11-13) |
 | `0x40022a10` | [emu] [digitakt-2.md:463](../hardware/devices/digitakt-2.md#L463) The trig keys' pattern page (DT2 1.17, DN2 1.12, ST 1.42; digikit finding 212, 2026-12-18) |
 | `0x40022d8e` | [doc] [dt2-dn2-st-routines.md:37](../hardware/common/dt2-dn2-st-routines.md#L37) Tracks, trigs, locks and parameters |
@@ -525,11 +553,13 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40033d06` | [doc] [digitakt-2.md:256](../hardware/devices/digitakt-2.md#L256) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x40033d94` | [doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x40035cca` | [doc] [digitakt-2.md:168](../hardware/devices/digitakt-2.md#L168) DN2 1.12, 2026-11-10) |
+| `0x40035e12` | [emu] [digitakt-2.md:677](../hardware/devices/digitakt-2.md#L677) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40036216` | [doc] [dt2-dn2-st-routines.md:45](../hardware/common/dt2-dn2-st-routines.md#L45) Tracks, trigs, locks and parameters |
 | `0x40036266` | [doc] [dt2-dn2-st-routines.md:44](../hardware/common/dt2-dn2-st-routines.md#L44) Tracks, trigs, locks and parameters |
 | `0x40036560` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x40036798` | [doc] [emu] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x4003696e` | [doc] [emu] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x40036cba` | [emu] [digitakt-2.md:677](../hardware/devices/digitakt-2.md#L677) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40037326` | [doc] [digitakt-2.md:503](../hardware/devices/digitakt-2.md#L503) Parameter writes, lock rows and shared storage indexes (DT2 1.17, DN2 1.11/1.12, 2026-12-27) |
 | `0x40037e0c` | [doc] [dt2-dn2-st-routines.md:93](../hardware/common/dt2-dn2-st-routines.md#L93) Pages and drawing |
 | `0x4003842c` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
@@ -650,6 +680,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40063f92` | [doc] [dt2-dn2-st-routines.md:93](../hardware/common/dt2-dn2-st-routines.md#L93) Pages and drawing |
 | `0x4006448a` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x400645a0` | [doc] [digitakt-2.md:429](../hardware/devices/digitakt-2.md#L429) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
+| `0x40064aec` | [emu] [digitakt-2.md:677](../hardware/devices/digitakt-2.md#L677) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4006598a` | [doc] [dt2-dn2-st-routines.md:97](../hardware/common/dt2-dn2-st-routines.md#L97) Pages and drawing |
 | `0x40068b96` | [emu] [digitakt-2.md:280](../hardware/devices/digitakt-2.md#L280) Modwerk base 8650bb8a, Euclidean Scale and Mute Latch (OS 1.17, 2026-11-08..17) |
 | `0x400691e2` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
@@ -809,7 +840,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x401132c0` | [doc] [dt2-dn2-st-routines.md:95](../hardware/common/dt2-dn2-st-routines.md#L95) Pages and drawing |
 | `0x4011364e` | [doc] [digitakt-2.md:452](../hardware/devices/digitakt-2.md#L452) Stock UI internals: parameter rows, the encoder filter, key events, fonts and geometry (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 200-203, 206, 207, 2026-12-15..17) |
 | `0x40113700` | [emu] [digitakt-2.md:133](../hardware/devices/digitakt-2.md#L133) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12) |
-| `0x40113dc8` | [doc] [dt2-dn2-st-routines.md:94](../hardware/common/dt2-dn2-st-routines.md#L94) Pages and drawing<br>[doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x40113dc8` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [dt2-dn2-st-routines.md:94](../hardware/common/dt2-dn2-st-routines.md#L94) Pages and drawing<br>[doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x40114168` | [doc] [digitakt-2.md:430](../hardware/devices/digitakt-2.md#L430) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x4011467a` | [doc] [digitakt-2.md:323](../hardware/devices/digitakt-2.md#L323) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x401147f0` | [doc] [dt2-dn2-st-routines.md:99](../hardware/common/dt2-dn2-st-routines.md#L99) Pages and drawing |
@@ -957,14 +988,17 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4016e9c8` | [doc] [dt2-dn2-st-routines.md:65](../hardware/common/dt2-dn2-st-routines.md#L65) Project, pattern, clipboard |
 | `0x4016ea6e` | [doc] [dt2-dn2-st-routines.md:51](../hardware/common/dt2-dn2-st-routines.md#L51) Tracks, trigs, locks and parameters |
 | `0x4016eb0a` | [doc] [dt2-dn2-st-routines.md:79](../hardware/common/dt2-dn2-st-routines.md#L79) Project, pattern, clipboard |
+| `0x401793ea` | [emu] [digitakt-2.md:689](../hardware/devices/digitakt-2.md#L689) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4018ac5a` | [doc] [dt2-dn2-st-routines.md:65](../hardware/common/dt2-dn2-st-routines.md#L65) Project, pattern, clipboard |
 | `0x4018ad00` | [doc] [dt2-dn2-st-routines.md:79](../hardware/common/dt2-dn2-st-routines.md#L79) Project, pattern, clipboard |
 | `0x4018b2a4` | [doc] [dt2-dn2-st-routines.md:51](../hardware/common/dt2-dn2-st-routines.md#L51) Tracks, trigs, locks and parameters |
 | `0x40198b7e` | [doc] [emu] [digitakt-2.md:316](../hardware/devices/digitakt-2.md#L316) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21)<br>[doc] [dt2-dn2-st-routines.md:65](../hardware/common/dt2-dn2-st-routines.md#L65) Project, pattern, clipboard<br>[doc] [digitakt-2.md:303](../hardware/devices/digitakt-2.md#L303) digikit findings 110, 148 and 150: project paths, SHARC filter dispatch, machine setter (DT2 1.17, static, 2026-11-20) |
 | `0x401998c0` | [doc] [dt2-dn2-st-routines.md:51](../hardware/common/dt2-dn2-st-routines.md#L51) Tracks, trigs, locks and parameters |
 | `0x4019995c` | [doc] [dt2-dn2-st-routines.md:79](../hardware/common/dt2-dn2-st-routines.md#L79) Project, pattern, clipboard |
+| `0x4019a3f8` | [emu] [digitakt-2.md:689](../hardware/devices/digitakt-2.md#L689) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4019ae1c` | [emu] [digitakt-2.md:488](../hardware/devices/digitakt-2.md#L488) The main screen's effect views and operator new (digikit finding 241, 2026-12-25) |
 | `0x4019dbda` | [doc] [emu] [digitakt-2.md:326](../hardware/devices/digitakt-2.md#L326) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
+| `0x401aac38` | [emu] [digitakt-2.md:689](../hardware/devices/digitakt-2.md#L689) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401c3dac` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401c3e30` | [doc] [digitakt-2.md:431](../hardware/devices/digitakt-2.md#L431) digikit findings 188 and 189: stock UI components and the knob cell paint (DT2 1.17, DN2 1.12, Syntakt 1.42; static, 2026-12-04..09) |
 | `0x401c4156` | [doc] [digitakt-2.md:438](../hardware/devices/digitakt-2.md#L438) Modwerk's insert and send effects: FX page, parameter rows, block budget (OS 1.17, 2026-12-10..12) |
@@ -1004,6 +1038,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40217310` | [doc] [digitakt-2.md:423](../hardware/devices/digitakt-2.md#L423) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x4021a4ac` | [doc] [dt2-dn2-st-routines.md:86](../hardware/common/dt2-dn2-st-routines.md#L86) Pages and drawing |
 | `0x4021cd50` | [emu] [digitakt-2.md:392](../hardware/devices/digitakt-2.md#L392) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
+| `0x4021cff8` | [emu] [digitakt-2.md:680](../hardware/devices/digitakt-2.md#L680) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4021d6c0` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4021d710` | [doc] [hw] [digitakt-2.md:658](../hardware/devices/digitakt-2.md#L658) Notes, locks, parameters and the recorder's audio (DT2 1.17, 2026-12-30) |
 | `0x4021dfd8` | [doc] [digitakt-2.md:321](../hardware/devices/digitakt-2.md#L321) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
@@ -1164,6 +1199,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x446493e0` | [doc] [dt2-dn2-st-routines.md:59](../hardware/common/dt2-dn2-st-routines.md#L59) Clock and transport |
 | `0x446493f0` | [doc] [dt2-dn2-st-routines.md:60](../hardware/common/dt2-dn2-st-routines.md#L60) Clock and transport |
 | `0x44649480` | [doc] [dt2-dn2-st-routines.md:61](../hardware/common/dt2-dn2-st-routines.md#L61) Clock and transport |
+| `0x44d2e6ac` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02) |
+| `0x44d2e6c4` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02) |
+| `0x44d2e6dc` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02) |
+| `0x44d2e6f4` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02) |
+| `0x44d2e70c` | [emu] [digitakt-2.md:681](../hardware/devices/digitakt-2.md#L681) Findings from the full re-read of all projects (2027-01-02) |
 | `0x44d2e8c0` | [doc] [digitakt-2.md:380](../hardware/devices/digitakt-2.md#L380) Modwerk's USB link preflight and digikit's LFO table (OS 1.17, static reading, 2026-11-26/28) |
 | `0x44dc8644` | [hw] [digitakt-2.md:137](../hardware/devices/digitakt-2.md#L137) The stock intro and boot screens (digikit finding 117, DT2 1.17 and DN2 1.11/1.12)<br>[doc] [digitakt-2.md:317](../hardware/devices/digitakt-2.md#L317) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x44dc8654` | [doc] [digitakt-2.md:387](../hardware/devices/digitakt-2.md#L387) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29) |
@@ -1173,6 +1213,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x44e3feb8` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44e3fec0` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44e3fec8` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
+| `0x44e4a5b8` | [emu] [digitakt-2.md:680](../hardware/devices/digitakt-2.md#L680) Findings from the full re-read of all projects (2027-01-02) |
+| `0x44e4a9b8` | [emu] [digitakt-2.md:680](../hardware/devices/digitakt-2.md#L680) Findings from the full re-read of all projects (2027-01-02) |
 | `0x44e4ae98` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x44e66658` | [emu] [digitakt-2.md:577](../hardware/devices/digitakt-2.md#L577) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
 | `0x44e66679` | [doc] [digitakt-2.md:579](../hardware/devices/digitakt-2.md#L579) Pattern and kit in RAM, conditions, retrig (DT2 1.17, 2026-12-30) |
@@ -1205,17 +1247,23 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x47db4198` | [doc] [digitakt-2.md:325](../hardware/devices/digitakt-2.md#L325) digikit findings 152, 155, 156: bootstrap stage, key event path, NameView, eMMC entries, EP0 (DT2 1.17, static, 2026-11-19/21) |
 | `0x47db4310` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
 | `0x47db4560` | [doc] [digitakt-2.md:373](../hardware/devices/digitakt-2.md#L373) Modwerk added machines, linked voices, filter sites (OS 1.17, 2026-11-14/25) |
-| `0x47db461c` | [doc] [emu] [digitakt-2.md:618](../hardware/devices/digitakt-2.md#L618) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30) |
+| `0x47db461c` | [doc] [emu] [digitakt-2.md:618](../hardware/devices/digitakt-2.md#L618) MIDI input and output, MIDI tracks, live controllers (DT2 1.17, 2026-12-30)<br>[emu] [digitakt-2.md:670](../hardware/devices/digitakt-2.md#L670) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47de3cac` | [doc] [digitakt-2.md:247](../hardware/devices/digitakt-2.md#L247) Card concurrency, upload phases and hot-reload facts (digikit findings 133-135, DT2 1.17 and DN2 1.12, 2026-11-16/17) |
 | `0x47e28470` | [emu] [digitakt-2.md:143](../hardware/devices/digitakt-2.md#L143) Memory map for samples and voices (dt2-machine-lab, OS 1.16, static plus emulator)<br>[doc] [emu] [digitakt-2.md:390](../hardware/devices/digitakt-2.md#L390) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[emu] [digitakt-2.md:466](../hardware/devices/digitakt-2.md#L466) Uninitialised stock fields, the heap and Euclid FREEZE TRACK (DT2 1.17, DN2 1.12, ST 1.42; digikit findings 213, 218, 219, 2026-12-18/19)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device |
 | `0x47e80000` | [emu] [digitakt-2.md:411](../hardware/devices/digitakt-2.md#L411) digikit's boot check detail, TELOS 0.4 (DT2 1.17, emulator, 2026-12-01/02) |
-| `0x47e8b000` | [doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
-| `0x47f00000` | [doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
+| `0x47e8b000` | [doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03)<br>[doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47ea0000` | [doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitakt-2.md:692](../hardware/devices/digitakt-2.md#L692) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47eb0000` | [doc] [digitakt-2.md:692](../hardware/devices/digitakt-2.md#L692) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47ec0000` | [doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitakt-2.md:692](../hardware/devices/digitakt-2.md#L692) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47ec1000` | [doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47ec2000` | [doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47f00000` | [doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47f40000` | [emu] [digitakt-2.md:411](../hardware/devices/digitakt-2.md#L411) digikit's boot check detail, TELOS 0.4 (DT2 1.17, emulator, 2026-12-01/02)<br>[doc] [memory-maps.md:96](../hardware/common/memory-maps.md#L96) Details per device<br>[doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02) |
 | `0x47fd8000` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x47fddeb0` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
 | `0x47fdf400` | [doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
-| `0x47fe0000` | [doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03) |
+| `0x47fdfff8` | [doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47fe0000` | [doc] [digitakt-2.md:160](../hardware/devices/digitakt-2.md#L160) Three Digitakt II mod routes side by side (T21, 2026-11-02)<br>[doc] [digitakt-2.md:386](../hardware/devices/digitakt-2.md#L386) digikit findings 161, 162 and 168: RAM budget, the stock heap, project menus over USB (DT2 1.17, static and emulator, 2026-11-29)<br>[doc] [digitakt-2.md:422](../hardware/devices/digitakt-2.md#L422) Digitakt II QoL v1.0.0: runtime placement and hook sites (DT2 1.17, 2026-12-03)<br>[doc] [digitakt-2.md:669](../hardware/devices/digitakt-2.md#L669) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47ffffff` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59)<br>[doc] [digitakt-2.md:330](../hardware/devices/digitakt-2.md#L330) digikit finding 158: service entry survey (DT2 1.17, static, 2026-11-22) |
 | `0x48000000` | [doc] [memory-maps.md:19](../hardware/common/memory-maps.md#L19) Digitone II, digikit finding 08 and 59) |
 | `0x4e6f9100` | [doc] [digitakt-2.md:205](../hardware/devices/digitakt-2.md#L205) USB mode take-over and fast close (digikit findings 123-125, DT2 1.17 and DN2 1.12) |
@@ -1303,7 +1351,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xec09000e` | [doc] [digitakt-2.md:210](../hardware/devices/digitakt-2.md#L210) USB take-over failures and card speed (digikit, 2026-11-13) |
 | `0xec094000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59)<br>[doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0xec0940ff` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
-| `0xedb88320` | [doc] [firmware-container.md:23](../hardware/common/firmware-container.md#L23) Checksums and signing |
+| `0xedb88320` | [doc] [firmware-container.md:23](../hardware/common/firmware-container.md#L23) Checksums and signing<br>[doc] [digitakt-2.md:685](../hardware/devices/digitakt-2.md#L685) Findings from the full re-read of all projects (2027-01-02) |
 | `0xfc03c000` | [doc] [memory-maps.md:110](../hardware/common/memory-maps.md#L110) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0xfc040016` | [doc] [memory-maps.md:22](../hardware/common/memory-maps.md#L22) Digitone II, digikit finding 08 and 59) |
 | `0xfc04001b` | [doc] [memory-maps.md:22](../hardware/common/memory-maps.md#L22) Digitone II, digikit finding 08 and 59) |
@@ -1320,13 +1368,16 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xfc090000` | [doc] [memory-maps.md:18](../hardware/common/memory-maps.md#L18) Digitone II, digikit finding 08 and 59) |
 | `0xfc0b0000` | [doc] [overbridge-usb.md:6](../hardware/common/overbridge-usb.md#L6) Digitone II (digikit finding 42, static, DT2 1.16) |
 | `0xfc0b0170` | [doc] [digitakt-2.md:209](../hardware/devices/digitakt-2.md#L209) USB take-over failures and card speed (digikit, 2026-11-13) |
+| `0xffffff01` | [hw] [digitakt-2.md:683](../hardware/devices/digitakt-2.md#L683) Findings from the full re-read of all projects (2027-01-02) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitakt-2-dsp-optimizing.md:86](../hardware/devices/digitakt-2-dsp-optimizing.md#L86) 6. Measured on silicon: cycles and float rules (digikit findings 101-103, DT2 1.17 and DN2 1.12, 2026-10-31/11-01)<br>[untagged] [digitakt-2-sharc-measured.md:55](../hardware/devices/digitakt-2-sharc-measured.md#L55) 5b. How a sample reaches a SHARC voice (digikit finding 15, DT2 1.16, emulator) |
 
-## Digitone (MKI) / Digitone Keys (87 addresses)
+## Digitone (MKI) / Digitone Keys (106 addresses)
 
 | Address | Facts |
 |---|---|
 | `0x00000000` | [hw] [digitone.md:21](../hardware/devices/digitone.md#L21) The board and the second ColdFire (taktone, DN1 1.43 with DT1 1.53/1.54 applications) |
+| `0x0007a000` | [emu] [digitone.md:223](../hardware/devices/digitone.md#L223) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0007c000` | [emu] [digitone.md:223](../hardware/devices/digitone.md#L223) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0008c000` | [untagged] [digitone.md:45](../hardware/devices/digitone.md#L45) Caches at startup (digitone-arp-mod, OS 1.44, emulator trace and the NXP manual) |
 | `0x00140000` | [doc] [digitone.md:133](../hardware/devices/digitone.md#L133) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0x00180000` | [doc] [hw] [digitone.md:98](../hardware/devices/digitone.md#L98) telos store on the +Drive (elekloader telos 0.2, OS 1.43/1.44) |
@@ -1358,6 +1409,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4003bc0e` | [doc] [digitone.md:111](../hardware/devices/digitone.md#L111) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x40077f8e` | [untagged] [digitone.md:39](../hardware/devices/digitone.md#L39) Writing your own engine for the second ColdFire (taktone-extended's contract) |
 | `0x40077fba` | [untagged] [digitone.md:39](../hardware/devices/digitone.md#L39) Writing your own engine for the second ColdFire (taktone-extended's contract) |
+| `0x40084ef4` | [emu] [digitone.md:223](../hardware/devices/digitone.md#L223) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400852a0` | [emu] [digitone.md:221](../hardware/devices/digitone.md#L221) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4008cf00` | [doc] [digitone.md:112](../hardware/devices/digitone.md#L112) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x40094532` | [emu] [digitone.md:169](../hardware/devices/digitone.md#L169) Modwerk's Digitone imports: seq-events, MUTINY, scales, core 5.4 hooks (OS 1.43/1.44, 2026-11-27) |
 | `0x40094580` | [emu] [digitone.md:169](../hardware/devices/digitone.md#L169) Modwerk's Digitone imports: seq-events, MUTINY, scales, core 5.4 hooks (OS 1.43/1.44, 2026-11-27) |
@@ -1368,10 +1421,16 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400948d4` | [emu] [digitone.md:169](../hardware/devices/digitone.md#L169) Modwerk's Digitone imports: seq-events, MUTINY, scales, core 5.4 hooks (OS 1.43/1.44, 2026-11-27) |
 | `0x40094bc2` | [emu] [digitone.md:169](../hardware/devices/digitone.md#L169) Modwerk's Digitone imports: seq-events, MUTINY, scales, core 5.4 hooks (OS 1.43/1.44, 2026-11-27) |
 | `0x40094be2` | [emu] [digitone.md:169](../hardware/devices/digitone.md#L169) Modwerk's Digitone imports: seq-events, MUTINY, scales, core 5.4 hooks (OS 1.43/1.44, 2026-11-27) |
+| `0x40095fdc` | [doc] [digitone.md:229](../hardware/devices/digitone.md#L229) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4009643a` | [doc] [digitone.md:229](../hardware/devices/digitone.md#L229) Findings from the full re-read of all projects (2027-01-02) |
+| `0x40096e34` | [doc] [digitone.md:226](../hardware/devices/digitone.md#L226) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4009a18a` | [doc] [digitone.md:226](../hardware/devices/digitone.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4009bee8` | [emu] [digitone.md:126](../hardware/devices/digitone.md#L126) Where a note's parameter locks are applied (Modwerk `ev_note_locks` proposal, OS 1.44, digiemu only, 2026-10-28) |
 | `0x4009d120` | [emu] [digitone.md:126](../hardware/devices/digitone.md#L126) Where a note's parameter locks are applied (Modwerk `ev_note_locks` proposal, OS 1.44, digiemu only, 2026-10-28) |
 | `0x4009e928` | [doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
 | `0x4009eae0` | [emu] [digitone.md:126](../hardware/devices/digitone.md#L126) Where a note's parameter locks are applied (Modwerk `ev_note_locks` proposal, OS 1.44, digiemu only, 2026-10-28) |
+| `0x400a8182` | [emu] [digitone.md:223](../hardware/devices/digitone.md#L223) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400a8360` | [emu] [digitone.md:223](../hardware/devices/digitone.md#L223) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400adcb4` | [emu] [digitone.md:108](../hardware/devices/digitone.md#L108) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x400af2ec` | [emu] [hw] [digitone.md:136](../hardware/devices/digitone.md#L136) Drum Mode 0.8.3-0.10: view stack, PTN/BANK keys, core project data (OS 1.44, 2026-11-19) |
 | `0x400ee1a6` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
@@ -1389,10 +1448,15 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40529244` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0x40555ee4` | [hw] [digitone.md:209](../hardware/devices/digitone.md#L209) Project copy in RAM (Drum Mode 0.12, 2026-12-29) |
 | `0x40555ff4` | [hw] [digitone.md:209](../hardware/devices/digitone.md#L209) Project copy in RAM (Drum Mode 0.12, 2026-12-29) |
+| `0x4055a930` | [emu] [digitone.md:225](../hardware/devices/digitone.md#L225) Findings from the full re-read of all projects (2027-01-02) |
 | `0x41368ce8` | [emu] [digitone.md:108](../hardware/devices/digitone.md#L108) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x4136c558` | [emu] [digitone.md:109](../hardware/devices/digitone.md#L109) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x4138f214` | [emu] [digitone.md:144](../hardware/devices/digitone.md#L144) kitbank 0.2.0: one kit per bank, project save and load sites (OS 1.44, 2026-11-20)<br>[emu] [digitone.md:189](../hardware/devices/digitone.md#L189) Pattern and kit storage: what is really free (OS 1.44, static reading and digiemu, digipivi, 2026-12) |
 | `0x4138f220` | [emu] [digitone.md:144](../hardware/devices/digitone.md#L144) kitbank 0.2.0: one kit per bank, project save and load sites (OS 1.44, 2026-11-20) |
+| `0x4138f244` | [doc] [digitone.md:229](../hardware/devices/digitone.md#L229) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4138f248` | [doc] [digitone.md:229](../hardware/devices/digitone.md#L229) Findings from the full re-read of all projects (2027-01-02) |
+| `0x41392fa4` | [doc] [digitone.md:227](../hardware/devices/digitone.md#L227) Findings from the full re-read of all projects (2027-01-02) |
+| `0x419c5b14` | [emu] [digitone.md:222](../hardware/devices/digitone.md#L222) Findings from the full re-read of all projects (2027-01-02) |
 | `0x419c5df4` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0x419f0dd8` | [emu] [digitone.md:108](../hardware/devices/digitone.md#L108) Drum Mode and DigiArp notes: LEDs, record modes, pages (OS 1.44, 2026-11-14/16) |
 | `0x419f0e50` | [emu] [hw] [digitone.md:136](../hardware/devices/digitone.md#L136) Drum Mode 0.8.3-0.10: view stack, PTN/BANK keys, core project data (OS 1.44, 2026-11-19) |
@@ -1404,17 +1468,21 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x43ec0000` | [doc] [digitone.md:95](../hardware/devices/digitone.md#L95) Effect mods and the `bulk` area (altstrument 2026-10-31 lists five Digitone mk1 mods; elektronmods 19 Digitone entries) |
 | `0x44000000` | [doc] [digitone.md:95](../hardware/devices/digitone.md#L95) Effect mods and the `bulk` area (altstrument 2026-10-31 lists five Digitone mk1 mods; elektronmods 19 Digitone entries) |
 | `0x44200000` | [doc] [digitone.md:101](../hardware/devices/digitone.md#L101) core-dn1 5.4 and the stock shadow for +Drive mods (elekloader, OS 1.43/1.44, 2026-11-15) |
+| `0x47900000` | [doc] [digitone.md:217](../hardware/devices/digitone.md#L217) Findings from the full re-read of all projects (2027-01-02) |
+| `0x47b00000` | [doc] [digitone.md:217](../hardware/devices/digitone.md#L217) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47baf640` | [doc] [hw] [digitone.md:40](../hardware/devices/digitone.md#L40) Writing your own engine for the second ColdFire (taktone-extended's contract) |
 | `0x47be0000` | [doc] [digitone.md:29](../hardware/devices/digitone.md#L29) The board and the second ColdFire (taktone, DN1 1.43 with DT1 1.53/1.54 applications) |
 | `0x47c00000` | [doc] [hw] [digitone.md:40](../hardware/devices/digitone.md#L40) Writing your own engine for the second ColdFire (taktone-extended's contract) |
 | `0x48000000` | [doc] [hw] [digitone.md:18](../hardware/devices/digitone.md#L18) The board and the second ColdFire (taktone, DN1 1.43 with DT1 1.53/1.54 applications)<br>[doc] [hw] [digitone.md:40](../hardware/devices/digitone.md#L40) Writing your own engine for the second ColdFire (taktone-extended's contract)<br>[doc] [memory-maps.md:95](../hardware/common/memory-maps.md#L95) Details per device |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
+| `0x8000eb70` | [doc] [digitone.md:226](../hardware/devices/digitone.md#L226) Findings from the full re-read of all projects (2027-01-02) |
+| `0x8000ef70` | [doc] [digitone.md:226](../hardware/devices/digitone.md#L226) Findings from the full re-read of all projects (2027-01-02) |
 | `0xa50ce100` | [untagged] [digitone.md:46](../hardware/devices/digitone.md#L46) Caches at startup (digitone-arp-mod, OS 1.44, emulator trace and the NXP manual) |
 | `0xec074000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 | `0xfc0b0000` | [emu] [digitone.md:132](../hardware/devices/digitone.md#L132) Drum Mode 0.8.2: one set of track edit objects per pattern, the MIDI out path (OS 1.44, 2026-11-18) |
 
-## Digitone II (1031 addresses)
+## Digitone II (1051 addresses)
 
 | Address | Facts |
 |---|---|
@@ -1475,7 +1543,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x002547a0` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x002567c0` | [doc] [digitone-2-internals.md:105](../hardware/devices/digitone-2-internals.md#L105) Audio/DSP side |
 | `0x00257898` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
-| `0x002578b8` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
+| `0x002578b8` | [hw] [digitone-2.md:491](../hardware/devices/digitone-2.md#L491) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
+| `0x002578c8` | [hw] [digitone-2.md:491](../hardware/devices/digitone-2.md#L491) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00257ee8` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x00259f68` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x0025b868` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
@@ -1495,7 +1564,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x002d08b8` | [doc] [digitone-2-internals.md:173](../hardware/devices/digitone-2-internals.md#L173) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x002dd0b0` | [doc] [digitone-2-internals.md:173](../hardware/devices/digitone-2-internals.md#L173) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x002dd52c` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x002dd600` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12)<br>[doc] [digitone-2-internals.md:173](../hardware/devices/digitone-2-internals.md#L173) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12)<br>[doc] [digitone-2-internals.md:349](../hardware/devices/digitone-2-internals.md#L349) Digiwerk next to upstream elekloader: the UF01 fit check (DN2 1.12, 2026-11-16) |
+| `0x002dd600` | [hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12)<br>[doc] [digitone-2-internals.md:173](../hardware/devices/digitone-2-internals.md#L173) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12)<br>[doc] [digitone-2-internals.md:349](../hardware/devices/digitone-2-internals.md#L349) Digiwerk next to upstream elekloader: the UF01 fit check (DN2 1.12, 2026-11-16) |
 | `0x002de000` | [doc] [digitone-2-machines-sampler-sharc.md:25](../hardware/devices/digitone-2-machines-sampler-sharc.md#L25) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x002de118` | [emu] [digitone-2.md:248](../hardware/devices/digitone-2.md#L248) RIFT v0.32-v0.34 and dn2mk2 v0.77, v0.76-t2/t3: when to steal a left-out voice, CHORUS, CONTOUR feedback, stereo on every voice (OS 1.11, 2026-11-29/30) |
 | `0x002de140` | [emu] [digitone-2.md:245](../hardware/devices/digitone-2.md#L245) RIFT v0.32-v0.34 and dn2mk2 v0.77, v0.76-t2/t3: when to steal a left-out voice, CHORUS, CONTOUR feedback, stereo on every voice (OS 1.11, 2026-11-29/30) |
@@ -1514,17 +1583,18 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x002e6080` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
 | `0x002e6400` | [emu] [digitone-2.md:206](../hardware/devices/digitone-2.md#L206) dn2mk2 v0.73-t1-v0.75 and RIFT v0.24-v0.26: a 1.12 port, P-I scratch in L1, FLEX and LEVEL (2026-11-25) |
 | `0x002e6950` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
-| `0x002e6fdc` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
-| `0x002e7000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x002ec000` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x002effff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x002e6fdc` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.12, Digiwerk 0.7, 2026-12-29) |
+| `0x002e7000` | [hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x002e8000` | [hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002ec000` | [hw] [digitone-2.md:445](../hardware/devices/digitone-2.md#L445) SHARC cache blocks and free room (OS 1.12, Digiwerk 0.7, 2026-12-29)<br>[hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x002effff` | [hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x00300000` | [doc] [memory-maps.md:111](../hardware/common/memory-maps.md#L111) digikit: hardware windows a module must not address (DT2 1.17, DN2 1.12, 2026-11-18) |
 | `0x00308140` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
 | `0x00315cf0` | [hw] [digitone-2.md:343](../hardware/devices/digitone-2.md#L343) Digiwerk 0.5.0's two unit faults, RIFT v0.56 and dn2mk2 v0.95: DDR state, the branch predictor, the guard's cushion (OS 1.11/1.12, 2026-12-08..10) |
 | `0x00315f8c` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01) |
 | `0x00318000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01) |
-| `0x0031c000` | [hw] [digitone-2.md:286](../hardware/devices/digitone-2.md#L286) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
-| `0x0031ffff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x0031c000` | [hw] [digitone-2.md:286](../hardware/devices/digitone-2.md#L286) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
+| `0x0031ffff` | [hw] [digitone-2.md:476](../hardware/devices/digitone-2.md#L476) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x00380000` | [hw] [digitone-2-internals.md:91](../hardware/devices/digitone-2-internals.md#L91) Hardware map and budgets (OS 1.12 unless noted)<br>[doc] [digitone-2-machines-sampler-sharc.md:29](../hardware/devices/digitone-2-machines-sampler-sharc.md#L29) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x0039c000` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
 | `0x0039ffff` | [doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12) |
@@ -1561,7 +1631,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x007ff000` | [doc] [digitone-2.md:263](../hardware/devices/digitone-2.md#L263) RIFT v0.39/v0.40, dn2mk2 v0.79 and v0.76-t4, TELOS on the DN2 (OS 1.11/1.12, 2026-12-01) |
 | `0x007fffff` | [doc] [digitone-2-internals.md:70](../hardware/devices/digitone-2-internals.md#L70) The three ColdFire <-> SHARC layers (dnfw `audio-dma.md`, `dsp-control-block.md`, lalzart cross-check) |
 | `0x00800000` | [hw] [digitone-2-os111-reference.md:32](../hardware/devices/digitone-2-os111-reference.md#L32) Free memory<br>[doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59)<br>[doc] [toolchain-and-emulators.md:28](../hardware/common/toolchain-and-emulators.md#L28) Compilers and builders |
-| `0x008c0000` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
+| `0x008c0000` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.12, Digiwerk 0.7, 2026-12-29) |
 | `0x00b80345` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
 | `0x00b806f5` | [emu] [hw] [digitone-2.md:291](../hardware/devices/digitone-2.md#L291) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x00b80c39` | [emu] [digitone-2-internals.md:169](../hardware/devices/digitone-2-internals.md#L169) dn2mk2 v0.51-v0.52 and the DN2's per-track chain (OS 1.11, 2026-11-12) |
@@ -1590,37 +1660,40 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x02df017f` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x02df0180` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x02df1000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
-| `0x02e19fff` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.11, Digiwerk 0.7, 2026-12-29) |
-| `0x02e1a000` | [doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
+| `0x02e19fff` | [doc] [digitone-2.md:446](../hardware/devices/digitone-2.md#L446) SHARC cache blocks and free room (OS 1.12, Digiwerk 0.7, 2026-12-29) |
+| `0x02e1a000` | [hw] [digitone-2.md:485](../hardware/devices/digitone-2.md#L485) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [memory-maps.md:24](../hardware/common/memory-maps.md#L24) Digitone II, digikit finding 08 and 59) |
 | `0x08000000` | [doc] [memory-maps.md:35](../hardware/common/memory-maps.md#L35) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
+| `0x087f303f` | [hw] [digitone-2.md:487](../hardware/devices/digitone-2.md#L487) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0af00622` | [doc] [digitone-2.md:398](../hardware/devices/digitone-2.md#L398) eMMC sectors stock never writes, and the DSP's DDR (OS 1.12, Digiwerk notes, 2026-12-24) |
 | `0x10000000` | [emu] [digitone-2-internals.md:165](../hardware/devices/digitone-2-internals.md#L165) dn2mk2 v0.49 FLEX (OS 1.11, 2026-11-11) |
 | `0x20000000` | [doc] [digitone-2-machines-sampler-sharc.md:6](../hardware/devices/digitone-2-machines-sampler-sharc.md#L6) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
 | `0x20004a36` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x20017358` | [doc] [digitone-2.md:157](../hardware/devices/digitone-2.md#L157) digikit port data for DN2 OS 1.11 (2026-11-18) |
-| `0x2001ab7c` | [untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x2001ab7c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
 | `0x2001e880` | [doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
 | `0x2001e888` | [doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11) |
-| `0x2008823c` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12)<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2-machines-sampler-sharc.md:24](../hardware/devices/digitone-2-machines-sampler-sharc.md#L24) B. Linking DSP code (elekloader sharc-dn2, OS 1.12)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
-| `0x20088400` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[hw] [digitone-2.md:286](../hardware/devices/digitone-2.md#L286) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x2008823c` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01)<br>[doc] [digitone-2-internals.md:52](../hardware/devices/digitone-2-internals.md#L52) The ColdFire-to-DSP frame and the panel (Digiwerk T3.2, T3.3, T2.1, T2.4b/c; DN2 1.12)<br>[doc] [digitone-2-machines-sampler-sharc.md:7](../hardware/devices/digitone-2-machines-sampler-sharc.md#L7) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2-machines-sampler-sharc.md:24](../hardware/devices/digitone-2-machines-sampler-sharc.md#L24) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
+| `0x20088400` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[hw] [digitone-2.md:286](../hardware/devices/digitone-2.md#L286) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x20089e00` | [hw] [digitone-2.md:286](../hardware/devices/digitone-2.md#L286) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x20090000` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [memory-maps.md:97](../hardware/common/memory-maps.md#L97) Details per device<br>[doc] [digitone-2-machines-sampler-sharc.md:23](../hardware/devices/digitone-2-machines-sampler-sharc.md#L23) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x200918c0` | [doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01) |
 | `0x20098000` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [memory-maps.md:97](../hardware/common/memory-maps.md#L97) Details per device<br>[doc] [digitone-2-machines-sampler-sharc.md:23](../hardware/devices/digitone-2-machines-sampler-sharc.md#L23) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x200a0000` | [emu] [digitone-2-machines-sampler-sharc.md:57](../hardware/devices/digitone-2-machines-sampler-sharc.md#L57) E. Field incidents reported by dn2mk2 users (lessons for any DSP/voice work) |
 | `0x200a8000` | [emu] [digitone-2-machines-sampler-sharc.md:57](../hardware/devices/digitone-2-machines-sampler-sharc.md#L57) E. Field incidents reported by dn2mk2 users (lessons for any DSP/voice work) |
-| `0x200b0000` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200b0000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
 | `0x200b4000` | [doc] [digitone-2.md:303](../hardware/devices/digitone-2.md#L303) RIFT v0.47/v0.48, dn2mk2 v0.86, Wishes v1.0, the kittito fork's DSP speed-ups: left-out voices, slow memory, stale slots, the cue (OS 1.11/1.12, 2026-12-04/05) |
 | `0x200b46c0` | [doc] [digitone-2.md:303](../hardware/devices/digitone-2.md#L303) RIFT v0.47/v0.48, dn2mk2 v0.86, Wishes v1.0, the kittito fork's DSP speed-ups: left-out voices, slow memory, stale slots, the cue (OS 1.11/1.12, 2026-12-04/05) |
 | `0x200b4800` | [doc] [digitone-2.md:303](../hardware/devices/digitone-2.md#L303) RIFT v0.47/v0.48, dn2mk2 v0.86, Wishes v1.0, the kittito fork's DSP speed-ups: left-out voices, slow memory, stale slots, the cue (OS 1.11/1.12, 2026-12-04/05) |
+| `0x200bee00` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
+| `0x200bfe00` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
 | `0x200c0008` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
 | `0x200c1f84` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
 | `0x200c2000` | [doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01) |
 | `0x200c4000` | [doc] [digitone-2-internals.md:268](../hardware/devices/digitone-2-internals.md#L268) RIFT v0.5 BREATH and v0.6 SILT: records, DDR delay lines, DSP budget (OS 1.11, 2026-11-17) |
 | `0x200e9000` | [doc] [digitone-2-internals.md:147](../hardware/devices/digitone-2-internals.md#L147) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11) |
-| `0x200f5a74` | [?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200f5a74` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[?] [dt2-dn2-limits-and-audio-chain.md:35](../hardware/common/dt2-dn2-limits-and-audio-chain.md#L35) 2. Memory |
 | `0x200f9fff` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted) |
-| `0x200fa000` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01)<br>[doc] [digitone-2-internals.md:147](../hardware/devices/digitone-2-internals.md#L147) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11)<br>[doc] [digitone-2-machines-sampler-sharc.md:23](../hardware/devices/digitone-2-machines-sampler-sharc.md#L23) B. Linking DSP code (elekloader sharc-dn2, OS 1.12)<br>[untagged] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it |
+| `0x200fa000` | [hw] [dt2-dn2-sharc-crosscheck.md:30](../hardware/common/dt2-dn2-sharc-crosscheck.md#L30) 3. Firmware-level, one device only: check before relying on it<br>[hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory<br>[doc] [digitone-2-internals.md:18](../hardware/devices/digitone-2-internals.md#L18) DSP code room and load on the DN2 (Digiwerk DT01, DC01/DC02, SC01)<br>[doc] [digitone-2-internals.md:147](../hardware/devices/digitone-2-internals.md#L147) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11)<br>[doc] [digitone-2-machines-sampler-sharc.md:23](../hardware/devices/digitone-2-machines-sampler-sharc.md#L23) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x200fdfff` | [hw] [digitone-2-os111-reference.md:31](../hardware/devices/digitone-2-os111-reference.md#L31) Free memory |
 | `0x20100000` | [doc] [digitone-2-machines-sampler-sharc.md:23](../hardware/devices/digitone-2-machines-sampler-sharc.md#L23) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
 | `0x28000000` | [doc] [digitone-2-machines-sampler-sharc.md:6](../hardware/devices/digitone-2-machines-sampler-sharc.md#L6) SHARC address map of the boot stream (digikit `docs/SHARC-ADDRESS-MAP.md`, from dn2_firmware_explore, DN2 1.11)<br>[doc] [digitone-2-machines-sampler-sharc.md:24](../hardware/devices/digitone-2-machines-sampler-sharc.md#L24) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
@@ -1669,7 +1742,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40005a86` | [doc] [digitone-2.md:153](../hardware/devices/digitone-2.md#L153) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x40005f30` | [doc] [digitone-2-internals.md:298](../hardware/devices/digitone-2-internals.md#L298) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
 | `0x40005ff6` | [doc] [digitone-2-internals.md:298](../hardware/devices/digitone-2-internals.md#L298) digikit findings 152, 155-157 on DN2 1.12: addresses and a SHARC calibration on a unit (2026-11-19/21) |
-| `0x40006bac` | [doc] [digitone-2.md:153](../hardware/devices/digitone-2.md#L153) digikit port data for DN2 OS 1.11 (2026-11-18) |
+| `0x40006bac` | [hw] [digitone-2.md:479](../hardware/devices/digitone-2.md#L479) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [digitone-2.md:153](../hardware/devices/digitone-2.md#L153) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x40006bc6` | [doc] [digitone-2.md:153](../hardware/devices/digitone-2.md#L153) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x40006c52` | [doc] [digitone-2.md:153](../hardware/devices/digitone-2.md#L153) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x4000766c` | [doc] [emu] [digitone-2-internals.md:281](../hardware/devices/digitone-2-internals.md#L281) digikit findings 147-149 on DN2 1.12 (static, 2026-11-18) |
@@ -1796,7 +1869,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4004b786` | [doc] [digitone-2-internals.md:150](../hardware/devices/digitone-2-internals.md#L150) dn2mk2 findings v0.45-v0.48 (OS 1.11, 2026-11-11) |
 | `0x4004b860` | [doc] [dt2-dn2-st-routines.md:36](../hardware/common/dt2-dn2-st-routines.md#L36) Tracks, trigs, locks and parameters |
 | `0x4004b9ac` | [doc] [dt2-dn2-st-routines.md:34](../hardware/common/dt2-dn2-st-routines.md#L34) Tracks, trigs, locks and parameters |
-| `0x4004cc08` | [doc] [emu] [digitone-2.md:268](../hardware/devices/digitone-2.md#L268) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03)<br>[doc] [digitone-2-internals.md:288](../hardware/devices/digitone-2-internals.md#L288) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
+| `0x4004c30c` | [hw] [digitone-2.md:488](../hardware/devices/digitone-2.md#L488) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4004cc08` | [hw] [digitone-2.md:488](../hardware/devices/digitone-2.md#L488) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [emu] [digitone-2.md:268](../hardware/devices/digitone-2.md#L268) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03)<br>[doc] [digitone-2-internals.md:288](../hardware/devices/digitone-2-internals.md#L288) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
+| `0x4004cc9a` | [hw] [digitone-2.md:488](../hardware/devices/digitone-2.md#L488) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4004cd7c` | [doc] [digitone-2-internals.md:288](../hardware/devices/digitone-2-internals.md#L288) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
 | `0x4004d8b6` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x4004dae2` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
@@ -1927,6 +2002,14 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400cf0f2` | [hw] [digitone-2.md:281](../hardware/devices/digitone-2.md#L281) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03)<br>[doc] [digitone-2.md:165](../hardware/devices/digitone-2.md#L165) elekloader core-dn2 0.5: what a loader on the unit needs (DN2 1.12, 2026-11-19) |
 | `0x400cf118` | [hw] [digitone-2.md:281](../hardware/devices/digitone-2.md#L281) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x400cf4b0` | [doc] [digitone-2-machines-sampler-sharc.md:30](../hardware/devices/digitone-2-machines-sampler-sharc.md#L30) B. Linking DSP code (elekloader sharc-dn2, OS 1.12) |
+| `0x400cf54c` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf576` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf5ac` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf5e4` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf6b0` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf6da` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf710` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400cf748` | [hw] [digitone-2.md:475](../hardware/devices/digitone-2.md#L475) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400cf7f2` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x400cf922` | [emu] [hw] [digitone-2.md:285](../hardware/devices/digitone-2.md#L285) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x400cf956` | [doc] [digitone-2-internals.md:333](../hardware/devices/digitone-2-internals.md#L333) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
@@ -2063,6 +2146,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x401222ea` | [doc] [dt2-dn2-st-routines.md:24](../hardware/common/dt2-dn2-st-routines.md#L24) Live controllers and MIDI input |
 | `0x40122f56` | [emu] [digitone-2-internals.md:319](../hardware/devices/digitone-2-internals.md#L319) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x4012361c` | [doc] [digitone-2-internals.md:288](../hardware/devices/digitone-2-internals.md#L288) digikit findings 110, 148 and 150 on DN2 1.12 (static, 2026-11-20) |
+| `0x40123a36` | [emu] [digitone-2.md:478](../hardware/devices/digitone-2.md#L478) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40126d4a` | [emu] [digitone-2-internals.md:319](../hardware/devices/digitone-2-internals.md#L319) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x40126e30` | [emu] [digitone-2-internals.md:319](../hardware/devices/digitone-2-internals.md#L319) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x4012a340` | [doc] [digitone-2-internals.md:352](../hardware/devices/digitone-2-internals.md#L352) MIDI LFO freeze and its fix (vitel2 digitone2-mods, OS 1.12, 2026-11-18) |
@@ -2126,6 +2210,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4019995c` | [doc] [dt2-dn2-st-routines.md:79](../hardware/common/dt2-dn2-st-routines.md#L79) Project, pattern, clipboard |
 | `0x4019e83a` | [doc] [digitone-2.md:156](../hardware/devices/digitone-2.md#L156) digikit port data for DN2 OS 1.11 (2026-11-18) |
 | `0x401d398c` | [doc] [dt2-dn2-st-routines.md:85](../hardware/common/dt2-dn2-st-routines.md#L85) Pages and drawing |
+| `0x401d49a8` | [doc] [digitone-2-internals.md:276](../hardware/devices/digitone-2-internals.md#L276) SYN page draw method (TERRAIN v63e, OS 1.12, 2026-11-16) |
 | `0x401d5650` | [doc] [digitone-2-internals.md:303](../hardware/devices/digitone-2-internals.md#L303) dn2mk2 v0.59-v0.61 and RIFT v0.8 (OS 1.11, 2026-11-18/19) |
 | `0x401de168` | [doc] [digitone-2-internals.md:332](../hardware/devices/digitone-2-internals.md#L332) digikit finding 158 on DN2 1.12: entry sites and tables (static, 2026-11-22) |
 | `0x401decc4` | [emu] [digitone-2.md:270](../hardware/devices/digitone-2.md#L270) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -2174,6 +2259,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40287a60` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x40287a8c` | [doc] [digitone-2-os111-reference.md:52](../hardware/devices/digitone-2-os111-reference.md#L52) ColdFire-to-DSP frame (per voice, big-endian halfwords; the DSP swaps halves of each 32-bit word) |
 | `0x40287af0` | [doc] [digitone-2.md:154](../hardware/devices/digitone-2.md#L154) digikit port data for DN2 OS 1.11 (2026-11-18) |
+| `0x40288300` | [doc] [digitone-2.md:472](../hardware/devices/digitone-2.md#L472) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40288306` | [doc] [digitone-2-machines-sampler-sharc.md:16](../hardware/devices/digitone-2-machines-sampler-sharc.md#L16) A. Adding machines (elekloader machines-dn2, OS 1.12 only) |
 | `0x4028da6e` | [doc] [digitone-2-os111-reference.md:59](../hardware/devices/digitone-2-os111-reference.md#L59) ColdFire hook rules |
 | `0x4028ea02` | [doc] [digitone-2-os111-reference.md:59](../hardware/devices/digitone-2-os111-reference.md#L59) ColdFire hook rules |
@@ -2268,6 +2354,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x445ff870` | [doc] [digitone-2-internals.md:238](../hardware/devices/digitone-2-internals.md#L238) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
 | `0x44600ca0` | [doc] [digitone-2-internals.md:110](../hardware/devices/digitone-2-internals.md#L110) MIDI side findings<br>[doc] [digitone-2-internals.md:238](../hardware/devices/digitone-2-internals.md#L238) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
 | `0x4460f4b8` | [doc] [digitone-2-internals.md:238](../hardware/devices/digitone-2-internals.md#L238) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only)<br>[doc] [digitone-2-internals.md:239](../hardware/devices/digitone-2-internals.md#L239) Arpeggiator vs MIDI tracks (dn2-cfw `notes/T2.2-arp-midi-v2.md`, OS 1.12, static analysis only) |
+| `0x4461b6b0` | [hw] [digitone-2.md:485](../hardware/devices/digitone-2.md#L485) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4461b6c0` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0x4461c68c` | [doc] [hw] [digitone-2.md:279](../hardware/devices/digitone-2.md#L279) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x446244a0` | [doc] [digitone-2.md:272](../hardware/devices/digitone-2.md#L272) Power-on restore, pop-ups, Data-API read forms; RIFT v0.41 (OS 1.11/1.12, 2026-12-02/03) |
@@ -2322,12 +2409,12 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x467e8000` | [doc] [emu] [digitone-2-internals.md:201](../hardware/devices/digitone-2-internals.md#L201) Porting from OS 1.11 to 1.12 (dnfw, 2026-11-12) |
 | `0x467f0000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11) |
 | `0x467fffff` | [doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
-| `0x46800000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-firmware-map.md:66](../hardware/devices/digitone-2-os111-firmware-map.md#L66) Build pipeline (`cfmod.py`, `dspblocks.py`, `zcache.py`)<br>[emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[emu] [digitone-2-internals.md:9](../hardware/devices/digitone-2-internals.md#L9) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch)<br>[emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
-| `0x46900000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
-| `0x46a00000` | [doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
+| `0x46800000` | [hw] [digitone-2-internals.md:95](../hardware/devices/digitone-2-internals.md#L95) Hardware map and budgets (OS 1.12 unless noted)<br>[hw] [digitone-2-os111-firmware-map.md:66](../hardware/devices/digitone-2-os111-firmware-map.md#L66) Build pipeline (`cfmod.py`, `dspblocks.py`, `zcache.py`)<br>[hw] [digitone-2.md:477](../hardware/devices/digitone-2.md#L477) Findings from the full re-read of all projects (2027-01-02)<br>[emu] [memory-maps.md:56](../hardware/common/memory-maps.md#L56) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[emu] [digitone-2-internals.md:9](../hardware/devices/digitone-2-internals.md#L9) Main-OS memory facts for loaders (Digiwerk note T1.3, DN2 1.12, emulator write-watch)<br>[emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
+| `0x46900000` | [hw] [digitone-2.md:477](../hardware/devices/digitone-2.md#L477) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:57](../hardware/common/memory-maps.md#L57) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02)<br>[doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
+| `0x46a00000` | [hw] [digitone-2.md:477](../hardware/devices/digitone-2.md#L477) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [memory-maps.md:39](../hardware/common/memory-maps.md#L39) ColdFire code caves and mod RAM (dnfw `code-caves.md`, `mod-memory-regions.md`, DN2 1.11)<br>[doc] [memory-maps.md:58](../hardware/common/memory-maps.md#L58) Digitone II: who uses the RAM above the reset clear (compared across five projects, 2026-11-02) |
 | `0x46afc000` | [doc] [digitone-2-internals.md:328](../hardware/devices/digitone-2-internals.md#L328) dn2mk2 v0.64-v0.67 and RIFT v0.13-v0.14 (OS 1.11, 2026-11-20/21) |
 | `0x46f00000` | [doc] [digitone-2-os111-reference.md:30](../hardware/devices/digitone-2-os111-reference.md#L30) Free memory |
-| `0x476f0000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) |
+| `0x476f0000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:83](../hardware/devices/digitone-2.md#L83) Parameter table details (OS 1.12; dn2-cfw `docs/parameter-table-growth.md`) |
 | `0x476f8000` | [hw] [digitone-2.md:281](../hardware/devices/digitone-2.md#L281) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
 | `0x47700000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30) |
 | `0x47800000` | [emu] [digitone-2.md:456](../hardware/devices/digitone-2.md#L456) Digiwerk 0.7.2 layout and the stock update path (OS 1.12, 2026-12-30)<br>[doc] [digitone-2.md:288](../hardware/devices/digitone-2.md#L288) Multitone, Wishes, Digiwerk and RIFT v0.42-v0.44: the +Drive format rule, on-chip SRAM, boot timing, the link push (OS 1.11/1.12, 2026-11-25..12-03) |
@@ -2450,7 +2537,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xfc0cc024` | [hw] [digitone-2.md:102](../hardware/devices/digitone-2.md#L102) Sample memory (dn2mk2) |
 | `0xffffffff` | [hw] [dt2-dn2-sharc-crosscheck.md:14](../hardware/common/dt2-dn2-sharc-crosscheck.md#L14) 1. Shown on both units `[hw]`<br>[hw] [digitone-2-internals.md:119](../hardware/devices/digitone-2-internals.md#L119) More from dnfw's notes (read 2026-11-02)<br>[hw] [digitone-2-os111-reference.md:33](../hardware/devices/digitone-2-os111-reference.md#L33) Free memory |
 
-## Syntakt (868 addresses)
+## Syntakt (890 addresses)
 
 | Address | Facts |
 |---|---|
@@ -2474,6 +2561,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x00080000` | [doc] [hw] [syntakt.md:297](../hardware/devices/syntakt.md#L297) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21)<br>[doc] [emu] [syntakt.md:220](../hardware/devices/syntakt.md#L220) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [emu] [syntakt.md:230](../hardware/devices/syntakt.md#L230) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:234](../hardware/devices/syntakt.md#L234) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:242](../hardware/devices/syntakt.md#L242) Upgrade receiver, transport state, native bitmaps (OS 1.42, 2026-11-18) |
 | `0x00080020` | [doc] [emu] [syntakt.md:220](../hardware/devices/syntakt.md#L220) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x00081f7f` | [doc] [emu] [syntakt.md:230](../hardware/devices/syntakt.md#L230) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x000f0000` | [doc] [syntakt.md:528](../hardware/devices/syntakt.md#L528) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0017ffff` | [doc] [hw] [syntakt.md:297](../hardware/devices/syntakt.md#L297) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21)<br>[doc] [emu] [syntakt.md:230](../hardware/devices/syntakt.md#L230) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x00180000` | [doc] [hw] [syntakt.md:297](../hardware/devices/syntakt.md#L297) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21)<br>[doc] [emu] [syntakt.md:230](../hardware/devices/syntakt.md#L230) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[emu] [syntakt.md:299](../hardware/devices/syntakt.md#L299) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x001ffc00` | [hw] [syntakt.md:53](../hardware/devices/syntakt.md#L53) Platform: two ColdFires, an FPGA, an analog mixer (SyntHack OS docs, OS 1.41) |
@@ -2492,8 +2580,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x02e1a000` | [hw] [syntakt.md:296](../hardware/devices/syntakt.md#L296) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x033ffe00` | [doc] [syntakt.md:164](../hardware/devices/syntakt.md#L164) Synfact core and SMZ4 banks (OS 1.41, 2026-11-10) |
 | `0x03400000` | [doc] [syntakt.md:164](../hardware/devices/syntakt.md#L164) Synfact core and SMZ4 banks (OS 1.41, 2026-11-10) |
+| `0x03400200` | [hw] [syntakt.md:543](../hardware/devices/syntakt.md#L543) Findings from the full re-read of all projects (2027-01-02) |
 | `0x04000000` | [?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]` |
 | `0x08000000` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x0e400000` | [hw] [syntakt.md:543](../hardware/devices/syntakt.md#L543) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0f400000` | [hw] [syntakt.md:543](../hardware/devices/syntakt.md#L543) Findings from the full re-read of all projects (2027-01-02) |
 | `0x10000000` | [doc] [syntakt.md:38](../hardware/devices/syntakt.md#L38) Platform: two ColdFires, an FPGA, an analog mixer (SyntHack OS docs, OS 1.41)<br>[doc] [syntakt.md:97](../hardware/devices/syntakt.md#L97) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[doc] [syntakt.md:150](../hardware/devices/syntakt.md#L150) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]`<br>[doc] [syntakt.md:232](../hardware/devices/syntakt.md#L232) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:235](../hardware/devices/syntakt.md#L235) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:392](../hardware/devices/syntakt.md#L392) digikit: native machines on the voice CPU (OS 1.42, emulator, 2026-11-26/30) |
 | `0x100005b0` | [hw] [syntakt.md:172](../hardware/devices/syntakt.md#L172) Synfact core and SMZ4 banks (OS 1.41, 2026-11-10) |
 | `0x10000800` | [emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[doc] [syntakt.md:150](../hardware/devices/syntakt.md#L150) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]` |
@@ -2528,6 +2619,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4000168e` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12) |
 | `0x40001792` | [?] [doc] [syntakt.md:239](../hardware/devices/syntakt.md#L239) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x400019d6` | [hw] [syntakt.md:459](../hardware/devices/syntakt.md#L459) digikit voices before the stock filter and amp; the gain stage (OS 1.42 voice CPU, 2026-12-11/12)<br>[doc] [syntakt.md:312](../hardware/devices/syntakt.md#L312) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
+| `0x40001c0e` | [doc] [syntakt.md:535](../hardware/devices/syntakt.md#L535) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40001d28` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40001d5e` | [emu] [hw] [syntakt.md:259](../hardware/devices/syntakt.md#L259) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
 | `0x40001d88` | [emu] [hw] [syntakt.md:259](../hardware/devices/syntakt.md#L259) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
@@ -2622,6 +2714,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40025ca4` | [doc] [dt2-dn2-st-routines.md:15](../hardware/common/dt2-dn2-st-routines.md#L15) Live controllers and MIDI input |
 | `0x400264ca` | [doc] [syntakt.md:322](../hardware/devices/syntakt.md#L322) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
 | `0x400265be` | [doc] [syntakt.md:322](../hardware/devices/syntakt.md#L322) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
+| `0x40027052` | [hw] [syntakt.md:547](../hardware/devices/syntakt.md#L547) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4002740c` | [doc] [dt2-dn2-st-routines.md:40](../hardware/common/dt2-dn2-st-routines.md#L40) Tracks, trigs, locks and parameters |
 | `0x4002787c` | [doc] [dt2-dn2-st-routines.md:47](../hardware/common/dt2-dn2-st-routines.md#L47) Tracks, trigs, locks and parameters |
 | `0x400278d8` | [doc] [dt2-dn2-st-routines.md:48](../hardware/common/dt2-dn2-st-routines.md#L48) Tracks, trigs, locks and parameters |
@@ -2862,6 +2955,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400a5046` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x400a5cc2` | [doc] [dt2-dn2-st-routines.md:33](../hardware/common/dt2-dn2-st-routines.md#L33) Tracks, trigs, locks and parameters |
 | `0x400a64f2` | [doc] [syntakt.md:322](../hardware/devices/syntakt.md#L322) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
+| `0x400a6d2e` | [doc] [syntakt.md:534](../hardware/devices/syntakt.md#L534) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400a6d96` | [doc] [syntakt.md:534](../hardware/devices/syntakt.md#L534) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400a76a8` | [emu] [syntakt.md:540](../hardware/devices/syntakt.md#L540) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400a78a0` | [doc] [syntakt.md:281](../hardware/devices/syntakt.md#L281) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x400a78f4` | [doc] [emu] [syntakt.md:320](../hardware/devices/syntakt.md#L320) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23)<br>[doc] [syntakt.md:281](../hardware/devices/syntakt.md#L281) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x400a8264` | [doc] [emu] [syntakt.md:320](../hardware/devices/syntakt.md#L320) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
@@ -2885,9 +2981,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400c03c2` | [doc] [dt2-dn2-st-routines.md:90](../hardware/common/dt2-dn2-st-routines.md#L90) Pages and drawing |
 | `0x400c0626` | [doc] [dt2-dn2-st-routines.md:89](../hardware/common/dt2-dn2-st-routines.md#L89) Pages and drawing |
 | `0x400c08b2` | [doc] [dt2-dn2-st-routines.md:88](../hardware/common/dt2-dn2-st-routines.md#L88) Pages and drawing |
+| `0x400c1a40` | [hw] [syntakt.md:542](../hardware/devices/syntakt.md#L542) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400c1b64` | [doc] [syntakt.md:352](../hardware/devices/syntakt.md#L352) Synfact core 2.7-2.9: menus, keys, KitActive, wavetables, settings (OS 1.42, 2026-11-23/25) |
 | `0x400c1cbc` | [doc] [syntakt.md:352](../hardware/devices/syntakt.md#L352) Synfact core 2.7-2.9: menus, keys, KitActive, wavetables, settings (OS 1.42, 2026-11-23/25) |
 | `0x400c1d88` | [emu] [syntakt.md:382](../hardware/devices/syntakt.md#L382) Modwerk: project file and LOAD boundaries; digikit heap claim (OS 1.42, emulator and host, 2026-11-28/30) |
+| `0x400c1e28` | [hw] [syntakt.md:542](../hardware/devices/syntakt.md#L542) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400c1e54` | [doc] [syntakt.md:352](../hardware/devices/syntakt.md#L352) Synfact core 2.7-2.9: menus, keys, KitActive, wavetables, settings (OS 1.42, 2026-11-23/25) |
 | `0x400c1ffa` | [doc] [syntakt.md:352](../hardware/devices/syntakt.md#L352) Synfact core 2.7-2.9: menus, keys, KitActive, wavetables, settings (OS 1.42, 2026-11-23/25) |
 | `0x400c20ee` | [hw] [syntakt.md:180](../hardware/devices/syntakt.md#L180) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
@@ -2942,7 +3040,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x401010f0` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40102f40` | [doc] [emu] [syntakt.md:236](../hardware/devices/syntakt.md#L236) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x40103094` | [doc] [emu] [syntakt.md:236](../hardware/devices/syntakt.md#L236) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x4010350c` | [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
+| `0x4010350c` | [doc] [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
 | `0x4010358e` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41) |
 | `0x401036d0` | [emu] [syntakt.md:261](../hardware/devices/syntakt.md#L261) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19)<br>[emu] [syntakt.md:386](../hardware/devices/syntakt.md#L386) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:368](../hardware/devices/syntakt.md#L368) digikit finding 162: the stock heap (OS 1.42, static and emulator, 2026-11-29) |
 | `0x40103788` | [doc] [syntakt.md:200](../hardware/devices/syntakt.md#L200) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
@@ -3078,11 +3176,12 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40339730` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4033a000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x40347b90` | [doc] [syntakt.md:199](../hardware/devices/syntakt.md#L199) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
-| `0x40348000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
+| `0x40348000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[doc] [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
 | `0x40348b90` | [doc] [syntakt.md:199](../hardware/devices/syntakt.md#L199) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x40350000` | [hw] [syntakt.md:53](../hardware/devices/syntakt.md#L53) Platform: two ColdFires, an FPGA, an analog mixer (SyntHack OS docs, OS 1.41) |
 | `0x403d10d0` | [?] [doc] [syntakt.md:307](../hardware/devices/syntakt.md#L307) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
 | `0x405cde64` | [doc] [dt2-dn2-st-routines.md:20](../hardware/common/dt2-dn2-st-routines.md#L20) Live controllers and MIDI input |
+| `0x405d3a7c` | [doc] [syntakt.md:535](../hardware/devices/syntakt.md#L535) Findings from the full re-read of all projects (2027-01-02) |
 | `0x405d44a4` | [doc] [syntakt.md:470](../hardware/devices/syntakt.md#L470) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
 | `0x40600554` | [doc] [emu] [syntakt.md:320](../hardware/devices/syntakt.md#L320) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
 | `0x40607754` | [doc] [emu] [syntakt.md:320](../hardware/devices/syntakt.md#L320) Synfact: quick save path, AUDIO CPU per machine, machine menu (OS 1.42, core 2.6, 2026-11-22/23) |
@@ -3149,6 +3248,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4404ff50` | [doc] [syntakt.md:269](../hardware/devices/syntakt.md#L269) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
 | `0x4404ff70` | [doc] [syntakt.md:342](../hardware/devices/syntakt.md#L342) trig-seedr and Synfact: playhead bytes, the playing Kit, cursor record (OS 1.42, 2026-11-20/24) |
 | `0x44050000` | [emu] [syntakt.md:465](../hardware/devices/syntakt.md#L465) Voice CPU DDR map and the module row turn (OS 1.42, digikit findings 198 and 199, 2026-12-11..14) |
+| `0x44080000` | [doc] [syntakt.md:528](../hardware/devices/syntakt.md#L528) Findings from the full re-read of all projects (2027-01-02) |
 | `0x443db220` | [emu] [syntakt.md:262](../hardware/devices/syntakt.md#L262) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
 | `0x44465004` | [doc] [syntakt.md:368](../hardware/devices/syntakt.md#L368) digikit finding 162: the stock heap (OS 1.42, static and emulator, 2026-11-29) |
 | `0x44485004` | [doc] [syntakt.md:368](../hardware/devices/syntakt.md#L368) digikit finding 162: the stock heap (OS 1.42, static and emulator, 2026-11-29) |
@@ -3165,7 +3265,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x444e337d` | [emu] [syntakt.md:338](../hardware/devices/syntakt.md#L338) trig-seedr and Synfact: playhead bytes, the playing Kit, cursor record (OS 1.42, 2026-11-20/24)<br>[doc] [dt2-dn2-st-routines.md:59](../hardware/common/dt2-dn2-st-routines.md#L59) Clock and transport |
 | `0x444e338a` | [doc] [dt2-dn2-st-routines.md:60](../hardware/common/dt2-dn2-st-routines.md#L60) Clock and transport |
 | `0x444e3400` | [doc] [dt2-dn2-st-routines.md:61](../hardware/common/dt2-dn2-st-routines.md#L61) Clock and transport |
-| `0x444e38c0` | [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x444e38c0` | [doc] [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x444e38d0` | [doc] [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]` |
 | `0x444e48c0` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:368](../hardware/devices/syntakt.md#L368) digikit finding 162: the stock heap (OS 1.42, static and emulator, 2026-11-29) |
 | `0x445648c0` | [doc] [emu] [syntakt.md:252](../hardware/devices/syntakt.md#L252) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19) |
 | `0x445e3364` | [doc] [dt2-dn2-st-routines.md:11](../hardware/common/dt2-dn2-st-routines.md#L11) Live controllers and MIDI input |
@@ -3198,10 +3299,10 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4584f2c0` | [doc] [syntakt.md:225](../hardware/devices/syntakt.md#L225) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x4584f2c5` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x458b0000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
-| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[emu] [syntakt.md:446](../hardware/devices/syntakt.md#L446) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:441](../hardware/devices/syntakt.md#L441) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x46000000` | [hw] [syntakt.md:71](../hardware/devices/syntakt.md#L71) Memory map of CPU #1 (OS 1.41)<br>[doc] [hw] [syntakt.md:132](../hardware/devices/syntakt.md#L132) How mods are built on the Syntakt (SyntHack modding guide, worth copying) `[doc]`<br>[emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[emu] [syntakt.md:446](../hardware/devices/syntakt.md#L446) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30)<br>[doc] [syntakt.md:441](../hardware/devices/syntakt.md#L441) Synfact core 2.12.2/2.12.3: where MAIN's time goes, bridges unlinked when idle (OS 1.42, 2026-12-06)<br>[doc] [syntakt.md:533](../hardware/devices/syntakt.md#L533) Findings from the full re-read of all projects (2027-01-02)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x46010000` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x46020000` | [emu] [syntakt.md:446](../hardware/devices/syntakt.md#L446) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
-| `0x47000000` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x47000000` | [emu] [hw] [syntakt.md:195](../hardware/devices/syntakt.md#L195) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28)<br>[doc] [syntakt.md:528](../hardware/devices/syntakt.md#L528) Findings from the full re-read of all projects (2027-01-02)<br>[?] [syntakt.md:227](../hardware/devices/syntakt.md#L227) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47020000` | [emu] [syntakt.md:365](../hardware/devices/syntakt.md#L365) Modwerk: native sequencer sites, voice CPU staging (OS 1.42, static and emulator, 2026-11-27/28) |
 | `0x4759b3c5` | [hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[?] [emu] [syntakt.md:72](../hardware/devices/syntakt.md#L72) Memory map of CPU #1 (OS 1.41)<br>[emu] [syntakt.md:194](../hardware/devices/syntakt.md#L194) Synfact findings: stock sample blob, OS 1.42 port (OS 1.41/1.42, 2026-11-17) |
 | `0x4784f2c0` | [doc] [syntakt.md:387](../hardware/devices/syntakt.md#L387) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
@@ -3214,7 +3315,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x47bf0000` | [emu] [hw] [syntakt.md:260](../hardware/devices/syntakt.md#L260) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19)<br>[doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47bf1000` | [doc] [emu] [syntakt.md:228](../hardware/devices/syntakt.md#L228) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47c00000` | [emu] [hw] [syntakt.md:260](../hardware/devices/syntakt.md#L260) trig-seedr's Syntakt notes: pattern data, locks, power-off save, free DDR (OS 1.42, analog-emu, 2026-11-18/19)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
+| `0x47c80000` | [doc] [syntakt.md:528](../hardware/devices/syntakt.md#L528) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47d10800` | [emu] [syntakt.md:465](../hardware/devices/syntakt.md#L465) Voice CPU DDR map and the module row turn (OS 1.42, digikit findings 198 and 199, 2026-12-11..14) |
+| `0x47d70000` | [doc] [syntakt.md:528](../hardware/devices/syntakt.md#L528) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47e8b000` | [doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47fe0000` | [hw] [syntakt.md:204](../hardware/devices/syntakt.md#L204) Modwerk's Syntakt plan and limits (GOAL.md, OS 1.42, 2026-11-16)<br>[hw] [syntakt.md:448](../hardware/devices/syntakt.md#L448) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07)<br>[doc] [syntakt.md:226](../hardware/devices/syntakt.md#L226) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x47ff0000` | [doc] [syntakt.md:269](../hardware/devices/syntakt.md#L269) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
@@ -3234,7 +3337,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re)<br>[?] [doc] [syntakt.md:238](../hardware/devices/syntakt.md#L238) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18) |
 | `0x80000000` | [doc] [emu] [syntakt.md:220](../hardware/devices/syntakt.md#L220) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [emu] [syntakt.md:222](../hardware/devices/syntakt.md#L222) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:38](../hardware/devices/syntakt.md#L38) Platform: two ColdFires, an FPGA, an analog mixer (SyntHack OS docs, OS 1.41)<br>[doc] [syntakt.md:102](../hardware/devices/syntakt.md#L102) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]`<br>[doc] [syntakt.md:171](../hardware/devices/syntakt.md#L171) Synfact core and SMZ4 banks (OS 1.41, 2026-11-10)<br>[doc] [syntakt.md:268](../hardware/devices/syntakt.md#L268) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19) |
-| `0x80000235` | [doc] [syntakt.md:403](../hardware/devices/syntakt.md#L403) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
+| `0x80000235` | [doc] [hw] [syntakt.md:403](../hardware/devices/syntakt.md#L403) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
 | `0x800003fc` | [doc] [syntakt.md:483](../hardware/devices/syntakt.md#L483) Start-up, restart and the AUDIO CPU's SRAM (OS 1.42, digikit findings 220-222, Synfact sram-code-st, 2026-12-23) |
 | `0x80000400` | [?] [doc] [syntakt.md:149](../hardware/devices/syntakt.md#L149) Syntakt OS 1.42 container and CPUs (digikit finding 70, static reading, 2026-10) `[doc]` |
 | `0x8000041c` | [doc] [hw] [syntakt.md:293](../hardware/devices/syntakt.md#L293) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21)<br>[doc] [syntakt.md:306](../hardware/devices/syntakt.md#L306) digikit on a Syntakt unit: section 7 packed, bootstrap stage, key ids, card capacity, write guard (OS 1.42, 2026-11-19/21) |
@@ -3260,6 +3363,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x80003c50` | [doc] [syntakt.md:279](../hardware/devices/syntakt.md#L279) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20)<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x80003cd0` | [doc] [syntakt.md:279](../hardware/devices/syntakt.md#L279) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20)<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
 | `0x80003d50` | [doc] [emu] [syntakt.md:222](../hardware/devices/syntakt.md#L222) digikit findings: peer CPU, RAM, card, NOR, panel (OS 1.42, static and emulator, 2026-11-18)<br>[doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path<br>[doc] [syntakt.md:388](../hardware/devices/syntakt.md#L388) Synfact core 2.10 and Recorder 1.4.3: the heap's limit, the retired sample blob, factory erase (OS 1.42, 2026-11-28/30) |
+| `0x800040b0` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
 | `0x80004688` | [emu] [syntakt.md:445](../hardware/devices/syntakt.md#L445) Synfact core 2.13 and mix-fast 0.2; Modwerk's 1.42 base: pitch hook, a 128 KiB reserve, silent buses (OS 1.42, 2026-12-07) |
 | `0x800046b8` | [doc] [syntakt.md:372](../hardware/devices/syntakt.md#L372) Synfact core 2.9.1-2.9.3 and POLY 1.10: voice groups, UNISON pitch, modulation cache (OS 1.42, 2026-11-28) |
 | `0x800046ec` | [doc] [dt2-dn2-st-routines.md:62](../hardware/common/dt2-dn2-st-routines.md#L62) Clock and transport |
@@ -3269,6 +3373,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x80004746` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input |
 | `0x80004760` | [doc] [syntakt.md:80](../hardware/devices/syntakt.md#L80) Audio path |
 | `0x80004880` | [doc] [dt2-dn2-st-routines.md:62](../hardware/common/dt2-dn2-st-routines.md#L62) Clock and transport |
+| `0x800049e0` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
 | `0x80005398` | [doc] [dt2-dn2-st-routines.md:62](../hardware/common/dt2-dn2-st-routines.md#L62) Clock and transport |
 | `0x80006348` | [doc] [syntakt.md:407](../hardware/devices/syntakt.md#L407) Synfact: AUDIO cache and SRAM, MAIN PAN rows, POLY 1.11 (OS 1.42, 2026-12-01) |
 | `0x80008000` | [doc] [hw] [syntakt.md:421](../hardware/devices/syntakt.md#L421) SP GRAIN, Live mute, AENR and the SMP click (OS 1.42, 2026-12-03/04)<br>[hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16)<br>[doc] [syntakt.md:97](../hardware/devices/syntakt.md#L97) CPU #2 (the voice CPU, section 7) - memory map from SynCrackd (OS 1.41 and 1.42) `[doc]`<br>[doc] [syntakt.md:268](../hardware/devices/syntakt.md#L268) Synfact findings: AUDIO memory, MAIN CPU profile, project workers (OS 1.42, 2026-11-18/19)<br>[doc] [syntakt.md:393](../hardware/devices/syntakt.md#L393) digikit: native machines on the voice CPU (OS 1.42, emulator, 2026-11-26/30) |
@@ -3276,11 +3381,14 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x800083b0` | [doc] [syntakt.md:314](../hardware/devices/syntakt.md#L314) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
 | `0x800088a0` | [doc] [syntakt.md:314](../hardware/devices/syntakt.md#L314) Synfact: screen redraw cost, stereo inside the AUDIO chain, eDMA self-link (OS 1.42, core 2.5.0, 2026-11-21/22) |
 | `0x800096ff` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
+| `0x8000a080` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000afff` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
 | `0x8000bfff` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
 | `0x8000c100` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
 | `0x8000c300` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
 | `0x8000c7ff` | [hw] [syntakt.md:469](../hardware/devices/syntakt.md#L469) MAIN SRAM used by the USB drivers; boot sample transfer; digikit's peer link on a unit (OS 1.42, 2026-12-10..16) |
+| `0x8000c888` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
+| `0x8000d890` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000dad0` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16)<br>[doc] [syntakt.md:280](../hardware/devices/syntakt.md#L280) Synfact findings: FX-bus compressor, kit codecs, real-bank profile (OS 1.42, core 2.4.0, 2026-11-20) |
 | `0x8000dde0` | [doc] [dt2-dn2-st-routines.md:16](../hardware/common/dt2-dn2-st-routines.md#L16) Live controllers and MIDI input |
 | `0x8000de00` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input |
@@ -3288,6 +3396,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x8000de40` | [doc] [dt2-dn2-st-routines.md:19](../hardware/common/dt2-dn2-st-routines.md#L19) Live controllers and MIDI input |
 | `0x8000ded0` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
 | `0x8000dfd0` | [emu] [syntakt.md:189](../hardware/devices/syntakt.md#L189) Synfact findings: sequencer, kit slots, views, mixer (OS 1.41, 2026-11-14/16) |
+| `0x8000e898` | [hw] [syntakt.md:544](../hardware/devices/syntakt.md#L544) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000f060` | [doc] [dt2-dn2-st-routines.md:16](../hardware/common/dt2-dn2-st-routines.md#L16) Live controllers and MIDI input |
 | `0x8000f080` | [doc] [dt2-dn2-st-routines.md:17](../hardware/common/dt2-dn2-st-routines.md#L17) Live controllers and MIDI input |
 | `0x8000f0a0` | [doc] [dt2-dn2-st-routines.md:18](../hardware/common/dt2-dn2-st-routines.md#L18) Live controllers and MIDI input |
@@ -3386,7 +3495,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x80010000` | [doc] [hw] [analog-heat.md:44](../hardware/devices/analog-heat.md#L44) Analog Heat +FX OS 1.02 - first firmware facts (findings by 70b185, owner of this repo) |
 | `0xfc07000c` | [?] [analog-heat.md:90](../hardware/devices/analog-heat.md#L90) Analog Heat +FX OS 1.02 - notes of the Analog Meat project (2026-12-28) |
 
-## Octatrack (MKI, MKII) (769 addresses)
+## Octatrack (MKI, MKII) (800 addresses)
 
 | Address | Facts |
 |---|---|
@@ -3426,12 +3535,13 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x007fffff` | [doc] [octatrack.md:215](../hardware/devices/octatrack.md#L215) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
 | `0x00c0ffee` | [doc] [octatrack.md:272](../hardware/devices/octatrack.md#L272) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x04000000` | [doc] [octatrack.md:216](../hardware/devices/octatrack.md#L216) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
-| `0x10000000` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x10000000` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[hw] [octatrack.md:798](../hardware/devices/octatrack.md#L798) Findings from the full re-read of all projects (2027-01-02) |
 | `0x10000004` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x1001614c` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x1001614e` | [emu] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x1001aa1e` | [emu] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x1001aa2e` | [emu] [octatrack.md:392](../hardware/devices/octatrack.md#L392) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20) |
+| `0x10020000` | [hw] [octatrack.md:797](../hardware/devices/octatrack.md#L797) Findings from the full re-read of all projects (2027-01-02) |
 | `0x100a4ece` | [hw] [octatrack.md:475](../hardware/devices/octatrack.md#L475) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[emu] [octatrack.md:290](../hardware/devices/octatrack.md#L290) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x100a5530` | [emu] [octatrack.md:467](../hardware/devices/octatrack.md#L467) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
 | `0x100b145e` | [emu] [octatrack.md:370](../hardware/devices/octatrack.md#L370) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
@@ -3443,6 +3553,10 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x100b14d1` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x100b14dc` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
 | `0x100b14dd` | [emu] [octatrack.md:301](../hardware/devices/octatrack.md#L301) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
+| `0x100b14e2` | [emu] [octatrack.md:793](../hardware/devices/octatrack.md#L793) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100b14ec` | [emu] [octatrack.md:793](../hardware/devices/octatrack.md#L793) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100b14ed` | [emu] [octatrack.md:793](../hardware/devices/octatrack.md#L793) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100b14ef` | [emu] [octatrack.md:793](../hardware/devices/octatrack.md#L793) Findings from the full re-read of all projects (2027-01-02) |
 | `0x100b14f0` | [emu] [octatrack.md:152](../hardware/devices/octatrack.md#L152) octabam findings (2026-11-11) |
 | `0x100d38f0` | [emu] [hw] [octatrack.md:545](../hardware/devices/octatrack.md#L545) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
 | `0x100f8378` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17)<br>[doc] [hw] [octatrack.md:477](../hardware/devices/octatrack.md#L477) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
@@ -3451,6 +3565,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x100f8598` | [emu] [octatrack.md:370](../hardware/devices/octatrack.md#L370) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
 | `0x100f859c` | [hw] [octatrack.md:638](../hardware/devices/octatrack.md#L638) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
 | `0x100f85a0` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17) |
+| `0x100f85f0` | [doc] [octatrack.md:803](../hardware/devices/octatrack.md#L803) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100f8600` | [doc] [octatrack.md:799](../hardware/devices/octatrack.md#L799) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100f8f06` | [doc] [octatrack.md:799](../hardware/devices/octatrack.md#L799) Findings from the full re-read of all projects (2027-01-02) |
 | `0x100f9800` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17) |
 | `0x100fbdf0` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17) |
 | `0x100fbf00` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17) |
@@ -3460,12 +3577,16 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x100ffb30` | [doc] [octatrack.md:197](../hardware/devices/octatrack.md#L197) Modwerk findings (2026-11-12/13) |
 | `0x100ffd40` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17)<br>[doc] [octatrack.md:253](../hardware/devices/octatrack.md#L253) Modwerk findings (2026-11-16/17) |
 | `0x100ffe00` | [doc] [hw] [octatrack.md:250](../hardware/devices/octatrack.md#L250) Modwerk findings (2026-11-16/17) |
-| `0x100fff00` | [doc] [octatrack.md:213](../hardware/devices/octatrack.md#L213) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x100fff00` | [doc] [octatrack.md:213](../hardware/devices/octatrack.md#L213) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13)<br>[doc] [octatrack.md:811](../hardware/devices/octatrack.md#L811) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100fff04` | [doc] [octatrack.md:811](../hardware/devices/octatrack.md#L811) Findings from the full re-read of all projects (2027-01-02) |
+| `0x100fff38` | [doc] [octatrack.md:812](../hardware/devices/octatrack.md#L812) Findings from the full re-read of all projects (2027-01-02) |
+| `0x10100000` | [hw] [octatrack.md:798](../hardware/devices/octatrack.md#L798) Findings from the full re-read of all projects (2027-01-02) |
+| `0x10100003` | [doc] [octatrack.md:811](../hardware/devices/octatrack.md#L811) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40000000` | [hw] [octatrack.md:9](../hardware/devices/octatrack.md#L9) Silicon |
 | `0x4000050c` | [emu] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:619](../hardware/devices/octatrack.md#L619) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
 | `0x40000512` | [emu] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x400005fc` | [doc] [octatrack.md:268](../hardware/devices/octatrack.md#L268) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
-| `0x40000c3c` | [emu] [octatrack.md:242](../hardware/devices/octatrack.md#L242) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
+| `0x40000c3c` | [hw] [octatrack.md:800](../hardware/devices/octatrack.md#L800) Findings from the full re-read of all projects (2027-01-02)<br>[emu] [octatrack.md:242](../hardware/devices/octatrack.md#L242) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
 | `0x40001e50` | [emu] [octatrack.md:264](../hardware/devices/octatrack.md#L264) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x40001f18` | [emu] [hw] [octatrack.md:389](../hardware/devices/octatrack.md#L389) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x40002318` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[emu] [octatrack.md:386](../hardware/devices/octatrack.md#L386) KYOTI release candidates: spare Part bytes, machine switches, LIVE erase on MIDI (OS 1.40C, 2026-11-19/20)<br>[emu] [octatrack.md:733](../hardware/devices/octatrack.md#L733) The Part validator clamps page bytes at every load (OS 1.40C, 2026-12-13)<br>[doc] [octatrack.md:714](../hardware/devices/octatrack.md#L714) octabam KITS and machine_ui; Modwerk Track Solo 0.2.6, FM Synth 0.1.6, Tuned Comb (OS 1.40C, 2026-12-07..10) |
@@ -3500,6 +3621,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40004db8` | [doc] [octatrack.md:740](../hardware/devices/octatrack.md#L740) ColdFire memory classes priced on a unit; the cost of FLEX voices; BLACKPYRAMIDS_303's trig pairing (OS 1.40C, 2026-12-15) |
 | `0x40005030` | [hw] [octatrack.md:424](../hardware/devices/octatrack.md#L424) Modwerk findings: CPU meter cost, Grain, emulator meter (OS 1.40C, 2026-11-21) |
 | `0x40005178` | [?] [hw] [octatrack.md:165](../hardware/devices/octatrack.md#L165) Modwerk and octabam findings (2026-11-12)<br>[emu] [octatrack.md:333](../hardware/devices/octatrack.md#L333) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
+| `0x40005540` | [doc] [octatrack.md:822](../hardware/devices/octatrack.md#L822) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40005572` | [doc] [octatrack.md:619](../hardware/devices/octatrack.md#L619) Modwerk base 0.8.4: LFO destinations, stream channel, 2 MiB pool, base updates, own core (OS 1.40C, MKII, 2026-11-26/29) |
 | `0x40005e8e` | [emu] [hw] [octatrack.md:671](../hardware/devices/octatrack.md#L671) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x40005f54` | [doc] [octatrack.md:775](../hardware/devices/octatrack.md#L775) Recorder buffers read by another track (OS 1.40C, octabam, 2026-12-27) |
@@ -3595,6 +3717,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4001e952` | [doc] [octatrack.md:408](../hardware/devices/octatrack.md#L408) Modwerk findings: bases 0.7.10-0.7.12, unused-module cost, USB Audio as a module (OS 1.40C, 2026-11-19/21) |
 | `0x4001eb44` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x4001ee30` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x4001f218` | [doc] [octatrack.md:811](../hardware/devices/octatrack.md#L811) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4001f298` | [doc] [octatrack.md:811](../hardware/devices/octatrack.md#L811) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4001f322` | [hw] [octatrack.md:647](../hardware/devices/octatrack.md#L647) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
 | `0x4001f4dc` | [doc] [octatrack.md:513](../hardware/devices/octatrack.md#L513) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x4001fa76` | [hw] [octatrack.md:559](../hardware/devices/octatrack.md#L559) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27) |
@@ -3627,7 +3751,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40027e00` | [emu] [octatrack.md:467](../hardware/devices/octatrack.md#L467) octabam: scene input layer, SAVE TO NEW (OS 1.40C, emulator, 2026-11-23/24) |
 | `0x40027e4c` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
 | `0x40027e98` | [doc] [octatrack.md:335](../hardware/devices/octatrack.md#L335) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
-| `0x40028f40` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x40028f40` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:823](../hardware/devices/octatrack.md#L823) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40028fc4` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
 | `0x40029754` | [hw] [octatrack.md:669](../hardware/devices/octatrack.md#L669) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05)<br>[doc] [octatrack.md:295](../hardware/devices/octatrack.md#L295) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x40029b54` | [doc] [octatrack.md:335](../hardware/devices/octatrack.md#L335) octabam audio-editor modules and the cycle model (OS 1.40C, 2026-11-14/18) |
@@ -3733,7 +3857,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4005a088` | [doc] [octatrack.md:519](../hardware/devices/octatrack.md#L519) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x4005a2b8` | [emu] [octatrack.md:440](../hardware/devices/octatrack.md#L440) octabam: v0.5 release check, KEYBUS words, window layout, new dynamics (OS 1.40C, 2026-11-22/23) |
 | `0x4005a382` | [doc] [octatrack.md:521](../hardware/devices/octatrack.md#L521) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x4005df40` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
+| `0x4005cbd8` | [doc] [octatrack.md:823](../hardware/devices/octatrack.md#L823) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4005df40` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:823](../hardware/devices/octatrack.md#L823) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4005e038` | [?] [octatrack.md:512](../hardware/devices/octatrack.md#L512) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x4005eb50` | [emu] [hw] [octatrack.md:368](../hardware/devices/octatrack.md#L368) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
 | `0x4005fb44` | [emu] [octatrack.md:309](../hardware/devices/octatrack.md#L309) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
@@ -3942,6 +4067,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400c0b74` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x400c0c50` | [hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400c0c94` | [hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x400c14d5` | [doc] [octatrack.md:796](../hardware/devices/octatrack.md#L796) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400c205c` | [emu] [hw] [octatrack.md:292](../hardware/devices/octatrack.md#L292) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400c246a` | [emu] [hw] [octatrack.md:292](../hardware/devices/octatrack.md#L292) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400c45b0` | [doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device |
@@ -3984,19 +4110,22 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400e2108` | [hw] [octatrack.md:45](../hardware/devices/octatrack.md#L45) OS format, update and recovery |
 | `0x400e21e0` | [hw] [octatrack.md:633](../hardware/devices/octatrack.md#L633) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[emu] [octatrack.md:266](../hardware/devices/octatrack.md#L266) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [memory-maps.md:98](../hardware/common/memory-maps.md#L98) Details per device<br>[doc] [octatrack.md:281](../hardware/devices/octatrack.md#L281) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x400e2324` | [emu] [octatrack.md:266](../hardware/devices/octatrack.md#L266) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[emu] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0x400ec8bc` | [doc] [octatrack.md:796](../hardware/devices/octatrack.md#L796) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400f59ef` | [emu] [octatrack.md:267](../hardware/devices/octatrack.md#L267) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
 | `0x401086f4` | [doc] [octatrack.md:106](../hardware/devices/octatrack.md#L106) From KYOTI (Zac-Kyoti/octatrack-kyoti-fw, OS 1.40C) |
 | `0x401087e4` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
 | `0x4010fdf0` | [hw] [octatrack.md:49](../hardware/devices/octatrack.md#L49) Memory and code placement |
 | `0x4017d516` | [emu] [octatrack.md:341](../hardware/devices/octatrack.md#L341) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18)<br>[doc] [octatrack.md:520](../hardware/devices/octatrack.md#L520) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
-| `0x40a955e0` | [hw] [octatrack.md:116](../hardware/devices/octatrack.md#L116) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[hw] [octatrack.md:633](../hardware/devices/octatrack.md#L633) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[doc] [octatrack.md:297](../hardware/devices/octatrack.md#L297) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
+| `0x40a955e0` | [hw] [octatrack.md:116](../hardware/devices/octatrack.md#L116) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C)<br>[hw] [octatrack.md:633](../hardware/devices/octatrack.md#L633) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02)<br>[doc] [octatrack.md:297](../hardware/devices/octatrack.md#L297) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[doc] [octatrack.md:810](../hardware/devices/octatrack.md#L810) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40a999ae` | [doc] [octatrack.md:505](../hardware/devices/octatrack.md#L505) KYOTI Clyps CL47 hook site (OS 1.40C, test image only, 2026-11-24) |
 | `0x40af0000` | [hw] [octatrack.md:144](../hardware/devices/octatrack.md#L144) octabam and octamax findings (2026-11-10) |
 | `0x40af0600` | [hw] [octatrack.md:144](../hardware/devices/octatrack.md#L144) octabam and octamax findings (2026-11-10) |
 | `0x40d00000` | [emu] [octatrack.md:707](../hardware/devices/octatrack.md#L707) Modwerk Micro Timing, Shred, Grainbox and the stock EQ; CLYPS size and Trig Count (OS 1.40C, 2026-11-28..12-06) |
+| `0x4127fc30` | [doc] [octatrack.md:810](../hardware/devices/octatrack.md#L810) Findings from the full re-read of all projects (2027-01-02) |
 | `0x460ba98c` | [hw] [octatrack.md:293](../hardware/devices/octatrack.md#L293) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[hw] [octatrack.md:473](../hardware/devices/octatrack.md#L473) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24)<br>[doc] [emu] [hw] [octatrack.md:672](../hardware/devices/octatrack.md#L672) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x460bb3c0` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x460bb422` | [doc] [hw] [octatrack.md:756](../hardware/devices/octatrack.md#L756) External clock count, DISK MODE and demand loads (OS 1.40C, octabam, 2026-12-22)<br>[doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
+| `0x460bc42c` | [doc] [octatrack.md:822](../hardware/devices/octatrack.md#L822) Findings from the full re-read of all projects (2027-01-02) |
 | `0x460bdec1` | [doc] [hw] [octatrack.md:477](../hardware/devices/octatrack.md#L477) Modwerk: base 0.8 stock fixes on a unit, arranger and Part reload, Songbook, timing (OS 1.40C, MKI and MKII, 2026-11-18/24) |
 | `0x460bf218` | [emu] [hw] [octatrack.md:369](../hardware/devices/octatrack.md#L369) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[doc] [octatrack.md:624](../hardware/devices/octatrack.md#L624) octabam (unreleased) and Modwerk base 0.8.5: DRAM unit bss, the undo buffer, Part effects at a switch (OS 1.40C, 2026-11-29/12-01) |
 | `0x460c80f0` | [emu] [hw] [octatrack.md:368](../hardware/devices/octatrack.md#L368) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19) |
@@ -4012,6 +4141,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x460d168c` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
 | `0x460d1694` | [emu] [octatrack.md:175](../hardware/devices/octatrack.md#L175) Frame-interrupt timing and MIDI scenes (octabam, 2026-11-13) |
 | `0x460d16e4` | [emu] [hw] [octatrack.md:342](../hardware/devices/octatrack.md#L342) Modwerk Octatrack findings: Part validator, arrangements, hooks, frame load (OS 1.40C, 2026-11-14/18) |
+| `0x460d174a` | [hw] [octatrack.md:815](../hardware/devices/octatrack.md#L815) Findings from the full re-read of all projects (2027-01-02) |
 | `0x460d174c` | [doc] [octatrack.md:744](../hardware/devices/octatrack.md#L744) The held pattern page; FRAME RECOVERY (OS 1.40C, 2026-12-16) |
 | `0x460d1750` | [doc] [octatrack.md:511](../hardware/devices/octatrack.md#L511) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x460d17ae` | [hw] [octatrack.md:518](../hardware/devices/octatrack.md#L518) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25)<br>[doc] [hw] [octatrack.md:576](../hardware/devices/octatrack.md#L576) octabam v0.6 unit checks: DISK MODE, first START, USB attach, OCTA303 SEAM (OS 1.40C, MKII, 2026-11-27/28)<br>[emu] [octatrack.md:304](../hardware/devices/octatrack.md#L304) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18) |
@@ -4025,6 +4155,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x460d1e08` | [emu] [hw] [octatrack.md:605](../hardware/devices/octatrack.md#L605) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
 | `0x460d1e6c` | [doc] [octatrack.md:521](../hardware/devices/octatrack.md#L521) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
 | `0x460d1e70` | [doc] [octatrack.md:521](../hardware/devices/octatrack.md#L521) KYOTI finals 2026-11-25 and Clyps' stock sites (OS 1.40C, 2026-11-20/25) |
+| `0x460d4780` | [doc] [octatrack.md:822](../hardware/devices/octatrack.md#L822) Findings from the full re-read of all projects (2027-01-02) |
+| `0x460d51d4` | [doc] [octatrack.md:822](../hardware/devices/octatrack.md#L822) Findings from the full re-read of all projects (2027-01-02) |
 | `0x460d5a28` | [emu] [hw] [octatrack.md:605](../hardware/devices/octatrack.md#L605) octabam v0.6.1: the stock soft-timer list, TUNED COMB (OS 1.40C, MKII, 2026-11-28/30) |
 | `0x460d5de0` | [emu] [octatrack.md:291](../hardware/devices/octatrack.md#L291) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x460e48f0` | [emu] [octatrack.md:509](../hardware/devices/octatrack.md#L509) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
@@ -4080,8 +4212,12 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x46c938c4` | [emu] [hw] [octatrack.md:545](../hardware/devices/octatrack.md#L545) Modwerk base 0.8.2: recorder, power-up restore, DSP placement, UI tick, USB Audio 0.4.1 (OS 1.40C, MKII, 2026-11-23/27) |
 | `0x46c95000` | [hw] [octatrack.md:561](../hardware/devices/octatrack.md#L561) Modwerk base 0.8.3: Part byte, USB disk replies, USB Audio stretch, hub resets (OS 1.40C, MKII, 2026-11-24/27)<br>[emu] [hw] [octatrack.md:664](../hardware/devices/octatrack.md#L664) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x47502c10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
+| `0x47800000` | [hw] [octatrack.md:797](../hardware/devices/octatrack.md#L797) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47e6eb10` | [doc] [octatrack.md:778](../hardware/devices/octatrack.md#L778) Delay rings and DSP claims (OS 1.40C, octabam v0.8, Kyoti, 2026-12-29/30) |
 | `0x48000000` | [doc] [octatrack.md:637](../hardware/devices/octatrack.md#L637) octabam v0.6.2, OT Kyoti FW Clyps 2 and the PURGE literal (OS 1.40C, 2026-11-30..12-02) |
+| `0x48003000` | [hw] [octatrack.md:795](../hardware/devices/octatrack.md#L795) Findings from the full re-read of all projects (2027-01-02) |
+| `0x48010000` | [hw] [octatrack.md:795](../hardware/devices/octatrack.md#L795) Findings from the full re-read of all projects (2027-01-02) |
+| `0x49000000` | [hw] [octatrack.md:795](../hardware/devices/octatrack.md#L795) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4ec95000` | [emu] [hw] [octatrack.md:664](../hardware/devices/octatrack.md#L664) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
 | `0x4ec98000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
 | `0x4eca8000` | [doc] [octatrack.md:487](../hardware/devices/octatrack.md#L487) octabam: transport dispatch, USB mass storage, late entries on an MKI, renderers (OS 1.40C, 2026-11-16/25) |
@@ -4104,8 +4240,10 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x8000004f` | [emu] [hw] [octatrack.md:288](../hardware/devices/octatrack.md#L288) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x80000050` | [emu] [octatrack.md:284](../hardware/devices/octatrack.md#L284) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16) |
 | `0x80000070` | [doc] [octatrack.md:213](../hardware/devices/octatrack.md#L213) Stock OS facts from elekloader's core-ot 0.9-0.40 (OS 1.40C, static reading and emulator probes, 2026-11-13) |
+| `0x80000080` | [hw] [octatrack.md:827](../hardware/devices/octatrack.md#L827) Findings from the full re-read of all projects (2027-01-02) |
 | `0x800000a0` | [doc] [octatrack.md:510](../hardware/devices/octatrack.md#L510) octabam: one MIDI framer, browser paths, knob handlers, CX OSC load (OS 1.40C, 2026-11-25/26) |
 | `0x800000a4` | [doc] [emu] [hw] [octatrack.md:672](../hardware/devices/octatrack.md#L672) USB RESET FIX, the storage-task commands, Bounce In Place, CLYPS in octabam, machine wake cost (OS 1.40C, 2026-12-01..05) |
+| `0x800000a8` | [doc] [octatrack.md:812](../hardware/devices/octatrack.md#L812) Findings from the full re-read of all projects (2027-01-02) |
 | `0x800000dc` | [hw] [octatrack.md:647](../hardware/devices/octatrack.md#L647) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
 | `0x800000e0` | [emu] [octatrack.md:271](../hardware/devices/octatrack.md#L271) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16)<br>[doc] [octatrack.md:115](../hardware/devices/octatrack.md#L115) Debugging on the unit by writing a log to the CF card (OctaMax, MKII, OS 1.40C) |
 | `0x80000810` | [emu] [hw] [octatrack.md:367](../hardware/devices/octatrack.md#L367) KYOTI V1.8BC: a DSP voice per core, Part changes, paste paths (OS 1.40C, 2026-11-17/19)<br>[emu] [hw] [octatrack.md:645](../hardware/devices/octatrack.md#L645) octabam v0.6.3, Modwerk VOID/Grain/SEQ, KYOTI Mute Modes 0.2.5c: signatures, the lock path at the trig (OS 1.40C, 2026-12-01..03) |
@@ -4133,6 +4271,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x800064e0` | [hw] [octatrack.md:741](../hardware/devices/octatrack.md#L741) ColdFire memory classes priced on a unit; the cost of FLEX voices; BLACKPYRAMIDS_303's trig pairing (OS 1.40C, 2026-12-15) |
 | `0x80006500` | [hw] [octatrack.md:456](../hardware/devices/octatrack.md#L456) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23) |
 | `0x800065b2` | [emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:500](../hardware/devices/octatrack.md#L500) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
+| `0x800065b4` | [emu] [octatrack.md:802](../hardware/devices/octatrack.md#L802) Findings from the full re-read of all projects (2027-01-02) |
 | `0x800065b6` | [emu] [octatrack.md:285](../hardware/devices/octatrack.md#L285) KYOTI V1.8, Clyps and DIRECT JUMP V7.3 (OS 1.40C, 2026-11-13/16)<br>[emu] [octatrack.md:500](../hardware/devices/octatrack.md#L500) aCiDtRacK modules: 303 load, effect knobs, MORPH and SEAM sites (OS 1.40C, 2026-10-21/11-24) |
 | `0x800065b8` | [hw] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16)<br>[hw] [octatrack.md:456](../hardware/devices/octatrack.md#L456) Modwerk base 0.8: frame line, late entries, transport word, Flex notes (OS 1.40C, MKII, 2026-11-21/23)<br>[hw] [octatrack.md:741](../hardware/devices/octatrack.md#L741) ColdFire memory classes priced on a unit; the cost of FLEX voices; BLACKPYRAMIDS_303's trig pairing (OS 1.40C, 2026-12-15) |
 | `0x800065bb` | [hw] [octatrack.md:237](../hardware/devices/octatrack.md#L237) octabam REMOTE and more stock sites (OS 1.40C, 2026-11-14/16) |
@@ -4157,10 +4296,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x90000000` | [untagged] [octatrack.md:13](../hardware/devices/octatrack.md#L13) Silicon |
 | `0xfc07c00c` | [emu] [octatrack.md:302](../hardware/devices/octatrack.md#L302) octabam stock reading: save path, Parts, key layers, one-shot mask (OS 1.40C, 2026-11-16/18)<br>[doc] [octatrack.md:443](../hardware/devices/octatrack.md#L443) Modwerk findings: base 0.7.13 in the field, Grain 0.1.2, stock delay timing (OS 1.40C, 2026-11-22) |
 | `0xfc0a0000` | [?] [doc] [octatrack.md:269](../hardware/devices/octatrack.md#L269) TELOS and dspload-ot: boot order, card mount, run-time DSP code (OS 1.40C, 2026-11-14/16) |
+| `0xfc0a400c` | [hw] [octatrack.md:828](../hardware/devices/octatrack.md#L828) Findings from the full re-read of all projects (2027-01-02) |
 | `0xfc0b0140` | [doc] [hw] [octatrack.md:540](../hardware/devices/octatrack.md#L540) octabam: FRAME GUARD edge on the MKII, REMIX SWITCH and USB at a soft reset (OS 1.40C, MKII, 2026-11-26/27) |
 | `0xfff80000` | [hw] [octatrack.md:151](../hardware/devices/octatrack.md#L151) octabam findings (2026-11-11) |
 
-## Analog Rytm (MKI, MKII) (425 addresses)
+## Analog Rytm (MKI, MKII) (454 addresses)
 
 | Address | Facts |
 |---|---|
@@ -4180,9 +4320,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x00080000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
 | `0x00098000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x000ec074` | [doc] [analog-rytm.md:11](../hardware/devices/analog-rytm.md#L11) Platform (MKII, OS 1.74) |
+| `0x0019d41a` | [hw] [analog-rytm.md:555](../hardware/devices/analog-rytm.md#L555) Findings from the full re-read of all projects (2027-01-02) |
 | `0x001c8b00` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x001f0000` | [doc] [analog-rytm.md:65](../hardware/devices/analog-rytm.md#L65) 1.74)<br>[?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x001f2bb0` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
+| `0x001f94c9` | [hw] [analog-rytm.md:555](../hardware/devices/analog-rytm.md#L555) Findings from the full re-read of all projects (2027-01-02) |
 | `0x001f9f32` | [emu] [analog-rytm.md:160](../hardware/devices/analog-rytm.md#L160) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x00300000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
 | `0x00380000` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
@@ -4207,6 +4349,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40000400` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:64](../hardware/devices/analog-rytm.md#L64) 1.74)<br>[doc] [analog-rytm.md:95](../hardware/devices/analog-rytm.md#L95) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72) |
 | `0x40000592` | [doc] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x400005d8` | [doc] [analog-rytm.md:266](../hardware/devices/analog-rytm.md#L266) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x400008c0` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400008c6` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x400013b2` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x40001dea` | [doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
@@ -4235,7 +4378,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40011d40` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x400122be` | [doc] [analog-rytm.md:382](../hardware/devices/analog-rytm.md#L382) Modwerk's own Rytm core (MKII and MKI, OS 1.74, 2026-11-28) |
 | `0x4002d0b4` | [doc] [analog-rytm.md:285](../hardware/devices/analog-rytm.md#L285) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x40032034` | [doc] [analog-rytm.md:489](../hardware/devices/analog-rytm.md#L489) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
+| `0x40032034` | [doc] [hw] [analog-rytm.md:489](../hardware/devices/analog-rytm.md#L489) The Drive Loader's store in raw eMMC (MKII OS 1.74, drive-loader-ar2 0.21, 2026-12-17) |
 | `0x4003355c` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x4003502c` | [doc] [analog-rytm.md:418](../hardware/devices/analog-rytm.md#L418) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
 | `0x40036270` | [emu] [analog-rytm.md:208](../hardware/devices/analog-rytm.md#L208) trig-seedr 0.5-0.7: grid recording, lock lanes, redraw cost and first unit passes (MKII OS 1.74, 2026-11-16) |
@@ -4253,6 +4396,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4003ab8c` | [emu] [analog-rytm.md:322](../hardware/devices/analog-rytm.md#L322) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x4004dc14` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4005180e` | [doc] [analog-rytm.md:418](../hardware/devices/analog-rytm.md#L418) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x4005702a` | [doc] [analog-rytm.md:541](../hardware/devices/analog-rytm.md#L541) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4006ce72` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x4006f1fa` | [emu] [hw] [analog-rytm.md:187](../hardware/devices/analog-rytm.md#L187) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4007154c` | [doc] [analog-rytm.md:75](../hardware/devices/analog-rytm.md#L75) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
@@ -4297,7 +4441,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400a0336` | [emu] [analog-rytm.md:138](../hardware/devices/analog-rytm.md#L138) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
 | `0x400a05aa` | [doc] [analog-rytm.md:445](../hardware/devices/analog-rytm.md#L445) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x400a0dac` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
+| `0x400a2bee` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400a2c56` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400a2c5a` | [hw] [analog-rytm.md:387](../hardware/devices/analog-rytm.md#L387) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
+| `0x400a47cc` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400a4816` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400a5236` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x400a6de8` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
 | `0x400a7d04` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:165](../hardware/devices/analog-rytm.md#L165) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
@@ -4359,6 +4507,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400d2004` | [emu] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
 | `0x400d20ee` | [emu] [analog-rytm.md:143](../hardware/devices/analog-rytm.md#L143) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
 | `0x400d253a` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x400db87e` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400df664` | [doc] [analog-rytm.md:77](../hardware/devices/analog-rytm.md#L77) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x400e742e` | [emu] [hw] [analog-rytm.md:242](../hardware/devices/analog-rytm.md#L242) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x400fb56c` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
@@ -4369,6 +4518,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40107610` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x401078dc` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x40107914` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x4010795e` | [doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40109940` | [doc] [analog-rytm.md:405](../hardware/devices/analog-rytm.md#L405) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x40109b14` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
 | `0x40109bc2` | [doc] [emu] [analog-rytm.md:154](../hardware/devices/analog-rytm.md#L154) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [emu] [analog-rytm.md:261](../hardware/devices/analog-rytm.md#L261) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
@@ -4416,6 +4566,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4011f60a` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x4011f816` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
 | `0x4011f882` | [emu] [analog-rytm.md:353](../hardware/devices/analog-rytm.md#L353) Mono Synth, Sidecar 0.5.2: amp state, slot 40 voices, lock rows, knob press (MKII OS 1.74, 2026-11-26/27) |
+| `0x4011fb02` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4011fb56` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x40120038` | [hw] [analog-rytm.md:258](../hardware/devices/analog-rytm.md#L258) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x40120968` | [doc] [emu] [analog-rytm.md:414](../hardware/devices/analog-rytm.md#L414) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
@@ -4432,7 +4583,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40121134` | [emu] [hw] [analog-rytm.md:243](../hardware/devices/analog-rytm.md#L243) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17)<br>[doc] [analog-rytm.md:288](../hardware/devices/analog-rytm.md#L288) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [analog-rytm.md:405](../hardware/devices/analog-rytm.md#L405) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x40121208` | [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x4012129a` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[hw] [analog-rytm.md:426](../hardware/devices/analog-rytm.md#L426) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x40121656` | [hw] [analog-rytm.md:553](../hardware/devices/analog-rytm.md#L553) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401216c2` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x40123e2a` | [doc] [analog-rytm.md:541](../hardware/devices/analog-rytm.md#L541) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40131b2e` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30) |
 | `0x4013f1c8` | [doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x40155738` | [hw] [analog-rytm.md:267](../hardware/devices/analog-rytm.md#L267) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
@@ -4460,6 +4613,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x401c5d24` | [emu] [analog-rytm.md:176](../hardware/devices/analog-rytm.md#L176) Step records, locks and the stock write routines (trig-seedr, MKII OS 1.74, analog-emu only, 2026-11-14) |
 | `0x401cbf84` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x401cccb4` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
+| `0x401d8ae0` | [hw] [analog-rytm.md:552](../hardware/devices/analog-rytm.md#L552) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401db6f8` | [emu] [hw] [analog-rytm.md:155](../hardware/devices/analog-rytm.md#L155) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13)<br>[doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x401e1394` | [hw] [analog-rytm.md:444](../hardware/devices/analog-rytm.md#L444) Modwerk: the views above a page, trig-key LEDs; elekloader: CPUSHL by address (MKII OS 1.74, 2026-12-05) |
 | `0x401e146c` | [hw] [analog-rytm.md:452](../hardware/devices/analog-rytm.md#L452) Modwerk Sidechain Shaper: voices through the DAC, the COMP view's spare LED slot (MKII OS 1.74, 2026-12-05/06) |
@@ -4483,6 +4637,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40288028` | [emu] [hw] [analog-rytm.md:425](../hardware/devices/analog-rytm.md#L425) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x402882d8` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x40288638` | [emu] [analog-rytm.md:202](../hardware/devices/analog-rytm.md#L202) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x40289104` | [hw] [analog-rytm.md:552](../hardware/devices/analog-rytm.md#L552) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4028a318` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4028ab18` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x4028c768` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
@@ -4492,6 +4647,13 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40291138` | [doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x402a1b84` | [doc] [analog-rytm.md:46](../hardware/devices/analog-rytm.md#L46) 1.74) |
 | `0x402acd70` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
+| `0x402b41e0` | [doc] [analog-rytm.md:551](../hardware/devices/analog-rytm.md#L551) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402b4200` | [doc] [analog-rytm.md:551](../hardware/devices/analog-rytm.md#L551) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402b5000` | [doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [analog-rytm.md:551](../hardware/devices/analog-rytm.md#L551) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402bd000` | [doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402c3434` | [doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402c4ff8` | [doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02) |
+| `0x402ce000` | [doc] [analog-rytm.md:541](../hardware/devices/analog-rytm.md#L541) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40366570` | [?] [analog-rytm.md:248](../hardware/devices/analog-rytm.md#L248) Modwerk findings (MKII and MKI, OS 1.74, 2026-11-16/17) |
 | `0x403c8b00` | [hw] [analog-rytm.md:183](../hardware/devices/analog-rytm.md#L183) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x405c8c94` | [doc] [analog-rytm.md:297](../hardware/devices/analog-rytm.md#L297) Modwerk: pattern length, audio-block skipping, QPER Live Rec 0.3.0 (MKII OS 1.74, 2026-11-21) |
@@ -4516,10 +4678,11 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x418d1340` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x4193c024` | [doc] [analog-rytm.md:400](../hardware/devices/analog-rytm.md#L400) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x41942350` | [hw] [analog-rytm.md:144](../hardware/devices/analog-rytm.md#L144) Modwerk Rytm findings (OS 1.74, 2026-11-11) |
+| `0x41943f54` | [hw] [analog-rytm.md:537](../hardware/devices/analog-rytm.md#L537) Findings from the full re-read of all projects (2027-01-02) |
 | `0x419a4888` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [analog-rytm.md:82](../hardware/devices/analog-rytm.md#L82) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x419ca110` | [doc] [analog-rytm.md:321](../hardware/devices/analog-rytm.md#L321) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x41ad0000` | [hw] [analog-rytm.md:16](../hardware/devices/analog-rytm.md#L16) Platform (MKII, OS 1.74) |
-| `0x428a0000` | [doc] [analog-rytm.md:57](../hardware/devices/analog-rytm.md#L57) 1.74) |
+| `0x428a0000` | [doc] [hw] [analog-rytm.md:57](../hardware/devices/analog-rytm.md#L57) 1.74) |
 | `0x42ac5fb0` | [doc] [hw] [analog-rytm.md:133](../hardware/devices/analog-rytm.md#L133) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
 | `0x42f67a28` | [doc] [analog-rytm.md:396](../hardware/devices/analog-rytm.md#L396) Modwerk Rytm base 0.7.1: mod area, USB link, compressor laws, sequencer counters (MKII OS 1.74, 2026-11-21..12-01) |
 | `0x42f9210c` | [emu] [analog-rytm.md:199](../hardware/devices/analog-rytm.md#L199) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
@@ -4540,18 +4703,20 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x47ffffcc` | [doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
 | `0x47ffffff` | [doc] [hw] [analog-rytm.md:149](../hardware/devices/analog-rytm.md#L149) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
 | `0x48000000` | [hw] [analog-rytm.md:12](../hardware/devices/analog-rytm.md#L12) Platform (MKII, OS 1.74)<br>[doc] [emu] [analog-rytm.md:253](../hardware/devices/analog-rytm.md#L253) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:9](../hardware/devices/analog-rytm.md#L9) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:95](../hardware/devices/analog-rytm.md#L95) More from the MKII mod and research projects (rytm-mods-src OS 1.73, analog-rytm-mkii-research OS 1.72)<br>[doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
+| `0x4a8a0000` | [doc] [hw] [analog-rytm.md:57](../hardware/devices/analog-rytm.md#L57) 1.74) |
 | `0x4b000000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x4b400000` | [doc] [emu] [analog-rytm.md:282](../hardware/devices/analog-rytm.md#L282) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x7fffffff` | [doc] [emu] [analog-rytm.md:261](../hardware/devices/analog-rytm.md#L261) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17)<br>[doc] [analog-rytm.md:252](../hardware/devices/analog-rytm.md#L252) Modwerk findings: free DDR, stock MIDI timing, MIDI Engine sites (MKII OS 1.74, 2026-11-17) |
-| `0x80000000` | [doc] [analog-rytm.md:10](../hardware/devices/analog-rytm.md#L10) Platform (MKII, OS 1.74) |
+| `0x80000000` | [doc] [analog-rytm.md:10](../hardware/devices/analog-rytm.md#L10) Platform (MKII, OS 1.74)<br>[doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02) |
 | `0x80000590` | [doc] [memory-maps.md:100](../hardware/common/memory-maps.md#L100) Details per device |
 | `0x80005820` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x80005824` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x80005868` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x8000586c` | [doc] [emu] [analog-rytm.md:417](../hardware/devices/analog-rytm.md#L417) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
 | `0x80005b30` | [emu] [analog-rytm.md:319](../hardware/devices/analog-rytm.md#L319) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
+| `0x800062c0` | [doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02) |
 | `0x800063c0` | [hw] [analog-rytm.md:78](../hardware/devices/analog-rytm.md#L78) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05) |
 | `0x800067b0` | [emu] [analog-rytm.md:201](../hardware/devices/analog-rytm.md#L201) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x800067b8` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
@@ -4559,14 +4724,17 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x800067de` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x800067f8` | [emu] [analog-rytm.md:281](../hardware/devices/analog-rytm.md#L281) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x80006bf8` | [doc] [hw] [analog-rytm.md:147](../hardware/devices/analog-rytm.md#L147) Modwerk digital voices, BD ANALOG and Improved AMP (OS 1.74, 2026-11-05 to 11-13) |
+| `0x80006c70` | [hw] [analog-rytm.md:536](../hardware/devices/analog-rytm.md#L536) Findings from the full re-read of all projects (2027-01-02) |
 | `0x80007000` | [emu] [analog-rytm.md:280](../hardware/devices/analog-rytm.md#L280) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [emu] [analog-rytm.md:318](../hardware/devices/analog-rytm.md#L318) Sidecar 0.5.1.1 and Rytm firmware 0.5.1.1 (MKII OS 1.74, 2026-11-22) |
 | `0x80007a44` | [hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
 | `0x80007b44` | [hw] [analog-rytm.md:409](../hardware/devices/analog-rytm.md#L409) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03)<br>[hw] [analog-rytm.md:424](../hardware/devices/analog-rytm.md#L424) Modwerk FX sends, empty knobs and short tables; Sidecar 0.5.3's USB polarity; GCC 15 (MKII OS 1.74, 2026-11-28..12-03) |
 | `0x80007c44` | [hw] [analog-rytm.md:409](../hardware/devices/analog-rytm.md#L409) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
+| `0x80008000` | [doc] [analog-rytm.md:550](../hardware/devices/analog-rytm.md#L550) Findings from the full re-read of all projects (2027-01-02) |
+| `0x8000a9e8` | [doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000b334` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
 | `0x8000cf34` | [doc] [analog-rytm.md:269](../hardware/devices/analog-rytm.md#L269) Analog Rytm MKI: Modwerk's SDK guide and research (OS 1.74, 2026-11-08..17) |
-| `0x8000e508` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19) |
-| `0x8000e53c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
+| `0x8000e508` | [doc] [hw] [analog-rytm.md:109](../hardware/devices/analog-rytm.md#L109) Modwerk Rytm modules and stock behaviour (OS 1.74, 2026-11-10)<br>[doc] [analog-rytm.md:73](../hardware/devices/analog-rytm.md#L73) Mod machines in hidden slots (MKII OS 1.74, elekloader core-ar2 0.5; Modwerk's SDK guide, 2026-11-05)<br>[doc] [analog-rytm.md:287](../hardware/devices/analog-rytm.md#L287) elekloader core-ar2 0.14-0.16: boot order, skips, pads, USB gain, SMPL machines (MKII OS 1.74, 2026-11-19)<br>[doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02) |
+| `0x8000e53c` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[emu] [analog-rytm.md:539](../hardware/devices/analog-rytm.md#L539) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000e578` | [doc] [analog-rytm.md:529](../hardware/devices/analog-rytm.md#L529) Output levels (OS 1.74, Modwerk Output Trim, 2026-12-30) |
 | `0x8000e57c` | [hw] [analog-rytm.md:389](../hardware/devices/analog-rytm.md#L389) rytm2_mods v1.5: ctrl-in-perf, scene-mutes, own-id list commits (MKII OS 1.74, 2026-11-29/30)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
 | `0x8000e5b0` | [emu] [analog-rytm.md:139](../hardware/devices/analog-rytm.md#L139) Modwerk Rytm findings (OS 1.74, 2026-11-11)<br>[doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
@@ -4576,6 +4744,7 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x8000ee84` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x8000eeec` | [doc] [emu] [analog-rytm.md:189](../hardware/devices/analog-rytm.md#L189) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
 | `0x8000f774` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16)<br>[doc] [analog-rytm.md:164](../hardware/devices/analog-rytm.md#L164) Where a MKII mod can keep its own data (rytm-mods-src `re/subsystems`, OS 1.73, checked in 1.74 by byte match; static plus rytm-emu, nothing on a unit) |
+| `0x8000f7a8` | [doc] [analog-rytm.md:540](../hardware/devices/analog-rytm.md#L540) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000fb98` | [hw] [analog-rytm.md:410](../hardware/devices/analog-rytm.md#L410) Modwerk FX returns and LOW MONO; elekloader Drive Loader 0.15; Sidecar 0.5.3 (MKII OS 1.73/1.74, 2026-12-01..03) |
 | `0x8000fce8` | [emu] [analog-rytm.md:197](../hardware/devices/analog-rytm.md#L197) Sidecar 0.5.0 and Rytm firmware 0.5.0 (MKII OS 1.74, 2026-11-16) |
 | `0x8000fd50` | [doc] [hw] [analog-rytm.md:133](../hardware/devices/analog-rytm.md#L133) Queued trigs: what a mod can see before a trig fires (Modwerk, OS 1.74, read from the code) |
@@ -4588,9 +4757,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xec07000c` | [doc] [analog-rytm.md:11](../hardware/devices/analog-rytm.md#L11) Platform (MKII, OS 1.74) |
 | `0xfc04401f` | [emu] [hw] [analog-rytm.md:305](../hardware/devices/analog-rytm.md#L305) Modwerk: EMAC pipeline, eDMA chains, delay lag, interrupt stack (MKII OS 1.74, 2026-11-22) |
 | `0xfc05c000` | [doc] [analog-rytm.md:19](../hardware/devices/analog-rytm.md#L19) Flash and recovery |
-| `0xffffffff` | [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15) |
+| `0xffffffff` | [hw] [analog-rytm.md:186](../hardware/devices/analog-rytm.md#L186) Modwerk development link and test runner (MKII OS 1.74, 2026-11-14/15)<br>[hw] [analog-rytm.md:556](../hardware/devices/analog-rytm.md#L556) Findings from the full re-read of all projects (2027-01-02) |
 
-## Analog Four / Analog Keys (71 addresses)
+## Analog Four / Analog Keys (84 addresses)
 
 | Address | Facts |
 |---|---|
@@ -4637,17 +4806,23 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400b552e` | [emu] [analog-four-keys.md:144](../hardware/devices/analog-four-keys.md#L144) core-a4mk2 0.12, Drive Loader 0.3 and Modwerk's Scale Loom (MKII OS 1.56, 2026-12-03) |
 | `0x400b71aa` | [emu] [analog-four-keys.md:144](../hardware/devices/analog-four-keys.md#L144) core-a4mk2 0.12, Drive Loader 0.3 and Modwerk's Scale Loom (MKII OS 1.56, 2026-12-03) |
 | `0x400f1b18` | [doc] [analog-four-keys.md:121](../hardware/devices/analog-four-keys.md#L121) elekloader's +Drive loader and new checks on the MKII (drive-loader-a4mk2 0.1, core-a4mk2 0.9, OS 1.56, 2026-11-14/17) |
+| `0x400fd162` | [doc] [analog-four-keys.md:182](../hardware/devices/analog-four-keys.md#L182) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401013be` | [doc] [analog-four-keys.md:111](../hardware/devices/analog-four-keys.md#L111) elekloader's lock service and 0.8 events on the MKII (core-a4mk2 0.5-0.8, OS 1.56, 2026-11-05/16) |
 | `0x401061e8` | [doc] [analog-four-keys.md:121](../hardware/devices/analog-four-keys.md#L121) elekloader's +Drive loader and new checks on the MKII (drive-loader-a4mk2 0.1, core-a4mk2 0.9, OS 1.56, 2026-11-14/17) |
 | `0x40106f04` | [doc] [analog-four-keys.md:132](../hardware/devices/analog-four-keys.md#L132) Keeping unsaved project changes over a restart (core-a4mk2 0.10, MKII OS 1.56, 2026-11-19) |
 | `0x40164940` | [doc] [analog-four-keys.md:111](../hardware/devices/analog-four-keys.md#L111) elekloader's lock service and 0.8 events on the MKII (core-a4mk2 0.5-0.8, OS 1.56, 2026-11-05/16) |
+| `0x4017b598` | [doc] [analog-four-keys.md:181](../hardware/devices/analog-four-keys.md#L181) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4018471e` | [doc] [analog-four-keys.md:124](../hardware/devices/analog-four-keys.md#L124) elekloader's +Drive loader and new checks on the MKII (drive-loader-a4mk2 0.1, core-a4mk2 0.9, OS 1.56, 2026-11-14/17) |
 | `0x40195050` | [doc] [analog-four-keys.md:106](../hardware/devices/analog-four-keys.md#L106) ARP locks and MPE on the A4 MK1 (OS 1.56, ClaidArremer, 2026-11-15/16) |
 | `0x401973f4` | [doc] [analog-four-keys.md:124](../hardware/devices/analog-four-keys.md#L124) elekloader's +Drive loader and new checks on the MKII (drive-loader-a4mk2 0.1, core-a4mk2 0.9, OS 1.56, 2026-11-14/17) |
+| `0x401b8a92` | [doc] [analog-four-keys.md:189](../hardware/devices/analog-four-keys.md#L189) Findings from the full re-read of all projects (2027-01-02) |
+| `0x401b9fd6` | [doc] [analog-four-keys.md:189](../hardware/devices/analog-four-keys.md#L189) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401ff54c` | [doc] [analog-four-keys.md:91](../hardware/devices/analog-four-keys.md#L91) elekloader's core on the MKII (core-a4mk2 0.6, OS 1.56) |
 | `0x40226958` | [untagged] [analog-four-keys.md:66](../hardware/devices/analog-four-keys.md#L66) The bootstrap is inside MAIN OS (MK1) - never write into it |
 | `0x40226960` | [untagged] [analog-four-keys.md:66](../hardware/devices/analog-four-keys.md#L66) The bootstrap is inside MAIN OS (MK1) - never write into it |
+| `0x40226ee8` | [doc] [analog-four-keys.md:189](../hardware/devices/analog-four-keys.md#L189) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40233a30` | [untagged] [analog-four-keys.md:66](../hardware/devices/analog-four-keys.md#L66) The bootstrap is inside MAIN OS (MK1) - never write into it |
+| `0x40233fc0` | [doc] [analog-four-keys.md:189](../hardware/devices/analog-four-keys.md#L189) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40253000` | [doc] [memory-maps.md:101](../hardware/common/memory-maps.md#L101) Details per device |
 | `0x4045c870` | [doc] [analog-four-keys.md:132](../hardware/devices/analog-four-keys.md#L132) Keeping unsaved project changes over a restart (core-a4mk2 0.10, MKII OS 1.56, 2026-11-19) |
 | `0x4045c8c1` | [doc] [analog-four-keys.md:142](../hardware/devices/analog-four-keys.md#L142) core-a4mk2 0.12, Drive Loader 0.3 and Modwerk's Scale Loom (MKII OS 1.56, 2026-12-03) |
@@ -4661,23 +4836,34 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x43ffffff` | [hw] [analog-four-keys.md:28](../hardware/devices/analog-four-keys.md#L28) Silicon and memory |
 | `0x448b6d50` | [doc] [memory-maps.md:101](../hardware/common/memory-maps.md#L101) Details per device |
 | `0x45650000` | [hw] [analog-four-keys.md:88](../hardware/devices/analog-four-keys.md#L88) elekloader's core on the MKII (core-a4mk2 0.6, OS 1.56) |
+| `0x46800000` | [hw] [analog-four-keys.md:178](../hardware/devices/analog-four-keys.md#L178) Findings from the full re-read of all projects (2027-01-02) |
+| `0x46803000` | [hw] [analog-four-keys.md:178](../hardware/devices/analog-four-keys.md#L178) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4680e000` | [doc] [analog-four-keys.md:184](../hardware/devices/analog-four-keys.md#L184) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4680e200` | [doc] [analog-four-keys.md:184](../hardware/devices/analog-four-keys.md#L184) Findings from the full re-read of all projects (2027-01-02) |
+| `0x4680ffff` | [hw] [analog-four-keys.md:178](../hardware/devices/analog-four-keys.md#L178) Findings from the full re-read of all projects (2027-01-02) |
+| `0x46810000` | [hw] [analog-four-keys.md:178](../hardware/devices/analog-four-keys.md#L178) Findings from the full re-read of all projects (2027-01-02) |
+| `0x468a0000` | [hw] [analog-four-keys.md:178](../hardware/devices/analog-four-keys.md#L178) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47be0000` | [hw] [analog-four-keys.md:88](../hardware/devices/analog-four-keys.md#L88) elekloader's core on the MKII (core-a4mk2 0.6, OS 1.56) |
 | `0x47c00000` | [hw] [analog-four-keys.md:88](../hardware/devices/analog-four-keys.md#L88) elekloader's core on the MKII (core-a4mk2 0.6, OS 1.56)<br>[doc] [analog-four-keys.md:126](../hardware/devices/analog-four-keys.md#L126) elekloader's +Drive loader and new checks on the MKII (drive-loader-a4mk2 0.1, core-a4mk2 0.9, OS 1.56, 2026-11-14/17) |
 | `0x60000000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 | `0x60042000` | [doc] [firmware-container.md:61](../hardware/common/firmware-container.md#L61) Section 8: one shared ARM firmware image (merged from dnfw, analog-emu, digikit, rytm-fw-re) |
 
-## Model:Cycles (147 addresses)
+## Model:Cycles (169 addresses)
 
 | Address | Facts |
 |---|---|
 | `0x00036000` | [doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
+| `0x00078000` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x00180000` | [emu] [model-cycles-samples.md:235](../hardware/devices/model-cycles-samples.md#L235) Findings from the full re-read of all projects (2027-01-02) |
 | `0x20000000` | [emu] [hw] [model-cycles-samples.md:115](../hardware/devices/model-cycles-samples.md#L115) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16)<br>[doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16) |
 | `0x40000000` | [emu] [hw] [model-cycles-samples.md:115](../hardware/devices/model-cycles-samples.md#L115) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40000400` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25)<br>[doc] [memory-maps.md:99](../hardware/common/memory-maps.md#L99) Details per device |
+| `0x400004b2` | [doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4000052c` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x400019ec` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x40001fba` | [hw] [model-cycles-samples.md:199](../hardware/devices/model-cycles-samples.md#L199) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x40003396` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x40003404` | [doc] [model-cycles-samples.md:232](../hardware/devices/model-cycles-samples.md#L232) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40006a6e` | [hw] [model-cycles-samples.md:196](../hardware/devices/model-cycles-samples.md#L196) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x400075f0` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x4000765c` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
@@ -4743,6 +4929,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400a92ee` | [emu] [hw] [model-cycles-samples.md:106](../hardware/devices/model-cycles-samples.md#L106) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x400a9430` | [emu] [hw] [model-cycles-samples.md:160](../hardware/devices/model-cycles-samples.md#L160) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
 | `0x400a967a` | [doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
+| `0x400aae88` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400ab3b0` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400d1bb8` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x400fd108` | [doc] [model-cycles-samples.md:110](../hardware/devices/model-cycles-samples.md#L110) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x400fd134` | [doc] [model-cycles-samples.md:110](../hardware/devices/model-cycles-samples.md#L110) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
@@ -4757,7 +4945,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4010eca0` | [doc] [model-cycles-samples.md:112](../hardware/devices/model-cycles-samples.md#L112) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x4011d84c` | [doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
 | `0x4012024c` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
+| `0x40120650` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4012142c` | [doc] [model-cycles-samples.md:112](../hardware/devices/model-cycles-samples.md#L112) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
+| `0x40121a8c` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40140ab0` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x4014120c` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40141b08` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
@@ -4765,12 +4955,21 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40143d28` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40148cd0` | [hw] [model-cycles-samples.md:199](../hardware/devices/model-cycles-samples.md#L199) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x4016cae8` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16) |
-| `0x4019b590` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x4019b590` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25)<br>[doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401a7640` | [doc] [emu] [model-cycles-samples.md:213](../hardware/devices/model-cycles-samples.md#L213) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x401a7750` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401aa140` | [doc] [emu] [model-cycles-samples.md:213](../hardware/devices/model-cycles-samples.md#L213) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x401ab750` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
+| `0x401aba40` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40200000` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25)<br>[doc] [memory-maps.md:99](../hardware/common/memory-maps.md#L99) Details per device<br>[doc] [model-cycles-samples.md:154](../hardware/devices/model-cycles-samples.md#L154) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x4028da80` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x404a096c` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x404e9b10` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b18` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b62` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b63` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b80` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [model-cycles-samples.md:238](../hardware/devices/model-cycles-samples.md#L238) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9c0f` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
 | `0x406fa040` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x409c9c80` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x40a7863c` | [doc] [model-cycles-samples.md:119](../hardware/devices/model-cycles-samples.md#L119) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
@@ -4786,7 +4985,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x422feec8` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x422fef30` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x422ff010` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
-| `0x43000000` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[?] [doc] [model-cycles-samples.md:152](../hardware/devices/model-cycles-samples.md#L152) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
+| `0x423380b0` | [doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
+| `0x42800000` | [doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
+| `0x43000000` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[?] [doc] [model-cycles-samples.md:152](../hardware/devices/model-cycles-samples.md#L152) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x43000d4e` | [doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18) |
 | `0x43004aea` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x43009680` | [doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
@@ -4804,12 +5005,15 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x46000000` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x46000040` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x46700000` | [doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads |
-| `0x46800000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x46800000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47e00000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01)<br>[doc] [memory-maps.md:99](../hardware/common/memory-maps.md#L99) Details per device<br>[doc] [model-cycles-samples.md:224](../hardware/devices/model-cycles-samples.md#L224) Modwerk's Model:Cycles base released: machine table, P1-P4, screenshot (OS 1.13, 2026-11-24..12-03) |
 | `0x47e40000` | [doc] [memory-maps.md:99](../hardware/common/memory-maps.md#L99) Details per device<br>[doc] [model-cycles-samples.md:224](../hardware/devices/model-cycles-samples.md#L224) Modwerk's Model:Cycles base released: machine table, P1-P4, screenshot (OS 1.13, 2026-11-24..12-03) |
+| `0x48000000` | [doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x7fffffff` | [doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[emu] [model-cycles-samples.md:159](../hardware/devices/model-cycles-samples.md#L159) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x800011e8` | [doc] [hw] [model-cycles-samples.md:173](../hardware/devices/model-cycles-samples.md#L173) Chord Joy: the keyboard slot, parameter writes and smoothing (model27 notes/87, Model:Cycles OS 1.13, 2026-11-19) |
 | `0x800015ae` | [hw] [model-cycles-samples.md:103](../hardware/devices/model-cycles-samples.md#L103) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12)<br>[doc] [hw] [model-cycles-samples.md:104](../hardware/devices/model-cycles-samples.md#L104) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12)<br>[doc] [hw] [model-cycles-samples.md:173](../hardware/devices/model-cycles-samples.md#L173) Chord Joy: the keyboard slot, parameter writes and smoothing (model27 notes/87, Model:Cycles OS 1.13, 2026-11-19) |
+| `0x800017e4` | [hw] [model-cycles-samples.md:244](../hardware/devices/model-cycles-samples.md#L244) Findings from the full re-read of all projects (2027-01-02) |
+| `0x800017ec` | [hw] [model-cycles-samples.md:244](../hardware/devices/model-cycles-samples.md#L244) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000eae0` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x8000eee4` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x8000f2e8` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
@@ -4818,18 +5022,22 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0xa50ce100` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0xfc07000c` | [doc] [model-cycles-samples.md:80](../hardware/devices/model-cycles-samples.md#L80) A load governor that works, and one that didn't (Supermodel notes 30 and 36, Model:Cycles OS 1.13) |
 
-## Model:Samples (145 addresses)
+## Model:Samples (167 addresses)
 
 | Address | Facts |
 |---|---|
 | `0x00036000` | [doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
+| `0x00078000` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x00180000` | [emu] [model-cycles-samples.md:235](../hardware/devices/model-cycles-samples.md#L235) Findings from the full re-read of all projects (2027-01-02) |
 | `0x20000000` | [emu] [hw] [model-cycles-samples.md:115](../hardware/devices/model-cycles-samples.md#L115) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16)<br>[doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16) |
 | `0x40000000` | [emu] [hw] [model-cycles-samples.md:115](../hardware/devices/model-cycles-samples.md#L115) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40000400` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x400004b2` | [doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4000052c` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x400019ec` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x40001fba` | [hw] [model-cycles-samples.md:199](../hardware/devices/model-cycles-samples.md#L199) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x40003396` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x40003404` | [doc] [model-cycles-samples.md:232](../hardware/devices/model-cycles-samples.md#L232) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40006a6e` | [hw] [model-cycles-samples.md:196](../hardware/devices/model-cycles-samples.md#L196) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x400075f0` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x4000765c` | [doc] [model-cycles-samples.md:195](../hardware/devices/model-cycles-samples.md#L195) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
@@ -4895,6 +5103,8 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x400a92ee` | [emu] [hw] [model-cycles-samples.md:106](../hardware/devices/model-cycles-samples.md#L106) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x400a9430` | [emu] [hw] [model-cycles-samples.md:160](../hardware/devices/model-cycles-samples.md#L160) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
 | `0x400a967a` | [doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
+| `0x400aae88` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
+| `0x400ab3b0` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x400d1bb8` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x400fd108` | [doc] [model-cycles-samples.md:110](../hardware/devices/model-cycles-samples.md#L110) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x400fd134` | [doc] [model-cycles-samples.md:110](../hardware/devices/model-cycles-samples.md#L110) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
@@ -4909,7 +5119,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x4010eca0` | [doc] [model-cycles-samples.md:112](../hardware/devices/model-cycles-samples.md#L112) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x4011d84c` | [doc] [model-cycles-samples.md:91](../hardware/devices/model-cycles-samples.md#L91) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
 | `0x4012024c` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
+| `0x40120650` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x4012142c` | [doc] [model-cycles-samples.md:112](../hardware/devices/model-cycles-samples.md#L112) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
+| `0x40121a8c` | [doc] [model-cycles-samples.md:245](../hardware/devices/model-cycles-samples.md#L245) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40140ab0` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x4014120c` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40141b08` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
@@ -4917,12 +5129,21 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x40143d28` | [doc] [model-cycles-samples.md:111](../hardware/devices/model-cycles-samples.md#L111) Knob value display, fonts and CHIPS (model27 notes/83, OS 1.13, 2026-11-16) |
 | `0x40148cd0` | [hw] [model-cycles-samples.md:199](../hardware/devices/model-cycles-samples.md#L199) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x4016cae8` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16) |
-| `0x4019b590` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x4019b590` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25)<br>[doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401a7640` | [doc] [emu] [model-cycles-samples.md:213](../hardware/devices/model-cycles-samples.md#L213) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x401a7750` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
 | `0x401aa140` | [doc] [emu] [model-cycles-samples.md:213](../hardware/devices/model-cycles-samples.md#L213) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x401ab750` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
+| `0x401aba40` | [doc] [model-cycles-samples.md:240](../hardware/devices/model-cycles-samples.md#L240) Findings from the full re-read of all projects (2027-01-02) |
 | `0x40200000` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25)<br>[doc] [model-cycles-samples.md:154](../hardware/devices/model-cycles-samples.md#L154) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x4028da80` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x404a096c` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
+| `0x404e9b10` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b18` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b62` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b63` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9b80` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02)<br>[doc] [model-cycles-samples.md:238](../hardware/devices/model-cycles-samples.md#L238) Findings from the full re-read of all projects (2027-01-02) |
+| `0x404e9c0f` | [doc] [model-cycles-samples.md:236](../hardware/devices/model-cycles-samples.md#L236) Findings from the full re-read of all projects (2027-01-02) |
 | `0x406fa040` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x409c9c80` | [doc] [model-cycles-samples.md:118](../hardware/devices/model-cycles-samples.md#L118) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
 | `0x40a7863c` | [doc] [model-cycles-samples.md:119](../hardware/devices/model-cycles-samples.md#L119) Kits, patterns and Perform Kit (model27 notes 71 and 81, Model:Cycles OS 1.13, 2026-11-14) |
@@ -4938,7 +5159,9 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x422feec8` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x422fef30` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x422ff010` | [doc] [hw] [model-cycles-samples.md:198](../hardware/devices/model-cycles-samples.md#L198) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
-| `0x43000000` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[?] [doc] [model-cycles-samples.md:152](../hardware/devices/model-cycles-samples.md#L152) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
+| `0x423380b0` | [doc] [model-cycles-samples.md:241](../hardware/devices/model-cycles-samples.md#L241) Findings from the full re-read of all projects (2027-01-02) |
+| `0x42800000` | [doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
+| `0x43000000` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11)<br>[doc] [model-cycles-samples.md:130](../hardware/devices/model-cycles-samples.md#L130) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[doc] [model-cycles-samples.md:151](../hardware/devices/model-cycles-samples.md#L151) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[?] [doc] [model-cycles-samples.md:152](../hardware/devices/model-cycles-samples.md#L152) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17)<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x43000d4e` | [doc] [emu] [model-cycles-samples.md:167](../hardware/devices/model-cycles-samples.md#L167) VOSIM, eight dispatcher slots, the popup's name limit (model27 notes/86, 63, 57, 37, Model:Cycles OS 1.13, 2026-11-18) |
 | `0x43004aea` | [doc] [emu] [model-cycles-samples.md:155](../hardware/devices/model-cycles-samples.md#L155) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x43009680` | [doc] [model-cycles-samples.md:94](../hardware/devices/model-cycles-samples.md#L94) MIDI map, voice internals and SOLID (model27 notes 65, 71-73, OS 1.13, 2026-11-11) |
@@ -4956,60 +5179,107 @@ Data checked 2027-01-02, research snapshot `d895a6f28d6e`.
 | `0x46000000` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x46000040` | [hw] [model-cycles-samples.md:202](../hardware/devices/model-cycles-samples.md#L202) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0x46700000` | [doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads |
-| `0x46800000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01) |
+| `0x46800000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01)<br>[doc] [model-cycles-samples.md:47](../hardware/devices/model-cycles-samples.md#L47) Free space and payloads<br>[doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x47e00000` | [emu] [model-cycles-samples.md:215](../hardware/devices/model-cycles-samples.md#L215) Techno Edition source, core-mc/ms 0.4 and TELOS (OS 1.13, 2026-12-01)<br>[doc] [model-cycles-samples.md:224](../hardware/devices/model-cycles-samples.md#L224) Modwerk's Model:Cycles base released: machine table, P1-P4, screenshot (OS 1.13, 2026-11-24..12-03) |
 | `0x47e40000` | [doc] [model-cycles-samples.md:224](../hardware/devices/model-cycles-samples.md#L224) Modwerk's Model:Cycles base released: machine table, P1-P4, screenshot (OS 1.13, 2026-11-24..12-03) |
+| `0x48000000` | [doc] [model-cycles-samples.md:237](../hardware/devices/model-cycles-samples.md#L237) Findings from the full re-read of all projects (2027-01-02) |
 | `0x7fffffff` | [doc] [emu] [model-cycles-samples.md:128](../hardware/devices/model-cycles-samples.md#L128) MAXSAW, PUNCH and the output stage (model27 notes/84, Model:Cycles OS 1.13, 2026-11-16)<br>[emu] [model-cycles-samples.md:159](../hardware/devices/model-cycles-samples.md#L159) TERRA, far tables and the payload's limits (model27 notes/85 and 57, Model:Cycles OS 1.13, 2026-11-17) |
 | `0x800011e8` | [doc] [hw] [model-cycles-samples.md:173](../hardware/devices/model-cycles-samples.md#L173) Chord Joy: the keyboard slot, parameter writes and smoothing (model27 notes/87, Model:Cycles OS 1.13, 2026-11-19) |
 | `0x800015ae` | [hw] [model-cycles-samples.md:103](../hardware/devices/model-cycles-samples.md#L103) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12)<br>[doc] [hw] [model-cycles-samples.md:104](../hardware/devices/model-cycles-samples.md#L104) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12)<br>[doc] [hw] [model-cycles-samples.md:173](../hardware/devices/model-cycles-samples.md#L173) Chord Joy: the keyboard slot, parameter writes and smoothing (model27 notes/87, Model:Cycles OS 1.13, 2026-11-19) |
+| `0x800017e4` | [hw] [model-cycles-samples.md:244](../hardware/devices/model-cycles-samples.md#L244) Findings from the full re-read of all projects (2027-01-02) |
+| `0x800017ec` | [hw] [model-cycles-samples.md:244](../hardware/devices/model-cycles-samples.md#L244) Findings from the full re-read of all projects (2027-01-02) |
 | `0x8000eae0` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x8000eee4` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0x8000f2e8` | [doc] [model-cycles-samples.md:105](../hardware/devices/model-cycles-samples.md#L105) Pads, preview notes and the shared sine (model27 notes 60 and 66, MAIN OS 1.13, 2026-11-12) |
 | `0xa50ce100` | [doc] [model-cycles-samples.md:200](../hardware/devices/model-cycles-samples.md#L200) Modwerk's Model:Cycles base: core-mc 0.3, a USB MIDI link, module trials in RAM (OS 1.13, 2026-11-23/25) |
 | `0xfc07000c` | [doc] [model-cycles-samples.md:80](../hardware/devices/model-cycles-samples.md#L80) A load governor that works, and one that didn't (Supermodel notes 30 and 36, Model:Cycles OS 1.13) |
 
-## Machinedrum (incl. UW) (17 addresses)
+## Machinedrum (incl. UW) (39 addresses)
 
 | Address | Facts |
 |---|---|
+| `0x00004000` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0002be00` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0002c1f0` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000bbac2` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000c545c` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000d761d` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000e96e0` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
 | `0x000fe000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x000fffff` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x00100000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
+| `0x00112170` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00116ae4` | [emu] [machinedrum-monomachine.md:149](../hardware/devices/machinedrum-monomachine.md#L149) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001272c0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x0013b600` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0016bdc0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x00180000` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001c0000` | [hw] [machinedrum-monomachine.md:35](../hardware/devices/machinedrum-monomachine.md#L35) Machinedrum budget facts (DSP2) |
 | `0x00200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x0028092c` | [emu] [machinedrum-monomachine.md:109](../hardware/devices/machinedrum-monomachine.md#L109) Monomachine (thin) |
-| `0x002bd000` | [hw] [machinedrum-monomachine.md:54](../hardware/devices/machinedrum-monomachine.md#L54) What crashed, froze or corrupted real Machinedrums (Kitbasher's FIRMWARE-SAFETY, mostly a MKII +Drive UW) |
+| `0x002bc000` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bce14` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bd000` | [hw] [machinedrum-monomachine.md:54](../hardware/devices/machinedrum-monomachine.md#L54) What crashed, froze or corrupted real Machinedrums (Kitbasher's FIRMWARE-SAFETY, mostly a MKII +Drive UW)<br>[hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda39` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda41` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda49` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda84` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002be100` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bef60` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002c0000` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002c039e` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002dbd6c` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
 | `0x002fffff` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x00500000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x00600000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x01000000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
-| `0x10000000` | [hw] [machinedrum-monomachine.md:44](../hardware/devices/machinedrum-monomachine.md#L44) Emulator vs unit (Gearmulator's Machinedrum board model)<br>[emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
+| `0x0100150e` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x01001f3a` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x10000000` | [hw] [machinedrum-monomachine.md:44](../hardware/devices/machinedrum-monomachine.md#L44) Emulator vs unit (Gearmulator's Machinedrum board model)<br>[hw] [machinedrum-monomachine.md:167](../hardware/devices/machinedrum-monomachine.md#L167) Findings from the full re-read of all projects (2027-01-02)<br>[emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x10200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 
-## Monomachine (17 addresses)
+## Monomachine (39 addresses)
 
 | Address | Facts |
 |---|---|
+| `0x00004000` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0002be00` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
+| `0x0002c1f0` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000bbac2` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000c545c` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000d761d` | [emu] [machinedrum-monomachine.md:159](../hardware/devices/machinedrum-monomachine.md#L159) Findings from the full re-read of all projects (2027-01-02) |
+| `0x000e96e0` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
 | `0x000fe000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x000fffff` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
 | `0x00100000` | [doc] [machinedrum-monomachine.md:86](../hardware/devices/machinedrum-monomachine.md#L86) OS update and recovery (Machinedrum) |
+| `0x00112170` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
 | `0x00116ae4` | [emu] [machinedrum-monomachine.md:149](../hardware/devices/machinedrum-monomachine.md#L149) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001272c0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
+| `0x0013b600` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
 | `0x0016bdc0` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x00180000` | [emu] [machinedrum-monomachine.md:148](../hardware/devices/machinedrum-monomachine.md#L148) Sequencer fields in RAM (Machinedrum UW 1.63, Monomachine 1.32b; gearmulator-md-mm, 2026-12-19) |
 | `0x001c0000` | [hw] [machinedrum-monomachine.md:35](../hardware/devices/machinedrum-monomachine.md#L35) Machinedrum budget facts (DSP2) |
 | `0x00200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x0028092c` | [emu] [machinedrum-monomachine.md:109](../hardware/devices/machinedrum-monomachine.md#L109) Monomachine (thin) |
-| `0x002bd000` | [hw] [machinedrum-monomachine.md:54](../hardware/devices/machinedrum-monomachine.md#L54) What crashed, froze or corrupted real Machinedrums (Kitbasher's FIRMWARE-SAFETY, mostly a MKII +Drive UW) |
+| `0x002bc000` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bce14` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bd000` | [hw] [machinedrum-monomachine.md:54](../hardware/devices/machinedrum-monomachine.md#L54) What crashed, froze or corrupted real Machinedrums (Kitbasher's FIRMWARE-SAFETY, mostly a MKII +Drive UW)<br>[hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda39` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda41` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda49` | [emu] [machinedrum-monomachine.md:154](../hardware/devices/machinedrum-monomachine.md#L154) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bda84` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002be100` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002bef60` | [hw] [machinedrum-monomachine.md:170](../hardware/devices/machinedrum-monomachine.md#L170) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002c0000` | [emu] [machinedrum-monomachine.md:157](../hardware/devices/machinedrum-monomachine.md#L157) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002c039e` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
+| `0x002dbd6c` | [emu] [machinedrum-monomachine.md:158](../hardware/devices/machinedrum-monomachine.md#L158) Findings from the full re-read of all projects (2027-01-02) |
 | `0x002fffff` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x00500000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x00600000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x01000000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
-| `0x10000000` | [hw] [machinedrum-monomachine.md:44](../hardware/devices/machinedrum-monomachine.md#L44) Emulator vs unit (Gearmulator's Machinedrum board model)<br>[emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
+| `0x0100150e` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x01001f3a` | [emu] [machinedrum-monomachine.md:152](../hardware/devices/machinedrum-monomachine.md#L152) Findings from the full re-read of all projects (2027-01-02) |
+| `0x10000000` | [hw] [machinedrum-monomachine.md:44](../hardware/devices/machinedrum-monomachine.md#L44) Emulator vs unit (Gearmulator's Machinedrum board model)<br>[hw] [machinedrum-monomachine.md:167](../hardware/devices/machinedrum-monomachine.md#L167) Findings from the full re-read of all projects (2027-01-02)<br>[emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 | `0x10200000` | [emu] [machinedrum-monomachine.md:92](../hardware/devices/machinedrum-monomachine.md#L92) Monomachine (thin) |
 
 ## RAM tenancy overlaps
@@ -5018,6 +5288,7 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 
 | Device | Memory | OS | Kind | Range | Range |
 |---|---|---|---|---|---|
+| Analog Four / Analog Keys | MK1 DDR | 1.56 | two users | hugz202's A4 MK1 mods `0x46803000-0x46810000` | a4mk1-mpe `0x4680e000-0x4680e100` |
 | Analog Four / Analog Keys | MKII DDR | 1.56 | two users | elekloader (core-a4mk2 0.6+) `0x45650000-0x47c00000` | elekloader (core-a4 0.5 and older) `0x47be0000-0x47c00000` |
 | Analog Heat (MKI, MKII, +FX) | +FX main OS image | 1.02 | inside stock's own memory | stock `0x4014479c-0x4017f11c` | Analog Meat `0x4014479c-0x4017f11c` |
 | Analog Rytm (MKI, MKII) | MKI DDR | 1.74 | two users | Modwerk (MW02 canary) `0x47b00000-0x47f00000` | Modwerk (MKI base, core-ar2 0.7 at MKI addresses) `0x47be0000-0x47c00000` |
@@ -5050,7 +5321,9 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Analog Rytm (MKI, MKII) | MKII DDR and SRAM | 1.74 | two users | elekloader (core-ar2) / Modwerk / Sidecar `0x47be0000-0x47c00000` | Modwerk development link `0x47bfffbc-0x47c00000` |
 | Analog Rytm (MKI, MKII) | MKII DDR and SRAM | 1.74 | two users | elekloader (core-ar2) / Modwerk / Sidecar `0x47be0000-0x47c00000` | elekloader (core-ar2 0.11-0.20) `0x47b10000-0x47fff000` |
 | Analog Rytm (MKI, MKII) | MKII DDR and SRAM | 1.74 | two users | elekloader (core-ar2) / Modwerk / Sidecar `0x47be0000-0x47c00000` | elekloader (core-ar2 0.21) `0x47b48000-0x47fff000` |
+| Digitakt II | ColdFire RAM | 1.16 | two users | digikit `0x47e8b000-0x47fe0000` | digimod `0x47e8b000-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.16 | two users | digikit `0x47e8b000-0x47fe0000` | dt2-machine-lab `0x47e8b000-0x47e9b000` |
+| Digitakt II | ColdFire RAM | 1.16 | two users | dt2-machine-lab `0x47e8b000-0x47e9b000` | digimod `0x47e8b000-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | inside stock's own memory | stock `0x40312000-0x47e28470` | digikit `0x44f39c40-0x46f39c40` |
 | Digitakt II | ColdFire RAM | 1.17 | inside stock's own memory | stock `0x40312000-0x47e28470` | stock / digikit `0x4066d8c0-0x406758c0` |
 | Digitakt II | ColdFire RAM | 1.17 | inside stock's own memory | stock `0x44f39c40-0x46f39c40` | digikit `0x44f39c40-0x46f39c40` |
@@ -5058,6 +5331,7 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Digitakt II | ColdFire RAM | 1.17 | two users | All-in-One (digitakt-ii-research) `0x47e8b000-?` | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | All-in-One (digitakt-ii-research) `0x47e91000-?` | TELOS 0.4 `0x47e80000-0x47f00000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | All-in-One (digitakt-ii-research) `0x47e91000-?` | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` |
+| Digitakt II | ColdFire RAM | 1.17 | two users | TELOS 0.4 `0x47e80000-0x47f00000` | digitakt-ii-research `0x47ea0000-?` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | TELOS 0.4 `0x47f40000-0x47fe0000` | Digitakt II QoL (digitakt-ii-research) `0x47fd8000-0x47fddeb0` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | TELOS 0.4 `0x47f40000-0x47fe0000` | Digitakt II QoL (digitakt-ii-research) `0x47fdf400-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | All-in-One (digitakt-ii-research) `0x47e8b000-?` |
@@ -5066,12 +5340,14 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | Digitakt II QoL (digitakt-ii-research) `0x47fdf400-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | TELOS 0.4 `0x47e80000-0x47f00000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | TELOS 0.4 `0x47f40000-0x47fe0000` |
+| Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | digitakt-ii-research `0x47ea0000-?` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | digikit `0x47e8b000-0x47fe0000` | elekloader `0x47f00000-0x47f40000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | Digitakt II QoL (digitakt-ii-research) `0x47fd8000-0x47fddeb0` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | Digitakt II QoL (digitakt-ii-research) `0x47fdf400-0x47fe0000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | TELOS 0.4 `0x47e80000-0x47f00000` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | TELOS 0.4 `0x47f40000-0x47fe0000` |
+| Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | digitakt-ii-research `0x47ea0000-?` |
 | Digitakt II | ColdFire RAM | 1.17 | two users | dt2-machine-lab (Sketch OS 1.17) `0x47e8b000-0x47fe0000` | elekloader `0x47f00000-0x47f40000` |
 | Digitakt II | SHARC L2 | 1.16 | two users | digikit `0x2001ab7c-0x200fa000` | dt2-machine-lab `0x20080000-?` |
 | Digitakt II | SHARC L2 | 1.16 | two users | digikit `0x2001ab7c-0x200fa000` | dt2-machine-lab `0x200a0000-?` |
@@ -5116,10 +5392,13 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Digitone II | ColdFire DDR | 1.11 | two users | dnfw `0x46e00000-?` | dn2mk2 `0x46b00000-0x47000000` |
 | Digitone II | ColdFire DDR | 1.11 | two users | dnfw `0x46f00000-0x46f00900` | armio T1E2 / R012 / R022 `0x46800000-0x47ad0000` |
 | Digitone II | ColdFire DDR | 1.11 | two users | dnfw `0x46f00000-0x46f00900` | dn2mk2 `0x46b00000-0x47000000` |
+| Digitone II | ColdFire DDR | 1.12 | two users | Modwerk (DN2 development stack) `0x46800000-0x46a00000` | digitone-2-modding-skill `0x46800000-0x46b00000` |
+| Digitone II | ColdFire DDR | 1.12 | two users | Modwerk (DN2 development stack) `0x46a00000-0x46a40000` | digitone-2-modding-skill `0x46800000-0x46b00000` |
 | Digitone II | ColdFire DDR | 1.12 | two users | dn2-cfw (Digiwerk) `0x46800000-0x47e00000` | Modwerk (DN2 development stack) `0x46800000-0x46a00000` |
 | Digitone II | ColdFire DDR | 1.12 | two users | dn2-cfw (Digiwerk) `0x46800000-0x47e00000` | Modwerk (DN2 development stack) `0x46a00000-0x46a40000` |
 | Digitone II | ColdFire DDR | 1.12 | two users | dn2-cfw (Digiwerk) `0x46800000-0x47e00000` | TELOS 0.4 `0x47000000-0x47080000` |
 | Digitone II | ColdFire DDR | 1.12 | two users | dn2-cfw (Digiwerk) `0x46800000-0x47e00000` | TELOS 0.4 `0x47080000-0x47180000` |
+| Digitone II | ColdFire DDR | 1.12 | two users | dn2-cfw (Digiwerk) `0x46800000-0x47e00000` | digitone-2-modding-skill `0x46800000-0x46b00000` |
 | Digitone II | SHARC L2 | 1.11 | two users | RIFT (v0.44) `0x200b4000-?` | RIFT (v0.48) `0x200b4000-0x200b46c0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x40a96de0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x40a985e0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
@@ -5128,16 +5407,22 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x40aa75e0` | Modwerk base 0.8.2 `0x40a9d850-?` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x40aa75e0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x41498de0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x41498de0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x41498de0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x4149bde0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x4149bde0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x4149bde0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414aade0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414aade0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414aade0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414adde0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414adde0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414adde0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414c15e0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414c15e0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414c15e0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414d4de0` | Modwerk base 0.8.2 `0x40a9d850-?` |
+| Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414d4de0` | OType `0x4127fc30-0x41495fc8` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | KYOTI `0x40a955e0-0x414d4de0` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | DDR | 1.40C | two users | Modwerk base 0.8.2 `0x40a9d850-?` | octabam SCOPE (as Modwerk's Scope draft reads it) `0x40a955e0-0x40a9e8b0` |
 | Octatrack (MKI, MKII) | X memory | 1.40C | two users | KYOTI BLACKPYRAMIDS_303 (V1.8BC) `0x00007b04-0x00007bfc` | Modwerk base `0x00007a92-0x00007b92` |
@@ -5162,6 +5447,7 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Octatrack (MKI, MKII) | RAM | 1.40C | two users | octabam MIDI SCENES `0x100fbdf0-0x100ffe00` | Modwerk base 0.7.3+ `0x100ffd40-?` |
 | Octatrack (MKI, MKII) | RAM | 1.40C | two users | octabam MIDI SCENES `0x100fbdf0-0x100ffe00` | Modwerk base `0x100fc000-?` |
 | Octatrack (MKI, MKII) | RAM | 1.40C | two users | octabam PLOCKS P2 `0x100f8600-0x100fbdc0` | Modwerk Songbook (draft) `0x100f8f10-0x100f8f20` |
+| Octatrack (MKI, MKII) | RAM | 1.40C | two users | octabam PLOCKS P2 `0x100f8600-0x100fbdc0` | Octaplay `0x100f8600-0x100f8f07` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | Synfact core-st 2.0.1+ `0x4584f2c0-0x4784f2c0` | stock `0x4584f2c5-0x4759b3c5` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x444e48c0-0x454e48c0` | digikit `0x444e48c0-0x454e48c0` |
 | Syntakt | DDR | 1.42 | inside stock's own memory | stock `0x4584f2c0-0x4784f2c0` | Modwerk (Syntakt OS 1.42 development base) `0x46000000-0x46010000` |
@@ -5190,8 +5476,11 @@ Pairs of ranges in [RAM-TENANCY.md](RAM-TENANCY.md) that overlap on the same OS.
 | Syntakt | CPU DDR | 1.42 | inside stock's own memory | stock `0x47feff50-0x48000000` | digikit (peer audio, from 2026-12-11) `0x44200800-0x48000000` |
 | Syntakt | CPU DDR | 1.42 | inside stock's own memory | stock `0x47feff50-0x48000000` | digikit (peer audio, until 2026-12-11) `0x47d10800-0x48000000` |
 | Syntakt | CPU DDR | 1.42 | two users | Synfact FM TONE `0x8000e8a0-0x8000f398` | Synfact FM TONE (study, 2026-12-01) `0x8000e8a0-0x8000f398` |
+| Syntakt | CPU DDR | 1.42 | two users | Synfact core-st `0x44050f50-0x47feff50` | SynCrackd `0x44080000-0x47c80000` |
 | Syntakt | CPU DDR | 1.42 | two users | Synfact core-st `0x44050f50-0x47feff50` | Syntakt MAX (Synthack-OS) `0x47000000-0x47020000` |
 | Syntakt | CPU DDR | 1.42 | two users | Synfact core-st `0x44050f50-0x47feff50` | digikit (peer audio, from 2026-12-11) `0x44200800-0x48000000` |
 | Syntakt | CPU DDR | 1.42 | two users | Synfact core-st `0x44050f50-0x47feff50` | digikit (peer audio, until 2026-12-11) `0x47d10800-0x48000000` |
+| Syntakt | CPU DDR | 1.42 | two users | Syntakt MAX (Synthack-OS) `0x47000000-0x47020000` | SynCrackd `0x44080000-0x47c80000` |
+| Syntakt | CPU DDR | 1.42 | two users | digikit (peer audio, from 2026-12-11) `0x44200800-0x48000000` | SynCrackd `0x44080000-0x47c80000` |
 | Syntakt | CPU DDR | 1.42 | two users | digikit (peer audio, from 2026-12-11) `0x44200800-0x48000000` | Syntakt MAX (Synthack-OS) `0x47000000-0x47020000` |
 | Syntakt | CPU DDR | 1.42 | two users | digikit (peer audio, until 2026-12-11) `0x47d10800-0x48000000` | digikit (peer audio, from 2026-12-11) `0x44200800-0x48000000` |

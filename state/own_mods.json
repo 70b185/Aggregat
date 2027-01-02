@@ -15,11 +15,6 @@
   "updated": "2026-12-30",
   "published": "2026-10-24"
  },
- "digikit:modules/lfo-shape/digikit/lfo_shapes_1": {
-  "first_seen": "2026-12-08",
-  "updated": "2026-12-26",
-  "published": "2026-11-19"
- },
  "digikit:modules/machine/digikit/pluck": {
   "first_seen": "2026-12-08",
   "updated": "2026-12-31",
@@ -55,10 +50,20 @@
   "updated": "2026-12-29",
   "published": "2026-11-01"
  },
+ "digikit:modules/tool/digikit/lfo_shapes_1": {
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-26",
+  "published": "2026-11-19"
+ },
  "digikit:modules/tool/digikit/mantra": {
   "first_seen": "2026-12-21",
   "updated": "2027-01-02",
   "published": "2026-12-13"
+ },
+ "digikit:modules/tool/digikit/midi-mappings": {
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-01",
+  "published": "2026-12-30"
  },
  "digikit:modules/tool/digikit/probe": {
   "first_seen": "2026-12-21",
@@ -72,8 +77,18 @@
  },
  "digikit:modules/tool/digikit/remote": {
   "first_seen": "2026-12-21",
-  "updated": "2026-12-25",
+  "updated": "2027-01-02",
   "published": "2026-10-22"
+ },
+ "digikit:modules/tool/digikit/shortcut-manager": {
+  "first_seen": "2027-01-02",
+  "updated": "2026-12-30",
+  "published": "2026-12-27"
+ },
+ "digikit:modules/tool/digikit/snapshots": {
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-02",
+  "published": "2026-12-31"
  },
  "digikit:modules/tool/digikit/track-manager": {
   "first_seen": "2026-12-08",
@@ -1052,7 +1067,7 @@
  },
  "modwerk:sdk/octatrack/modules/screen-off": {
   "first_seen": "2026-12-08",
-  "updated": "2026-11-20",
+  "updated": "2027-01-02",
   "published": "2026-11-19"
  },
  "modwerk:sdk/octatrack/modules/seq": {

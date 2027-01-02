@@ -89,6 +89,7 @@ The same project for people:
 - [ ] Would a musician who knows nothing about firmware understand it?
 - [ ] Does the story add something the summary does not say?
 - [ ] Is every claim backed by something in `sources`?
+- [ ] Did you look deeper than the README: website, manifests, newest commits ([how](UPDATING.md#look-deeper-than-the-readme))?
 - [ ] Are dates, versions, addresses and links out of the text?
 - [ ] `python3 scripts/validate.py` passes. It checks that a story is there, the lengths, and that no date, address or link is in it.
 

@@ -55,3 +55,6 @@ family-wide (FUNC at power-on, TRIG 4), but the numbers (timings, sections) are 
 | Stock machines/FX/sequencer change by accident | check that all 16 track buffers are bit-identical to stock; assert ColdFire edits against stock bytes |
 | Project/sound data damaged | back up the +Drive; no direct +Drive writes; test in a scratch project |
 `[doc]` {dn2mk2-safety}
+
+## Findings from the full re-read of all projects (2027-01-02)
+- **Elektron boxes, OS flashing:** After a failed or unconfirmed flash, a unit can answer with its old OS while it still writes the new one and restart later than the tool waits; elkbench requires two equal reads after the restart. `[doc]` {elkbench-s0102}

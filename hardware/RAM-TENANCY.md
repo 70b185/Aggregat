@@ -91,6 +91,7 @@ static map; it is where every platform below lives. Stock's DMA buffers sit just
 | `0x80001000` | `0x80001a20` | Wishes | on-chip SRAM: LFO/envelope outputs and route tables in stock's link overflow source (used only for frames over 2,800 B) | 1.12 | `[hw]` {dn2-wishes-1204} |
 | `0x80005f50` | `0x800068e0` | Wishes | on-chip SRAM: per-frame scratch inside stock's DSP frame, written and used before stock rebuilds it | 1.12 | `[hw]` {dn2-wishes-1204} |
 | `0x8000f980` | `0x80010000` | Wishes | on-chip SRAM free tail: route tables (stock's smoother state ends at `0x8000f978`) | 1.12 | `[hw]` {dn2-wishes-1204} |
+| `0x46800000` | `0x46B00000` | digitone-2-modding-skill | the skill's own mods: code from `0x46800000`, data at `0x46900000` and `0x46A00000` (end not stated; `0x46B00000` is ours) | 1.12 | `[hw]` {digitone-2-modding-skill-s0102} |
 
 What this shows (2026-11-11)
 - **On 1.11, `0x46800000` has four claimants**: dnfw (and its fork dn2mk2), cfmod, and armio's transplanted runtime,
@@ -112,7 +113,7 @@ data to `0x476e5000`, record `0x47280000-0x476e4200`, frame ring `0x476e5000-0x4
 Multitone kernel uses `0x47800000-0x47f10000` (head `0x47f00000`, progress record `0x47f0ffc0`; it replaces the earlier
 `0x476f8000-0x47700000`) and so overlaps dn2-cfw's core and elekloader's area {multitone-1204}; digikit's DN2
 `cf.expansion` is `0x4671a000-0x47fe0000` (keep page `0x47fe0000`) and its DSP area `dsp.l2` `0x2008823c-0x20100000`,
-as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Since 2026-12-04 digikit takes its 512 KiB module arena and the system-package block from inside the stock 32 MiB heap (`0x4464bbf0-0x4664bbf0`) on the DN2 too, claimed once at boot, guarded and never freed; the addresses come from the allocator {digikit-1205}. Digiwerk keeps its own bytes ('D','W',1,flags) at
+as dn2-cfw's paper check reads digikit {dn2-cfw-1203}. Since 2026-12-04 digikit takes its module arena (512 KiB then, 2 MiB in January 2027) and the system-package block from inside the stock 32 MiB heap (`0x4464bbf0-0x4664bbf0`) on the DN2 too, claimed once at boot, guarded and never freed; the addresses come from the allocator {digikit-1205}. Digiwerk keeps its own bytes ('D','W',1,flags) at
 `0x405ce940`, in the unnamed tail `0x405ce8ae-0x405ce95b` of stock's settings record 'COKi'; dnfw uses `0x405ce8ae`,
 `0x405ce8af` and `0x405ce8c1` in the same tail {dn2-cfw-1203}. `[doc]`
 
@@ -223,7 +224,7 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 |---|---|---|---|---|---|
 | `0x40312000` | `0x47e28470` | stock | cleared at reset | 1.17 | `[doc]` {elekloader-dt2-profile} |
 | `0x44f39c40` | `0x46f39c40` | stock | 32 MiB buddy heap (descriptor `0x402b45ac`); about 5.2 MiB used at rest in the emulator; digikit takes its arena and system package (about 832 KiB) from here at boot (heap on every device since 2026-12-04; the switch is removed {digikit-1205}) | 1.17 | `[emu]` {digikit-1129} {digikit-1130} |
-| `0x44f39c40` | `0x46f39c40` | digikit | inside the stock heap: the 512 KiB module arena and the system-package block, each claimed once at boot from the firmware's allocator with 16-byte guard lines and never freed; the addresses are what the allocator gives (read `DKRT_MEM`); a NULL claim boots core-only | 1.17 | `[doc]` {digikit-1130} |
+| `0x44f39c40` | `0x46f39c40` | digikit | inside the stock heap: the module arena (2 MiB since January 2027, 512 KiB before) and the system-package block, each claimed once at boot from the firmware's allocator with 16-byte guard lines and never freed; the addresses are what the allocator gives (read `DKRT_MEM`); a NULL claim boots core-only | 1.17 | `[doc]` {digikit-1130} |
 | `0x46f39c40` | `0x47e28470` | stock | sample-loader state after the heap (15.7 MB, a 14,745,600 B block at `0x46f63ed0`); mostly untouched at idle but used by the loader, not free | 1.17 | `[doc]` {digikit-1129} |
 | `0x43f54ca4` | `0x44d2e2ac` | stock | ProjectCache slot B (14,521,864 B, end is our sum); 0.1 % touched at idle, but a stock double buffer, not free | 1.17 | `[emu]` {digikit-1129} |
 | `0x47e30000` | `0x47e7ae80` | stock | DSP buffers (reached through the uncached alias) | 1.17 | `[doc]` {elekloader-dt2-profile} |
@@ -244,6 +245,8 @@ The reset copies `0x40312000-0x4031ff60` to SRAM and clears `0x40312000-0x47e284
 | `0x47f40000` | `0x47fe0000` | TELOS 0.4 | link heap (640 KB); overlaps digikit's `cf.expansion` (separate firmware) | 1.17 | `[doc]` {telos-1202} |
 | `0x47fd8000` | `0x47fddeb0` | Digitakt II QoL (digitakt-ii-research) | QoL runtime (24,240 B), top of digikit's `cf.expansion` | 1.17 | `[doc]` {dt2-qol-1204} |
 | `0x47fdf400` | `0x47fe0000` | Digitakt II QoL (digitakt-ii-research) | grid block | 1.17 | `[doc]` {dt2-qol-1204} |
+| `0x47e8b000` | `0x47fe0000` | digimod | its mods' segments: Plaits UI `0x47ea0000`, Musical WAVE `0x47ec0000`, One-Shot Zoom `0x47ec1000`, System Load `0x47ec2000`, Polyphony `0x47f00000`, a voices word at `0x47fdfff8`; the range digikit and elekloader use | 1.16 | `[doc]` {digimod-s0102} |
+| `0x47ea0000` | ? | digitakt-ii-research | All-in-One source checkpoint: Plaits UI; panel graphics at `0x47eb0000`, DV/Zoom code at `0x47ec0000` | 1.17 | `[doc]` {digitakt-ii-research-s0102} |
 
 ## Digitakt II SHARC L2 (`digitakt-2`)
 
@@ -304,6 +307,14 @@ the elekloader core's own use. Not checked on a unit by Modwerk.
 | `0x47b00000` | `0x47be0000` | DigiTriad 0.2.0 | effect bulk buffer, 0.9 MB | 1.43/1.44 | `[doc]` {modwerk-1128} |
 | `0x47bc0000` | `0x47be0000` | elekloader (Digitakt mk1 build for Taktone, core 4.0+) | the linker's mods' area, 128 KB, kept below Taktone's payload | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
 | `0x47be0000` | ? | Taktone | converter payload, about 1.2 KB (placed past the build's RAM instead when that ends higher) | DT1 1.53/1.54 on a DN1 (Taktone) | `[doc]` {elekloader-1209} |
+| `0x47900000` | `0x47B00000` | DigiHalo | reverb buffers, cleared in the first ticks after power-up | 1.43/1.44 | `[doc]` {digihalo-s0102} |
+
+## Digitakt mk1 DDR (`digitakt`)
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x42380000` | `0x42480000` | MASHUP | borrowed from the recorder's buffer (from `0x4237ef90`) | 1.54 | `[emu]` {mashup-digitakt-s0102} |
+| `0x431b8000` | `0x43580000` | taktone-scenes | its memory; Monomachine Voices takes the range from `0x43580000` on | 1.53/1.54 | `[doc]` {elektron-mods-water-feature-s0102} |
 
 ## Digitakt mk1 SRAM (`digitakt`)
 
@@ -363,6 +374,7 @@ MEMORY page does not show the loss.
 | `0x40a955e0` | `0x40a9e8b0` | octabam SCOPE (as Modwerk's Scope draft reads it) | SCOPE's unit, 37,584 B (end is our sum) | 1.40C | `[emu]` {modwerk-1127} |
 | `0x46c95000` | ? | stock | USB transfer descriptor pool; slots 4-15 carry the mass-storage replies, and stock's ring reset never clears slot 15 (I241, I295, SB56); octabam addresses the same pool through its uncached alias `0x4ec95000`; not for mods | 1.40C | `[hw]` {modwerk-1128} {octabam-1205} |
 | `0x80006924` | `0x80007874` | stock | SRAM: the timestretch task's work area (priority 1, entry `0x40098a5c`); its splice search refills it with audio while tracks play, so no mod state there (MUTE_MODES moved a byte out of `0x80006c66`) | 1.40C | `[doc]` {octabam-1204} |
+| `0x4127fc30` | `0x41495fc8` | OType | DRAM block of 2,187,688 B in its example placement, code at `0x40a955e0`; end is our sum | 1.40C | `[doc]` {otype-s0102} |
 
 ## Octatrack battery RAM (`octatrack`)
 
@@ -394,6 +406,17 @@ MEMORY page does not show the loss.
 | `0x100fc000` | ? | Modwerk base | diagnostic incident log (`diaglog`: start, base, set, `shed` and other incidents); size not published | 1.40C | `[emu]` {modwerk-1120} |
 | `0x100d38f0` | ? | stock | track recorder control records, 1,096 B per recorder id; stock rewrites six fields about 1.5 times a frame while a track records | 1.40C | `[emu]` {modwerk-1127} |
 | `0x800000dc` | `0x800000e0` | KYOTI MUTE_MODES 0.2.5 | MUTE MODE word (0 = OT) in a free PERSONALIZE word; the boot battery restore is widened from `0x64` to `0x70` bytes at `0x4001f322` | 1.40C | `[hw]` {kyoti-1203} |
+| `0x100b14ec` | `0x100b14ee` | Octatrick | SCALE and GLIDE settings, in padding `0x100b14e2`-`0x100b14f0` | 1.40C | `[emu]` {octa-panel-s0102} |
+| `0x100f85f0` | `0x100f8600` | MOCKTRON | settings | 1.40C | `[doc]` {octatrack-mocktron-s0102} |
+| `0x100f8600` | `0x100f8f07` | Octaplay | play modes; the range octabam PLOCKS P2 uses | 1.40C | `[doc]` {octaplay-s0102} |
+| `0x100fff38` | `0x100fff3c` | PassOS | STOP guard setting (live copy at `0x800000a8`) | 1.40C | `[doc]` {passos-s0102} |
+
+## Analog Four MK1 DDR (`analog-four-keys`)
+
+| start | end | user | use | OS | evidence |
+|---|---|---|---|---|---|
+| `0x46803000` | `0x46810000` | hugz202's A4 MK1 mods | mod state, between the FX delay buffers; uncached | 1.56 | `[hw]` {a4-mk1-mods-s0102} |
+| `0x4680e000` | `0x4680e100` | a4mk1-mpe | MPE state; ARP locks from `0x4680e200`. Inside hugz202's range | 1.56 | `[doc]` {a4mk1-mpe-s0102} |
 
 ## Analog Four MKII DDR (`analog-four-keys`)
 
@@ -539,6 +562,7 @@ internal SRAM. Section 7 is the same in 1.41 and 1.42. Synfact's full AUDIO map 
 | `0x8000e8a0` | `0x8000f398` | Synfact FM TONE | scratch in AUDIO's SRAM | 1.42 | `[doc]` {synfact-1120} |
 | `0x8000e8a0` | `0x8000f398` | Synfact FM TONE (study, 2026-12-01) | the 2,808-byte scratch: a 756 B prefix `0x8000e8a0-0x8000eb94` and a 1,028 B high half `0x8000ef94-0x8000f398`; each of the eight FM DTONE voices keeps a context at `0x80000570` (stride `0x708`); moving the prefix or the whole scratch to DDR kept the PCM identical in a benchmark | 1.42 | `[emu]` {synfact-1202} |
 | `0x8000f398` | `0x80010000` | Synfact stereo engine (core-st, samplers-st) | stereo tracks in AUDIO's SRAM (tail checked free on a unit with a probe, 2026-11-10); samplers-st 1.6 layout: R buffers `0x8000f400` (8 x 128 B), R's chain memory `0x8000f800` (40 words), drive state from before L `0x8000f8a0` (40 words), window block staging `0x8000fb50` (560 B, read by eDMA channel 46), R's render filter memory `0x8000fe00`, scratch and fused-multimode buffers `0x8000fe80..0x8000ffff` | 1.42 | `[hw]` {synfact-memprobe} {synfact-1120} {synfact-1123} |
+| `0x44080000` | `0x47c80000` | SynCrackd | recorded takes, `0xf0000` bytes a slot; far code at `0x47d70000`. Covers `0x47000000`, which Syntakt MAX uses | 1.42 | `[doc]` {syncrackd-s0102} |
 
 ## Syntakt MAIN SRAM (`syntakt`)
 
@@ -568,6 +592,7 @@ unit has exactly that.
 | `0x7e000` | `0x80000` | stock | working project, rewritten at boot | 1.42 | `[doc]` {digikit-1121} |
 | `0x80000` | `0x180000` | stock | 128 project slots of `0x2000` sectors; MmcFs refuses any sector from `0x180000` up | 1.42 | `[doc]` {digikit-1121} |
 | `0x200000` | `0x300000` | digikit | module store (512 MiB; header copy B at `0x2fffdd`, settings and selection records at the end); worked on one unit | 1.42 | `[hw]` (one unit) {digikit-1121} |
+| `0x03400200` | `0x0f400000` | Synfact 128 steps | keeps its store in this gap; one unit had a 512 KiB leftover of study firmware at `0x0e400000` | 1.42 | `[hw]` {synfact-s0102} |
 
 ## Analog Heat +FX main OS image (`analog-heat`)
 

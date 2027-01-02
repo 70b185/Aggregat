@@ -8,24 +8,72 @@ Data last verified: 2027-01-02
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v1.0.0-rc6; Machinedrum OS 1.63 and Monomachine OS 1.32B | waldorf_ship00 | 2027-01-01 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
+| **MDMM (Machinedrum and Monomachine Editors)** (radekdymacz) | tool | - | mdmm-v1.0.0-rc6; Machinedrum OS 1.63 and Monomachine OS 1.32B … | waldorf_ship00 | 2027-01-01 | [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev) |
 | **MDMM (Machinedrum and Monomachine plug-ins)** (inforlk) | emulator | - | v1.0.6 | v1.0.6 | 2026-12-31 | [repo](https://github.com/inforlk/MDMM) |
 | **ems-monomachine-firmware** (June Kiff (emuyia)) | mod | - | 26C31-dev; 1.32B | 26910-release | 2026-12-31 | [repo](https://github.com/emuyia/ems-monomachine-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher) |
 | **MCL (MegaCommand Live)** (Justin Mammarella) | tool | - | 5.11 | 5.11 | 2026-12-31 | [repo](https://github.com/jmamma/MCL) · [homepage](https://jmamma.github.io/MCL/) |
-| **Gearmulator MD/MM** (Joe Landers) | emulator | - | Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
+| **ModuleDrum** (K-X420) | emulator | - | v1.6.3 | v1.6.3 | 2026-12-29 | [repo](https://github.com/K-X420/ModuleDrum) |
+| **Gearmulator MD/MM** (Joe Landers) | emulator | - | mdmm-v0.1.0-alpha.18; Machinedrum and Monomachine OS files (supplied by you) | waldorf_ship00 | 2026-12-20 | [repo](https://github.com/joelanders/gearmulator-md-mm) |
 | **Monomodule for MPC OS** (sd88me) | emulator | - | v1.0.5 | v1.0.5 | 2026-12-20 | [repo](https://github.com/sd88me/mpc-vst-monomodule) |
 | **C7** (sata1000000) | editor | - | v1.0.0 | v1.0.0 | 2026-11-24 | [repo](https://github.com/sata1000000/C7) |
 | **OP-XY MNMD** (mmockett) | emulator | - | v1.3.6 | v1.3.6 | 2026-11-13 | [repo](https://github.com/mmockett/OP-XY-MNMD) |
 | **Mono Chorus CLAP** (nerazin) | tool | - | 0.4.0 | - | 2026-11-10 | [repo](https://github.com/nerazin/mono-chorus-clap) |
 | **BSP Machinedrum** (ABarracu87) | tool | - | - | v0.3.5 | 2026-11-01 | [repo](https://github.com/ABarracu87/bsp-machinedrum) |
 | **Monomachine Lab** (Jick238) | emulator | - | Monomachine OS 1.32B (user-supplied) | v0.1.4 | 2026-10-21 | [repo](https://github.com/Jick238/monomachine-lab) |
+| **Monomodule** (shnolk) | emulator | - | 1.0.1; Monomachine OS 1.32B (supplied by you) | release | 2026-10-10 | [repo](https://github.com/shnolk/monomodule) |
+| **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **Monomodule for Schwung** (legsmechanical) | emulator | - | - | v0.1.0-test.5 | 2026-09-28 | [repo](https://github.com/legsmechanical/schwung-monomodule) |
-| **Maschine MD-MM** (sid366) | emulator | - | - | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
+| **Maschine MD-MM** (sid366) | emulator | - | v0.1.1-combined.1 | v0.1.1-combined.1 | 2026-09-28 | [repo](https://github.com/sid366/maschine-md-mm-combined) |
 | **Maschine MD-MM (mo0kid)** (mo0kid) | emulator | - | v0.1.1; your own Machinedrum and Monomachine OS images | v0.1.1 | 2026-09-25 | [repo](https://github.com/mo0kid/maschine-md-mm) |
-| **Monomodule** (shnolk) | emulator | - | 1.0.0; Monomachine OS 1.32B (supplied by you) | release | 2026-09-24 | [repo](https://github.com/shnolk/monomodule) |
 | **TurboMIDI (C++)** (DatanoiseTV) | library | repo unreachable | - | - | 2025-06-07 | [repo](https://github.com/DatanoiseTV/TurboMidi) |
+| **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
 
 ## Details
+
+### elektron-firmware-tool
+
+**A C tool that unpacks Elektron .syx firmware files and repacks them as valid files, for many devices including the Analog Heat.**
+
+Before anybody can mod a firmware, somebody has to open the box. This small command-line tool does that: it takes an Elektron OS file apart and puts it back together so the device accepts it. You will rarely need it yourself, but many projects in this catalogue build on it.
+
+- unpacks and repacks OS files
+- covers the Digi boxes, Syntakt and all Analog Heat versions
+
+[repo](https://github.com/mischa85/elektron-firmware-tool)
+
+<details><summary>Details and change log</summary>
+
+Base OS: any (generic .syx unpack/repack with checksum verification)
+
+C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
+
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
+
+</details>
+
+### Elektroid
+
+**A sample and SysEx manager for many Elektron devices.**
+
+The free alternative to Elektron Transfer, and a favourite on Linux. Elektroid moves samples and presets between your computer and nearly every Elektron box, from the Monomachine to the Digitakt II.
+
+- manages samples and SysEx data
+- covers a very wide range of Elektron devices
+- works with stock firmware
+
+[repo](https://github.com/dagargo/elektroid)
+
+<details><summary>Details and change log</summary>
+
+Version: 3.4 (2026-08-22)
+
+Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and +FX, Digitakt I and II, Digitone I/II/Keys, Syntakt (also Analog Four/Rytm/Keys, Model:Cycles/Samples, Monomachine MKII). GPL-3.0, 2,506 commits, 425 stars. No version/date visible.
+
+_Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
+
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
+
+</details>
 
 ### Gearmulator MD/MM
 
@@ -44,7 +92,7 @@ The Machinedrum and the Monomachine, playable in your DAW. This emulation boots 
 
 <details><summary>Details and change log</summary>
 
-Version: main (2026-12-20): a RAM bridge that reads and writes the sequencer fields beyond trigs and locks (accent, slide, swing, scale, note length, tempo) on Machinedrum UW 1.63 and Monomachine 1.32b, documented in doc/md_mm_ram_fields.md. Before: main (2026-12-18): skins can set the Machinedrum and Monomachine LCD colours. Before: mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI
+Version: mdmm-v0.1.0-alpha.18 (tag, 2026-12-20): a pattern board over the panel that edits the sequencer in RAM, on a RAM bridge for Machinedrum UW 1.63 and Monomachine 1.32b. Before: mdmm-v0.1.0-alpha.17 (tag, 2026-12-08): computer-keyboard panel control; alpha.16 (2026-11-19); alpha.15 (2026-11-18): Machinedrum inter-DSP link as block transfers (-31 % CPU), Record SysEx to File and export shortcuts, +Drive emulation per project, panel control from MIDI
 
 Base OS: Machinedrum and Monomachine OS files (supplied by you)
 
@@ -52,7 +100,7 @@ Tests: an emulator of the units; nothing in the repo reports a comparison agains
 
 Plug-in and standalone emulation of Machinedrum and Monomachine (Gearmulator fork) booting your own OS file. Licence: GPL-3.0-only; distribution: download. Listed by altstrument. Repo read 2026-11-18 (alpha.15 commit messages, mdblocklink.h): carries the Machinedrum OS 1.63 inter-DSP link at the DMA registers instead of clocking ESSI0 word by word; fixed two DSP56300 JIT bugs (cmpm, X/Y halves) that affected every earlier pin (I143). 2026-11-20 (altstrument, alpha.16 of 2026-11-19): fixes silent UW samples after reloading a project with a +Drive, and a Machinedrum that stayed silent after Create Blank +Drive (it now reboots by itself after the format). Emulation CPU use drops from about 38 to 23 % of the real-time budget (Machinedrum) and 65 to 50 % (Monomachine) in the maintainer's check on Apple silicon. 2026-12-08 (README, doc/md_mm_computer_keyboard.md, alpha.17): the front panel can be played from the computer keyboard with keys the user learns in Settings (none bound at first, so any layout works); on in the standalone apps, off by default in plug-ins; keys are saved in a plain-text file per machine. The hold handling comes from nerazin/gearmulator-md-mm-test.
 
-_Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/elektron/md/mdLib/mdblocklink.h (2026-11-18), altstrument alpha.16 notes (2026-11-20), README, doc/md_mm_computer_keyboard.md (2026-12-08), doc/md_mm_ram_fields.md (read 2026-12-20)_
+_Sources: altstrument (2026-11-01), commit messages alpha.14..alpha.15, source/elektron/md/mdLib/mdblocklink.h (2026-11-18), altstrument alpha.16 notes (2026-11-20), README, doc/md_mm_computer_keyboard.md (2026-12-08), doc/md_mm_ram_fields.md (read 2026-12-20), source/elektron/md/mdJucePlugin/mdSequencerModel.h, source/elektron/md/mdJucePlugin/mdSequencerView.h (read 2027-01-02)_
 
 </details>
 
@@ -66,6 +114,7 @@ The Gearmulator emulation of the Machinedrum and Monomachine, dressed up for the
 - an output for each track
 - kit library and patterns dragged out as MIDI
 - VST3, CLAP and standalone
+- your own samples in the Machinedrum's ROM machines
 
 **Good to know:** Windows only. You need your own OS files, as with the original emulation.
 
@@ -79,22 +128,23 @@ Version: v1.0.6 (tag, by 2027-01-01): sample loading, pattern and kit save and l
 
 _Related: builds on `gearmulator-md-mm` (README: MDMM is based on gearmulator-md-mm by joelanders) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-31, README.md (read 2026-12-31)_
+_Sources: state/NEW.md 2026-12-31, README.md (read 2026-12-31), README.md (read 2027-01-02)_
 
 </details>
 
 ### MDMM (Machinedrum and Monomachine Editors)
 
-**Desktop editors for the Machinedrum and Monomachine that run the unit's own OS in an emulator.**
+**Editors for the Machinedrum and Monomachine that run the unit's own OS in an emulator, or without it on an engine of their own.**
 
-Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a single page: step grid, parameter lock lanes, kits, mutes and song chains side by side. Under the hood, the machine's own OS runs in an emulator, so it plays without hardware as an app or plugin.
+Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a single page: step grid, parameter lock lanes, kits, mutes and song chains side by side. With your own OS file it runs the machine's system in an emulator. Without one it plays on its own engine, close in sound but not the same, also in a browser or on a phone.
 
 - step grid with parameter lock lanes
 - kit and pattern library
 - app, VST3 or AU
-- knobs as DAW parameters
+- plays without an OS file on its own engine
+- browser and phone version
 
-**Good to know:** You need your own OS files. Controlling a real unit over MIDI is still beta.
+**Good to know:** Without your own OS file the sound is close to the machine, not the same. Controlling a real unit over MIDI is still beta. Going back to an older version can lose projects or kits.
 
 [repo](https://github.com/radekdymacz/mdmm) · [homepage](https://mdmm.dev)
 
@@ -102,7 +152,7 @@ Two classics on one big screen. MDMM shows the Machinedrum or Monomachine as a s
 
 Version: mdmm-v1.0.0-rc6 (tag, by 2027-01-02): two sounds on every Monomachine track and 168 presets on the editor's own engine, Undo while recording, WAV export; going back to 0.9.1 or RC5 can lose a +Drive project or kits mdmm-v1.0.0-rc5 (tag, by 2027-01-01): both editors play without a ROM on an engine of their own, the Machinedrum can run MDX X.14, about a third less CPU with a ROM; hardware MIDI stays beta until the 1.0 test list passes mdmm-v0.9.1 (2026-11-13): Monomachine factory reset from your own ROM; the host's Stop is a real stop on the MM, so LOAD SONG works after it; Knob 1-8 as host parameters; several ROM images in one folder
 
-Base OS: Machinedrum OS 1.63 and Monomachine OS 1.32B (supplied by you)
+Base OS: Machinedrum OS 1.63 and Monomachine OS 1.32B, optionally with MDX X.14 or em's firmware on top (supplied by you); none needed for the own engine
 
 Tests: runs the units' own OS 1.63 / 1.32B in the emulator; hardware MIDI mode with a real MD or MM is beta and tested only in part; the MM factory reset over hardware MIDI is not reported on a real unit; Windows and Linux builds community-tested only (read 2026-11-14)
 
@@ -110,7 +160,7 @@ Desktop editors for Machinedrum and Monomachine that run the unit's own OS in an
 
 _Related: builds on `gearmulator-md-mm` (README: grew out of joelanders' Machinedrum and Monomachine emulation) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14), doc/release/v1.0.0-rc5.md, TEST-1.0.md, md_mm_ram_fields.md (read 2027-01-01)_
+_Sources: altstrument (2026-11-01), README, doc/release/v0.9.1.md (2026-11-14), doc/release/v1.0.0-rc5.md, TEST-1.0.md, md_mm_ram_fields.md (read 2027-01-01), doc/release/v1.0.0-rc5.md, doc/release/v1.0.0-rc6.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -125,7 +175,7 @@ The Monomachine is over twenty years old and just got trig conditions. This cust
 - arpeggiator parameter locks
 - reworked song and pattern workflow
 
-**Good to know:** Convert old whole-bank backups before you update; the current version refuses them.
+**Good to know:** Only the Monomachine MKII with +Drive is supported. Song slots 13 to 24 are removed, so move those songs first. Convert old whole-bank sample backups before updating.
 
 [repo](https://github.com/emuyia/ems-monomachine-firmware) · [homepage](https://www.junes.website/goodies/fw-patcher)
 
@@ -137,7 +187,7 @@ Base OS: 1.32B
 
 Custom Monomachine OS 1.32B (per-track lengths/speeds, trig conditions, song/pattern workflow, bug fixes), patched in the browser. Patcher only. Licence: unspecified; distribution: patch-your-own. Listed by altstrument; CHANGELOG read 2026-11-10. Upgrade hazards (26B09): old whole-bank BBOX .syx backups are no longer accepted (convert on 26A09 first), P2/P7 conditions become 25 %/75 %, the firmware is compressed so boot is slower.
 
-_Sources: altstrument (2026-11-01), README (2026-11-11)_
+_Sources: altstrument (2026-11-01), README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -147,13 +197,18 @@ _Sources: altstrument (2026-11-01), README (2026-11-11)_
 
 The Monomachine's strange and beautiful engine as a plugin. It runs in an emulator of the original sound chip from your own OS file, and a companion app looks after your SysEx library.
 
-**Good to know:** You need the Monomachine OS file.
+- one-track instrument with all machines
+- six-track instrument with six stereo outputs
+- effect plug-in for the FX machines
+- library app for SysEx dumps with previews
+
+**Good to know:** You need the Monomachine OS file. The sample-based drum and DigiPRO machines use stand-in waveforms, since the originals are not in that file.
 
 [repo](https://github.com/shnolk/monomodule)
 
 <details><summary>Details and change log</summary>
 
-Version: 1.0.0 (2026-09-24)
+Version: 1.0.1 (build file, head of 2026-10-10)
 
 Base OS: Monomachine OS 1.32B (supplied by you)
 
@@ -161,7 +216,7 @@ DAW plug-ins and a SysEx library app running the Monomachine engine in a DSP5630
 
 _Related: cites `elektron-firmware-tool` (README credits) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-01)_
+_Sources: altstrument (2026-11-01), CMakeLists.txt, README.md (read 2027-01-02)_
 
 </details>
 
@@ -173,6 +228,9 @@ A full editor for two machines from the time before Overbridge. C7 opens kits, s
 
 - edits kits, patterns, songs and samples
 - DAW automation through a bridge plugin
+- backs up and restores, and sends firmware updates
+
+**Good to know:** Built around the Machinedrum and Monomachine; support for the other machines is partial.
 
 [repo](https://github.com/sata1000000/C7)
 
@@ -182,7 +240,36 @@ Version: v1.0.0 (tag, 2026-11-24): out of beta
 
 Desktop app controlling the Machinedrum and Monomachine over SysEx/MIDI (kits, sounds, patterns, songs, samples) with a DAW bridge plug-in for automation. GPL-3.0. 2026-11-25: v1.0.0 (2026-11-24) ends the beta; the warning that .c7 files made in the beta may not work afterwards is gone.
 
-_Sources: GitHub search 2026-11-02, README, README, tag v1.0.0 (2026-11-25)_
+_Sources: GitHub search 2026-11-02, README, README, tag v1.0.0 (2026-11-25), README.md (read 2027-01-02)_
+
+</details>
+
+### ModuleDrum
+
+**A chip-level Machinedrum emulation as a DAW plug-in that runs your own OS, with the sequencer and a library.**
+
+The Machinedrum as a plugin, down to the chip. ModuleDrum runs the original engines from your own OS file and adds what the hardware never had: trig conditions, micro timing, scenes with a crossfader and sound locks.
+
+- the original engines in your DAW
+- trig conditions, micro timing and retrigs
+- scenes with crossfader
+- library for Machinedrum and Monomachine dumps
+
+**Good to know:** You need your own OS file. Not yet compared side by side with the hardware.
+
+[repo](https://github.com/K-X420/ModuleDrum)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.6.3 (tag, 2026-12-29; v1.6.2 the same day): new download links to Elektron's stock files v1.6.1 (tag, 2026-12-20; v1.6.0 the same day): a SEQ view of all 16 tracks' steps with per-track length, speed and direction (FWD, REV, PING, RND), songs with a song map, new machines GND-SW, GND-PU and a second analog snare TRX-S2, extra oscillators on GND-SN, five more LFO shapes and slower LFOs; installers for macOS, Windows and Linux with the Monomodule plugins. Before: v1.5.0 (tag, 2026-11-27)
+
+Tests: README: not yet compared side by side with the hardware (2026-11-28)
+
+Chip-level Machinedrum emulation as a DAW plug-in that runs the user's own OS and DSP programs, with the sequencer and a library. Fork of Monomodule and still builds the Monomodule plug-ins. AGPL-3.0. 2026-11-28 (tag v1.5.0, README): the plug-in adds trig conditions, micro-timing, retrigs and trigless locks, Octatrack-style scenes and a crossfader, Rytm-style sound pool locks and a library for Machinedrum and Monomachine SysEx dumps; the globals now apply EXTENDED MODE, LOCAL and the input triggers. Scenes and the sound pool are not in .syx exports.
+
+_Related: fork of `monomodule` (README); cites `elektron-firmware-tool` (README credits) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-02, README, tag v1.5.0, README (2026-11-28), README (v1.6.1; read 2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -190,11 +277,11 @@ _Sources: GitHub search 2026-11-02, README, README, tag v1.0.0 (2026-11-25)_
 
 **The Monomodule Monomachine engine as plug-ins for Akai MPC and Force standalone devices.**
 
-The Monomachine's strangest voices on an Akai MPC. One plugin brings the synths, a second one the effects, and both run on the standalone device.
+The Monomachine's strangest voices on an Akai MPC. One plugin brings the synths, a second one the effects. Newer 64-bit MPCs get a normal download with up to six voices; older ones and the Force build it themselves.
 
 **15** Synth machines · **7** Effect machines
 
-**Good to know:** You supply the Monomachine OS file.
+**Good to know:** You supply the Monomachine OS file. Installing needs root access to the MPC; on 32-bit models you build the plugin yourself.
 
 [repo](https://github.com/sd88me/mpc-vst-monomodule)
 
@@ -206,7 +293,7 @@ shnolk's Monomodule engine as VST2 plug-ins for Akai MPC and Force standalone de
 
 _Related: port of `monomodule` (README: MPC port of shnolk's Monomodule engine) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elektronmods list (2026-11-18), README (2026-11-18)_
+_Sources: elektronmods list (2026-11-18), README (2026-11-18), README.md (read 2027-01-02)_
 
 </details>
 
@@ -219,7 +306,7 @@ A Monomachine voice on an Ableton Move. Through the Schwung platform it becomes 
 - one synth track with the Monomachine engine
 - seven effect machines
 
-**Good to know:** The Move needs Schwung installed.
+**Good to know:** The Move needs Schwung installed and your own Monomachine OS file. Released as a test build.
 
 [repo](https://github.com/legsmechanical/schwung-monomodule)
 
@@ -229,7 +316,7 @@ Port of Monomodule (chip-level Monomachine engine) to Ableton Move via Schwung, 
 
 _Related: port of `monomodule` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, LICENSE, README.md (read 2027-01-02)_
 
 </details>
 
@@ -243,7 +330,7 @@ Elektron's silver classics visit Teenage Engineering. These synths and drums for
 - drum kit with settings per key
 - step locks
 
-**Good to know:** The E12 kit stays silent until you add samples from your own Machinedrum.
+**Good to know:** Experimental, unofficial OP-XY firmware. The E12 kit and DigiPRO engines need samples and waves captured from your own Elektron ROMs, else they are silent.
 
 [repo](https://github.com/mmockett/OP-XY-MNMD)
 
@@ -255,7 +342,7 @@ Machinedrum and Monomachine engines written from scratch (not an emulation of th
 
 _Related: uses tool `gearmulator-md-mm` (README: checked against gearmulator-md-mm) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -268,13 +355,15 @@ Knobs for a virtual classic. This tool turns an Arturia BeatStep Pro into a fron
 - pads, steps and knobs control the plugins
 - works with the Gearmulator versions
 
+**Good to know:** The controller can still freeze now and then and then needs a power cycle. Windows support has never been run.
+
 [repo](https://github.com/ABarracu87/bsp-machinedrum)
 
 <details><summary>Details and change log</summary>
 
 Uses an Arturia BeatStep Pro as a front panel for the Gearmulator Machinedrum/Monomachine plug-ins, talking to the plug-ins through their MCP servers. MIT.
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -329,7 +418,7 @@ Base OS: your own Machinedrum and Monomachine OS images
 
 _Related: fork of `gearmulator-md-mm` (README: an independent fork of joelanders/gearmulator-md-mm) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschine-md-mm entry (2026-12-10)_
+_Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschine-md-mm entry (2026-12-10), README.md (read 2027-01-02)_
 
 </details>
 
@@ -337,20 +426,25 @@ _Sources: README, git history (2026-09-25; read 2026-12-11), altstrument maschin
 
 **A fork of the Gearmulator Machinedrum and Monomachine emulation with Native Instruments Maschine MK3 integration.**
 
-A continuation of mo0kid's Maschine MD-MM with a few changes of its own. It pairs the emulated Machinedrum and Monomachine with a Maschine MK3 as the control surface.
+A continuation of mo0kid's Maschine MD-MM that adds single-machine apps and changes the transport buttons and screen colours. It pairs the emulated Machinedrum and Monomachine with a Maschine MK3 as the control surface.
 
 - Machinedrum and Monomachine emulation
 - Maschine MK3 as front panel
+- separate single-machine apps for slower computers
+
+**Good to know:** You need your own OS files. The controller integration is for macOS.
 
 [repo](https://github.com/sid366/maschine-md-mm-combined)
 
 <details><summary>Details and change log</summary>
 
+Version: v0.1.1-combined.1 (tag, 2026-09-28)
+
 Fork of gearmulator-md-mm with Native Instruments Maschine MK3 integration. GPL-3.0.
 
 _Related: fork of `maschine-md-mm-upstream` (git history: mo0kid/maschine-md-mm plus 8 commits of its own (checked 2026-12-11)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -383,7 +477,7 @@ The Monomachine's chorus has a character of its own. This small plugin recreates
 - stereo chorus after the Monomachine's FX-CHORS
 - eight parameters with automation
 
-**Good to know:** For macOS, in the CLAP format only.
+**Good to know:** Built for macOS, in the CLAP format only; the author had not run the build script on a Mac.
 
 [repo](https://github.com/nerazin/mono-chorus-clap)
 
@@ -391,9 +485,9 @@ The Monomachine's chorus has a character of its own. This small plugin recreates
 
 Version: 0.4.0 (2026-11-10)
 
-A small stereo CLAP chorus plug-in (macOS) after the Monomachine's FX-CHORS: a floating-point reconstruction with eight automatable parameters (DEL, DEP, SPD, MIX, FB, WID, LP, INP), one C file, no firmware and no emulator.
+A small stereo CLAP chorus plug-in (macOS) after the Monomachine's FX-CHORS: a floating-point reconstruction with eight automatable parameters (DEL, DEP, SPD, MIX, FB, WID, LP, INP), one C file, no firmware and no emulator. 2026-12-21: correction, version 0.4.0 has a fixed-point core supplied by a friend of the author, in several C and C++ files; the floating-point version was 0.3.0.
 
-_Sources: state/NEW.md 2026-11-10, README, README (2026-12-21)_
+_Sources: state/NEW.md 2026-11-10, README, README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -415,8 +509,8 @@ The legendary partner of the Machinedrum. MCL turns the MegaCommand controller i
 
 Version: 5.11 (tag, 2026-12-21): MDX bank selection matched, the Machinedrum's 1,536 ms bank popup timeout after BANK release, trig LEDs updated at once, Machinedrum FX and opening trigs given time on row changes, AVR clock rollover fixes, SPS-X microtiming scaled with track speed. Before: 5.10 (tag, 2026-11-27); 5.02 (2026-06-26)
 
-Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower.
+Firmware for the MegaCommand MIDI controller (DIY MegaCommand and MegaCMD), not for an Elektron box: a sequencer, controller and live performance system built around the Machinedrum, with Analog Four and Monomachine support. Runs on AVR; RP2040/RP2350 ports in progress. MCL 5.00 asks for Machinedrum OS X.13 and Monomachine OS X.01. Long-running project (history since 2017). 2026-11-27 (README, manual, tag 5.10): the manual now names Machinedrum MDX X.14 or X.20 (some features need X.20) and Monomachine X.01. With MDX X.20 MCL handles parameters 24-37 (second envelope and LFO, retrig, bus sends, envelope destination), shows USR machine labels, fills from the MD's keys, imports locks on steps without a trig and keeps the extra parameters when it sends a kit. Projects from before 5.00 must first go through a separate upgrader firmware, and projects opened in 5.10 do not open in older MCL. Turbo MIDI on a Machinedrum MK1 should stay at 4x or lower. 2026-12-31 (Changelog): MCL 5.11 asks for Machinedrum MDX X.20E and also works with X.20 F; the unreleased 5.12 imports the newer pattern format that X.20 F writes when a pattern has its own master length in steps.
 
-_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21)_
+_Sources: elektronmods list (2026-11-18), README (2026-11-18), Changelog (2026-11-18), README, manual, tag 5.10 (2026-11-27), commit log 5.10..5.11 (read 2026-12-21), Changelog (read 2027-01-02)_
 
 </details>

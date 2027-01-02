@@ -69,7 +69,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **plaits-on-models** (DMDaudio) - builds on **digi1_mods** (README: the base is MACRO from gdeo607/digi1_mods); builds on **Modded Cycles** (README: clone the Modded-Cycles fork with the PLAITS files). [repo](https://github.com/DMDaudio/plaits-on-models)
 - **quasmod (Digitone II)** (eugene-nhd) - builds on **Monomachine FX and routing for Digitone II (DN2mod fork)** (README: forked from kittito's DN2MK2-MNMFX v0.648-t29); builds on **DN2 mk2 Mod (dn2mk2-firmware)** (README: DN2mod by De-Pattern is the second fork in its line; stereo voices ported from v0.76); builds on **dn2_firmware_explore** (README: dn2_firmware_explore is the first fork in its line). [repo](https://github.com/eugene-nhd/quasmod)
 - **RIFT (second Digitone II firmware)** (De-Pattern) - builds on **DN2 mk2 Mod (dn2mk2-firmware)** (docs/rift.md: the infrastructure from dn2mk2-firmware e06993e (v0.51)). [repo](https://github.com/De-Pattern/DN2-Rift)
-- **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) - linked to **Modded Cycles** through another member of this family. [repo](https://github.com/DigiAlchemydsp/RingTone)
+- **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) - same project as **Tone+FX** (README: this is the development/source repo; Tone-FX holds the releases). [repo](https://github.com/DigiAlchemydsp/RingTone)
 - **SPOKES** (A.V.) - bundles **Modded Cycles** (README table); bundles **model27** (README table); bundles **Supermodel Edition** (README table). [repo](https://github.com/AveyCole/SPOKES)
 - **Supermodel Edition** (A.V., 18nelli18) - fork of **Modded Cycles** (GitHub fork flag). [repo](https://github.com/AveyCole/Supermodel)
 - **Supermodel REDUX** (AveyCole) - same name as (relation unclear) **Supermodel Edition** (same author; the README does not say whether REDUX builds on Supermodel). [repo](https://github.com/AveyCole/Supermodel-REDUX)
@@ -77,7 +77,7 @@ Devices: Model:Cycles, Model:Samples. [repo](https://github.com/18nelli18/Modded
 - **taktone** (water-feature) - bundles **Digisophie / Sophie for Digitakt** (README: Digisophie machines running on the second DSP). [repo](https://github.com/water-feature/taktone)
 - **telos (elekloader OS)** (elekloader) - builds on **elekloader** (README: part of elekloader; built as an elekloader mod with core-dn1 and its +Drive boot linker). [repo](https://github.com/elekloader/telos)
 - **TERRAIN for Digitone II** (ycmdynp9vw-coder) - builds on **digikit** (README: derived from digikit (patched, pinned commit)). [repo](https://github.com/ycmdynp9vw-coder/terrain-dn2)
-- **Tone+FX** (DigiAlchemydsp) - same name as (relation unclear) **RingTone (master ring mod / wavefold / EQ)** (Tone+FX README calls RingTone "the older RingTone repo" (same author); successor or same project not stated. Was same_project until 2026-11-04 (raised in PR #3)). [repo](https://github.com/DigiAlchemydsp/Tone-FX)
+- **Tone+FX** (DigiAlchemydsp) - same project as **RingTone (master ring mod / wavefold / EQ)** (HANDOFF.md: RingTone is the source repo, Tone-FX the release repo). [repo](https://github.com/DigiAlchemydsp/Tone-FX)
 - **trig-seedr** (a1o1) - builds on **Synfact** (release-0.8: the Syntakt core's hook bus and elekloader's Syntakt profile come from synfact-dev). [repo](https://github.com/a1o1/trig-seedr)
 - **Vladiktron Spoke** (imaf6971) - builds on **Modded Cycles** (README: this project builds on Modded-Cycles). [repo](https://github.com/imaf6971/vladiktron-spoke)
 - **Voyce (Digitone II singing voice machine)** (shhimhuntingrabbits) - builds on **dn2_firmware_explore** (README: built on dnfw; machine slot, page code, sound loader and build tools come from it). [repo](https://github.com/shhimhuntingrabbits/digivoice-voyce)
@@ -89,7 +89,7 @@ Devices: Octatrack (MKI, MKII). [repo](https://github.com/sambanks/octabam)
 - **aCiDtRacK modules** (braikomarko-hub) - builds on **octabam** (README). [repo](https://github.com/braikomarko-hub/acidtrack-modules)
 - **ems-octakit** (June Kiff (emuyia)) - linked to **octabam** through another member of this family. [repo](https://github.com/emuyia/ems-octakit)
 - **midisc** (bkkbrls-del) - linked to **octabam** through another member of this family. [repo](https://github.com/bkkbrls-del/midisc)
-- **midisc (1.40MSC)** (sambanks) - same name as (relation unclear) **midisc** (same name, both created 2026-09-09, neither a GitHub fork). [repo](https://github.com/sambanks/midisc)
+- **midisc (1.40MSC)** (bkkbrls-del) - copy of **midisc** (git history: the only commit is by bkkbrls-del, an early 1.40MSC release). [repo](https://github.com/sambanks/midisc)
 - **midisc-patcher** (bkkbrls-del) - builds on **midisc** (README: patcher for the 1.40MIDISC build). [repo](https://github.com/bkkbrls-del/midisc-patcher)
 - **octa-bt-pt** (bryantysinger) - linked to **octabam** through another member of this family. [repo](https://github.com/bryantysinger/octa-bt-pt)
 - **octa-panel** (Tim Hastie) - copy of **octabam** (repo content is octabam (README, modules) as of 2026-10-13); bundles **ems-octakit** (README: module table lists OCTAKIT from emuyia/ems-octakit); bundles **midisc** (README: module table lists MIDI SCENES from bkkbrls-del/midisc); bundles **octa-bt-pt** (README: module table lists LOFI AMF FIX from bryantysinger/octa-bt-pt). [repo](https://github.com/timhastie/octa-panel)
@@ -239,7 +239,7 @@ Devices: Digitakt (MKI). [repo](https://github.com/ClaidArremer/digitakt-directj
 
 ## dtdump (droelfdroelf)
 
-Devices: Digitakt (MKI). [repo](https://github.com/droelfdroelf/dtdump)
+Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys. [repo](https://github.com/droelfdroelf/dtdump)
 
 - **Overwitch** (dagargo) - builds on **dtdump** (README: based on the Overbridge USB reverse engineering in dtdump). [repo](https://github.com/dagargo/overwitch)
 
@@ -261,7 +261,7 @@ Devices: Digitakt (MKI), Digitone (MKI) / Digitone Keys, Digitakt II, Analog Ryt
 
 - **Mezclando (transition mode for Digitakt II)** (Lucioic (Oicul)) - builds on **Modwerk (formerly Octamod)** (README: build needs a Modwerk checkout with core-dt2 1.0). [repo](https://github.com/Lucioic/mezclando)
 
-## ot-tools-io (jhw)
+## ot-tools-io (dijksterhuis)
 
 Devices: Octatrack (MKI, MKII). [repo](https://github.com/jhw/ot-tools-io)
 
@@ -279,42 +279,40 @@ Drawn by GitHub from the lineage relations (fork, copy, port, variant, builds on
 
 <!-- relation-graph:start - generated by scripts/build.py from data/projects.yml, do not edit by hand -->
 
-167 entries with 187 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
+168 entries with 190 relations. Colour: licence family (green permissive, blue copyleft, yellow public domain, grey none stated or not recorded).
 
 ```mermaid
 flowchart LR
   subgraph n_group_Digitakt["Digitakt"]
     n_dt2_advanced_sequencer["Advanced Sequencer (Digitakt II)<br/>GPL-2.0"]:::copyleft
     n_digicmi["Digi CMI<br/>MIT"]:::permissive
-    n_digi1_mods["digi1_mods<br/>not recorded"]:::none
+    n_digi1_mods["digi1_mods<br/>MIT (Tone+FX port: GPL-2.0-or-later)"]:::copyleft
     n_digi2core["Digi2Core<br/>AGPL-3.0-or-later (some files GPL-2.0-or-later)"]:::copyleft
     n_digi2digiseq["Digi2Digiseq (DIGISEQ)<br/>GPL-2.0-or-later"]:::copyleft
     n_digi2elixir["Digi2ElixirPotionsDRUM (ELIXIR)<br/>GPL-3.0-only (entry shim AGPL-3.0-or-later)"]:::copyleft
     n_digi2macroosc["Digi2MacroOSC (MACRO)<br/>AGPL-3.0-or-later"]:::copyleft
     n_digi2sophie["Digi2Sophie (SOPHIE)<br/>MIT"]:::permissive
     n_digi2string["Digi2String (STRING)<br/>MIT"]:::permissive
-    n_digiduo["DigiDuo (Digitakt II)<br/>AGPL-3.0"]:::copyleft
+    n_digiduo["DigiDuo (Digitakt II)<br/>AGPL-3.0-or-later"]:::copyleft
     n_digimod["digimod<br/>MIT (own code); mods derived from digikit and the All-in-One AGPL-3.0-or-later"]:::copyleft
     n_digiseq_digitakt["DIGISEQ (Digitakt)<br/>GPL-3.0-or-later from 0.11 (its own code GPL-2.0-or-later; the bundled Grids map is GPL-3.0-or-later); GPL-2.0-or-later before"]:::copyleft
     n_digisnake_digitakt["DIGISNAKE (Digitakt)<br/>GPL"]:::copyleft
-    n_digisophie["Digisophie / Sophie for Digitakt<br/>MIT"]:::permissive
     n_digistring["digistring<br/>MIT"]:::permissive
     n_dt2_advanced_sequencer_patcher["Digitakt II advanced-sequencer patcher<br/>GPL-2.0-or-later"]:::copyleft
     n_digitakt_ii_research["Digitakt II Sample Editing Pack, QoL an…<br/>MIT (repo root); the Sample Editing Pack AGPL-3.0-or-later (derived from digikit); qol/ (QoL runtime and builder) AGPL-3.0-or-later with digikit's NOTICE"]:::copyleft
     n_digitakt_sidecar_pi["Digitakt integrated sidecar<br/>not stated"]:::none
     n_digitakt_mcp["Digitakt MCP<br/>MIT"]:::permissive
-    n_digitakt_pattern_editor_juce["Digitakt Pattern Editor (JUCE)<br/>BSD-2-Clause"]:::permissive
-    n_digitakt_midi_mcp["digitakt-midi-mcp<br/>not recorded"]:::none
+    n_digitakt_pattern_editor_juce["Digitakt Pattern Editor (JUCE)<br/>BSD-2-Clause (the built-in emulator in Source/Digiemu is GPL-3.0-or-later)"]:::copyleft
+    n_digitakt_midi_mcp["digitakt-midi-mcp<br/>MIT"]:::permissive
     n_digitakt_reorder["digitakt-reorder<br/>MIT"]:::permissive
-    n_directjump_digitakt["DIRECT JUMP (Digitakt)<br/>GPL"]:::copyleft
+    n_directjump_digitakt["DIRECT JUMP (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_dt_fm["DT-FM<br/>MIT"]:::permissive
     n_dt2_base_expander["dt2-base-expander (BASE-XPAND)<br/>GPL-2.0"]:::copyleft
     n_dt2_capicola["dt2-capicola<br/>not recorded"]:::none
     n_dt2_machine_lab["dt2-machine-lab<br/>not stated"]:::none
-    n_dtdump["dtdump<br/>MIT"]:::permissive
     n_elk_herd["elk-herd<br/>BSD-2-Clause (per other projects)"]:::permissive
     n_flexmods["flexmods<br/>GPL-2.0-or-later (FREQSEQ: GPL-3.0-or-later; LFO+ 0.6 includes MIT-licensed parts of DEJA VU 0.3 for the Digitakt, see NOTICE-MIT.txt)"]:::copyleft
-    n_keyframer_lab["Frame Lab (keyframer-lab)<br/>AGPL"]:::copyleft
+    n_keyframer_lab["Frame Lab (keyframer-lab)<br/>AGPL-3.0-or-later"]:::copyleft
     n_gestalt_digitakt["GESTALT (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_glide_digitakt["GLIDE (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_mashup_digitakt["MASHUP (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
@@ -323,7 +321,7 @@ flowchart LR
     n_playplus_ultra["PLAY+ ULTRA (Digitakt mk1)<br/>GPL-2.0-or-later"]:::copyleft
     n_pump_digitakt["PUMP (Digitakt)<br/>GPL-2.0-or-later"]:::copyleft
     n_screendump["screendump<br/>MIT"]:::permissive
-    n_sidecar_digitakt["Sidecar (Digitakt mod)<br/>GPL"]:::copyleft
+    n_sidecar_digitakt["Sidecar (Digitakt mod)<br/>GPL-2.0-or-later"]:::copyleft
   end
   subgraph n_group_Digitone["Digitone"]
     n_digiarp_midi["DigiArp MIDI (DA27)<br/>GPL-2.0-or-later"]:::copyleft
@@ -338,23 +336,23 @@ flowchart LR
     n_dn2_dt2_firmware_research["DN2 DT2 firmware research<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2mk2["DN2 mk2 Mod (dn2mk2-firmware)<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2_tools_depattern["DN2 Tools (dn2mk2 browser tools)<br/>not stated"]:::none
-    n_dn2_wishes["DN2 WISHES<br/>AGPL-3.0"]:::copyleft
+    n_dn2_wishes["DN2 WISHES<br/>AGPL-3.0-or-later"]:::copyleft
     n_dn2_firmware_explore["dn2_firmware_explore<br/>AGPL-3.0-or-later"]:::copyleft
-    n_frankendn2["FrankenDN2<br/>AGPL-3.0"]:::copyleft
+    n_frankendn2["FrankenDN2<br/>AGPL-3.0-or-later"]:::copyleft
     n_gestalt_digitone["GESTALT (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_mashverk["Mashverk (Digitone II)<br/>AGPL-3.0-or-later"]:::copyleft
-    n_mnm_fx_routing_dn2["Monomachine FX and routing for Digitone…<br/>AGPL-3.0"]:::copyleft
+    n_mnm_fx_routing_dn2["Monomachine FX and routing for Digitone…<br/>AGPL-3.0-or-later"]:::copyleft
     n_overtone["Overtone<br/>AGPL-3.0-or-later"]:::copyleft
-    n_pump_digitone["PUMP (Digitone)<br/>GPL"]:::copyleft
+    n_pump_digitone["PUMP (Digitone)<br/>GPL-2.0-or-later"]:::copyleft
     n_quasmod["quasmod (Digitone II)<br/>AGPL-3.0"]:::copyleft
     n_dn2_rift["RIFT<br/>AGPL-3.0"]:::copyleft
-    n_ringtone["RingTone<br/>GPL-2.0"]:::copyleft
+    n_ringtone["RingTone<br/>GPL-2.0-or-later"]:::copyleft
     n_syxgrid["SYXGRID v2<br/>AGPL-3.0"]:::copyleft
     n_terrain_dn2["TERRAIN for Digitone II<br/>AGPL-3.0 with additional terms (NOTICE)"]:::copyleft
     n_digivoice_voyce["Voyce<br/>AGPL-3.0-or-later (voice recordings from VocalSet, CC BY 4.0)"]:::copyleft
   end
   subgraph n_group_Syntakt["Syntakt"]
-    n_synfact["Synfact<br/>GPL-2.0-or-later (old release repo MIT)"]:::copyleft
+    n_synfact["Synfact<br/>GPL-2.0-or-later; the TypeScript engine is GPL-3.0-or-later (old release repo MIT)"]:::copyleft
     n_syntakt_project_bengleg["Syntakt custom firmware<br/>MIT"]:::permissive
     n_synthack_os["Syntakt MAX (Synthack-OS fork)<br/>MIT"]:::permissive
     n_syntakt_performance_mods["Syntakt Performance Mods<br/>MIT"]:::permissive
@@ -366,9 +364,10 @@ flowchart LR
   end
   subgraph n_group_Octatrack["Octatrack"]
     n_acidtrack_modules["aCiDtRacK modules<br/>MIT"]:::permissive
-    n_ems_octakit["ems-octakit<br/>not recorded"]:::none
+    n_ems_octakit["ems-octakit<br/>MIT"]:::permissive
     n_octatrack_mashup["MASHUP (Octatrack)<br/>GPL-3.0"]:::copyleft
     n_midisc["midisc<br/>MIT"]:::permissive
+    n_midisc_sambanks["midisc (1.40MSC)<br/>not recorded"]:::none
     n_midisc_patcher["midisc-patcher<br/>not stated"]:::none
     n_octatrack_mocktron["MOCKTRON (Octatrack)<br/>GPL-3.0"]:::copyleft
     n_octa_bt_pt["octa-bt-pt<br/>MIT"]:::permissive
@@ -379,10 +378,10 @@ flowchart LR
     n_octamax["OCTAMAX<br/>not stated"]:::none
     n_octatrack_octaseq["OCTASEQ<br/>GPL-3.0"]:::copyleft
     n_octatrack_manager["Octatrack Manager<br/>GPL-3.0"]:::copyleft
-    n_octatrack_modules_radiohagen["Octatrack modules<br/>not recorded"]:::none
+    n_octatrack_modules_radiohagen["Octatrack modules<br/>MIT"]:::permissive
     n_octatrick["Octatrick<br/>MIT"]:::permissive
-    n_octemu["octemu<br/>not recorded"]:::none
-    n_ot_tools_io["ot-tools-io<br/>not recorded"]:::none
+    n_octemu["octemu<br/>MIT (own sources; patches follow their target's license; the built QEMU may not be distributed)"]:::permissive
+    n_ot_tools_io["ot-tools-io<br/>GPL-3.0"]:::copyleft
     n_passos["PassOS<br/>MIT"]:::permissive
     n_rebirth2octatrack["ReBirth to Octatrack<br/>MIT"]:::permissive
     n_trackpatterns["TrackPatterns<br/>MIT"]:::permissive
@@ -393,7 +392,7 @@ flowchart LR
     n_rytm_mods_src["rytm-mods-src<br/>GPL-2.0-only"]:::copyleft
     n_rytm_rs["rytm-rs / rytm-sys<br/>MIT"]:::permissive
     n_rytm1_mods["rytm1_mods<br/>not stated"]:::none
-    n_rytm2_mods["rytm2_mods<br/>GPL"]:::copyleft
+    n_rytm2_mods["rytm2_mods<br/>GPL-2.0"]:::copyleft
   end
   subgraph n_group_Analog_Four["Analog Four"]
     n_a4_d05_mod["A4-D05 Mod<br/>GPL-3.0"]:::copyleft
@@ -431,41 +430,43 @@ flowchart LR
     n_mdkit["mdkit<br/>CC0-1.0"]:::public-domain
     n_mds["MDS (Machine Dump Standard)<br/>not stated"]:::none
     n_mds_harness["mds-harness<br/>GPL-3.0"]:::copyleft
-    n_mds_tools["mds-tools<br/>GPL"]:::copyleft
-    n_mmodule["MoDule (MD Drums)<br/>GPL"]:::copyleft
-    n_moduledrum["ModuleDrum<br/>AGPL-3.0"]:::copyleft
-    n_murdenihcam_usr_machines["murdenihcam USR machines<br/>GPL-3.0"]:::copyleft
+    n_mds_tools["mds-tools<br/>GPL-3.0"]:::copyleft
+    n_mmodule["MoDule (MD Drums)<br/>AGPL-3.0"]:::copyleft
+    n_murdenihcam_usr_machines["murdenihcam USR machines<br/>GPL-3.0-or-later"]:::copyleft
   end
   subgraph n_group_Monomachine["Monomachine"]
     n_monomodule["Monomodule<br/>AGPL-3.0-only"]:::copyleft
     n_monomodule_mpc["Monomodule for MPC OS<br/>AGPL-3.0"]:::copyleft
-    n_schwung_monomodule["Monomodule for Schwung<br/>GPL-3.0 per README (repo metadata: AGPL-3.0)"]:::copyleft
+    n_schwung_monomodule["Monomodule for Schwung<br/>AGPL-3.0 (LICENSE file; README says GPLv3)"]:::copyleft
   end
   subgraph n_group_Several_device_families["Several device families"]
     n_analoghealth["analoghealth<br/>GPL-2.0"]:::copyleft
     n_chopshop["Chopshop<br/>GPL-3.0"]:::copyleft
     n_digi_roll_studio["digi-roll-studio<br/>GPL-3.0-or-later"]:::copyleft
-    n_digiemu["digiemu<br/>GPL-2.0"]:::copyleft
+    n_digiemu["digiemu<br/>GPL-2.0-or-later"]:::copyleft
     n_digiemu_vst3["digiemu-vst3<br/>GPL-2.0"]:::copyleft
     n_digifilter["DigiFilter<br/>GPL-2.0-or-later"]:::copyleft
-    n_digihealth["digihealth<br/>GPL-2.0"]:::copyleft
+    n_digihealth["digihealth<br/>GPL-2.0-or-later"]:::copyleft
     n_digikit["digikit<br/>AGPL-3.0-or-later with extra terms"]:::copyleft
+    n_digisophie["Digisophie / Sophie for Digitakt<br/>MIT"]:::permissive
     n_digitakt_digitone_mcp["digitakt-digitone-mcp<br/>MIT"]:::permissive
+    n_dtdump["dtdump<br/>MIT"]:::permissive
     n_elek_view["Elek View<br/>GPL-3.0"]:::copyleft
     n_elekloader["elekloader<br/>GPL-2.0-or-later"]:::copyleft
-    n_elektron_emu["Elektron Emu<br/>not recorded"]:::none
-    n_emu_elektron_joshklomp["Elektron Emu (joshklomp)<br/>not recorded"]:::none
+    n_elektron_emu["Elektron Emu<br/>GPL-2.0-or-later (named in the plug-in sources; no licence file)"]:::copyleft
+    n_emu_elektron_joshklomp["Elektron Emu (joshklomp)<br/>GPL-2.0-or-later (named in the plug-in sources; no licence file)"]:::copyleft
     n_elektron_firmware_tool["elektron-firmware-tool<br/>MIT"]:::permissive
     n_elektron_screen_tool["Elektron-Screen-Tool<br/>MIT"]:::permissive
     n_filter_plus["Filter+ (13 filter types)<br/>GPL-2.0-or-later"]:::copyleft
     n_gearmulator_md_mm["Gearmulator MD/MM<br/>GPL-3.0-only"]:::copyleft
     n_maschine_md_mm["Maschine MD-MM<br/>GPL-3.0"]:::copyleft
     n_maschine_md_mm_upstream["Maschine MD-MM (mo0kid)<br/>GPL-3.0"]:::copyleft
-    n_mdmm["MDMM<br/>not recorded"]:::none
+    n_mdmm["MDMM<br/>GPL-3.0"]:::copyleft
     n_mdmm_inforlk["MDMM<br/>GPL-3.0"]:::copyleft
+    n_moduledrum["ModuleDrum<br/>AGPL-3.0"]:::copyleft
     n_modwerk["Modwerk (formerly Octamod)<br/>GPL-3.0-or-later by default; backend (since 2026-10-09) and owner workflows and tools (since 2026-10-25) Elastic-2.0; SDK modules keep their own licences (MIT, GPL-2.0-or-later, GPL-2.0-only and others); GitHub shows NOASSERTION"]:::copyleft
     n_overwitch["Overwitch<br/>GPL-3.0-or-later"]:::copyleft
-    n_sidecar_expander["Sidecar | Expander<br/>GPL-2.0"]:::copyleft
+    n_sidecar_expander["Sidecar | Expander<br/>GPL-2.0-or-later"]:::copyleft
     n_sidecar_mods["Sidecar | Expander: Rytm mods<br/>GPL-2.0-or-later"]:::copyleft
     n_taktone["taktone<br/>MIT"]:::permissive
     n_telos["telos (elekloader OS)<br/>GPL-2.0-or-later (mod.json files; LICENSE holds the GPL-2.0 text)"]:::copyleft
@@ -484,6 +485,8 @@ flowchart LR
   %% evidence: all-in-one/README.md: modified firmware derived from digikit; uses its patchkit
   n_digitakt_ii_research -- "vendors code from" --> n_elektron_firmware_tool
   %% evidence: catalogue notes: elektron-firmware-tool (vendored)
+  n_ringtone -- "same project as" --> n_tone_fx
+  %% evidence: README: this is the development/source repo; Tone-FX holds the releases
   n_overtone -- "vendors code from" --> n_dn2_firmware_explore
   %% evidence: README: patcher/_dnfw is dnfw's code, unchanged
   n_motorcycles -- "bundles" --> n_modded_cycles
@@ -512,6 +515,8 @@ flowchart LR
   %% evidence: notes
   n_elek_view -- "port of" --> n_screendump
   %% evidence: README: a .html implementation of jakobbak/screendump
+  n_tone_fx -- "same project as" --> n_ringtone
+  %% evidence: HANDOFF.md: RingTone is the source repo, Tone-FX the release repo
   n_digiduo -- "builds on" --> n_digikit
   %% evidence: README: an independent project derived from digikit
   n_dt2_machine_lab -- "bundles" --> n_dt2_capicola
@@ -720,6 +725,8 @@ flowchart LR
   %% evidence: README: Model-TG is ticked with model909
   n_octatrack_modules_radiohagen -- "builds on" --> n_octabam
   %% evidence: README
+  n_midisc_sambanks -- "copy of" --> n_midisc
+  %% evidence: git history: the only commit is by bkkbrls-del, an early 1.40MSC release
   n_rebirth2octatrack -- "builds on" --> n_octabam
   %% evidence: README: targets the GARDEN engines
   n_moduledrum -- "fork of" --> n_monomodule

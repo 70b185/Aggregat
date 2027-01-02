@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>octemu - Emulator for Octatrack - Aggregat</title>
-<meta name="description" content="needs 1.40C. An Octatrack emulator and development environment for firmware changes.">
+<meta name="description" content="partly tested on a unit · needs 1.40C. An Octatrack emulator for macOS with firmware add-ons: a RECEIVE machine, USB MIDI and USB audio out.">
 <link rel="canonical" href="https://70b185.github.io/Aggregat/p/octemu/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aggregat - Elektron mods and hardware knowledge">
 <meta property="og:title" content="octemu - Emulator for Octatrack">
-<meta property="og:description" content="needs 1.40C. An Octatrack emulator and development environment for firmware changes.">
+<meta property="og:description" content="partly tested on a unit · needs 1.40C. An Octatrack emulator for macOS with firmware add-ons: a RECEIVE machine, USB MIDI and USB audio out.">
 <meta property="og:url" content="https://70b185.github.io/Aggregat/p/octemu/">
 <meta property="og:image" content="https://70b185.github.io/Aggregat/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,13 +27,15 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
 <p class="m"><a href="../../">Aggregat</a> · Elektron mods and hardware knowledge</p>
 <h1>octemu</h1>
 <p class="m">Emulator for Octatrack</p>
-<p class="lead">An Octatrack emulator and development environment for firmware changes.</p>
+<p class="lead">An Octatrack emulator for macOS with firmware add-ons: a RECEIVE machine, USB MIDI and USB audio out.</p>
 <p>An Octatrack emulator with a full development setup, for people who write Octatrack firmware.</p>
 <h2>Highlights</h2>
 <ul><li>runs Octatrack OS 1.40C on the computer</li><li>built for testing firmware changes</li></ul>
+<p class="know"><b>Good to know</b><br>The emulator runs on macOS and has warbling playback. The USB audio add-on needs a file on the CF card; holding NO at boot skips loading it.</p>
 <p><a class="go" href="../../?p=octemu">Open in the catalogue</a><a class="go" href="https://github.com/markandrus/octemu" rel="nofollow">Project page</a></p>
-<dl><dt>Kind</dt><dd>Emulator</dd><dt>By</dt><dd>Mark Roberts (markandrus)</dd><dt>Devices</dt><dd><a href="../../d/octatrack/">Octatrack</a></dd><dt>Status</dt><dd>active <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Needs OS</dt><dd>1.40C</dd><dt>Last push</dt><dd>2026-09-26 <span class="m">(3 months before the last check; the status "active" is from the project's pages)</span></dd><dt>Source</dt><dd><a href="https://github.com/markandrus/octemu" rel="nofollow">github.com/markandrus/octemu</a></dd></dl>
-<p class="m">Sources: altstrument (2026-11-01)</p>
+<dl><dt>Kind</dt><dd>Emulator</dd><dt>By</dt><dd>Mark Roberts (markandrus)</dd><dt>Devices</dt><dd><a href="../../d/octatrack/">Octatrack</a></dd><dt>Status</dt><dd>active <span class="m">(the author's word, or ours when the project gives none)</span></dd><dt>Tested</dt><dd>partly tested on a unit <span class="m">(a claim we read, not our own test)</span></dd><dt>Needs OS</dt><dd>1.40C</dd><dt>Licence</dt><dd>MIT (own sources; patches follow their target&#x27;s license; the built QEMU may not be distributed)</dd><dt>Last push</dt><dd>2026-09-26 <span class="m">(3 months before the last check; the status "active" is from the project's pages)</span></dd><dt>Source</dt><dd><a href="https://github.com/markandrus/octemu" rel="nofollow">github.com/markandrus/octemu</a></dd></dl>
+<details><summary>All features</summary><ul><li>Octatrack emulator for macOS built on QEMU and dsp56300</li><li>firmware customisation: RECEIVE machine that mixes up to six chosen tracks</li><li>firmware customisation: USB MIDI mirroring the DIN ports</li><li>firmware customisation: 16-channel USB audio out, with a payload on the CF card</li><li>writes a card-upgrade .bin from your own stock OS file</li></ul></details>
+<p class="m">Sources: altstrument (2026-11-01); README.md, custom/coldfire/usb-audio.s (read 2027-01-02)</p>
 <footer>Second-hand information, in our own words; the project's own pages decide. Custom firmware can brick a unit and
 may affect your warranty: read the project's instructions before you flash anything. Not affiliated with Elektron. Data CC0.</footer>
 </main></body>

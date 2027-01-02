@@ -6,16 +6,16 @@ Data last verified: 2027-01-02. Repo fingerprints: see state/CHANGES.md
 
 | Device | Verified | Unverified candidates | Requests / resources |
 |---|---|---|---|
-| [Digitakt (MKI)](digitakt.md) | 100 | 1 | 3 |
+| [Digitakt (MKI)](digitakt.md) | 102 | 1 | 3 |
 | [Digitakt II](digitakt-2.md) | 54 | 4 | 1 |
-| [Digitone (MKI) / Digitone Keys](digitone.md) | 73 | 2 | 2 |
+| [Digitone (MKI) / Digitone Keys](digitone.md) | 75 | 2 | 2 |
 | [Digitone II](digitone-2.md) | 48 | 5 | 2 |
 | [Syntakt](syntakt.md) | 24 | 1 | 1 |
-| [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 5 | 1 | 1 |
-| [Octatrack (MKI, MKII)](octatrack.md) | 43 | 3 | 0 |
-| [Analog Rytm (MKI, MKII)](analog-rytm.md) | 41 | 2 | 0 |
-| [Analog Four / Analog Keys](analog-four-keys.md) | 26 | 2 | 0 |
-| [Model:Cycles](model-cycles.md) | 41 | 2 | 0 |
-| [Model:Samples](model-samples.md) | 18 | 2 | 0 |
-| [Machinedrum (incl. UW)](machinedrum.md) | 35 | 0 | 0 |
-| [Monomachine](monomachine.md) | 16 | 0 | 0 |
+| [Analog Heat (MKI, MKII, +FX)](analog-heat.md) | 6 | 1 | 1 |
+| [Octatrack (MKI, MKII)](octatrack.md) | 46 | 3 | 0 |
+| [Analog Rytm (MKI, MKII)](analog-rytm.md) | 46 | 2 | 0 |
+| [Analog Four / Analog Keys](analog-four-keys.md) | 30 | 2 | 0 |
+| [Model:Cycles](model-cycles.md) | 44 | 2 | 0 |
+| [Model:Samples](model-samples.md) | 23 | 2 | 0 |
+| [Machinedrum (incl. UW)](machinedrum.md) | 36 | 0 | 0 |
+| [Monomachine](monomachine.md) | 19 | 0 | 0 |

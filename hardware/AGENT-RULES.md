@@ -349,6 +349,32 @@ Wrap nested loops in `.NOCOMPRESS`, and check the rule on the disassembly (A41),
 
 **A173. When a graft replaces a stock change path, do everything the stock path did after it, such as making the new page current and reading its values again.** FrankenDN2 left blank pages after a machine switch until V1.6 (I405). `[hw]` {frankendn2-0102}
 
+**A174. Give a mod's audio render a stack of its own, or keep its stack use small.** On the Digitakt mk1, the Rytm and the Octatrack the audio interrupt runs on the stack of whatever task it interrupts, and some stock tasks have only 2 KB. Digi Mono crashed at random until it had its own 4 KB (I411). `[hw]` {digi1-mods-s0102} {octatrack-kyoti-fw-s0102}
+
+**A175. Before a mod writes to the +Drive, look for the data of other mods there.** Two Digitone II mods erased or could overwrite dn2mk2's samples and tunings when a unit moved between them (I424, I425). `[doc]` {dn2-wishes-s0102} {dn2-rift-s0102}
+
+**A176. Unmount the card before you attach it to USB.** A mod that called the Octatrack's DISK MODE attach with the card still mounted damaged the card (I436). `[hw]` {octemu-s0102}
+
+**A177. Clear an endpoint's queue head before you switch the endpoint on.** After power-on it holds garbage, and the USB controller follows it (I438). `[hw]` {octemu-s0102}
+
+**A178. Try new DSP filters on the unit with the lowest and highest settings, and keep the state in double precision.** On the Octatrack, biquads and a very small coefficient failed on the unit while two emulators played them (I443, I444). `[hw]` {octatrack-mocktron-s0102}
+
+**A179. On a page of your own, map CONTROL ALL for each track's machine.** The same slot is another parameter on another machine, and stock saves what you wrote there (I451). `[doc]` {dn2mk2-s0102}
+
+**A180. Never hold the Octatrack's frame interrupt off for more than about 200 µs.** At 300 µs the DSPs stopped and did not come back (I456). `[hw]` {modwerk-s0102}
+
+**A181. Eject the card on the computer before you leave USB DISK MODE on the Octatrack.** Leaving it on the unit while a Mac still held the card froze units with two different mods (I458). `[hw]` {modwerk-s0102}
+
+**A182. Find every path by which stock saves, and the task it runs in, before you change data at save time.** On the Syntakt a save went past the watched calls and ran beside the UI, so projects were written wrongly (I463, I464). `[hw]` {synfact-s0102}
+
+**A183. Check that a "stock is bit-identical" test hears sound.** dn2mk2's gate had compared only silence on the stock tracks, probably for many releases. `[doc]` {dn2mk2-s0102}
+
+**A184. When an update moves a parameter to another slot, clear or move the locks of saved projects too.** Old locks stay on the old slot and turn whatever sits there now. `[hw]` {octabam-s0102}
+
+**A185. On the Digitone II's DSP, never index from one memory region into another, and start loops with indexed DDR reads on a 64-byte line.** The unit read garbage or NaN where the emulator played clean. `[hw]` {digitone-2-modding-skill-s0102}
+
+**A186. Switch an Octatrack off and on after an OS upgrade before you judge or report anything.** An upgrade does not clear the DSP's state: garbled sound, a sequencer that started over and silent USB outputs all went away with a power cycle. `[hw]` {octa-panel-s0102} {octatrack-kyoti-fw-s0102}
+
 ## B. Legal / distribution
 
 **B1. Never include, commit or publish Elektron firmware** (original or modified), dumps or decompressed code.
@@ -552,7 +578,7 @@ the unit should only judge sound and feel. **G5.** Flash one clearly named image
 **G10. Repo conventions to adopt from elekloader's AGENTS.md:** never weaken a check to make a test pass; a skipped test is not a pass - report which tests ran; keep device facts in profile files; check whether a core event already exists before adding a code site; keep byte-exact writer tests. `[doc]` {elekloader-agents}
 
 **G9. DSP rules the emulators cannot check** (Digitone II, each reportedly silenced or crashed a real unit): whole 32-byte boot blocks, stock instruction encodings only
-(incl. sign bits of negative shift immediates), PRM loop/DAG/branch rules, no L2 above `0x200B0000`, never read unwritten DDR (power-on NaN), preserve registers at hooks
+(incl. sign bits of negative shift immediates), PRM loop/DAG/branch rules, no L2 boot block past `0x200BEE00` (until 2027-01-02: `0x200B0000`), never read unwritten DDR (power-on NaN), preserve registers at hooks
 (clobbered R8 at the FX-bus mixer hook lost all audio), count memory accesses not instructions. Details and addresses in
 [`devices/digitone-2-os111-reference.md`](devices/digitone-2-os111-reference.md). `[hw]` {dn2-skill-sharc} Incidents: [I8](INCIDENTS.md#i8-power-on-ddr-holds-garbage-often-a-nan), [I25](INCIDENTS.md#i25-clobbering-r8-at-the-fx-bus-mixer-hook-lost-all-audio), [I26](INCIDENTS.md#i26-a-boot-block-of-8n4-bytes-left-the-unit-silent), [I27](INCIDENTS.md#i27-an-encoding-every-decoder-accepts-raised-ilopi-on-the-chip), [I216](INCIDENTS.md#i216-rifts-rubber-filter-left-a-track-silent-after-power-on-digitone-ii-v024v025) (a filter's DDR state never cleared at power-on silenced a track {dn2-rift-1126}).
 

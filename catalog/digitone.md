@@ -6,9 +6,9 @@ Data last verified: 2027-01-02
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **elekloader** (pina (irpina)) | loader | - | core-ar2 0.42; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
 | **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2027-01-01 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
-| **taktone** (water-feature) | mod | - | Digitakt 1.53/1.54 on Digitone mk1 hardware | - | 2027-01-01 | [repo](https://github.com/water-feature/taktone) |
+| **taktone** (water-feature) | mod | - | Core: Digitakt 1.53/1.54 … | - | 2027-01-01 | [repo](https://github.com/water-feature/taktone) |
 | **PHASER (Digitone mk1)** (bryantysinger) | mod | - | 0.4; Digitone OS 1.44 | - | 2027-01-01 | [repo](https://github.com/bryantysinger/digitone-phaser) |
 | **Digitone Drum Mode** (morriess) | mod | - | Drum Mode 0.12.2; Digitone mk1 / Keys OS 1.44 … | v0.12.2 | 2026-12-31 | [repo](https://github.com/morriess/Digitone-Drum-Mode) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
@@ -19,29 +19,30 @@ Data last verified: 2027-01-02
 | **digitakt-digitone-mcp** (jamiew) | tool | - | v0.6.1 | v0.6.1 | 2026-12-13 | [repo](https://github.com/jamiew/digitakt-digitone-mcp) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **LYRA (Digitakt mk1 and Digitone mk1)** (JohanStache) | mod | - | 0.5; Digitakt mk1 OS 1.53/1.54 | v0.5 | 2026-12-11 | [repo](https://github.com/JohanStache/lyra-dt) |
-| **digiemu-vst3** (Tuth) | emulator | - | Digitakt OS 1.53 or Digitone OS 1.44 | v1.0.0 | 2026-12-10 | [repo](https://github.com/Tuth/digiemu-vst3) |
+| **digiemu-vst3** (Tuth) | emulator | - | 1.0.0; Digitakt OS 1.53 or Digitone OS 1.44 | v1.0.0 | 2026-12-10 | [repo](https://github.com/Tuth/digiemu-vst3) |
 | **DIGISEQ (Digitone)** (ClaidArremer) | mod | - | 0.2; Digitone mk1 / Keys OS 1.44 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-digiseq) |
-| **DIRECT JUMP (Digitone)** (ClaidArremer) | mod | - | Digitone mk1 OS 1.44 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-directjump) |
+| **DIRECT JUMP (Digitone)** (ClaidArremer) | mod | - | 1.5; Digitone mk1 OS 1.44 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitone-directjump) |
 | **digipivi** (Dracyr (pv)) | mod | - | v0.13; Digitone mk1 and Keys OS 1.44 | v0.13 | 2026-12-10 | [repo](https://github.com/Dracyr/digipivi) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
-| **ESOTERIKA (four Digitone voices)** (DigiAlchemydsp) | mod | - | v1.4; Digitone mk1 / Keys OS 1.44 | v1.4 | 2026-12-04 | [repo](https://github.com/DigiAlchemydsp/ESOTERIKA) |
-| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8; no OS versions stated; Digitone II product id 0x15 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/) |
+| **ESOTERIKA (four Digitone voices)** (DigiAlchemydsp) | mod | - | v1.4; Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0) | v1.4 | 2026-12-04 | [repo](https://github.com/DigiAlchemydsp/ESOTERIKA) |
+| **DNX** (NoiseAndMatter (all 1,042 commits by Ángel Linares García, author of dn2_firmware_explore; git log 2026-11-18)) | tool | - | 0.9.0-beta.8 | stable/pre-analysis | 2026-12-02 | [repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
 | **Elektron SoundLab (Analog Four and Digitone)** (Jickssa) | tool | - | 3.1 | - | 2026-11-20 | [repo](https://github.com/Jickssa/SoundLab-A4-DG) |
 | **Tone+FX** (DigiAlchemydsp) | mod | - | v4.3b; Digitone mk1 + Keys OS 1.44 | v4.3b | 2026-11-14 | [repo](https://github.com/DigiAlchemydsp/Tone-FX) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
 | **GESTALT (Digitone)** (ClaidArremer) | mod | - | 5.2; Digitone mk1 / Keys OS 1.44 | - | 2026-11-13 | [repo](https://github.com/ClaidArremer/digitone-gestalt) |
 | **Flex+ (FlexBus machine)** (DigiAlchemydsp) | mod | - | 1.1; Digitone mk1 / Keys OS 1.44 | v1.1 | 2026-11-10 | [repo](https://github.com/DigiAlchemydsp/Flex-Plus) |
-| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | 2.0o; Digitone mk1 / Digitone Keys OS 1.43 and 1.44 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) |
+| **RingTone (master ring mod / wavefold / EQ)** (DigiAlchemydsp) | mod | - | Tone+FX 4.1a source; Digitone mk1 / Digitone Keys OS 1.43 and 1.44 | v2.0o | 2026-11-09 | [repo](https://github.com/DigiAlchemydsp/RingTone) |
 | **MUTINY (modular sequencers for Digitone mk1)** (mbaumannn) | mod | - | v0.2.1; Digitone mk1 OS 1.44 | v0.2.1 | 2026-11-08 | [repo](https://github.com/mbaumannn/mutiny) |
-| **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1; Digitone mk1 / Keys | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
-| **SEND FX (Digitone mk1)** (irpina) | mod | - | Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-11-07 | [repo](https://github.com/irpina/digisendfx) |
+| **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
+| **SEND FX (Digitone mk1)** (irpina) | mod | - | 0.2; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-07 | [repo](https://github.com/irpina/digisendfx) |
 | **DigiArp MIDI (DA27)** (aleks-karachevtsev) | mod | - | DA27 0.9-dev11; Digitone mk1 OS 1.44; elekloader core 4.1.1 + seq-events 0.1 | v0.9.0-beta | 2026-11-07 | [repo](https://github.com/aleks-karachevtsev/Digitone-MIDI-Arpeggiator) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-11-05 | [repo](https://github.com/elekloader/digiemu) |
 | **LFOX** (x2k77m1) | mod | repo unreachable | v1.0c; Digitone mk1 / Keys OS 1.44 only; elekloader core-dn1 4.0 | v1.0c | 2026-11-05 | [repo](https://github.com/x2k77m1/lfox) |
 | **CHOKE GROUPS (Digitone mk1)** (irpina) | mod | - | choke 0.2; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digichoke) |
-| **PROGRAM CHANGE -> SOUND (Digitone mk1)** (irpina) | mod | - | 0.1; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digipcsound) |
-| **MIDI LOOPBACK (Digitone mk1)** (irpina) | mod | - | loopback 0.1; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digiloop) |
-| **SOLO & MUTE GROUPS (Digitone mk1)** (irpina) | mod | - | 0.1; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digisolo) |
+| **PROGRAM CHANGE -> SOUND (Digitone mk1)** (irpina) | mod | - | 0.2; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digipcsound) |
+| **MIDI LOOPBACK (Digitone mk1)** (irpina) | mod | - | loopback 0.2; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digiloop) |
+| **SOLO & MUTE GROUPS (Digitone mk1)** (irpina) | mod | - | 0.2; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.2 | 2026-11-05 | [repo](https://github.com/irpina/digisolo) |
 | **ARP MENU (Digitone mk1)** (irpina) | mod | - | 0.1; Digitone mk1 / Keys OS 1.43 and 1.44 … | v0.1 | 2026-11-05 | [repo](https://github.com/irpina/digiarpmenu) |
 | **CTRL+ / USER CFG (Digitone mk1)** (DigiAlchemydsp) | mod | - | usercfg 0.6a; Digitone mk1 / Keys OS 1.44; core-dn1 4.0 | v0.6a | 2026-11-04 | [repo](https://github.com/DigiAlchemydsp/CTRL-PLUS) |
 | **Filter+ (13 filter types)** (DigiAlchemydsp) | mod | - | 1.0; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.0 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS) |
@@ -49,33 +50,34 @@ Data last verified: 2027-01-02
 | **PUMP (Digitone)** (ClaidArremer) | mod | - | 2.12; Digitone mk1 / Keys OS 1.44 | - | 2026-11-02 | [repo](https://github.com/ClaidArremer/digitone-pump) |
 | **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b; Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | Digitakt mk1 1.54 … | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
-| **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
+| **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1; Digitakt mk1 OS 1.54; Digitone mk1 OS 1.44 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **SampleTone** (x2k77m1) | mod | repo unreachable | Digitone mk1 / Keys OS 1.44 | - | 2026-10-27 | [repo](https://github.com/x2k77m1/sampletone) |
+| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 … | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) |
 | **PHREAKOID** (x2k77m1) | mod | repo unreachable | Digitone mk1 | v1.0a | 2026-10-26 | [repo](https://github.com/x2k77m1/phreakoid) |
 | **Digitone MK1 Modding Project** (rumorismo) | research | - | Digitone mk1 / Keys OS 1.44 (1.43 named as compatible) | - | 2026-10-26 | [repo](https://github.com/rumorismo/Elektron-Mods) |
 | **DIGISNAKE (Digitone)** (ClaidArremer) | mod | repo unreachable | Digitone mk1 / Keys | - | 2026-10-25 | [repo](https://github.com/ClaidArremer/digitone-digisnake) |
 | **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
-| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
-| **Digitone arp modifications** (scotblock) | mod | - | Digitone mk1 / Keys OS 1.44 | patches-2026-10-20-e11 | 2026-10-20 | [repo](https://github.com/scotblock/digitone-arp-mod) |
+| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | 0.6; Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
+| **Digitone arp modifications** (scotblock) | mod | - | E11; Digitone mk1 / Keys OS 1.44 | patches-2026-10-20-e11 | 2026-10-20 | [repo](https://github.com/scotblock/digitone-arp-mod) |
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
 | **VAWT** (x2k77m1) | mod | repo unreachable | Digitone mk1 / Keys OS 1.43, 1.44 | v0.1z | 2026-10-19 | [repo](https://github.com/x2k77m1/VAWT) |
 | **Request: additional sequencer pages for DN1/DT1** (ChopChop) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1) |
-| **DigiTide** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitide) |
-| **DigiTriad** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitriad) |
-| **DigiReel** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digireel) |
-| **DigiHoard** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihoard) |
-| **DigiHalo** (irpina) | mod | - | Digitone mk1 (elekloader core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihalo) |
+| **DigiTide** (irpina) | mod | - | 0.2 beta; Digitone mk1 OS 1.43/1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitide) |
+| **DigiTriad** (irpina) | mod | - | 0.2 beta; Digitone mk1 OS 1.43/1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digitriad) |
+| **DigiReel** (irpina) | mod | - | 0.2 beta; Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digireel) |
+| **DigiHoard** (irpina) | mod | - | 0.2 beta; Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihoard) |
+| **DigiHalo** (irpina) | mod | - | 0.2 beta; Digitone mk1 / Keys OS 1.43 and 1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digihalo) |
 | **DigiPrism (formerly DigiChroma)** (irpina) | mod | - | 0.2 beta; Digitone mk1 (elekloader, fxkit on core-dn1 4.1) | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiprism) |
 | **DigiSwarm (formerly DigiCosm)** (irpina) | mod | - | 0.2 beta; Digitone mk1 OS 1.43/1.44 | v0.2 | 2026-10-18 | [repo](https://github.com/irpina/digiswarm) |
-| **digihealth** (pina (irpina)) | mod | - | v1.1.1; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
-| **DigiAlchemy GamePack Vol.1** (DigiAlchemydsp) | mod | - | Digitone mk1 / Keys OS 1.43 | v0.21 | 2026-10-14 | [repo](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) |
+| **digihealth** (pina (irpina)) | mod | - | 1.2; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
+| **DigiAlchemy GamePack Vol.1** (DigiAlchemydsp) | mod | - | digidoom 0.21; Digitone mk1 / Keys OS 1.43 | v0.21 | 2026-10-14 | [repo](https://github.com/DigiAlchemydsp/DigiAlchemy-GamePack-1) |
 | **Digisophie-DN (SOPHIE for the Digitone)** (x2k77m1 (port); soejrd (Digisophie)) | mod | repo unreachable | 0.1h; Digitone mk1 / Keys OS 1.43 and 1.44 | 0.1h | 2026-10-14 | [repo](https://github.com/x2k77m1/digisophie-dn) |
 | **digitables** (pina (irpina)) | mod | - | 1.4; Digitone mk1 OS 1.43 and 1.44 | v1.3 | 2026-10-07 | [repo](https://github.com/irpina/digitables) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
+| **dtdump** (droelfdroelf) | tool | repo archived | - | - | 2024-09-20 | [repo](https://github.com/droelfdroelf/dtdump) |
 | **libdigitone** (d-huck) | library | - | - | - | 2020-01-13 | [repo](https://github.com/d-huck/libdigitone) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
@@ -97,13 +99,13 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 - everything is built locally from your own OS file
 - installs like a normal OS update
 
-**Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
+**Good to know:** Digitakt II, Digitone II, Analog Four MKII and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
 [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
-Version: drive-loader-ar2 0.24 (main, 2026-12-22): +Drive mods can bring machines into hidden slots the flashed build leaves, kept in /mods/.store; fields placed only on request (smpl-machines 0.8 keeps a tempo per sample slot this way). Before: core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10
+Version: core-ar2 0.42 (main, 2027-01-01): cheaper parameter reads and trigs. Main also has drive-loader-ar2 0.30, drive-loader-a4mk2 0.16, core-a4mk2 0.18 and smpl-machines 0.9 (2026-12-30): returned pointers reach mods built with either gcc, the Drive Loader update from older versions is fixed, and mod data carries over between built-in and +Drive loading. Newest release listed in docs/CORES.md: v0.12.1.
 
 Base OS: Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed
 
@@ -115,7 +117,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument.org and the repo (
 
 _Related: vendors `modwerk` (mods/sendbus-ar2, voices-ar2 and amp-ar2 READMEs: Modwerk Rytm base code on core-ar2 (2026-12-01)); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30)_
+_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30), README.md, mods/core/pointers.h (read 2027-01-02)_
 
 </details>
 
@@ -167,7 +169,7 @@ Base OS: any (generic .syx unpack/repack with checksum verification)
 
 C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
 
-_Sources: forum mod list (mods.php?id=7), forum thread 8_
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
 
 </details>
 
@@ -187,7 +189,7 @@ Your mk1 Digitakt or Digitone as a plugin. It loads the real firmware you supply
 
 <details><summary>Details and change log</summary>
 
-Version: first commit (2026-12-10), no release
+Version: 1.0.0 (2026-12-10, single commit)
 
 Base OS: Digitakt OS 1.53 or Digitone OS 1.44 (.syx from Elektron, not included)
 
@@ -197,7 +199,7 @@ Tests: README states no test results; it emulates the firmware and touches no un
 
 _Related: port of `digiemu` (README: a native C++ port of digiemu by elekloader) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
+_Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10), vst3/CMakeLists.txt (read 2027-01-02)_
 
 </details>
 
@@ -208,8 +210,11 @@ _Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
 Try a mod before it goes anywhere near your hardware. digiemu runs the real operating system of the mk1 Digi boxes and the Model:Cycles and Model:Samples on your computer, screen and buttons included. It is where most elekloader mods take their first steps.
 
 - runs your own OS file, stock or modded
+- checks a custom build before you flash it
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
+
+**Good to know:** Bring your own OS file. The Windows app is unsigned, and playing a firmware in the Mac app has not been tried on a Mac yet.
 
 [repo](https://github.com/elekloader/digiemu)
 
@@ -219,43 +224,71 @@ Version: v0.4.1 (2026-10-09)
 
 Base OS: your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)
 
-2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
+2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue. 2027-01-02 (README): a signed and notarized Apple silicon app is on the Releases page; the old note about a Mac release without a link is out of date.
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-09); elektronmods: Windows and Apple silicon; covers Digitakt, Digitone (mk1), Model:Cycles, Model:Samples._
 
 _Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 20, README (2026-12-21)_
+_Sources: forum thread 20, README (2026-12-21), README.md (read 2027-01-02)_
+
+</details>
+
+### Digisophie / Sophie for Digitakt
+
+**SOPHIE, a metallic percussion machine for the Digitakt mk1 and Digitone mk1 with four models: FUSE, BOOM, PIPE and SHARD.**
+
+Hard, shiny, rubbery percussion in the spirit of its namesake. SOPHIE is a synth machine for the Digitakt mk1, with a port to the Digitone mk1, that needs no samples at all: choose one of four models and bend it with wavefolder, feedback and pitch sweep. It is adapted from the "Sophie" module for the Schwung platform.
+
+- four models: FUSE, BOOM, PIPE and SHARD
+- wavefolder, metal, feedback, sweep and colour controls
+- every parameter can be locked per step
+
+**4** Models
+
+**Good to know:** It needs elekloader's core and machine-pages mods. One voice runs without digihealth's FAST AUDIO, two are practical with it.
+
+[repo](https://github.com/soejrd/digisophie)
+
+<details><summary>Details and change log</summary>
+
+Version: v1.2.0 (2026-10-26)
+
+Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 + Keys OS 1.43 and 1.44 (port)
+
+Tests: 1.1.13 on a Digitakt mk1 by the author
+
+Metallic percussion machine (FUSE, BOOM, PIPE, SHARD), fixed-point adaptation of "Sophie for Schwung" by mestela. Repo distributes source only. Needs elekloader. last_activity = Synthtopia article date. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open).
+
+_Latest seen (2026-10-31, secondary directories): altstrument: four models FUSE, BOOM, PIPE, SHARD, parameter-lockable; OS 1.53/1.54; MIT._
+
+_Related: mod for `elekloader` (catalogue notes: "needs elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21), THIRD_PARTY.md, digisophie-dn/README.md, README.md (read 2027-01-02)_
 
 </details>
 
 ### RingTone (master ring mod / wavefold / EQ)
 
-**Master effects for the Digitone mk1: ring modulator, wavefolder, tilt EQ and bitcrusher on a DIGI FX page.**
+**Development source of Tone+FX: master ring modulator, wavefolder, EQ, lo-fi and delay for the Digitone mk1.**
 
-One page that turns a polite Digitone mix into something else. RingTone puts a ring modulator, wavefolder, bitcrusher and tilt EQ on the master of the mk1, along with wobble, flanger and delays. Macro pages such as WASH and DESTROY push several of them with a single knob.
+This is the workshop behind Tone+FX. The source puts ring modulation, folding, lo-fi, stereo movement and a delay on the master of a mk1 Digitone, with a page of momentary trig pads and macro pages. Ready releases live in the Tone+FX repo.
 
-- master effects: ring modulator, wavefolder, tilt EQ, bitcrusher
-- pitch and stereo effects: wobble, shift, flanger, auto-pan, width
-- delays (WRMZ, GRAINZ)
-- one-knob macro pages: PERFORM, WASH, RADIO, DESTROY, SPACE
-- level meter
-
-**Good to know:** The same author's Tone+FX is the newer version of this idea.
+**Good to know:** This is the source tree of Tone+FX; take releases from the Tone+FX repo, which may be newer than the source here.
 
 [repo](https://github.com/DigiAlchemydsp/RingTone)
 
 <details><summary>Details and change log</summary>
 
-Version: 2.0o (2026-09-30)
+Version: Tone+FX 4.1a source (2026-11-09)
 
 Base OS: Digitone mk1 / Digitone Keys OS 1.43 and 1.44
 
 Master effects with a DIGI FX page. Tested on hardware and in digiemu. Open items per author: encoder acceleration, saving state at pattern level. Built with elekloader. The newer Tone+FX repo of the same author calls this "the older RingTone repo" (successor, see tone-fx). 2026-11-09: mods/tonefx/mod.json bumped to Tone+FX 4.1a built against core-dn1 4.1, so this repo is where Tone+FX is developed.
 
-_Related: mod for `elekloader` (catalogue notes: "built with elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: mod for `elekloader` (catalogue notes: "built with elekloader"); same project `tone-fx` (README: this is the development/source repo; Tone-FX holds the releases); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub release 2.0o, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub release 2.0o, README (2026-11-11), README (2026-12-21), README.md, mods/tonefx/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -281,7 +314,7 @@ Tests: physical qualification in progress (issue 94)
 
 808 and 909 kick machines (MODEL 0 = 808, 127 = 909; TNTUN, DECAY, ATTK) that use the device's own sequencer, filters, AMP and effects, built from the user's stock OS for each device. On the Digitone II a new kick fades the previous one on the same track over about 2.7 ms. Physical qualification on Digitakt and Digitone is in progress (issue 94). docs/dn2-remote-control.md drives a DN2 1.12 remotely through a DigiHealth helper (remote keys, screen frames, ColdFire and DSP peek). Licence file not found in the clone. Found by GitHub code search 2026-11-03.
 
-_Sources: GitHub code search 2026-11-03, README, docs/dn2-remote-control.md, README (2026-11-11)_
+_Sources: GitHub code search 2026-11-03, README, docs/dn2-remote-control.md, README (2026-11-11), machines/digitone2/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -326,7 +359,7 @@ The mk1 Digis have good filters and not many of them. DigiFilter adds band-pass,
 - extra filter modes: BP, BP2, COMB, TRASH, OB4, OB2
 - harmonics and damping for COMB and TRASH
 
-**Good to know:** The band-pass can clip at some frequencies. The author's Filter+ offers more types.
+**Good to know:** The band-pass can clip on hot material. Several comb filters slow the machine, above all on Digitone. The author's Filter+ offers more types.
 
 [repo](https://github.com/DigiAlchemydsp/DigiFilter)
 
@@ -336,7 +369,7 @@ Version: v1.3 (2026-10-24)
 
 Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
-Tests: shop: tested on hardware (Digitakt and Digitone builds)
+Tests: README: 1.1a passed hardware testing on a Digitakt mk1 (OS 1.53 and 1.54); the 1.3 icon change and core 4.0 build are pending hardware verification; shop: tested on hardware (Digitakt and Digitone builds)
 
 Extra per-track filter modes (BP, BP2, COMB, TRASH). README: audio path done and validated, FLTR response curve cosmetic gap, known BP clipping at some frequencies. GPL-2.0-or-later, 6 commits. Note: the Tone+FX package list also names a digifilter-1.0 package.
 
@@ -344,7 +377,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v1.3 adds a Digit
 
 _Related: mod for `elekloader` (README: build needs elekloader 0.5+ and its cores); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21), digifilter-dt/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -370,11 +403,11 @@ Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: shop: both builds tested on hardware
 
-elekloader format-2 mods adding 13 per-track filter types (BP, BP2, COMB, TRASH, LP1, HP1, LP4-, HP4-, LP2, HP2, NOTCH, COMB-, TRASH-) as Digitakt TYPE 8-20 and Digitone TYPE 4-16, using each voice's FREQ, RESO and filter envelope; stock TYPE values keep the stock filter. All modes cost less than the stock multimode filter in the author's emulator bench (2,603 cycles per voice and block; LP1 606, COMB 2,037). The FLTR page draws curves and icons for the new modes. Credits x2k_77-m1 for the original Digitone port. Source, host tests and digiemu tests published; GPL-2.0-or-later. Found by GitHub search 2026-11-02; README and CHANGELOG read.
+elekloader format-2 mods adding 13 per-track filter types (BP, BP2, COMB, TRASH, LP1, HP1, LP4-, HP4-, LP2, HP2, NOTCH, COMB-, TRASH-) as Digitakt TYPE 8-20 and Digitone TYPE 4-16, using each voice's FREQ, RESO and filter envelope; stock TYPE values keep the stock filter. All modes cost less than the stock multimode filter in the author's emulator bench (2,603 cycles per voice and block; LP1 606, COMB 2,037). The FLTR page draws curves and icons for the new modes. Credits x2k_77-m1 for the original Digitone port. Source, host tests and digiemu tests published; GPL-2.0-or-later. Found by GitHub search 2026-11-02; README and CHANGELOG read. 2026-11-02: the repo's handoff files say hardware validation of Filter+ 1.0 is still pending; the unit claim rests on the shop listing only, so tested should be re-checked.
 
 _Related: builds on `digifilter` (same author; BP/BP2/COMB/TRASH are DigiFilter modes; LICENSE names the DigiFilter authors); mod for `elekloader` (catalogue notes: "elekloader format-2 mods"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, CHANGELOG.md, README (2026-11-11)_
+_Sources: GitHub README, CHANGELOG.md, README (2026-11-11), HANDOFF.md (read 2027-01-02)_
 
 </details>
 
@@ -451,7 +484,7 @@ The mod other mods are grateful for. FAST AUDIO makes the Digitakt mk1 run its a
 
 <details><summary>Details and change log</summary>
 
-Version: v1.1.1 (2026-10-14)
+Version: 1.2 (Digitakt mk1 and Digitone mk1 manifests; adds remote keys on the Digitakt); Digitone II port 1.6
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 and 1.44; Digitone II OS 1.12 (experimental)
 
@@ -463,7 +496,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: FAST AUDIO runs h
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -485,7 +518,7 @@ Full-panel 128x64 image overlay on command. README: work in progress, "tested on
 
 _Related: mod for `elekloader` (README: built for elekloader, needs its core mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -497,8 +530,9 @@ Tracker people swear by tables, and now the Digitone mk1 has them. A table is a 
 
 - M8-style pitch tables: 16 steps of semitone offsets with loop point
 - 16 tables per project
-- table speed in clock ticks, with an LFO on the speed
+- table speed in clock ticks, with both LFOs able to move it
 - table editor on the trig keys
+- ADD steps that start extra notes, for strummed chords from one trig
 
 **16** Tables per project · **16** Steps per table
 
@@ -506,7 +540,7 @@ Tracker people swear by tables, and now the Digitone mk1 has them. A table is a 
 
 <details><summary>Details and change log</summary>
 
-Version: 1.4 (commit 2026-10-07; no GitHub release yet)
+Version: 1.4 (2026-10-07)
 
 Base OS: Digitone mk1 OS 1.43 and 1.44 (needs core-dn1 3.0); Keys same OS file, untried
 
@@ -518,7 +552,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: 1.4 lets both LFO
 
 _Related: mod for `elekloader` (README: an elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -534,7 +568,7 @@ A whole pedalboard on the master of your mk1 Digi. Tone+FX brings ring modulatio
 - TOEJAM STUTTER loops the master mix
 - settings are saved with the pattern
 
-**Good to know:** The current lite release drops the older macro pages and the GRAINZ delay. Older per-pattern settings return to their defaults.
+**Good to know:** The lite release drops the macro pages and the GRAINZ delay, and older settings reset. It saves its settings in one MIDI track: keep that track on channel 16 and leave it alone.
 
 [repo](https://github.com/DigiAlchemydsp/Tone-FX)
 
@@ -550,9 +584,9 @@ Master effect suite (ring mod, EQ, lo-fi, wavefolder, meter). "Work in progress,
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.2b separates WAVE pitch and stereo depths and splits fold from crush; v3.2a adds the PERFORM page._
 
-_Related: unclear `ringtone` (Tone+FX README calls RingTone "the older RingTone repo" (same author); successor or same project not stated. Was same_project until 2026-11-04 (raised in PR #3)); mod for `elekloader` (README: a set of elekloader mods released as one suite); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: same project `ringtone` (HANDOFF.md: RingTone is the source repo, Tone-FX the release repo); mod for `elekloader` (README: a set of elekloader mods released as one suite); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), releases/4.3b README and notes (2026-11-14), docs/PATTERN-STORAGE.md (2026-11-14)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), releases/4.3b README and notes (2026-11-14), docs/PATTERN-STORAGE.md (2026-11-14), docs/PATTERN-STORAGE.md (read 2027-01-02)_
 
 </details>
 
@@ -576,7 +610,7 @@ Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and 
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
 
-_Sources: GitHub README, lapin-list_
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
 
 </details>
 
@@ -604,7 +638,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18), README.md (read 2027-01-02)_
 
 </details>
 
@@ -618,8 +652,9 @@ Moving from a Digitone to a Digitone II? DNX takes your old projects along and c
 - Manager: move, copy and swap patterns
 - Library: browse and rename presets
 - Backup: the whole +Drive in one file
+- Wavetables for a Digitone II with the Waverider firmware
 
-**Good to know:** Needs a Chromium browser. Close Transfer and Overbridge first.
+**Good to know:** Needs a Chromium browser. Close Transfer and Overbridge first. Writing is off until you switch it on, and the backup does not hold the global settings.
 
 [repo](https://github.com/NoiseAndMatter/DNX) · [homepage](https://noiseandmatter.github.io/DNX/)
 
@@ -627,13 +662,13 @@ Moving from a Digitone to a Digitone II? DNX takes your old projects along and c
 
 Version: 0.9.0-beta.8
 
-Base OS: no OS versions stated; Digitone II product id 0x15
+Base OS: Reads project formats of Digitone OS 1.42A and 1.43 and Digitone II OS 1.10E and 1.11; Digitone II product id 0x15
 
 Browser tools (Web MIDI, Chromium only, nothing uploaded) for Digitone and Digitone II projects: Expander (each sound-locked Digitone 1 sound gets its own track on the Digitone II), Manager (move/copy/swap/clear/rename patterns across banks with undo; Insights: polymeter, PATTERN RESET cost, voice use), Library (browse/search/rename the 2,048 +Drive presets; wavetables need Digitone II with "Waverider" firmware), Backup (whole +Drive into one .dnx with a manifest; excludes global settings), Probe (read-only identification and traffic capture) and CLI commands (project, plan, convert, copy, rearrange, rename, track, rebuild, diff, sheet; dry run by default). Write safeguards: WRITE switch must be armed, copy of current contents saved first, every write read back and compared, destinations checked against a fresh listing, never writes the loaded project, never converts a DN2 preset to DN1; close Transfer and Overbridge first (shared MIDI ports). Formats: .dnprj (DN1) and .dn2prj (DN2) projects, sound banks .syx; payloads LZ4-compressed inside a ZIP; SysEx uses 8-in-7 MSB-first. Author discloses LLM use; AGPL-3.0-or-later, TypeScript, 15 stars, created 2026-09-07. Not firmware modding. Report button opens a prefilled GitHub issue. 2026-11-10 (docs/KNOWN-ISSUES): an unpaged LIST of a 256-entry table store came back cut at about 4 KB with garbage after entry 125; listings are now paged in 64s (HYPOTHESES H23). 2026-11-15 (docs/samples.md): the owner dropped the digikit runtime from DNX's builds on 2026-11-12; the sample store keeps digikit's card-store format (store v3) but the project's own firmware now writes it through a /samples route on the Data API (files in 524,288-byte parts, at most 64 MiB a file, each part read back from the card and checked by xxHash32; no read-back of a stored file, no rename or move in version 1). The id of a stored sample is the SHA-256 of the native file. 2026-11-16 (docs/samples.md): before 2026-11-16 a plan that moved a sound to a new path ran the upload first, which sent nothing, and then deleted the only copy; the old copy is now deleted just before the upload. Layout and token docs (UI only). 2026-12-02 (docs/dnx-backup-format.md, review-map.md): Backup also copies a Waverider build's /waverider, /wavepool and /modinfo roots (copy only, no restore yet); such a backup mixes raw and stored entries, and DNX older than 2026-12-02 refuses it. A Data-API path read with a trailing 0x01 returns the stored payload, without it the expanded image; only the stored form can be written back.
 
 _Related: cites `libanalogrytm` (README: reference for Elektron structures); cites `digitone-syx-toolkit` (README: used as cross-reference / prior art); cites `elk-herd` (README: elk-herd as the model it follows); cites `digi-roll` (README: digi-roll reached the same write sequence independently; code not read) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elektronmods id 39, SYXGRID README, docs/samples.md (2026-11-15), docs/samples.md (2026-11-16), docs/dnx-backup-format.md (2026-12-03)_
+_Sources: elektronmods id 39, SYXGRID README, docs/samples.md (2026-11-15), docs/samples.md (2026-11-16), docs/dnx-backup-format.md (2026-12-03), docs/KNOWN-ISSUES.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -654,7 +689,7 @@ Version: main @ 2faefb1 (2026-10-19), untagged
 
 Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
 
-_Sources: altstrument tools page, README (2026-12-21)_
+_Sources: altstrument tools page, README (2026-12-21), README.md, NOTES.md (read 2027-01-02)_
 
 </details>
 
@@ -704,11 +739,13 @@ A complete makeover for the mk1 Digitakt and Digitone. New synth engines, a libr
 
 Version: Beta 0.1 (B01)
 
+Base OS: Digitakt mk1 OS 1.54; Digitone mk1 OS 1.44
+
 Tests: README: this public-testing revision has not been qualified on physical hardware (read 2026-11-11)
 
-Combined OS for Digitakt mk1 and Digitone mk1: new engines (DigiMono machines and MACRO engines on Digitakt; VA and GRAIN on Digitone), a tagged sound library, 34 insert effects in three serial slots per track. README: public-testing build, not qualified on hardware, CPU target not reached. No licence file seen. Found by GitHub search 2026-11-02; README start read.
+Combined OS for Digitakt mk1 and Digitone mk1: new engines (DigiMono machines and MACRO engines on Digitakt; VA and GRAIN on Digitone), a tagged sound library, 34 insert effects in three serial slots per track. README: public-testing build, not qualified on hardware, CPU target not reached. No licence file seen. Found by GitHub search 2026-11-02; README start read. 2027-01-02: LICENSING.md gives no single licence for the kit; the source ZIP keeps GPL-2.0-or-later (read 2027-01-02).
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), KNOWN_ISSUES.md, RELEASE_NOTES.md, Edit_Notes_EN.md (read 2026-12-30)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), KNOWN_ISSUES.md, RELEASE_NOTES.md, Edit_Notes_EN.md (read 2026-12-30), SOURCE_BUILD.md, LICENSING.md (read 2027-01-02)_
 
 </details>
 
@@ -722,11 +759,15 @@ Plug a guitar into your Digitone. DigiTide turns the mk1's audio inputs into a p
 - wet channel: reverb, delay, grab, freeze
 - always-listening micro-looper with overdub
 
+**Good to know:** The Digitone's own synth voices and effects are off while it runs.
+
 [repo](https://github.com/irpina/digitide)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 (elekloader core-dn1 4.1)
+Version: 0.2 beta
+
+Base OS: Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1)
 
 Tests: 0.2 on a Digitone mk1 by the author; not yet on a Keys
 
@@ -734,7 +775,7 @@ Two-channel pedal for the Digitone mk1 audio inputs: a wet channel (reverb, dela
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -744,17 +785,17 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12
 
 Play one note, hear a chord. DigiTriad shifts whatever comes into the Digitone mk1's inputs into three extra voices. It can work out the key you are playing in, and microtuning and glide take care of the drama.
 
-- three-voice pitch shifter for the audio inputs
-- chromatic or in a detected key and scale
-- microtune and glide
-
 **3** Voices
+
+**Good to know:** The Digitone's own synth voices and effects are off while it runs.
 
 [repo](https://github.com/irpina/digitriad)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 (elekloader core-dn1 4.1)
+Version: 0.2 beta
+
+Base OS: Digitone mk1 OS 1.43/1.44 (elekloader, fxkit on core-dn1 4.1)
 
 Tests: 0.2 on a Digitone mk1 by the author; not yet on a Keys
 
@@ -762,7 +803,7 @@ Three-voice rhythmic pitch shifter for the Digitone mk1 inputs, chromatic or in 
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -775,11 +816,15 @@ A tape that never stops listening. DigiReel lets you speed up, slow down or reve
 - time-warp pedal for the audio inputs
 - an always-listening tape played at -2x to +2x, backwards included, in time
 
+**Good to know:** While it is active the synths and the built-in effects are silent. Its step locks live in one synth track, which should play nothing of its own in that pattern. A beta, not yet run on a Keys.
+
 [repo](https://github.com/irpina/digireel)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 (elekloader core-dn1 4.1)
+Version: 0.2 beta
+
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44 (elekloader core-dn1 4.1 or newer and fxkit)
 
 Tests: 0.2 on a Digitone mk1 by the author; not yet on a Keys
 
@@ -787,7 +832,7 @@ Time-warp pedal for the Digitone mk1 inputs: an always-listening tape played at 
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -803,11 +848,15 @@ A delay with a very long memory. DigiHoard remembers the last three minutes that
 
 **3 minutes** Memory
 
+**Good to know:** While it is active the synths and the built-in effects are silent. Its step locks live in one synth track, which should play nothing of its own in that pattern. A beta, not yet run on a Keys.
+
 [repo](https://github.com/irpina/digihoard)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 (elekloader core-dn1 4.1)
+Version: 0.2 beta
+
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44 (elekloader core-dn1 4.1 or newer and fxkit)
 
 Tests: 0.2 on a Digitone mk1 by the author; not yet on a Keys
 
@@ -815,7 +864,7 @@ Echo collector for the Digitone mk1 inputs: a delay that plays from a 3-minute m
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -830,11 +879,15 @@ Twelve reverbs in a synth you already own. DigiHalo treats the Digitone mk1's au
 
 **12** Reverb types
 
+**Good to know:** While it is active the synths and the built-in effects are silent. Its step locks live in one synth track, which should play nothing of its own in that pattern. A beta, not yet run on a Keys.
+
 [repo](https://github.com/irpina/digihalo)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 (elekloader core-dn1 4.1)
+Version: 0.2 beta
+
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44 (elekloader core-dn1 4.1 or newer and fxkit)
 
 Tests: 0.2 on a Digitone mk1 by the author; not yet on a Keys
 
@@ -842,7 +895,7 @@ Reverb pedal for the Digitone mk1 inputs with twelve reverb machines. elekloader
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -855,7 +908,7 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12
 - trigger tracks and change sounds by chat
 - works with stock firmware
 
-**Good to know:** For the mk1 models only. The Digitone side had only been tried in dry runs when we read it.
+**Good to know:** For the mk1 models only. Set each track to its own MIDI channel. The Digitone side has only been tried in dry runs.
 
 [repo](https://github.com/jamiew/digitakt-digitone-mcp)
 
@@ -867,7 +920,7 @@ MCP servers that let an LLM play and edit a Digitakt or Digitone over MIDI (trig
 
 _Related: builds on `digitakt-midi-mcp` (README: the project this one grew out of); cites `elk-herd` (README: reference for Elektron SysEx) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, .claude/CLAUDE.md, AGENTS.md (2026-11-24), README, elektron-bridge skill (2026-11-25, only setup-specific details removed), tag v0.6.0, README, PLAN (2026-11-28)_
+_Sources: GitHub search 2026-11-02, README, .claude/CLAUDE.md, AGENTS.md (2026-11-24), README, elektron-bridge skill (2026-11-25, only setup-specific details removed), tag v0.6.0, README, PLAN (2026-11-28), PLAN.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -913,6 +966,8 @@ A robot voice from 1982 in your groovebox. SAY IT brings back S.A.M., the speech
 - type a phrase, play its words or characters
 - pitch, speed, throat and mouth controls
 
+**Good to know:** The Digitakt version has only run in the emulator and holds a much shorter phrase than the Digitone one.
+
 [repo](https://github.com/DigiAlchemydsp/sayit)
 
 <details><summary>Details and change log</summary>
@@ -921,13 +976,13 @@ Version: v1.0b (tag, 2026-10-31)
 
 Base OS: Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54
 
-Tests: README: built and checked in the emulator, not yet played on hardware (read 2026-11-11)
+Tests: README: Digitone mk1 machine checked on a unit (OS 1.44); Digitakt mk1 machine emulator only
 
 S.A.M. (1982 speech synthesiser) as a machine: type a phrase on the naming screen and play its words. GPL. Found by GitHub search 2026-11-02; README start read. On 2026-11-21 the old URL no longer answered; the same history (HEAD 982087e, tags v1.0a and v1.0b) is public under DigiAlchemydsp/sayit, so the repo moved. Version 1.0b (2026-10-31).
 
 _Related: mod for `elekloader` (README: built with elekloader from the stock OS file); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1021,12 +1076,13 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
 **DIGISEQ for the Digitone mk1: each track picks a sequencer type that plays instead of its trigs.**
 
-The Digitone mk1 edition of DIGISEQ. A track can walk through a grid, step through stages or break your chord into an arpeggio while its own trigs take a rest.
+The Digitone mk1 edition of DIGISEQ. A track can walk through a grid or step through stages while its own trigs take a rest. The other tracks keep playing their trigs as usual.
 
-- per-track sequencer types instead of the trigs
-- SNAKE: a path through a grid
-- 185: stage sequencer
-- ARP: arpeggiator
+- per-track sequencer types instead of the trigs, on synth and MIDI tracks
+- SNAKE: eight cells in a grid, walked by a path
+- 185: eight-stage sequencer
+- print a sequence into the track's own trigs
+- randomise, copy, paste and undo per page
 
 [repo](https://github.com/ClaidArremer/digitone-digiseq)
 
@@ -1042,7 +1098,7 @@ Digitone mk1 version of DIGISEQ (per-track sequencer choice). elekloader mod. GP
 
 _Related: variant of `digiseq-digitakt` (same author, Digitone build); mod for `elekloader` (catalogue notes: "elekloader mod"); bundles `digisnake-digitone` (README: DIGISNAKE carries on in DIGISEQ for Digitone, unchanged) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21), CHANGELOG.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1055,7 +1111,7 @@ SP-303 style glue for the Digitone mk1. PUMP takes over the master compressor an
 - levelling compressor in the style of the SP-303 Vinyl Sim
 - takes the place of the stock compressor page
 
-**Good to know:** Use either PUMP or GESTALT in a build, not both.
+**Good to know:** Use either PUMP or GESTALT in a build, not both. Neither goes with Tone+FX, which takes the same master page hook.
 
 [repo](https://github.com/ClaidArremer/digitone-pump)
 
@@ -1071,7 +1127,7 @@ Digitone version of the PUMP master compressor. elekloader mod (id pump). GPL. F
 
 _Related: variant of `pump-digitakt` (same author, Digitone build); mod for `elekloader` (catalogue notes: "elekloader mod"); vendors `ringtone` (README: adapted from Tone+FX's digictl (DigiAlchemydsp/RingTone), GPL-2.0-or-later) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1089,6 +1145,8 @@ Change patterns on the next step, the way newer machines do. This version for th
 
 <details><summary>Details and change log</summary>
 
+Version: 1.5
+
 Base OS: Digitone mk1 OS 1.44
 
 Tests: README: designed and tested on a Digitone mk1, OS 1.44, linked and played with other mods (read 2026-11-11)
@@ -1097,7 +1155,7 @@ Direct pattern jump and start-on-bar for the Digitone mk1. elekloader mod. GPL. 
 
 _Related: variant of `directjump-digitakt` (same author, Digitone build); mod for `elekloader` (catalogue notes: "elekloader mod"); vendors `digihealth` (README: SETTINGS row callbacks adapted from digihealth's SYSTEM INFO row (GPL-2.0-or-later)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), mod.json (read 2027-01-02)_
 
 </details>
 
@@ -1142,19 +1200,23 @@ The raw oscillators of a 1978 Oberheim OB-1 in a groovebox. Two oscillators with
 
 **2** Oscillators
 
+**Good to know:** Sounds saved with it need custom firmware to reload. The machine is heavy on the processor, so leave FAST AUDIO switched on with the Digitakt.
+
 [repo](https://github.com/simonjohansson/elektrob-1)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.6
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: 0.4 on a Digitakt mk1; 0.5/0.6 only audio and CPU checks
 
-Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file seen. Found by GitHub search 2026-11-02; README start read.
+Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file seen. Found by GitHub search 2026-11-02; README start read. 2026-10-24: the Digitone mk1 machine was tested on hardware (voices, both pages, locks); its emulator fwcheck against stock was still pending. Update tested_note to match.
 
 _Related: mod for `elekloader` (catalogue notes: a machine "via elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), machines/digitone/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1165,7 +1227,9 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12
 Update your Elektron from the command line. elkflash sends the OS file over USB, which mod authors who flash many times a day will appreciate.
 
 - sends stock or modded OS files
-- Digitakt, Digitone, their successors and the Syntakt
+- flashed on Analog Four MKII, Rytm MKII and Digitone units
+- accepts more Elektron boxes, not yet flashed with it
+- refuses files whose bootstrap is not stock
 
 **Good to know:** The Analog Four MKII can hang on its restart after a flash. Switch it off and on by hand; do not flash again.
 
@@ -1179,7 +1243,7 @@ Command-line flasher that sends an Elektron OS .syx over USB with the MIDI RPC O
 
 _Related: cites `elektroid` (catalogue notes: uses the MIDI RPC OS-upgrade commands as Elektroid does); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-13)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-13), README.md, CONTRIBUTING.md (read 2027-01-02)_
 
 </details>
 
@@ -1190,7 +1254,9 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-13)_
 The Digitone mk1 and the Digitakt mk1 are close relatives, and taktone proves it. It runs Digitakt firmware on a Digitone, mods included. The extended version uses the Digitone's extra buttons for scenes and its second processor for SOPHIE machines.
 
 - runs Digitakt mk1 firmware (stock or modded) on a Digitone mk1
-- extended version: four scenes on the extra buttons, SOPHIE machines on the second processor
+- converter runs locally, in Python or in a browser page
+- extended version: four scenes on the extra buttons
+- extended version: Sophie machines on the second processor
 
 **Good to know:** Installing erases everything on the unit, and you need DIN MIDI at hand to get back.
 
@@ -1198,35 +1264,43 @@ The Digitone mk1 and the Digitakt mk1 are close relatives, and taktone proves it
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitakt 1.53/1.54 on Digitone mk1 hardware
+Base OS: Core: Digitakt 1.53/1.54; extended: Digitakt 1.53; both need the stock Digitone 1.43 file; Digitone mk1 hardware
+
+Tests: README and changelog: 1.53-based builds, first USB install and extended scenes confirmed on hardware; 1.54 builds and Digitone Keys untested
 
 Runs Digitakt mk1 firmware on Digitone mk1 hardware: taktone-core converts any stock or modded DT 1.53/1.54 image; taktone-extended uses the Digitone's second ColdFire (scenes on the extra buttons, Digisophie machines on the second core). Everything is erased on install; DIN MIDI needed for recovery. Found by GitHub search 2026-11-02; README start read. 2026-11-23 (README, website/README, taktone-extended/README): taktone-core now has a browser page on GitHub Pages that runs the Python converter in WebAssembly (Pyodide), checks the stock file hashes, converts a stock or modified Digitakt 1.53/1.54 image locally and offers downloads only after both outputs pass the converter; no upload and no MIDI. taktone-extended gains a DigiEmu boot smoke test (needs a DigiEmu alignment fix from a pending pull request). 2026-11-28: an MIT licence file was added. 2026-12-16 (recovery.md, website/README.md): a hardware test restored stock Digitone OS 1.43 over USB from running Taktone with an experimental SysEx file that uses Digitakt addressing; DIN MIDI through the startup receiver with the original stock file stays the standard recovery. Going back to Taktone later needs a +Drive format, so back up first. The website build exports a compatibility snapshot for elekloader's shop (no firmware in it). 2026-12-19 (taktone-core README): packages that ask for Digitone section 6 (TKDN6 slot, such as MNM Voices) are converted with the stock Digitakt base and the original Digitone OS 1.43 as donor; the converter checks the slot's bounds and reports hashes.
 
 _Related: mod for `elekloader` (README: Elekloader machine integration source); vendors `digiemu` (README: the ColdFire instruction decoder comes from irpina/digiemu (GPL retained)); bundles `digisophie` (README: Digisophie machines running on the second DSP) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, website/README, taktone-extended/README (2026-11-23), LICENSE.txt (2026-11-28), recovery.md, core and extended READMEs (2026-12-15): output files renamed to -install.syx (Digitone addressing) and -update.syx (running taktone), recovery.md, website/README.md (read 2026-12-16), taktone-core/README.md (read 2026-12-19)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, website/README, taktone-extended/README (2026-11-23), LICENSE.txt (2026-11-28), recovery.md, core and extended READMEs (2026-12-15): output files renamed to -install.syx (Digitone addressing) and -update.syx (running taktone), recovery.md, website/README.md (read 2026-12-16), taktone-core/README.md (read 2026-12-19), taktone-core/README.md, changelog.md, website/README.md (read 2027-01-02)_
 
 </details>
 
 ### Digitone arp modifications
 
-**Arpeggiator builds for the Digitone mk1: scale lock, offsets as scale degrees, notes over DIN MIDI and an arp on MIDI tracks.**
+**Arpeggiator builds for the Digitone mk1: scale lock, offsets as scale degrees, notes over DIN MIDI and an arp on the first MIDI track.**
 
-An arpeggiator that finally stays in key. These builds for the Digitone mk1 lock it to your scale, let the offsets move in scale steps and send the notes out to other gear. MIDI tracks get an arpeggiator of their own.
+An arpeggiator that finally stays in key. These builds for the Digitone mk1 lock it to your scale, let the offsets move in scale steps and send the notes out to other gear. The first MIDI track gets an arpeggiator with a step editor of its own.
 
 - arpeggiator locked to the scale; offsets as scale degrees
 - arpeggiator notes out over DIN MIDI
-- arpeggiator on MIDI tracks
+- arpeggiator on the first MIDI track, with mode, rate and gate
+- 16-step scale-degree editor with rests for that track, saved per pattern
+- released as patches applied to your own stock OS file
+
+**Good to know:** Experimental, and development is paused. Only the first MIDI track has an arp. Its author has not chosen a licence.
 
 [repo](https://github.com/scotblock/digitone-arp-mod)
 
 <details><summary>Details and change log</summary>
 
+Version: E11 (experimental patch, 2026-10-20)
+
 Base OS: Digitone mk1 / Keys OS 1.44
 
 Arp builds E05-E09: scale-constrained synth arp, offsets as scale degrees, arp notes over DIN MIDI, an arp on MIDI tracks; several user-reported working on a unit. No licence file seen. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README.md, docs/PATCH_RELEASE.md (read 2027-01-02)_
 
 </details>
 
@@ -1246,6 +1320,8 @@ Waiting for the headliner? Play Snake on your Digitone. This pack puts three tin
 
 <details><summary>Details and change log</summary>
 
+Version: digidoom 0.21
+
 Base OS: Digitone mk1 / Keys OS 1.43
 
 Tests: shop: tested on hardware, stable
@@ -1254,7 +1330,7 @@ Three tiny games (raycaster, Space Invaders, Snake) on the 128x64 screen as one 
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu); cites `digiscreen` (README: compares with the DigiScreen overlay mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1282,12 +1358,14 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 
 **A Digitone mk1 modding workspace with notes and two mods: an 8-track expansion and ported mono machines.**
 
-Eight synth tracks on a Digitone mk1, organised in two banks that you toggle with a key. Each bank has its own mutes. The second mod brings a set of mono voices borrowed from the Monomachine, the SH-101, Plaits and SOPHIE.
+Eight synth tracks on a Digitone mk1, organised in two banks that you toggle with a key. Each bank has its own mutes. The second mod brings a set of mono voices borrowed from the Monomachine, Plaits and SOPHIE.
 
 - 8-track expansion: two banks of tracks with their own mutes, custom machines on all tracks
-- dnmono: ported Monomachine, SH-101, Plaits MACRO and SOPHIE machines
+- dnmono: nine machines ported from Monomachine, Plaits MACRO and SOPHIE
 
 **8** Synth tracks
+
+**Good to know:** The custom machines are limited to one voice at a time across the whole unit; the stock FM tracks keep their polyphony.
 
 [repo](https://github.com/rumorismo/Elektron-Mods)
 
@@ -1301,7 +1379,25 @@ Local workspace with notes on architecture, emulator workflow, porting from Digi
 
 _Related: vendors `elekloader` (README: repo tree includes elekloader); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu); cites `digisophie` (README: kept as a reference repository in its workspace); cites `digi1-mods` (README: kept as a reference repository in its workspace); cites `digitables` (README: kept as a reference repository in its workspace) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), docs/EMU_TESTING.md, docs/ARCHITECTURE.md, openspec firmware-verification specs (read 2026-12-30)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), docs/EMU_TESTING.md, docs/ARCHITECTURE.md, openspec firmware-verification specs (read 2026-12-30), docs/PORTING_DIGITAKT_TO_DIGITONE.md, modules/dn-monomachine/mod.json, docs/VOICE_OPTIMIZATION.md (read 2027-01-02)_
+
+</details>
+
+### dtdump
+
+**A 2019 proof of concept of an open Overbridge protocol implementation for the Digitakt.**
+
+The seed from which Linux support for Overbridge grew. This experiment from 2019 recorded audio from a Digitakt without Elektron's software; today Overwitch does that job properly.
+
+**Good to know:** Archived. Use Overwitch instead.
+
+[repo](https://github.com/droelfdroelf/dtdump)
+
+<details><summary>Details and change log</summary>
+
+2019 proof of concept of an open Overbridge protocol implementation; points to Overwitch for active work. MIT. Found by GitHub search 2026-11-02; README start read.
+
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1333,7 +1429,7 @@ Turns the Digitone mk1 into a pedal for its audio inputs. Four reorderable modul
 
 _Related: mod for `elekloader` (README: an elekloader mod on fxkit (core-dn1 4.1)); uses tool `digiemu` (README: checked in the digiemu emulator on OS 1.43 and 1.44) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), mod.json (read 2027-01-02)_
 
 </details>
 
@@ -1438,15 +1534,15 @@ Send a program change from your keyboard or DAW and the Digitone mk1 loads the m
 
 <details><summary>Details and change log</summary>
 
-Version: 0.1, no release yet
+Version: 0.2, no release yet
 
-Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.1 (unreleased)
 
 A program change on a track's channel loads that number's sound from the project's pool onto the track, as the SOUND BROWSER's FUNC + YES does (program 1 = pool sound 001). Checked only in digiemu, not on a unit.
 
 _Related: mod for `elekloader` (README: an elekloader mod on core-dn1 5.0.1); uses tool `digiemu` (README: checked in digiemu (headless Session)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-05, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-05, README, README (2026-11-11), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1464,15 +1560,15 @@ A MIDI cable inside the Digitone. With MIDI LOOPBACK, a MIDI track can play a sy
 
 <details><summary>Details and change log</summary>
 
-Version: loopback 0.1, no release yet
+Version: loopback 0.2, no release yet
 
-Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.1 (unreleased)
 
 An internal MIDI cable: what the MIDI tracks send on one chosen channel goes back into the unit as if from DIN, so a MIDI track sequences and p-locks a synth track or (on the FX channel) the master effects. Names no firmware address. Checked only in digiemu with its DIN output captured; the CC path only through core_midi_receive.
 
 _Related: mod for `elekloader` (README: an elekloader mod on core-dn1 5.0.1); uses tool `digiemu` (README: checked in digiemu (headless Session)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-05, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-05, README, README (2026-11-11), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1491,15 +1587,15 @@ Hear one track alone, or drop half the mix with a key press. This mod adds solo 
 
 <details><summary>Details and change log</summary>
 
-Version: 0.1, no release yet
+Version: 0.2, no release yet
 
 Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0.1 (unreleased)
 
-Track key + FUNC solos a track among its four; four mute groups. Checked only in digiemu (with LOOPBACK and PC SOUND in the same build), not on a unit.
+Track key + FUNC solos a track among its four; four mute groups. Checked only in digiemu (with LOOPBACK and PC SOUND in the same build), not on a unit. 2026-11-04 (README, 0.2): solo is PAGE held + a track key; FUNC + a track key stays the stock mute.
 
 _Related: mod for `elekloader` (README: an elekloader mod on core-dn1 5.0.1); uses tool `digiemu` (README: checked in digiemu (headless Session)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-05, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-05, README, README (2026-11-11), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1554,7 +1650,7 @@ Three generative sequencers on the synth tracks: a Euclidean rhythm, a Turing Ma
 
 _Related: mod for `elekloader` (README: an Elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-07, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-07, README, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1573,13 +1669,15 @@ The Digitone's effects, taken further. LUSH swaps the chorus for a warmer one in
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitone mk1 / Keys OS 1.43 and 1.44
+Version: 0.2, no release yet
+
+Base OS: Digitone mk1 / Keys OS 1.43 and 1.44; core-dn1 5.0 (unreleased)
 
 More from the Digitone mk1's own send effects and master drive: LUSH, a new bucket-brigade-style chorus in place of the stock one (VIBE, DRIFT, TONE, SAT, FDBK), two LFOs that move any chorus, delay, reverb or drive parameter (free or synced), and SHORT delay times. Written without Elektron code or tables. Checked in digikit's emulator. Found by GitHub search 2026-11-07.
 
 _Related: mod for `elekloader` (README: fxsend-0.2.elemod for OS 1.43 and 1.44); uses tool `digikit` (README: checked in digikit's emulator) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-07, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-07, README, README (2026-11-11), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1646,12 +1744,12 @@ _Sources: GitHub search 2026-11-07, README, README (2026-11-11), KNOWN_ISSUES.md
 
 ### ESOTERIKA (four Digitone voices)
 
-**Extra voices and effects for the Digitone mk1 (RUIN, XTAL, VOID, CREPUS, SHRDZ), each as its own mod or all in one.**
+**Extra voices and effects for the Digitone mk1: RUIN, XTAL, VOID, CREPUS and SHRDZ, each a mod that needs the ESOTERIKA base mod.**
 
-Dark names, darker sounds. ESOTERIKA is a family of machines and effects for the Digitone mk1: RUIN, XTAL, VOID and CREPUS, joined by SHRDZ, which stutters and loops. Take them one by one or all together.
+Dark names, darker sounds. ESOTERIKA is a family of machines and effects for the Digitone mk1: RUIN, XTAL, VOID and CREPUS, joined by SHRDZ, which stutters and loops. Install the base mod, then add any of the five.
 
 - five extra machines and effects: RUIN, XTAL, VOID, CREPUS and SHRDZ (stutter and loop)
-- each as its own mod, or all in one
+- each is its own mod on top of the required ESOTERIKA base mod
 
 [repo](https://github.com/DigiAlchemydsp/ESOTERIKA)
 
@@ -1659,7 +1757,7 @@ Dark names, darker sounds. ESOTERIKA is a family of machines and effects for the
 
 Version: v1.4 (tag, 2026-12-04): ESOTERIKA 1.2, RUIN 1.2, XTAL 1.2, VOID 1.2, CREPUS 1.1 and a new SHRDZ 1.0 (stutter and loop); elekloader version seal 1.4. Before: ESOTERIKA 1.0, RUIN 1.1, XTAL 1.1, VOID 1.1, CREPUS 1.0
 
-Base OS: Digitone mk1 / Keys OS 1.44
+Base OS: Digitone mk1 / Keys OS 1.44 (elekloader core-dn1 4.0)
 
 Tests: shop: tested on hardware, stable
 
@@ -1667,7 +1765,7 @@ Four extra Digitone mk1 voices - RUIN, XTAL, VOID and CREPUS - as separate elekl
 
 _Related: mod for `elekloader` (elekloader web/catalog.json lists its .elemod files) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11), README (2026-12-05)_
+_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11), README (2026-12-05), README.md, elemods/README.md (read 2027-01-02)_
 
 </details>
 
@@ -1688,7 +1786,7 @@ What if the filter were an effect pedal? Filter-FX adds modes that talk, fold, c
 
 Version: 1.2
 
-Base OS: Digitakt mk1; Digitone mk1 / Keys
+Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: shop: both builds tested on hardware, stable
 
@@ -1696,7 +1794,7 @@ Seven filter-based effect modes per track: VOWEL, BANK, FOLD, CRUSH, RING, PHASE
 
 _Related: mod for `elekloader` (elekloader web/catalog.json lists its .elemod files) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11)_
+_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11), releases/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1742,6 +1840,8 @@ A test lab for AI agents. elkbench lets coding assistants try a mod on an emulat
 - one agent per unit at a time
 - screenshots and audio checks
 
+**Good to know:** Digitakt support has not been tried on a real unit.
+
 [repo](https://github.com/Iced-Cream/elkbench)
 
 <details><summary>Details and change log</summary>
@@ -1750,7 +1850,7 @@ One local MCP server per PC that gives AI agent sessions the same tools for test
 
 _Related: uses tool `analog-emu` (README: emulator first; sidecar-emu reaches analog-emu through it) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24)_
+_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1765,7 +1865,7 @@ A wavefolder on the master sounds like a bad idea until you hear it breathe into
 - soft limiter and output level
 - own master page with fold curve and gain-reduction graph
 
-**Good to know:** Use either GESTALT or PUMP in a build, not both.
+**Good to know:** Use either GESTALT or PUMP in a build, not both. Neither goes with Tone+FX, which takes the same master page hook.
 
 [repo](https://github.com/ClaidArremer/digitone-gestalt)
 
@@ -1781,7 +1881,7 @@ Continues PUMP for Digitone in a repo of its own: it carries PUMP's history (2.8
 
 _Related: fork of `pump-digitone` (git history: the 8 commits of digitone-pump up to 2.10 plus one of its own (GESTALT 5.2)); variant of `gestalt-digitakt` (same author, Digitone build); mod for `elekloader` (README: an elekloader mod (core-dn1 4.0 or later)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-14, README (2026-11-13), CHANGELOG.md, mod.json_
+_Sources: state/NEW.md 2026-11-14, README (2026-11-13), CHANGELOG.md, mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1796,7 +1896,7 @@ Flash once, then collect mods like cartridges. TELOS puts a small store on your 
 - safe start after a crash
 - projects remember their mods on several devices
 
-**Good to know:** Only mods made for this kind of loading work. The newest versions had not run on a unit under the TELOS name when we read them.
+**Good to know:** Only mods made for this kind of loading work. The Digitone mk1, Analog Four and Rytm ports have run on real units; the Digitakt, Digitone II, Model and Octatrack ports only in emulators.
 
 [repo](https://github.com/elekloader/telos)
 
@@ -1812,7 +1912,7 @@ An elekloader build that is flashed once and then links more mods at every boot 
 
 _Related: builds on `elekloader` (README: part of elekloader; built as an elekloader mod with core-dn1 and its +Drive boot linker) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31)_
+_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31), README.md, a4mk2/README.md (read 2027-01-02)_
 
 </details>
 
@@ -1844,7 +1944,7 @@ Mods for the Digitone mk1 on elekloader. Drum Mode turns a MIDI track into an 8-
 
 _Related: mod for `elekloader` (drum-mode/src/mod.json: needs core-dn1 5.3 and seq-events); uses tool `digiemu` (drum-mode README: tests run the firmware in digiemu); builds on `digiarp-midi` (README: a DigiArp MIDI rebuild for core 5.3, in the fork morriess/Digitone-MIDI-Arpeggiator (branch core-5.3; until 2026-11-19 the digiarp-core5 folder), builds one firmware with Drum Mode) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-16, README (2026-11-16), README and MANUAL (2026-11-17), README, digiarp-core5/README+NOTES, drum-mode README/MANUAL/design (2026-11-18), README, drum-mode/docs/debugging.md (2026-11-19), README, drum-mode README/MANUAL/design/ui (2026-11-20), README, drum-mode README/MANUAL/ui, mod.json (2026-11-23), README, docs, src/mod.json (2026-11-24), README, MANUAL, docs/ui, mod.json 0.10.6 (2026-11-25), README (2026-11-26), MANUAL, design, ui README, mod.json 0.11.0, LICENSE (2026-11-26), README, modwerk/README, base-hooks README (2026-12-01), README, src/mod.json (read 2026-12-29), README, docs/MANUAL.md, docs/debugging.md (read 2026-12-30), docs/STATUS.md, docs/CHANGELOG.md (read 2027-01-01)_
+_Sources: state/NEW.md 2026-11-16, README (2026-11-16), README and MANUAL (2026-11-17), README, digiarp-core5/README+NOTES, drum-mode README/MANUAL/design (2026-11-18), README, drum-mode/docs/debugging.md (2026-11-19), README, drum-mode README/MANUAL/design/ui (2026-11-20), README, drum-mode README/MANUAL/ui, mod.json (2026-11-23), README, docs, src/mod.json (2026-11-24), README, MANUAL, docs/ui, mod.json 0.10.6 (2026-11-25), README (2026-11-26), MANUAL, design, ui README, mod.json 0.11.0, LICENSE (2026-11-26), README, modwerk/README, base-hooks README (2026-12-01), README, src/mod.json (read 2026-12-29), README, docs/MANUAL.md, docs/debugging.md (read 2026-12-30), docs/STATUS.md, docs/CHANGELOG.md (read 2027-01-01), docs/CHANGELOG.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1859,7 +1959,7 @@ Swap the Digitone's chorus for a phaser. Each track's chorus send becomes its ph
 - feeds the delay and reverb
 - values shown in Hz, octaves and degrees
 
-**Good to know:** Runs on the author's Digitone with OS 1.44; not tried on a Digitone Keys.
+**Good to know:** Tried on one Digitone, not on a Keys. The stage count takes no p-locks and is not copied with a pattern. In older projects, turn the sweep centre up first.
 
 [repo](https://github.com/bryantysinger/digitone-phaser)
 
@@ -1873,7 +1973,7 @@ Tests: version 0.4 on the author's Digitone, OS 1.44; only one unit so far
 
 2027-01-02 (README): the chorus send is replaced by a stereo phaser (FUNC + SYN2): depth up to 3.5 octaves, speed 0.01 to 7.7 Hz, centre 80 Hz to 10 kHz, left/right offset, 1 to 12 all-pass stages and feedback; an odd stage count also rolls off the highs. Six commits by one author, who also wrote octabam modules (Tuned Comb, LOFI2, Vibrato). Found by GitHub search.
 
-_Sources: state/NEW.md 2027-01-02, README.md (read 2027-01-02)_
+_Sources: state/NEW.md 2027-01-02, README.md (read 2027-01-02), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1961,7 +2061,7 @@ A small utility mod written once against elekloader's standard events (std1) tha
 
 _Related: mod for `elekloader` (README: a mod for elekloader, built on its std1 cores) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01)_
+_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1989,7 +2089,7 @@ Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not re
 
 Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2068,7 +2168,7 @@ Slides on a sampler, scenes on a synth. Slide Trigs lets pitch and parameters gl
 
 **4** Scenes
 
-**Good to know:** Scenes needs Taktone, and Elektron Transfer leaves its data out of backups.
+**Good to know:** Scenes needs Taktone, and Elektron Transfer leaves its data out of backups. Slide Trigs cannot be built together with GLIDE.
 
 [repo](https://github.com/water-feature/elektron-mods)
 
@@ -2084,7 +2184,7 @@ Slide Trigs adds pitch and parameter slides into a sequencer step: the slide sta
 
 _Related: mod for `elekloader` (README: Elekloader mods; each needs elekloader's Digitakt core); cites `taktone` (README: both mods run on Taktone; Scenes is for Taktone only) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-16, README, slides/README, scenes/README, RELEASE.md, SHOP.md, TESTING.md (2026-12-16), taktone-scenes-1.0.1.md, BUILD.md, LICENSE-MIT (read 2026-12-19)_
+_Sources: state/NEW.md 2026-12-16, README, slides/README, scenes/README, RELEASE.md, SHOP.md, TESTING.md (2026-12-16), taktone-scenes-1.0.1.md, BUILD.md, LICENSE-MIT (read 2026-12-19), README.md, slides/mod/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -2094,11 +2194,7 @@ _Sources: state/NEW.md 2026-12-16, README, slides/README, scenes/README, RELEASE
 
 Write a song as a text file and let the original Digitone play it. The script sends notes and knob moves in real time and records each track separately. It suits people who think in code, and their AI assistants.
 
-- plays TOML songs on the Digitone as MIDI notes and CC automation
-- records the result or each track's stem over USB audio
-- parameter probe and level and brightness readout
-
-**Good to know:** Nothing is stored in the Digitone's own patterns.
+**Good to know:** Nothing is written to the Digitone's patterns, but sound settings sent to it change the selected pattern's working state. Use a scratch pattern or reload it afterwards.
 
 [repo](https://github.com/EnigmaCurry/digitone-harness)
 
@@ -2106,7 +2202,7 @@ Write a song as a text file and let the original Digitone play it. The script se
 
 2026-12-19 (README, file list): the computer is the sequencer: songs in TOML are streamed to the Digitone as MIDI notes and CC automation in real time, and nothing is written to the Digitone's patterns. It records the USB audio with PipeWire (per track as stems too), prints peak, RMS and a zero-crossing rate, and can compare one parameter at two values. The README measured the FX channel on MIDI channel 9. Python standard library only; no licence file. Created 2026-12-18. Found by GitHub search 2026-12-19. 2026-12-20 (README): new LLM-driven helpers design kits and write sequences a few bars at a time for approval by ear, and `extrapolate.py` writes new parts per track; songs can switch the Digitone to a pattern by program change (not yet confirmed on hardware: on 2026-12-18 the unit ignored program change, as PROG CH RECEIVE is off by default).
 
-_Sources: state/NEW.md 2026-12-19, README, file list (2026-12-19), README (read 2026-12-20)_
+_Sources: state/NEW.md 2026-12-19, README, file list (2026-12-19), README (read 2026-12-20), README.md (read 2027-01-02)_
 
 </details>
 

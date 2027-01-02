@@ -6,40 +6,42 @@ Data last verified: 2027-01-02
 
 | Project | Kind | Note | Version / OS | Latest tag (auto) | Last seen | Links |
 |---|---|---|---|---|---|---|
-| **elekloader** (pina (irpina)) | loader | - | drive-loader-ar2 0.24; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
+| **elekloader** (pina (irpina)) | loader | - | core-ar2 0.42; Digitakt mk1 1.53/1.54 … | voices-ar2-v0.2 | 2027-01-01 | [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/) |
 | **Modwerk (formerly Octamod)** (repeat98 (owner of the SDK repo); modules by many contributors) | loader | - | Octatrack 1.40C … | - | 2027-01-01 | [repo](https://github.com/repeat98/modwerk) · [homepage](https://modwerk.app/) |
-| **taktone** (water-feature) | mod | - | Digitakt 1.53/1.54 on Digitone mk1 hardware | - | 2027-01-01 | [repo](https://github.com/water-feature/taktone) |
-| **Digitakt Pattern Editor (JUCE)** (mk3stn3r) | editor | - | Digitakt MKI … | - | 2027-01-01 | [repo](https://github.com/mk3stn3r/digitaktEditor) |
+| **taktone** (water-feature) | mod | - | Core: Digitakt 1.53/1.54 … | - | 2027-01-01 | [repo](https://github.com/water-feature/taktone) |
+| **Digitakt Pattern Editor (JUCE)** (mk3stn3r) | editor | - | Digitakt mk1 … | - | 2027-01-01 | [repo](https://github.com/mk3stn3r/digitaktEditor) |
+| **sample-shepherd** (julesyoungberg) | tool | - | - | - | 2027-01-01 | [repo](https://github.com/julesyoungberg/sample-shepherd) |
 | **Digitakt MCP** (antown) | tool | - | hw-v0.17.0b1; Digitakt mk1 OS 1.51A | hw-v0.17.0b1 | 2026-12-30 | [repo](https://github.com/antown/digitakt-mcp) |
 | **Sidecar | Expander** (trigcondition) | mod | - | Sidecar 0.6.2; Analog Rytm MKII OS 1.74 only from 0.5.0 | v0.2.0 | 2026-12-30 | [repo](https://github.com/trigcondition/sidecar-expander) · [homepage](https://trigcondition.github.io/sidecar-expander/) |
 | **telos (elekloader OS)** (elekloader) | loader | - | 0.8; Digitakt mk1 1.53/1.54 on core 4.5 … | v0.8 | 2026-12-30 | [repo](https://github.com/elekloader/telos) |
 | **WERPSLICE for Digitakt mk1** (ClaidArremer) | mod | - | 0.4; Digitakt mk1 OS 1.54 … | - | 2026-12-28 | [repo](https://github.com/ClaidArremer/digitakt-werpslice) |
-| **VERB+ (Digitakt mk1)** (JohanStache) | mod | - | 0.30 with MUTE+ 0.6 in the builds; Digitakt mk1 OS 1.54 … | v0.30 | 2026-12-25 | [repo](https://github.com/JohanStache/verbplus-dt) |
-| **DELAY+ (Digitakt mk1)** (JohanStache) | mod | - | 0.31 with MUTE+ 0.6 in the builds; Digitakt mk1 OS 1.54 … | v0.31 | 2026-12-25 | [repo](https://github.com/JohanStache/delayplus-dt) |
-| **MUTE+ (Digitakt mk1)** (JohanStache) | mod | - | 0.7; Digitakt mk1 OS 1.54; elekloader core 4.3 or newer | v0.7 | 2026-12-25 | [repo](https://github.com/JohanStache/muteplus-dt) |
+| **VERB+ (Digitakt mk1)** (JohanStache) | mod | - | 0.30 with MUTE+ 0.7 in the builds; Digitakt mk1 OS 1.54 … | v0.30 | 2026-12-25 | [repo](https://github.com/JohanStache/verbplus-dt) |
+| **DELAY+ (Digitakt mk1)** (JohanStache) | mod | - | 0.31; Digitakt mk1 OS 1.54 … | v0.31 | 2026-12-25 | [repo](https://github.com/JohanStache/delayplus-dt) |
+| **MUTE+ (Digitakt mk1)** (JohanStache) | mod | - | 0.7; Digitakt mk1 OS 1.54 … | v0.7 | 2026-12-25 | [repo](https://github.com/JohanStache/muteplus-dt) |
 | **USB MULTI for Digitakt mk1** (ClaidArremer) | mod | - | 0.1; Digitakt mk1 OS 1.54, through elekloader | - | 2026-12-24 | [repo](https://github.com/ClaidArremer/digitakt-usbmulti) |
-| **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | - | v0.8.0; stock Digitakt II (no OS version named) | v0.8.0 | 2026-12-23 | [repo](https://github.com/sasha-ilatovskii/greipr) |
+| **Greipr (Digitakt II MIDI mediator for norns)** (sasha-ilatovskii) | tool | - | v0.8.0; stock Digitakt II | v0.8.0 | 2026-12-23 | [repo](https://github.com/sasha-ilatovskii/greipr) |
 | **elkbench (hardware tests as an MCP server)** (Iced-Cream) | tool | - | - | - | 2026-12-23 | [repo](https://github.com/Iced-Cream/elkbench) |
 | **TaktDrop** (enauj) | tool | - | v1.6.1 | v1.6.1 | 2026-12-23 | [repo](https://github.com/enauj/TaktDrop) |
-| **Digitakt Hardware Probe (dt1-probe)** (sasha-ilatovskii) | research | - | - | - | 2026-12-22 | [repo](https://github.com/sasha-ilatovskii/dt1-probe) |
+| **Digitakt Hardware Probe (dt1-probe)** (sasha-ilatovskii) | research | - | Digitakt mk1 OS 1.50 or later | - | 2026-12-22 | [repo](https://github.com/sasha-ilatovskii/dt1-probe) |
 | **Digitakt Sample Manager** (junelectric) | tool | - | 1.0.1; Digitakt II OS 1.16 and Digitakt OS 1.53 (others not tested) | - | 2026-12-20 | [repo](https://github.com/junelectric/Digitakt-Sample-Manager) |
 | **Elektron Mods (Slide Trigs, Scenes)** (water-feature) | mod | - | taktone-scenes 1.0.1; Digitakt mk1 OS 1.53/1.54 on elekloader core 4.1 or later | taktone-scenes-v1.0.1 | 2026-12-18 | [repo](https://github.com/water-feature/elektron-mods) |
-| **digitakt-dtprj (Digitakt project reader)** (miguelRivero) | tool | - | - | - | 2026-12-15 | [repo](https://github.com/miguelRivero/digitakt-project-visualizer) |
+| **digitakt-dtprj (Digitakt project reader)** (miguelRivero) | tool | - | Digitakt mk1 OS 1.54 | - | 2026-12-15 | [repo](https://github.com/miguelRivero/digitakt-project-visualizer) |
 | **digitakt-digitone-mcp** (jamiew) | tool | - | v0.6.1 | v0.6.1 | 2026-12-13 | [repo](https://github.com/jamiew/digitakt-digitone-mcp) |
 | **AMP+ (Digitakt mk1)** (JohanStache) | mod | - | v0.2; Digitakt mk1 OS 1.54; elekloader core 4.1+ | v0.2 | 2026-12-12 | [repo](https://github.com/JohanStache/amp-dt) |
 | **digitakt-to-syntakt** (karlinextra) | tool | - | Digitakt OS 1.52A and Syntakt OS 1.40A pattern dumps | - | 2026-12-12 | [repo](https://github.com/karlinextra/digitakt-to-syntakt) |
 | **Digitakt sound bank builder (digitakt_sfm)** (jenlun) | tool | - | Digitakt (mk1) OS 1.54 | - | 2026-12-12 | [repo](https://github.com/jenlun/digitakt_sfm) |
 | **Overwitch** (dagargo) | tool | - | 2.2 | 2.2 | 2026-12-11 | [repo](https://github.com/dagargo/overwitch) |
 | **LYRA (Digitakt mk1 and Digitone mk1)** (JohanStache) | mod | - | 0.5; Digitakt mk1 OS 1.53/1.54 | v0.5 | 2026-12-11 | [repo](https://github.com/JohanStache/lyra-dt) |
-| **digiemu-vst3** (Tuth) | emulator | - | Digitakt OS 1.53 or Digitone OS 1.44 | v1.0.0 | 2026-12-10 | [repo](https://github.com/Tuth/digiemu-vst3) |
+| **digiemu-vst3** (Tuth) | emulator | - | 1.0.0; Digitakt OS 1.53 or Digitone OS 1.44 | v1.0.0 | 2026-12-10 | [repo](https://github.com/Tuth/digiemu-vst3) |
 | **DIGISEQ (Digitakt)** (ClaidArremer) | mod | - | 0.13; Digitakt mk1 OS 1.54 and 1.53 (elemod files for both) | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitakt-digiseq) |
-| **DIRECT JUMP (Digitakt)** (ClaidArremer) | mod | - | Digitakt mk1 OS 1.54 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitakt-directjump) |
+| **DIRECT JUMP (Digitakt)** (ClaidArremer) | mod | - | 1.0; Digitakt mk1 OS 1.54 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitakt-directjump) |
 | **Digitakt LED colours** (ceredmeat) | mod | - | ledcolors 1.2; Digitakt MKI OS 1.54 … | v1.1.1 | 2026-12-10 | [repo](https://github.com/ceredmeat/DIGITAKT-LED-COLORS) |
 | **MASHUP (Digitakt)** (ClaidArremer) | mod | - | 0.8; Digitakt mk1 OS 1.54, elekloader core 4.1 | - | 2026-12-10 | [repo](https://github.com/ClaidArremer/digitakt-mashup) |
 | **flexmods (Digitakt elekloader mods)** (ceredmeat) | mod | - | flexmods 1.5.4; Digitakt MKI OS 1.54 | v1.5.4 | 2026-12-09 | [repo](https://github.com/ceredmeat/FLEXMODS) |
 | **PLAY+ ULTRA (Digitakt mk1)** (sumuglitch (Sumusoid), from JohanStache's PLAY+) | mod | - | 1.1.0 ECO ART; Digitakt mk1 OS 1.54 with elekloader core and machine-pages | playplus-ultra-v1.1.0 | 2026-12-08 | [repo](https://github.com/sumuglitch/playplus-ultra) |
 | **trigwire (remote control over USB MIDI)** (vkorf) | tool | - | v0.2.0; stock OS … | v0.2.0 | 2026-12-08 | [repo](https://github.com/vkorf/trigwire) |
 | **Digitakt MK1 QoL** (sumuglitch) | mod | - | v1.5.0; Digitakt mk1 OS 1.54 with elekloader core 4.5 … | v1.5.0 | 2026-12-06 | [repo](https://github.com/sumuglitch/digitakt-mk1-qol) |
+| **sidecar-emu (Sidecar emulator)** (Iced-Cream) | emulator | - | - | - | 2026-11-30 | [repo](https://github.com/Sidecar-Expander/sidecar-emu) |
 | **MIDI MONITOR (elekloader std-showcase)** (elekloader (irpina)) | mod | - | 0.1; Digitakt mk1 1.53/1.54 … | - | 2026-11-30 | [repo](https://github.com/elekloader/std-showcase) |
 | **PUMP (Digitakt)** (ClaidArremer) | mod | - | 1.4; Digitakt mk1 OS 1.54 | - | 2026-11-27 | [repo](https://github.com/ClaidArremer/digitakt-pump) |
 | **GESTALT (Digitakt)** (ClaidArremer) | mod | - | 1.0; Digitakt mk1 OS 1.53/1.54, elekloader core 4.1 | - | 2026-11-27 | [repo](https://github.com/ClaidArremer/digitakt-gestalt) |
@@ -60,51 +62,51 @@ Data last verified: 2027-01-02
 | **Tone+FX** (DigiAlchemydsp) | mod | - | v4.3b; Digitone mk1 + Keys OS 1.44 | v4.3b | 2026-11-14 | [repo](https://github.com/DigiAlchemydsp/Tone-FX) |
 | **GLIDE (Digitakt)** (ClaidArremer) | mod | - | 0.4; Digitakt mk1 OS 1.53 and 1.54 | - | 2026-11-14 | [repo](https://github.com/ClaidArremer/digitakt-glide) |
 | **elkflash** (Iced-Cream) | tool | - | 0.7.0 | - | 2026-11-13 | [repo](https://github.com/Iced-Cream/elkflash) |
-| **Sidecar (Digitakt mod)** (trigcondition) | mod | - | Digitakt mk1 | - | 2026-11-10 | [repo](https://github.com/trigcondition/sidecar-digitakt) |
+| **Sidecar (Digitakt mod)** (trigcondition) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-11-10 | [repo](https://github.com/trigcondition/sidecar-digitakt) |
 | **Flex+ (FlexBus machine)** (DigiAlchemydsp) | mod | - | 1.1; Digitone mk1 / Keys OS 1.44 | v1.1 | 2026-11-10 | [repo](https://github.com/DigiAlchemydsp/Flex-Plus) |
-| **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1; Digitone mk1 / Keys | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
-| **MIDI Expression for the Digitakt (Digi-Expression)** (tekomelu) | mod | - | 0.13.0-experimental; Digitakt MKI OS 1.54 | - | 2026-11-05 | [repo](https://github.com/tekomelu/Digi-Expression) |
+| **Filter-FX (seven filter effects)** (DigiAlchemydsp) | mod | - | 1.2; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.2 | 2026-11-08 | [repo](https://github.com/DigiAlchemydsp/Filter-FX) |
+| **MIDI Expression for the Digitakt (Digi-Expression)** (tekomelu) | mod | - | 0.13.0-experimental; Digitakt MKI OS 1.54 | - | 2026-11-07 | [repo](https://github.com/tekomelu/Digi-Expression) |
+| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-11-05 | [repo](https://github.com/elekloader/digiemu) |
 | **Filter+ (13 filter types)** (DigiAlchemydsp) | mod | - | 1.0; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.0 | 2026-11-02 | [repo](https://github.com/DigiAlchemydsp/FILTER-PLUS) |
-| **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42 | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
+| **analog-emu (rytm-emu)** (trigcondition) | emulator | - | Rytm MKII 1.73 and 1.74 … | - | 2026-11-01 | [repo](https://github.com/trigcondition/analog-emu) |
 | **SAY IT** (DigiAlchemydsp (formerly x2k77m1)) | mod | - | v1.0b; Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54 | v1.0b | 2026-10-31 | [repo](https://github.com/DigiAlchemydsp/sayit) |
 | **Digitakt integrated sidecar** (soejrd) | research | - | Digitakt mk1 OS 1.54 | - | 2026-10-30 | [repo](https://github.com/soejrd/digitakt-sidecar) |
 | **Elektron-Screen-Tool** (Fadedlimes) | tool | - | - | - | 2026-10-30 | [repo](https://github.com/Fadedlimes/elektron-screen-tool) |
 | **x0x (808/909 kick machines)** (simonjohansson) | mod | - | Digitakt mk1 1.54 … | - | 2026-10-29 | [repo](https://github.com/simonjohansson/x0x) |
 | **digistring** (Alez22) | mod | - | v0.8.0; Digitakt mk1 OS 1.53 and 1.54 | v0.8.0 | 2026-10-29 | [repo](https://github.com/Alez22/digistring) |
 | **digitakt-mods** (hillzeealex) | mod | - | Digitakt mk1 1.53/1.54, Digitakt II 1.17 | v1.0 | 2026-10-29 | [repo](https://github.com/hillzeealex/digitakt-mods) |
-| **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
+| **Vampire Manga OS** (karlalex732-dotcom) | mod | - | Beta 0.1; Digitakt mk1 OS 1.54; Digitone mk1 OS 1.44 | VM09 | 2026-10-28 | [repo](https://github.com/karlalex732-dotcom/VAMPIRE-MANGA-OS-for-Elektron-Digitakt-OG-and-Digitone-OG) |
 | **DIGISNAKE (Digitakt)** (ClaidArremer) | mod | repo unreachable | Digitakt mk1 | - | 2026-10-27 | [repo](https://github.com/ClaidArremer/digitakt-digisnake) |
-| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) |
+| **Digisophie / Sophie for Digitakt** (Soejrd) | mod | - | v1.2.0; Digitakt mk1 OS 1.53 and 1.54 … | v1.2.0 | 2026-10-26 | [repo](https://github.com/soejrd/digisophie) |
 | **DigiFilter** (DigiAlchemydsp) | mod | - | v1.3; Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44 | v1.3 | 2026-10-24 | [repo](https://github.com/DigiAlchemydsp/DigiFilter) |
-| **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) |
-| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
+| **DigiPools** (hotpatchaudio (was freeze157-prog)) | mod | - | 1.0; Digitakt mk1 OS 1.54 | - | 2026-10-24 | [repo](https://github.com/hotpatchaudio/digipools) |
+| **OB-1 (elektrob-1)** (simonjohansson) | mod | - | 0.6; Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44 | ob1-v0.6 | 2026-10-24 | [repo](https://github.com/simonjohansson/elektrob-1) |
 | **ModelDigi (Model D oscillators)** (simonjohansson) | mod | - | Digitakt mk1 OS 1.54 (FAST AUDIO on) | modeldigi-v0.1 | 2026-10-23 | [repo](https://github.com/simonjohansson/ModelDigi) |
 | **digislicer** (pina (irpina)) | mod | - | 2.5; Digitakt mk1 OS 1.53 and 1.54 | v2.5 | 2026-10-20 | [repo](https://github.com/irpina/digislicer) |
-| **diginular** (Horhik) | mod | - | Digitakt mk1 OS 1.54 | v0.10.0 | 2026-10-20 | [repo](https://github.com/Horhik/diginular) |
+| **diginular** (Horhik) | mod | - | 0.10.0; Digitakt mk1 OS 1.54 | v0.10.0 | 2026-10-20 | [repo](https://github.com/Horhik/diginular) |
 | **digiscreen** (irpina) | tool | - | - | - | 2026-10-19 | [repo](https://github.com/irpina/digiscreen) |
-| **reslicer** (tonyrewin) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-19 | [repo](https://github.com/tonyrewin/reslicer-digitakt) |
+| **reslicer** (tonyrewin) | mod | - | 1.0; Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-19 | [repo](https://github.com/tonyrewin/reslicer-digitakt) |
 | **Request: additional sequencer pages for DN1/DT1** (ChopChop) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-78-additional-sequencerpages-for-dn1-dt1) |
 | **Request: DT MIDI retrigger** (TGN) | request | request, no project yet | - | - | 2026-10-18 | [forum](https://elektronmods.com/thread-82-dt-midi-retrigger) |
-| **TRIG pages** (digitaktplus) | mod | - | Digitakt mk1 OS 1.53 | - | 2026-10-17 | [repo](https://github.com/digitaktplus/trig-pages) |
-| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) |
+| **digi1_mods** (gdeo607) | mod | - | Digi Mono 0.24; Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-18 | [repo](https://github.com/gdeo607/digi1_mods) |
+| **TRIG pages** (digitaktplus) | mod | - | 0.1; Digitakt mk1 OS 1.53 | - | 2026-10-17 | [repo](https://github.com/digitaktplus/trig-pages) |
+| **takt1ccname (MIDI CC naming)** (vegadw) | mod | - | 1.0; Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/triode-the-andrewsarchus/takt1ccname) |
 | **digirequests (Digitakt request mods)** (sumedho) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | 2026-10-16 | [repo](https://github.com/sumedho/digirequests) |
 | **DT OG++** (videomusik) | mod | - | 0.2.5; Digitakt mk1 OS 1.54 (developed); OS 1.52A on hold | 0.2.5 | 2026-10-16 | [repo](https://github.com/videomusik/dt_og_plus_plus) |
-| **digihealth** (pina (irpina)) | mod | - | v1.1.1; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
+| **digihealth** (pina (irpina)) | mod | - | 1.2; Digitakt mk1 OS 1.53 and 1.54 … | v1.1.1 | 2026-10-14 | [repo](https://github.com/elekloader/digihealth) |
 | **Digineighbor (NEIGHBOR machine)** (pina (irpina)) | mod | - | 0.7; Digitakt mk1 1.53, 1.54 | v0.6 | 2026-10-09 | [repo](https://github.com/irpina/digineighbor) |
 | **elk-herd** (mzero) | tool | - | 3.3.7 | - | 2026-10-09 | [repo](https://github.com/mzero/elk-herd) · [homepage](https://electric.kitchen/crunch/elk-herd/) |
 | **Digidrum** (soejrd) | mod | repo unreachable | v0.4.1-alpha.1; Digitakt mk1 OS 1.53 | - | 2026-10-06 | [repo](https://github.com/soejrd/digidrum) |
-| **digiemu** (pina (irpina)) | emulator | - | v0.4.1; your own OS files: Digitakt 1.53 … | v0.4.1 | 2026-10-05 | [repo](https://github.com/elekloader/digiemu) |
 | **elektron-firmware-tool** (mischa85) | tool | - | any (generic .syx unpack/repack with checksum verification) | - | 2026-10-03 | [repo](https://github.com/mischa85/elektron-firmware-tool) |
 | **rouletrro (Digitakt MK1 emulator in Rust)** (Ondrysak) | emulator | - | Digitakt OS 1.53 only | - | 2026-10-01 | [repo](https://github.com/Ondrysak/rouletrro) |
 | **DigiSplash** (DigiAlchemydsp) | mod | - | v1.1; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.2 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiSplash) |
 | **DigiCandy** (DigiAlchemydsp) | mod | - | v1.0; Digitakt mk1 OS 1.53; Digitone mk1 + Keys OS 1.43 | v1.0 | 2026-09-30 | [repo](https://github.com/DigiAlchemydsp/DigiCandy) |
 | **Digi Battery** (JGuzak) | research | - | - | - | 2026-08-21 | [repo](https://github.com/JGuzak/digi_battery) |
-| **digitakt-reorder** (daguilarc) | tool | - | - | - | 2026-08-19 | [repo](https://github.com/daguilarc/digitakt_reorder) |
+| **digitakt-reorder** (daguilarc) | tool | - | Digitakt mk1 OS 1.52A | - | 2026-08-19 | [repo](https://github.com/daguilarc/digitakt_reorder) |
 | **ElekPrep (elektron-sample-prep)** (luizvarela) | tool | - | - | - | 2026-02-27 | [repo](https://github.com/luizvarela/elektron-sample-prep) · [homepage](https://luizvarela.github.io/elektron-sample-prep/) |
 | **dtdump** (droelfdroelf) | tool | repo archived | - | - | 2024-09-20 | [repo](https://github.com/droelfdroelf/dtdump) |
 | **Elektron Firmware Download List** (elektronmods forum) | resource | - | - | - | - | [forum](https://elektronmods.com/thread-27-elektron-firmware-download-list) |
-| **digi1_mods** (gdeo607) | mod | - | Digitakt mk1 OS 1.53 and 1.54 | - | - | [repo](https://github.com/gdeo607/digi1_mods) |
-| **digigrain** (lucykowal) | mod | - | Digitakt mk1 OS 1.53 | - | - | [repo](https://github.com/lucykowal/digigrain) |
+| **digigrain** (lucykowal) | mod | - | 0.0.3; Digitakt mk1 OS 1.53 | - | - | [repo](https://github.com/lucykowal/digigrain) |
 | **digirta** (Alez22) | mod | - | 0.3.0; Digitakt mk1 OS 1.53 only | - | - | [repo](https://github.com/Alez22/digirta) |
 | **screendump** (jakobbak) | tool | - | no firmware change needed; Digitakt only (--instrument dt) | - | - | [repo](https://github.com/jakobbak/screendump) |
 | **Elektroid** (dagargo) | tool | - | 3.4 | 3.4 | - | [repo](https://github.com/dagargo/elektroid) |
@@ -124,13 +126,13 @@ Think of it as a shop for your Elektron box. You pick the mods you like, hand ov
 - everything is built locally from your own OS file
 - installs like a normal OS update
 
-**Good to know:** Digitakt II, Digitone II and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
+**Good to know:** Digitakt II, Digitone II, Analog Four MKII and Rytm MKI support is still marked experimental. Some mods exclude each other; the builder tells you.
 
 [repo](https://github.com/elekloader/elekloader) · [homepage](https://elekloader.github.io/elekloader/)
 
 <details><summary>Details and change log</summary>
 
-Version: drive-loader-ar2 0.24 (main, 2026-12-22): +Drive mods can bring machines into hidden slots the flashed build leaves, kept in /mods/.store; fields placed only on request (smpl-machines 0.8 keeps a tempo per sample slot this way). Before: core-ar2 0.38 and 0.39 (main, 2026-12-21): a pattern saved before a mod used core storage is handed to the mod after a project load, with its stock p-locks movable to other knobs; TEST-slot machines with knobs in public order, their own value texts and CCs and NRPNs as flashed machines; a per-track trig veto (core_trig_veto) that keeps a voice free while MIDI out still plays. Before: core-ar2 0.37 (main, 2026-12-19): mods may add rows to stock's menus, and new events for kit save and reload, slot paste, rename and delete, SRC machine changes, live-record trigs, trig velocity, the per-block parameter pass and the analog voices' control frame; smpl-machines 0.7 follows machine changes through ev_machine_set. Before: core-ar2 0.36 and smpl-machines 0.6 (tags, 2026-12-18): extension fields take writes again once a Drive Loader lifts the guard after a load that the core guarded; core-a4mk2 does the same and writes fields through to the stored copy, so a power cycle without a save keeps them. Before: drive-loader-ar2 0.21 and drive-loader-a4mk2 0.9 (2026-12-17): the Rytm loader's files move from the +Drive's sample file system into a store of its own in raw eMMC sectors (STORE.md); neither loader registers a Data router /mods any more, so TELOS's SysEx (with READ) is the only way in, and `elekloader mods` uses it. Before: core-ar2 0.35 (2026-12-16): a mod can hold a factor on the level at which the Rytm mixes the host's USB MAIN return; drive-loader-ar2 0.20 and drive-loader-a4mk2 0.8 give +Drive mods ids from id pools (docs/DRIVE-POOLS.md). Before: core-ar2 0.34 (2026-12-15): sample services (a per-track start and end frame in place of STA and END, slot events, writing audio to /recorded, rows for the sound setup menu, marks on the SMPL waveform), a lock-room check, whole-track edits with two notices, a hook at the euclidean freeze, knob pushes and stock's text prompt; smpl-machines 0.5 can leave stock's sample layer playing and steer it, and groups its machine list; core-a4mk2 0.16 lets a mod hold the USB input gain step. Before: core-ar2 0.32 (2026-12-14): keys held back while one of stock's wait popups covers a background job; +Drive loaders place a field's offset as a flashed build does (docs/DRIVE-OFFSETS.md; drive-loader-a4mk2 0.7). Before: core-ar2 0.31 (2026-12-13): routing holds (a mod can keep tracks out of the main mix and the FX send, with a bypass word) and the last block an Overbridge host sent audio; 0.30: sample-scope fields and extension records kept with the +Drive sound library; core-a4mk2 0.15 and drive-loader-a4mk2 0.6: cold blobs on the A4. Before: core-a4mk2 0.14 and drive-loader-a4mk2 0.5 (2026-12-12): extension storage on the Analog Four MKII with perf and step scopes; FORMAT +DRIVE no longer empties the mods store (TELOS FORMAT does); docs/DRIVE-BYTES.md documents the .store formats 1-7 and the build descriptor. Before: core-ar2 0.29 (2026-12-11): cold blobs, mod data kept only on the Rytm's eMMC in an area per project slot, saved as an overlay. Before: core-ar2 0.28 (2026-12-10): a mod field that does not fit its item's spare bits goes to an extension record on raw eMMC beside the project's slot (up to 2 MiB a slot), with per-step, per-scene and per-performance scopes. Before: tags machine-pages-v1.12 and settings-ot-v0.2 (2026-12-06): machine-pages 1.12 exports mp_rescan_hook, which TELOS calls after its link so machine mods from the store get their own page; drive-loader-ar2 0.16 pushes only the used area's cache lines by address; the web page filters mods with one field (words, device and category chips). Before: main 2026-12-04/05 (untagged): core-a4mk2 0.13 (USB detach before a restart) and drive-loader-a4mk2 0.4 (cache push by line address). Before: v0.12.1 (tag, 2026-12-03): every released core rebuilt with GCC 15's late-combine pass off, plus core-a4mk2 0.12; CORES.md: DT1 4.5, core-dn1 5.5, core-dt2 1.2, core-dn2 0.5 (experimental), core-ar2 0.24, core-a4mk2 0.12, core-ot 0.42, core-mc 0.4, core-ms 0.4; on main at the tag drive-loader-a4mk2 0.3 and drive-loader-ar2 0.15. Before: v0.12.0 (tag, 2026-12-02): the same cores with core-a4mk2 0.11. Before: v0.11.0 (tag 2026-11-17): ships DT1 core 4.4, DN1 5.4, DT2 1.0, DN2 0.4 (experimental), AR2 0.13, A4 core-a4mk2 0.9, OT 0.42, MC 0.3, MS 0.1. On main at the tag: drive-loader-ar2 0.6 and the new drive-loader-a4mk2 0.1. Before: v0.10.0 (tag 2026-11-09): ships each device's newest core (DT1 4.1, DN1 5.2.1, DT2 1.0, DN2 0.3, AR2 0.11, A4 0.5, OT 0.8, MC 0.3, MS 0.1). main since: DT1 core 4.2/4.3 and DN1 5.3 (live-note and MIDI CC events), core-dn2 0.4 (MIDI CC event, DSP post words), core-ar2 0.12 (spare table entries for +Drive mods), SDK mono machines and MIDI CCs, DT2 sharc_raw (raw section-7 loads and relocatable DSP objects); 2026-11-11 the Analog Rytm MKII Drive Loader (drive-loader-ar2 0.4: mods linked from the +Drive at boot, a MODS page, the web page's +Drive view over Web MIDI) and core-a4 renamed core-a4mk2; 2026-11-13 (main): Analog Rytm MKI 1.74 (ELE2 files, experimental, whole builds only, no core yet), core-ot 0.40 (Octatrack events and tables 0.9-0.40) and seqrows-ot 0.1; 2026-11-15 (main): DT1 core 4.4 (exports the AMP envelope as fw_amp_level and names the old fw_amp_env fw_filter_env), core-a4mk2 0.7 with the std1 standard-event ABI, and six Analog Four MKII check mods (frame, modset, std, std-midi, ui, voice); 2026-11-15 (main): core-dn1 5.4 for the TELOS +Drive loader (core_param_install, core_stock_info, core_tasks; no new patch site) and build descriptor ABI 1.2 with a stock shadow of every range the flashed build writes; 2026-11-16 (main): core-ot 0.42, settings-ot 0.2, dspload-ot 0.2 and the Octatrack TELOS engine, core-a4mk2 0.8; 2026-11-19 (main, 70d11c8): core-dt2 1.1/1.2 and core-dn2 0.5 (what TELOS needs on the Digitakt II and Digitone II), core-ar2 0.14-0.16, drive-loader-ar2 0.9, core-a4mk2 0.10, new smpl-machines and smpl-knob-c (Rytm MKII); main after 2026-11-19: core-ar2 0.17 (std1 standard events on the Rytm, knob flags) and 0.18 (restart calls), drive-loader-ar2 0.10/0.11 (needs core-ar2 0.18; saved-data mark and APPLY & RESTART as on the A4), drive-loader-a4mk2 on core-a4mk2 0.10
+Version: core-ar2 0.42 (main, 2027-01-01): cheaper parameter reads and trigs. Main also has drive-loader-ar2 0.30, drive-loader-a4mk2 0.16, core-a4mk2 0.18 and smpl-machines 0.9 (2026-12-30): returned pointers reach mods built with either gcc, the Drive Loader update from older versions is fixed, and mod data carries over between built-in and +Drive loading. Newest release listed in docs/CORES.md: v0.12.1.
 
 Base OS: Digitakt mk1 1.53/1.54; Digitone mk1 + Keys 1.43/1.44; Digitakt II 1.17 (experimental); Digitone II 1.12 (experimental); Octatrack MKI/MKII 1.40C; Model:Cycles/Samples 1.13; Analog Rytm MKII 1.74; Analog Rytm MKI 1.74 (experimental: whole builds, no core yet); Analog Four MKII 1.56 (core-a4mk2 0.12 released in v0.12.1). Analog Heat: not listed
 
@@ -142,7 +144,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument.org and the repo (
 
 _Related: vendors `modwerk` (mods/sendbus-ar2, voices-ar2 and amp-ar2 READMEs: Modwerk Rytm base code on core-ar2 (2026-12-01)); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30)_
+_Sources: forum thread 30, GitHub release v0.4.0, gearnews, dubspot, DEVICES.md, ADAPTING.md, seqrows-ot README (2026-11-13), README, FORMAT, SDK, CORES, core and a4mk2 example READMEs (2026-11-15), docs/CORES.md, DRIVE.md, FORMAT.md, core-dn1 README (2026-11-16), docs/ADAPTING.md, FORMAT.md, dspload-ot, settings-ot, core-ot, core-a4mk2 READMEs (2026-11-17), v0.11.0, docs/DRIVE.md, CORES.md, FORMAT.md, ADAPTING.md, drive-loader-a4mk2 and drive-loader-ar2 READMEs, PAGE.md, STAGE.md, A4 MKII example READMEs (2026-11-18), docs/ADAPTING.md, CORES.md, DRIVE.md, FORMAT.md, core-ar2 README and SKIPS.md, core-dt2, core-dn2, core-a4mk2, smpl-machines, smpl-knob-c and example READMEs (2026-11-20), AGENTS.md, ADAPTING, CORES, DRIVE, core-ar2 README, drive-loader-ar2/-a4mk2 README and PAGE.md, *-check-ar2 READMEs (2026-11-22), docs/DRIVE.md, drive-loader-ar2 and -a4mk2 README/PAGE, core-ar2 and core-a4mk2 READMEs (2026-11-24), docs/ADAPTING.md, CORES.md, DEVICES.md, FORMAT.md, examples/adopt-check-ar2 (2026-11-25), docs/ADAPTING.md, DRIVE.md, core-ar2 README and SKIPS.md, examples/drive-machine-check-ar2 (2026-11-26), docs/ADAPTING.md (2026-11-27), README, docs/TELOS.md, CORES, FORMAT, sendbus-ar2, voices-ar2, amp-ar2 READMEs (2026-12-02), CORES, DRIVE, drive-loader-ar2 LIBRARY/PROJECTS/TELOS (2026-12-03), v0.12.0/v0.12.1 commits, AGENTS, docs ADAPTING, CORES, DRIVE, RELEASING, core-a4mk2 README, drive-loader-a4mk2 README, PAGE, LIBRARY, PROJECTS, TELOS (2026-12-03; read 2026-12-04), AGENTS.md, docs/TELOS.md, docs/WEB.md (2026-12-05), docs/WEB.md, drive-loader-a4mk2 README, commit messages #469-#477 (2026-12-06), tags machine-pages-v1.12, settings-ot-v0.2; docs/WEB.md, drive-loader-ar2 and machine-pages READMEs (2026-12-06; read 2026-12-07), docs/WEB.md, AGENTS.md (2026-12-07; read 2026-12-08), README, install and licence (2026-12-09), docs/ADAPTING.md (Extension storage), CORES.md, FORMAT.md, core-ar2 README, examples stepx-check-ar2 and store-check-ar2 (2026-12-10; read 2026-12-11), docs/ADAPTING.md (Cold blobs), CORES.md, FORMAT.md, WEB.md (core-ar2 0.29, 2026-12-11; read 2026-12-12), docs/DRIVE-BYTES.md, ADAPTING.md, DRIVE.md, mods/core-a4mk2 and drive-loader-a4mk2 READMEs (2026-12-12; read 2026-12-13), mods/*/mod.json and READMEs for the own_mods list (read 2026-12-13 at 88c7f46), docs/ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md, FORMAT.md, examples/route-hold-check-ar2 (2026-12-13; read 2026-12-14), docs/DRIVE-OFFSETS.md, ADAPTING.md, CORES.md, DRIVE.md, DRIVE-BYTES.md (2026-12-14; read 2026-12-15), docs/ADAPTING.md, CORES.md, mods/core-ar2 README and SKIPS.md, mods/smpl-machines README, examples groups-check-ar2, prompt-check-ar2, stockplay-check-ar2, usb-gain-check-a4mk2 (read 2026-12-16), docs/ADAPTING.md (core-ar2 0.35), DRIVE-POOLS.md, DRIVE-BYTES.md, FORMAT.md, drive-loader READMEs, examples/usb-mix-check-ar2 (read 2026-12-17), mods/drive-loader-ar2/STORE.md, docs/DRIVE.md, docs/TELOS.md, drive-loader-ar2 and drive-loader-a4mk2 READMEs (read 2026-12-18), docs/CORES.md, docs/TESTS.md, mods/core-a4mk2/README.md (core-ar2 0.36; read 2026-12-19), docs/ADAPTING.md (core-ar2 0.37), examples/menu-rows-check-ar2/README.md, mods/smpl-machines/README.md (read 2026-12-20), docs/ADAPTING.md, docs/CORES.md, mods/core-ar2 and voices-ar2 READMEs (core-ar2 0.38/0.39; read 2026-12-22), docs/DRIVE-MACHINES.md, ADAPTING.md, DRIVE-BYTES.md, FORMAT.md, smpl-machines README (read 2026-12-23), docs/DRIVE-CARRY.md, tags (read 2026-12-30), README.md, mods/core/pointers.h (read 2027-01-02)_
 
 </details>
 
@@ -194,7 +196,7 @@ Base OS: any (generic .syx unpack/repack with checksum verification)
 
 C, MIT licence. Unpacks Elektron .syx firmware and repacks it as a valid file. Lists Analog Heat MKI, MKII and +FX among supported devices - currently the only Analog Heat-relevant tool we found. Forum listing: 113 stars, repo created 2026-07-22, "last commit 1 month ago" at the time of listing.
 
-_Sources: forum mod list (mods.php?id=7), forum thread 8_
+_Sources: forum mod list (mods.php?id=7), forum thread 8, README.md (read 2027-01-02)_
 
 </details>
 
@@ -214,7 +216,7 @@ Your mk1 Digitakt or Digitone as a plugin. It loads the real firmware you supply
 
 <details><summary>Details and change log</summary>
 
-Version: first commit (2026-12-10), no release
+Version: 1.0.0 (2026-12-10, single commit)
 
 Base OS: Digitakt OS 1.53 or Digitone OS 1.44 (.syx from Elektron, not included)
 
@@ -224,7 +226,7 @@ Tests: README states no test results; it emulates the firmware and touches no un
 
 _Related: port of `digiemu` (README: a native C++ port of digiemu by elekloader) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
+_Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10), vst3/CMakeLists.txt (read 2027-01-02)_
 
 </details>
 
@@ -235,8 +237,11 @@ _Sources: state/NEW.md 2026-12-10, README, THIRD-PARTY, file list (2026-12-10)_
 Try a mod before it goes anywhere near your hardware. digiemu runs the real operating system of the mk1 Digi boxes and the Model:Cycles and Model:Samples on your computer, screen and buttons included. It is where most elekloader mods take their first steps.
 
 - runs your own OS file, stock or modded
+- checks a custom build before you flash it
 - Windows and Apple silicon Macs
 - Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples
+
+**Good to know:** Bring your own OS file. The Windows app is unsigned, and playing a firmware in the Mac app has not been tried on a Mac yet.
 
 [repo](https://github.com/elekloader/digiemu)
 
@@ -246,13 +251,13 @@ Version: v0.4.1 (2026-10-09)
 
 Base OS: your own OS files: Digitakt 1.53, Digitone 1.43 or 1.44, Model:Cycles 1.13, Model:Samples 1.13 (README)
 
-2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue.
+2026-11-10: moved from irpina/digiemu to the elekloader organisation (same history; the old URL redirects). Emulator for testing mods without hardware. GitHub description also lists Model:Cycles and Model:Samples. A Mac release is mentioned in the thread but no link was given. A user reported an audio issue. 2027-01-02 (README): a signed and notarized Apple silicon app is on the Releases page; the old note about a Mac release without a link is out of date.
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v0.4.1 (2026-10-09); elektronmods: Windows and Apple silicon; covers Digitakt, Digitone (mk1), Model:Cycles, Model:Samples._
 
 _Related: cites `elektron-firmware-tool` (README: container-format knowledge comes from elektron-firmware-tool); builds on `digikit` (README: digiemu is derived from m-dwyer/digikit at an upstream commit); cites `dt2-firmware-research` (README: some architecture facts come from lalzart/digitakt-ii-firmware-research-public) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 20, README (2026-12-21)_
+_Sources: forum thread 20, README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -275,7 +280,7 @@ Version: 0.7 (commit 2026-10-09; latest tagged release v0.6, 2026-10-02)
 
 Base OS: Digitakt mk1 1.53, 1.54
 
-Tests: README: the routing has run on a unit (OS 1.54); other parts only in the emulator (read 2026-11-11)
+Tests: README: the routing and 0.7 (beside other machine mods on core 3.0) have run on a unit, OS 1.54; TUNE, GAIN, LEV, the trimmed page and the core 2.1 slots (0.6) are listed as emulator-only
 
 Users ask for a Digitone version. Installed via elekloader. Modwerk offered it in its module library until 2026-11-27, when Modwerk withdrew it (its changelog; saved sets that name it still open).
 
@@ -283,15 +288,15 @@ _Latest seen (2026-10-31, secondary directories): altstrument: 0.7 needs the cor
 
 _Related: mod for `elekloader` (catalogue notes: "installed via elekloader"); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 21, elekloader release v0.4.0, README (2026-11-11)_
+_Sources: forum thread 21, elekloader release v0.4.0, README (2026-11-11), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
 ### Digisophie / Sophie for Digitakt
 
-**SOPHIE, a metallic percussion machine for the Digitakt mk1 with four models: FUSE, BOOM, PIPE and SHARD.**
+**SOPHIE, a metallic percussion machine for the Digitakt mk1 and Digitone mk1 with four models: FUSE, BOOM, PIPE and SHARD.**
 
-Hard, shiny, rubbery percussion in the spirit of its namesake. SOPHIE is a synth machine for the Digitakt mk1 that needs no samples at all: choose one of four models and bend it with wavefolder, feedback and pitch sweep. It is adapted from the "Sophie" module for the Schwung platform.
+Hard, shiny, rubbery percussion in the spirit of its namesake. SOPHIE is a synth machine for the Digitakt mk1, with a port to the Digitone mk1, that needs no samples at all: choose one of four models and bend it with wavefolder, feedback and pitch sweep. It is adapted from the "Sophie" module for the Schwung platform.
 
 - four models: FUSE, BOOM, PIPE and SHARD
 - wavefolder, metal, feedback, sweep and colour controls
@@ -299,13 +304,15 @@ Hard, shiny, rubbery percussion in the spirit of its namesake. SOPHIE is a synth
 
 **4** Models
 
+**Good to know:** It needs elekloader's core and machine-pages mods. One voice runs without digihealth's FAST AUDIO, two are practical with it.
+
 [repo](https://github.com/soejrd/digisophie)
 
 <details><summary>Details and change log</summary>
 
 Version: v1.2.0 (2026-10-26)
 
-Base OS: Digitakt mk1 OS 1.53 and 1.54
+Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 + Keys OS 1.43 and 1.44 (port)
 
 Tests: 1.1.13 on a Digitakt mk1 by the author
 
@@ -315,7 +322,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: four models FUSE,
 
 _Related: mod for `elekloader` (catalogue notes: "needs elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21)_
+_Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21), THIRD_PARTY.md, digisophie-dn/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -329,11 +336,13 @@ _Sources: synthtopia, gearnews, README (2026-11-11), README (2026-12-21)_
 - also in pop-ups and as LFO destinations
 - saved with the kit
 
-**Good to know:** You choose the word list when you build the mod. An early report said names were lost after a restart; we have not seen a fix confirmed.
+**Good to know:** You choose the word list when you build the mod. The author's emulator tests cover names surviving a restart; no test on a unit is stated.
 
 [repo](https://github.com/triode-the-andrewsarchus/takt1ccname)
 
 <details><summary>Details and change log</summary>
+
+Version: 1.0
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54
 
@@ -343,7 +352,7 @@ Author says it is "done and as good as it's going to get" (2026-10-15). Uses a c
 
 _Related: mod for `elekloader` (README: built as an elekloader linkable mod); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 66, README (2026-11-11), README (2026-12-21)_
+_Sources: forum thread 66, README (2026-11-11), README (2026-12-21), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -371,7 +380,7 @@ Module collection suggested in the CC-naming thread. Its cc-names module reporte
 
 _Related: mod for `elekloader` (README: each mod is an Elekloader format-2 module); mod for `modwerk` (README: each folder is laid out for Modwerk's source builder) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: forum thread 66, README (2026-11-11), README (2026-12-21)_
+_Sources: forum thread 66, README (2026-11-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -397,7 +406,7 @@ Tests: physical qualification in progress (issue 94)
 
 808 and 909 kick machines (MODEL 0 = 808, 127 = 909; TNTUN, DECAY, ATTK) that use the device's own sequencer, filters, AMP and effects, built from the user's stock OS for each device. On the Digitone II a new kick fades the previous one on the same track over about 2.7 ms. Physical qualification on Digitakt and Digitone is in progress (issue 94). docs/dn2-remote-control.md drives a DN2 1.12 remotely through a DigiHealth helper (remote keys, screen frames, ColdFire and DSP peek). Licence file not found in the clone. Found by GitHub code search 2026-11-03.
 
-_Sources: GitHub code search 2026-11-03, README, docs/dn2-remote-control.md, README (2026-11-11)_
+_Sources: GitHub code search 2026-11-03, README, docs/dn2-remote-control.md, README (2026-11-11), machines/digitone2/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -453,10 +462,11 @@ _Sources: forum overview_
 
 **STRING, a Karplus-Strong plucked and bowed string machine for the Digitakt mk1.**
 
-Plucked and bowed strings from a sampler that holds no string samples. STRING models a vibrating string on the Digitakt mk1: choose pluck or bow, then set stiffness, position and decay. A lighter variant leaves room for more tracks.
+Plucked and bowed strings from a sampler that holds no string samples. STRING models a vibrating string on the Digitakt mk1: pluck, strike, bow or excite it with noise, then set stiffness, position and decay. A lighter variant leaves room for more tracks.
 
 - STRING: Karplus-Strong plucked string machine
-- exciter (pluck or bow), stiffness, position, tone and decay
+- exciter: BOW, HIT, NOISE or PLUCK
+- stiffness, pluck position, softness, tone and decay
 - STRING-fast variant for more tracks with FAST AUDIO
 
 **Good to know:** The newer version described in the README cannot be combined with SOPHIE, Digineighbor or Digislicer. Version 0.8.0 can.
@@ -477,7 +487,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v0.8.0 adds OS 1.
 
 _Related: mod for `modwerk` (modwerk sdk/digitakt/modules/digistring names this repo as source (2026-11-09)); mod for `elekloader` (catalogue notes: "elekloader mod") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-10-29; read 2026-12-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-10-29; read 2026-12-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -490,7 +500,7 @@ The mk1 Digis have good filters and not many of them. DigiFilter adds band-pass,
 - extra filter modes: BP, BP2, COMB, TRASH, OB4, OB2
 - harmonics and damping for COMB and TRASH
 
-**Good to know:** The band-pass can clip at some frequencies. The author's Filter+ offers more types.
+**Good to know:** The band-pass can clip on hot material. Several comb filters slow the machine, above all on Digitone. The author's Filter+ offers more types.
 
 [repo](https://github.com/DigiAlchemydsp/DigiFilter)
 
@@ -500,7 +510,7 @@ Version: v1.3 (2026-10-24)
 
 Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
-Tests: shop: tested on hardware (Digitakt and Digitone builds)
+Tests: README: 1.1a passed hardware testing on a Digitakt mk1 (OS 1.53 and 1.54); the 1.3 icon change and core 4.0 build are pending hardware verification; shop: tested on hardware (Digitakt and Digitone builds)
 
 Extra per-track filter modes (BP, BP2, COMB, TRASH). README: audio path done and validated, FLTR response curve cosmetic gap, known BP clipping at some frequencies. GPL-2.0-or-later, 6 commits. Note: the Tone+FX package list also names a digifilter-1.0 package.
 
@@ -508,7 +518,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v1.3 adds a Digit
 
 _Related: mod for `elekloader` (README: build needs elekloader 0.5+ and its cores); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21), digifilter-dt/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -534,11 +544,11 @@ Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: shop: both builds tested on hardware
 
-elekloader format-2 mods adding 13 per-track filter types (BP, BP2, COMB, TRASH, LP1, HP1, LP4-, HP4-, LP2, HP2, NOTCH, COMB-, TRASH-) as Digitakt TYPE 8-20 and Digitone TYPE 4-16, using each voice's FREQ, RESO and filter envelope; stock TYPE values keep the stock filter. All modes cost less than the stock multimode filter in the author's emulator bench (2,603 cycles per voice and block; LP1 606, COMB 2,037). The FLTR page draws curves and icons for the new modes. Credits x2k_77-m1 for the original Digitone port. Source, host tests and digiemu tests published; GPL-2.0-or-later. Found by GitHub search 2026-11-02; README and CHANGELOG read.
+elekloader format-2 mods adding 13 per-track filter types (BP, BP2, COMB, TRASH, LP1, HP1, LP4-, HP4-, LP2, HP2, NOTCH, COMB-, TRASH-) as Digitakt TYPE 8-20 and Digitone TYPE 4-16, using each voice's FREQ, RESO and filter envelope; stock TYPE values keep the stock filter. All modes cost less than the stock multimode filter in the author's emulator bench (2,603 cycles per voice and block; LP1 606, COMB 2,037). The FLTR page draws curves and icons for the new modes. Credits x2k_77-m1 for the original Digitone port. Source, host tests and digiemu tests published; GPL-2.0-or-later. Found by GitHub search 2026-11-02; README and CHANGELOG read. 2026-11-02: the repo's handoff files say hardware validation of Filter+ 1.0 is still pending; the unit claim rests on the shop listing only, so tested should be re-checked.
 
 _Related: builds on `digifilter` (same author; BP/BP2/COMB/TRASH are DigiFilter modes; LICENSE names the DigiFilter authors); mod for `elekloader` (catalogue notes: "elekloader format-2 mods"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, CHANGELOG.md, README (2026-11-11)_
+_Sources: GitHub README, CHANGELOG.md, README (2026-11-11), HANDOFF.md (read 2027-01-02)_
 
 </details>
 
@@ -576,13 +586,13 @@ _Sources: GitHub README, lapin-list, README (2026-11-11)_
 
 **A set of elekloader mods for the Digitakt mk1: chords on audio tracks, synth machines, Plaits engines, an LFO matrix, scope pages and an EQ.**
 
-Seven mods that make the Digitakt mk1 feel like a synthesizer. Play chords on audio tracks, pick from a set of mono synths or Plaits-style engines, and point any track's LFO at any parameter. Scope, spectrum and tuner pages help you see what you are doing.
+Mods that make the Digitakt mk1 feel like a synthesizer. Play chords on audio tracks, pick from mono synths, Plaits-style engines or an SH-101-style machine, and point any track's LFO at any parameter. Scope, spectrum and tuner pages help you see what you are doing.
 
 - Digi Poly: chords on any audio track
-- Digi Mono: seven synth machines
-- Digi Macro: eight Plaits-style engines
+- Digi Mono and Digi Macro synth machines
+- DH-101: an SH-101-style monosynth
 - Digi Matrix: any LFO to any parameter
-- Digi EQ and Tone+FX for the master
+- Digi EQ or Tone+FX for the master
 
 **Good to know:** The author calls the set unofficial and unsupported.
 
@@ -590,17 +600,17 @@ Seven mods that make the Digitakt mk1 feel like a synthesizer. Play chords on au
 
 <details><summary>Details and change log</summary>
 
-Version: builds v3p, v3q-spectrum, v3r-all; elekloader build 2.0d
+Version: Digi Mono 0.24, Digi Macro 1.2, DH-101 0.25, Digi Matrix 1.0c, Digi Utilities 1.9a, Digi EQ 1.0c, Digi Poly 2.1, Tone+FX 3.2a3 (2026-10-18); older stand-alone builds v3p, v3q-spectrum, v3r-all
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54
 
-Tests: v3r confirmed on a unit; v3p/v3q not yet
+Tests: README table: Digi Matrix, Utilities and EQ confirmed on a unit; Digi Mono, Macro, Poly and DH-101 confirmed in earlier versions, their newest not yet; Tone+FX not tested
 
-Patch set with a POLY core, synth machines and utility pages. "Unofficial and unsupported". Hardware test state per README: v3r-all confirmed on a unit, v3p / v3q not yet tested, 2.0d build only checked in emulation. MIT for the author's code, 6 commits, 4 stars. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open).
+Patch set with a POLY core, synth machines and utility pages. "Unofficial and unsupported". Hardware test state per README: v3r-all confirmed on a unit, v3p / v3q not yet tested, 2.0d build only checked in emulation. MIT for the author's code, 6 commits, 4 stars. Modwerk offered it in its module library until 2026-11-28, when Modwerk withdrew it (its changelog; saved sets that name it still open). 2027-01-02 (README, 2026-10-18 state): eight elekloader mods for OS 1.53 and 1.54 with ready-made .elemod files; several are confirmed on a unit, the newest Mono, Macro, Poly, DH-101 and Tone+FX versions are not.
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu); bundles `tone-fx` (README: Tone+FX, Digital Alchemy DSP's master effects suite, ported) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README (2026-12-21), README.md, CHANGELOG.md (read 2027-01-02)_
 
 </details>
 
@@ -627,13 +637,13 @@ Version: 0.42 (tag, 2026-11-15): HARM, a harmonic (Fourier) synth as the third E
 
 Base OS: Digitakt mk1 OS 1.54 (1.53 untested); elekloader core 4.3 and machine-pages 1.10
 
-Tests: builds up to 0.14 and 0.25 ran on the author's Digitakt mk1; unit reports for 0.26 (notes stopped dead, I89), 0.30 (freeze on an ENG switch, I90), 0.31 (UI lag with RETRO, I91) and 0.34 (SUS stopped dead in ping-pong, I92); the fixes in 0.28-0.39 ran only in digiemu; the OS 1.53 amp-envelope address is now given by elekloader's core notes (2026-11-15)
+Tests: builds up to 0.14 and 0.25 ran on the author's Digitakt mk1; unit reports for 0.26 (notes stopped dead, I89), 0.30 (freeze on an ENG switch, I90), 0.31 (UI lag with RETRO, I91), 0.34 (SUS stopped dead in ping-pong, I92) and 0.37-0.39 (TIME OFF ignored PLAY and LOOP, fixed in 0.40); none of the fixes for I89-I92 is reported as re-checked on the unit; 0.41 and 0.42 not yet on a unit; the OS 1.53 amp-envelope address comes from elekloader's core notes
 
 A Fairlight CMI-style polyphonic sample instrument as an elekloader mod: machine CMI on track 1 turns tracks 2-8 into its voices and plays one sample across the keyboard, from trigs, chords or MIDI. Forked from Digi Poly 2.1 (digi1_mods), whose polyphony, voice borrowing and kit storage it keeps. Conflicts with Digi Poly, dt8poly, DIGISLICER, Digi EQ and Digi Matrix (same patch sites or sound slots). Kits saved with CMI load that track as ONESHOT on the stock OS. The author names Claude as coding assistant. Found by GitHub search 2026-11-12. 2026-11-12 (0.19-0.26): the meter shows the whole audio engine's peak load; on the unit it read about 85 % right after boot, and the author's instruction count in digiemu puts about 98 % of that in the stock render, so the UI gets what is left. Projects saved with 0.14-0.22's RETRO switch on open at 8 bit 8 kHz. 2026-11-14 (0.27-0.37): the envelope value 0.26 used to end voices (core export fw_amp_env) is the filter envelope and cut sounding notes on the unit; 0.30 reads the real amp envelope found by disassembly (S20). Voice stealing takes a voice that is off, else the oldest released note, else the oldest sequencer note, never a held key. 2026-11-15 (0.38-0.39, CLAUDE.md): an instruction profile in digiemu puts the stock render at about 83k instructions a block whether voices play or not (the stock render does all eight voices' work), and outside the render the UI costs about 2,300 a block; the lag in TIME mode was the time synth's own share (about 8.6k a block, cut to about 5.5k in 0.39). digiemu does not run the load-dependent paths, because the mod's CPU meter reads no timer there. 2026-11-16 (0.40-0.42, CHANGELOG and CLAUDE.md): the author's earlier listings were made at 0x40000000, but the DT1 main section loads at 0x40000400, so readings made before 0.40 were 0x400 off. 0.41's skip of the stock sample player and 0.42's HARM ran only in digiemu and on the host, not yet on the unit.
 
 _Related: builds on `digi1-mods` (README: forked from Digi Poly 2.1 by gdeo607 and the digi1_mods authors); mod for `elekloader` (README: an elekloader mod); uses tool `digiemu` (README: tests measured in digiemu on OS 1.54) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-12, README (2026-11-12), README (2026-11-13), CHANGELOG 0.19-0.26 (2026-11-13), CHANGELOG 0.27-0.37 (2026-11-14), CHANGELOG and CLAUDE.md 0.38-0.39 (2026-11-15), CHANGELOG and CLAUDE.md 0.40-0.42 (2026-11-16)_
+_Sources: state/NEW.md 2026-11-12, README (2026-11-12), README (2026-11-13), CHANGELOG 0.19-0.26 (2026-11-13), CHANGELOG 0.27-0.37 (2026-11-14), CHANGELOG and CLAUDE.md 0.38-0.39 (2026-11-15), CHANGELOG and CLAUDE.md 0.40-0.42 (2026-11-16), CLAUDE.md (read 2027-01-02)_
 
 </details>
 
@@ -643,10 +653,7 @@ _Sources: state/NEW.md 2026-11-12, README (2026-11-12), README (2026-11-13), CHA
 
 Chop a break right on the Digitakt mk1. Set slices by hand, let the machine find the hits or lay a grid over the sample. The slices stay with the sample, and you can stretch one without changing its pitch.
 
-- DIGISLICER machine: SLICE with a slice editor
-- slice by hand, on transients or on a grid
-- slices are kept with the sample
-- STRETCH: change a slice's length without changing its pitch
+**Good to know:** It needs elekloader's core and machine-pages mods. On firmware without it, a DIGISLICER track loads as ONESHOT.
 
 [repo](https://github.com/irpina/digislicer)
 
@@ -664,7 +671,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: 2.5 replaces GRID
 
 _Related: mod for `elekloader` (catalogue notes: a curated mod in the elekloader shop); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.2.0, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, elekloader release v0.2.0, README (2026-11-11), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -675,12 +682,13 @@ _Sources: GitHub README, lapin-list, elekloader release v0.2.0, README (2026-11-
 Classic four-operator FM on a sampler. DT-FM gives the Digitakt mk1 ratios, levels and envelopes per operator, all of them open to parameter locks. Basses, bells and metallic hits without touching the sample pool.
 
 - four-operator FM synth machine
-- algorithm, ratio, level, attack, decay and character per operator
+- eight algorithms and one feedback/brightness control
+- ratio, level, attack and decay per operator
 - parameter locks on the SRC page
 
 **4** Operators
 
-**Good to know:** Hungry for processing power. Install digihealth and switch on FAST AUDIO if you want it on several tracks.
+**Good to know:** Hungry for processing power: install digihealth and switch on FAST AUDIO for several tracks. The sound pool keeps only the operator that OP shows.
 
 [repo](https://github.com/mtalikka/DT-FM)
 
@@ -698,7 +706,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: eight algorithms,
 
 _Related: builds on `digisophie` (notes); mod for `elekloader` (README changelog: compatibility with other Elekloader mods); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), README, DSP.md, THIRD_PARTY.md (2026-11-20), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README, DSP.md, THIRD_PARTY.md (2026-11-20), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -739,13 +747,15 @@ Tear a sample into tiny grains and let them float. digigrain gives the Digitakt 
 
 <details><summary>Details and change log</summary>
 
+Version: 0.0.3 (mod.json)
+
 Base OS: Digitakt mk1 OS 1.53
 
 Granular playback engine. "Verified in the emulator on the real firmware", hardware tests still open (8 open issues, 1 open PR). 22 commits. License not stated.
 
 _Related: mod for `elekloader` (README: built with elekloader); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), mods/digigrain/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -762,7 +772,7 @@ The mod other mods are grateful for. FAST AUDIO makes the Digitakt mk1 run its a
 
 <details><summary>Details and change log</summary>
 
-Version: v1.1.1 (2026-10-14)
+Version: 1.2 (Digitakt mk1 and Digitone mk1 manifests; adds remote keys on the Digitakt); Digitone II port 1.6
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.43 and 1.44; Digitone II OS 1.12 (experimental)
 
@@ -774,7 +784,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: FAST AUDIO runs h
 
 _Related: mod for `elekloader` (README: an elekloader mod); uses tool `digikit` (README: checks or gates run in digikit's emulator (not shipped)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub README, lapin-list, elekloader release v0.4.0, README (2026-11-11), README (2026-12-21), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -802,7 +812,7 @@ Octave-band real-time analyzer. MIT, 1 commit.
 
 _Related: mod for `elekloader` (README: an elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), SPEC.md (read 2027-01-02)_
 
 </details>
 
@@ -824,7 +834,7 @@ Full-panel 128x64 image overlay on command. README: work in progress, "tested on
 
 _Related: mod for `elekloader` (README: built for elekloader, needs its core mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -862,7 +872,7 @@ A whole pedalboard on the master of your mk1 Digi. Tone+FX brings ring modulatio
 - TOEJAM STUTTER loops the master mix
 - settings are saved with the pattern
 
-**Good to know:** The current lite release drops the older macro pages and the GRAINZ delay. Older per-pattern settings return to their defaults.
+**Good to know:** The lite release drops the macro pages and the GRAINZ delay, and older settings reset. It saves its settings in one MIDI track: keep that track on channel 16 and leave it alone.
 
 [repo](https://github.com/DigiAlchemydsp/Tone-FX)
 
@@ -878,9 +888,9 @@ Master effect suite (ring mod, EQ, lo-fi, wavefolder, meter). "Work in progress,
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.2b separates WAVE pitch and stereo depths and splits fold from crush; v3.2a adds the PERFORM page._
 
-_Related: unclear `ringtone` (Tone+FX README calls RingTone "the older RingTone repo" (same author); successor or same project not stated. Was same_project until 2026-11-04 (raised in PR #3)); mod for `elekloader` (README: a set of elekloader mods released as one suite); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+_Related: same project `ringtone` (HANDOFF.md: RingTone is the source repo, Tone-FX the release repo); mod for `elekloader` (README: a set of elekloader mods released as one suite); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README (2026-11-11), releases/4.3b README and notes (2026-11-14), docs/PATTERN-STORAGE.md (2026-11-14)_
+_Sources: GitHub README, lapin-list, README (2026-11-11), releases/4.3b README and notes (2026-11-14), docs/PATTERN-STORAGE.md (2026-11-14), docs/PATTERN-STORAGE.md (read 2027-01-02)_
 
 </details>
 
@@ -904,7 +914,7 @@ Sample and SysEx manager. README device list includes Analog Heat MKI, MKII and 
 
 _Latest seen (2026-10-31, secondary directories): altstrument: v3.4 (2026-08-22) adds Syntakt samples; also KORG logue and Monomachine; GPL-3.0-or-later; author's tool does not change firmware._
 
-_Sources: GitHub README, lapin-list_
+_Sources: GitHub README, lapin-list, README.md (read 2027-01-02)_
 
 </details>
 
@@ -932,7 +942,7 @@ _Latest seen (2026-10-31, secondary directories): altstrument: v2.2 (2025-12-21)
 
 _Related: builds on `dtdump` (README: based on the Overbridge USB reverse engineering in dtdump) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18)_
+_Sources: GitHub README, lapin-list, README, docs/adding.md (2026-11-18), README.md (read 2027-01-02)_
 
 </details>
 
@@ -966,9 +976,9 @@ _Sources: state/NEW.md 2026-12-30, README.md (read 2026-12-30)_
 
 ### Greipr (Digitakt II MIDI mediator for norns)
 
-**A tool between MIDI controllers and a stock Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.**
+**A tool between MIDI controllers and a stock Digitakt or Digitakt II, on monome norns or in the browser, with soft takeover, macros and scene morphing.**
 
-A translator between your favourite MIDI controller and the Digitakt II. Knobs pick up where the sound is instead of jumping, one fader can move several parameters, and four scenes morph into each other. It runs on a monome norns or in the browser.
+A translator between your favourite MIDI controller and a Digitakt or Digitakt II. Knobs pick up where the sound is instead of jumping, one fader can move several parameters, and four scenes morph into each other. It runs on a monome norns or in the browser.
 
 - soft takeover, so knobs never jump
 - macros for several parameters or tracks at once
@@ -981,11 +991,11 @@ A translator between your favourite MIDI controller and the Digitakt II. Knobs p
 
 Version: v0.8.0 (tag, 2026-12-23): Digitakt mk1 (OS 1.52A and later) support with a device switcher, MIDI tracks and mismatch protection; device-scoped profiles. Before: v0.7.1 (tag, 2026-12-19): v0.7.0 adds Nudge step lists, source Note Thru and a hybrid MIDI output with exact sample sync, and registers CC119 NRPNs; v0.7.1 reloads open web clients after an update. Before: v0.6.0 (tag, 2026-12-17): breaking: the Digitakt II must be on norns MIDI port P01 (controllers on P02..P16), which also allows Digitakt II notes and 30 CCs; a redesigned portrait UI; the synced GRID Play Mode comes back after a Momentary release. Before: v0.5.1 (tag, 2026-12-16): a web/PWA port beside the norns script (since v0.3.0), batched snapshot recall and morph, an offline manual; gate, momentary and glide rollbacks are deferred across a Program Change. Before: initial release (2026-12-07), untagged
 
-Base OS: stock Digitakt II (no OS version named)
+Base OS: stock Digitakt II (no OS version named); Digitakt OS 1.52A or later
 
 A monome norns script that sits between external MIDI controllers and a stock Digitakt II: soft-takeover (pickup) and other per-target modes, multi-destination macros, scene snapshots with morphing, LED feedback to controllers, and two-way MIDI learn. It keeps its view of the unit in step with read-only SysEx dump requests (sound, kit, project settings) and never sends a SysEx write. Changes nothing on the unit. One commit, 2026-12-07. Found by GitHub search 2026-12-08. 2026-12-10 (README): a glide mode, value-plus-gate sources for jump-free re-anchoring, relative ranges and importable profiles; the Xone:K2 LED mode is gone.
 
-_Sources: state/NEW.md 2026-12-08, README, lib/sysex.lua (2026-12-07; read 2026-12-08), README (2026-12-10; read 2026-12-11), README (2026-12-13): profiles are YAML now, README.md (read 2026-12-16): feedback now also drives motorized faders, CHANGELOG.md (v0.2.0-v0.5.1; read 2026-12-17), CHANGELOG.md, README.md (v0.6.0; read 2026-12-18), CHANGELOG.md, README.md (v0.7.0, v0.7.1; read 2026-12-20), README (2026-12-21), CHANGELOG.md, README (v0.8.0; read 2026-12-24)_
+_Sources: state/NEW.md 2026-12-08, README, lib/sysex.lua (2026-12-07; read 2026-12-08), README (2026-12-10; read 2026-12-11), README (2026-12-13): profiles are YAML now, README.md (read 2026-12-16): feedback now also drives motorized faders, CHANGELOG.md (v0.2.0-v0.5.1; read 2026-12-17), CHANGELOG.md, README.md (v0.6.0; read 2026-12-18), CHANGELOG.md, README.md (v0.7.0, v0.7.1; read 2026-12-20), README (2026-12-21), CHANGELOG.md, README (v0.8.0; read 2026-12-24), README.md, lib/device_dt1.lua (read 2027-01-02)_
 
 </details>
 
@@ -1030,7 +1040,7 @@ Version: main @ 2faefb1 (2026-10-19), untagged
 
 Android web page that mirrors the 128x64 screen over USB MIDI, read-only. Digitakt mk1, Digitone mk1, Model:Cycles, Model:Samples. GPL-2.0-or-later.
 
-_Sources: altstrument tools page, README (2026-12-21)_
+_Sources: altstrument tools page, README (2026-12-21), README.md, NOTES.md (read 2027-01-02)_
 
 </details>
 
@@ -1048,13 +1058,15 @@ A whole sample pool under your fingers. With the POOL machine, every key in the 
 
 <details><summary>Details and change log</summary>
 
+Version: 1.0
+
 Base OS: Digitakt mk1 OS 1.54
 
 SRC machine for Digitakt mk1 built on elekloader, played from the Chromatic keyboard; listed on elektronmods 2026-10-24. POOL machine (version string DPLS) over the project's RAM sample slots 1..127 played from the Chromatic keyboard; recorded trigs get a SAMP lock; digipools-1.0.elemod; C; 2 stars.
 
 _Related: mod for `elekloader` (catalogue notes: "built on elekloader") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elektronmods list, README (2026-11-11), repo moved to hotpatchaudio/digipools, same HEAD 7453e0e (altstrument 2026-12-10; read 2026-12-11)_
+_Sources: elektronmods list, README (2026-11-11), repo moved to hotpatchaudio/digipools, same HEAD 7453e0e (altstrument 2026-12-10; read 2026-12-11), mod.json (read 2027-01-02)_
 
 </details>
 
@@ -1080,11 +1092,13 @@ A complete makeover for the mk1 Digitakt and Digitone. New synth engines, a libr
 
 Version: Beta 0.1 (B01)
 
+Base OS: Digitakt mk1 OS 1.54; Digitone mk1 OS 1.44
+
 Tests: README: this public-testing revision has not been qualified on physical hardware (read 2026-11-11)
 
-Combined OS for Digitakt mk1 and Digitone mk1: new engines (DigiMono machines and MACRO engines on Digitakt; VA and GRAIN on Digitone), a tagged sound library, 34 insert effects in three serial slots per track. README: public-testing build, not qualified on hardware, CPU target not reached. No licence file seen. Found by GitHub search 2026-11-02; README start read.
+Combined OS for Digitakt mk1 and Digitone mk1: new engines (DigiMono machines and MACRO engines on Digitakt; VA and GRAIN on Digitone), a tagged sound library, 34 insert effects in three serial slots per track. README: public-testing build, not qualified on hardware, CPU target not reached. No licence file seen. Found by GitHub search 2026-11-02; README start read. 2027-01-02: LICENSING.md gives no single licence for the kit; the source ZIP keeps GPL-2.0-or-later (read 2027-01-02).
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), KNOWN_ISSUES.md, RELEASE_NOTES.md, Edit_Notes_EN.md (read 2026-12-30)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), KNOWN_ISSUES.md, RELEASE_NOTES.md, Edit_Notes_EN.md (read 2026-12-30), SOURCE_BUILD.md, LICENSING.md (read 2027-01-02)_
 
 </details>
 
@@ -1097,7 +1111,7 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11), KNOWN_ISSUES.md
 - trigger tracks and change sounds by chat
 - works with stock firmware
 
-**Good to know:** For the mk1 models only. The Digitone side had only been tried in dry runs when we read it.
+**Good to know:** For the mk1 models only. Set each track to its own MIDI channel. The Digitone side has only been tried in dry runs.
 
 [repo](https://github.com/jamiew/digitakt-digitone-mcp)
 
@@ -1109,7 +1123,7 @@ MCP servers that let an LLM play and edit a Digitakt or Digitone over MIDI (trig
 
 _Related: builds on `digitakt-midi-mcp` (README: the project this one grew out of); cites `elk-herd` (README: reference for Elektron SysEx) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, .claude/CLAUDE.md, AGENTS.md (2026-11-24), README, elektron-bridge skill (2026-11-25, only setup-specific details removed), tag v0.6.0, README, PLAN (2026-11-28)_
+_Sources: GitHub search 2026-11-02, README, .claude/CLAUDE.md, AGENTS.md (2026-11-24), README, elektron-bridge skill (2026-11-25, only setup-specific details removed), tag v0.6.0, README, PLAN (2026-11-28), PLAN.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1123,6 +1137,8 @@ A robot voice from 1982 in your groovebox. SAY IT brings back S.A.M., the speech
 - type a phrase, play its words or characters
 - pitch, speed, throat and mouth controls
 
+**Good to know:** The Digitakt version has only run in the emulator and holds a much shorter phrase than the Digitone one.
+
 [repo](https://github.com/DigiAlchemydsp/sayit)
 
 <details><summary>Details and change log</summary>
@@ -1131,13 +1147,13 @@ Version: v1.0b (tag, 2026-10-31)
 
 Base OS: Digitone mk1 / Keys OS 1.44; Digitakt mk1 OS 1.54
 
-Tests: README: built and checked in the emulator, not yet played on hardware (read 2026-11-11)
+Tests: README: Digitone mk1 machine checked on a unit (OS 1.44); Digitakt mk1 machine emulator only
 
 S.A.M. (1982 speech synthesiser) as a machine: type a phrase on the naming screen and play its words. GPL. Found by GitHub search 2026-11-02; README start read. On 2026-11-21 the old URL no longer answered; the same history (HEAD 982087e, tags v1.0a and v1.0b) is public under DigiAlchemydsp/sayit, so the repo moved. Version 1.0b (2026-10-31).
 
 _Related: mod for `elekloader` (README: built with elekloader from the stock OS file); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-11-21, moved repo), README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1240,10 +1256,15 @@ No more waiting for the pattern to end. DIRECT JUMP lets the Digitakt mk1 switch
 
 - DIRECT JUMP: the next pattern takes over on the next step, in time
 - START ON BAR: the next pattern starts on the next bar line
+- with START ON BAR, the playing pattern's key relaunches it on the next beat
+
+**Good to know:** Both settings are ticked again at every power-on; they cannot be saved.
 
 [repo](https://github.com/ClaidArremer/digitakt-directjump)
 
 <details><summary>Details and change log</summary>
+
+Version: 1.0
 
 Base OS: Digitakt mk1 OS 1.54
 
@@ -1253,7 +1274,7 @@ Direct pattern jump and start-on-bar settings for the Digitakt mk1. elekloader m
 
 _Related: mod for `elekloader` (catalogue notes: "elekloader mod") - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-10; read 2026-12-11), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -1293,6 +1314,8 @@ What if a Digitakt track could borrow a second brain? Here the sequencer stays o
 
 - each audio track can play a Sidecar machine on a Raspberry Pi
 - trigs and parameters go to the Pi over USB MIDI
+- five user slots (U1 to U5) take their labels from the Sidecar
+- the Sidecar's own pages open on the Digitakt's screen
 
 **Good to know:** Experimental. You also need the Sidecar expander on a Raspberry Pi.
 
@@ -1302,13 +1325,13 @@ What if a Digitakt track could borrow a second brain? Here the sequencer stays o
 
 Version: mod 0.3 (2026-11-10)
 
-Base OS: Digitakt mk1
+Base OS: Digitakt mk1 OS 1.53 and 1.54
 
 Plays a Sidecar expander from the Digitakt mk1. README: experimental, emulator only, never run on a unit. GPL. Found by GitHub search 2026-11-02; README start read.
 
 _Related: variant of `sidecar-expander` (same author, Digitakt side of Sidecar); uses tool `elekloader` (README: elekloader builds the OS candidates); cites `digitakt-sidecar-pi` (README: thanks to soejrd's digitakt-sidecar for its reverse-engineering findings); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), NOTICE, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1320,6 +1343,9 @@ A Machinedrum kick on a Raspberry Pi, played and processed by a Digitakt mk1. Th
 
 - a Machinedrum TRX-B2 engine on a Raspberry Pi, played from a Digitakt audio track
 - the audio comes back through the track's own processing
+- the engine's eight controls, parameter locks and a slow LFO on the track
+
+**Good to know:** One-voice prototype. A fast or deep LFO can stop the sound and freeze or slow the Digitakt; this is not solved.
 
 [repo](https://github.com/soejrd/digitakt-sidecar)
 
@@ -1327,35 +1353,36 @@ A Machinedrum kick on a Raspberry Pi, played and processed by a Digitakt mk1. Th
 
 Base OS: Digitakt mk1 OS 1.54
 
-Tests: README: nothing has been flashed to a Digitakt; emulator and host tests only (read 2026-11-11)
+Tests: TASKBOARD, I04 report and PROGRESS (2026-10-30): patched OS flashed on a Digitakt mk1 with a Pi 4B; one-voice prototype accepted by ear. Persistence and stress tests unfinished. The README still says nothing was flashed.
 
 Runs a TRX-B2 engine on a Raspberry Pi 4B, controlled from a Digitakt mk1 audio track with the audio returned through it. Early prototype. No licence file seen. Found by GitHub search 2026-11-02; README start read.
 
 _Related: builds on `sidecar-expander` (README: based on Sidecar by Trig Condition); uses tool `elekloader` (README: elekloader builds the OS candidates); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), docs/I04-external-trx-voice.md, TASKBOARD.md (read 2027-01-02)_
 
 </details>
 
 ### analog-emu (rytm-emu)
 
-**An emulator for the Analog Rytm, Analog Four and Keys and the Syntakt that boots your own OS file, for testing mods.**
+**An emulator for the Analog Rytm, Analog Four/Keys, Syntakt and Digitakt mk1 that boots your own OS file, for testing mods.**
 
-A test bench for the analog family. The emulator boots the real OS of the Rytm, Analog Four or Syntakt on your computer, so mod authors can check their work before the hardware gets involved.
+A test bench for several Elektron boxes. The emulator boots the real OS of the Rytm, Analog Four, Syntakt or first Digitakt on your computer, so mod authors can check their work before the hardware gets involved.
 
-- Analog Rytm, Analog Four and Keys, Syntakt
+- Analog Rytm, Analog Four and Keys, Syntakt, Digitakt mk1
 - runs your own OS file
 - the Syntakt's analog tracks are modelled
+- tries OS upgrades and power cuts on emulated flash
 
 [repo](https://github.com/trigcondition/analog-emu)
 
 <details><summary>Details and change log</summary>
 
-Base OS: Rytm MKII 1.73, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42
+Base OS: Rytm MKII 1.73 and 1.74, MKI 1.74; A4 MKI/MKII 1.56; Syntakt 1.42; Digitakt mk1 1.53 and 1.54
 
 Emulator for Analog Rytm, Analog Four/Keys and the Syntakt that boots your own OS file (Syntakt: main screen, digital tracks and modelled analog tracks sound), for testing mods. MIT. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1375,7 +1402,7 @@ Another Digitakt mk1 lives inside a computer, this one written from scratch in R
 
 <details><summary>Details and change log</summary>
 
-Version: main (2026-10-01), untagged, one commit
+Version: main (2026-10-01), untagged; crate 0.1.0
 
 Base OS: Digitakt OS 1.53 only (the MAIN OS is checked by hash; the user supplies the file)
 
@@ -1383,7 +1410,7 @@ Rust emulator that boots the Digitakt mk1's own OS 1.53 unmodified on an emulate
 
 _Related: cites `digiemu` (README: reimplements the machine described in digiemu's DIGITAKT-MK1.md) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument rouletrro.yaml (2026-12-08), README (2026-12-09)_
+_Sources: altstrument rouletrro.yaml (2026-12-08), README (2026-12-09), Cargo.toml (read 2027-01-02)_
 
 </details>
 
@@ -1397,6 +1424,8 @@ Put your Elektron's screen on stream. The tool shows it live and smoothly in a w
 - Digitakt, Digitakt II, Analog Four and Rytm
 - works with stock firmware
 
+**Good to know:** The Analog Four and Rytm are supported in their MKII versions. The Octatrack works only on a modded unit; on the other listed boxes no firmware change is needed.
+
 [repo](https://github.com/Fadedlimes/elektron-screen-tool)
 
 <details><summary>Details and change log</summary>
@@ -1405,7 +1434,7 @@ The instrument's screen live in a terminal or window at 30 fps for OBS capture; 
 
 _Related: fork of `screendump` (README) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-12-21), README.md (read 2027-01-02)_
 
 </details>
 
@@ -1416,11 +1445,18 @@ _Sources: GitHub search 2026-11-02, README, README (2026-12-21)_
 Slices that think in beats. RESLICER cuts a loop into bars, eighths or triplets at the project tempo, then shuffles the pieces if you ask. A quick way to a new break on the Digitakt mk1.
 
 - RESLICER machine: slices in beat divisions (1/1 to 1/16T) at the project tempo
-- shuffle play mode: random slice order
+- slice grid from the sample's start or from the note's start
+- SHFL on the PLAY knob: by chance a random slice, played backwards, or both
+- slices keep their place when tempo or pitch changes
+- the stock SLICE machine is left as it is
+
+**Good to know:** The author says this version has only been checked with host tests; it has not yet been built and played on the firmware.
 
 [repo](https://github.com/tonyrewin/reslicer-digitakt)
 
 <details><summary>Details and change log</summary>
+
+Version: 1.0
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54
 
@@ -1428,7 +1464,7 @@ Gives the SLICE knob beat divisions (1/1 to 1/16T) at the project tempo and a ra
 
 _Related: mod for `elekloader` (README: an elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1473,19 +1509,23 @@ The raw oscillators of a 1978 Oberheim OB-1 in a groovebox. Two oscillators with
 
 **2** Oscillators
 
+**Good to know:** Sounds saved with it need custom firmware to reload. The machine is heavy on the processor, so leave FAST AUDIO switched on with the Digitakt.
+
 [repo](https://github.com/simonjohansson/elektrob-1)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.6
 
 Base OS: Digitakt mk1 OS 1.53 and 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: 0.4 on a Digitakt mk1; 0.5/0.6 only audio and CPU checks
 
-Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file seen. Found by GitHub search 2026-11-02; README start read.
+Oberheim OB-1 oscillator section as a machine, via elekloader. No licence file seen. Found by GitHub search 2026-11-02; README start read. 2026-10-24: the Digitone mk1 machine was tested on hardware (voices, both pages, locks); its emulator fwcheck against stock was still pending. Update tested_note to match.
 
 _Related: mod for `elekloader` (catalogue notes: a machine "via elekloader"); uses tool `digiemu` (README: tests, probes, captures or measurements run in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README (2026-12-21), machines/digitone/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1505,6 +1545,8 @@ GRAIN breaks the track's sample into overlapping pieces and spreads them in time
 
 <details><summary>Details and change log</summary>
 
+Version: 0.10.0
+
 Base OS: Digitakt mk1 OS 1.54
 
 Tests: README: has run on one Digitakt mk1, OS 1.54, alongside five other mods; that is all the hardware testing so far (read 2026-11-11)
@@ -1513,7 +1555,7 @@ GRAIN, a granular SRC machine reading up to eight windowed grains from the track
 
 _Related: mod for `elekloader` (catalogue notes: "experimental elekloader mod"); cites `digigrain` (README: the idea is lucykowal/digigrain's random RATE) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), src/mod.json, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1524,7 +1566,9 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
 Update your Elektron from the command line. elkflash sends the OS file over USB, which mod authors who flash many times a day will appreciate.
 
 - sends stock or modded OS files
-- Digitakt, Digitone, their successors and the Syntakt
+- flashed on Analog Four MKII, Rytm MKII and Digitone units
+- accepts more Elektron boxes, not yet flashed with it
+- refuses files whose bootstrap is not stock
 
 **Good to know:** The Analog Four MKII can hang on its restart after a flash. Switch it off and on by hand; do not flash again.
 
@@ -1538,7 +1582,7 @@ Command-line flasher that sends an Elektron OS .syx over USB with the MIDI RPC O
 
 _Related: cites `elektroid` (catalogue notes: uses the MIDI RPC OS-upgrade commands as Elektroid does); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-13)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-13), README.md, CONTRIBUTING.md (read 2027-01-02)_
 
 </details>
 
@@ -1549,7 +1593,9 @@ _Sources: GitHub search 2026-11-02, README, README (2026-11-13)_
 The Digitone mk1 and the Digitakt mk1 are close relatives, and taktone proves it. It runs Digitakt firmware on a Digitone, mods included. The extended version uses the Digitone's extra buttons for scenes and its second processor for SOPHIE machines.
 
 - runs Digitakt mk1 firmware (stock or modded) on a Digitone mk1
-- extended version: four scenes on the extra buttons, SOPHIE machines on the second processor
+- converter runs locally, in Python or in a browser page
+- extended version: four scenes on the extra buttons
+- extended version: Sophie machines on the second processor
 
 **Good to know:** Installing erases everything on the unit, and you need DIN MIDI at hand to get back.
 
@@ -1557,13 +1603,15 @@ The Digitone mk1 and the Digitakt mk1 are close relatives, and taktone proves it
 
 <details><summary>Details and change log</summary>
 
-Base OS: Digitakt 1.53/1.54 on Digitone mk1 hardware
+Base OS: Core: Digitakt 1.53/1.54; extended: Digitakt 1.53; both need the stock Digitone 1.43 file; Digitone mk1 hardware
+
+Tests: README and changelog: 1.53-based builds, first USB install and extended scenes confirmed on hardware; 1.54 builds and Digitone Keys untested
 
 Runs Digitakt mk1 firmware on Digitone mk1 hardware: taktone-core converts any stock or modded DT 1.53/1.54 image; taktone-extended uses the Digitone's second ColdFire (scenes on the extra buttons, Digisophie machines on the second core). Everything is erased on install; DIN MIDI needed for recovery. Found by GitHub search 2026-11-02; README start read. 2026-11-23 (README, website/README, taktone-extended/README): taktone-core now has a browser page on GitHub Pages that runs the Python converter in WebAssembly (Pyodide), checks the stock file hashes, converts a stock or modified Digitakt 1.53/1.54 image locally and offers downloads only after both outputs pass the converter; no upload and no MIDI. taktone-extended gains a DigiEmu boot smoke test (needs a DigiEmu alignment fix from a pending pull request). 2026-11-28: an MIT licence file was added. 2026-12-16 (recovery.md, website/README.md): a hardware test restored stock Digitone OS 1.43 over USB from running Taktone with an experimental SysEx file that uses Digitakt addressing; DIN MIDI through the startup receiver with the original stock file stays the standard recovery. Going back to Taktone later needs a +Drive format, so back up first. The website build exports a compatibility snapshot for elekloader's shop (no firmware in it). 2026-12-19 (taktone-core README): packages that ask for Digitone section 6 (TKDN6 slot, such as MNM Voices) are converted with the stock Digitakt base and the original Digitone OS 1.43 as donor; the converter checks the slot's bounds and reports hashes.
 
 _Related: mod for `elekloader` (README: Elekloader machine integration source); vendors `digiemu` (README: the ColdFire instruction decoder comes from irpina/digiemu (GPL retained)); bundles `digisophie` (README: Digisophie machines running on the second DSP) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, website/README, taktone-extended/README (2026-11-23), LICENSE.txt (2026-11-28), recovery.md, core and extended READMEs (2026-12-15): output files renamed to -install.syx (Digitone addressing) and -update.syx (running taktone), recovery.md, website/README.md (read 2026-12-16), taktone-core/README.md (read 2026-12-19)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, website/README, taktone-extended/README (2026-11-23), LICENSE.txt (2026-11-28), recovery.md, core and extended READMEs (2026-12-15): output files renamed to -install.syx (Digitone addressing) and -update.syx (running taktone), recovery.md, website/README.md (read 2026-12-16), taktone-core/README.md (read 2026-12-19), taktone-core/README.md, changelog.md, website/README.md (read 2027-01-02)_
 
 </details>
 
@@ -1577,9 +1625,13 @@ Room for ideas on the TRIG key. This framework adds pages where every track of t
 - TURING generator (first one)
 - settings kept per track
 
+**Good to know:** The author says it builds and links but has not been run yet.
+
 [repo](https://github.com/digitaktplus/trig-pages)
 
 <details><summary>Details and change log</summary>
+
+Version: 0.1
 
 Base OS: Digitakt mk1 OS 1.53
 
@@ -1587,7 +1639,7 @@ Framework adding TRIG sub-pages where each track picks a generator mod (first on
 
 _Related: mod for `elekloader` (README: an elekloader mod) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -1625,7 +1677,7 @@ The seed from which Linux support for Overbridge grew. This experiment from 2019
 
 2019 proof of concept of an open Overbridge protocol implementation; points to Overwitch for active work. MIT. Found by GitHub search 2026-11-02; README start read.
 
-_Sources: GitHub search 2026-11-02, README_
+_Sources: GitHub search 2026-11-02, README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1650,13 +1702,13 @@ Version: Sidecar 0.6.2 (2026-12-27, Pi only, the Rytm firmware stays 0.6.0): a s
 
 Base OS: Analog Rytm MKII OS 1.74 only from 0.5.0 (Rytm firmware 0.4.4 is the last for 1.73); the Rytm side is an elekloader module (core 0.1)
 
-Tests: Pi 0.5.3 with Rytm firmware 0.5.3 is the tested pair (README, KNOWN-ISSUES, 2026-12-03); Pi 0.5.3 with Rytm 0.5.2 is not hardware-tested; most feature marks stay "in testing". Pi 0.5.2 with Rytm firmware 0.5.2 is the tested pair (the Rytm side has run on the maintainer's unit since 2026-11-26, I251); Pi 0.5.2 with Rytm 0.5.1.1 or 0.5.0 is not hardware-tested; most feature marks stay in testing (README, what-works-now, 2026-11-28)
+Tests: 0.6.0 was tried on one Rytm with a Pi 5 (2026-12-23): FX OFFLOAD, slower knobs, BANK menu edits, samples added during play; LFO 2, paired sends, the spectrum view and the scene locks on the send effects (apart from one removal) were not. Pi 0.6.2 with Rytm 0.6.0 belong together; of its fixes only the safer web page was tried on hardware. The A4 route ran on a real A4 with Sidecar 0.4.0; Digitakt is emulator only.
 
-A Raspberry Pi 4B/5 on the Rytm's USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The Teensy variant is frozen. GPL-2.0. On 2026-11-09, Analog Four MKII support since 0.4.0 (A4 firmware a4-v0.12, OS 1.56); 0.4.3 caps the Rytm screen redraws after users saw a sluggish Rytm at 20-40 redraws a second. 2026-11-13: a card config editor on the documentation site writes the Pi's config.txt and cmdline.txt in the browser. 2026-11-15 (INSTALL-PI): from Sidecar 0.5.0 a release is to ship a starter zip that fills one FAT32 card with the boot files, a new web app (in a hidden folder), every user machine and effect, starter content and demo samples; without the web-app folder the Pi serves the classic page. 2026-11-16 (README, RELEASE-NOTES 0.5.0, KNOWN-ISSUES, docs): 0.5.0 drops the OS 1.73 build; the Pi 5 is now the recommended board (2 GB minimum, 4 GB recommended); MORPH, the looper and sidechain moved to 0.5.1. The 0.5.0 features are marked in testing on their pages. The voices clipped at the stock Rytm's track ceiling in 0.4.x and now play 9 dB lower. Do not combine with newer elekloader cores: they store their settings in the bytes Sidecar uses. 2026-11-18 (README, RELEASE-NOTES 0.5.1, docs): 0.5.1 updates only the Pi, from the web page (a .scu file, a trial boot, automatic return to 0.5.0 if it does not come back). MORPH, the looper, sidechain and a new WAVETABLE moved again, to 0.5.2. A catalog in the web page installs community user machines from a public registry (trigcondition/sidecar-machines): native code, no sandbox, not tested by Sidecar. A USB host that vanished mid-traffic on the Pi's USB-C port halted the Pi in 0.5.0; 0.5.1 recovers. 2026-11-22 (docs: troubleshooting, web UI, start here): the docs for the coming 0.5.2 add a Lag now button that writes a marker into the Sidecar's black box log when the Rytm feels slow while the Sidecar is attached, and a procedure for sending that log (about the last 1.5 to 3 hours, in two files under /.rytm). 0.5.1 is still the current release. 2026-11-23 (README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs install-pi, patch-and-flash, start-here, upgrading, what-works-now): Sidecar 0.5.1.1 (2026-11-22) is a fixes release. The Pi update works alone, also with the Rytm on firmware 0.5.0; the optional Rytm firmware 0.5.1.1 (OS 1.74 only) stops stock Rytm samples playing under Sidecar machines (I195) and fixes the SMPL key. A 0.5.0 or 0.5.1 Pi cannot compare a four-part version, so the first update needs "Install it anyway". New: black box download with secrets masked, catalog audio previews, a Lag now marker. MORPH, the looper, sidechain and WAVETABLE stay in 0.5.2. 2026-11-25: 0.5.1.2 (I210): /status gains hellos and capsKnown; updating from 0.5.0 or 0.5.1 still needs Install it anyway once. MORPH, the looper, sidechain, MIDI learn rows and WAVETABLE are due in 0.5.2. 2026-11-28 (README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, INSTALL-PI, PATCHER, docs): 0.5.2 needs the Pi update first, then the Rytm's two .elemod files or the patcher build for OS 1.74. WAVETABLE in old projects sounds different (WARP above 14 maps to the new warps, chords are gone, P13-P16 are new parameters). Sidechain DUCK on a Rytm track or AUDIO IN needs Overbridge mode; PUMP keys off a track's MIDI trigs. Scenes are saved per kit on the Pi's card, never in the Rytm's kit or pattern. The elekloader builder pin moved to 2bcafa1. 2026-12-04 (README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER): update the Pi first, then the Rytm's two .elemod files or patcher build rel0-5-3-os1.74. The PRE fix changes the sound of PRE-routed Sidecar send FX and of USB outputs 2/3 (no longer polarity-inverted against the Rytm), so mixes balanced by ear may need a new listen. Known: LOOP:BAL and LOOP:LEV still listed but do nothing; LFOs show OFF after a rollback; the CHOP audition ignores GATE. 2026-12-06 (docs roadmap, 2026-12-05): 0.6.0 is being built as "a lean Rytm": a lighter Rytm firmware (less work per audio block, same sound bit for bit), a load meter on the web page, the Pi taking over sample playback and later the Rytm's delay and reverb, Sidecar LFOs in the Rytm's LFO menu, and a fix for samples uploaded or recorded while the Sidecar runs showing EMPTY SLOT on a SAMPLER track until a restart. Other Elektron boxes (Digitakt mk1, Digitone, Digitakt II, Digitone II, Octatrack) are now listed as research, where the roadmap earlier said they were not planned. 2026-12-21 (new getting-started/analog-four.md): the Analog Four MKII route on one page: OS 1.56 with the a4-sa12 build (unchanged since Sidecar 0.4.0) and Sidecar 0.5.3 on the Pi; 0.4.0 is the version run with an A4 on hardware, 0.5.3 passed the A4 test set in the emulator; machines are about 9 dB quieter since 0.5.0. 2026-12-27 (README): a new front page for musicians; no new release.
+A Raspberry Pi 4B/5 on the Rytm's USB port adds digital voices, effects and a sequencer; the Rytm runs a patched OS. 0.3.2 adds experimental, emulator-only Digitakt support. The Teensy variant is frozen. GPL-2.0. On 2026-11-09, Analog Four MKII support since 0.4.0 (A4 firmware a4-v0.12, OS 1.56); 0.4.3 caps the Rytm screen redraws after users saw a sluggish Rytm at 20-40 redraws a second. 2026-11-13: a card config editor on the documentation site writes the Pi's config.txt and cmdline.txt in the browser. 2026-11-15 (INSTALL-PI): from Sidecar 0.5.0 a release is to ship a starter zip that fills one FAT32 card with the boot files, a new web app (in a hidden folder), every user machine and effect, starter content and demo samples; without the web-app folder the Pi serves the classic page. 2026-11-16 (README, RELEASE-NOTES 0.5.0, KNOWN-ISSUES, docs): 0.5.0 drops the OS 1.73 build; the Pi 5 is now the recommended board (2 GB minimum, 4 GB recommended); MORPH, the looper and sidechain moved to 0.5.1. The 0.5.0 features are marked in testing on their pages. The voices clipped at the stock Rytm's track ceiling in 0.4.x and now play 9 dB lower. Do not combine with newer elekloader cores: they store their settings in the bytes Sidecar uses. 2026-11-18 (README, RELEASE-NOTES 0.5.1, docs): 0.5.1 updates only the Pi, from the web page (a .scu file, a trial boot, automatic return to 0.5.0 if it does not come back). MORPH, the looper, sidechain and a new WAVETABLE moved again, to 0.5.2. A catalog in the web page installs community user machines from a public registry (trigcondition/sidecar-machines): native code, no sandbox, not tested by Sidecar. A USB host that vanished mid-traffic on the Pi's USB-C port halted the Pi in 0.5.0; 0.5.1 recovers. 2026-11-22 (docs: troubleshooting, web UI, start here): the docs for the coming 0.5.2 add a Lag now button that writes a marker into the Sidecar's black box log when the Rytm feels slow while the Sidecar is attached, and a procedure for sending that log (about the last 1.5 to 3 hours, in two files under /.rytm). 0.5.1 is still the current release. 2026-11-23 (README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs install-pi, patch-and-flash, start-here, upgrading, what-works-now): Sidecar 0.5.1.1 (2026-11-22) is a fixes release. The Pi update works alone, also with the Rytm on firmware 0.5.0; the optional Rytm firmware 0.5.1.1 (OS 1.74 only) stops stock Rytm samples playing under Sidecar machines (I195) and fixes the SMPL key. A 0.5.0 or 0.5.1 Pi cannot compare a four-part version, so the first update needs "Install it anyway". New: black box download with secrets masked, catalog audio previews, a Lag now marker. MORPH, the looper, sidechain and WAVETABLE stay in 0.5.2. 2026-11-25: 0.5.1.2 (I210): /status gains hellos and capsKnown; updating from 0.5.0 or 0.5.1 still needs Install it anyway once. MORPH, the looper, sidechain, MIDI learn rows and WAVETABLE are due in 0.5.2. 2026-11-28 (README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, INSTALL-PI, PATCHER, docs): 0.5.2 needs the Pi update first, then the Rytm's two .elemod files or the patcher build for OS 1.74. WAVETABLE in old projects sounds different (WARP above 14 maps to the new warps, chords are gone, P13-P16 are new parameters). Sidechain DUCK on a Rytm track or AUDIO IN needs Overbridge mode; PUMP keys off a track's MIDI trigs. Scenes are saved per kit on the Pi's card, never in the Rytm's kit or pattern. The elekloader builder pin moved to 2bcafa1. 2026-12-04 (README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER): update the Pi first, then the Rytm's two .elemod files or patcher build rel0-5-3-os1.74. The PRE fix changes the sound of PRE-routed Sidecar send FX and of USB outputs 2/3 (no longer polarity-inverted against the Rytm), so mixes balanced by ear may need a new listen. Known: LOOP:BAL and LOOP:LEV still listed but do nothing; LFOs show OFF after a rollback; the CHOP audition ignores GATE. 2026-12-06 (docs roadmap, 2026-12-05): 0.6.0 is being built as "a lean Rytm": a lighter Rytm firmware (less work per audio block, same sound bit for bit), a load meter on the web page, the Pi taking over sample playback and later the Rytm's delay and reverb, Sidecar LFOs in the Rytm's LFO menu, and a fix for samples uploaded or recorded while the Sidecar runs showing EMPTY SLOT on a SAMPLER track until a restart. Other Elektron boxes (Digitakt mk1, Digitone, Digitakt II, Digitone II, Octatrack) are now listed as research, where the roadmap earlier said they were not planned. 2026-12-21 (new getting-started/analog-four.md): the Analog Four MKII route on one page: OS 1.56 with the a4-sa12 build (unchanged since Sidecar 0.4.0) and Sidecar 0.5.3 on the Pi; 0.4.0 is the version run with an A4 on hardware, 0.5.3 passed the A4 test set in the emulator; machines are about 9 dB quieter since 0.5.0. 2026-12-27 (README): a new front page for musicians; no new release. 2026-12-30: the web patcher has a separate page for unreleased test builds: Sidecar 0.7.0 test version 5 for the Rytm and an Analog Four test version (a4-sa17), for testers only.
 
 _Related: mod for `elekloader` (README: the Rytm firmware part is an elekloader module); uses tool `analog-emu` (README: built or checked in trigcondition/analog-emu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, INSTALL-PI (2026-11-15), README, RELEASE-NOTES, docs (2026-11-16), README, RELEASE-NOTES 0.5.1, docs (2026-11-18), docs troubleshooting, web-ui (2026-11-22), README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs (2026-11-23), README, RELEASE-NOTES 0.5.1.2, install and upgrade docs (2026-11-25), README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, PATCHER, docs insert-fx, morph, what-works-now (2026-11-28), README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER, docs (2026-12-03; read 2026-12-04), docs roadmap (2026-12-05; read 2026-12-06), src/content/docs/getting-started/analog-four.md (read 2026-12-21), RELEASE-NOTES.md, KNOWN-ISSUES.md, docs 0.5 (read 2026-12-25), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-26), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-28)_
+_Sources: GitHub search 2026-11-02, README, README (2026-11-11), README, INSTALL-PI (2026-11-15), README, RELEASE-NOTES, docs (2026-11-16), README, RELEASE-NOTES 0.5.1, docs (2026-11-18), docs troubleshooting, web-ui (2026-11-22), README, RELEASE-NOTES 0.5.1.1, INSTALL-PI, docs (2026-11-23), README, RELEASE-NOTES 0.5.1.2, install and upgrade docs (2026-11-25), README, RELEASE-NOTES 0.5.2, KNOWN-ISSUES, PATCHER, docs insert-fx, morph, what-works-now (2026-11-28), README, RELEASE-NOTES 0.5.3, KNOWN-ISSUES, PATCHER, docs (2026-12-03; read 2026-12-04), docs roadmap (2026-12-05; read 2026-12-06), src/content/docs/getting-started/analog-four.md (read 2026-12-21), RELEASE-NOTES.md, KNOWN-ISSUES.md, docs 0.5 (read 2026-12-25), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-26), RELEASE-NOTES.md, KNOWN-ISSUES.md (read 2026-12-28), RELEASE-NOTES.md, README.md, public/patcher/builds.json (read 2027-01-02)_
 
 </details>
 
@@ -1670,20 +1722,23 @@ Program your Digitakt from the desktop. Fetch a pattern, edit the steps and samp
 - MIDI import
 - sample upload to the +Drive
 - offline playback
+- a built-in emulated Digitakt for when none is connected
+
+**Good to know:** The OS update tab has never been tried with a real file or unit. The built-in emulator needs your own Elektron OS file.
 
 [repo](https://github.com/mk3stn3r/digitaktEditor)
 
 <details><summary>Details and change log</summary>
 
-Version: main 2026-12-28: also builds on macOS (universal, hosts Audio Units) and Windows 10 or newer main 2026-12-27: four front ends on one engine (desktop window, terminal, browser and VST3), a manual and a cheat sheet; built for Digitakt mk1 OS 1.52 on Linux Mint main @ 08a6c0c (2026-10-16), no releases
+Version: main (2027-01-01), no releases: desktop window, terminal, browser and VST3 front ends, play/stop/record/overdub above the grid, a built-in C++ emulated Digitakt (also alone as a program and VST3); built on Linux Mint, also compiles on macOS and Windows
 
-Base OS: Digitakt MKI; offline sample playback over USB audio needs OS 1.20 or later
+Base OS: Digitakt mk1, built for OS 1.52; recording from the computer over USB audio needs 1.20 or later; the built-in emulator was tried with OS 1.53 and 1.54 files
 
-Native desktop app (C++/JUCE, built for Linux, CMake also for macOS/Windows): downloads a pattern or a whole project over USB MIDI, edits the step grid and sample locks, imports MIDI files, uploads samples to the +Drive and plays patterns offline through the computer. The README says the format layer is a C++ port of elk-herd rather than a wrapper, and that it writes lanes elk-herd only decodes. BSD-2-Clause (licence file carries elk-herd's copyright). Was in ignore.yml as an empty repo; re-reviewed 2026-11-03 after altstrument listed it. 2026-12-31 (README): an Emulated Digitakt mode built on digiemu for when no unit is connected; it runs a test program in place of Elektron's OS, so whether the real OS takes a pattern that way is untried. 2027-01-02 (README, LICENSE.txt): the built-in emulated Digitakt (a C++ digiemu, also as a program and VST3) is GPL-3.0-or-later, outside the editor's BSD licence; tried on Linux only.
+Native desktop app (C++/JUCE, built for Linux, CMake also for macOS/Windows): downloads a pattern or a whole project over USB MIDI, edits the step grid and sample locks, imports MIDI files, uploads samples to the +Drive and plays patterns offline through the computer. The README says the format layer is a C++ port of elk-herd rather than a wrapper, and that it writes lanes elk-herd only decodes. BSD-2-Clause (licence file carries elk-herd's copyright). Was in ignore.yml as an empty repo; re-reviewed 2026-11-03 after altstrument listed it. 2026-12-31 (README): an Emulated Digitakt mode built on digiemu for when no unit is connected; it runs a test program in place of Elektron's OS, so whether the real OS takes a pattern that way is untried. 2027-01-02 (README, LICENSE.txt): the built-in emulated Digitakt (a C++ digiemu, also as a program and VST3) is GPL-3.0-or-later, outside the editor's BSD licence; tried on Linux only. 2027-01-02 (file list): the repository commits firmware.zip with Elektron's Digitakt OS files (1.52A to 1.54) and a built custom firmware, although the README says the OS is not included; vst3/ also holds other makers' plug-in binaries.
 
 _Related: port of `elk-herd` (README: format layer ported to C++ from elk-herd) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-03), README, README, docs/MANUAL.md (read 2026-12-28)_
+_Sources: altstrument (2026-11-03), README, README, docs/MANUAL.md (read 2026-12-28), README.md, docs/MANUAL.md, LICENSE.txt, firmware.zip (read 2027-01-02)_
 
 </details>
 
@@ -1696,7 +1751,7 @@ A messy sample pool is hard to fix by hand, because every kit points into it. Th
 - reorder, drop and de-duplicate samples
 - kits and sample locks keep working
 
-**Good to know:** Works on a project file; use elk-herd to get it off the device and back.
+**Good to know:** Works on a .syx project dump; elk-herd fetches and sends it. Sending overwrites the loaded project. An LFO aimed at the sample slot will sweep other samples afterwards.
 
 [repo](https://github.com/daguilarc/digitakt_reorder)
 
@@ -1704,11 +1759,13 @@ A messy sample pool is hard to fix by hand, because every kit points into it. Th
 
 Version: main @ 21b4103 (2026-08-19)
 
+Base OS: Digitakt mk1 OS 1.52A
+
 Python library and job template that reorders, drops and de-duplicates the sample pool of a Digitakt project dump and remaps every kit and sample-lock reference. Works on a .syx file fetched and sent with elk-herd; no MIDI code. MIT.
 
 _Related: builds on `elk-herd` (README: works on .syx dumps fetched and sent with elk-herd) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: altstrument (2026-11-03), README_
+_Sources: altstrument (2026-11-03), README, README.md (read 2027-01-02)_
 
 </details>
 
@@ -1776,7 +1833,7 @@ Dress up your Digitakt mk1. Pick a theme or mix your own colours, give each trac
 
 Version: ledcolors 1.2 (tag 1.2LEDCOLORS, 2026-12-10): LED LOCKS, LED SCALE and LED ROOT, LED LFO, MOOD LAMP, LED FX SLOW; needs Elekloader core 4.4 or later. 1.1.1-1.1.3 (2026-12-03/09): fixes, among them trig keys going dark when DIGIARCADE or VISUALS was not in the build. Before: ledcolors 1.1 (tag 1.1LEDCOLORS, 2026-11-23)
 
-Base OS: Digitakt MKI OS 1.54; elekloader core 4.0.1 or later and seq-events (since 0.6); djfilter 0.6+ optional
+Base OS: Digitakt MKI OS 1.54; elekloader core 4.4 or later and seq-events; djfilter 0.6+ optional
 
 Tests: 1.2 tested on a Digitakt MKI with OS 1.54; 1.1.2 and 1.1.3 on OS 1.54 with Core 4.5; 1.1.1's standby fix not yet confirmed (README, 2026-12-10). 0.9 tested by the author on a Digitakt MKI with OS 1.54 (themes, custom colours incl. editing RED with a coloured track, per-track colours, quick-mute colours, LED FX HEAT/RIPPLE/BREATH, HEAT following djfilter, settings across a power cycle); earlier versions in digiemu (mod README, read 2026-11-18); 1.0 and 1.1 (DigiARCADE game lights, BLOOM, only RIPPLE while recording) also tested on the unit (read 2026-11-24)
 
@@ -1784,7 +1841,7 @@ LED theme editor and standby light show: six themes plus CUSTOM, eleven colour f
 
 _Related: mod for `elekloader` (README: an Elekloader mod for core 4.1); uses tool `digiemu` (README: tested in the digiemu emulator against OS 1.54) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-11-17), README, mod README, mod.json (0.9, 2026-11-18), README, mod README, mod.json (1.1, 2026-11-24), README, mod README, mod.json (1.2, 2026-12-10)_
+_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-11-17), README, mod README, mod.json (0.9, 2026-11-18), README, mod README, mod.json (1.1, 2026-11-24), README, mod README, mod.json (1.2, 2026-12-10), digitakt-ledcolors/README.md (read 2027-01-02)_
 
 </details>
 
@@ -1904,11 +1961,11 @@ Version: digiarcade 0.1 (README, 2026-11-23)
 
 Base OS: Digitakt MKI OS 1.54 only; elekloader core 4.4 and seq-events; ledcolors 1.0+ optional for the trig lights
 
-An elekloader mod with 21 games on one master page (FUNC + LFO, then the ARC page). Many play along with the pattern: notes fall on the steps, enemies march to the tempo, and games play the user's own track sounds (knob D picks the track). While a game is open the trig keys belong to it. Best scores and settings are kept in one 512-byte eMMC block (0x6004d). Snake and Pong moved here from flexmods' VISUALS. With LED COLORS in the build the trig keys light up for every game. Created 2026-11-18 empty (then a candidate); first content 2026-11-23. The README states no unit test.
+An elekloader mod with 21 games on one master page (FUNC + LFO, then the ARC page). Many play along with the pattern: notes fall on the steps, enemies march to the tempo, and games play the user's own track sounds (knob D picks the track). While a game is open the trig keys belong to it. Best scores and settings are kept in one 512-byte eMMC block (0x6004d). Snake and Pong moved here from flexmods' VISUALS. With LED COLORS in the build the trig keys light up for every game. Created 2026-11-18 empty (then a candidate); first content 2026-11-23. The README states no unit test. 2026-11-23: the README says DigiARCADE was tested on a Digitakt mk1 with OS 1.54 and LED COLORS (replaces the earlier note that it states no unit test).
 
 _Related: mod for `elekloader` (README: an Elekloader mod; add digiarcade with core 4.4 and seq-events to the build) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-19, README (2026-11-24)_
+_Sources: state/NEW.md 2026-11-19, README (2026-11-24), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2000,7 +2057,32 @@ Pitch bend, mod wheel, aftertouch and breath controller from an external keyboar
 
 _Related: mod for `modwerk` (README: a module for Modwerk, written with the Modwerk SDK); uses tool `digiemu` (README: tested on the firmware in the digiemu emulator) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-12-21), docs/RESEARCH-OS154, docs/HARDWARE-TESTS, TESTING, results/hardware (2026-12-28)_
+_Sources: GitHub search 2026-11-06, README, README (2026-11-11), README (2026-12-21), docs/RESEARCH-OS154, docs/HARDWARE-TESTS, TESTING, results/hardware (2026-12-28), TODO.md, README.md (read 2027-01-02)_
+
+</details>
+
+### sample-shepherd
+
+**A command-line tool that organises a sample library, exports it per instrument and syncs it to a sampler without breaking the projects on it.**
+
+Thirty thousand samples and no idea what is where? sample-shepherd sorts your library, puts the right selection on the sampler and never deletes a sound that one of your projects still needs.
+
+- sorts and exports a sample library
+- syncs it to the device
+- backs up projects first
+- copies new recordings off the device and sorts them
+
+**Good to know:** Used with a Digitakt II only so far. A desktop app is in the works.
+
+[repo](https://github.com/julesyoungberg/sample-shepherd)
+
+<details><summary>Details and change log</summary>
+
+Organises a sample library (through Fourier Samples), exports it per device profile and syncs it to a sampler without breaking the projects on it: backs up projects, works out which samples they use, plans uploads and deletions and carries them out resumably; never deletes a sample a project uses. Elektron devices through elektroid-cli; used only with a Digitakt II so far (about 30,000 samples over a USB link measured at about 77 KB/s). Licence not stated. Found by GitHub search 2026-11-07. 2026-11-10: the CLI reports sync progress as JSON events and stops a sync cleanly between files, for a planned desktop app. 2026-11-11: `plan-edit` turns rows of a sync plan off or on by id. 2026-11-12: `library index` writes a read-only SQLite index of a library (path, category, duration, format, hash) for the desktop app's browser. 2026-11-13: library index --ratings fills each file's rating (keep, drop, misfiled) from Fourier's review file, read only. 2026-11-17 (app/README.md, docs): the desktop app's first piece exists in app/: a SvelteKit front end with a style sheet page; the Tauri shell and the CLI sidecar come next. Nothing new on the device side. 2026-11-18 (docs/cli): `library ls` lists the indexed samples (with --json, one row event per sample for the app). Nothing new on the device side. 2026-11-19 (docs, app/README): the app's first Library screen (folder tree, sample table, filters) reads a recorded library ls run. Nothing new on the device side. 2026-11-20 (app/README, docs): the Library screen adds a "terrain" (folders as bands sized by sample count); the CLI refuses a --db that is not a library index. Nothing new on the device side. 2026-11-21 (app/README, docs/cli): `export check --json` reports every issue a render would hit on the device (too many files in a folder, folders too deep, wrong rate or bit depth, Elektron names over 32 characters) as rows, and the app gains an Export check screen (shown with a digitakt_2_50_3 profile run). Nothing new on the device side. 2026-11-22 (app/README, CLAUDE.md, desktop plan): the desktop app now has its Tauri shell (a native window around the screens, still reading recorded runs; the CLI sidecar comes next). Nothing new on the device side. 2026-11-23 (README, docs/fourier-patches): profiles digitakt_2_50_5 and generic_folder_5 sort up to five folder levels (a crowded group splits once more); not yet tried on a Digitakt. The project now carries 11 patches to the Fourier sorter. 2026-11-24 (app README, desktop plan): the desktop app gains a Sync plan screen (the plan's totals and two flows sized by bytes, export into the device and what's on the device to its fate; clicking a band filters the rows), fed by a recorded run until the sidecar exists. 2026-11-25: the desktop app gains a Device screen with a +Drive map (each sample sized by bytes, used and deleted ones marked), fed by the new `device listing --json` rows; free space waits for `device info` capacity. 2026-11-26 (docs/cli, app README): `device info` now reports each storage's size, used and free bytes (+Drive and RAM) from `elektroid-cli df`, rounded by Elektroid to four significant digits, also as `--json` storage rows; the Device screen adds a space strip from it. 2026-11-28 (app README, desktop plan): the desktop shell's Library screen now shows live data from the command-line tool; nothing new on the device side. 2026-11-29 (app README, desktop plan): the desktop app can now ship the command-line tool inside it (a PyInstaller folder of about 40 MB, built on each OS), so it no longer needs the tool on PATH; nothing new on the device side. 2026-12-02 (app/README, work log): the desktop app reads the Device screen through the CLI and gains a Setup screen that lists the helper tools the CLI needs, with path and version. 2026-12-02 (app/README): a Sync screen shows a recorded sync run (progress, bytes, time left, resume note); running sync from the app and Stop/Resume come next. Nothing new on the device side. 2026-12-04 (app README, docs/cli): `device listing --json` streams a progress event per folder read, shown live on the desktop Device screen; stopping a running command from the shell is not built yet. Nothing new on the device side. 2026-12-05 (docs/cli, desktop plan): when the app has to kill a stuck CLI, the elektroid-cli it started inherits the per-device lock and keeps it until its current file is done, so no other sample-shepherd command reaches the device meanwhile; it still cannot see Elektron Transfer or an elektroid-cli started by hand. 2026-12-06: also uploads WAVs into the empty slots of a Korg Volca Sample 2 through elektroid-cli (volca ls, volca upload; not an Elektron device). Only the Digitakt II has been used with real hardware. 2026-12-07 (README, LICENSE, docs): licence GPL-3.0-or-later (LICENSE added; the Fourier patches stay Apache-2.0); an optional ingest extra (stem separation, analysis, fingerprints) stays out of the desktop app because it brings GPL and AGPL code; an agent skill teaches the CLI with dry runs first and deletes only with the user's OK. 2026-12-18 (app README, desktop-app plan): an Organize screen for sorting samples before they go to the device. 2026-12-19 (app README): a Settings screen (theme, config paths read-only, shortcuts). 2026-12-20 (CLI docs, desktop-app plan): work on running the organize build from the app; no device-side change. 2026-12-23 (app/README.md, daily notes): the desktop app's Plan screen can turn single sync rows off and on. 2026-12-24 (docs/cli/commands.md, app/README.md): export kits builds 16-slot genre kits for a Digitakt's tracks; export song-kits picks the sounds closest to the hits of reference songs; a library index in SQLite; native folder pickers. 2026-12-25 (docs/app/library.md): a first app guide page on finding a sample in the Library. 2026-12-26 (docs/app/organize.md): an app guide page on sorting the library with Organize. 2026-12-27 (docs/app/export.md): an app guide page on checking a render with Export check. 2026-12-28 (docs/app/plan.md, CLI reference): an app guide page on planning a library and an updated CLI reference. 2026-12-29 (docs/app/device.md): an app guide page on the device view.
+
+_Related: uses tool `elektroid` (README: Elektron devices through elektroid-cli) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: GitHub search 2026-11-07, README, app/README.md (2026-11-17), docs, app/README.md (2026-11-19), app/README.md (2026-11-20), app/README.md, docs/cli (2026-11-21), app/README.md, desktop plan (2026-11-22), README, docs/fourier-patches (2026-11-23), app/README.md, desktop plan (2026-11-24), app/README.md, docs/cli, desktop plan (2026-11-25), docs/cli, app/README.md (2026-11-26), README, docs/cli: sizes in KiB/MiB/GiB, about 75 KiB/s on the Digitakt II (2026-11-27), app README, desktop plan (2026-11-28), app/README.md (2026-12-02), app/README.md (2026-12-03), app/README.md, docs/cli/commands.md (2026-12-03; read 2026-12-04), docs/cli/commands.md, docs/desktop-app-plan.md (2026-12-05; read 2026-12-06), README, docs/cli (2026-12-06; read 2026-12-07), README, LICENSE, docs/cli/ingest.md, skills/sample-shepherd/SKILL.md (2026-12-07; read 2026-12-08), docs/cli/commands.md (read 2026-12-16): a stopped library index keeps the files read and drops rows of files that are gone, docs/cli/commands.md (read 2026-12-17), app/README.md, docs/desktop-app-plan.md (read 2026-12-18), README (2026-12-21), docs/cli/recordings.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -2051,7 +2133,7 @@ What if the filter were an effect pedal? Filter-FX adds modes that talk, fold, c
 
 Version: 1.2
 
-Base OS: Digitakt mk1; Digitone mk1 / Keys
+Base OS: Digitakt mk1 OS 1.54; Digitone mk1 / Keys OS 1.44
 
 Tests: shop: both builds tested on hardware, stable
 
@@ -2059,7 +2141,7 @@ Seven filter-based effect modes per track: VOWEL, BANK, FOLD, CRUSH, RING, PHASE
 
 _Related: mod for `elekloader` (elekloader web/catalog.json lists its .elemod files) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11)_
+_Sources: elekloader mod shop catalog 2026-11-08, README (2026-11-11), releases/README.md, README.md (read 2027-01-02)_
 
 </details>
 
@@ -2089,7 +2171,7 @@ A Minimoog Model D-style oscillator section for the Digitakt mk1: three oscillat
 
 _Related: mod for `elekloader` (README: included in a custom OS composed with Elekloader) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README (2026-11-11)_
+_Sources: state/NEW.md 2026-11-10, README, README (2026-11-11), docs/development.md (read 2027-01-02)_
 
 </details>
 
@@ -2103,6 +2185,8 @@ A test lab for AI agents. elkbench lets coding assistants try a mod on an emulat
 - one agent per unit at a time
 - screenshots and audio checks
 
+**Good to know:** Digitakt support has not been tried on a real unit.
+
 [repo](https://github.com/Iced-Cream/elkbench)
 
 <details><summary>Details and change log</summary>
@@ -2111,7 +2195,25 @@ One local MCP server per PC that gives AI agent sessions the same tools for test
 
 _Related: uses tool `analog-emu` (README: emulator first; sidecar-emu reaches analog-emu through it) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24)_
+_Sources: state/NEW.md 2026-11-10, README, README, config.example.toml (2026-11-14), README, agents/elkbench-runner.md, docs/testing-practices.md (read 2026-12-24), README.md (read 2027-01-02)_
+
+</details>
+
+### sidecar-emu (Sidecar emulator)
+
+**An emulator of the Raspberry Pi that runs the Sidecar engine, with stand-ins for the Analog Rytm, Analog Four and Digitakt.**
+
+Sidecar without the hardware. This emulator stands in for the Raspberry Pi and pretends that Elektron machines are plugged into it, so developers can rehearse risky updates and two-box setups at their desk.
+
+[repo](https://github.com/Sidecar-Expander/sidecar-emu)
+
+<details><summary>Details and change log</summary>
+
+QEMU cut down to the Raspberry Pi 4B and the devices Sidecar's engine needs: boots the Sidecar engine image, answers over Ethernet, puts an Analog Rytm MKII stand-in on its USB-A side and gives its USB-C gadget a raw MIDI TCP port, so an OS upgrade or an elkbench run can go through the emulated Pi into analog-emu. A local experiment, not meant for QEMU upstream. 2026-11-19 (README): a usb-teensy device stands in for the Teensy 4.1 relay of the Sidecar firmware (its link protocol and the HalfKay bootloader, with fault options for flows that failed on the unit), behind an emulated high-speed USB hub, so a Teensy flash through the Pi can be rehearsed in the emulator. 2026-11-22 (README): an Analog Four MKII stand-in (usb-a4, USB id 1935:0b47, same link protocol as the Rytm stand-in: 256-byte blocks in for 8 channels, 200-byte blocks out for 6) makes a two-box Pi possible, with a gate script that boots, unplugs and replugs the Rytm and the A4 in both orders. The emulated Pi now has its SD card on EMMC2 as the real Pi 4. The Digitakt is not modelled. 2026-11-23 (README): several gate runs can share one host: stubs link over unix sockets in a private folder and forwarded ports fall back to free ones. 2026-11-27 (README): a Digitakt (mk1) stand-in, usb-digitakt (USB id 1935:0b2c), speaks the same link protocol with 368-byte blocks in for 12 channels (MAIN, tracks 1-8, INPUT) and 88-byte blocks out for 2, taken from the Sidecar firmware's device profile table; nothing of the Digitakt's firmware is in it and no Digitakt emulator stands behind it (a stub plays a sine on MAIN). The two-box gate now takes any pair of Rytm, A4 and Digitakt in both attach orders and can check the engine's slots and per-box voice requests (Rytm 8, A4 4, Digitakt 8). 2026-12-28 (repository address): moved from Iced-Cream to the Sidecar-Expander organisation.
+
+_Related: uses tool `analog-emu` (README: through the emulated Pi into analog-emu); cites `sidecar-expander` (README: emulates the Sidecar engine) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
+
+_Sources: state/NEW.md 2026-11-10, README, README (2026-11-19), README (2026-11-22), README (2026-11-23), README (2026-11-27), repository address (2026-12-28), README.md, sidecar/run-sidecar.sh (read 2027-01-02)_
 
 </details>
 
@@ -2124,6 +2226,8 @@ Your finger on the record. MASHUP always remembers the last seconds of the Digit
 - repeats, scrambles and half time
 - rolls, pitch steps and spin-backs
 - the pattern returns in place
+
+**Good to know:** It borrows the recorder's memory: it pauses while the recorder is armed or recording and overwrites the last take, so save a take first. In MASHUP mode the trig keys do not play their tracks.
 
 [repo](https://github.com/ClaidArremer/digitakt-mashup)
 
@@ -2139,7 +2243,7 @@ Performance repeats from an always-on buffer of the master mix: with MASHUP mode
 
 _Related: mod for `elekloader` (README: an elekloader mod, built with core 4.1); uses tool `digiemu` (README: OS 1.54 addresses found and checked in digiemu) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-14, README (2026-11-13), CHANGELOG.md, CHANGELOG, README (2026-12-10; read 2026-12-11)_
+_Sources: state/NEW.md 2026-11-14, README (2026-11-13), CHANGELOG.md, CHANGELOG, README (2026-12-10; read 2026-12-11), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2185,7 +2289,7 @@ Flash once, then collect mods like cartridges. TELOS puts a small store on your 
 - safe start after a crash
 - projects remember their mods on several devices
 
-**Good to know:** Only mods made for this kind of loading work. The newest versions had not run on a unit under the TELOS name when we read them.
+**Good to know:** Only mods made for this kind of loading work. The Digitone mk1, Analog Four and Rytm ports have run on real units; the Digitakt, Digitone II, Model and Octatrack ports only in emulators.
 
 [repo](https://github.com/elekloader/telos)
 
@@ -2201,7 +2305,7 @@ An elekloader build that is flashed once and then links more mods at every boot 
 
 _Related: builds on `elekloader` (README: part of elekloader; built as an elekloader mod with core-dn1 and its +Drive boot linker) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31)_
+_Sources: state/NEW.md 2026-11-15, README (2026-11-15), README, POC.md, octatrack/README.md and design/*.md (2026-11-17), README, a4mk2/ and ar2/ README and mod.json, vendor/drive-loader-*/README (2026-11-22), README, digitakt2, digitone2, models READMEs, mod.json files (2026-12-02), README (2026-12-03; read 2026-12-04), README, a4mk2/ and ar2/ README and mod.json, vendor READMEs, tag v0.4.1 (2026-12-05), README, digitakt/mod.json, tag v0.4.2 (2026-12-06; read 2026-12-07), README, a4mk2 and ar2 READMEs and mod.json (0.5; read 2026-12-17), README, a4mk2 and ar2 READMEs and mod.json, vendor READMEs (0.6; read 2026-12-18), README, a4mk2 and ar2 READMEs and mod.json (0.7; read 2026-12-19), README.md, a4mk2/README.md, ar2/README.md (read 2026-12-31), README.md, a4mk2/README.md (read 2027-01-02)_
 
 </details>
 
@@ -2280,7 +2384,7 @@ Change key in the middle of a jam. Track 9 of the Digitakt mk1 becomes the boss:
 - your own scale map
 - set per track and pattern
 
-**Good to know:** It affects sequenced trigs only, not notes you play live.
+**Good to know:** It affects sequenced trigs only, not notes you play live. It keeps its per-track switches in track 9's CC values, so keep track 9's MIDI channel off.
 
 [repo](https://github.com/zambari/t9-keyscale)
 
@@ -2296,7 +2400,7 @@ Track 9 (the first MIDI track) becomes a key track: its note trigs transpose cho
 
 _Related: mod for `elekloader` (README: an elekloader mod for the Digitakt mk1 (core 4.1, seq-events)) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: GitHub search 2026-11-20, README (2026-11-20), mod.json, README, devs.md, mod.json 0.14 (2026-11-21)_
+_Sources: GitHub search 2026-11-20, README (2026-11-20), mod.json, README, devs.md, mod.json 0.14 (2026-11-21), devs.md (read 2027-01-02)_
 
 </details>
 
@@ -2447,11 +2551,11 @@ Base OS: Digitakt mk1 OS 1.54; elekloader core 4.1+
 
 Tests: v0.2 flashed and working on the author's Digitakt mk1 (OS 1.54), per the README of 2026-12-12; envelope and UI tests in digiemu on the real build
 
-Five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1, after Modwerk's Improved AMP for the Analog Rytm. FUNC + A picks the curve (STK, LIN, EXP, LOG, PNCH), FUNC + B the hold (FREE or SYNC, 16 note values); times match the stock's, shaped decays end where stock is 40 dB down. Settings live in RAM (STK and FREE at power-on). Hooks 0x400716c0, the first routine in digihealth's FAST AUDIO block. Besides the .elemod, the repo holds built full OS images in build/ (they contain Elektron's OS). One commit, created 2026-11-22. Found by GitHub search 2026-11-23.
+Five AMP envelope curves and a tempo-synced hold per track on the Digitakt mk1, after Modwerk's Improved AMP for the Analog Rytm. FUNC + A picks the curve (STK, LIN, EXP, LOG, PNCH), FUNC + B the hold (FREE or SYNC, 16 note values); times match the stock's, shaped decays end where stock is 40 dB down. Settings live in RAM (STK and FREE at power-on). Hooks 0x400716c0, the first routine in digihealth's FAST AUDIO block. Besides the .elemod, the repo holds built full OS images in build/ (they contain Elektron's OS). One commit, created 2026-11-22. Found by GitHub search 2026-11-23. 2026-12-12 (README, file list): v0.2 ships as an elekloader mod only; the built OS images are gone from the repository.
 
 _Related: mod for `elekloader` (README: an elekloader .elemod needing core 4.1+); cites `digihealth` (README: hooks the first routine of digihealth's FAST AUDIO block) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-11-23, README, mod.json (2026-11-23), README.md, tag v0.2 (2026-12-12; read 2026-12-13)_
+_Sources: state/NEW.md 2026-11-23, README, mod.json (2026-11-23), README.md, tag v0.2 (2026-12-12; read 2026-12-13), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2481,7 +2585,7 @@ A small utility mod written once against elekloader's standard events (std1) tha
 
 _Related: mod for `elekloader` (README: a mod for elekloader, built on its std1 cores) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01)_
+_Sources: state/NEW.md 2026-12-01, README, mod.json, LICENSE (2026-12-01), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2528,7 +2632,7 @@ PLAY+ with the brakes removed. ULTRA gives the Digitakt mk1's ONESHOT machine a 
 
 **30** Play modes
 
-**Good to know:** Replaces PLAY+; the two cannot share a build.
+**Good to know:** Replaces PLAY+; the two cannot share a build. Experimental: the author's source notes say the target build and processor load are not yet verified.
 
 [repo](https://github.com/sumuglitch/playplus-ultra)
 
@@ -2544,7 +2648,7 @@ An expanded PLAY+: 30 values for the ONESHOT machine's PLAY knob (the stock four
 
 _Related: mod for `elekloader` (README: needs elekloader core and machine-pages); builds on `play-dt` (README: based on the original PLAY+ by JohanStache; mod.json keeps id play-dt) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-09, README, source/playplus-ultra-1.1.0-eco README and mod.json (2026-12-09)_
+_Sources: state/NEW.md 2026-12-09, README, source/playplus-ultra-1.1.0-eco README and mod.json (2026-12-09), source/playplus-ultra-1.1.0-eco/README.md (read 2027-01-02)_
 
 </details>
 
@@ -2572,7 +2676,7 @@ Tests: the author's Syntakt on OS 1.42, 2026-12-07; the other devices are not re
 
 Python library, command line and MCP server that set any parameter of an Elektron box over USB MIDI (CC/NRPN from the published MIDI tables), save and apply snapshots, receive and send SysEx dumps, and let an AI assistant drive the box and Ableton Live. Full support for Syntakt, Digitakt, Digitakt II, Digitone, Digitone II, Analog Rytm MKII, Analog Four MKII and Model:Cycles/Samples; Octatrack MKII partial (provisional channel map); Tonverk partial (audio tracks 1-8), not listed here as Tonverk is not in scope yet. Changes nothing in the firmware; sending a dump back replaces data on the unit. Created 2026-12-08. Found by GitHub search 2026-12-09. 2026-12-28 (hardware log): a run on a Syntakt with OS 1.42 passed, with one hang on the computer side found and fixed (I376).
 
-_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28)_
+_Sources: state/NEW.md 2026-12-09, README, tags (2026-12-09), docs/HARDWARE-LOG, docs/VERIFY (2026-12-28), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2595,7 +2699,7 @@ Base OS: Digitakt OS 1.52A and Syntakt OS 1.40A pattern dumps (other versions un
 
 Reads a Digitakt (mk1) pattern dump and writes its sequencer data into a Syntakt pattern: trigs of the 8 audio tracks, notes, velocity, microtiming, trig conditions and the shared FLTR, AMP, LFO, delay and reverb locks, with condition and parameter ids mapped through tables the author measured. Documents both pattern formats (docs/FORMAT.md, docs/CALIBRATION.md). Changes nothing in the firmware; sending a pattern replaces it on the unit. Created 2026-12-12. Found by GitHub search 2026-12-13.
 
-_Sources: state/NEW.md 2026-12-13, README, file list, git history (2026-12-13)_
+_Sources: state/NEW.md 2026-12-13, README, file list, git history (2026-12-13), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2617,7 +2721,7 @@ Base OS: Digitakt (mk1) OS 1.54
 
 Converts kit samples to 48 kHz 16-bit mono, then, after the user uploads them with Transfer, reads each sample's hash and id back over USB and writes .dtsnd Sound files for import into a sound bank; the .dtsnd format is described in tools/DTSND_FORMAT.md. Its USB tool sends only read-only SysEx requests (0x02, 0x10, 0x22, 0x28, 0x53). No audio included. Created 2026-12-12. Found by GitHub search 2026-12-13.
 
-_Sources: state/NEW.md 2026-12-13, README, file list (2026-12-13)_
+_Sources: state/NEW.md 2026-12-13, README, file list (2026-12-13), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2632,13 +2736,15 @@ The Digitakt mk1's reverb had more to give. VERB+ opens a second page with size,
 - FREEZE
 - tempo-synced pre-delay
 
-**13** Presets
+**19** Presets
+
+**Good to know:** Track 16 becomes the reverb's automation track and no longer chooses its CC numbers. It cannot share a build with VERB-DT or DUBTAKT.
 
 [repo](https://github.com/JohanStache/verbplus-dt)
 
 <details><summary>Details and change log</summary>
 
-Version: 0.30 with MUTE+ 0.6 in the builds (README, 2026-12-23). Before: 0.30 (tag v0.30, 2026-12-21): a new project starts at the stock reverb again (I354); LOFI down to 4 kHz in finer steps (0.29); lighter when idle (0.28) and WIDE in assembly (0.27, about 1,500 to 880 cycles a block, same output); builds bundle MUTE+ 0.5 and digihealth 1.2, one also CHRD 0.1 and machine-pages 1.12. Before: 0.26.1 (tag v0.26.1, 2026-12-19): the same code as 0.26, a version bump for the shop listing's 'tested on a unit' note. Before: 0.26 (tag v0.26, 2026-12-16): track 16 becomes the reverb's automation track (two performance pages, an LFO page that moves the reverb's parameters, mute types and INPUT THROW with MUTE+ 0.4). Before: 0.9 (2026-12-14, untagged): 19 presets ordered by size with STOCK in the middle; a preset loads once the knob rests, inside a short level dip; SIZE glides at most 2 samples a block. Before: 0.7.1 (2026-12-14, untagged)
+Version: 0.30 with MUTE+ 0.7 in the builds (README, 2026-12-25). Before: 0.30 with MUTE+ 0.6 (2026-12-23); 0.30 (tag v0.30, 2026-12-21): a new project starts at the stock reverb again (I354).
 
 Base OS: Digitakt mk1 OS 1.54; elekloader core 4.4 with seq-events 0.1
 
@@ -2648,7 +2754,7 @@ Runs the stock reverb code and DMA and changes only what that code reads (line a
 
 _Related: cites `delayplus-dt` (README: a combined build with DELAY+ 0.23 is kept in the delayplus-dt repo); cites `muteplus-dt` (README: 0.26 builds include MUTE+ 0.4, which sets track 16's ring-out and INPUT THROW); mod for `elekloader` (README: an elekloader mod for OS 1.54; the build includes core 4.4); cites `digihealth` (README: builds include digihealth 1.2 and point to its CPU page) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-14, README, mod.json, file list (2026-12-14), README (2026-12-14, v0.9; read 2026-12-15), README (2026-12-16, v0.26; read 2026-12-17), README (0.26.1; read 2026-12-20), README (0.27-0.30; read 2026-12-22), README (read 2026-12-24)_
+_Sources: state/NEW.md 2026-12-14, README, mod.json, file list (2026-12-14), README (2026-12-14, v0.9; read 2026-12-15), README (2026-12-16, v0.26; read 2026-12-17), README (0.26.1; read 2026-12-20), README (0.27-0.30; read 2026-12-22), README (read 2026-12-24), README.md, mod.json (read 2027-01-02)_
 
 </details>
 
@@ -2697,7 +2803,7 @@ Slides on a sampler, scenes on a synth. Slide Trigs lets pitch and parameters gl
 
 **4** Scenes
 
-**Good to know:** Scenes needs Taktone, and Elektron Transfer leaves its data out of backups.
+**Good to know:** Scenes needs Taktone, and Elektron Transfer leaves its data out of backups. Slide Trigs cannot be built together with GLIDE.
 
 [repo](https://github.com/water-feature/elektron-mods)
 
@@ -2713,7 +2819,7 @@ Slide Trigs adds pitch and parameter slides into a sequencer step: the slide sta
 
 _Related: mod for `elekloader` (README: Elekloader mods; each needs elekloader's Digitakt core); cites `taktone` (README: both mods run on Taktone; Scenes is for Taktone only) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-16, README, slides/README, scenes/README, RELEASE.md, SHOP.md, TESTING.md (2026-12-16), taktone-scenes-1.0.1.md, BUILD.md, LICENSE-MIT (read 2026-12-19)_
+_Sources: state/NEW.md 2026-12-16, README, slides/README, scenes/README, RELEASE.md, SHOP.md, TESTING.md (2026-12-16), taktone-scenes-1.0.1.md, BUILD.md, LICENSE-MIT (read 2026-12-19), README.md, slides/mod/mod.json (read 2027-01-02)_
 
 </details>
 
@@ -2725,15 +2831,18 @@ What did I actually do in that song? This tool reads a Digitakt mk1 project and 
 
 - table or CSV of every song's rows
 - one pattern's sequence as text or as a MIDI file
+- a whole song as MIDI files following its rows
 - offline HTML overview of active tracks and samples
 
 [repo](https://github.com/miguelRivero/digitakt-project-visualizer)
 
 <details><summary>Details and change log</summary>
 
+Base OS: Digitakt mk1 OS 1.54
+
 Reads a .dtprj file and prints, per song, which tracks play in each part, the sample of each track and the channel, bank and program of the MIDI tracks; it can also print one pattern's trigs with notes, velocity, micro-timing, conditions and p-locks, write that pattern as a MIDI file, and write an offline HTML table. Standard library only; never writes the project. docs/FORMAT.md separates what was verified against photos of the device's screen from what is hypothesis (for example, a song row's tempo is big-endian BPM x 120). Created 2026-12-15. Found by GitHub search 2026-12-16.
 
-_Sources: state/NEW.md 2026-12-16, README, docs/FORMAT.md headings (2026-12-16)_
+_Sources: state/NEW.md 2026-12-16, README, docs/FORMAT.md headings (2026-12-16), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2754,7 +2863,7 @@ Dub sirens at the ready. DELAY+ expands the Digitakt mk1's delay with resonance,
 
 <details><summary>Details and change log</summary>
 
-Version: 0.31 with MUTE+ 0.6 in the builds (README, 2026-12-23). Before: 0.31 (tag v0.31, 2026-12-21; tags 0.24 to 0.31 since 2026-12-17): presets on their own knob (page 2, D), FREEZE on a knob, RESO that no longer runs away (0.30), a new project starting at the stock delay again (0.29, I354), LOFI down to 4 kHz in finer steps, a CPU guard against the UI freeze (0.27) and lighter LOOP and AGE; builds bundle MUTE+ 0.5, seq-events 0.1 and digihealth 1.2. Before: 0.23 (2026-12-16, untagged): track 15's LFO page moves the delay's own parameters
+Version: 0.31 (2026-12-22), builds bundle MUTE+ 0.7, core 4.4, seq-events 0.1 and digihealth 1.2 (README, 2026-12-25). Before: tags 0.24 to 0.31 since 2026-12-17; 0.23 (2026-12-16, untagged)
 
 Base OS: Digitakt mk1 OS 1.54; elekloader core 4.3 or newer with seq-events 0.1
 
@@ -2764,7 +2873,7 @@ Runs the stock delay code with the stock line and its DMA and changes only what 
 
 _Related: mod for `elekloader` (README: an .elemod that needs elekloader core 4.3 or newer and seq-events); cites `verbplus-dt` (README: runs alongside VERB+, each with its own second page); cites `muteplus-dt` (README: MUTE+ sets how track 15 rings out when muted) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-17, README, file list (2026-12-17), README (0.24-0.31; read 2026-12-22), README (read 2026-12-24)_
+_Sources: state/NEW.md 2026-12-17, README, file list (2026-12-17), README (0.24-0.31; read 2026-12-22), README (read 2026-12-24), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2776,8 +2885,11 @@ A mute should not always be a guillotine. MUTE+ lets each track of the Digitakt 
 
 - fade, cut or filter per track
 - mutes in time with the beat
+- choke groups: a closed hi-hat cuts the open one
 - throws into delay and reverb
 - extra options with DELAY+ and VERB+
+
+**Good to know:** The delay and reverb types need DELAY+ and VERB+. Do not build it together with choke-dt, whose saved groups are not taken over.
 
 [repo](https://github.com/JohanStache/muteplus-dt)
 
@@ -2785,7 +2897,7 @@ A mute should not always be a guillotine. MUTE+ lets each track of the Digitakt 
 
 Version: 0.7 (2026-12-25): PRIO on knob F, a track in a choke group that cuts the others and is never cut by them; on a shared step only it plays 0.6 (tag v0.6, 2026-12-23): choke groups A to D for tracks 1-8 on knob E of the second TRIG page, taken in from choke-dt. Before: 0.5 (tag v0.5, 2026-12-21): a fourth mute type FILTER on tracks 1-8 (a 12 dB low pass closing over TIME), IN (CUT or FADE back) and QUANT (a mute or unmute waits for the next 16th, beat or bar). Before: 0.4.1 (tag v0.4.1, 2026-12-19): the same code as 0.4, a version bump for the shop listing's 'tested on a unit' note. Before: 0.4 (2026-12-16, untagged): INPUT THROW on tracks 15 and 16 opens the delay's or reverb's input only on that track's trigs
 
-Base OS: Digitakt mk1 OS 1.54; elekloader core 4.3 or newer
+Base OS: Digitakt mk1 OS 1.54; elekloader core 4.4 or newer and seq-events
 
 Tests: README (read 2026-12-17): tested in digiemu (the page, its knobs, the stored bits, each type's sound); whether the types survive a pattern save and reload is still to check on the unit. 2026-12-19: the 0.x.1 bump goes with a 'tested on a unit' note on the shop listing; the README gives no details of that test.
 
@@ -2793,7 +2905,7 @@ The muting itself stays stock (FUNC + trig, or mute mode); the mod adds TRIG 2/2
 
 _Related: mod for `elekloader` (README: an .elemod that needs elekloader core 4.3 or newer) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-17, README, file list (2026-12-17), README (0.4.1; read 2026-12-20), README (0.5; read 2026-12-22), README (0.6; read 2026-12-24), README (read 2026-12-26)_
+_Sources: state/NEW.md 2026-12-17, README, file list (2026-12-17), README (0.4.1; read 2026-12-20), README (0.5; read 2026-12-22), README (0.6; read 2026-12-24), README (read 2026-12-26), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2807,8 +2919,9 @@ Finder for your Digitakt. This Mac app shows the +Drive and the project's sample
 - load, move and remove Project RAM samples
 - audition on the Mac, stereo-to-mono copies on the Digitakt II
 - copies samples from a Digitakt II to an original Digitakt
+- deletes +Drive sample files on the original Digitakt, after a confirmation
 
-**Good to know:** Moving or removing a project sample does not update the patterns that use it.
+**Good to know:** Moving or removing a project sample does not update the patterns that use it. Deleting a file from the +Drive of an original Digitakt is permanent.
 
 [repo](https://github.com/junelectric/Digitakt-Sample-Manager)
 
@@ -2820,9 +2933,9 @@ Base OS: Digitakt II OS 1.16 and Digitakt OS 1.53 (others not tested)
 
 Tests: README: developed on a Digitakt II with OS 1.16 and a Digitakt with OS 1.53; 1.0.0 is based on the maintainer's hardware-tested 0.2.12 build; other OS versions not tested (read 2026-12-21)
 
-2026-12-21 (README, PROTOCOL.md in Japanese, file list): a SwiftUI app for macOS 14 or later that talks to the device over USB MIDI with Elektron's transfer SysEx: it lists +Drive folders and Project RAM side by side, auditions samples on the Mac, loads and removes RAM slots without deleting +Drive files, makes mono copies of stereo samples on the Digitakt II and copies samples from a Digitakt II to an original Digitakt. Moving or removing a RAM sample does not update the patterns that use it. Only a fixed list of commands is sent. Created 2026-12-20. Found through the altstrument directory 2026-12-21.
+2026-12-21 (README, PROTOCOL.md in Japanese, file list): a SwiftUI app for macOS 14 or later that talks to the device over USB MIDI with Elektron's transfer SysEx: it lists +Drive folders and Project RAM side by side, auditions samples on the Mac, loads and removes RAM slots without deleting +Drive files, makes mono copies of stereo samples on the Digitakt II and copies samples from a Digitakt II to an original Digitakt. Moving or removing a RAM sample does not update the patterns that use it. Only a fixed list of commands is sent. Created 2026-12-20. Found through the altstrument directory 2026-12-21. 2026-12-21: the app can also delete single sample files on an original Digitakt +Drive (SysEx 0x20), with a confirmation.
 
-_Sources: altstrument (src/content/firmwares/elektron-digitakt/digitakt-sample-manager.yaml, 2026-12-21), README, PROTOCOL.md, file list (2026-12-21)_
+_Sources: altstrument (src/content/firmwares/elektron-digitakt/digitakt-sample-manager.yaml, 2026-12-21), README, PROTOCOL.md, file list (2026-12-21), README.md, PROTOCOL.md (read 2027-01-02)_
 
 </details>
 
@@ -2830,13 +2943,13 @@ _Sources: altstrument (src/content/firmwares/elektron-digitakt/digitakt-sample-m
 
 **A CLAP plugin for Windows that sends audio clips dropped on it from the DAW straight to a Digitakt or Digitakt II over USB.**
 
-Drag a clip from your DAW onto one of eight boxes and it lands on that Digitakt track, already loaded. You can also record what plays through the plugin, in bars that follow the song's tempo, loop it to check, and listen before you send.
+Drag a clip from your DAW onto one of eight boxes and it lands on that Digitakt track, already loaded; on a Digitakt II it is only saved to the +Drive. You can also record what plays through the plugin, in bars that follow the song's tempo, loop it to check, and listen before you send.
 
-- drop a clip on a track box and it loads there
+- drop a clip on a track box and it loads there (first Digitakt)
 - record 1, 2 or 4 bars from the DAW
 - mono, normalise and trim options
 
-**Good to know:** Windows only, and loading on a track changes the current pattern, so save the project to keep it.
+**Good to know:** Windows only. On the Digitakt II it saves to the +Drive but does not load a track, and that support is tested in simulation only. Loading on a track changes the current pattern, so save the project to keep it.
 
 [repo](https://github.com/enauj/TaktDrop)
 
@@ -2846,7 +2959,7 @@ Version: v1.6.1 (tag, 2026-12-23): Digitakt II support (save to the +Drive and s
 
 2026-12-23 (README): a CLAP plugin (tested in Bitwig per the install notes) that sends dropped files over USB to the +Drive and loads them on tracks 1 to 8, or only saves them; a clip slot to audition, rename and then send; a recorder of up to 2 minutes or exactly 1, 2 or 4 bars; mono mix-down, normalise to -0.1 dBFS, silence trim, tempo in the name and a +Drive folder. Existing samples are never replaced. Unofficial. Created 2026-12-22. Found by GitHub search 2026-12-23. 2026-12-24 (README, v1.6.1): on the Digitakt II it only saves to the +Drive, because the load command is reported to leave the track empty (an elektroid issue); stereo is kept there by default. Digitakt II support is tested in simulation only.
 
-_Sources: state/NEW.md 2026-12-23, README (2026-12-23), README (v1.6.1; read 2026-12-24)_
+_Sources: state/NEW.md 2026-12-23, README (2026-12-23), README (v1.6.1; read 2026-12-24), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2868,9 +2981,11 @@ Open the page, plug in a Digitakt and follow the steps: it asks the box for its 
 
 Version: first commit (2026-12-22)
 
+Base OS: Digitakt mk1 OS 1.50 or later
+
 2026-12-23 (README): Web MIDI page for OS 1.50 and later. Queries device info and OS version, sweeps read-only dump requests 0x60..0x6F, walks settings, mutes, the OS 1.50 sample machines and MIDI CONFIG, audits outgoing CC and NRPN from a knob sweep, scans CCs 1..119 against SysEx diffs by grouped bisection, and exports a JSON report with raw frames. The request builder refuses any opcode outside 0x60..0x6F. Can be dry-run on a Digitakt II. Created 2026-12-22. Found by GitHub search 2026-12-23.
 
-_Sources: state/NEW.md 2026-12-23, README (2026-12-23)_
+_Sources: state/NEW.md 2026-12-23, README (2026-12-23), README.md (read 2027-01-02)_
 
 </details>
 
@@ -2922,17 +3037,17 @@ Load a break, tell it how many bars it is, and play any slice of it on any trig,
 
 <details><summary>Details and change log</summary>
 
-Version: 0.4 (2026-12-28): SRC's second view shows the waveform with the slice grid; 0.3 keeps SLIC, LEN and GRID in the machine's own slots on the stock SRC CCs (tracks from 0.1 or 0.2 open at defaults) and opens CREATE LINEAR LOCKS from YES with SLICE MENU 0.3 0.2 (mod.json, 2026-12-24)
+Version: 0.4 (2026-12-28): SRC's second view shows the waveform with the slice grid; 0.3 keeps SLIC, LEN and GRID in the machine's own slots on the stock SRC CCs (tracks from 0.1 or 0.2 open at defaults)
 
 Base OS: Digitakt mk1 OS 1.54, through elekloader (core 3.0+, machine-pages 1.4+)
 
-Tests: README: tested in the digiemu emulator with a test loop; no unit run stated (read 2026-12-25)
+Tests: README: played on a Digitakt mk1 with OS 1.54, also tested in digiemu
 
 2026-12-25 (README, mod.json): one page TUNE, MODE, SLIC, SAMP, LEN, GRID, BARS, LEV; BARS 1, 2, 4 or 8. A table of 256 units across the loop moves with the tempo, and each segment (1/32, 1/16 or 1/8 of a bar) is played by a voice when its time comes. Stock WERP tracks are passed straight to stock code. Created 2026-12-24. Found by GitHub search 2026-12-25.
 
 _Related: mod for `elekloader` (README: load the .elemod with the others in elekloader; needs core 3.0 and machine-pages) - see [PROJECT-FAMILIES.md](PROJECT-FAMILIES.md)_
 
-_Sources: state/NEW.md 2026-12-25, README, mod.json (2026-12-25), README, CHANGELOG.md (read 2026-12-29)_
+_Sources: state/NEW.md 2026-12-25, README, mod.json (2026-12-25), README, CHANGELOG.md (read 2026-12-29), README.md, CHANGELOG.md (read 2027-01-02)_
 
 </details>
 
@@ -2958,11 +3073,11 @@ Version: 0.2.5 (tag)
 
 Base OS: Digitakt mk1 OS 1.54 (developed); OS 1.52A on hold
 
-Tests: notes/hardware.md: the device accepts a tool-built image (confirmed on the test unit, OS 1.52A); a run of each feature on a unit is not stated (read 2026-12-29)
+Tests: OS 1.54 notes: the features ran on the author's unit stage by stage; a few parts were not checked on their own
 
 2026-12-29 (README, notes/hardware.md): builds a modified OS from the stock update file and refuses any other input; OS 1.54 has every feature, the 1.52A build stops at SLICE: RRBN, the Poly machine and Virtual MIDI Loopback. The hardware notes say one ColdFire MCF54415 at 250 MHz renders all eight voices with no DSP chip, the update file carries only checksums, and spare processor time has not been measured. CC0. Found through the Digitakt Mod Index (2026-12-29). 2026-12-31 (notes/flash_recovery.md, os/1.54/notes/memory_map.md): on the test unit a boot-path fault showed an exception screen and left the Digitakt refusing to turn on until it stayed unplugged for a while; then the startup menu opened (I395). Recovery goes over DIN MIDI only, not USB. RAM above the OS's .bss kept its contents across an OS update, and a test image took an earlier stage's data as its own (I396). An install could hang on SUCCESS! REBOOTING (also seen with stock); a power cycle cleared it.
 
-_Sources: Digitakt Mod Index (dt-og page, 2026-12-29), README, notes/hardware.md (2026-12-29), notes/flash_recovery.md, hardware.md, emulator.md, os/1.52A/notes/open_questions.md, update_moat.md, os/1.54/notes/memory_map.md, compatibility.md (read 2026-12-31)_
+_Sources: Digitakt Mod Index (dt-og page, 2026-12-29), README, notes/hardware.md (2026-12-29), notes/flash_recovery.md, hardware.md, emulator.md, os/1.52A/notes/open_questions.md, update_moat.md, os/1.54/notes/memory_map.md, compatibility.md (read 2026-12-31), os/1.54/notes/README.md (read 2027-01-02)_
 
 </details>
 

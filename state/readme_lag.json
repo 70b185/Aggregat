@@ -1,0 +1,3696 @@
+{
+ "1-bit-editor": {
+  "head": "2026-10-21",
+  "readme": "2026-10-21",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "4plock": {
+  "head": "2026-12-22",
+  "readme": "2026-12-22",
+  "after": 0,
+  "total": 50,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 50
+ },
+ "a4-d05-mod": {
+  "head": "2026-12-23",
+  "readme": "2026-12-23",
+  "after": 0,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "a4-d05-transfer": {
+  "head": "2026-12-23",
+  "readme": "2026-12-23",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "a4-mk1-mods": {
+  "head": "2026-10-28",
+  "readme": "2026-10-28",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "a4-sound-sysex-tables": {
+  "head": "2020-12-01",
+  "readme": "2020-07-14",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "a4mk1-arplocks": {
+  "head": "2026-11-16",
+  "readme": "2026-11-16",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "a4mk1-mpe": {
+  "head": "2026-11-16",
+  "readme": "2026-11-16",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "acidtrack-modules": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 17,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 17
+ },
+ "aeria-os": {
+  "head": "2026-11-19",
+  "readme": "2026-11-19",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "amp-dt": {
+  "head": "2026-12-12",
+  "readme": "2026-12-12",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "analog-emu": {
+  "head": "2026-11-01",
+  "readme": "2026-10-31",
+  "after": 1,
+  "total": 41,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 41
+ },
+ "analog-meat": {
+  "head": "2026-12-29",
+  "readme": "2026-12-29",
+  "after": 1,
+  "total": 11,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 11
+ },
+ "analog-rytm-agent-bridge": {
+  "head": "2026-09-02",
+  "readme": "2026-09-02",
+  "after": 0,
+  "total": 82,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 82
+ },
+ "analog-rytm-mkii-research": {
+  "head": "2026-09-25",
+  "readme": "2026-09-25",
+  "after": 2,
+  "total": 238,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 238
+ },
+ "analoghealth": {
+  "head": "2026-12-22",
+  "readme": "2026-11-19",
+  "after": 41,
+  "total": 112,
+  "manifests": [
+   "a4"
+  ],
+  "read": "2027-01-02",
+  "read_total": 112
+ },
+ "autodigieq": {
+  "head": "2026-12-22",
+  "readme": "2026-12-22",
+  "after": 0,
+  "total": 7,
+  "manifests": [
+   "modules/fx/tak/autodigieq"
+  ],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "beatsync-dn2": {
+  "head": "2026-12-31",
+  "readme": "2026-12-31",
+  "after": 2,
+  "total": 3,
+  "manifests": [
+   "modules/tool/tak/beatsync"
+  ],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "bias": {
+  "head": "2026-11-03",
+  "readme": "2026-11-03",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "blast": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "bsp-machinedrum": {
+  "head": "2026-11-01",
+  "readme": "2026-11-01",
+  "after": 0,
+  "total": 38,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 38
+ },
+ "c7": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "chopshop": {
+  "head": "2026-10-13",
+  "readme": "2026-10-13",
+  "after": 0,
+  "total": 24,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 24
+ },
+ "chord-keys": {
+  "head": "2026-10-05",
+  "readme": "2026-10-05",
+  "after": 2,
+  "total": 114,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 114
+ },
+ "coldfire-rs": {
+  "head": "2026-10-25",
+  "readme": "2026-10-23",
+  "after": 24,
+  "total": 178,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 178
+ },
+ "ctrl-plus": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "cycles-engines": {
+  "head": "2026-11-07",
+  "readme": "2026-10-30",
+  "after": 5,
+  "total": 36,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 36
+ },
+ "cycles-mod-standard": {
+  "head": "2026-11-12",
+  "readme": "2026-11-12",
+  "after": 0,
+  "total": 19,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 19
+ },
+ "cycles-mods-100demons": {
+  "head": "2026-10-22",
+  "readme": "2026-10-22",
+  "after": 1,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "cycles-studio": {
+  "head": "2026-12-18",
+  "readme": "2026-12-18",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "cyclesbridge": {
+  "head": "2026-10-01",
+  "readme": "2026-10-01",
+  "after": 0,
+  "total": 19,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 19
+ },
+ "cyclesemu": {
+  "head": "2026-11-10",
+  "readme": "2026-11-10",
+  "after": 0,
+  "total": 56,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 56
+ },
+ "dbx-dr": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "dbx-k2": {
+  "head": "2026-11-06",
+  "readme": "2026-11-06",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "delayplus-dt": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 15,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "digi-battery": {
+  "head": "2026-08-21",
+  "readme": "2026-06-26",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "digi-expression": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 84,
+  "manifests": [
+   "module/midi-expression"
+  ],
+  "read": "2027-01-02",
+  "read_total": 84
+ },
+ "digi-macro": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 0,
+  "total": 55,
+  "manifests": [
+   "mods/dn2",
+   "mods/dt2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 55
+ },
+ "digi-roll": {
+  "head": "2026-12-26",
+  "readme": "2026-09-08",
+  "after": 4,
+  "total": 62,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 62
+ },
+ "digi-roll-studio": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 180,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 180
+ },
+ "digi1-mods": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 84,
+  "manifests": [
+   "mods/digi101",
+   "mods/digieq",
+   "mods/digimacro",
+   "mods/digimatrix",
+   "mods/digimono",
+   "mods/digipoly",
+   "mods/digiutils",
+   "mods/dt8poly",
+   "mods/tonefx"
+  ],
+  "read": "2027-01-02",
+  "read_total": 84
+ },
+ "digi2core": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 12,
+  "manifests": [
+   "machines-dt2",
+   "sdk-dt2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "digi2digiseq": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 4,
+  "manifests": [
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "digi2elixir": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 3,
+  "manifests": [
+   "dsp/machines/lxr",
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digi2macroosc": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 3,
+  "manifests": [
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digi2sophie": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 2,
+  "manifests": [
+   "dsp/machines/sophie",
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digi2string": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 2,
+  "manifests": [
+   "dsp/machines/string",
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digialchemy-gamepack-1": {
+  "head": "2026-10-14",
+  "readme": "2026-10-14",
+  "after": 0,
+  "total": 8,
+  "manifests": [
+   "mods/digidoom"
+  ],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "digiarcade": {
+  "head": "2026-11-23",
+  "readme": "2026-11-23",
+  "after": 0,
+  "total": 2,
+  "manifests": [
+   "digiarcade"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digiarp-dt1": {
+  "head": "2026-11-15",
+  "readme": "2026-11-15",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digiarp-midi": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 15,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "digiarpmenu": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digicandy": {
+  "head": "2026-11-07",
+  "readme": "2026-09-30",
+  "after": 1,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "digichoke": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digicmi": {
+  "head": "2026-11-15",
+  "readme": "2026-11-15",
+  "after": 0,
+  "total": 49,
+  "manifests": [
+   "mods/digicmi"
+  ],
+  "read": "2027-01-02",
+  "read_total": 49
+ },
+ "digiduo": {
+  "head": "2027-01-02",
+  "readme": "2027-01-02",
+  "after": 0,
+  "total": 22,
+  "manifests": [
+   "vendor/modules/fx/digikit/freqshift",
+   "vendor/modules/lfo-shape/digikit/lfo_shapes_1",
+   "vendor/modules/machine/digikit/pluck",
+   "vendor/modules/machine/digikit/shot",
+   "vendor/modules/machine/fadedlimes/analog",
+   "vendor/modules/machine/fadedlimes/bd",
+   "vendor/modules/machine/fadedlimes/pd",
+   "vendor/modules/machine/tkt/fm-drum",
+   "vendor/modules/machine/tkt/fm-tone",
+   "vendor/modules/machine/tkt/swarmer",
+   "vendor/modules/machine/tkt/wavetone",
+   "vendor/modules/machine/tkt/xfade",
+   "vendor/modules/machine/tom/tb303",
+   "vendor/modules/tool/digikit/debug",
+   "vendor/modules/tool/digikit/probe",
+   "vendor/modules/tool/digikit/remote",
+   "vendor/modules/tool/digikit/track-manager",
+   "vendor/modules/tool/digikit/usb-fast",
+   "vendor/modules/tool/tools/bootscreen"
+  ],
+  "read": "2027-01-02",
+  "read_total": 22
+ },
+ "digiemu": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 2,
+  "total": 32,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 32
+ },
+ "digiemu-vst3": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digifilter": {
+  "head": "2026-10-24",
+  "readme": "2026-10-24",
+  "after": 0,
+  "total": 43,
+  "manifests": [
+   "digifilter-dn",
+   "digifilter-dt"
+  ],
+  "read": "2027-01-02",
+  "read_total": 43
+ },
+ "digiglide": {
+  "head": "2026-11-22",
+  "readme": "2026-11-21",
+  "after": 2,
+  "total": 26,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 26
+ },
+ "digigrain": {
+  "head": "2026-10-03",
+  "readme": "2026-10-03",
+  "after": 0,
+  "total": 22,
+  "manifests": [
+   "mods/digigrain"
+  ],
+  "read": "2027-01-02",
+  "read_total": 22
+ },
+ "digihalo": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digihealth": {
+  "head": "2026-11-06",
+  "readme": "2026-11-06",
+  "after": 0,
+  "total": 9,
+  "manifests": [
+   "dn1",
+   "dn2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "digihoard": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digikit": {
+  "head": "2027-01-02",
+  "readme": "2026-12-27",
+  "after": 1352,
+  "total": 12851,
+  "manifests": [
+   "modules/fx/digikit/ascend",
+   "modules/fx/digikit/freqshift",
+   "modules/machine/digikit/pluck",
+   "modules/machine/digikit/shot",
+   "modules/machine/fadedlimes/analog",
+   "modules/machine/fadedlimes/bd",
+   "modules/machine/fadedlimes/pd",
+   "modules/machine/tom/tb303",
+   "modules/tool/digikit/debug",
+   "modules/tool/digikit/lfo_shapes_1",
+   "modules/tool/digikit/mantra",
+   "modules/tool/digikit/midi-mappings",
+   "modules/tool/digikit/probe",
+   "modules/tool/digikit/project-manager",
+   "modules/tool/digikit/remote",
+   "modules/tool/digikit/shortcut-manager",
+   "modules/tool/digikit/snapshots",
+   "modules/tool/digikit/track-manager",
+   "modules/tool/digikit/track-solo",
+   "modules/tool/digikit/usb-fast",
+   "modules/tool/tools/bootscreen"
+  ],
+  "read": "2027-01-02",
+  "read_total": 12851
+ },
+ "digiloop": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digimod": {
+  "head": "2026-11-07",
+  "readme": "2026-11-05",
+  "after": 3,
+  "total": 4,
+  "manifests": [
+   "mods/musical-wave",
+   "mods/oneshot-zoom",
+   "mods/plaits",
+   "mods/polyphony",
+   "mods/sysload"
+  ],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "digineighbor": {
+  "head": "2026-10-08",
+  "readme": "2026-10-08",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "diginular": {
+  "head": "2026-10-20",
+  "readme": "2026-10-20",
+  "after": 0,
+  "total": 5,
+  "manifests": [
+   "src"
+  ],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "digipcsound": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digipivi": {
+  "head": "2026-12-10",
+  "readme": null,
+  "after": 0,
+  "total": 187,
+  "manifests": [
+   "mods/bactmacro",
+   "mods/dulcarnon",
+   "mods/pvperform",
+   "mods/pvpunch",
+   "mods/pvremote",
+   "mods/smoke-marker"
+  ],
+  "read": "2027-01-02",
+  "read_total": 187
+ },
+ "digipools": {
+  "head": "2026-10-25",
+  "readme": "2026-10-25",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "digiprism": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digireel": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digirequests": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "digirta": {
+  "head": "2026-10-04",
+  "readme": "2026-10-04",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digirust": {
+  "head": "2026-12-29",
+  "readme": "2026-11-27",
+  "after": 3,
+  "total": 25,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 25
+ },
+ "digiscreen": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digisendfx": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digiseq-digitakt": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "digiseq-digitone": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "digislicer": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "digisolo": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digisophie": {
+  "head": "2026-10-26",
+  "readme": "2026-10-26",
+  "after": 0,
+  "total": 34,
+  "manifests": [
+   "diagnostics/digihealth",
+   "digisophie-dn"
+  ],
+  "read": "2027-01-02",
+  "read_total": 34
+ },
+ "digisplash": {
+  "head": "2026-10-12",
+  "readme": "2026-10-12",
+  "after": 0,
+  "total": 21,
+  "manifests": [
+   "digitone1/mods/aba-bootanim",
+   "digitone1/mods/beep-bootanim",
+   "digitone1/mods/bzme-bootanim",
+   "digitone1/mods/catbooting-bootanim",
+   "digitone1/mods/catscan-bootanim",
+   "digitone1/mods/claw-bootanim",
+   "digitone1/mods/digitrash",
+   "digitone1/mods/digitussy",
+   "digitone1/mods/discover-bootanim",
+   "digitone1/mods/experience-bootanim",
+   "digitone1/mods/horror-bootanim",
+   "digitone1/mods/kofight-bootanim",
+   "digitone1/mods/loop-bootanim",
+   "digitone1/mods/loox-bootanim",
+   "digitone1/mods/majestic-bootanim",
+   "digitone1/mods/match-bootanim",
+   "digitone1/mods/milkyway-bootanim",
+   "digitone1/mods/mount-bootanim",
+   "digitone1/mods/pfft-bootanim",
+   "digitone1/mods/planet1-bootanim",
+   "digitone1/mods/rare-splash",
+   "digitone1/mods/reach-bootanim",
+   "digitone1/mods/tidemoon-bootanim",
+   "digitone1/mods/tussy-bootanim",
+   "digitone1/mods/vinyl-bootanim",
+   "mods/aba-bootanim",
+   "mods/beep-bootanim",
+   "mods/bzme-bootanim",
+   "mods/catbooting-bootanim",
+   "mods/catscan-bootanim",
+   "mods/claw-bootanim",
+   "mods/digitrash",
+   "mods/digitussy",
+   "mods/discover-bootanim",
+   "mods/experience-bootanim",
+   "mods/horror-bootanim",
+   "mods/kofight-bootanim",
+   "mods/loop-bootanim",
+   "mods/loox-bootanim",
+   "mods/majestic-bootanim",
+   "mods/match-bootanim",
+   "mods/milkyway-bootanim",
+   "mods/mount-bootanim",
+   "mods/pfft-bootanim",
+   "mods/planet1-bootanim",
+   "mods/rare-splash",
+   "mods/reach-bootanim",
+   "mods/tidemoon-bootanim",
+   "mods/tussy-bootanim",
+   "mods/vinyl-bootanim"
+  ],
+  "read": "2027-01-02",
+  "read_total": 21
+ },
+ "digisplash-ii": {
+  "head": "2026-10-05",
+  "readme": "2026-10-03",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "digistring": {
+  "head": "2026-10-29",
+  "readme": "2026-10-29",
+  "after": 0,
+  "total": 19,
+  "manifests": [
+   "variants/fast"
+  ],
+  "read": "2027-01-02",
+  "read_total": 19
+ },
+ "digiswarm": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "digitables": {
+  "head": "2026-10-07",
+  "readme": "2026-10-07",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "digitakt-digitone-mcp": {
+  "head": "2026-12-25",
+  "readme": "2026-12-13",
+  "after": 3,
+  "total": 93,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 93
+ },
+ "digitakt-fx-locks": {
+  "head": "2026-11-16",
+  "readme": "2026-11-16",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digitakt-ii-research": {
+  "head": "2026-12-17",
+  "readme": "2026-12-17",
+  "after": 0,
+  "total": 30,
+  "manifests": [
+   "all-in-one/source/catalog/modules/machines/plaits",
+   "all-in-one/source/catalog/modules/machines/plaits-48k",
+   "all-in-one/source/catalog/modules/machines/sy-fang",
+   "all-in-one/source/catalog/modules/machines/twinshot",
+   "all-in-one/source/catalog/modules/machines/twinshot-fusion",
+   "all-in-one/source/digikit/modules/machines/plaits",
+   "all-in-one/source/digikit/modules/machines/plaits-48k",
+   "all-in-one/source/experiments/all_in_one_polish_fang",
+   "all-in-one/source/experiments/twinshot/modules/machines/twinshot",
+   "all-in-one/source/experiments/twinshot_fusion/modules/machines/twinshot",
+   "all-in-one/source/experiments/twinshot_fusion/modules/machines/twinshot-fusion",
+   "all-in-one/source/experiments/twinshot_fusion_v2/modules/machines/twinshot",
+   "all-in-one/source/experiments/twinshot_fusion_v2/modules/machines/twinshot-fusion"
+  ],
+  "read": "2027-01-02",
+  "read_total": 30
+ },
+ "digitakt-ii-splash-screens": {
+  "head": "2026-09-25",
+  "readme": "2026-09-25",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digitakt-led-colors": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 15,
+  "manifests": [
+   "digitakt-ledcolors"
+  ],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "digitakt-mcp": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "digitakt-midi-mcp": {
+  "head": "2026-10-29",
+  "readme": "2026-10-22",
+  "after": 1,
+  "total": 46,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 46
+ },
+ "digitakt-mk1-qol": {
+  "head": "2026-12-06",
+  "readme": "2026-12-06",
+  "after": 1,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digitakt-mods-hillzeealex": {
+  "head": "2026-10-29",
+  "readme": "2026-10-29",
+  "after": 0,
+  "total": 16,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 16
+ },
+ "digitakt-pattern-editor-juce": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 11,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 11
+ },
+ "digitakt-project-visualizer": {
+  "head": "2026-12-15",
+  "readme": "2026-12-15",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "digitakt-reorder": {
+  "head": "2026-08-19",
+  "readme": "2026-08-19",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "digitakt-sample-manager": {
+  "head": "2026-12-20",
+  "readme": "2026-12-20",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digitakt-sfm": {
+  "head": "2026-12-13",
+  "readme": "2026-12-12",
+  "after": 1,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digitakt-sidecar-pi": {
+  "head": "2026-10-30",
+  "readme": "2026-10-30",
+  "after": 4,
+  "total": 129,
+  "manifests": [
+   "mods/usb-midi",
+   "mods/usb-track"
+  ],
+  "read": "2027-01-02",
+  "read_total": 129
+ },
+ "digitakt-to-syntakt": {
+  "head": "2026-12-12",
+  "readme": "2026-12-12",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digitakt-usbmulti": {
+  "head": "2026-12-24",
+  "readme": "2026-12-24",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digitakt-werpslice": {
+  "head": "2026-12-28",
+  "readme": "2026-12-28",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "digitakt2-perform": {
+  "head": "2026-10-05",
+  "readme": "2026-10-05",
+  "after": 0,
+  "total": 1,
+  "manifests": [
+   "perform-direct",
+   "perform-levels"
+  ],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digitide": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digitone-2-mod-hack": {
+  "head": "2026-10-28",
+  "readme": "2026-10-27",
+  "after": 3,
+  "total": 74,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 74
+ },
+ "digitone-2-modding-skill": {
+  "head": "2026-12-20",
+  "readme": "2026-12-20",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "digitone-arp-mod": {
+  "head": "2026-10-20",
+  "readme": "2026-10-20",
+  "after": 0,
+  "total": 21,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 21
+ },
+ "digitone-drum-mode": {
+  "head": "2026-12-31",
+  "readme": "2026-12-31",
+  "after": 0,
+  "total": 116,
+  "manifests": [
+   "modwerk/module",
+   "src"
+  ],
+  "read": "2027-01-02",
+  "read_total": 116
+ },
+ "digitone-harness": {
+  "head": "2026-12-19",
+  "readme": "2026-12-19",
+  "after": 0,
+  "total": 60,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 60
+ },
+ "digitone-multitrack-sequencer": {
+  "head": "2026-12-28",
+  "readme": "2026-12-01",
+  "after": 0,
+  "total": 108,
+  "manifests": [
+   "src"
+  ],
+  "read": "2027-01-02",
+  "read_total": 108
+ },
+ "digitone-phaser": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 6,
+  "manifests": [
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "digitone-syx-toolkit": {
+  "head": "2026-06-05",
+  "readme": "2026-05-28",
+  "after": 17,
+  "total": 45,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 45
+ },
+ "digitone2-mods-vitel2": {
+  "head": "2026-11-18",
+  "readme": "2026-11-18",
+  "after": 0,
+  "total": 1,
+  "manifests": [
+   "mods/blocks",
+   "mods/lfo-preset-shuffle",
+   "mods/midi-lfo-run",
+   "mods/midi-lfo3"
+  ],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "digitriad": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digivoice-voyce": {
+  "head": "2026-12-23",
+  "readme": "2026-12-23",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "digiwave": {
+  "head": "2026-11-17",
+  "readme": "2026-11-17",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "directjump-digitakt": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "directjump-digitone": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "dn2-cfw": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 75,
+  "manifests": [
+   "scripts/ba02/arp-modes-dn2",
+   "scripts/ba02/boot-mark-dn2",
+   "scripts/ba03/arp-modes-dn2",
+   "scripts/dj01/lfo-dejavu-dn2",
+   "scripts/sp01/spring-names-dn2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 75
+ },
+ "dn2-dt2-firmware-research": {
+  "head": "2026-11-11",
+  "readme": "2026-11-11",
+  "after": 0,
+  "total": 19,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 19
+ },
+ "dn2-firmware-explore": {
+  "head": "2026-12-02",
+  "readme": "2026-12-02",
+  "after": 5,
+  "total": 1774,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1774
+ },
+ "dn2-patch-breeder": {
+  "head": "2026-12-23",
+  "readme": "2026-12-20",
+  "after": 1,
+  "total": 11,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 11
+ },
+ "dn2-rift": {
+  "head": "2027-01-02",
+  "readme": "2026-12-31",
+  "after": 3,
+  "total": 1144,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1144
+ },
+ "dn2-tools-depattern": {
+  "head": "2027-01-02",
+  "readme": "2026-12-25",
+  "after": 55,
+  "total": 342,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 342
+ },
+ "dn2-wishes": {
+  "head": "2026-12-29",
+  "readme": "2026-12-23",
+  "after": 5,
+  "total": 2206,
+  "manifests": [
+   "src/dnfw/lampise/vendor/digikit/modules/digikit/pluck",
+   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/analog",
+   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/bd",
+   "src/dnfw/lampise/vendor/digikit/modules/fadedlimes/pd",
+   "src/dnfw/lampise/vendor/terrain-dn2/modules/em/terreno"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2206
+ },
+ "dn2mk2": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 2432,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2432
+ },
+ "dnx": {
+  "head": "2026-12-02",
+  "readme": "2026-10-15",
+  "after": 84,
+  "total": 707,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 707
+ },
+ "dr909-sidecar": {
+  "head": "2026-12-09",
+  "readme": "2026-12-09",
+  "after": 0,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "drum-plus": {
+  "head": "2026-11-02",
+  "readme": "2026-11-02",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "dt-fm": {
+  "head": "2026-11-19",
+  "readme": "2026-11-19",
+  "after": 0,
+  "total": 53,
+  "manifests": [
+   "src"
+  ],
+  "read": "2027-01-02",
+  "read_total": 53
+ },
+ "dt-og-plus-plus": {
+  "head": "2026-10-16",
+  "readme": "2026-10-15",
+  "after": 2,
+  "total": 66,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 66
+ },
+ "dt-song-mgmt": {
+  "head": "2026-10-14",
+  "readme": "2026-09-01",
+  "after": 1,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "dt1-probe": {
+  "head": "2026-12-22",
+  "readme": "2026-12-22",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "dt2-advanced-sequencer": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 8,
+  "manifests": [
+   "mods/advanced-sequencer"
+  ],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "dt2-base-expander": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 1,
+  "manifests": [
+   "mods/dt2-base-expander"
+  ],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "dt2-firmware-research": {
+  "head": "2026-09-15",
+  "readme": "2026-09-15",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "dt2-machine-lab": {
+  "head": "2026-12-01",
+  "readme": "2026-11-13",
+  "after": 8,
+  "total": 36,
+  "manifests": [
+   "machines/dt2-capicola",
+   "machines/dt2-platform",
+   "machines/sketch-117",
+   "machines/sketch-control",
+   "machines/sketch-module/tool"
+  ],
+  "read": "2027-01-02",
+  "read_total": 36
+ },
+ "dtdump": {
+  "head": "2024-09-20",
+  "readme": "2024-09-20",
+  "after": 0,
+  "total": 30,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 30
+ },
+ "elek-view": {
+  "head": "2026-11-02",
+  "readme": "2026-11-02",
+  "after": 4,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "elekloader": {
+  "head": "2027-01-02",
+  "readme": "2026-12-01",
+  "after": 84,
+  "total": 413,
+  "manifests": [
+   "mods/amp-ar2",
+   "mods/core-a4mk2",
+   "mods/core-ar2",
+   "mods/core-dn1",
+   "mods/core-dn2",
+   "mods/core-dt2",
+   "mods/core-mc",
+   "mods/core-ms",
+   "mods/core-ot",
+   "mods/digihalo-dn1",
+   "mods/digihoard-dn1",
+   "mods/digiprism-dn1",
+   "mods/digireel-dn1",
+   "mods/digiswarm-dn1",
+   "mods/digitide-dn1",
+   "mods/digitriad-dn1",
+   "mods/drive-loader-a4mk2",
+   "mods/drive-loader-ar2",
+   "mods/dspbus-ot",
+   "mods/dspbusy-dn2",
+   "mods/dspload-ot",
+   "mods/fxkit-dn1",
+   "mods/intercepts-ot",
+   "mods/machine-pages",
+   "mods/machines-dn1",
+   "mods/machines-dn2",
+   "mods/machines-ot",
+   "mods/sendbus-ar2",
+   "mods/seq-events-dn1",
+   "mods/seq-events-dt1",
+   "mods/seq-events-ot",
+   "mods/seqrows-ot",
+   "mods/settings-ot",
+   "mods/smpl-knob-c",
+   "mods/smpl-machines",
+   "mods/trig-events-ot",
+   "mods/usb-audio-in-ot",
+   "mods/usb-audio-ot",
+   "mods/usb-midi-ot",
+   "mods/usb-ot",
+   "mods/voices-ar2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 413
+ },
+ "elekprep": {
+  "head": "2026-02-27",
+  "readme": "2026-02-17",
+  "after": 10,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "elektrob-1": {
+  "head": "2026-10-24",
+  "readme": "2026-10-24",
+  "after": 0,
+  "total": 78,
+  "manifests": [
+   "machines/digitakt",
+   "machines/digitone"
+  ],
+  "read": "2027-01-02",
+  "read_total": 78
+ },
+ "elektroid": {
+  "head": "2026-12-23",
+  "readme": "2026-11-14",
+  "after": 13,
+  "total": 2542,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2542
+ },
+ "elektron-emu": {
+  "head": "2026-10-17",
+  "readme": "2026-10-17",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "elektron-firmware-tool": {
+  "head": "2026-09-08",
+  "readme": "2026-09-08",
+  "after": 2,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "elektron-model-tweaks": {
+  "head": "2026-10-15",
+  "readme": "2026-10-15",
+  "after": 0,
+  "total": 9,
+  "manifests": [
+   "elekloader/core-source/core-mc",
+   "elekloader/core-source/core-ms"
+  ],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "elektron-mods-rumorismo": {
+  "head": "2026-10-26",
+  "readme": "2026-10-26",
+  "after": 3,
+  "total": 9,
+  "manifests": [
+   "modules/dn-monomachine"
+  ],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "elektron-mods-water-feature": {
+  "head": "2026-12-18",
+  "readme": "2026-12-18",
+  "after": 0,
+  "total": 7,
+  "manifests": [
+   "scenes/mod",
+   "slides/dn1",
+   "slides/mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "elektron-project-companion": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 31,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 31
+ },
+ "elektron-screen-tool": {
+  "head": "2026-11-07",
+  "readme": "2026-11-04",
+  "after": 7,
+  "total": 39,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 39
+ },
+ "elk-herd": {
+  "head": "2026-08-26",
+  "readme": "2026-08-26",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "elkbench": {
+  "head": "2026-12-22",
+  "readme": "2026-12-22",
+  "after": 0,
+  "total": 267,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 267
+ },
+ "elkflash": {
+  "head": "2026-11-13",
+  "readme": "2026-11-13",
+  "after": 2,
+  "total": 30,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 30
+ },
+ "ems-machinedrum-firmware": {
+  "head": "2027-01-02",
+  "readme": "2026-12-31",
+  "after": 0,
+  "total": 16,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 16
+ },
+ "ems-monomachine-firmware": {
+  "head": "2027-01-02",
+  "readme": "2027-01-02",
+  "after": 0,
+  "total": 30,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 30
+ },
+ "ems-octakit": {
+  "head": "2026-10-22",
+  "readme": "2026-09-18",
+  "after": 1,
+  "total": 22,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 22
+ },
+ "emu-elektron-joshklomp": {
+  "head": "2026-10-17",
+  "readme": "2026-10-17",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "esoterika": {
+  "head": "2026-12-04",
+  "readme": "2026-12-04",
+  "after": 0,
+  "total": 9,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "eucplus": {
+  "head": "2026-11-08",
+  "readme": "2026-11-08",
+  "after": 0,
+  "total": 30,
+  "manifests": [
+   "mods/eucplus-dt2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 30
+ },
+ "fadedlimes-dt2-kb": {
+  "head": "2026-10-07",
+  "readme": null,
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "feral": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "filter-fx": {
+  "head": "2026-10-24",
+  "readme": "2026-10-24",
+  "after": 0,
+  "total": 5,
+  "manifests": [
+   "filter-fx-dn"
+  ],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "filter-plus": {
+  "head": "2026-11-02",
+  "readme": "2026-11-02",
+  "after": 0,
+  "total": 4,
+  "manifests": [
+   "filterplus-dn",
+   "filterplus-dt"
+  ],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "flex-plus": {
+  "head": "2026-11-10",
+  "readme": "2026-11-10",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "flexmods": {
+  "head": "2026-12-09",
+  "readme": "2026-12-09",
+  "after": 0,
+  "total": 15,
+  "manifests": [
+   "mods/ctrlall",
+   "mods/dash",
+   "mods/density",
+   "mods/dice",
+   "mods/djfilter",
+   "mods/drive",
+   "mods/euclidacc",
+   "mods/fill",
+   "mods/freqseq",
+   "mods/geq",
+   "mods/glue",
+   "mods/help",
+   "mods/humanise",
+   "mods/kitab",
+   "mods/lfoplus",
+   "mods/maximizer",
+   "mods/midiarp",
+   "mods/modsettings",
+   "mods/multitrig",
+   "mods/mutesnap",
+   "mods/polymeter",
+   "mods/projlink",
+   "mods/realunits",
+   "mods/reverse",
+   "mods/scenes",
+   "mods/tracksolo",
+   "mods/trigmodes",
+   "mods/visuals"
+  ],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "frankendn2": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 138,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 138
+ },
+ "fsdsp56k": {
+  "head": "2026-11-05",
+  "readme": "2026-11-05",
+  "after": 0,
+  "total": 100,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 100
+ },
+ "gearmulator-md-mm": {
+  "head": "2026-12-20",
+  "readme": "2026-12-02",
+  "after": 21,
+  "total": 4000,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4000
+ },
+ "gestalt-digitakt": {
+  "head": "2026-11-27",
+  "readme": "2026-11-27",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "gestalt-digitone": {
+  "head": "2026-11-13",
+  "readme": "2026-11-13",
+  "after": 0,
+  "total": 9,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "ghidra-dsp56300": {
+  "head": "2026-10-07",
+  "readme": "2026-09-28",
+  "after": 1,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "ghostbreak": {
+  "head": "2026-12-27",
+  "readme": "2026-12-22",
+  "after": 13,
+  "total": 157,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 157
+ },
+ "glide-digitakt": {
+  "head": "2026-11-14",
+  "readme": "2026-11-14",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "greipr": {
+  "head": "2026-12-25",
+  "readme": "2026-12-23",
+  "after": 2,
+  "total": 19,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 19
+ },
+ "keyframer-lab": {
+  "head": "2026-10-27",
+  "readme": "2026-10-27",
+  "after": 0,
+  "total": 25,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 25
+ },
+ "kitbasher": {
+  "head": "2026-10-18",
+  "readme": "2026-10-14",
+  "after": 6,
+  "total": 132,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 132
+ },
+ "kitsmith": {
+  "head": "2026-12-25",
+  "readme": "2026-09-12",
+  "after": 17,
+  "total": 46,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 46
+ },
+ "ledrum": {
+  "head": "2026-11-17",
+  "readme": "2026-11-17",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "libanalogrytm": {
+  "head": "2023-12-21",
+  "readme": "2023-11-29",
+  "after": 15,
+  "total": 55,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 55
+ },
+ "libdigitone": {
+  "head": "2020-01-12",
+  "readme": "2019-02-13",
+  "after": 9,
+  "total": 108,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 108
+ },
+ "lyra-dt": {
+  "head": "2026-12-11",
+  "readme": "2026-11-16",
+  "after": 2,
+  "total": 6,
+  "manifests": [
+   "digitone/lyra-dn",
+   "digitone/lyra-fm"
+  ],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "machinedrum-kit": {
+  "head": "2026-10-19",
+  "readme": "2026-10-17",
+  "after": 0,
+  "total": 36,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 36
+ },
+ "machinedrum-rasp": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "machinedrum-usr-drelva": {
+  "head": "2026-12-14",
+  "readme": "2026-12-11",
+  "after": 3,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "machinemodule-desktop": {
+  "head": "2026-10-16",
+  "readme": "2026-10-16",
+  "after": 0,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "machinemodule-mpc": {
+  "head": "2026-12-20",
+  "readme": "2026-11-17",
+  "after": 2,
+  "total": 243,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 243
+ },
+ "maschine-md-mm": {
+  "head": "2026-09-28",
+  "readme": "2026-09-28",
+  "after": 0,
+  "total": 3158,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3158
+ },
+ "maschine-md-mm-upstream": {
+  "head": "2026-09-25",
+  "readme": "2026-09-25",
+  "after": 1,
+  "total": 3150,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3150
+ },
+ "mashup-digitakt": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "mashverk": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "mcl": {
+  "head": "2026-12-31",
+  "readme": "2026-11-27",
+  "after": 20,
+  "total": 6265,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6265
+ },
+ "md-drum-engine": {
+  "head": "2026-11-25",
+  "readme": "2026-11-25",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "md-webloader": {
+  "head": "2027-01-01",
+  "readme": "2026-12-31",
+  "after": 6,
+  "total": 56,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 56
+ },
+ "mddt": {
+  "head": "2026-01-04",
+  "readme": "2026-01-03",
+  "after": 6,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "mdkit": {
+  "head": "2026-10-22",
+  "readme": "2026-10-22",
+  "after": 0,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "mdmm": {
+  "head": "2027-01-02",
+  "readme": "2026-12-31",
+  "after": 111,
+  "total": 5311,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5311
+ },
+ "mdmm-inforlk": {
+  "head": "2026-12-31",
+  "readme": "2026-12-31",
+  "after": 1,
+  "total": 4094,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4094
+ },
+ "mds": {
+  "head": "2026-11-06",
+  "readme": "2026-11-06",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "mds-harness": {
+  "head": "2026-11-13",
+  "readme": "2026-11-13",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "mds-tools": {
+  "head": "2026-11-03",
+  "readme": "2026-11-03",
+  "after": 1,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "mdx": {
+  "head": "2026-12-31",
+  "readme": "2026-12-31",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "mezclando": {
+  "head": "2026-11-04",
+  "readme": "2026-11-04",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "midi-loopback-dt": {
+  "head": "2026-11-18",
+  "readme": "2026-11-18",
+  "after": 1,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "midisc": {
+  "head": "2026-10-15",
+  "readme": "2026-10-15",
+  "after": 0,
+  "total": 22,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 22
+ },
+ "midisc-patcher": {
+  "head": "2026-09-17",
+  "readme": "2026-09-17",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "midisc-sambanks": {
+  "head": "2026-09-09",
+  "readme": "2026-09-09",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "mmodule": {
+  "head": "2026-11-02",
+  "readme": "2026-10-17",
+  "after": 79,
+  "total": 2006,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2006
+ },
+ "mnm-fx-routing-dn2": {
+  "head": "2026-12-14",
+  "readme": "2026-12-14",
+  "after": 0,
+  "total": 2079,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2079
+ },
+ "modded-cycles": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 278,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 278
+ },
+ "modded-cycles-techno": {
+  "head": "2026-12-15",
+  "readme": "2026-12-15",
+  "after": 0,
+  "total": 98,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 98
+ },
+ "model-cycles-mcpst": {
+  "head": "2022-04-11",
+  "readme": "2022-04-11",
+  "after": 0,
+  "total": 9,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 9
+ },
+ "model-cycles-web-editor": {
+  "head": "2026-08-25",
+  "readme": "2026-08-24",
+  "after": 2,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "model-machinedrum": {
+  "head": "2026-10-12",
+  "readme": "2026-10-12",
+  "after": 0,
+  "total": 213,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 213
+ },
+ "model-re-cycles": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 90,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 90
+ },
+ "model-samples-battery-base": {
+  "head": "2026-11-06",
+  "readme": "2026-11-06",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "model-tg": {
+  "head": "2026-10-02",
+  "readme": "2026-10-02",
+  "after": 7,
+  "total": 13,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 13
+ },
+ "model27": {
+  "head": "2026-11-19",
+  "readme": "2026-11-19",
+  "after": 2,
+  "total": 519,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 519
+ },
+ "model909": {
+  "head": "2026-10-28",
+  "readme": "2026-10-28",
+  "after": 1,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "modeldigi": {
+  "head": "2026-10-23",
+  "readme": "2026-10-22",
+  "after": 7,
+  "total": 67,
+  "manifests": [
+   "machines/digitakt"
+  ],
+  "read": "2027-01-02",
+  "read_total": 67
+ },
+ "moduledrum": {
+  "head": "2026-12-29",
+  "readme": "2026-12-29",
+  "after": 1,
+  "total": 178,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 178
+ },
+ "modwerk": {
+  "head": "2027-01-02",
+  "readme": "2026-11-25",
+  "after": 3674,
+  "total": 10135,
+  "manifests": [
+   "sdk/analog-four-mkii/modules/euclid-notes",
+   "sdk/analog-rytm-mkii/modules/analog-bd",
+   "sdk/analog-rytm-mkii/modules/audio-in-fx",
+   "sdk/analog-rytm-mkii/modules/chorus",
+   "sdk/analog-rytm-mkii/modules/comp-preview",
+   "sdk/analog-rytm-mkii/modules/control-in-actions",
+   "sdk/analog-rytm-mkii/modules/ctrl-all",
+   "sdk/analog-rytm-mkii/modules/ctrl-in-perf",
+   "sdk/analog-rytm-mkii/modules/dice-lock",
+   "sdk/analog-rytm-mkii/modules/env-reset-amp",
+   "sdk/analog-rytm-mkii/modules/euclid-accents",
+   "sdk/analog-rytm-mkii/modules/filter-hz",
+   "sdk/analog-rytm-mkii/modules/flanger",
+   "sdk/analog-rytm-mkii/modules/hh-alloy",
+   "sdk/analog-rytm-mkii/modules/improved-amp",
+   "sdk/analog-rytm-mkii/modules/improved-comp",
+   "sdk/analog-rytm-mkii/modules/improved-fltr",
+   "sdk/analog-rytm-mkii/modules/improved-machine-browser",
+   "sdk/analog-rytm-mkii/modules/kit-ab",
+   "sdk/analog-rytm-mkii/modules/lfo-rnd",
+   "sdk/analog-rytm-mkii/modules/light-taps",
+   "sdk/analog-rytm-mkii/modules/live-rec-retrig-fix",
+   "sdk/analog-rytm-mkii/modules/loop-sync",
+   "sdk/analog-rytm-mkii/modules/main-rms",
+   "sdk/analog-rytm-mkii/modules/midi-engine",
+   "sdk/analog-rytm-mkii/modules/midi-feedback",
+   "sdk/analog-rytm-mkii/modules/midi-mute",
+   "sdk/analog-rytm-mkii/modules/mono-synth",
+   "sdk/analog-rytm-mkii/modules/output-trim",
+   "sdk/analog-rytm-mkii/modules/phaser",
+   "sdk/analog-rytm-mkii/modules/quick-fill-trig-condition",
+   "sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign",
+   "sdk/analog-rytm-mkii/modules/rave-stab",
+   "sdk/analog-rytm-mkii/modules/sample-layer",
+   "sdk/analog-rytm-mkii/modules/sample-rate",
+   "sdk/analog-rytm-mkii/modules/scene-mutes",
+   "sdk/analog-rytm-mkii/modules/sidechain",
+   "sdk/analog-rytm-mkii/modules/silent-pad-trig",
+   "sdk/analog-rytm-mkii/modules/slice-loop",
+   "sdk/analog-rytm-mkii/modules/temp-save",
+   "sdk/analog-rytm-mkii/modules/track-swing",
+   "sdk/analog-rytm-mkii/modules/turing",
+   "sdk/analog-rytm-mkii/modules/velocity-humanise",
+   "sdk/analog-rytm-mkii/modules/voice-dac",
+   "sdk/analog-rytm-mkii/modules/wavefolder",
+   "sdk/digitakt-ii/modules/airwindows-chorus",
+   "sdk/digitakt-ii/modules/chord-arp",
+   "sdk/digitakt-ii/modules/elastic",
+   "sdk/digitakt-ii/modules/euclidean-scale",
+   "sdk/digitakt-ii/modules/fet76",
+   "sdk/digitakt-ii/modules/flanger",
+   "sdk/digitakt-ii/modules/fuzzbox",
+   "sdk/digitakt-ii/modules/lofi2",
+   "sdk/digitakt-ii/modules/mackity",
+   "sdk/digitakt-ii/modules/midiverb",
+   "sdk/digitakt-ii/modules/mute-latch",
+   "sdk/digitakt-ii/modules/phaser",
+   "sdk/digitakt-ii/modules/resonator",
+   "sdk/digitakt-ii/modules/scat-johnson",
+   "sdk/digitakt-ii/modules/track-names",
+   "sdk/digitakt-ii/modules/transient",
+   "sdk/digitakt-ii/modules/tuned-comb",
+   "sdk/digitakt-ii/modules/vca160",
+   "sdk/digitakt-ii/modules/vibrato",
+   "sdk/digitakt/modules/boomkick",
+   "sdk/digitakt/modules/cc-names",
+   "sdk/digitakt/modules/cc-recall",
+   "sdk/digitakt/modules/cc-remap",
+   "sdk/digitakt/modules/crossfader",
+   "sdk/digitakt/modules/digiperform",
+   "sdk/digitakt/modules/digistring",
+   "sdk/digitakt/modules/euclidean",
+   "sdk/digitakt/modules/fx-track",
+   "sdk/digitakt/modules/input-prefader",
+   "sdk/digitakt/modules/live-looper",
+   "sdk/digitakt/modules/midi-expression",
+   "sdk/digitakt/modules/midi-retrig",
+   "sdk/digitakt/modules/midi-velocity-lfo",
+   "sdk/digitakt/modules/note-accumulator",
+   "sdk/digitakt/modules/ram-machines",
+   "sdk/digitakt/modules/sample-tools",
+   "sdk/digitone/modules/kitbank",
+   "sdk/drafts/digidice",
+   "sdk/machines/analog-four-mkii/elekloader/core-a4",
+   "sdk/machines/analog-rytm-mkii/elekloader/core-ar2",
+   "sdk/machines/digitakt-ii/elekloader/core-dt2",
+   "sdk/machines/model-cycles/elekloader/core-mc",
+   "sdk/model-cycles/modules/attack",
+   "sdk/model-cycles/modules/control-all-config",
+   "sdk/model-cycles/modules/maxsaw",
+   "sdk/zoom/modules/arrakis",
+   "sdk/zoom/modules/carillon",
+   "sdk/zoom/modules/chimera",
+   "sdk/zoom/modules/chopdly",
+   "sdk/zoom/modules/corrupt",
+   "sdk/zoom/modules/deform",
+   "sdk/zoom/modules/dissolve",
+   "sdk/zoom/modules/droplets",
+   "sdk/zoom/modules/dusk24",
+   "sdk/zoom/modules/dustbox",
+   "sdk/zoom/modules/fall910",
+   "sdk/zoom/modules/ferric",
+   "sdk/zoom/modules/flngr21",
+   "sdk/zoom/modules/flower",
+   "sdk/zoom/modules/galactic",
+   "sdk/zoom/modules/genloss",
+   "sdk/zoom/modules/gloaming",
+   "sdk/zoom/modules/gyre",
+   "sdk/zoom/modules/horizon",
+   "sdk/zoom/modules/horizonl",
+   "sdk/zoom/modules/howl",
+   "sdk/zoom/modules/hydra",
+   "sdk/zoom/modules/klang",
+   "sdk/zoom/modules/loop",
+   "sdk/zoom/modules/mangle",
+   "sdk/zoom/modules/microloom",
+   "sdk/zoom/modules/oxide",
+   "sdk/zoom/modules/rewire",
+   "sdk/zoom/modules/ring",
+   "sdk/zoom/modules/rooms",
+   "sdk/zoom/modules/scope",
+   "sdk/zoom/modules/scorch",
+   "sdk/zoom/modules/shatter",
+   "sdk/zoom/modules/skull",
+   "sdk/zoom/modules/spectrum",
+   "sdk/zoom/modules/spiral",
+   "sdk/zoom/modules/spool",
+   "sdk/zoom/modules/stasis",
+   "sdk/zoom/modules/sweepflt",
+   "sdk/zoom/modules/swirl77",
+   "sdk/zoom/modules/taffy",
+   "sdk/zoom/modules/tide23",
+   "sdk/zoom/modules/tonic",
+   "sdk/zoom/modules/tres"
+  ],
+  "read": "2027-01-02",
+  "read_total": 10135
+ },
+ "mono-chorus-clap": {
+  "head": "2026-11-10",
+  "readme": "2026-11-10",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "monomachine-lab": {
+  "head": "2026-10-21",
+  "readme": "2026-10-21",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "monomodule": {
+  "head": "2026-10-10",
+  "readme": "2026-10-10",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "monomodule-mpc": {
+  "head": "2026-12-20",
+  "readme": "2026-11-01",
+  "after": 7,
+  "total": 108,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 108
+ },
+ "motorcycles": {
+  "head": "2026-12-29",
+  "readme": "2026-10-13",
+  "after": 9,
+  "total": 21,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 21
+ },
+ "mpc-tributary": {
+  "head": "2026-12-17",
+  "readme": "2026-12-17",
+  "after": 0,
+  "total": 67,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 67
+ },
+ "ms-mods-yanhugman": {
+  "head": "2026-12-08",
+  "readme": "2026-12-08",
+  "after": 0,
+  "total": 54,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 54
+ },
+ "ms-multi-output": {
+  "head": "2026-09-19",
+  "readme": "2026-09-19",
+  "after": 0,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "ms-vis": {
+  "head": "2026-11-21",
+  "readme": "2026-11-21",
+  "after": 0,
+  "total": 41,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 41
+ },
+ "multi-sampler": {
+  "head": "2026-12-07",
+  "readme": "2026-12-07",
+  "after": 0,
+  "total": 26,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 26
+ },
+ "multitone": {
+  "head": "2027-01-02",
+  "readme": "2027-01-02",
+  "after": 1,
+  "total": 255,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 255
+ },
+ "murdenihcam-usr-machines": {
+  "head": "2026-12-14",
+  "readme": "2026-12-14",
+  "after": 2,
+  "total": 80,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 80
+ },
+ "muteplus-dt": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "mutiny": {
+  "head": "2026-11-08",
+  "readme": "2026-11-08",
+  "after": 1,
+  "total": 4,
+  "manifests": [
+   "mods/mutiny"
+  ],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "noinput-dt": {
+  "head": "2026-11-19",
+  "readme": "2026-11-19",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "octa-bt-pt": {
+  "head": "2026-08-22",
+  "readme": "2026-08-22",
+  "after": 1,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "octa-panel": {
+  "head": "2026-10-13",
+  "readme": "2026-10-13",
+  "after": 0,
+  "total": 1026,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1026
+ },
+ "octabam": {
+  "head": "2027-01-02",
+  "readme": "2026-11-26",
+  "after": 737,
+  "total": 4865,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4865
+ },
+ "octabam2elemod": {
+  "head": "2026-12-05",
+  "readme": "2026-12-05",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "octachainer2": {
+  "head": "2026-09-25",
+  "readme": "2026-08-04",
+  "after": 1,
+  "total": 94,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 94
+ },
+ "octadraw": {
+  "head": "2026-10-21",
+  "readme": "2026-10-21",
+  "after": 0,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "octalab": {
+  "head": "2026-10-08",
+  "readme": "2026-10-02",
+  "after": 3,
+  "total": 61,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 61
+ },
+ "octalib": {
+  "head": "2025-02-28",
+  "readme": "2024-12-08",
+  "after": 22,
+  "total": 34,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 34
+ },
+ "octamax": {
+  "head": "2026-11-11",
+  "readme": "2026-11-11",
+  "after": 0,
+  "total": 134,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 134
+ },
+ "octamidsyx": {
+  "head": "2026-12-18",
+  "readme": "2026-12-18",
+  "after": 2,
+  "total": 8,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 8
+ },
+ "octaplay": {
+  "head": "2026-10-08",
+  "readme": "2026-10-07",
+  "after": 18,
+  "total": 29,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 29
+ },
+ "octaslice": {
+  "head": "2026-12-20",
+  "readme": "2026-12-06",
+  "after": 15,
+  "total": 16,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 16
+ },
+ "octatrack-digislice": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "octatrack-kyoti-fw": {
+  "head": "2027-01-01",
+  "readme": "2026-12-29",
+  "after": 15,
+  "total": 1512,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1512
+ },
+ "octatrack-manager": {
+  "head": "2027-01-01",
+  "readme": "2026-10-12",
+  "after": 146,
+  "total": 1167,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1167
+ },
+ "octatrack-mashup": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "octatrack-mocktron": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "octatrack-modules-radiohagen": {
+  "head": "2026-10-31",
+  "readme": "2026-10-26",
+  "after": 13,
+  "total": 44,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 44
+ },
+ "octatrack-octaseq": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "octatrack-shample": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "octatrack-step-view": {
+  "head": "2026-11-25",
+  "readme": "2026-11-25",
+  "after": 0,
+  "total": 85,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 85
+ },
+ "octatrick": {
+  "head": "2026-11-14",
+  "readme": "2026-11-14",
+  "after": 0,
+  "total": 14,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 14
+ },
+ "octemu": {
+  "head": "2026-09-24",
+  "readme": "2026-09-22",
+  "after": 1,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "op-xy-mnmd": {
+  "head": "2026-11-13",
+  "readme": "2026-11-13",
+  "after": 0,
+  "total": 156,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 156
+ },
+ "openbridge-digitone-2": {
+  "head": "2026-12-05",
+  "readme": "2026-12-05",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "ot-mods-hteah": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "ot-tools-io": {
+  "head": "2026-04-11",
+  "readme": "2026-02-01",
+  "after": 5,
+  "total": 120,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 120
+ },
+ "otype": {
+  "head": "2026-10-22",
+  "readme": "2026-10-22",
+  "after": 0,
+  "total": 11,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 11
+ },
+ "overtone": {
+  "head": "2027-01-01",
+  "readme": "2027-01-01",
+  "after": 0,
+  "total": 40,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 40
+ },
+ "overwitch": {
+  "head": "2026-12-12",
+  "readme": "2026-11-20",
+  "after": 9,
+  "total": 703,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 703
+ },
+ "passos": {
+  "head": "2026-09-28",
+  "readme": "2026-09-28",
+  "after": 0,
+  "total": 1423,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1423
+ },
+ "plaits-on-models": {
+  "head": "2026-10-08",
+  "readme": "2026-10-08",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "play-dt": {
+  "head": "2026-11-22",
+  "readme": "2026-11-22",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "playplus-ultra": {
+  "head": "2026-12-08",
+  "readme": "2026-12-08",
+  "after": 0,
+  "total": 1,
+  "manifests": [
+   "source/playplus-ultra-1.1.0-eco"
+  ],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "plock": {
+  "head": "2026-12-20",
+  "readme": "2026-12-10",
+  "after": 1,
+  "total": 146,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 146
+ },
+ "pump-digitakt": {
+  "head": "2026-11-27",
+  "readme": "2026-11-27",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "pump-digitone": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "punch": {
+  "head": "2026-11-07",
+  "readme": "2026-11-07",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "quasmod": {
+  "head": "2026-12-24",
+  "readme": "2026-12-22",
+  "after": 29,
+  "total": 2370,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2370
+ },
+ "rebirth2octatrack": {
+  "head": "2026-10-29",
+  "readme": "2026-10-29",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "reslicer-digitakt": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 20,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 20
+ },
+ "ringtone": {
+  "head": "2026-11-09",
+  "readme": "2026-10-21",
+  "after": 1,
+  "total": 62,
+  "manifests": [
+   "mods/digicrush",
+   "mods/digictl",
+   "mods/digieq",
+   "mods/digifold",
+   "mods/digimeter",
+   "mods/digiring",
+   "mods/digiwave",
+   "mods/tonefx"
+  ],
+  "read": "2027-01-02",
+  "read_total": 62
+ },
+ "rouletrro": {
+  "head": "2026-10-01",
+  "readme": "2026-10-01",
+  "after": 0,
+  "total": 28,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 28
+ },
+ "rytm-builder": {
+  "head": "2026-12-17",
+  "readme": "2026-12-17",
+  "after": 0,
+  "total": 31,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 31
+ },
+ "rytm-fw-re": {
+  "head": "2026-10-13",
+  "readme": "2026-10-13",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "rytm-mk1-mods-hugz202": {
+  "head": "2026-10-18",
+  "readme": "2026-10-18",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "rytm-mods-boot-report": {
+  "head": "2026-10-13",
+  "readme": "2026-10-13",
+  "after": 0,
+  "total": 6,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 6
+ },
+ "rytm-mods-src": {
+  "head": "2026-11-29",
+  "readme": "2026-11-29",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "rytm-rs": {
+  "head": "2024-12-07",
+  "readme": "2024-11-19",
+  "after": 3,
+  "total": 62,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 62
+ },
+ "rytm-track-swing": {
+  "head": "2026-12-25",
+  "readme": "2026-12-21",
+  "after": 1,
+  "total": 33,
+  "manifests": [
+   "module/track-swing"
+  ],
+  "read": "2027-01-02",
+  "read_total": 33
+ },
+ "rytm1-mods": {
+  "head": "2026-09-28",
+  "readme": "2026-09-28",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ },
+ "rytm2-mods": {
+  "head": "2026-12-23",
+  "readme": "2026-12-23",
+  "after": 0,
+  "total": 46,
+  "manifests": [
+   "comp-preview",
+   "ctrl-all",
+   "ctrl-in-perf",
+   "env-reset-amp",
+   "euclid-accents",
+   "filter-hz",
+   "kit-ab",
+   "lfo-rnd",
+   "main-rms",
+   "scene-mutes",
+   "slice-loop",
+   "velocity-humanise",
+   "voice-dac",
+   "voice-dac-nd"
+  ],
+  "read": "2027-01-02",
+  "read_total": 46
+ },
+ "rytm2-temposlice": {
+  "head": "2026-12-18",
+  "readme": "2026-12-18",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "rytmrandomizer": {
+  "head": "2026-09-28",
+  "readme": "2026-09-28",
+  "after": 0,
+  "total": 1159,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1159
+ },
+ "sample-shepherd": {
+  "head": "2027-01-01",
+  "readme": "2026-12-31",
+  "after": 0,
+  "total": 118,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 118
+ },
+ "say-a": {
+  "head": "2026-05-21",
+  "readme": "2026-05-20",
+  "after": 1,
+  "total": 77,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 77
+ },
+ "sayit": {
+  "head": "2026-10-31",
+  "readme": "2026-10-31",
+  "after": 0,
+  "total": 2,
+  "manifests": [
+   "machines/digitakt",
+   "machines/digitone"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "schwung-monomodule": {
+  "head": "2026-09-27",
+  "readme": "2026-09-25",
+  "after": 5,
+  "total": 38,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 38
+ },
+ "screendump": {
+  "head": "2026-09-19",
+  "readme": "2026-09-19",
+  "after": 0,
+  "total": 14,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 14
+ },
+ "sidecar-digitakt": {
+  "head": "2026-11-10",
+  "readme": "2026-11-10",
+  "after": 0,
+  "total": 2,
+  "manifests": [
+   "mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "sidecar-emu": {
+  "head": "2026-11-30",
+  "readme": "2026-11-29",
+  "after": 3,
+  "total": 35,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 35
+ },
+ "sidecar-expander": {
+  "head": "2026-12-30",
+  "readme": "2026-12-27",
+  "after": 5,
+  "total": 279,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 279
+ },
+ "sidecar-machines": {
+  "head": "2026-12-16",
+  "readme": "2026-11-20",
+  "after": 9,
+  "total": 24,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 24
+ },
+ "sidecar-mods": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 147,
+  "manifests": [
+   "a4/mod"
+  ],
+  "read": "2027-01-02",
+  "read_total": 147
+ },
+ "soundlab-a4-dg": {
+  "head": "2026-11-17",
+  "readme": "2026-11-17",
+  "after": 9,
+  "total": 25,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 25
+ },
+ "spokes": {
+  "head": "2027-01-01",
+  "readme": "2026-12-10",
+  "after": 23,
+  "total": 69,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 69
+ },
+ "std-showcase": {
+  "head": "2026-11-30",
+  "readme": "2026-11-30",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "supermodel-edition": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 810,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 810
+ },
+ "supermodel-redux": {
+  "head": "2026-12-10",
+  "readme": "2026-12-10",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "supersaw-ot": {
+  "head": "2026-11-22",
+  "readme": "2026-11-22",
+  "after": 1,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "sy-fm4": {
+  "head": "2026-10-15",
+  "readme": "2026-10-15",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "sympakt": {
+  "head": "2026-05-26",
+  "readme": "2026-05-26",
+  "after": 0,
+  "total": 81,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 81
+ },
+ "syncrackd": {
+  "head": "2026-11-17",
+  "readme": "2026-11-17",
+  "after": 0,
+  "total": 18,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 18
+ },
+ "synfact": {
+  "head": "2026-12-28",
+  "readme": "2026-12-23",
+  "after": 3,
+  "total": 582,
+  "manifests": [
+   "mods/arp-st",
+   "mods/chain-fast-st",
+   "mods/chorus-st",
+   "mods/comp-st",
+   "mods/core-st",
+   "mods/digimono-st",
+   "mods/filter-st",
+   "mods/fm-tone-st",
+   "mods/grain-st",
+   "mods/icache-lock-st",
+   "mods/kitload-st",
+   "mods/lfo3-st",
+   "mods/livemute-st",
+   "mods/machines-st",
+   "mods/md-st",
+   "mods/microtune-st",
+   "mods/mix-fast-st",
+   "mods/modulation-skip-st",
+   "mods/perffx-st",
+   "mods/playhead-st",
+   "mods/poly-st",
+   "mods/recorder-st",
+   "mods/sample-manager-st",
+   "mods/samplers-st",
+   "mods/seq128-st",
+   "mods/seqstep-st",
+   "mods/sram-code-st",
+   "mods/state-st",
+   "mods/system-info-smz-st",
+   "mods/system-info-st",
+   "mods/wavetable-st"
+  ],
+  "read": "2027-01-02",
+  "read_total": 582
+ },
+ "synpat": {
+  "head": "2026-11-25",
+  "readme": "2026-11-25",
+  "after": 3,
+  "total": 15,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "syntakt-firmware-workbench": {
+  "head": "2026-10-20",
+  "readme": "2026-10-20",
+  "after": 0,
+  "total": 10,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "syntakt-machine45-research": {
+  "head": "2026-12-13",
+  "readme": "2026-12-13",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "syntakt-performance-mods": {
+  "head": "2026-11-17",
+  "readme": "2026-11-17",
+  "after": 0,
+  "total": 12,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 12
+ },
+ "syntakt-project-bengleg": {
+  "head": "2026-11-23",
+  "readme": "2026-11-23",
+  "after": 2,
+  "total": 18,
+  "manifests": [
+   "mods/hello-sdk"
+  ],
+  "read": "2027-01-02",
+  "read_total": 18
+ },
+ "syntakt-workbench": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 31,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 31
+ },
+ "synthack-os": {
+  "head": "2026-10-10",
+  "readme": "2026-10-10",
+  "after": 0,
+  "total": 66,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 66
+ },
+ "synthack-os-upstream": {
+  "head": "2026-10-19",
+  "readme": "2026-10-19",
+  "after": 0,
+  "total": 95,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 95
+ },
+ "syxgrid": {
+  "head": "2026-10-11",
+  "readme": "2026-10-11",
+  "after": 0,
+  "total": 13,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 13
+ },
+ "t9-keyscale": {
+  "head": "2026-11-20",
+  "readme": "2026-11-20",
+  "after": 2,
+  "total": 13,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 13
+ },
+ "takt1ccname": {
+  "head": "2026-10-15",
+  "readme": "2026-10-15",
+  "after": 1,
+  "total": 15,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 15
+ },
+ "taktdrop": {
+  "head": "2026-12-22",
+  "readme": "2026-12-22",
+  "after": 0,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "taktone": {
+  "head": "2027-01-02",
+  "readme": "2027-01-02",
+  "after": 0,
+  "total": 45,
+  "manifests": [
+   "taktone-extended/internal/prototype/sophie-secondary-v4/upstream"
+  ],
+  "read": "2027-01-02",
+  "read_total": 45
+ },
+ "telos": {
+  "head": "2026-12-30",
+  "readme": "2026-12-30",
+  "after": 0,
+  "total": 68,
+  "manifests": [
+   "a4mk2",
+   "ar2",
+   "digitakt",
+   "digitakt/crash-check",
+   "digitakt/site-check",
+   "digitakt2",
+   "digitakt2/crash-check",
+   "digitakt2/site-check",
+   "digitone2",
+   "digitone2/crash-check",
+   "digitone2/site-check",
+   "models/crash-check/mc",
+   "models/crash-check/ms",
+   "models/mc",
+   "models/ms",
+   "models/site-check/mc",
+   "models/site-check/ms",
+   "octatrack",
+   "octatrack/design/dsptone",
+   "octatrack/design/probe"
+  ],
+  "read": "2027-01-02",
+  "read_total": 68
+ },
+ "terrain-dn2": {
+  "head": "2026-11-16",
+  "readme": "2026-11-16",
+  "after": 0,
+  "total": 10,
+  "manifests": [
+   "modules/arpmodes",
+   "modules/arpscale",
+   "modules/fxmod",
+   "modules/intro",
+   "modules/lfolength",
+   "modules/midiarp",
+   "modules/midiout",
+   "modules/moddest",
+   "modules/pagine",
+   "modules/reloadconfirm",
+   "modules/terreno"
+  ],
+  "read": "2027-01-02",
+  "read_total": 10
+ },
+ "tone-fx": {
+  "head": "2026-11-14",
+  "readme": "2026-11-14",
+  "after": 0,
+  "total": 45,
+  "manifests": [
+   "DIGITAKT PORT/digi1_mods-main/mods/digichain",
+   "DIGITAKT PORT/digi1_mods-main/mods/digieq",
+   "DIGITAKT PORT/digi1_mods-main/mods/digimacro",
+   "DIGITAKT PORT/digi1_mods-main/mods/digimatrix",
+   "DIGITAKT PORT/digi1_mods-main/mods/digimono",
+   "DIGITAKT PORT/digi1_mods-main/mods/digipoly",
+   "DIGITAKT PORT/digi1_mods-main/mods/digiutils",
+   "DIGITAKT PORT/digi1_mods-main/mods/dt8poly",
+   "DIGITAKT PORT/digi1_mods-main/mods/tonefx"
+  ],
+  "read": "2027-01-02",
+  "read_total": 45
+ },
+ "tpfm-sidecar": {
+  "head": "2026-12-16",
+  "readme": "2026-12-16",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "trackpatterns": {
+  "head": "2026-10-23",
+  "readme": "2026-10-23",
+  "after": 0,
+  "total": 7,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 7
+ },
+ "transpose-dt": {
+  "head": "2026-11-18",
+  "readme": "2026-11-18",
+  "after": 1,
+  "total": 2,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 2
+ },
+ "trig-pages": {
+  "head": "2026-10-16",
+  "readme": "2026-10-16",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "trig-seedr": {
+  "head": "2026-11-24",
+  "readme": "2026-11-24",
+  "after": 0,
+  "total": 231,
+  "manifests": [
+   "mods/canary-st",
+   "mods/devtest-st",
+   "mods/hello-st",
+   "mods/livetest-ar2",
+   "mods/livetest-st",
+   "mods/seedr-ar2",
+   "mods/seedr-st"
+  ],
+  "read": "2027-01-02",
+  "read_total": 231
+ },
+ "trigwire": {
+  "head": "2026-12-08",
+  "readme": "2026-12-08",
+  "after": 0,
+  "total": 5,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 5
+ },
+ "undertone": {
+  "head": "2026-11-23",
+  "readme": "2026-11-23",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "vampire-manga-os": {
+  "head": "2026-10-28",
+  "readme": "2026-10-28",
+  "after": 0,
+  "total": 1,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 1
+ },
+ "verbplus-dt": {
+  "head": "2026-12-25",
+  "readme": "2026-12-25",
+  "after": 0,
+  "total": 16,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 16
+ },
+ "vilnis": {
+  "head": "2026-11-23",
+  "readme": "2026-11-23",
+  "after": 0,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "vladiktron-spoke": {
+  "head": "2026-10-30",
+  "readme": "2026-10-30",
+  "after": 0,
+  "total": 76,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 76
+ },
+ "whiplash": {
+  "head": "2026-11-19",
+  "readme": "2026-11-19",
+  "after": 0,
+  "total": 94,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 94
+ },
+ "wtb-03-packer": {
+  "head": "2026-12-05",
+  "readme": "2026-12-04",
+  "after": 1,
+  "total": 3,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 3
+ },
+ "x0x": {
+  "head": "2026-10-29",
+  "readme": "2026-10-29",
+  "after": 0,
+  "total": 176,
+  "manifests": [
+   "machines/digitakt",
+   "machines/digitone",
+   "machines/digitone2"
+  ],
+  "read": "2027-01-02",
+  "read_total": 176
+ },
+ "zibens": {
+  "head": "2026-11-23",
+  "readme": "2026-11-23",
+  "after": 0,
+  "total": 4,
+  "manifests": [],
+  "read": "2027-01-02",
+  "read_total": 4
+ }
+}

@@ -3,12 +3,12 @@
 
 For agents: load the **brief** pack before you touch a unit (every safety rule title, recovery, stock bugs, the incidents that stopped a unit or lost work, open questions, catalogued projects; at most about 12,000 tokens), and the **full** pack when you need the full text of each and the hardware facts too. Token counts are estimates (characters / 4). Each fact carries a stable id (`file-stem#hash`) that survives moved lines; cite it.
 
-Data checked 2027-01-02, research snapshot `6f43541566ea`.
+Data checked 2027-01-02, research snapshot `b38a5809d349`.
 
 | Device | Brief | Tokens | Full | Tokens | Facts | Incidents | Stock bugs |
 |---|---|---|---|---|---|---|---|
 | Digitakt (MKI) | [digitakt-brief.md](digitakt-brief.md) | ~9,043 | [digitakt.md](digitakt.md) | ~30,832 | 138 | 14 | 3 |
-| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~10,615 | [digitakt-2.md](digitakt-2.md) | ~132,760 | 754 | 47 | 9 |
+| Digitakt II | [digitakt-2-brief.md](digitakt-2-brief.md) | ~10,663 | [digitakt-2.md](digitakt-2.md) | ~133,262 | 757 | 47 | 9 |
 | Digitone (MKI) / Digitone Keys | [digitone-brief.md](digitone-brief.md) | ~8,083 | [digitone.md](digitone.md) | ~28,356 | 123 | 11 | 1 |
 | Digitone II | [digitone-2-brief.md](digitone-2-brief.md) | ~11,200 | [digitone-2.md](digitone-2.md) | ~165,436 | 827 | 94 | 16 |
 | Syntakt | [syntakt-brief.md](syntakt-brief.md) | ~7,709 | [syntakt.md](syntakt.md) | ~74,312 | 412 | 30 | 8 |
